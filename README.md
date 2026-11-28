@@ -1,6 +1,6 @@
 # Long-Form StoryTree
 
-> **[Live Multi-Series StoryTree & Screenplay Explorer](https://projects.laion.ai/longform-storytree/)** · **[Plain-English Architecture Guide](https://projects.laion.ai/longform-storytree/GUIDE.html)** · **[Scaling to 10–50+ Series (`orchestrator/`)](docs/SCALING_ARCHITECTURE.md)** · **[Showcase Series: *The Red Milestone* (Full 8-Episode Season 1)](series/red_milestone/README.md)**
+> **[Live Multi-Series Explorer (Standard Cut)](https://projects.laion.ai/longform-storytree/)** · **[Live Nocturne Cut 18+ Explorer](https://projects.laion.ai/longform-storytree/dark-edition.html)** · **[Plain-English Architecture Guide](https://projects.laion.ai/longform-storytree/GUIDE.html)** · **[Scaling to 10–50+ Series (`orchestrator/`)](docs/SCALING_ARCHITECTURE.md)**
 
 **An agentic harness, original-StoryTree-faithful Series & Season Root specification, craft playbook, silent anti-cliché guard (`G34`), deterministic W/M/N state/ToM engine, and multi-series API fleet orchestrator (`10–50+` series) for planning and writing multi-season TV series (HBO-style prestige screenplays by default) and long-form novel series — and for generating 500k–800k+ token long-context Theory-of-Mind (MMB-48) benchmarks.**
 

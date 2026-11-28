@@ -54,7 +54,7 @@ def export_season_for_explorer(series_dir: Path, season_id: str, out_path: Path)
         total_words += r["words"]
 
     world_bible = ""
-    for candidate in ("WORLD_BIBLE_V2.md", "WORLD_BIBLE_PANTHEON.md", "WORLD_BIBLE.md"):
+    for candidate in ("WORLD_BIBLE_NOCTURNE.md", "WORLD_BIBLE_V2.md", "WORLD_BIBLE_PANTHEON.md", "WORLD_BIBLE.md"):
         p = series_dir / candidate
         if p.exists():
             world_bible = p.read_text(encoding="utf-8")

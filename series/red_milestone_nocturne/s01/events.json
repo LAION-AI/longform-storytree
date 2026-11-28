@@ -1,0 +1,2456 @@
+{
+  "season_id": "s01",
+  "events": {
+    "ev-001": {
+      "event_id": "ev-001",
+      "story_time": {
+        "index": 1,
+        "label": "Day 1, 04:40",
+        "duration_min": 12
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-06",
+      "plots": [
+        "pl-06",
+        "pl-01"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-06",
+          "step": "st1"
+        }
+      ],
+      "primary_episode": "ep-01",
+      "episodes": [
+        "ep-01"
+      ],
+      "cliffhanger_bridge": null,
+      "location": "lo-01",
+      "participants": [
+        "ch-11"
+      ],
+      "observability": {
+        "ch-11": {
+          "access": "partial",
+          "modality": "visual_auditory"
+        },
+        "ch-01": {
+          "access": "none",
+          "reason": "Still riding toward Osterbruck"
+        },
+        "ch-02": {
+          "access": "none",
+          "reason": "Sleeping in lower town loft"
+        },
+        "ch-06": {
+          "access": "none",
+          "reason": "At Halden Chapterhouse"
+        }
+      },
+      "summary": "A frost-nailed courier cracks Jakob's copper crate at Quay Shed Four, gags on an apple tasting of wet copper blood, and wipes frost-chalk off his lashes while Jost steals a tally-disc.",
+      "action": "Before dawn in Quay Shed Four, frost creeps over rain-wet planks as Krenn's hooded courier pries open Jakob's copper-lined crate, bites a bruised orchard apple, and gags violently on the taste of wet copper blood. Unseen behind herring-casks, thirteen-year-old Jost hears Jakob was taken to Master-Factor Ludger of Kaltenbrück, snatches a dropped copper tally-disc, and bolts into Tanner-Ward fog.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "lo-01",
+          "variable": "frosted",
+          "path": "/lo-01/state/frosted",
+          "dimension": "world",
+          "before": false,
+          "after": true,
+          "magnitude": 50
+        },
+        {
+          "layer": "W",
+          "entity": "ob-01",
+          "variable": "custody",
+          "path": "/ob-01/state/custody",
+          "dimension": "material",
+          "before": "lo-01_crate",
+          "after": "lo-01_floor",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "ob-02",
+          "variable": "custody",
+          "path": "/ob-02/state/custody",
+          "dimension": "material",
+          "before": "lo-01_crate",
+          "after": "lo-01_floor",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "ch-11",
+          "variable": "location",
+          "path": "/ch-11/state/location",
+          "dimension": "spatial",
+          "before": "lo-01",
+          "after": "lo-04",
+          "magnitude": 25
+        },
+        {
+          "layer": "M",
+          "entity": "ch-11",
+          "variable": "mind.beliefs.bel-abductor.value",
+          "path": "/ch-11/mind/beliefs/bel-abductor/value",
+          "dimension": "epistemic",
+          "before": "unknown_client",
+          "after": "master_factor_ludger",
+          "magnitude": 50
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [],
+      "causes": [
+        "ev-003",
+        "ev-004"
+      ],
+      "causal_note": "Plants the copper-taste sensory clue, triggers Sabina's alarm, and drops the dockside props the twins discover at dusk.",
+      "reversal": false,
+      "plot_function": "cold_open_disturbance",
+      "is_root": true,
+      "is_sink": false
+    },
+    "ev-002": {
+      "event_id": "ev-002",
+      "story_time": {
+        "index": 2,
+        "label": "Day 1, 13:15",
+        "duration_min": 45
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-02",
+      "plots": [
+        "pl-02",
+        "pl-01"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-02",
+          "step": "st1"
+        }
+      ],
+      "primary_episode": "ep-01",
+      "episodes": [
+        "ep-01"
+      ],
+      "cliffhanger_bridge": null,
+      "location": "lo-02",
+      "participants": [
+        "ch-01",
+        "ch-02"
+      ],
+      "observability": {
+        "ch-01": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-02": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-07": {
+          "access": "none",
+          "reason": "At Osterbruck Salt-Guild Hall"
+        }
+      },
+      "summary": "At the Copper Kettle tavern, Tilman needles Culmineo over Hedwig trading his bed for barge shares before Culmineo rips open thirteen years of barracks grief and word arrives of Jakob's empty wagon.",
+      "action": "Inside the smoky Copper Kettle, estranged twins Culmineo and Tilman collide over plum brandy. Tilman mocks Hedwig marrying for river-barge shares and accuses Culmineo of being the gifted son Jakob prized; Culmineo breaks thirteen years of stiff silence, confessing he wept every winter night at Halden wishing his magic away—right before evening bells bring word Jakob's cart sits abandoned at Quay Shed Four.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-01",
+          "variable": "trust_in_tilman",
+          "path": "/ch-01/state/trust_in_tilman",
+          "dimension": "social",
+          "before": 45,
+          "after": 35,
+          "magnitude": 25
+        },
+        {
+          "layer": "M",
+          "entity": "ch-01",
+          "variable": "mind.beliefs.bel-jakob.value",
+          "path": "/ch-01/mind/beliefs/bel-jakob/value",
+          "dimension": "epistemic",
+          "before": "expected_at_fair",
+          "after": "missing_overdue",
+          "magnitude": 50
+        },
+        {
+          "layer": "M",
+          "entity": "ch-02",
+          "variable": "mind.beliefs.bel-jakob.value",
+          "path": "/ch-02/mind/beliefs/bel-jakob/value",
+          "dimension": "epistemic",
+          "before": "expected_at_fair",
+          "after": "missing_overdue",
+          "magnitude": 50
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [],
+      "causes": [
+        "ev-004"
+      ],
+      "causal_note": "Exposes the brothers' deepest unspoken childhood wound and launches the dockside search.",
+      "reversal": false,
+      "plot_function": "twin_reunion_and_rupture",
+      "is_root": true,
+      "is_sink": false
+    },
+    "ev-003": {
+      "event_id": "ev-003",
+      "story_time": {
+        "index": 3,
+        "label": "Day 1, 16:30",
+        "duration_min": 20
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-04",
+      "plots": [
+        "pl-04"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-04",
+          "step": "st1"
+        }
+      ],
+      "primary_episode": "ep-01",
+      "episodes": [
+        "ep-01"
+      ],
+      "cliffhanger_bridge": null,
+      "location": "lo-03",
+      "participants": [
+        "ch-07",
+        "ch-09"
+      ],
+      "observability": {
+        "ch-07": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-09": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-01": {
+          "access": "none",
+          "reason": "Walking toward Quay Shed Four"
+        },
+        "ch-02": {
+          "access": "none",
+          "reason": "Walking toward Quay Shed Four"
+        },
+        "ch-06": {
+          "access": "none",
+          "reason": "At Halden Chapterhouse"
+        }
+      },
+      "summary": "In her steam-filled bath-parlor, Sabina Wirtz wraps a compromised customs judge in oiled linen and blackmail for his dock-manifest, then pays Nadira bint-Salim double silver to find her missing crate.",
+      "action": "Behind bolted oak doors in Osterbruck's private Salt-Guild bath-parlor, tallow steam curls over cedar tubs as Sabina Wirtz buys a trembling customs judge's silence with warm oiled touch and quiet winter-dividend leverage, burns his manifest, and hires Harunabad glass-broker Nadira bint-Salim to locate her vanished freight before Halden smells Tarmesh copper.",
+      "state_changes": [
+        {
+          "layer": "M",
+          "entity": "ch-07",
+          "variable": "mind.beliefs.bel-freight.value",
+          "path": "/ch-07/mind/beliefs/bel-freight/value",
+          "dimension": "epistemic",
+          "before": "on_road_to_kaltenbrueck",
+          "after": "missing_at_quay_four",
+          "magnitude": 50
+        },
+        {
+          "layer": "M",
+          "entity": "ch-09",
+          "variable": "mind.beliefs.bel-job.value",
+          "path": "/ch-09/mind/beliefs/bel-job/value",
+          "dimension": "epistemic",
+          "before": "routine_smuggled_cargo",
+          "after": "urgent_halden_sensitive_freight",
+          "magnitude": 25
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-001"
+      ],
+      "causes": [
+        "ev-007"
+      ],
+      "causal_note": "Sets Nadira on the twins' trail for Episode 2's secret bail.",
+      "reversal": false,
+      "plot_function": "city_broker_maneuver",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-004": {
+      "event_id": "ev-004",
+      "story_time": {
+        "index": 4,
+        "label": "Day 1, 18:45",
+        "duration_min": 25
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-01",
+      "plots": [
+        "pl-01",
+        "pl-02"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-01",
+          "step": "st1"
+        }
+      ],
+      "primary_episode": "ep-01",
+      "episodes": [
+        "ep-01"
+      ],
+      "cliffhanger_bridge": null,
+      "location": "lo-01",
+      "participants": [
+        "ch-01",
+        "ch-02"
+      ],
+      "observability": {
+        "ch-01": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-02": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-06": {
+          "access": "none",
+          "reason": "Mobilizing wardens at Chapterhouse"
+        }
+      },
+      "summary": "At Quay Shed Four, Culmineo hears his dead mother Greta's lullaby whisper bleeding from Tarmesh wax while Tilman pulls Jakob's bloody medallion from the planks and locks into believing Jakob died.",
+      "action": "Inside Quay Shed Four at dusk, Culmineo presses bare fingers to Sabina's melted crimson seal—and goes ice-pale as Tarmesh copper-harmonics whisper three uncanny words in his dead mother Greta's lullaby cadence, trickling blood from his nose. Five paces away, Tilman pulls Jakob's notched axle-pin and Old Willem medallion from a dark blood pool, locking into hollow certainty that Jakob was butchered.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-01",
+          "variable": "location",
+          "path": "/ch-01/state/location",
+          "dimension": "spatial",
+          "before": "lo-02",
+          "after": "lo-01",
+          "magnitude": 10
+        },
+        {
+          "layer": "W",
+          "entity": "ch-02",
+          "variable": "location",
+          "path": "/ch-02/state/location",
+          "dimension": "spatial",
+          "before": "lo-02",
+          "after": "lo-01",
+          "magnitude": 10
+        },
+        {
+          "layer": "W",
+          "entity": "ob-01",
+          "variable": "custody",
+          "path": "/ob-01/state/custody",
+          "dimension": "material",
+          "before": "lo-01_floor",
+          "after": "ch-02",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "ob-02",
+          "variable": "custody",
+          "path": "/ob-02/state/custody",
+          "dimension": "material",
+          "before": "lo-01_floor",
+          "after": "ch-01",
+          "magnitude": 25
+        },
+        {
+          "layer": "M",
+          "entity": "ch-01",
+          "variable": "mind.beliefs.bel-sabina.value",
+          "path": "/ch-01/mind/beliefs/bel-sabina/value",
+          "dimension": "epistemic",
+          "before": "unconnected_magistrate",
+          "after": "guild_wax_over_tarmesh_script",
+          "magnitude": 50
+        },
+        {
+          "layer": "M",
+          "entity": "ch-02",
+          "variable": "mind.beliefs.bel-jakob.value",
+          "path": "/ch-02/mind/beliefs/bel-jakob/value",
+          "dimension": "epistemic",
+          "before": "missing_overdue",
+          "after": "presumed_murdered_at_quay",
+          "magnitude": 75
+        },
+        {
+          "layer": "M",
+          "entity": "ch-02",
+          "variable": "mind.beliefs.bel-jakob.epistemic_status",
+          "path": "/ch-02/mind/beliefs/bel-jakob/epistemic_status",
+          "dimension": "epistemic",
+          "before": "true_belief",
+          "after": "false_belief",
+          "magnitude": 50
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-001",
+        "ev-002"
+      ],
+      "causes": [
+        "ev-005",
+        "ev-006"
+      ],
+      "causal_note": "Creates Tilman's multi-episode false belief that Jakob died at the quay while linking Sabina's wax to Tarmesh.",
+      "reversal": true,
+      "plot_function": "quay_clues_and_belief_split",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-005": {
+      "event_id": "ev-005",
+      "story_time": {
+        "index": 5,
+        "label": "Day 1, 20:10",
+        "duration_min": 20
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-01",
+      "plots": [
+        "pl-01",
+        "pl-02"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-01",
+          "step": "st1"
+        },
+        {
+          "plot": "pl-02",
+          "step": "st1"
+        }
+      ],
+      "primary_episode": "ep-01",
+      "episodes": [
+        "ep-01"
+      ],
+      "cliffhanger_bridge": null,
+      "location": "lo-04",
+      "participants": [
+        "ch-01",
+        "ch-02",
+        "ch-08",
+        "ch-11"
+      ],
+      "observability": {
+        "ch-01": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-02": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-08": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-11": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-06": {
+          "access": "none",
+          "reason": "Marching toward Tanner-Ward outside"
+        }
+      },
+      "summary": "Brother Lukas cracks Tilman's abandonment armor with Jakob's six years of free winter lentils before terrified Jost whispers 'Master-Factor Ludger' in the root cellar.",
+      "action": "At Brother Lukas's Tanner-Ward soup-house, Tilman tries to buy answers with silver; Lukas slides the coin back, feeds them salted rye, and remarks offhand that Jakob hauled free winter lentils here for six straight years bragging about both his sons—cracking Tilman's nine-year certainty that Jakob forgot him seconds before shivering Jost whispers Master-Factor Ludger in the cellar.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-01",
+          "variable": "location",
+          "path": "/ch-01/state/location",
+          "dimension": "spatial",
+          "before": "lo-01",
+          "after": "lo-04",
+          "magnitude": 10
+        },
+        {
+          "layer": "W",
+          "entity": "ch-02",
+          "variable": "location",
+          "path": "/ch-02/state/location",
+          "dimension": "spatial",
+          "before": "lo-01",
+          "after": "lo-04",
+          "magnitude": 10
+        },
+        {
+          "layer": "W",
+          "entity": "ch-02",
+          "variable": "faith_in_decency",
+          "path": "/ch-02/state/faith_in_decency",
+          "dimension": "psychological",
+          "before": 10,
+          "after": 25,
+          "magnitude": 25
+        },
+        {
+          "layer": "M",
+          "entity": "ch-02",
+          "variable": "mind.beliefs.bel-jakob-love.value",
+          "path": "/ch-02/mind/beliefs/bel-jakob-love/value",
+          "dimension": "epistemic",
+          "before": "forgotten_runaway",
+          "after": "jakob_bragged_about_both_sons",
+          "magnitude": 75
+        },
+        {
+          "layer": "M",
+          "entity": "ch-02",
+          "variable": "mind.beliefs.bel-jakob-love.epistemic_status",
+          "path": "/ch-02/mind/beliefs/bel-jakob-love/epistemic_status",
+          "dimension": "epistemic",
+          "before": "false_belief",
+          "after": "true_belief",
+          "magnitude": 50
+        },
+        {
+          "layer": "M",
+          "entity": "ch-01",
+          "variable": "mind.beliefs.bel-jakob.value",
+          "path": "/ch-01/mind/beliefs/bel-jakob/value",
+          "dimension": "epistemic",
+          "before": "missing_overdue",
+          "after": "abducted_toward_kaltenbrueck",
+          "magnitude": 50
+        },
+        {
+          "layer": "M",
+          "entity": "ch-01",
+          "variable": "mind.known_names_and_aliases.ch-04.known_as",
+          "path": "/ch-01/mind/known_names_and_aliases/ch-04/known_as",
+          "dimension": "epistemic",
+          "before": "unknown",
+          "after": "Master-Factor Ludger",
+          "magnitude": 25
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-004"
+      ],
+      "causes": [
+        "ev-006"
+      ],
+      "causal_note": "Delivers Episode 1's emotional PERMA core and gives Culmineo the Kaltenbrück alias right before Brenner's raid.",
+      "reversal": false,
+      "plot_function": "kitchen_grace_and_eyewitness",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-006": {
+      "event_id": "ev-006",
+      "story_time": {
+        "index": 6,
+        "label": "Day 1, 20:32",
+        "duration_min": 8
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-03",
+      "plots": [
+        "pl-03",
+        "pl-01"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-03",
+          "step": "st1"
+        }
+      ],
+      "primary_episode": "ep-01",
+      "episodes": [
+        "ep-01",
+        "ep-02"
+      ],
+      "cliffhanger_bridge": {
+        "split_after_episode": "ep-01",
+        "resumes_in_episode": "ep-02",
+        "withheld_outcome": "Whether Brother Lukas's Hilda hearth-charter shields hidden Jost and Ludger's copper tally-disc while Brenner marches both twins to Halden cells.",
+        "bridge_mode": "immediate_pickup"
+      },
+      "location": "lo-04",
+      "participants": [
+        "ch-01",
+        "ch-02",
+        "ch-06",
+        "ch-08",
+        "ch-11"
+      ],
+      "observability": {
+        "ch-01": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-02": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-06": {
+          "access": "partial",
+          "modality": "visual_auditory"
+        },
+        "ch-08": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-11": {
+          "access": "partial",
+          "modality": "auditory"
+        }
+      },
+      "summary": "Drill-Master Konrat Brenner smashes the cellar latch, grinds Culmineo's eastern tales under wet iron, and irons both twins while Lukas shields unseen Jost behind cabbage casks.",
+      "action": "Before Jost can produce Ludger's tally-disc, Konrat Brenner kicks the root-cellar door off its latch with Solmar's wardens, crushes Culmineo's Harunabad storybook beneath his boot, plucks the Tarmesh wax from Culmineo's coat, and irons both twins under a seven-year recall warrant while Lukas silently blocks hidden Jost behind salted cabbage casks.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "lo-04",
+          "variable": "cellar_breached",
+          "path": "/lo-04/state/cellar_breached",
+          "dimension": "world",
+          "before": false,
+          "after": true,
+          "magnitude": 50
+        },
+        {
+          "layer": "W",
+          "entity": "ch-06",
+          "variable": "location",
+          "path": "/ch-06/state/location",
+          "dimension": "spatial",
+          "before": "lo-05",
+          "after": "lo-04",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "ch-01",
+          "variable": "legal_status",
+          "path": "/ch-01/state/legal_status",
+          "dimension": "legal",
+          "before": "free",
+          "after": "arrested",
+          "magnitude": 75
+        },
+        {
+          "layer": "W",
+          "entity": "ch-01",
+          "variable": "barracks_mask",
+          "path": "/ch-01/state/barracks_mask",
+          "dimension": "psychological",
+          "before": false,
+          "after": true,
+          "magnitude": 50
+        },
+        {
+          "layer": "W",
+          "entity": "ch-02",
+          "variable": "legal_status",
+          "path": "/ch-02/state/legal_status",
+          "dimension": "legal",
+          "before": "free",
+          "after": "arrested",
+          "magnitude": 75
+        },
+        {
+          "layer": "M",
+          "entity": "ch-06",
+          "variable": "mind.beliefs.bel-culmineo-guilt.value",
+          "path": "/ch-06/mind/beliefs/bel-culmineo-guilt/value",
+          "dimension": "epistemic",
+          "before": "unverified_lead",
+          "after": "caught_holding_tarmesh_wax",
+          "magnitude": 50
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-004",
+        "ev-005"
+      ],
+      "causes": [
+        "ev-007"
+      ],
+      "causal_note": "Episode 1 split-event cliffhanger cutting off Jost's tally-disc reveal.",
+      "reversal": true,
+      "plot_function": "episode_1_cliffhanger_arrest",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-007": {
+      "event_id": "ev-007",
+      "story_time": {
+        "index": 7,
+        "label": "Day 2, 09:00",
+        "duration_min": 40
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-03",
+      "plots": [
+        "pl-03",
+        "pl-04"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-03",
+          "step": "st1"
+        },
+        {
+          "plot": "pl-04",
+          "step": "st1"
+        }
+      ],
+      "primary_episode": "ep-02",
+      "episodes": [
+        "ep-02"
+      ],
+      "cliffhanger_bridge": null,
+      "location": "lo-05",
+      "participants": [
+        "ch-01",
+        "ch-02",
+        "ch-06",
+        "ch-09"
+      ],
+      "observability": {
+        "ch-01": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-02": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-06": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-09": {
+          "access": "full",
+          "modality": "visual_auditory"
+        }
+      },
+      "summary": "Brenner drills Culmineo inside Halden's damp cells until Nadira delivers Sabina's covert bail-writ and sparks immediate adult tension wiping nosebleed from Culmineo's lip with rosewater linen.",
+      "action": "Inside Halden's lamp-oil-stinking Chapterhouse vault, Brenner strips Culmineo's court badge and mocks his anise illusions until Nadira bint-Salim arrives with a covert municipal bail-writ from Sabina Wirtz. Outside in the rain-washed alley, Nadira skewered Culmineo's romantic Harunabad fantasies with frank humor and unhurriedly wipes residual blood from his lip with an anise-and-rosewater cloth.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-01",
+          "variable": "location",
+          "path": "/ch-01/state/location",
+          "dimension": "spatial",
+          "before": "lo-04",
+          "after": "lo-05",
+          "magnitude": 10
+        },
+        {
+          "layer": "W",
+          "entity": "ch-01",
+          "variable": "legal_status",
+          "path": "/ch-01/state/legal_status",
+          "dimension": "legal",
+          "before": "arrested",
+          "after": "bailed",
+          "magnitude": 50
+        },
+        {
+          "layer": "W",
+          "entity": "ch-02",
+          "variable": "legal_status",
+          "path": "/ch-02/state/legal_status",
+          "dimension": "legal",
+          "before": "arrested",
+          "after": "bailed",
+          "magnitude": 50
+        },
+        {
+          "layer": "W",
+          "entity": "ch-06",
+          "variable": "location",
+          "path": "/ch-06/state/location",
+          "dimension": "spatial",
+          "before": "lo-04",
+          "after": "lo-05",
+          "magnitude": 10
+        },
+        {
+          "layer": "W",
+          "entity": "ch-09",
+          "variable": "location",
+          "path": "/ch-09/state/location",
+          "dimension": "spatial",
+          "before": "lo-03",
+          "after": "lo-05",
+          "magnitude": 10
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-003",
+        "ev-006"
+      ],
+      "causes": [
+        "ev-008"
+      ],
+      "causal_note": "Frees the twins and puts Nadira directly beside Culmineo.",
+      "reversal": true,
+      "plot_function": "interrogation_and_bail",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-008": {
+      "event_id": "ev-008",
+      "story_time": {
+        "index": 8,
+        "label": "Day 2, 21:15",
+        "duration_min": 15
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-01",
+      "plots": [
+        "pl-01",
+        "pl-04"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-01",
+          "step": "st2"
+        }
+      ],
+      "primary_episode": "ep-02",
+      "episodes": [
+        "ep-02",
+        "ep-03"
+      ],
+      "cliffhanger_bridge": {
+        "split_after_episode": "ep-02",
+        "resumes_in_episode": "ep-03",
+        "withheld_outcome": "Whether the twins and Nadira slip past Osterbruck's curfew gates after Jost's murder.",
+        "bridge_mode": "immediate_pickup"
+      },
+      "location": "lo-04",
+      "participants": [
+        "ch-01",
+        "ch-02",
+        "ch-09",
+        "ch-11"
+      ],
+      "observability": {
+        "ch-01": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-02": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-09": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-11": {
+          "access": "full",
+          "modality": "visual_auditory"
+        }
+      },
+      "summary": "Nadira identifies Krenn's copper cipher seconds before a serenely smiling frost-nailed killer slits Jost's throat on the fog-bound bridge as Culmineo's clumsy healing fails in canal blood.",
+      "action": "Lifting her ground glass-lens over Culmineo's wax rubbing, Nadira goes quiet recognizing the cipher of presumed-drowned black mage Balthas Krenn and severs ties with Sabina. Racing back for Jost, they watch a smiling frost-nailed killer slit Jost's throat in canal fog and vanish with Ludger's tally-disc; Culmineo's panicked healing leaves ugly purple welts as Jost dies whispering Sunken Forest and Kaltenbrück.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-11",
+          "variable": "alive",
+          "path": "/ch-11/state/alive",
+          "dimension": "physiological",
+          "before": true,
+          "after": false,
+          "magnitude": 100
+        },
+        {
+          "layer": "W",
+          "entity": "ch-09",
+          "variable": "allegiance",
+          "path": "/ch-09/state/allegiance",
+          "dimension": "social",
+          "before": "sabina_hired",
+          "after": "twins_ally",
+          "magnitude": 75
+        },
+        {
+          "layer": "M",
+          "entity": "ch-01",
+          "variable": "mind.beliefs.bel-krenn.value",
+          "path": "/ch-01/mind/beliefs/bel-krenn/value",
+          "dimension": "epistemic",
+          "before": "drowned_heretic_from_history",
+          "after": "cipher_active_in_osterbruck",
+          "magnitude": 75
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-007"
+      ],
+      "causes": [
+        "ev-009",
+        "ev-010"
+      ],
+      "causal_note": "Episode 2 cliffhanger sending the trio north as fugitives.",
+      "reversal": true,
+      "plot_function": "episode_2_cliffhanger_murder",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-009": {
+      "event_id": "ev-009",
+      "story_time": {
+        "index": 9,
+        "label": "Day 3, 07:30",
+        "duration_min": 20
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-03",
+      "plots": [
+        "pl-03"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-03",
+          "step": "st2"
+        }
+      ],
+      "primary_episode": "ep-03",
+      "episodes": [
+        "ep-03"
+      ],
+      "cliffhanger_bridge": null,
+      "location": "lo-04",
+      "participants": [
+        "ch-06",
+        "ch-08"
+      ],
+      "observability": {
+        "ch-06": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-08": {
+          "access": "full",
+          "modality": "visual_auditory"
+        }
+      },
+      "summary": "Brenner inspects Jost's bruised corpse beside Lukas's stove and scrapes cold white frost-chalk from the boy's collar, recognizing Halden's sealed file on Balthas Krenn.",
+      "action": "In Brother Lukas's quiet kitchen at dawn, Konrat Brenner peels frost-chalk from dead Jost's collar and stares grimly at the unclosed purple healing bruises, realizing Ghor-Baal's Debt-Eater is active inside Osterbruck.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-06",
+          "variable": "location",
+          "path": "/ch-06/state/location",
+          "dimension": "spatial",
+          "before": "lo-05",
+          "after": "lo-04",
+          "magnitude": 10
+        },
+        {
+          "layer": "M",
+          "entity": "ch-06",
+          "variable": "mind.beliefs.bel-culmineo-guilt.value",
+          "path": "/ch-06/mind/beliefs/bel-culmineo-guilt/value",
+          "dimension": "epistemic",
+          "before": "caught_holding_tarmesh_wax",
+          "after": "debt_pledge_killer_loose",
+          "magnitude": 50
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-008"
+      ],
+      "causes": [
+        "ev-011"
+      ],
+      "causal_note": "Cracks Brenner's blind suspicion of Culmineo.",
+      "reversal": false,
+      "plot_function": "forensic_doubt",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-010": {
+      "event_id": "ev-010",
+      "story_time": {
+        "index": 10,
+        "label": "Day 3, 17:00",
+        "duration_min": 50
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-05",
+      "plots": [
+        "pl-05",
+        "pl-01",
+        "pl-02"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-05",
+          "step": "st1"
+        }
+      ],
+      "primary_episode": "ep-03",
+      "episodes": [
+        "ep-03",
+        "ep-04"
+      ],
+      "cliffhanger_bridge": {
+        "split_after_episode": "ep-03",
+        "resumes_in_episode": "ep-04",
+        "withheld_outcome": "How the twins respond to Marta's raid demand after learning Jakob's copper basin froze four of her outlaws.",
+        "bridge_mode": "next_morning"
+      },
+      "location": "lo-06",
+      "participants": [
+        "ch-01",
+        "ch-02",
+        "ch-05",
+        "ch-09"
+      ],
+      "observability": {
+        "ch-01": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-02": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-05": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-09": {
+          "access": "full",
+          "modality": "visual_auditory"
+        }
+      },
+      "summary": "Marta Kolb captures the trio, spares a tax-clerk after Culmineo's anise-spark bargain, reveals Jakob's stolen route-book, and pulls scarred Tilman into her smoky lantern-lit tent while Culmineo and Nadira draw close under wet pines.",
+      "action": "In the dripping Sunken Forest, midwife-outlaw Marta Kolb marches the trio into camp and tightens a noose around a weeping tax-clerk until Culmineo risks his cover with warm Harunabad orange-water sparks to bargain the boy's life. Impressed, Marta drops Jakob's salt-stained route-book—revealing his copper basin froze four of her fighters—and that smoky, rain-hammered night pulls Tilman into her lantern-lit tent for fierce, breathless heat while Culmineo and Nadira bind each other's cold scrapes in quiet magnetic closeness and Marta's scout palms a Kaltenbrück copper disc.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-01",
+          "variable": "location",
+          "path": "/ch-01/state/location",
+          "dimension": "spatial",
+          "before": "lo-05",
+          "after": "lo-06",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "ch-02",
+          "variable": "location",
+          "path": "/ch-02/state/location",
+          "dimension": "spatial",
+          "before": "lo-04",
+          "after": "lo-06",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "ch-09",
+          "variable": "location",
+          "path": "/ch-09/state/location",
+          "dimension": "spatial",
+          "before": "lo-05",
+          "after": "lo-06",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "ob-04",
+          "variable": "custody",
+          "path": "/ob-04/state/custody",
+          "dimension": "material",
+          "before": "ch-05",
+          "after": "ch-01",
+          "magnitude": 50
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-008"
+      ],
+      "causes": [
+        "ev-012"
+      ],
+      "causal_note": "Episode 3 cliffhanger exposing Marta's raid on Jakob's cart.",
+      "reversal": true,
+      "plot_function": "episode_3_cliffhanger_routebook",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-011": {
+      "event_id": "ev-011",
+      "story_time": {
+        "index": 11,
+        "label": "Day 4, 08:20",
+        "duration_min": 25
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-03",
+      "plots": [
+        "pl-03"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-03",
+          "step": "st2"
+        }
+      ],
+      "primary_episode": "ep-04",
+      "episodes": [
+        "ep-04"
+      ],
+      "cliffhanger_bridge": null,
+      "location": "lo-04",
+      "participants": [
+        "ch-06",
+        "ch-08"
+      ],
+      "observability": {
+        "ch-06": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-08": {
+          "access": "full",
+          "modality": "visual_auditory"
+        }
+      },
+      "summary": "Brenner and Lukas watch a captured debt-runner gag violently on Hilda hearth-salt while smiling politely—and spot Halden Chapterhouse treasury stamps on his silver.",
+      "action": "Inside Osterbruck's soup-house cellar, Brother Lukas and Konrat Brenner offer salted rye bread to a captured debt-runner; he retches violently on ordinary bread while insisting politely nothing hurts, and Brenner goes stone-cold spotting Halden Chapterhouse treasury stamps on the courier's silver.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-08",
+          "variable": "salt_tell_known",
+          "path": "/ch-08/state/salt_tell_known",
+          "dimension": "epistemic",
+          "before": false,
+          "after": true,
+          "magnitude": 50
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-009"
+      ],
+      "causes": [
+        "ev-014"
+      ],
+      "causal_note": "Seeds the consecrated hearth-salt countermeasure for Episode 7.",
+      "reversal": false,
+      "plot_function": "sensory_countermeasure_discovery",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-012": {
+      "event_id": "ev-012",
+      "story_time": {
+        "index": 12,
+        "label": "Day 4, 15:10",
+        "duration_min": 30
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-02",
+      "plots": [
+        "pl-02",
+        "pl-05"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-02",
+          "step": "st2"
+        }
+      ],
+      "primary_episode": "ep-04",
+      "episodes": [
+        "ep-04"
+      ],
+      "cliffhanger_bridge": null,
+      "location": "lo-06",
+      "participants": [
+        "ch-01",
+        "ch-02",
+        "ch-05",
+        "ch-09"
+      ],
+      "observability": {
+        "ch-01": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-02": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-05": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-09": {
+          "access": "full",
+          "modality": "visual_auditory"
+        }
+      },
+      "summary": "During Marta's betrayed gorge ambush, Tilman executes a surrendering driver to stop an alarm horn—shattering his brotherhood with Culmineo and turning his smoky fever with Marta bitter.",
+      "action": "Sold out by Marta's frost-bribed scout in Birch-Hollow Gorge, the convoy ambush erupts in torchlit mud. When a wounded guard drops his pike and lifts an alarm horn, Tilman drives his dagger straight through the surrendering boy's throat to save Culmineo—splitting the brothers apart in screaming fury and souring the lingering heat between Tilman and Marta.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "lo-06",
+          "variable": "convoy_ambushed",
+          "path": "/lo-06/state/convoy_ambushed",
+          "dimension": "world",
+          "before": false,
+          "after": true,
+          "magnitude": 50
+        },
+        {
+          "layer": "W",
+          "entity": "ch-01",
+          "variable": "trust_in_tilman",
+          "path": "/ch-01/state/trust_in_tilman",
+          "dimension": "social",
+          "before": 35,
+          "after": 15,
+          "magnitude": 75
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-010"
+      ],
+      "causes": [
+        "ev-013"
+      ],
+      "causal_note": "Triggers the brothers' bitter split in Episode 5.",
+      "reversal": true,
+      "plot_function": "fraternal_rupture",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-013": {
+      "event_id": "ev-013",
+      "story_time": {
+        "index": 13,
+        "label": "Day 4, 15:45",
+        "duration_min": 15
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-01",
+      "plots": [
+        "pl-01",
+        "pl-06"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-01",
+          "step": "st3"
+        }
+      ],
+      "primary_episode": "ep-04",
+      "episodes": [
+        "ep-04",
+        "ep-05"
+      ],
+      "cliffhanger_bridge": {
+        "split_after_episode": "ep-04",
+        "resumes_in_episode": "ep-05",
+        "withheld_outcome": "How the fractured twins react after learning Jakob is alive while two parishes have already signed Krenn's charter.",
+        "bridge_mode": "next_evening"
+      },
+      "location": "lo-06",
+      "participants": [
+        "ch-01",
+        "ch-02",
+        "ch-05",
+        "ch-09"
+      ],
+      "observability": {
+        "ch-01": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-02": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-05": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-09": {
+          "access": "full",
+          "modality": "visual_auditory"
+        }
+      },
+      "summary": "Inside the copper cart, a serenely smiling Halden pupil presses her bare palm onto a scorching lantern-rim without flinching and confirms Jakob sits warm at Krenn's table in Kaltenbrück.",
+      "action": "Prying open the copper-lined cart, the trio recoils in uncanny dread: a frost-chalked nineteen-year-old Halden pupil smiles warmly, presses her bare palm flat onto a sizzling iron lantern-rim until skin chars without blinking, and tells them softly that pain is merely bad arithmetic, Jakob sits neatly fed at Master-Factor Ludger's table, and two mountain parishes have signed the Grand Tithe-Charter.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-04",
+          "variable": "parishes_signed",
+          "path": "/ch-04/state/parishes_signed",
+          "dimension": "magical",
+          "before": 1,
+          "after": 2,
+          "magnitude": 75
+        },
+        {
+          "layer": "M",
+          "entity": "ch-01",
+          "variable": "mind.beliefs.bel-jakob.value",
+          "path": "/ch-01/mind/beliefs/bel-jakob/value",
+          "dimension": "epistemic",
+          "before": "abducted_toward_kaltenbrueck",
+          "after": "alive_in_kaltenbrueck_works",
+          "magnitude": 75
+        },
+        {
+          "layer": "M",
+          "entity": "ch-02",
+          "variable": "mind.beliefs.bel-jakob.value",
+          "path": "/ch-02/mind/beliefs/bel-jakob/value",
+          "dimension": "epistemic",
+          "before": "presumed_murdered_at_quay",
+          "after": "alive_in_kaltenbrueck_works",
+          "magnitude": 75
+        },
+        {
+          "layer": "M",
+          "entity": "ch-02",
+          "variable": "mind.beliefs.bel-jakob.epistemic_status",
+          "path": "/ch-02/mind/beliefs/bel-jakob/epistemic_status",
+          "dimension": "epistemic",
+          "before": "false_belief",
+          "after": "true_belief",
+          "magnitude": 50
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-012"
+      ],
+      "causes": [
+        "ev-014",
+        "ev-015"
+      ],
+      "causal_note": "Episode 4 midpoint cliffhanger inverting Tilman's false belief about Jakob's death.",
+      "reversal": true,
+      "plot_function": "midpoint_cliffhanger_second_parish",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-014": {
+      "event_id": "ev-014",
+      "story_time": {
+        "index": 14,
+        "label": "Day 5, 21:00",
+        "duration_min": 30
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-03",
+      "plots": [
+        "pl-03",
+        "pl-01"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-03",
+          "step": "st3"
+        }
+      ],
+      "primary_episode": "ep-05",
+      "episodes": [
+        "ep-05"
+      ],
+      "cliffhanger_bridge": null,
+      "location": "lo-05",
+      "participants": [
+        "ch-01",
+        "ch-06",
+        "ch-09"
+      ],
+      "observability": {
+        "ch-01": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-06": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-09": {
+          "access": "full",
+          "modality": "visual_auditory"
+        }
+      },
+      "summary": "Culmineo, Nadira, and Brenner unlock Rector Wenzel's chest to expose Halden's secret winter-dividend roll—before Culmineo and Nadira share an unhurried, deeply sensual midnight night in her candlelit salt-loft.",
+      "action": "Midnight inside Halden's archive vault, Brenner catches Culmineo and Nadira prying Rector Wenzel's strongbox—then goes pale seeing both Krenn's twenty-one-year commutation AND a crimson winter-dividend roll proving senior Halden proctors took Krenn's silver for ageless vigor. Afterward, in Nadira's candlelit salt-loft amid dried rose-petals and glass lenses, Nadira traces the birch-scars on Culmineo's back and pulls him into an unhurried, deeply tender midnight intimacy.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-01",
+          "variable": "location",
+          "path": "/ch-01/state/location",
+          "dimension": "spatial",
+          "before": "lo-06",
+          "after": "lo-05",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "ch-06",
+          "variable": "location",
+          "path": "/ch-06/state/location",
+          "dimension": "spatial",
+          "before": "lo-04",
+          "after": "lo-05",
+          "magnitude": 10
+        },
+        {
+          "layer": "W",
+          "entity": "ch-09",
+          "variable": "location",
+          "path": "/ch-09/state/location",
+          "dimension": "spatial",
+          "before": "lo-06",
+          "after": "lo-05",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "lo-05",
+          "variable": "archive_opened",
+          "path": "/lo-05/state/archive_opened",
+          "dimension": "epistemic",
+          "before": false,
+          "after": true,
+          "magnitude": 75
+        },
+        {
+          "layer": "W",
+          "entity": "gr-01",
+          "variable": "coverup_exposed",
+          "path": "/gr-01/state/coverup_exposed",
+          "dimension": "political",
+          "before": false,
+          "after": true,
+          "magnitude": 100
+        },
+        {
+          "layer": "W",
+          "entity": "ch-06",
+          "variable": "loyal_to_rector",
+          "path": "/ch-06/state/loyal_to_rector",
+          "dimension": "political",
+          "before": true,
+          "after": false,
+          "magnitude": 100
+        },
+        {
+          "layer": "M",
+          "entity": "ch-06",
+          "variable": "mind.beliefs.bel-rector.value",
+          "path": "/ch-06/mind/beliefs/bel-rector/value",
+          "dimension": "epistemic",
+          "before": "drowned_21_years_ago",
+          "after": "spared_by_rector_wenzel",
+          "magnitude": 100
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-011",
+        "ev-013"
+      ],
+      "causes": [
+        "ev-015"
+      ],
+      "causal_note": "Turns Konrat Brenner from proctor into hunted ally.",
+      "reversal": true,
+      "plot_function": "institutional_shattering",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-015": {
+      "event_id": "ev-015",
+      "story_time": {
+        "index": 15,
+        "label": "Day 5, 22:05",
+        "duration_min": 20
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-04",
+      "plots": [
+        "pl-04",
+        "pl-06",
+        "pl-02"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-04",
+          "step": "st2"
+        }
+      ],
+      "primary_episode": "ep-05",
+      "episodes": [
+        "ep-05",
+        "ep-06"
+      ],
+      "cliffhanger_bridge": {
+        "split_after_episode": "ep-05",
+        "resumes_in_episode": "ep-06",
+        "withheld_outcome": "Whether Tilman, Culmineo, Nadira, and Brenner escape Krenn's street debt-collectors into Brother Lukas's soup-house.",
+        "bridge_mode": "immediate_pickup"
+      },
+      "location": "lo-03",
+      "participants": [
+        "ch-01",
+        "ch-02",
+        "ch-04",
+        "ch-06",
+        "ch-07",
+        "ch-09"
+      ],
+      "observability": {
+        "ch-01": {
+          "access": "partial",
+          "modality": "visual_auditory"
+        },
+        "ch-02": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-04": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-06": {
+          "access": "partial",
+          "modality": "visual_auditory"
+        },
+        "ch-07": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-09": {
+          "access": "partial",
+          "modality": "visual_auditory"
+        }
+      },
+      "summary": "Sabina Wirtz tries to seduce estranged Tilman into her bed and payroll with a Harbor Captaincy—seconds before Balthas Krenn walks softly into her parlor and turns her spiced wine to copper blood.",
+      "action": "Behind bolted oak doors in Sabina Wirtz's velvet parlor, Sabina unlaces her collar, presses warm fingers to Tilman's stitched ribs, and offers him a Harbor Captaincy, silk sheets, and warm winters if he drops his brother's hunt. Before Tilman answers, tallow smoke smells of wet copper and Balthas Krenn steps gently inside in plain grey wool, turning Sabina's spiced wine into violent penny-blood and ending her coup in sixty seconds as Tilman bolts into the rain.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-02",
+          "variable": "location",
+          "path": "/ch-02/state/location",
+          "dimension": "spatial",
+          "before": "lo-06",
+          "after": "lo-03",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "ch-04",
+          "variable": "location",
+          "path": "/ch-04/state/location",
+          "dimension": "spatial",
+          "before": "lo-08",
+          "after": "lo-03",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "ch-04",
+          "variable": "alias_exposed",
+          "path": "/ch-04/state/alias_exposed",
+          "dimension": "epistemic",
+          "before": false,
+          "after": true,
+          "magnitude": 100
+        },
+        {
+          "layer": "W",
+          "entity": "ch-07",
+          "variable": "political_standing",
+          "path": "/ch-07/state/political_standing",
+          "dimension": "political",
+          "before": "secure",
+          "after": "compromised",
+          "magnitude": 100
+        },
+        {
+          "layer": "W",
+          "entity": "lo-03",
+          "variable": "street_lanterns_lit",
+          "path": "/lo-03/state/street_lanterns_lit",
+          "dimension": "magical",
+          "before": true,
+          "after": false,
+          "magnitude": 75
+        },
+        {
+          "layer": "M",
+          "entity": "ch-07",
+          "variable": "mind.beliefs.bel-ludger-control.value",
+          "path": "/ch-07/mind/beliefs/bel-ludger-control/value",
+          "dimension": "epistemic",
+          "before": "useful_factor_i_control",
+          "after": "magister_balthas_krenn",
+          "magnitude": 100
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-013",
+        "ev-014"
+      ],
+      "causes": [
+        "ev-016",
+        "ev-017"
+      ],
+      "causal_note": "Episode 5 All-Is-Lost cliffhanger stripping away every institutional refuge.",
+      "reversal": true,
+      "plot_function": "episode_5_all_is_lost_reveal",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-016": {
+      "event_id": "ev-016",
+      "story_time": {
+        "index": 16,
+        "label": "Day 7, 11:00",
+        "duration_min": 25
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-06",
+      "plots": [
+        "pl-06"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-06",
+          "step": "st2"
+        }
+      ],
+      "primary_episode": "ep-06",
+      "episodes": [
+        "ep-06"
+      ],
+      "cliffhanger_bridge": null,
+      "location": "lo-07",
+      "participants": [
+        "ch-04",
+        "ch-10"
+      ],
+      "observability": {
+        "ch-04": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-10": {
+          "access": "partial",
+          "modality": "visual_auditory"
+        }
+      },
+      "summary": "Cheerful, frost-chalked village youths calmly murder Baron Otto's horse-courier on Kaltenbrück's sulfur-fog pass, sealing the valley off for three full days.",
+      "action": "On Kaltenbrück's choking sulfur-fog switchbacks where carrier birds die, rosy-cheeked village youths with white frost-chalk on their nails surround Baron Otto's lone horse-courier and cut his throat while humming a harvest tune, sealing Kaltenbrück off from Osterbruck for three full days.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-04",
+          "variable": "location",
+          "path": "/ch-04/state/location",
+          "dimension": "spatial",
+          "before": "lo-03",
+          "after": "lo-07",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "ch-10",
+          "variable": "courier_status",
+          "path": "/ch-10/state/courier_status",
+          "dimension": "political",
+          "before": "unsent",
+          "after": "intercepted_dead",
+          "magnitude": 75
+        }
+      ],
+      "async_messages": [
+        {
+          "msg_id": "msg-ducal-dispatch",
+          "sender": "ch-10",
+          "recipient": "gr-01",
+          "sent_at": 1600,
+          "deliver_at": 9999,
+          "stage": "intercepted"
+        }
+      ],
+      "caused_by": [
+        "ev-015"
+      ],
+      "causes": [
+        "ev-017",
+        "ev-018"
+      ],
+      "causal_note": "Enforces the 3-day sulfur-pass latency rule so no Ducal troop arrives.",
+      "reversal": true,
+      "plot_function": "valley_isolation",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-017": {
+      "event_id": "ev-017",
+      "story_time": {
+        "index": 17,
+        "label": "Day 9, 18:30",
+        "duration_min": 35
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-01",
+      "plots": [
+        "pl-01",
+        "pl-06",
+        "pl-02"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-01",
+          "step": "st4"
+        }
+      ],
+      "primary_episode": "ep-06",
+      "episodes": [
+        "ep-06",
+        "ep-07"
+      ],
+      "cliffhanger_bridge": {
+        "split_after_episode": "ep-06",
+        "resumes_in_episode": "ep-07",
+        "withheld_outcome": "Whether Tilman will sign Krenn's Debt-Pledge and strike Brenner to buy Jakob's safe passage.",
+        "bridge_mode": "immediate_pickup"
+      },
+      "location": "lo-08",
+      "participants": [
+        "ch-01",
+        "ch-02",
+        "ch-03",
+        "ch-04",
+        "ch-06"
+      ],
+      "observability": {
+        "ch-01": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-02": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-03": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-04": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-06": {
+          "access": "full",
+          "modality": "visual_auditory"
+        }
+      },
+      "summary": "Past smiling mothers rocking empty cradles and whispering copper pipes, the twins find neatly dressed Jakob at Krenn's candlelit supper forgetting Greta's name just as the iron sluice-grate drops.",
+      "action": "Slipping past Kaltenbrück's glowing cottages—where serene mothers with frost-chalk on their lashes rock empty cradles—and fighting off Tarmesh copper pipes whispering dead Greta's lullaby inside Culmineo's mind, the coalition reaches the candlelit bronze sluice-hall. Neatly dressed Jakob embraces his sons, then whispers in quiet horror that he cannot remember whether their mother was named Greta or Marta as the iron sluice-grate slams shut and Krenn steps into the candlelight.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-01",
+          "variable": "location",
+          "path": "/ch-01/state/location",
+          "dimension": "spatial",
+          "before": "lo-05",
+          "after": "lo-08",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "ch-02",
+          "variable": "location",
+          "path": "/ch-02/state/location",
+          "dimension": "spatial",
+          "before": "lo-03",
+          "after": "lo-08",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "ch-04",
+          "variable": "location",
+          "path": "/ch-04/state/location",
+          "dimension": "spatial",
+          "before": "lo-07",
+          "after": "lo-08",
+          "magnitude": 10
+        },
+        {
+          "layer": "W",
+          "entity": "ch-06",
+          "variable": "location",
+          "path": "/ch-06/state/location",
+          "dimension": "spatial",
+          "before": "lo-05",
+          "after": "lo-08",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "ob-05",
+          "variable": "custody",
+          "path": "/ob-05/state/custody",
+          "dimension": "material",
+          "before": "ch-08",
+          "after": "ch-02",
+          "magnitude": 50
+        },
+        {
+          "layer": "M",
+          "entity": "ch-04",
+          "variable": "mind.beliefs.bel-tilman-temptable.value",
+          "path": "/ch-04/mind/beliefs/bel-tilman-temptable/value",
+          "dimension": "epistemic",
+          "before": "unmet",
+          "after": "ready_to_sign_and_turn_on_brenner",
+          "magnitude": 75
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-015",
+        "ev-016"
+      ],
+      "causes": [
+        "ev-019"
+      ],
+      "causal_note": "Episode 6 cliffhanger setting up the 3rd-order wooden-horse deception.",
+      "reversal": true,
+      "plot_function": "episode_6_cliffhanger_pledge",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-018": {
+      "event_id": "ev-018",
+      "story_time": {
+        "index": 18,
+        "label": "Day 9, 18:40",
+        "duration_min": 20
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-05",
+      "plots": [
+        "pl-05"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-05",
+          "step": "st2"
+        }
+      ],
+      "primary_episode": "ep-07",
+      "episodes": [
+        "ep-07"
+      ],
+      "cliffhanger_bridge": null,
+      "location": "lo-07",
+      "participants": [
+        "ch-05",
+        "ch-09",
+        "ch-10"
+      ],
+      "observability": {
+        "ch-05": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-09": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-10": {
+          "access": "partial",
+          "modality": "visual_auditory"
+        }
+      },
+      "summary": "At Kaltenbrück's burning timber gate, Marta Kolb kicks Baron Otto's spilled silver chest into the snow to haul trapped village children out of a collapsing loft.",
+      "action": "Above Kaltenbrück's icy courtyard, Marta Kolb's Red-Birch raid clashes with Baron Otto's panicked bailiffs and eerily calm bound serfs. Choosing midwife mercy over outlaw plunder, Marta kicks Otto's split silver chest into a snowbank and plunges through fire to pull three screaming village children free, losing half her band holding the bridge road.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-05",
+          "variable": "location",
+          "path": "/ch-05/state/location",
+          "dimension": "spatial",
+          "before": "lo-06",
+          "after": "lo-07",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "ch-09",
+          "variable": "location",
+          "path": "/ch-09/state/location",
+          "dimension": "spatial",
+          "before": "lo-05",
+          "after": "lo-07",
+          "magnitude": 25
+        },
+        {
+          "layer": "W",
+          "entity": "lo-07",
+          "variable": "gate_burning",
+          "path": "/lo-07/state/gate_burning",
+          "dimension": "world",
+          "before": false,
+          "after": true,
+          "magnitude": 75
+        },
+        {
+          "layer": "W",
+          "entity": "ch-05",
+          "variable": "mercy_restored",
+          "path": "/ch-05/state/mercy_restored",
+          "dimension": "psychological",
+          "before": false,
+          "after": true,
+          "magnitude": 100
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-016"
+      ],
+      "causes": [
+        "ev-020"
+      ],
+      "causal_note": "Resolves Marta's moral arc and puts Nadira in position above the copper conduits.",
+      "reversal": true,
+      "plot_function": "marta_gate_mercy",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-019": {
+      "event_id": "ev-019",
+      "story_time": {
+        "index": 19,
+        "label": "Day 9, 18:55",
+        "duration_min": 20
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-02",
+      "plots": [
+        "pl-02",
+        "pl-03",
+        "pl-06"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-02",
+          "step": "st3"
+        },
+        {
+          "plot": "pl-03",
+          "step": "st4"
+        }
+      ],
+      "primary_episode": "ep-07",
+      "episodes": [
+        "ep-07",
+        "ep-08"
+      ],
+      "cliffhanger_bridge": {
+        "split_after_episode": "ep-07",
+        "resumes_in_episode": "ep-08",
+        "withheld_outcome": "Whether Culmineo's sensory memory-harmonic can restore human taste and break the third parish charter before Ghor-Baal locks the valley.",
+        "bridge_mode": "immediate_pickup"
+      },
+      "location": "lo-08",
+      "participants": [
+        "ch-01",
+        "ch-02",
+        "ch-03",
+        "ch-04",
+        "ch-06"
+      ],
+      "observability": {
+        "ch-01": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-02": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-03": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-04": {
+          "access": "partial",
+          "modality": "visual_auditory"
+        },
+        "ch-06": {
+          "access": "full",
+          "modality": "visual_auditory"
+        }
+      },
+      "summary": "Resisting Krenn's intimate temptations of conjured love and dreamless sleep, Tilman slips Culmineo the carved wooden horse and shatters Krenn's table while Brenner dies forcing the flood-bar and Jakob shields Culmineo.",
+      "action": "Across the candlelit table, Krenn tempts Culmineo with one drop of copper-ink to summon Hedwig's exact warmth and silence every nightmare, and offers Tilman dreamless sleep without fourteen years of guilt. Feigning surrender in a 3rd-order deception, Tilman brushes past Culmineo pressing their scarred chestnut-horse into his palm and smashes Nadira's bitter-brine ampoule across Krenn's ledger-table; Brenner dies forcing open the jammed copper flood-bar and waking Jakob throws himself across a frost-iron bolt aimed at Culmineo.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ob-03",
+          "variable": "custody",
+          "path": "/ob-03/state/custody",
+          "dimension": "material",
+          "before": "ch-02",
+          "after": "ch-01",
+          "magnitude": 75
+        },
+        {
+          "layer": "W",
+          "entity": "ob-05",
+          "variable": "custody",
+          "path": "/ob-05/state/custody",
+          "dimension": "material",
+          "before": "ch-02",
+          "after": "spent",
+          "magnitude": 50
+        },
+        {
+          "layer": "W",
+          "entity": "ch-04",
+          "variable": "parishes_signed",
+          "path": "/ch-04/state/parishes_signed",
+          "dimension": "magical",
+          "before": 2,
+          "after": 3,
+          "magnitude": 75
+        },
+        {
+          "layer": "W",
+          "entity": "ch-06",
+          "variable": "alive",
+          "path": "/ch-06/state/alive",
+          "dimension": "physiological",
+          "before": true,
+          "after": false,
+          "magnitude": 100
+        },
+        {
+          "layer": "W",
+          "entity": "ch-03",
+          "variable": "wounded",
+          "path": "/ch-03/state/wounded",
+          "dimension": "physiological",
+          "before": false,
+          "after": true,
+          "magnitude": 75
+        },
+        {
+          "layer": "W",
+          "entity": "ch-01",
+          "variable": "trust_in_tilman",
+          "path": "/ch-01/state/trust_in_tilman",
+          "dimension": "social",
+          "before": 15,
+          "after": 85,
+          "magnitude": 100
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-017"
+      ],
+      "causes": [
+        "ev-020"
+      ],
+      "causal_note": "Episode 7 penultimate explosion uniting the twins at brutal cost.",
+      "reversal": true,
+      "plot_function": "episode_7_penultimate_sacrifice",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-020": {
+      "event_id": "ev-020",
+      "story_time": {
+        "index": 20,
+        "label": "Day 9, 19:20",
+        "duration_min": 25
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-01",
+      "plots": [
+        "pl-01",
+        "pl-02"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-01",
+          "step": "st5"
+        },
+        {
+          "plot": "pl-02",
+          "step": "st4"
+        }
+      ],
+      "primary_episode": "ep-08",
+      "episodes": [
+        "ep-08"
+      ],
+      "cliffhanger_bridge": null,
+      "location": "lo-08",
+      "participants": [
+        "ch-01",
+        "ch-02",
+        "ch-03",
+        "ch-04",
+        "ch-09"
+      ],
+      "observability": {
+        "ch-01": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-02": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-03": {
+          "access": "partial",
+          "modality": "auditory"
+        },
+        "ch-04": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-09": {
+          "access": "full",
+          "modality": "visual_auditory"
+        }
+      },
+      "summary": "Culmineo floods the bronze conduits with Nadira's rosewater glass-reagents and sensory memory-illusions so Jakob remembers Greta and villagers shatter their charter, while Tilman bleeds sparing a teenage boy.",
+      "action": "Refusing Halden's lethal fire-spells, Culmineo pours Nadira's rosewater-and-anise reagents through her optical lenses into the rushing bronze conduit, flooding three hollowing parishes with warm bread, rosewater, skin-heat, and Greta's true name so smiling mothers weep over their empty cradles and Jakob gasps Greta's name clear-eyed. Above on the slate bridge, Tilman lowers his sword half an inch from a weeping sixteen-year-old apprentice and takes a crippling pike-thrust through his sword-shoulder instead.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-09",
+          "variable": "location",
+          "path": "/ch-09/state/location",
+          "dimension": "spatial",
+          "before": "lo-07",
+          "after": "lo-08",
+          "magnitude": 10
+        },
+        {
+          "layer": "W",
+          "entity": "ch-02",
+          "variable": "shoulder_injured",
+          "path": "/ch-02/state/shoulder_injured",
+          "dimension": "physiological",
+          "before": false,
+          "after": true,
+          "magnitude": 100
+        },
+        {
+          "layer": "W",
+          "entity": "ch-02",
+          "variable": "faith_in_decency",
+          "path": "/ch-02/state/faith_in_decency",
+          "dimension": "psychological",
+          "before": 25,
+          "after": 70,
+          "magnitude": 75
+        },
+        {
+          "layer": "W",
+          "entity": "lo-08",
+          "variable": "charter_broken",
+          "path": "/lo-08/state/charter_broken",
+          "dimension": "magical",
+          "before": false,
+          "after": true,
+          "magnitude": 100
+        },
+        {
+          "layer": "W",
+          "entity": "ch-03",
+          "variable": "captive",
+          "path": "/ch-03/state/captive",
+          "dimension": "legal",
+          "before": true,
+          "after": false,
+          "magnitude": 100
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-018",
+        "ev-019"
+      ],
+      "causes": [
+        "ev-021",
+        "ev-022"
+      ],
+      "causal_note": "Settles Season 1's thematic core: authentic sensory memory and costly mercy defeat Ghor-Baal's ledger.",
+      "reversal": true,
+      "plot_function": "season_climax_charter_shattered",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-021": {
+      "event_id": "ev-021",
+      "story_time": {
+        "index": 21,
+        "label": "Day 12, 07:10",
+        "duration_min": 20
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-02",
+      "plots": [
+        "pl-02",
+        "pl-05"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-02",
+          "step": "st4"
+        }
+      ],
+      "primary_episode": "ep-08",
+      "episodes": [
+        "ep-08"
+      ],
+      "cliffhanger_bridge": null,
+      "location": "lo-07",
+      "participants": [
+        "ch-01",
+        "ch-02",
+        "ch-03",
+        "ch-05",
+        "ch-09"
+      ],
+      "observability": {
+        "ch-01": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-02": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-03": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-05": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-09": {
+          "access": "full",
+          "modality": "visual_auditory"
+        }
+      },
+      "summary": "In Kaltenbrück's grey dawn snow, Nadira binds Culmineo's bleeding knuckles and Culmineo draws an honest, startled laugh from bandaged Tilman beside recovering Jakob.",
+      "action": "Under pale mountain dawn, Marta Kolb stays with her survivors to rebuild Kaltenbrück honestly, weakened Jakob clutches his notched axle-pin repeating Greta's name clearly, Nadira binds Culmineo's scraped knuckles in anise-scented linen with fierce quiet warmth, and Culmineo conjures a tiny swirl of roasting goose and pine-smoke over Tilman's bandaged shoulder—making Tilman laugh honestly for the first time in nine years.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-01",
+          "variable": "barracks_mask",
+          "path": "/ch-01/state/barracks_mask",
+          "dimension": "psychological",
+          "before": true,
+          "after": false,
+          "magnitude": 75
+        },
+        {
+          "layer": "W",
+          "entity": "ch-01",
+          "variable": "location",
+          "path": "/ch-01/state/location",
+          "dimension": "spatial",
+          "before": "lo-08",
+          "after": "lo-07",
+          "magnitude": 10
+        },
+        {
+          "layer": "W",
+          "entity": "ch-02",
+          "variable": "location",
+          "path": "/ch-02/state/location",
+          "dimension": "spatial",
+          "before": "lo-08",
+          "after": "lo-07",
+          "magnitude": 10
+        },
+        {
+          "layer": "W",
+          "entity": "ch-03",
+          "variable": "location",
+          "path": "/ch-03/state/location",
+          "dimension": "spatial",
+          "before": "lo-08",
+          "after": "lo-07",
+          "magnitude": 10
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-020"
+      ],
+      "causes": [
+        "ev-022"
+      ],
+      "causal_note": "Lands the earned PERMA denouement before Season 2's threat cuts in.",
+      "reversal": false,
+      "plot_function": "earned_reconciliation_denouement",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-022": {
+      "event_id": "ev-022",
+      "story_time": {
+        "index": 22,
+        "label": "Day 12, 07:45",
+        "duration_min": 5
+      },
+      "branch": "canonical",
+      "primary_plot": "pl-06",
+      "plots": [
+        "pl-06",
+        "pl-03"
+      ],
+      "plot_bindings": [
+        {
+          "plot": "pl-06",
+          "step": "st3"
+        },
+        {
+          "plot": "pl-03",
+          "step": "st4"
+        }
+      ],
+      "primary_episode": "ep-08",
+      "episodes": [
+        "ep-08"
+      ],
+      "cliffhanger_bridge": null,
+      "location": "lo-07",
+      "participants": [
+        "ch-04",
+        "ch-07"
+      ],
+      "observability": {
+        "ch-04": {
+          "access": "full",
+          "modality": "visual_auditory"
+        },
+        "ch-01": {
+          "access": "none",
+          "reason": "Unaware on Kaltenbrück Keep wall"
+        },
+        "ch-02": {
+          "access": "none",
+          "reason": "Unaware on Kaltenbrück Keep wall"
+        }
+      },
+      "summary": "Sabina flees Osterbruck by night barge, Rector Wenzel posts an outlaw blood-bounty on Culmineo to bury Halden's winter dividends, and Krenn slips north with two brass debt-plates.",
+      "action": "Downriver in Osterbruck, terrified Sabina Wirtz slips aboard a fog-bound night barge and Rector Wenzel nails an outlaw blood-bounty for Culmineo to Halden's red-brick gate to hide his proctors' winter dividends—while two ridges north frost-chalked fingers wrap two warm brass parish debt-plates and Halden's dividend roll neatly inside plain grey wool.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-07",
+          "variable": "political_standing",
+          "path": "/ch-07/state/political_standing",
+          "dimension": "political",
+          "before": "compromised",
+          "after": "fled_ruined",
+          "magnitude": 75
+        },
+        {
+          "layer": "W",
+          "entity": "ch-01",
+          "variable": "legal_status",
+          "path": "/ch-01/state/legal_status",
+          "dimension": "legal",
+          "before": "bailed",
+          "after": "outlaw",
+          "magnitude": 100
+        },
+        {
+          "layer": "W",
+          "entity": "gr-02",
+          "variable": "kaltenbrueck_held",
+          "path": "/gr-02/state/kaltenbrueck_held",
+          "dimension": "political",
+          "before": true,
+          "after": false,
+          "magnitude": 75
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [
+        "ev-020",
+        "ev-021"
+      ],
+      "causes": [],
+      "causal_note": "Season 1 closing reframing reveal launching Season 2: The Outlaw Road.",
+      "reversal": true,
+      "plot_function": "season_finale_s02_hook",
+      "is_root": false,
+      "is_sink": true
+    }
+  }
+}

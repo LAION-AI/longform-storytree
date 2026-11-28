@@ -1,0 +1,2545 @@
+{
+  "season_id": "s01",
+  "control": {
+    "canon_version": 1,
+    "active_branch": "canonical",
+    "admin_edits": {}
+  },
+  "entities": {
+    "ch-01": {
+      "entity_id": "ch-01",
+      "type": "character",
+      "canonical_name": "Culmineo Riemer",
+      "aliases": [
+        "Culm",
+        "Master Riemer"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-01",
+        "pl-02",
+        "pl-03",
+        "pl-05"
+      ],
+      "profile": {
+        "demographics": {
+          "age": "23",
+          "role": "Provincial court mage at Griesen and Halden War-College graduate"
+        },
+        "internal_conflict": "Hides loneliness behind eastern fairy tales and stiff barracks obedience while craving honest warmth.",
+        "ruling_passion": "Bring his father home without letting cruelty turn him into his old Halden instructors.",
+        "off_cliche_interests": {
+          "i01": {
+            "text": "Annotates spice-market fables in his dog-eared copy of The Book of a Thousand and One Intoxications."
+          },
+          "i02": {
+            "text": "Dusts gutter-mud off children's boots and coats with tiny anise-scented illusions when uneasy."
+          }
+        },
+        "speech_signature": {
+          "sentence_shape": "Warm, observant clauses that snap involuntarily into clipped barracks drill-speech when cornered.",
+          "vocabulary_domain": "Copper harmonics, spice aromas, court etiquette, salt-road ledgers.",
+          "verbal_tic": "Drops into soft Harunabad sensory metaphors when rattled, then catches himself with dry self-mockery.",
+          "never_says": "Never uses brutal sellsword curses except when mimicking Tilman.",
+          "under_stress": "Locks spine straight as a halberd-shaft before genuine warmth breaks back through."
+        },
+        "backstory": {
+          "b01": {
+            "text": "His mother Greta died birthing him and twin brother Tilman under Anka's spring bells.",
+            "when": "t0-23y",
+            "tags": [
+              "wound"
+            ]
+          },
+          "b02": {
+            "text": "At ten, Jakob spent his savings sending gifted Culmineo against his will to Halden's Red-Brick War-College.",
+            "when": "t0-13y",
+            "tags": [
+              "wound"
+            ]
+          },
+          "b03": {
+            "when": "Last spring",
+            "text": "Lost Baron Dietmar's sharp-tongued niece Hedwig when her uncle married her off for river-barge shares, leaving him starved for unbought touch."
+          },
+          "b04": {
+            "text": "Now a minor court mage for Baron Dietmar, he practices courtly illusions, clumsy healing, and hobbyist artifact theory.",
+            "when": "t0-1y",
+            "tags": [
+              "craft"
+            ]
+          },
+          "b05": {
+            "text": "Two weeks ago Baron Dietmar married off his sharp-tongued niece Hedwig for river-barge shares, bruising Culmineo's heart.",
+            "when": "t0-2w",
+            "tags": [
+              "wound"
+            ]
+          },
+          "b06": {
+            "text": "He still holds an almost childlike stubborn faith that decency and the Twelve Hearths matter.",
+            "when": "standing",
+            "tags": [
+              "belief"
+            ]
+          }
+        }
+      },
+      "relationships": {
+        "ch-02": {
+          "kind": "estranged_twin_brother",
+          "valence": 35,
+          "visibility": "public",
+          "what_they_want": "To reach the laughing twin from their childhood salt-cart behind the sellsword armor.",
+          "what_they_think_other_thinks": "Fears Tilman thinks he became a pampered noble's pet who forgot his blood.",
+          "never_say_to_them": "Until Goose-Market, he never admitted crying himself sick every night at Halden wishing he had no gift.",
+          "notes": {
+            "r01": {
+              "text": "Once a year they meet at Osterbruck's Goose-Market for Jakob's sake."
+            }
+          }
+        },
+        "ch-03": {
+          "kind": "father",
+          "valence": 85,
+          "visibility": "public",
+          "what_they_want": "To find Jakob alive and finally speak honestly without guilt.",
+          "what_they_think_other_thinks": "Knows Jakob only sent him to Halden so Solmar's courts wouldn't hang an unlicensed boy.",
+          "never_say_to_them": "How cold the Halden dormitory floors were in January.",
+          "notes": {
+            "r01": {
+              "text": "Jakob bought him his tattered Harunabad storybook at a river fair."
+            }
+          }
+        },
+        "ch-06": {
+          "kind": "former_drill_master",
+          "valence": -70,
+          "visibility": "public",
+          "what_they_want": "Never to hear Brenner's hazel switch or recall writ again.",
+          "what_they_think_other_thinks": "Thinks Brenner regards him as a soft failure wasting war-training on scent tricks.",
+          "never_say_to_them": "His shoulders still lock rigid at the tap of a wooden staff.",
+          "notes": {
+            "r01": {
+              "text": "Brenner drilled him for six winters in Halden's damp courtyard."
+            }
+          }
+        },
+        "ch-09": "Has not met Nadira yet at t0; carries naive storybook fantasies of Harunabad women and spice-ports."
+      },
+      "state_variables": {
+        "location": {
+          "kind": "enum",
+          "description": "Current location ID",
+          "dimension": "spatial",
+          "domain": [
+            "lo-01",
+            "lo-02",
+            "lo-03",
+            "lo-04",
+            "lo-05",
+            "lo-06",
+            "lo-07",
+            "lo-08"
+          ],
+          "init": "lo-02"
+        },
+        "trust_in_tilman": {
+          "kind": "scalar",
+          "description": "Operational and emotional trust in twin brother Tilman",
+          "dimension": "social",
+          "range": [
+            0,
+            100
+          ],
+          "init": 45
+        },
+        "legal_status": {
+          "kind": "enum",
+          "description": "Standing under Solmar Guild Law",
+          "dimension": "legal",
+          "domain": [
+            "free",
+            "arrested",
+            "bailed",
+            "fugitive",
+            "outlaw"
+          ],
+          "init": "free"
+        },
+        "barracks_mask": {
+          "kind": "bool",
+          "description": "Conditioned Halden stiffness active",
+          "dimension": "psychological",
+          "init": false
+        },
+        "alive": {
+          "kind": "bool",
+          "description": "Lifecycle status",
+          "dimension": "physiological",
+          "init": true
+        }
+      },
+      "state": {
+        "location": "lo-02",
+        "trust_in_tilman": 45,
+        "legal_status": "free",
+        "barracks_mask": false,
+        "alive": true
+      },
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-02": {
+            "knows_name": true,
+            "known_as": "Tilman",
+            "knows_real_identity": true,
+            "learned_at": "t0"
+          },
+          "ch-03": {
+            "knows_name": true,
+            "known_as": "Jakob",
+            "knows_real_identity": true,
+            "learned_at": "t0"
+          },
+          "ch-04": {
+            "knows_name": false,
+            "known_as": "unknown",
+            "knows_real_identity": false,
+            "learned_at": "t0"
+          },
+          "ch-06": {
+            "knows_name": true,
+            "known_as": "Drill-Master Brenner",
+            "knows_real_identity": true,
+            "learned_at": "t0"
+          },
+          "ch-07": {
+            "knows_name": true,
+            "known_as": "Councilwoman Sabina Wirtz",
+            "knows_real_identity": true,
+            "learned_at": "t0"
+          }
+        },
+        "beliefs": {
+          "bel-jakob": {
+            "holder": "ch-01",
+            "nested_path": [
+              "ch-01"
+            ],
+            "proposition": "ch-03.status",
+            "value": "expected_at_fair",
+            "epistemic_status": "true_belief",
+            "confidence": "high",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          },
+          "bel-sabina": {
+            "holder": "ch-01",
+            "nested_path": [
+              "ch-01"
+            ],
+            "proposition": "ch-07.involvement",
+            "value": "unconnected_magistrate",
+            "epistemic_status": "unknown",
+            "confidence": "low",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          },
+          "bel-krenn": {
+            "holder": "ch-01",
+            "nested_path": [
+              "ch-01"
+            ],
+            "proposition": "ch-04.alive",
+            "value": "drowned_heretic_from_history",
+            "epistemic_status": "false_belief",
+            "confidence": "high",
+            "origin_event": "t0",
+            "source_agent": "gr-01",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          }
+        },
+        "goals": {
+          "g-01": {
+            "proposition": "Share Goose-Market week with Jakob and survive supper with Tilman",
+            "priority": 1,
+            "status": "active",
+            "effective_time": "t0",
+            "source": "self"
+          }
+        },
+        "commitments": {
+          "cm-01": {
+            "promisor": "ch-01",
+            "promisee": "gr-01",
+            "content": "Seven-year Halden Recall Bond unless bought out for 400 silver marks",
+            "due": "t0+2y",
+            "status": "active"
+          }
+        },
+        "private_thresholds": {},
+        "affect": {
+          "ch-02": {
+            "emotion": "aching_loyalty",
+            "intensity": "high",
+            "since": "t0"
+          }
+        },
+        "memories": {},
+        "known_codewords": {
+          "cw-01": {
+            "phrase": "chestnut_horse_pass",
+            "meaning": "Boyhood twin signal: hold your nerve and wait for my sudden drop.",
+            "learned_at": "t0-14y"
+          }
+        }
+      },
+      "arc": {
+        "start_state": "Barracks-scarred, touch-starved mage hiding behind polite illusions and haunted by Hedwig's loss.",
+        "end_state": "Grounded outlaw mage anchored by honest midnight love with Nadira, wielding sensory memory-craft to shatter velvet oblivion."
+      }
+    },
+    "ch-02": {
+      "entity_id": "ch-02",
+      "type": "character",
+      "canonical_name": "Tilman Riemer",
+      "aliases": [
+        "Til",
+        "Mud-Hound Til"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-01",
+        "pl-02",
+        "pl-05"
+      ],
+      "profile": {
+        "demographics": {
+          "age": "23",
+          "role": "Free-company sellsword and caravan escort"
+        },
+        "internal_conflict": "Believes Jakob chose the gifted twin as the son worth saving, armoring grief in godless cynicism.",
+        "ruling_passion": "Keep his brother breathing even while swearing he stopped caring years ago.",
+        "off_cliche_interests": {
+          "i01": {
+            "text": "Secretly carries a thumb-worn chestnut-horse Culmineo whittled for him at age nine."
+          },
+          "i02": {
+            "text": "Tests every tavern bench leg and door hinge before sitting down to drink."
+          }
+        },
+        "speech_signature": {
+          "sentence_shape": "Blunt, sardonic, road-worn cuts that puncture high-minded talk with plain coin-math.",
+          "vocabulary_domain": "Plum brandy, pike-wages, wagon-ruts, scarred ribs, landlords.",
+          "verbal_tic": "Cuts pious talk short with 'spare the sermon' or 'count the boots.'",
+          "never_says": "Never prays to the Twelve Hearths except as bitter profanity.",
+          "under_stress": "Drops mockery completely; voice turns flat and quietly lethal."
+        },
+        "backstory": {
+          "b01": {
+            "text": "Mother died birthing him; at ten his inseparable twin Culmineo was hauled away to Halden.",
+            "when": "t0-13y",
+            "tags": [
+              "wound"
+            ]
+          },
+          "b02": {
+            "text": "Convinced Jakob preferred his magical son, Tilman fought Jakob at fourteen and fled the wagon.",
+            "when": "t0-9y",
+            "tags": [
+              "wound"
+            ]
+          },
+          "b03": {
+            "when": "Age fourteen to twenty-three",
+            "text": "Drinks sour plum brandy and takes fast, transactional beds across border taverns so nobody ever catches him hoping for affection twice."
+          },
+          "b04": {
+            "text": "Lost all faith in the Twelve Hearths and drinks plum brandy to keep old guilt quiet.",
+            "when": "standing",
+            "tags": [
+              "belief"
+            ]
+          }
+        }
+      },
+      "relationships": {
+        "ch-01": {
+          "kind": "estranged_twin_brother",
+          "valence": 40,
+          "visibility": "public",
+          "what_they_want": "To keep Culmineo alive without admitting how much he missed him.",
+          "what_they_think_other_thinks": "Believes Culmineo pities him as a godless ruffian who abandoned Jakob.",
+          "never_say_to_them": "He still touches the wooden chestnut-horse inside his belt pouch whenever scared.",
+          "notes": {
+            "r01": {
+              "text": "Rode four nights through October sleet to reach Osterbruck on time."
+            }
+          }
+        },
+        "ch-03": {
+          "kind": "father",
+          "valence": 65,
+          "visibility": "public",
+          "what_they_want": "To believe Jakob didn't forget him once he ran away.",
+          "what_they_think_other_thinks": "Wrongly believes Jakob stopped speaking of him after age fourteen.",
+          "never_say_to_them": "He regrets slamming the wagon-tailgate nine years ago every single day.",
+          "notes": {
+            "r01": {
+              "text": "Jakob still brags about both his boys to Brother Lukas."
+            }
+          }
+        },
+        "ch-05": "Has not met Marta Kolb yet at t0; drawn instinctively to fierce, unsentimental women who expect no promises."
+      },
+      "state_variables": {
+        "location": {
+          "kind": "enum",
+          "description": "Current location ID",
+          "dimension": "spatial",
+          "domain": [
+            "lo-01",
+            "lo-02",
+            "lo-03",
+            "lo-04",
+            "lo-05",
+            "lo-06",
+            "lo-07",
+            "lo-08"
+          ],
+          "init": "lo-02"
+        },
+        "faith_in_decency": {
+          "kind": "scalar",
+          "description": "Willingness to believe genuine human decency exists",
+          "dimension": "psychological",
+          "range": [
+            0,
+            100
+          ],
+          "init": 10
+        },
+        "legal_status": {
+          "kind": "enum",
+          "description": "Standing in Osterbruck",
+          "dimension": "legal",
+          "domain": [
+            "free",
+            "arrested",
+            "bailed",
+            "fugitive"
+          ],
+          "init": "free"
+        },
+        "shoulder_injured": {
+          "kind": "bool",
+          "description": "Crippling pike wound to sword shoulder",
+          "dimension": "physiological",
+          "init": false
+        },
+        "alive": {
+          "kind": "bool",
+          "description": "Lifecycle status",
+          "dimension": "physiological",
+          "init": true
+        }
+      },
+      "state": {
+        "location": "lo-02",
+        "faith_in_decency": 10,
+        "legal_status": "free",
+        "shoulder_injured": false,
+        "alive": true
+      },
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-01": {
+            "knows_name": true,
+            "known_as": "Culmineo",
+            "knows_real_identity": true,
+            "learned_at": "t0"
+          },
+          "ch-03": {
+            "knows_name": true,
+            "known_as": "Jakob",
+            "knows_real_identity": true,
+            "learned_at": "t0"
+          },
+          "ch-04": {
+            "knows_name": false,
+            "known_as": "unknown",
+            "knows_real_identity": false,
+            "learned_at": "t0"
+          }
+        },
+        "beliefs": {
+          "bel-jakob": {
+            "holder": "ch-02",
+            "nested_path": [
+              "ch-02"
+            ],
+            "proposition": "ch-03.status",
+            "value": "expected_at_fair",
+            "epistemic_status": "true_belief",
+            "confidence": "high",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          },
+          "bel-jakob-love": {
+            "holder": "ch-02",
+            "nested_path": [
+              "ch-02",
+              "ch-03"
+            ],
+            "proposition": "ch-03.proud_of_tilman",
+            "value": "forgotten_runaway",
+            "epistemic_status": "false_belief",
+            "confidence": "high",
+            "origin_event": "t0-9y",
+            "source_agent": "self",
+            "acquisition_time": "t0-9y",
+            "branch_id": "canonical"
+          }
+        },
+        "goals": {
+          "g-01": {
+            "proposition": "Sit at Jakob's Goose-Market bench and clear out before Mud-Hound debts find him",
+            "priority": 1,
+            "status": "active",
+            "effective_time": "t0",
+            "source": "self"
+          }
+        },
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {
+          "ch-01": {
+            "emotion": "jealous_fierce_loyalty",
+            "intensity": "high",
+            "since": "t0"
+          }
+        },
+        "memories": {},
+        "known_codewords": {
+          "cw-01": {
+            "phrase": "chestnut_horse_pass",
+            "meaning": "Boyhood twin signal: hold your nerve and wait for my sudden drop.",
+            "learned_at": "t0-14y"
+          }
+        }
+      },
+      "arc": {
+        "start_state": "Cynical sellsword armoring abandonment grief behind brandy, bought beds, and first-strike steel.",
+        "end_state": "Crippled-shoulder brother who walked away from silk buyouts and Krenn's dreamless sleep to choose costly mercy."
+      }
+    },
+    "ch-03": {
+      "entity_id": "ch-03",
+      "type": "character",
+      "canonical_name": "Jakob Riemer",
+      "aliases": [
+        "Old Jakob"
+      ],
+      "salience": "supporting",
+      "plots": [
+        "pl-01",
+        "pl-02"
+      ],
+      "profile": {
+        "demographics": {
+          "age": "52",
+          "role": "Traveling salt-and-cloth merchant devoted to Jorik"
+        },
+        "internal_conflict": "Never stopped grieving how Halden split his boys apart, yet acted out of fierce love.",
+        "ruling_passion": "See his twin sons laugh at the same table again.",
+        "off_cliche_interests": {
+          "i01": {
+            "text": "Drops free sacks of winter lentils at Brother Lukas's soup-house every autumn without receipts."
+          },
+          "i02": {
+            "text": "Carves two neat Jorik road-notches into wooden axle-pins for luck."
+          }
+        },
+        "speech_signature": {
+          "sentence_shape": "Steady, unhurried country trader cadence filled with axle proverbs and dry warmth.",
+          "vocabulary_domain": "Salt-weights, river tolls, winter lentils, linchpins.",
+          "verbal_tic": "Taps his knuckles twice on timber before naming a fare.",
+          "never_says": "Never speaks a cruel word about either son.",
+          "under_stress": "Counts road miles aloud to keep frightened companions calm."
+        },
+        "backstory": {
+          "b01": {
+            "text": "Raised twin sons alone on a salt-wagon after wife Greta died in childbirth.",
+            "when": "t0-23y",
+            "tags": [
+              "wound"
+            ]
+          },
+          "b02": {
+            "text": "Paid his savings to send gifted Culmineo to Halden so royal courts wouldn't hang him.",
+            "when": "t0-13y",
+            "tags": [
+              "sacrifice"
+            ]
+          },
+          "b03": {
+            "text": "Hauled a sealed copper Tarmesh basin for Sabina Wirtz's clerk and was taken north alive.",
+            "when": "t0-3d",
+            "tags": [
+              "inciting"
+            ]
+          }
+        }
+      },
+      "relationships": {
+        "ch-01": {
+          "kind": "son",
+          "valence": 90,
+          "visibility": "public",
+          "what_they_want": "Culmineo safe and free of Halden's debt.",
+          "what_they_think_other_thinks": "Worries Culmineo hated him for the War-College.",
+          "never_say_to_them": "How empty the wagon felt after he left.",
+          "notes": {}
+        },
+        "ch-02": {
+          "kind": "son",
+          "valence": 90,
+          "visibility": "public",
+          "what_they_want": "Tilman back beside the hearth without shame.",
+          "what_they_think_other_thinks": "Knows Tilman carries bitter pride.",
+          "never_say_to_them": "Brags about Tilman's steady nerve to Brother Lukas every year.",
+          "notes": {}
+        }
+      },
+      "state_variables": {
+        "location": {
+          "kind": "enum",
+          "description": "Actual World location of Jakob",
+          "dimension": "spatial",
+          "domain": [
+            "lo-01",
+            "lo-06",
+            "lo-07",
+            "lo-08"
+          ],
+          "init": "lo-08"
+        },
+        "captive": {
+          "kind": "bool",
+          "description": "Held prisoner in Kaltenbrück's flooded copper-works",
+          "dimension": "legal",
+          "init": true
+        },
+        "wounded": {
+          "kind": "bool",
+          "description": "Struck by frost-iron bolt",
+          "dimension": "physiological",
+          "init": false
+        },
+        "alive": {
+          "kind": "bool",
+          "description": "Lifecycle status",
+          "dimension": "physiological",
+          "init": true
+        }
+      },
+      "state": {
+        "location": "lo-08",
+        "captive": true,
+        "wounded": false,
+        "alive": true
+      },
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-04": {
+            "knows_name": true,
+            "known_as": "Master-Factor Ludger",
+            "knows_real_identity": false,
+            "learned_at": "t0"
+          }
+        },
+        "beliefs": {
+          "bel-sons": {
+            "holder": "ch-03",
+            "nested_path": [
+              "ch-03"
+            ],
+            "proposition": "twins.location",
+            "value": "waiting_at_goose_market",
+            "epistemic_status": "true_belief",
+            "confidence": "medium",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          }
+        },
+        "goals": {
+          "g-01": {
+            "proposition": "Stay alive in Kaltenbrück and leave chalk marks in the culverts",
+            "priority": 1,
+            "status": "active",
+            "effective_time": "t0",
+            "source": "self"
+          }
+        },
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Warm widowed salt-merchant quietly delivering winter lentils while proud of both sons.",
+        "end_state": "Surviving father pulled back from Debt-Pledge memory-fog just as Greta's name almost slipped away forever."
+      }
+    },
+    "ch-04": {
+      "entity_id": "ch-04",
+      "type": "character",
+      "canonical_name": "Magister Balthas Krenn",
+      "aliases": [
+        "Master-Factor Ludger",
+        "The Grey Factor"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-01",
+        "pl-04",
+        "pl-06"
+      ],
+      "profile": {
+        "demographics": {
+          "age": "61",
+          "role": "Presumed-drowned black mage posing as Kaltenbrück's debt-factor"
+        },
+        "internal_conflict": "Genuinely pities starving serfs crushed by feudal rents yet feeds their souls to Ghor-Baal to cure suffering through oblivion.",
+        "ruling_passion": "Complete Kaltenbrück's Grand Tithe-Charter and replace feudal misery with painless Debt-Pledge order.",
+        "off_cliche_interests": {
+          "i01": {
+            "text": "Wears plain grey homespun wool and sketches mill-sluice gear ratios in neat ink."
+          },
+          "i02": {
+            "text": "Drinks scalding unsweetened chicory water because honey and salt taste like wet pennies."
+          }
+        },
+        "speech_signature": {
+          "sentence_shape": "Gentle, patient, terrifyingly warm schoolmaster cadences that make soul-bondage sound like charity.",
+          "vocabulary_domain": "Sluice-gates, grain-debts, quiet sleep, parish ledgers, copper weights.",
+          "verbal_tic": "Offers terrifyingly tender practical comfort in quiet schoolmaster cadences, framing grief and longing as mere bad arithmetic.",
+          "never_says": "Never shouts, gloats, or dresses like a theatrical villain.",
+          "under_stress": "Speaks even more softly while pale frost-chalk thickens beneath his thumbnails."
+        },
+        "backstory": {
+          "b01": {
+            "text": "Officially drowned in an iron cage twenty-one years ago for studying Ghor-Baal's Debt-Pledges.",
+            "when": "t0-21y",
+            "tags": [
+              "coverup"
+            ]
+          },
+          "b02": {
+            "when": "Twenty-one years ago to present",
+            "text": "Secretly spared by Rector Wenzel in exchange for Tarmesh flood-charts and steady winter-dividend silver paid to senior Halden proctors."
+          },
+          "b03": {
+            "text": "Bought Baron Otto's mortgages as Master-Factor Ludger and repaired Kaltenbrück's collapsed mill-sluices.",
+            "when": "t0-1y",
+            "tags": [
+              "scheme"
+            ]
+          }
+        }
+      },
+      "relationships": {
+        "ch-07": {
+          "kind": "disposable_broker",
+          "valence": -15,
+          "visibility": "secret",
+          "what_they_want": "Her river-wax seals to pass Tarmesh ledger-plates past Osterbruck customs.",
+          "what_they_think_other_thinks": "Knows Sabina believes she owns Master-Factor Ludger.",
+          "never_say_to_them": "Her council guild matters nothing once the parishes sign.",
+          "notes": {}
+        }
+      },
+      "state_variables": {
+        "location": {
+          "kind": "enum",
+          "description": "Current location ID",
+          "dimension": "spatial",
+          "domain": [
+            "lo-01",
+            "lo-03",
+            "lo-07",
+            "lo-08"
+          ],
+          "init": "lo-08"
+        },
+        "parishes_signed": {
+          "kind": "scalar",
+          "description": "Kaltenbrück mountain parishes bound into Grand Tithe-Charter",
+          "dimension": "magical",
+          "range": [
+            0,
+            3
+          ],
+          "init": 1
+        },
+        "alias_exposed": {
+          "kind": "bool",
+          "description": "Whether Ludger == Balthas Krenn is known in Osterbruck",
+          "dimension": "epistemic",
+          "init": false
+        },
+        "alive": {
+          "kind": "bool",
+          "description": "Lifecycle status",
+          "dimension": "physiological",
+          "init": true
+        }
+      },
+      "state": {
+        "location": "lo-08",
+        "parishes_signed": 1,
+        "alias_exposed": false,
+        "alive": true
+      },
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-07": {
+            "knows_name": true,
+            "known_as": "Sabina Wirtz",
+            "knows_real_identity": true,
+            "learned_at": "t0"
+          }
+        },
+        "beliefs": {
+          "bel-sabina-delusion": {
+            "holder": "ch-04",
+            "nested_path": [
+              "ch-04",
+              "ch-07"
+            ],
+            "proposition": "ch-04.obedience_to_sabina",
+            "value": "sabina_thinks_ludger_serves_her",
+            "epistemic_status": "true_belief",
+            "confidence": "high",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          },
+          "bel-tilman-temptable": {
+            "holder": "ch-04",
+            "nested_path": [
+              "ch-04",
+              "ch-02"
+            ],
+            "proposition": "ch-02.will_sign_pledge",
+            "value": "unmet",
+            "epistemic_status": "unknown",
+            "confidence": "low",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          }
+        },
+        "goals": {
+          "g-01": {
+            "proposition": "Secure the final copper ledger-plate and bind Kaltenbrück's third parish at solstice",
+            "priority": 1,
+            "status": "active",
+            "effective_time": "t0",
+            "source": "self"
+          }
+        },
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Gentle-spoken hidden sorcerer operating behind Master-Factor Ludger.",
+        "end_state": "Charter shattered from inside, yet slips north carrying two intact brass ledger-plates."
+      }
+    },
+    "ch-05": {
+      "entity_id": "ch-05",
+      "type": "character",
+      "canonical_name": "Marta Kolb",
+      "aliases": [
+        "Captain Kolb",
+        "Midwife Marta"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-01",
+        "pl-05"
+      ],
+      "profile": {
+        "demographics": {
+          "age": "33",
+          "role": "Former village midwife leading the Red-Birch outlaws"
+        },
+        "internal_conflict": "Delivers lambs and feeds hungry widows while hanging captured tax-clerks without mercy.",
+        "ruling_passion": "Bleed Baron Otto's tax-carts until hill-children survive winter.",
+        "off_cliche_interests": {
+          "i01": {
+            "text": "Still carries clean boiled linen strips and pennyroyal bundles in her saddlebag."
+          },
+          "i02": {
+            "text": "Keeps a meticulous tally of every widow's flour share in a stolen parish register."
+          }
+        },
+        "speech_signature": {
+          "sentence_shape": "Blunt, warm-rough country imperatives edged with bitter gallows humor.",
+          "vocabulary_domain": "Midwifery, winter flour, hemp rope, snare-wire, quarry taxes.",
+          "verbal_tic": "Tallies crimes in 'winter graves' and 'sacks of rye.'",
+          "never_says": "Never flatters gentry or guild clerks.",
+          "under_stress": "Checks her knot-tension silently before giving an order."
+        },
+        "backstory": {
+          "b01": {
+            "text": "Village midwife until Baron Otto's foresters flogged her nephew to death over a winter roe-deer.",
+            "when": "t0-5y",
+            "tags": [
+              "wound"
+            ]
+          },
+          "b02": {
+            "when": "Last three winters",
+            "text": "Leads the Red-Birch band with laughing midwife warmth, unapologetic physical appetite, and a hangman's knot for Baron Otto's tax-men."
+          },
+          "b03": {
+            "text": "Ambushed Jakob's wagon three nights ago and lost four fighters frozen solid by his copper basin.",
+            "when": "t0-3d",
+            "tags": [
+              "inciting"
+            ]
+          }
+        }
+      },
+      "relationships": {
+        "ch-10": {
+          "kind": "mortal_enemy",
+          "valence": -95,
+          "visibility": "public",
+          "what_they_want": "Otto's granaries cracked open and his bailiffs run out of the woods.",
+          "what_they_think_other_thinks": "Knows Otto posts a ten-mark bounty on her ear.",
+          "never_say_to_them": "Nothing she would hide.",
+          "notes": {}
+        }
+      },
+      "state_variables": {
+        "location": {
+          "kind": "enum",
+          "description": "Current location ID",
+          "dimension": "spatial",
+          "domain": [
+            "lo-06",
+            "lo-07",
+            "lo-08"
+          ],
+          "init": "lo-06"
+        },
+        "mercy_restored": {
+          "kind": "bool",
+          "description": "Chose village children over silver chest at Kaltenbrück gate",
+          "dimension": "psychological",
+          "init": false
+        },
+        "alive": {
+          "kind": "bool",
+          "description": "Lifecycle status",
+          "dimension": "physiological",
+          "init": true
+        }
+      },
+      "state": {
+        "location": "lo-06",
+        "mercy_restored": false,
+        "alive": true
+      },
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-03": {
+            "knows_name": true,
+            "known_as": "Jakob Riemer",
+            "knows_real_identity": true,
+            "learned_at": "t0-3d"
+          }
+        },
+        "beliefs": {
+          "bel-jakob-fate": {
+            "holder": "ch-05",
+            "nested_path": [
+              "ch-05"
+            ],
+            "proposition": "ch-03.status",
+            "value": "taken_by_grey_wool_men",
+            "epistemic_status": "true_belief",
+            "confidence": "high",
+            "origin_event": "t0-3d",
+            "source_agent": "self",
+            "acquisition_time": "t0-3d",
+            "branch_id": "canonical"
+          }
+        },
+        "goals": {
+          "g-01": {
+            "proposition": "Ransom her captured scouts from Kaltenbrück convoys and starve Otto's garrison",
+            "priority": 1,
+            "status": "active",
+            "effective_time": "t0",
+            "source": "self"
+          }
+        },
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Hardened midwife-outlaw blending warmth with collective punishment.",
+        "end_state": "Kicks away silver plunder to pull trapped children out of Kaltenbrück's smoke."
+      }
+    },
+    "ch-06": {
+      "entity_id": "ch-06",
+      "type": "character",
+      "canonical_name": "Drill-Master Konrat Brenner",
+      "aliases": [
+        "Old Birch-Rod",
+        "Proctor Brenner"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-03",
+        "pl-01"
+      ],
+      "profile": {
+        "demographics": {
+          "age": "55",
+          "role": "Halden Red-Brick War-College instructor and Guild Proctor"
+        },
+        "internal_conflict": "Believes harsh barracks order is the sole dike against Pit-demons until his own Rector's lie breaks him.",
+        "ruling_passion": "Stop another Debt-Eater breach before pupils die like twenty-one years ago.",
+        "off_cliche_interests": {
+          "i01": {
+            "text": "Polishes his brass tuning-fork compass before every cellar search."
+          },
+          "i02": {
+            "text": "Still remembers every former pupil's ink-handwriting years after graduation."
+          }
+        },
+        "speech_signature": {
+          "sentence_shape": "Short barracks commands, statutory numbers, dry contempt for excuses.",
+          "vocabulary_domain": "Guild statutes, drill ranks, recall bonds, frost-burn.",
+          "verbal_tic": "Taps his weighted oak staff once on wet stone to stop chatter.",
+          "never_says": "Never offers soft sympathy.",
+          "under_stress": "Barks exact paces and containment angles like a siege sergeant."
+        },
+        "backstory": {
+          "b01": {
+            "text": "Lost three young pupils and two left fingers in a Debt-Pledge breach twenty-one years ago.",
+            "when": "t0-21y",
+            "tags": [
+              "wound"
+            ]
+          },
+          "b02": {
+            "text": "Drilled Culmineo harshly at Halden convinced soft conjurers die first.",
+            "when": "t0-10y",
+            "tags": [
+              "habit"
+            ]
+          },
+          "b03": {
+            "text": "Rode into Osterbruck on Solmar's warrant after his brass fork rang on a Tarmesh spike.",
+            "when": "t0-1d",
+            "tags": [
+              "inciting"
+            ]
+          }
+        }
+      },
+      "relationships": {
+        "ch-01": {
+          "kind": "former_pupil",
+          "valence": -45,
+          "visibility": "public",
+          "what_they_want": "Compliance with Guild statutes and answers about Quay Shed Four.",
+          "what_they_think_other_thinks": "Knows Culmineo flinches at his voice.",
+          "never_say_to_them": "Culmineo read copper-harmonics faster than anyone in his class.",
+          "notes": {}
+        }
+      },
+      "state_variables": {
+        "location": {
+          "kind": "enum",
+          "description": "Current location ID",
+          "dimension": "spatial",
+          "domain": [
+            "lo-04",
+            "lo-05",
+            "lo-07",
+            "lo-08"
+          ],
+          "init": "lo-05"
+        },
+        "loyal_to_rector": {
+          "kind": "bool",
+          "description": "Blind obedience to Halden Rector Wenzel",
+          "dimension": "political",
+          "init": true
+        },
+        "alive": {
+          "kind": "bool",
+          "description": "Lifecycle status",
+          "dimension": "physiological",
+          "init": true
+        }
+      },
+      "state": {
+        "location": "lo-05",
+        "loyal_to_rector": true,
+        "alive": true
+      },
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-01": {
+            "knows_name": true,
+            "known_as": "Cadet Riemer",
+            "knows_real_identity": true,
+            "learned_at": "t0"
+          },
+          "ch-04": {
+            "knows_name": true,
+            "known_as": "Balthas Krenn",
+            "knows_real_identity": false,
+            "learned_at": "t0-21y"
+          }
+        },
+        "beliefs": {
+          "bel-culmineo-guilt": {
+            "holder": "ch-06",
+            "nested_path": [
+              "ch-06"
+            ],
+            "proposition": "ch-01.smuggling_bronze",
+            "value": "unverified_lead",
+            "epistemic_status": "uncertain",
+            "confidence": "medium",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          },
+          "bel-rector": {
+            "holder": "ch-06",
+            "nested_path": [
+              "ch-06"
+            ],
+            "proposition": "gr-01.krenn_drowned",
+            "value": "drowned_21_years_ago",
+            "epistemic_status": "false_belief",
+            "confidence": "high",
+            "origin_event": "t0-21y",
+            "source_agent": "gr-01",
+            "acquisition_time": "t0-21y",
+            "branch_id": "canonical"
+          }
+        },
+        "goals": {
+          "g-01": {
+            "proposition": "Confiscate the unlicensed Tarmesh vessel in Osterbruck before a breach kills civilians",
+            "priority": 1,
+            "status": "active",
+            "effective_time": "t0",
+            "source": "gr-01"
+          }
+        },
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Harsh war-college proctor hunting Culmineo.",
+        "end_state": "Breaks blind institutional faith and dies prying open Kaltenbrück's copper flood-bar."
+      }
+    },
+    "ch-07": {
+      "entity_id": "ch-07",
+      "type": "character",
+      "canonical_name": "Councilwoman Sabina Wirtz",
+      "aliases": [
+        "Magistrate Wirtz"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-04",
+        "pl-01"
+      ],
+      "profile": {
+        "demographics": {
+          "age": "39",
+          "role": "Osterbruck Salt-Guild Magistrate and barge-owner"
+        },
+        "internal_conflict": "Confuses clever ledger leverage with real control over dark sorcery.",
+        "ruling_passion": "Break the Ducal copper-and-salt tariffs and put guild magistrates on top.",
+        "off_cliche_interests": {
+          "i01": {
+            "text": "Collects brass river-weighing scales from southern salt-ports."
+          },
+          "i02": {
+            "text": "Never seals wax with her left hand out of river-guild superstition."
+          }
+        },
+        "speech_signature": {
+          "sentence_shape": "Smooth, clipped parliamentary clauses dressed in pious Solmar propriety.",
+          "vocabulary_domain": "Barge manifests, salt-tariffs, guild quorums, sound arithmetic.",
+          "verbal_tic": "Lingers over tactile luxury—warm oil, spiced wine, satin cuffs—while sharpening blackmail behind a slow smile.",
+          "never_says": "Never admits fright in front of hired help.",
+          "under_stress": "Clicks her brass signet ring against oak."
+        },
+        "backstory": {
+          "b01": {
+            "text": "Inherited three mortgaged salt-barges when Ducal tariffs ruined her husband.",
+            "when": "t0-11y",
+            "tags": [
+              "wound"
+            ]
+          },
+          "b02": {
+            "when": "Last five years",
+            "text": "Runs Osterbruck's Salt-Guild tariffs out of a steam-filled private bath-parlor where judges trade seals for oiled silk, spiced wine, and quiet dividends."
+          },
+          "b03": {
+            "text": "Lent her salt-guild wax to clear Ludger's sealed copper crate on Jakob Riemer's cart.",
+            "when": "t0-4d",
+            "tags": [
+              "inciting"
+            ]
+          }
+        }
+      },
+      "relationships": {
+        "ch-09": {
+          "kind": "hired_broker",
+          "valence": 10,
+          "visibility": "secret",
+          "what_they_want": "Quiet recovery of the Quay Shed Four crate without Halden proctors sniffing around.",
+          "what_they_think_other_thinks": "Assumes Nadira cares solely about silver fees.",
+          "never_say_to_them": "What Ludger packed inside the copper box.",
+          "notes": {}
+        }
+      },
+      "state_variables": {
+        "location": {
+          "kind": "enum",
+          "description": "Current location ID",
+          "dimension": "spatial",
+          "domain": [
+            "lo-03",
+            "lo-01"
+          ],
+          "init": "lo-03"
+        },
+        "political_standing": {
+          "kind": "enum",
+          "description": "Guild power in Osterbruck",
+          "dimension": "political",
+          "domain": [
+            "secure",
+            "compromised",
+            "fled_ruined"
+          ],
+          "init": "secure"
+        },
+        "alive": {
+          "kind": "bool",
+          "description": "Lifecycle status",
+          "dimension": "physiological",
+          "init": true
+        }
+      },
+      "state": {
+        "location": "lo-03",
+        "political_standing": "secure",
+        "alive": true
+      },
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-04": {
+            "knows_name": true,
+            "known_as": "Master-Factor Ludger",
+            "knows_real_identity": false,
+            "learned_at": "t0-6m"
+          },
+          "ch-09": {
+            "knows_name": true,
+            "known_as": "Nadira bint-Salim",
+            "knows_real_identity": true,
+            "learned_at": "t0-1y"
+          }
+        },
+        "beliefs": {
+          "bel-ludger-control": {
+            "holder": "ch-07",
+            "nested_path": [
+              "ch-07"
+            ],
+            "proposition": "ch-04.true_role",
+            "value": "useful_factor_i_control",
+            "epistemic_status": "false_belief",
+            "confidence": "high",
+            "origin_event": "t0-6m",
+            "source_agent": "ch-04",
+            "acquisition_time": "t0-6m",
+            "branch_id": "canonical"
+          },
+          "bel-freight": {
+            "holder": "ch-07",
+            "nested_path": [
+              "ch-07"
+            ],
+            "proposition": "freight.status",
+            "value": "on_road_to_kaltenbrueck",
+            "epistemic_status": "false_belief",
+            "confidence": "medium",
+            "origin_event": "t0-4d",
+            "source_agent": "self",
+            "acquisition_time": "t0-4d",
+            "branch_id": "canonical"
+          }
+        },
+        "goals": {
+          "g-01": {
+            "proposition": "Find the vanished crate quietly before Brenner traces her guild wax",
+            "priority": 1,
+            "status": "active",
+            "effective_time": "t0",
+            "source": "self"
+          }
+        },
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Crisp Osterbruck power-broker sure she owns Kaltenbrück's factor.",
+        "end_state": "Humiliated by Krenn and forced to flee town on a salt-barge."
+      }
+    },
+    "ch-08": {
+      "entity_id": "ch-08",
+      "type": "character",
+      "canonical_name": "Brother Lukas",
+      "aliases": [
+        "Soup-House Lukas"
+      ],
+      "salience": "supporting",
+      "plots": [
+        "pl-01",
+        "pl-03",
+        "pl-06"
+      ],
+      "profile": {
+        "demographics": {
+          "age": "50",
+          "role": "Hilda hearth-monk running Osterbruck's Tanner-Ward soup-house"
+        },
+        "internal_conflict": "Refuses to abandon sick dock-folk even as town politics turn deadly.",
+        "ruling_passion": "Keep one smoky stove lit where bread and salt cost nobody their soul.",
+        "off_cliche_interests": {
+          "i01": {
+            "text": "Swears softly at his drafty chimney while baking rye loaves before sunrise."
+          },
+          "i02": {
+            "text": "Keeps a crock of consecrated Hilda hearth-salt right beside the root-cellar steps."
+          }
+        },
+        "speech_signature": {
+          "sentence_shape": "Plain, earthy, dryly funny sentences with zero sanctimony.",
+          "vocabulary_domain": "Turnip broth, salted rye, winter lentils, wet boots, stove-smoke.",
+          "verbal_tic": "Pushes a warm bowl into visitors' hands before asking why they knocked.",
+          "never_says": "Never delivers lofty sermons.",
+          "under_stress": "Plants himself calmly in front of his cabbage casks and cites Hilda's hearth-charter."
+        },
+        "backstory": {
+          "b01": {
+            "text": "Worked as a slaughterhouse bookkeeper before taking Hilda's humble kitchen vows.",
+            "when": "t0-18y",
+            "tags": [
+              "craft"
+            ]
+          },
+          "b02": {
+            "text": "Knew Jakob Riemer for six years as the only trader who brought free winter lentils and bragged about both sons.",
+            "when": "t0-6y",
+            "tags": [
+              "bond"
+            ]
+          }
+        }
+      },
+      "relationships": {
+        "ch-03": {
+          "kind": "quiet_friend",
+          "valence": 85,
+          "visibility": "public",
+          "what_they_want": "Jakob returned whole to both boys.",
+          "what_they_think_other_thinks": "Knows Jakob trusts his kitchen unconditionally.",
+          "never_say_to_them": "Nothing hidden.",
+          "notes": {}
+        }
+      },
+      "state_variables": {
+        "location": {
+          "kind": "enum",
+          "description": "Current location ID",
+          "dimension": "spatial",
+          "domain": [
+            "lo-04"
+          ],
+          "init": "lo-04"
+        },
+        "salt_tell_known": {
+          "kind": "bool",
+          "description": "Knows Hilda hearth-salt triggers copper-taste recoil in Debt-Pledge bearers",
+          "dimension": "epistemic",
+          "init": false
+        },
+        "alive": {
+          "kind": "bool",
+          "description": "Lifecycle status",
+          "dimension": "physiological",
+          "init": true
+        }
+      },
+      "state": {
+        "location": "lo-04",
+        "salt_tell_known": false,
+        "alive": true
+      },
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-11": {
+            "knows_name": true,
+            "known_as": "Jost",
+            "knows_real_identity": true,
+            "learned_at": "t0"
+          }
+        },
+        "beliefs": {
+          "bel-jost": {
+            "holder": "ch-08",
+            "nested_path": [
+              "ch-08"
+            ],
+            "proposition": "ch-11.safe",
+            "value": "quiet_evening",
+            "epistemic_status": "true_belief",
+            "confidence": "high",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          }
+        },
+        "goals": {
+          "g-01": {
+            "proposition": "Feed and shelter Tanner-Ward folk under Hilda's kitchen law",
+            "priority": 1,
+            "status": "active",
+            "effective_time": "t0",
+            "source": "self"
+          }
+        },
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Unsentimental kitchen counterweight in a brutal river town.",
+        "end_state": "Supplies the hearth-salt that breaks Krenn's trap and remains steadily serving."
+      }
+    },
+    "ch-09": {
+      "entity_id": "ch-09",
+      "type": "character",
+      "canonical_name": "Nadira bint-Salim",
+      "aliases": [
+        "The Harunabad Glass-Broker"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-04",
+        "pl-01"
+      ],
+      "profile": {
+        "demographics": {
+          "age": "28",
+          "role": "Eastern glass-alchemist and spice-reagent broker from Harunabad"
+        },
+        "internal_conflict": "Insists every alliance is strictly business until Culmineo's stubborn goodness pulls her into genuine loyalty.",
+        "ruling_passion": "Stay solvent and keep northern war-colleges away from Harunabad glass-craft.",
+        "off_cliche_interests": {
+          "i01": {
+            "text": "Carries rosewater-and-anise glass lenses and smoke-ampoules stitched inside her wool cuff."
+          },
+          "i02": {
+            "text": "Mercilessly teases northerners who imagine Harunabad smells only of jasmine instead of goat-fat and dock taxes."
+          }
+        },
+        "speech_signature": {
+          "sentence_shape": "Quick, witty, skeptical observations grounded in trade-craft and sharp humor.",
+          "vocabulary_domain": "Glass-salts, customs duty, anise-oil, copper script, goat-fat.",
+          "verbal_tic": "Cocks one eyebrow and says 'that adds two marks' before helping anyway.",
+          "never_says": "Never talks in solemn mystic riddles.",
+          "under_stress": "Recites reagent weights rapidly while uncorking stoppers."
+        },
+        "backstory": {
+          "b01": {
+            "text": "Left Harunabad after a glass-guild patent feud and built an eastern reagent trade in Osterbruck.",
+            "when": "t0-4y",
+            "tags": [
+              "craft"
+            ]
+          },
+          "b02": {
+            "when": "Last two years",
+            "text": "Works Osterbruck's cold harbors grinding optical glass-lenses and selling rosewater reagents, allergic to western men romanticizing Harunabad."
+          }
+        }
+      },
+      "relationships": {
+        "ch-07": {
+          "kind": "client",
+          "valence": -10,
+          "visibility": "secret",
+          "what_they_want": "Clean silver fee with zero Solmar warrants.",
+          "what_they_think_other_thinks": "Knows Sabina treats foreign traders as disposable.",
+          "never_say_to_them": "She keeps wax rubbings of every patron's seal as leverage.",
+          "notes": {}
+        }
+      },
+      "state_variables": {
+        "location": {
+          "kind": "enum",
+          "description": "Current location ID",
+          "dimension": "spatial",
+          "domain": [
+            "lo-01",
+            "lo-03",
+            "lo-05",
+            "lo-06",
+            "lo-07",
+            "lo-08"
+          ],
+          "init": "lo-03"
+        },
+        "allegiance": {
+          "kind": "enum",
+          "description": "Working alignment",
+          "dimension": "social",
+          "domain": [
+            "sabina_hired",
+            "twins_ally"
+          ],
+          "init": "sabina_hired"
+        },
+        "alive": {
+          "kind": "bool",
+          "description": "Lifecycle status",
+          "dimension": "physiological",
+          "init": true
+        }
+      },
+      "state": {
+        "location": "lo-03",
+        "allegiance": "sabina_hired",
+        "alive": true
+      },
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-07": {
+            "knows_name": true,
+            "known_as": "Sabina Wirtz",
+            "knows_real_identity": true,
+            "learned_at": "t0"
+          }
+        },
+        "beliefs": {
+          "bel-job": {
+            "holder": "ch-09",
+            "nested_path": [
+              "ch-09"
+            ],
+            "proposition": "freight.nature",
+            "value": "routine_smuggled_cargo",
+            "epistemic_status": "false_belief",
+            "confidence": "medium",
+            "origin_event": "t0",
+            "source_agent": "ch-07",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          }
+        },
+        "goals": {
+          "g-01": {
+            "proposition": "Pocket Sabina's silver fee and stay clear of Halden proctors",
+            "priority": 1,
+            "status": "active",
+            "effective_time": "t0",
+            "source": "self"
+          }
+        },
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Guarded Harunabad broker taking Sabina's silver while keeping Breitenmark at arm's length.",
+        "end_state": "Sovereign partner bound in unhurried, fierce love with Culmineo, lending her eastern optics to break Krenn's bronze conduit."
+      }
+    },
+    "ch-10": {
+      "entity_id": "ch-10",
+      "type": "character",
+      "canonical_name": "Baron Otto von Kaltenbrück",
+      "aliases": [
+        "The Quarry Baron"
+      ],
+      "salience": "supporting",
+      "plots": [
+        "pl-05",
+        "pl-06"
+      ],
+      "profile": {
+        "demographics": {
+          "age": "51",
+          "role": "Bankrupt mountain baron of Kaltenbrück"
+        },
+        "internal_conflict": "Squeezed starving cottages to keep his limestone hall only to sell the keys to a Debt-Eater.",
+        "ruling_passion": "Hold onto his family barony at any cost.",
+        "off_cliche_interests": {
+          "i01": {
+            "text": "Hoards dented silver boar-cups from his grandfather's hunting table."
+          }
+        },
+        "speech_signature": {
+          "sentence_shape": "Blustering lordly orders that crumble into frantic wheedling when cornered.",
+          "vocabulary_domain": "Mortgages, quarry shares, roe-deer poaching, ducal charters.",
+          "verbal_tic": "Hacks nervously into a linen sleeve before raising taxes.",
+          "never_says": "Never admits his own greed caused his ruin.",
+          "under_stress": "Shouts for guards who no longer obey him."
+        },
+        "backstory": {
+          "b01": {
+            "text": "Flogged Marta Kolb's nephew to death over a winter roe-deer and starved hill-villages.",
+            "when": "t0-5y",
+            "tags": [
+              "wound"
+            ]
+          },
+          "b02": {
+            "text": "Let Master-Factor Ludger buy his debts and pay his limestone garrison.",
+            "when": "t0-6m",
+            "tags": [
+              "scheme"
+            ]
+          }
+        }
+      },
+      "relationships": {
+        "ch-04": {
+          "kind": "creditor_factor",
+          "valence": -40,
+          "visibility": "public",
+          "what_they_want": "Control of his own limestone keep back.",
+          "what_they_think_other_thinks": "Realizing Ludger keeps him as a house-prisoner.",
+          "never_say_to_them": "He secretly sent a horse-courier down the pass.",
+          "notes": {}
+        }
+      },
+      "state_variables": {
+        "location": {
+          "kind": "enum",
+          "description": "Current location ID",
+          "dimension": "spatial",
+          "domain": [
+            "lo-07"
+          ],
+          "init": "lo-07"
+        },
+        "courier_status": {
+          "kind": "enum",
+          "description": "Status of Otto's mountain dispatch rider",
+          "dimension": "political",
+          "domain": [
+            "unsent",
+            "in_transit",
+            "intercepted_dead"
+          ],
+          "init": "unsent"
+        },
+        "alive": {
+          "kind": "bool",
+          "description": "Lifecycle status",
+          "dimension": "physiological",
+          "init": true
+        }
+      },
+      "state": {
+        "location": "lo-07",
+        "courier_status": "unsent",
+        "alive": true
+      },
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-04": {
+            "knows_name": true,
+            "known_as": "Master-Factor Ludger",
+            "knows_real_identity": false,
+            "learned_at": "t0-6m"
+          }
+        },
+        "beliefs": {},
+        "goals": {
+          "g-01": {
+            "proposition": "Get a horse rider through the sulfur pass to warn the Duke",
+            "priority": 1,
+            "status": "active",
+            "effective_time": "t0",
+            "source": "self"
+          }
+        },
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Cruel bankrupt baron losing control of his keep.",
+        "end_state": "Stripped of authority when his rider dies and his gatehouse burns."
+      }
+    },
+    "ch-11": {
+      "entity_id": "ch-11",
+      "type": "character",
+      "canonical_name": "Jost",
+      "aliases": [
+        "Jakob's Wagon-Boy"
+      ],
+      "salience": "supporting",
+      "plots": [
+        "pl-01",
+        "pl-03"
+      ],
+      "profile": {
+        "demographics": {
+          "age": "13",
+          "role": "Jakob Riemer's runaway orphan wagon-boy"
+        },
+        "internal_conflict": "Terrified of the frost-fingered dockmen yet fiercely loyal to Old Jakob.",
+        "ruling_passion": "Get Ludger's copper tally-disc into Culmineo's hands alive.",
+        "off_cliche_interests": {
+          "i01": {
+            "text": "Carries a bent brass wagon-buckle in his palm for luck."
+          }
+        },
+        "speech_signature": {
+          "sentence_shape": "Breathless, darting whispers packed with concrete dock details.",
+          "vocabulary_domain": "Herring-casks, apples, copper discs, mud-ruts, cart-yokes.",
+          "verbal_tic": "Swallows mid-phrase and checks doorways over his shoulder.",
+          "never_says": "Never speaks calmly near armed proctors.",
+          "under_stress": "Blabs exact descriptions of boots, frost, and voices."
+        },
+        "backstory": {
+          "b01": {
+            "text": "Jakob hauled him out of a frozen ditch two winters ago and taught him mule-harnessing.",
+            "when": "t0-2y",
+            "tags": [
+              "bond"
+            ]
+          }
+        }
+      },
+      "relationships": {
+        "ch-03": {
+          "kind": "guardian_employer",
+          "valence": 85,
+          "visibility": "public",
+          "what_they_want": "Old Jakob brought home safe.",
+          "what_they_think_other_thinks": "Knows Jakob trusted him with the wagon lamps.",
+          "never_say_to_them": "He froze behind the casks when frost crept across the boards.",
+          "notes": {}
+        }
+      },
+      "state_variables": {
+        "location": {
+          "kind": "enum",
+          "description": "Current location ID",
+          "dimension": "spatial",
+          "domain": [
+            "lo-01",
+            "lo-04"
+          ],
+          "init": "lo-01"
+        },
+        "alive": {
+          "kind": "bool",
+          "description": "Lifecycle status",
+          "dimension": "physiological",
+          "init": true
+        }
+      },
+      "state": {
+        "location": "lo-01",
+        "alive": true
+      },
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-03": {
+            "knows_name": true,
+            "known_as": "Old Jakob",
+            "knows_real_identity": true,
+            "learned_at": "t0-2y"
+          }
+        },
+        "beliefs": {
+          "bel-abductor": {
+            "holder": "ch-11",
+            "nested_path": [
+              "ch-11"
+            ],
+            "proposition": "abductor.name",
+            "value": "unknown_client",
+            "epistemic_status": "unknown",
+            "confidence": "low",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          }
+        },
+        "goals": {
+          "g-01": {
+            "proposition": "Reach Brother Lukas's soup-house and find Jakob's sons",
+            "priority": 1,
+            "status": "active",
+            "effective_time": "t0",
+            "source": "self"
+          }
+        },
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Terrified witness fleeing Quay Shed Four.",
+        "end_state": "Murdered on the Tanner-Ward bridge in Episode 2 after giving the Sunken Forest/Kaltenbrück lead."
+      }
+    },
+    "lo-01": {
+      "entity_id": "lo-01",
+      "type": "location",
+      "canonical_name": "Osterbruck Quay Shed Four",
+      "aliases": [
+        "Salt-Quay Shed"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-01",
+        "pl-06"
+      ],
+      "profile": {
+        "description": {
+          "d01": {
+            "text": "Tarred pine river shed along Osterbruck's wet salt-quay smelling of herring brine and wet hemp."
+          }
+        },
+        "backstory": {
+          "b01": {
+            "text": "Built over ancient drowned Tarmesh lime-mortar pilings that hum faintly at low tide.",
+            "when": "standing",
+            "tags": [
+              "place"
+            ]
+          }
+        }
+      },
+      "relationships": {},
+      "state_variables": {
+        "frosted": {
+          "kind": "bool",
+          "description": "Marked by unnatural October copper-frost",
+          "dimension": "world",
+          "init": false
+        }
+      },
+      "state": {
+        "frosted": false
+      }
+    },
+    "lo-02": {
+      "entity_id": "lo-02",
+      "type": "location",
+      "canonical_name": "The Copper Kettle Tavern",
+      "aliases": [
+        "Copper Kettle"
+      ],
+      "salience": "supporting",
+      "plots": [
+        "pl-02",
+        "pl-01"
+      ],
+      "profile": {
+        "description": {
+          "d01": {
+            "text": "Packed Goose-Market inn smelling of roasting goose-fat, plum brandy, and drying wool."
+          }
+        },
+        "backstory": {
+          "b01": {
+            "text": "Jakob Riemer has paid for the hearth-corner bench here every autumn for eleven years.",
+            "when": "standing",
+            "tags": [
+              "bond"
+            ]
+          }
+        }
+      },
+      "relationships": {},
+      "state_variables": {
+        "crowded": {
+          "kind": "bool",
+          "description": "Busy Goose-Market feast",
+          "dimension": "world",
+          "init": true
+        }
+      },
+      "state": {
+        "crowded": true
+      }
+    },
+    "lo-03": {
+      "entity_id": "lo-03",
+      "type": "location",
+      "canonical_name": "Osterbruck Salt-Guild Hall & Bath-Parlor",
+      "aliases": [
+        "Sabina's Parlor"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-04"
+      ],
+      "profile": {
+        "description": {
+          "d01": {
+            "text": "Lime-washed council parlor lined with brass scales and heavy bolted oak acoustic doors."
+          }
+        },
+        "backstory": {
+          "b01": {
+            "text": "Seat of Osterbruck's salt-barge magistrates plotting against Ducal copper tariffs.",
+            "when": "standing",
+            "tags": [
+              "politics"
+            ]
+          }
+        }
+      },
+      "relationships": {},
+      "state_variables": {
+        "street_lanterns_lit": {
+          "kind": "bool",
+          "description": "Hilda street lamps burning outside",
+          "dimension": "magical",
+          "init": true
+        }
+      },
+      "state": {
+        "street_lanterns_lit": true
+      }
+    },
+    "lo-04": {
+      "entity_id": "lo-04",
+      "type": "location",
+      "canonical_name": "Brother Lukas's Hilda Soup-House",
+      "aliases": [
+        "Tanner-Ward Soup-House"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-01",
+        "pl-03"
+      ],
+      "profile": {
+        "description": {
+          "d01": {
+            "text": "Low brick kitchen and cabbage-cask root cellar in Osterbruck's wet Tanner-Ward smelling of turnip broth."
+          }
+        },
+        "backstory": {
+          "b01": {
+            "text": "Protected by Hilda's kitchen sanctuary charter that even Solmar wardens hesitate to break.",
+            "when": "standing",
+            "tags": [
+              "law"
+            ]
+          }
+        }
+      },
+      "relationships": {},
+      "state_variables": {
+        "cellar_breached": {
+          "kind": "bool",
+          "description": "Whether Brenner's wardens broke the cellar latch",
+          "dimension": "world",
+          "init": false
+        }
+      },
+      "state": {
+        "cellar_breached": false
+      }
+    },
+    "lo-05": {
+      "entity_id": "lo-05",
+      "type": "location",
+      "canonical_name": "Halden Chapterhouse in Osterbruck",
+      "aliases": [
+        "Red-Brick Chapterhouse"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-03"
+      ],
+      "profile": {
+        "description": {
+          "d01": {
+            "text": "Damp red-brick Guild barracks smelling of lamp-oil, housing copper-lined holding cells and archive chests."
+          }
+        },
+        "backstory": {
+          "b01": {
+            "text": "Outpost of the Red-Brick War-College of St. Branok enforcing Guild Badge statutes.",
+            "when": "standing",
+            "tags": [
+              "institution"
+            ]
+          }
+        }
+      },
+      "relationships": {},
+      "state_variables": {
+        "archive_opened": {
+          "kind": "bool",
+          "description": "Whether Rector Wenzel's chest has been opened",
+          "dimension": "epistemic",
+          "init": false
+        }
+      },
+      "state": {
+        "archive_opened": false
+      }
+    },
+    "lo-06": {
+      "entity_id": "lo-06",
+      "type": "location",
+      "canonical_name": "The Sunken Forest",
+      "aliases": [
+        "Birch-Hollow Gorge"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-05",
+        "pl-02"
+      ],
+      "profile": {
+        "description": {
+          "d01": {
+            "text": "Dripping beech-and-birch timberland and rocky ravine where sheriffs dare not ride after dusk."
+          }
+        },
+        "backstory": {
+          "b01": {
+            "text": "Refuge for Marta Kolb's Red-Birch outlaws and villagers fleeing Baron Otto's levies.",
+            "when": "standing",
+            "tags": [
+              "place"
+            ]
+          }
+        }
+      },
+      "relationships": {},
+      "state_variables": {
+        "convoy_ambushed": {
+          "kind": "bool",
+          "description": "Whether the Kaltenbrück wagon was raided",
+          "dimension": "world",
+          "init": false
+        }
+      },
+      "state": {
+        "convoy_ambushed": false
+      }
+    },
+    "lo-07": {
+      "entity_id": "lo-07",
+      "type": "location",
+      "canonical_name": "Kaltenbrück High Pass and Limestone Hall",
+      "aliases": [
+        "Kaltenbrück Keep"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-06",
+        "pl-05"
+      ],
+      "profile": {
+        "description": {
+          "d01": {
+            "text": "Isolated mountain barony three hard days on horse north of Osterbruck behind bird-killing sulfur-fog."
+          }
+        },
+        "backstory": {
+          "b01": {
+            "text": "Perched directly atop drowned copper waterworks left by the ancient Tarmesh kings.",
+            "when": "standing",
+            "tags": [
+              "ruin"
+            ]
+          }
+        }
+      },
+      "relationships": {},
+      "state_variables": {
+        "gate_burning": {
+          "kind": "bool",
+          "description": "Whether Marta's diversion lit the gatehouse hay-ricks",
+          "dimension": "world",
+          "init": false
+        }
+      },
+      "state": {
+        "gate_burning": false
+      }
+    },
+    "lo-08": {
+      "entity_id": "lo-08",
+      "type": "location",
+      "canonical_name": "Tarmesh Flooded Copper-Works",
+      "aliases": [
+        "Kaltenbrück Sluice-Hall"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-01",
+        "pl-06"
+      ],
+      "profile": {
+        "description": {
+          "d01": {
+            "text": "Subterranean lime-mortar hall of green-patinated bronze sluice-gates and dripping copper conduits."
+          }
+        },
+        "backstory": {
+          "b01": {
+            "text": "Ancient hydraulic cistern converted by Krenn into a resonance conduit for the Grand Tithe-Charter.",
+            "when": "standing",
+            "tags": [
+              "ruin"
+            ]
+          }
+        }
+      },
+      "relationships": {},
+      "state_variables": {
+        "charter_broken": {
+          "kind": "bool",
+          "description": "Whether Culmineo's sensory memory-harmonic shattered the charter",
+          "dimension": "magical",
+          "init": false
+        }
+      },
+      "state": {
+        "charter_broken": false
+      }
+    },
+    "ob-01": {
+      "entity_id": "ob-01",
+      "type": "object",
+      "canonical_name": "Jakob's Old Willem Brass Medallion",
+      "aliases": [
+        "Axle-Medallion"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-01",
+        "pl-02"
+      ],
+      "profile": {
+        "description": {
+          "d01": {
+            "text": "Thumb-worn brass road-medallion stamped with Old Willem's spoked wheel beside a notched ashwood axle-pin."
+          }
+        },
+        "backstory": {
+          "b01": {
+            "text": "Jakob wore it on a waxed linen cord every single day since Greta died.",
+            "when": "standing",
+            "tags": [
+              "heirloom"
+            ]
+          }
+        }
+      },
+      "relationships": {},
+      "state_variables": {
+        "custody": {
+          "kind": "enum",
+          "description": "Current holder or resting spot",
+          "dimension": "material",
+          "domain": [
+            "lo-01_crate",
+            "lo-01_floor",
+            "ch-02",
+            "ch-03"
+          ],
+          "init": "lo-01_crate"
+        }
+      },
+      "state": {
+        "custody": "lo-01_crate"
+      }
+    },
+    "ob-02": {
+      "entity_id": "ob-02",
+      "type": "object",
+      "canonical_name": "Double-Stamped Salt-Guild Wax Seal",
+      "aliases": [
+        "Tarmesh Wax Seal"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-01",
+        "pl-04"
+      ],
+      "profile": {
+        "description": {
+          "d01": {
+            "text": "Cracked crimson salt-guild wax bearing Sabina Wirtz's scale-mark pressed over cold Tarmesh copper-script."
+          }
+        },
+        "backstory": {
+          "b01": {
+            "text": "Used to wave Krenn's copper basin past Osterbruck river customs.",
+            "when": "t0-4d",
+            "tags": [
+              "evidence"
+            ]
+          }
+        }
+      },
+      "relationships": {},
+      "state_variables": {
+        "custody": {
+          "kind": "enum",
+          "description": "Current holder or resting spot",
+          "dimension": "material",
+          "domain": [
+            "lo-01_crate",
+            "lo-01_floor",
+            "ch-01",
+            "ch-09"
+          ],
+          "init": "lo-01_crate"
+        }
+      },
+      "state": {
+        "custody": "lo-01_crate"
+      }
+    },
+    "ob-03": {
+      "entity_id": "ob-03",
+      "type": "object",
+      "canonical_name": "Carved Wooden Chestnut-Horse",
+      "aliases": [
+        "Boyhood Horse"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-02"
+      ],
+      "profile": {
+        "description": {
+          "d01": {
+            "text": "Small lindenwood chestnut-horse with one chipped hoof whittled by nine-year-old Culmineo for Tilman."
+          }
+        },
+        "backstory": {
+          "b01": {
+            "text": "Tilman tucked it inside his belt pouch at fourteen and never threw it out.",
+            "when": "t0-9y",
+            "tags": [
+              "bond"
+            ]
+          }
+        }
+      },
+      "relationships": {},
+      "state_variables": {
+        "custody": {
+          "kind": "enum",
+          "description": "Who holds the carved horse",
+          "dimension": "material",
+          "domain": [
+            "ch-02",
+            "ch-01"
+          ],
+          "init": "ch-02"
+        }
+      },
+      "state": {
+        "custody": "ch-02"
+      }
+    },
+    "ob-04": {
+      "entity_id": "ob-04",
+      "type": "object",
+      "canonical_name": "Jakob's Salt-Stained Route-Book",
+      "aliases": [
+        "Jorik Route-Book"
+      ],
+      "salience": "supporting",
+      "plots": [
+        "pl-01",
+        "pl-05"
+      ],
+      "profile": {
+        "description": {
+          "d01": {
+            "text": "Dog-eared calfskin trade book packed with Jorik shorthand on tolls, clients, and quarry tracks."
+          }
+        },
+        "backstory": {
+          "b01": {
+            "text": "Seized from Jakob's cart by Marta Kolb's band three nights before Goose-Market.",
+            "when": "t0-3d",
+            "tags": [
+              "evidence"
+            ]
+          }
+        }
+      },
+      "relationships": {},
+      "state_variables": {
+        "custody": {
+          "kind": "enum",
+          "description": "Who holds the route-book",
+          "dimension": "material",
+          "domain": [
+            "ch-05",
+            "ch-01"
+          ],
+          "init": "ch-05"
+        }
+      },
+      "state": {
+        "custody": "ch-05"
+      }
+    },
+    "ob-05": {
+      "entity_id": "ob-05",
+      "type": "object",
+      "canonical_name": "Consecrated Hilda Hearth-Salt Pouches",
+      "aliases": [
+        "Hearth-Salt"
+      ],
+      "salience": "supporting",
+      "plots": [
+        "pl-01",
+        "pl-03",
+        "pl-06"
+      ],
+      "profile": {
+        "description": {
+          "d01": {
+            "text": "Coarse linen sacks of white hearth-salt from Brother Lukas's Tanner-Ward soup-house crock."
+          }
+        },
+        "backstory": {
+          "b01": {
+            "text": "Triggers violent copper-penny gagging and breaks focus in Ghor-Baal Debt-Pledge bearers.",
+            "when": "standing",
+            "tags": [
+              "rule"
+            ]
+          }
+        }
+      },
+      "relationships": {},
+      "state_variables": {
+        "custody": {
+          "kind": "enum",
+          "description": "Who carries the salt pouches",
+          "dimension": "material",
+          "domain": [
+            "ch-08",
+            "ch-01",
+            "ch-02",
+            "spent"
+          ],
+          "init": "ch-08"
+        }
+      },
+      "state": {
+        "custody": "ch-08"
+      }
+    },
+    "gr-01": {
+      "entity_id": "gr-01",
+      "type": "group",
+      "canonical_name": "Red-Brick War-College of St. Branok",
+      "aliases": [
+        "Halden War-College"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-03"
+      ],
+      "profile": {
+        "description": {
+          "d01": {
+            "text": "Rigid battle-mage college in Halden enforcing birch-rod barracks order and seven-year recall bonds."
+          }
+        },
+        "backstory": {
+          "b01": {
+            "text": "Its Rector Wenzel secretly spared Balthas Krenn twenty-one years ago for Tarmesh flood-maps.",
+            "when": "t0-21y",
+            "tags": [
+              "secret"
+            ]
+          }
+        }
+      },
+      "relationships": {},
+      "state_variables": {
+        "coverup_exposed": {
+          "kind": "bool",
+          "description": "Whether Brenner and Culmineo uncovered the writ",
+          "dimension": "political",
+          "init": false
+        }
+      },
+      "state": {
+        "coverup_exposed": false
+      }
+    },
+    "gr-02": {
+      "entity_id": "gr-02",
+      "type": "group",
+      "canonical_name": "The Kaltenbrück Debt-Factors",
+      "aliases": [
+        "Krenn's Parish Network"
+      ],
+      "salience": "major",
+      "plots": [
+        "pl-06"
+      ],
+      "profile": {
+        "description": {
+          "d01": {
+            "text": "Quiet grey-wool network led by Balthas Krenn trading bread, mended mills, and instant fire-magic for soul-tithe signatures."
+          }
+        },
+        "backstory": {
+          "b01": {
+            "text": "Signatories develop faint white frost-chalk beneath their nails and lose the taste of honey and salt.",
+            "when": "standing",
+            "tags": [
+              "tell"
+            ]
+          }
+        }
+      },
+      "relationships": {},
+      "state_variables": {
+        "kaltenbrueck_held": {
+          "kind": "bool",
+          "description": "Whether Krenn controls Kaltenbrück valley",
+          "dimension": "political",
+          "init": true
+        }
+      },
+      "state": {
+        "kaltenbrueck_held": true
+      }
+    },
+    "cn-01": {
+      "entity_id": "cn-01",
+      "type": "concept",
+      "canonical_name": "Solmar Guild Stamp Law and Sulfur-Pass Rule",
+      "aliases": [
+        "Solmar's Law"
+      ],
+      "salience": "supporting",
+      "plots": [
+        "pl-03",
+        "pl-06"
+      ],
+      "profile": {
+        "description": {
+          "d01": {
+            "text": "Unlicensed magic in walled towns carries the gallows; Kaltenbrück sulfur-fog kills birds, enforcing 3-day horse latency."
+          }
+        },
+        "backstory": {
+          "b01": {
+            "text": "Enforced across Breitenmark since the Salt-Wars to keep towns and colleges in uneasy balance.",
+            "when": "standing",
+            "tags": [
+              "law"
+            ]
+          }
+        }
+      },
+      "relationships": {},
+      "state_variables": {
+        "active": {
+          "kind": "bool",
+          "description": "Rule active in canon",
+          "dimension": "world",
+          "init": true
+        }
+      },
+      "state": {
+        "active": true
+      }
+    }
+  }
+}

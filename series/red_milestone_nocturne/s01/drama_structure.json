@@ -1,0 +1,70 @@
+{
+  "season_id": "s01",
+  "version": "plan-1.0",
+  "scope": "season",
+  "mode": {
+    "primary_lens": "three_act",
+    "why_this_lens": "Three tightly wound nocturnal movements escalate adult political corruption, romantic vulnerability, and creeping psychological horror from Osterbruck's bathhouses through the Sunken Forest into Kaltenbrück's candlelit subterranean vault.",
+    "clock_and_urgency": "Two winter clocks tighten simultaneously: the three-day sulfur-fog pass cut-off isolating Kaltenbrück, and the steady erosion of Jakob Riemer's memory at Krenn's table."
+  },
+  "planned_anchors": [
+    {"anchor_id": "pa-01", "kind": "opening_situation", "intended_episode_window": "ep-01", "intended_change": "Establish Osterbruck's bathhouse corruption, blood-copper horror tell, and the twins' thirteen-year fracture."},
+    {"anchor_id": "pa-02", "kind": "inciting_incident", "intended_episode_window": "ep-01", "intended_change": "Culmineo hears dead Greta's whisper in Tarmesh wax while Tilman pulls Jakob's bloody medallion and Brenner raids Lukas's cellar."},
+    {"anchor_id": "pa-03", "kind": "act_break", "intended_episode_window": "ep-02", "intended_change": "Nadira sparks real pull with Culmineo and names Krenn seconds before Jost dies under Culmineo's failed healing."},
+    {"anchor_id": "pa-04", "kind": "midpoint", "intended_episode_window": "ep-04", "intended_change": "Tilman's Birch-Hollow kill shatters his brotherhood and his smoky affair with Marta while an unflinching burned pupil confirms Jakob sits alive at Krenn's table."},
+    {"anchor_id": "pa-05", "kind": "reversal", "intended_episode_window": "ep-05", "intended_change": "Halden's winter-dividend roll shatters Brenner, Culmineo & Nadira seal an honest midnight bond, and Krenn ruins Sabina's silk seduction of Tilman."},
+    {"anchor_id": "pa-06", "kind": "all_is_lost", "intended_episode_window": "ep-06", "intended_change": "Past smiling empty-cradle mothers, the twins find Jakob forgetting Greta's name as Krenn drops the iron sluice-grate."},
+    {"anchor_id": "pa-07", "kind": "climax", "intended_episode_window": "ep-07..ep-08", "intended_change": "Tilman's wooden-horse deception breaks Krenn's table, Brenner dies forcing the flood-bar, Tilman bleeds sparing a boy, and Culmineo floods the valley with rosewater memory-illusions."},
+    {"anchor_id": "pa-08", "kind": "denouement", "intended_episode_window": "ep-08", "intended_change": "Jakob remembers Greta, Nadira tends Culmineo's hands, the twins laugh in dawn snow, Wenzel posts an outlaw bounty, and Krenn escapes north with two brass plates."}
+  ],
+  "acts": [
+    {
+      "act_id": "act-1",
+      "label": "Movement I: Velvet Rot & Canal Blood",
+      "start_anchor": "START",
+      "end_anchor": "pa-03",
+      "episode_span": ["ep-01", "ep-02"],
+      "governing_question": "What dark bargain swallowed Jakob Riemer beneath Osterbruck's crooked guild parlors?",
+      "escalation_pattern": "corruption_and_sensory_dread"
+    },
+    {
+      "act_id": "act-2",
+      "label": "Movement II: Forest Fever, Dividend Lies & Midnight Skin",
+      "start_anchor": "pa-03",
+      "end_anchor": "pa-06",
+      "episode_span": ["ep-03", "ep-04", "ep-05", "ep-06"],
+      "governing_question": "Will lust, silk buyouts, and creeping identity-horror tear the twins apart before they reach Jakob?",
+      "escalation_pattern": "seduction_rupture_and_uncanny_horror"
+    },
+    {
+      "act_id": "act-3",
+      "label": "Movement III: The Candlelit Bargain & The Taste of Salt",
+      "start_anchor": "pa-06",
+      "end_anchor": "END",
+      "episode_span": ["ep-07", "ep-08"],
+      "governing_question": "Can unbought love and painful mercy shatter a creditor who offers velvet peace?",
+      "escalation_pattern": "intimate_temptation_and_costly_awakening"
+    }
+  ],
+  "episode_rhythm": {
+    "ep-01": {"episode_lens": "three_act", "episode_escalation": "bathhouse_bribe_and_dead_mother_whisper", "closing_anchor_kind": "cliffhanger", "deferred_threads": ["sa-01", "sa-02", "sa-03"]},
+    "ep-02": {"episode_lens": "three_act", "episode_escalation": "rosewater_spark_and_bridge_nightmare", "closing_anchor_kind": "cliffhanger", "deferred_threads": ["sa-01", "sa-02"]},
+    "ep-03": {"episode_lens": "three_act", "episode_escalation": "gallows_bargain_and_smoky_tent_heat", "closing_anchor_kind": "cliffhanger", "deferred_threads": ["sa-01", "sa-02"]},
+    "ep-04": {"episode_lens": "three_act", "episode_escalation": "gorge_rupture_and_unflinching_burn", "closing_anchor_kind": "cliffhanger", "deferred_threads": ["sa-01", "sa-02"]},
+    "ep-05": {"episode_lens": "parallel_ensemble", "episode_escalation": "midnight_intimacy_vs_silk_seduction", "closing_anchor_kind": "cliffhanger", "deferred_threads": ["sa-01", "sa-03"]},
+    "ep-06": {"episode_lens": "three_act", "episode_escalation": "empty_cradles_and_forgetting_father", "closing_anchor_kind": "cliffhanger", "deferred_threads": ["sa-01", "sa-02"]},
+    "ep-07": {"episode_lens": "three_act", "episode_escalation": "temptation_refused_and_floodbar_sacrifice", "closing_anchor_kind": "cliffhanger", "deferred_threads": ["sa-01", "sa-02"]},
+    "ep-08": {"episode_lens": "three_act", "episode_escalation": "sensory_awakening_and_outlaw_dawn", "closing_anchor_kind": "reframing_reveal", "deferred_threads": ["sa-01", "sa-02", "sa-03"]}
+  },
+  "heros_journey": {
+    "applicability": "partial",
+    "rationale": "Culmineo crosses an underworld threshold into Kaltenbrück's drowned bronze vault and returns carrying sensory restoration, yet the ensemble corruption-and-horror engine refuses solitary mythic triumph."
+  },
+  "ending_plan": {
+    "goal_outcome": "partial_success",
+    "emotional_tone": "bittersweet_intimate_warmth",
+    "knowledge_state": "revealed_with_series_secret_remaining",
+    "world_order": "local_awakening_under_corrupt_bounty",
+    "protagonist_change": "transformed_through_earned_intimacy_and_mercy"
+  }
+}
