@@ -183,12 +183,7 @@ class TestPilotAndEngine(unittest.TestCase):
 
     def test_17_injected_g34_llm_promptonym_and_fantasy_slop(self) -> None:
         b = copy.deepcopy(self.bundle)
-        b["series_root"]["style"]["strict_anti_cliche"] = True
-        b["series_root"]["onomastic_palette"] = {"base": "grounded occupational names"}
-        b["series_root"]["structural_antitheses"] = [
-            "No obsidian dark-lord caves.",
-            "No glowing Three Seals countdown.",
-        ]
+        # G34 runs silently by default without requiring anti-cliché keys inside Story Root
         b["entities"]["entities"]["ch-01"]["canonical_name"] = "Elara Vance"
         b["entities"]["entities"]["lo-01"]["canonical_name"] = "The Obsidian Iron Spire"
         rep = self._run_val(b)

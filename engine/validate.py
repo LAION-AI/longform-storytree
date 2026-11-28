@@ -215,8 +215,73 @@ def validate_season(
 
 
 # --------------------------------------------------------------------------
-# G29 — Series Root & Season Root
+# G29 — Series Root & Season Root (faithful to LAION-AI/storytree Story Root)
 # --------------------------------------------------------------------------
+
+ROOT_META_LEAK_RE = re.compile(
+    r"\b(?:LLM\s+promptonyms?|strict_anti_cliche|Rule\s+G34|G34|MMB-48|AI-?slop)\b",
+    re.IGNORECASE,
+)
+
+
+def _check_ident_block(report: Report, where: str, root: dict, required: bool = True) -> None:
+    iv = root.get("identification_value")
+    pid = root.get("protagonist_identification")
+    if isinstance(iv, dict):
+        for k in ("admirable_strength", "opening_vulnerability", "connection"):
+            if not (iv.get(k) or "").strip():
+                report.error("G29.ident", f"{where}.identification_value.{k}", f"missing required `{k}`")
+    elif isinstance(pid, dict):
+        if not pid.get("admire") or not pid.get("open_the_heart"):
+            report.error(
+                "G29.ident",
+                f"{where}.protagonist_identification",
+                "protagonist must have BOTH `admire` and `open_the_heart` halves",
+            )
+    elif required:
+        report.error(
+            "G29.ident",
+            where,
+            "missing `identification_value` (`admirable_strength`, `opening_vulnerability`, `connection`)",
+        )
+
+
+def _check_audiences_block(report: Report, where: str, root: dict, required: bool = True) -> None:
+    auds = root.get("audiences")
+    if isinstance(auds, list) and auds:
+        if len(auds) < 2:
+            report.warn("G29.audiences", f"{where}.audiences", "define at least 2 distinct target audience groups")
+        for i, grp in enumerate(auds):
+            if not isinstance(grp, dict):
+                report.error("G29.audiences", f"{where}.audiences[{i}]", "audience group must be an object")
+                continue
+            for req in ("group", "why_this_group", "reader_promise"):
+                if not (grp.get(req) or "").strip():
+                    report.error("G29.audiences", f"{where}.audiences[{i}].{req}", f"missing `{req}`")
+    elif isinstance(root.get("audience"), dict) and (root["audience"].get("groups") or []):
+        # Legacy structured audience dict accepted without error
+        pass
+    elif required:
+        report.error(
+            "G29.audiences",
+            where,
+            "missing `audiences` list (each with `group`, `why_this_group`, `reader_promise`)",
+        )
+
+
+def _check_dilemmas_block(report: Report, where: str, root: dict) -> None:
+    dilemmas = root.get("human_experience_dilemmas")
+    if isinstance(dilemmas, list):
+        if len(dilemmas) < 2:
+            report.warn("G29.dilemmas", f"{where}.human_experience_dilemmas", "include at least 2 fundamental human dilemmas")
+        for i, d in enumerate(dilemmas):
+            if not isinstance(d, dict):
+                report.error("G29.dilemmas", f"{where}.human_experience_dilemmas[{i}]", "dilemma entry must be an object")
+                continue
+            for req in ("topic", "side_a", "side_b", "anchored_in"):
+                if not (d.get(req) or "").strip():
+                    report.error("G29.dilemmas", f"{where}.human_experience_dilemmas[{i}].{req}", f"missing `{req}`")
+
 
 def _check_roots(report: Report, series_root: dict | None, season_root: dict | None) -> None:
     if series_root:
@@ -224,15 +289,24 @@ def _check_roots(report: Report, series_root: dict | None, season_root: dict | N
             report.error("G29.medium", "series_root.medium", f"medium must be one of {MEDIUMS}")
         if not series_root.get("series_engine"):
             report.error("G29.engine", "series_root", "missing series_engine")
-        if not series_root.get("overarching_premise"):
-            report.error("G29.premise", "series_root", "missing overarching_premise")
-        pid = series_root.get("protagonist_identification") or {}
-        if not pid.get("admire") or not pid.get("open_the_heart"):
-            report.error(
-                "G29.ident",
-                "series_root.protagonist_identification",
-                "protagonist must have BOTH `admire` and `open_the_heart` halves",
-            )
+        if not (series_root.get("premise") or series_root.get("overarching_premise")):
+            report.error("G29.premise", "series_root", "missing premise / overarching_premise")
+        _check_ident_block(report, "series_root", series_root, required=True)
+        _check_audiences_block(report, "series_root", series_root, required=True)
+        _check_dilemmas_block(report, "series_root", series_root)
+        nv = series_root.get("narrative_vector")
+        if isinstance(nv, dict):
+            for req in ("goal", "motivation", "conflict", "generative_question"):
+                if not (nv.get(req) or "").strip():
+                    report.error("G29.vector", f"series_root.narrative_vector.{req}", f"missing `{req}`")
+        for forbidden_key in ("onomastic_palette", "structural_antitheses"):
+            if forbidden_key in series_root:
+                report.warn(
+                    "G34.root_clean",
+                    f"series_root.{forbidden_key}",
+                    f"anti-cliché harness metadata `{forbidden_key}` should not live inside creative Story Root; enforce silently in harness",
+                )
+
     if season_root:
         ser = season_root.get("serialization") or {}
         if ser.get("mode") not in SERIALIZATION_MODES:
@@ -244,6 +318,15 @@ def _check_roots(report: Report, series_root: dict | None, season_root: dict | N
             report.error("G29.cliff", "season_root.serialization", "missing cliffhanger_policy")
         if "pacing_and_density" not in ser:
             report.error("G29.pacing", "season_root.serialization", "missing pacing_and_density")
+        _check_ident_block(report, "season_root", season_root, required=False)
+        _check_audiences_block(report, "season_root", season_root, required=False)
+        _check_dilemmas_block(report, "season_root", season_root)
+        nv = season_root.get("narrative_vector")
+        if isinstance(nv, dict):
+            for req in ("goal", "motivation", "conflict", "generative_question"):
+                if not (nv.get(req) or "").strip():
+                    report.error("G29.vector", f"season_root.narrative_vector.{req}", f"missing `{req}`")
+
     if series_root and season_root:
         if series_root.get("series_id") != season_root.get("series_id"):
             report.error(
@@ -609,22 +692,23 @@ def _check_anti_cliche(
     plots: dict,
     entities: dict,
 ) -> None:
-    strict = bool(((series_root or {}).get("style") or {}).get("strict_anti_cliche", False))
-    emit = report.error if strict else report.warn
+    """Silent harness-level G34 detector.
 
-    if strict and series_root:
-        if not series_root.get("onomastic_palette"):
-            report.error("G34.palette", "series_root", "strict_anti_cliche requires an explicit `onomastic_palette`")
-        antitheses = series_root.get("structural_antitheses") or []
-        if len(antitheses) < 2:
-            report.error("G34.antithesis", "series_root", "strict_anti_cliche requires at least 2 `structural_antitheses`")
+    Runs automatically on every series without requiring any anti-cliché fields
+    inside the creative Story Root. Enforces hard errors by default (unless a
+    legacy fixture explicitly opts into warn-only mode via allow_legacy_cliches).
+    """
+    legacy_warn = bool(((series_root or {}).get("style") or {}).get("allow_legacy_cliches", False))
+    emit = report.warn if legacy_warn else report.error
 
     targets: list[tuple[str, Any]] = []
     if series_root:
         targets.append(("/series_root/title", series_root.get("title", "")))
-        targets.append(("/series_root/setting/places", (series_root.get("setting") or {}).get("places", [])))
+        targets.append(("/series_root/setting", series_root.get("setting", {})))
+        targets.append(("/series_root/entity_roster", series_root.get("entity_roster", [])))
     if season_root:
         targets.append(("/season_root/title", season_root.get("title", "")))
+        targets.append(("/season_root/entity_roster", season_root.get("entity_roster", [])))
     for eid, ent in entities.items():
         targets.append((f"/{eid}/canonical_name", ent.get("canonical_name", "")))
         targets.append((f"/{eid}/aliases", ent.get("aliases", [])))
@@ -642,7 +726,7 @@ def _check_anti_cliche(
                 key = (sub_ptr, m.group(0).lower())
                 if key not in seen:
                     seen.add(key)
-                    emit("G34.promptonym", sub_ptr, f"overused LLM cliché name {m.group(0)!r} — replace via onomastic_palette")
+                    emit("G34.promptonym", sub_ptr, f"overused LLM cliché name {m.group(0)!r} — replace with culturally grounded original name")
             for m in FANTASY_SLOP_RE.finditer(txt):
                 key = (sub_ptr, m.group(0).lower())
                 if key not in seen:

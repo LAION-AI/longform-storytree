@@ -23,8 +23,8 @@ Every rule below exists because of a **measured failure** in `LAION-AI/storytree
    - **NEVER update M simply because W changed.** A character's mind updates *only* via an explicit perception (`sensory_access`), message reading (`read_at` + `uptake_at`), licensed inference, or documented memory/admin event.
 6. **Never Poison the Clean Master.**
    The clean canonical StoryTree and clean prose MUST contain **zero generator failures**. All valid character misunderstandings belong in the clean master. All MMB-48 planted generator failures live exclusively in `benchmark/` forks derived from an immutable copy of the clean master.
-7. **Anti-Promptonym & Structural Antithesis Law (`G34`).**
-   LLMs default to overused "promptonyms" (*Elara, Vance, Thorne, Mercer, Kael, Cassian, Varek, Corvus, Malakor*) and generic fantasy slop (*obsidian, iron spire, hollow crown, whispering woods, Three Seals*). Every new series MUST set `style.strict_anti_cliche: true`, declare a grounded **`onomastic_palette`** (concrete historical phonology, occupational/topographic surnames, plain-material architecture), and declare **≥2 explicit `structural_antitheses`** naming the clichés it actively refuses (`reference/anti_cliche_naming_and_tropes.md`). The validator (`G34`) enforces this mechanically.
+7. **Silent Anti-Promptonym & Structural Antithesis Law (`G34`).**
+   LLMs default to overused "promptonyms" (*Elara, Vance, Thorne, Mercer, Kael, Cassian, Varek, Corvus, Malakor*) and generic genre slop (*obsidian, iron spire, hollow crown, whispering woods, Three Seals*). Follow `reference/anti_cliche_naming_and_tropes.md` **implicitly and silently** while naming characters, places, factions, and plots. **NEVER write anti-cliché meta-chatter, `onomastic_palette`, `structural_antitheses`, or `G34` flags into `series_root.json` or `season_root.json`!** The Story Root must remain pure, timeless creative drama; the validator enforces `G34` silently in the background.
 
 ---
 

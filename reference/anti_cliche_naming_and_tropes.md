@@ -9,8 +9,8 @@
 Empirical analyses of Gemini, Claude, and GPT creative-writing outputs show that LLMs collapse onto a narrow cluster of statistically probable **"promptonyms"** (*Elara, Vance, Thorne, Mercer, Kael, Lyra, Varek, Corvus, Malakor*) and pseudo-epic dark-fantasy nouns (*obsidian, spire, hollow, veil, whisper, cinder, ashen, shadowfen, blackbriar*).
 
 Simply telling a model *"avoid Elara"* causes it to slide to the nearest statistical neighbor (*Alara, Elena, Lyra*). Escaping AI-slop naming requires **both**:
-1. **Constructive Onomastic Grounding** — locking concrete real-world phonetic palettes, occupational/topographic surnames, and plain historical materials in `series_root.json` *before* any character or place is named.
-2. **Mechanical Validator Enforcement (`G34`)** — failing or warning automatically whenever a promptonym or fantasy-slop noun sneaks into `series_root`, `season_root`, `expose`, `entities`, `plots`, or prose.
+1. **Silent Constructive Onomastic Grounding (In the Harness, NEVER Inside Story Root)** — internally anchoring concrete real-world phonetic palettes, occupational/topographic surnames, and plain historical materials *before* naming characters or places, without ever polluting `series_root.json` or `season_root.json` with anti-cliché meta-chatter.
+2. **Silent Mechanical Validator Enforcement (`G34`)** — failing automatically in the engine whenever a promptonym or fantasy-slop noun sneaks into `series_root`, `season_root`, `expose`, `entities`, `plots`, or prose, without needing any anti-cliché flag inside the Story Root.
 
 ---
 
@@ -28,9 +28,9 @@ Simply telling a model *"avoid Elara"* causes it to slide to the nearest statist
 
 ---
 
-## 3. Constructive Naming Protocol (How to Invent Grounded, Living Names)
+## 3. Silent Constructive Naming & Antithesis Protocol (Harness-Only Discipline)
 
-Every `series_root.json` MUST define an **`onomastic_palette`** and **`structural_antitheses`** block:
+Apply these rules **silently** during generation — NEVER write `onomastic_palette`, `structural_antitheses`, or `G34` boilerplate inside `series_root.json` or `season_root.json`:
 
 1. **Anchor Every Culture in Distinct Real-World Phonology (Never Generic "Fantasy-ese"):**
    - *Central Feudal / River-Trade Realm:* Grounded Germanic/Alpine/Low-Country cadence — `Jakob, Tilman, Konrat, Dietmar, Otto, Jost, Hanno, Gero, Balthas, Lukas, Marta, Sabina, Hedwig, Greta, Gesine, Fenja`.

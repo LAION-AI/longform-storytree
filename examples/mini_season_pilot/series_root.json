@@ -5,34 +5,73 @@
   "language": "en",
   "canon_version": 1,
   "planned_seasons": 2,
-  "logline": "When a port archivist audits a forged charter will to save dock pensions, her own mentor quietly hides the proof while an intelligence operative mistakes silence for exposure.",
+  "logline": "When a port archivist audits a forged charter addendum to save dock pensions, her own mentor quietly hides the proof while an intelligence operative mistakes silence for exposure.",
+  "premise": "In the maritime port city of Marrowbridge, chief archivist Mira Koster uncovers a forged 2004 harbor charter addendum threatening three hundred dockworker pensions. Because the archive vault requires two staff signatures to seal evidence, Mira depends on her lifelong mentor Ada Bell—unaware that Ada is secretly hiding the ledger behind closed acoustic oak doors to keep municipal fixer Sol Ardent from burying them both. Across town, Sol mistakenly warns covert operative Felix Hart that reporter Lena Orr has penetrated his 'Mr. Gray' cover, setting off a chain of defensive betrayals built purely on incomplete knowledge.",
   "series_engine": "Every institutional actor in Marrowbridge protects a private survival pact by curating what others can perceive; each attempt to verify the truth triggers a chain of defensive lies.",
-  "overarching_premise": "Uncompromising institutional honesty, tested against personal loyalty inside a corrupt port authority, forces a keeper of records to destroy the mentor who taught her the craft.",
-  "genre_primary": "prestige institutional noir and epistemic chamber thriller — refuses heroic whistleblower catharsis and exposition monologues",
-  "genre_secondary": ["workplace political drama", "espionage mystery"],
-  "audience": {
-    "age_band": "adult",
-    "reading_level": "upper",
-    "groups": [
-      {"group": "Prestige workplace-drama viewers (The Wire / Succession)", "hook": "Institutional protocols weaponized in fast, barbed dialogue"},
-      {"group": "Epistemic-mystery & espionage readers (le Carré)", "hook": "Multi-layered misbeliefs where characters act rationally on partial truth"}
-    ],
-    "content_flags": ["institutional corruption", "betrayal"],
-    "reader_promise": "Every deception and false belief pays off causally without ever cheating who saw what."
+  "genre_primary": "Prestige institutional noir and epistemic chamber thriller — refuses heroic whistleblower catharsis and exposition monologues",
+  "genre_secondary": ["Workplace political drama", "Espionage mystery"],
+  "audience": "Adult prestige workplace-drama and epistemic-espionage audiences who enjoy airtight institutional rules and multi-layered misbeliefs.",
+  "audiences": [
+    {
+      "group": "Prestige workplace-drama viewers (The Wire, Succession)",
+      "why_this_group": "They engage because every conflict turns on real municipal rules—two-signature vault custody, moved-up audit clocks, and quiet favors owed across decades.",
+      "reader_promise": "You will get barbed, dialogue-forward office chess where every procedural shortcut carries permanent personal cost."
+    },
+    {
+      "group": "Epistemic-mystery and classic espionage readers (John le Carré)",
+      "why_this_group": "They love watching rational professionals act on partial information—false beliefs, alias gaps, and third-order paranoia that never cheat who actually witnessed what.",
+      "reader_promise": "Every deception and misunderstanding pays off causally without a single omniscient convenience."
+    }
+  ],
+  "narrative_vector": {
+    "goal": "Mira Koster wants to log and seal the forged 2004 harbor charter ledger inside the two-signature archive vault before Town Hall's moved-up audit buries three hundred dock pensions.",
+    "motivation": "After a 2004 port pension collapse ruined her own family, Mira treats verified paperwork as the only honest shield ordinary workers possess against municipal fixers.",
+    "conflict": "Her own mentor Ada Bell secretly hides the ledger behind a closed oak door, while Sol Ardent and covert operative Felix Hart panic over a phantom leak involving reporter Lena Orr.",
+    "generative_question": "When institutional survival demands bending the very rules that protect the powerless, must an honest keeper of records destroy the mentor who taught her the craft?"
   },
-  "protagonist_identification": {
+  "identification_value": {
     "protagonist_ref": "ch-01",
-    "admire": "Unrivaled command of maritime records and cool refusal to blink under Town Hall intimidation.",
-    "open_the_heart": "A 2004 family pension ruin makes her cling to paper rules so rigidly that she misses her mentor's quiet desperation until trust breaks."
+    "protagonist_name": "Mira Koster",
+    "admirable_strength": "Mira possesses an encyclopedic command of maritime dockets and the cold nerve to hold her ground against Town Hall fixers without blinking—refusing to trade three hundred workers' pensions for quiet career safety.",
+    "opening_vulnerability": "A childhood family ruin after the 2004 pension scandal left Mira clinging so rigidly to stamped paper rules that she cannot read her mentor Ada's quiet terror until the ledger vanishes right out from under her.",
+    "connection": "Her strength and wound are the same armor: the exact procedural rigor that makes her incorruptible in front of Town Hall also blinds her to why people she loves resort to back-room survival deals."
   },
+  "human_experience_dilemmas": [
+    {
+      "topic": "Uncompromising Public Honesty versus Protective Back-Room Compromise",
+      "side_a": "Log every forgery on the public record by the book: because the moment archivists hide evidence 'for safekeeping,' ordinary dockworkers lose their only defense against fraud.",
+      "side_b": "Hide the proof quietly until the storm passes: Ada believes sealing the ledger today will only get Mira fired and the vault subpoenaed by Sol Ardent before dawn.",
+      "anchored_in": "Mira Koster pressing for the pink transfer signature versus Ada Bell locking the ledger inside the oak cabinet behind a closed door."
+    },
+    {
+      "topic": "Rational Vigilance versus Self-Fulfilling Paranoia",
+      "side_a": "Treat every unverified warning as lethal exposure: in covert work, hesitating once gets your cover burned and your sources imprisoned.",
+      "side_b": "Verify before cutting loose: acting blindly on Sol's mistaken rumor makes Felix Hart behave suspiciously in front of Lena Orr, creating the exact investigation he feared.",
+      "anchored_in": "Sol Ardent warning Felix Hart about Lena Orr while Lena still knows him only as harmless surveyor Mr. Gray."
+    }
+  ],
+  "entity_roster": [
+    {"name": "Mira Koster", "kind": "Person - Protagonist", "description": "Chief archivist of the Marrowbridge Port Authority with a stiff knee and an unbending faith in verifiable records."},
+    {"name": "Ada Bell", "kind": "Person - Mentor & Foil", "description": "Senior archivist who trained Mira and secretly moves the contested ledger to shield them from Sol Ardent."},
+    {"name": "Sol Ardent", "kind": "Person - Municipal Fixer", "description": "Town Hall operator whose mistaken suspicion about Lena Orr triggers Felix Hart's third-order paranoia."},
+    {"name": "Felix Hart / Mr. Gray", "kind": "Person - Covert Operative", "description": "Intelligence operative posing as harmless harbor surveyor Mr. Gray inside the archive annex."},
+    {"name": "Lena Orr", "kind": "Person - Investigative Reporter", "description": "Sharp local journalist tracking pension irregularities who does not yet know Mr. Gray is Felix Hart."}
+  ],
   "setting": {
     "period": "Present day",
     "places": ["Marrowbridge Archive", "Marrowbridge Town Hall"],
     "world_type": "realist",
+    "description": "A damp working port authority where salt fog, heavy acoustic oak doors, stamped pink transfer slips, and municipal audit clocks dictate who holds leverage.",
     "rules_of_the_world": [
       "The Archive vault requires two authorized staff signatures to open.",
       "The Archive main door is solid acoustic oak; once latched, speech inside cannot be heard from the corridor."
     ]
+  },
+  "pov": {
+    "person": "third_limited",
+    "narrators": 1,
+    "tense": "present",
+    "screenplay_focalization": "camera_objective_with_ensemble_tracking"
   },
   "style": {
     "register": "vernacular",

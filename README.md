@@ -1,8 +1,8 @@
 # Long-Form StoryTree
 
-> **[Live Interactive StoryTree & HBO Screenplay Explorer (GitHub Pages)](https://christophschuhmann.github.io/longform-storytree/)** · **[Plain-English Architecture Guide](https://christophschuhmann.github.io/longform-storytree/GUIDE.html)** · **[Showcase Series: *The Red Milestone* (Full 8-Episode Season 1)](series/red_milestone/README.md)**
+> **[Live Multi-Series StoryTree & Screenplay Explorer (GitHub Pages)](https://laion-ai.github.io/longform-storytree/)** · **[Plain-English Architecture Guide](https://laion-ai.github.io/longform-storytree/GUIDE.html)** · **[Scaling to 10–50+ Series (`orchestrator/`)](docs/SCALING_ARCHITECTURE.md)** · **[Showcase Series: *The Red Milestone* (Full 8-Episode Season 1)](series/red_milestone/README.md)**
 
-**An agentic harness, schema specification, craft playbook, anti-cliché naming/trope guard (`G34`), and deterministic W/M/N state/ToM engine for planning and writing multi-season TV series (HBO-style prestige screenplays by default) and long-form novel series — and for generating 500k–800k+ token long-context Theory-of-Mind (MMB-48) benchmarks.**
+**An agentic harness, original-StoryTree-faithful Series & Season Root specification, craft playbook, silent anti-cliché guard (`G34`), deterministic W/M/N state/ToM engine, and multi-series API fleet orchestrator (`10–50+` series) for planning and writing multi-season TV series (HBO-style prestige screenplays by default) and long-form novel series — and for generating 500k–800k+ token long-context Theory-of-Mind (MMB-48) benchmarks.**
 
 Long-Form StoryTree merges two foundations:
 

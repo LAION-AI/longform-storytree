@@ -39,9 +39,12 @@ Long-form series need BOTH macro season vision and episode-by-episode granularit
 3. **Every World Fact Must Be Consumed.** Explain a law, technology, institution, or local rule ONLY when it is about to matter — and ensure a later event actually uses it. Unconsumed world lore is padding.
 4. **Gloss Jargon at First Use.** Any coined term, institutional title, or codeword gets a one-clause gloss on first mention.
 5. **Processing Fluency (Zero Backtracking).** Readable in one pass at reading speed: no backward-resolving pronouns, no character named before they are introduced in context, no overloaded list exceeding working memory.
-6. **Show Protagonist Identification Value in Action.** Demonstrate both the `admire` half and the `open_the_heart` half via concrete moments in Episode 1, not trait labels.
-7. **Plant Asymmetries Early for Long-Context ToM.** Explicitly note in the episode exposés *who knows what and who does NOT know* at major turning points — this guarantees rich dramatic irony across episodes for both drama quality and the MMB-48 benchmark.
-8. **Strict Anti-Cliché Naming & Worldbuilding (`G34`).** Respect `series_root.onomastic_palette` and `structural_antitheses` (`reference/anti_cliche_naming_and_tropes.md`). Never introduce banned LLM promptonyms (*Vance, Elara, Thorne, Mercer, Kael, Cassian, Corvus*) or fantasy-slop compounds (*obsidian, iron spire, hollow crown, Three Seals*).
+6. **Construct Directly from Story Root Drivers (`audiences`, `identification_value`, `human_experience_dilemmas`).**
+   - Every Episode 1 opening MUST stage both the `identification_value.opening_vulnerability` (the recognizable human wound) AND `identification_value.admirable_strength` in concrete action, showing their `connection`.
+   - Every major movement across the Season Exposé and Episode Exposés MUST actively test the `human_experience_dilemmas` from *both* defensible sides (`side_a` and `side_b`) through conflicting characters rather than preaching one answer.
+   - Each target group in `audiences[]` MUST receive concrete payoffs matching its `reader_promise`.
+7. **Plant Asymmetries Early for Long-Context Continuity & Dramatic Irony.** Explicitly record in the episode exposés *who knows what and who does NOT know* at major turning points so dramatic irony compounds naturally across episodes.
+8. **Silent Anti-Cliché Naming & Worldbuilding (`G34`).** Silently follow `reference/anti_cliche_naming_and_tropes.md` (grounded names, tactile materials, non-obvious causal plots) without referencing anti-cliché rules in the story text.
 
 ---
 
