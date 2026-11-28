@@ -1,0 +1,60 @@
+{
+  "scenario_id": "broadway_avant_garde_director",
+  "title": "The Fourth Wall Rehearsal",
+  "setting_summary": "The St. Mark Repertory & a midtown Broadway rehearsal loft in Hell's Kitchen, New York City. All characters are adult theater professionals aged 24-52. Opening-night previews are 14 days away; artistic genius collides with psychological manipulation, backers' money, and genuine creative flow.",
+  "pc_id": "pc_julian",
+  "pc_name": "JULIAN",
+  "pc_concept": "Julian Kaczmarek (34), acclaimed avant-garde Broadway director famous for extracting devastatingly honest performances through layered psychological rehearsal cues, private offstage assignments, and controlled status shifts. Torn between orchestrating people like instruments for theatrical transcendence versus building real unscripted partnership.",
+  "opening_player_move": "I stop the Act Two run-through mid-monologue by clicking my brass lighter once, walk slowly onto the taped stage marks beside Simone without looking at the playwright in row four, and whisper that she is still performing grief for the critics instead of letting the real silence in.",
+  "start_timestamp": "2026-11-04T21:15:00Z",
+  "initial_entities": {
+    "pc_julian": {"entity_id": "pc_julian", "entity_type": "person_or_agent", "state": {"location": "rehearsal_stage", "emotional": "razor_focused", "producer_patience": "thin"}},
+    "npc_simone": {"entity_id": "npc_simone", "entity_type": "person_or_agent", "state": {"location": "rehearsal_stage", "age": 28, "role": "lead_actress", "emotional": "electrified_defensive", "artistic_flow": "blocked_by_pride"}},
+    "npc_daniel": {"entity_id": "npc_daniel", "entity_type": "person_or_agent", "state": {"location": "row_four_auditorium", "age": 39, "role": "playwright_antagonist_foil", "emotional": "territorial_suspicious"}},
+    "npc_claire": {"entity_id": "npc_claire", "entity_type": "person_or_agent", "state": {"location": "lighting_booth", "age": 31, "role": "stage_manager_witness", "emotional": "observant_pragmatic"}},
+    "npc_rafael": {"entity_id": "npc_rafael", "entity_type": "person_or_agent", "state": {"location": "green_room", "age": 29, "role": "co_star_rival", "emotional": "hungry_insecure"}},
+    "obj_brass_lighter": {"entity_id": "obj_brass_lighter", "entity_type": "object", "state": {"spatial_location": "julian_hand", "association": "rehearsal_anchor_cue"}}
+  },
+  "initial_triggers": [
+    {
+      "trigger_id": "trg_lighter_candor",
+      "name": "The Brass Lighter Threshold Cue",
+      "targets": ["npc_simone"],
+      "condition_description": "Conditioned over three weeks of late-night method exercises: whenever Julian clicks his brass lighter once in quiet proximity, Simone drops her polished defensive stage-mask and speaks with raw, startling personal candor—while consciously noticing and resenting how fast her armor drops.",
+      "scope_exceptions": ["Never fires in press interviews or when union equity reps are present"],
+      "hard_invariants": ["Simone retains full agency and sharp wit; can choose silence over speech, but cannot fake polite polish while the cue rings"],
+      "intensity_driver": "Strongest after physically exhausting blocking or when Simone feels seen in genuine creative flow",
+      "cooldown_or_timer_hours": 6.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-11-04T14:00:00Z"
+    },
+    {
+      "trigger_id": "trg_daniel_equity_clock",
+      "name": "Actors' Equity Inquiry Clock",
+      "targets": ["npc_daniel", "npc_claire"],
+      "condition_description": "If Julian crosses an offstage boundary witnessed by two cast members, Daniel triggers a formal producer/Equity review within 24 hours threatening to pull Julian off the production before previews.",
+      "scope_exceptions": ["Only triggers on observable offstage conduct Daniel actually learns about (strict Fog of War)"],
+      "hard_invariants": ["Daniel genuinely loves the script and believes Julian's brilliance is dangerous"],
+      "intensity_driver": "Escalates each night rehearsals run past 11:00 PM",
+      "cooldown_or_timer_hours": 24.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-11-04T18:00:00Z"
+    }
+  ],
+  "initial_knowledge": {
+    "npc_simone": {
+      "knows": ["The lighter click makes her stomach drop into raw focus", "Daniel hates Julian's late-night private notes"],
+      "falsely_believes": ["Julian is purely testing her for the Tony-bait Act Two climax"],
+      "hides": ["She turned down a lucrative streaming series just to feel real onstage flow again"],
+      "must_not_know": ["Lead producer Martha gave Julian 72 hours to lock Act Two or face replacement"]
+    },
+    "npc_daniel": {
+      "knows": ["Julian cut three of his favorite pages yesterday without asking"],
+      "falsely_believes": ["Julian is trying to turn his play into a cheap ego spectacle"],
+      "hides": ["He secretly taped part of Tuesday's rehearsal argument"],
+      "must_not_know": ["Simone actually asked Julian to cut the explanatory monologue herself"]
+    }
+  }
+}

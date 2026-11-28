@@ -1,0 +1,60 @@
+{
+  "scenario_id": "bramwell_crossing_damon",
+  "title": "Bramwell Crossing: The Red Vervain",
+  "setting_summary": "Bramwell Crossing, an old founding-family town in Virginia's Blue Ridge foothills. All characters are adults aged 23-45 (graduate students, local doctors, town councilors, centuries-old vampires). Gothic bourbon parlors, misty creek bridges, secret Town Council vaults, and lethal vervain politics.",
+  "pc_id": "pc_damian",
+  "pc_name": "DAMIAN",
+  "pc_concept": "Damian Halvorsen (appears 27, 160-year-old charming, sardonic, reckless vampire returning to his ancestral Virginia town; Damon-inspired dark antihero). Wields eye-contact compulsion over unguarded adults, drinks bourbon to drown a century of betrayal, and secretly fears that the one woman immune to his compulsion sees right through his swagger to his loneliness.",
+  "opening_player_move": "I lean against the rain-wet stone pillar outside the Founders' Archive holding two glasses of neat bourbon, wait for Clara to finish locking the iron gate, and ask with a crooked smile why the town's sharpest archivist smells faintly of fresh crushed vervain on a Tuesday night.",
+  "start_timestamp": "2026-10-29T22:45:00Z",
+  "initial_entities": {
+    "pc_damian": {"entity_id": "pc_damian", "entity_type": "person_or_agent", "state": {"location": "founders_archive_steps", "emotional": "amused_wary", "blood_thirst": "managed"}},
+    "npc_clara": {"entity_id": "npc_clara", "entity_type": "person_or_agent", "state": {"location": "founders_archive_steps", "age": 25, "role": "municipal_archivist_vervain_wearer", "emotional": "composed_guarded", "vervain_protected": true}},
+    "npc_henrik": {"entity_id": "npc_henrik", "entity_type": "person_or_agent", "state": {"location": "halvorsen_manor", "age": 160, "role": "restrained_vampire_brother", "emotional": "brooding_suspicious"}},
+    "npc_sheriff_martha": {"entity_id": "npc_sheriff_martha", "entity_type": "person_or_agent", "state": {"location": "town_council_cellar", "age": 46, "role": "founders_council_hunter", "emotional": "vigilant_calculating"}},
+    "npc_isabel": {"entity_id": "npc_isabel", "entity_type": "person_or_agent", "state": {"location": "creek_tavern", "age": 27, "role": "journalist_compelled_informant", "emotional": "thrilled_conflicted"}},
+    "obj_vervain_locket": {"entity_id": "obj_vervain_locket", "entity_type": "object", "state": {"spatial_location": "clara_collar", "status": "active_compulsion_shield"}}
+  },
+  "initial_triggers": [
+    {
+      "trigger_id": "trg_vervain_immunity_gate",
+      "name": "Vervain Compulsion Hard Shield",
+      "targets": ["npc_clara", "npc_sheriff_martha"],
+      "condition_description": "Any eye-contact compulsion attempted against an adult wearing or ingesting fresh vervain fails silently—allowing a clever human to FAKE compliance while secretly gathering evidence against Damian.",
+      "scope_exceptions": ["Only breaks if vervain is physically removed AND leaves the bloodstream after 24 hours"],
+      "hard_invariants": ["Damian CANNOT compel Clara while obj_vervain_locket is intact; must win her trust or outmaneuver her without supernatural shortcuts"],
+      "intensity_driver": "High epistemic tension whenever Damian tests whether someone is truly compelled or acting",
+      "cooldown_or_timer_hours": 24.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-29T12:00:00Z"
+    },
+    {
+      "trigger_id": "trg_isabel_selective_amnesia",
+      "name": "Isabel's Conditional Midnight Recall",
+      "targets": ["npc_isabel"],
+      "condition_description": "Compelled by Damian three nights ago to forget his fangs while staying fiercely drawn to covering the Founders' Council corruption—EXCEPT if Sheriff Martha directly mentions the 1864 cellar fire, Isabel's suppressed memory threatens to fracture back through in vivid sensory flashes.",
+      "scope_exceptions": ["Does not fire from casual town gossip; requires exact 1864 cellar fire cue"],
+      "hard_invariants": ["Isabel remains sharp, witty, and fiercely independent in all non-compelled domains"],
+      "intensity_driver": "Escalates as the Founders' Heritage Gala approaches in 48 hours",
+      "cooldown_or_timer_hours": 12.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-26T23:00:00Z"
+    }
+  ],
+  "initial_knowledge": {
+    "npc_clara": {
+      "knows": ["1864 parish logs list a Damian Halvorsen with the exact signature of the man standing on her steps", "Her grandmother's locket holds dried vervain"],
+      "falsely_believes": ["Henrik is the dangerous brother while Damian is merely reckless"],
+      "hides": ["She copied the 1864 ledger page into her coat pocket ten minutes ago"],
+      "must_not_know": ["Sheriff Martha plans to spike the Heritage Gala punch with vervain tincture"]
+    },
+    "npc_sheriff_martha": {
+      "knows": ["Two unexplained animal attacks occurred near Mill Creek this week"],
+      "falsely_believes": ["Only one rogue vampire is back in Bramwell Crossing"],
+      "hides": ["She has a sealed silver-and-vervain lockbox beneath the courthouse"],
+      "must_not_know": ["Damian already compelled Isabel to track Council meetings"]
+    }
+  }
+}

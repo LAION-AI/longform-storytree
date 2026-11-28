@@ -1,0 +1,60 @@
+{
+  "scenario_id": "appalachian_graduate_fellowship",
+  "title": "The Alder Ridge Seminar",
+  "setting_summary": "Alder Ridge College, an insular hilltop graduate humanities campus in Vermont's Green Mountains. All characters are adults aged 23-38. Autumn fog, slate residence halls, seminar lounges, and private field journals.",
+  "pc_id": "pc_konrad",
+  "pc_name": "KONRAD",
+  "pc_concept": "Konrad Lindner (26, posing as a visiting comparative-psychology doctoral fellow; secretly possesses subtle acoustic-cadence conditioning skill that nudges adult subjects' incentives while leaving their analytical mind intact). Torn between treating the hall as an exhilarating chess-board and the unnerving pull of genuine intellectual fellowship.",
+  "opening_player_move": "I set two black coffees on the seminar library table beside Miriam's open field-notes journal—the exact roast she never told me she drinks—and ask calmly why her latest chapter treats human autonomy as a statistical artifact.",
+  "start_timestamp": "2026-10-15T19:30:00Z",
+  "initial_entities": {
+    "pc_konrad": {"entity_id": "pc_konrad", "entity_type": "person_or_agent", "state": {"location": "seminar_library", "emotional": "composed_curious", "cover_intact": true}},
+    "npc_miriam": {"entity_id": "npc_miriam", "entity_type": "person_or_agent", "state": {"location": "seminar_library", "age": 25, "role": "anthropology_phd_fellow", "emotional": "sharp_guarded", "trust_in_konrad": "cautious_intrigued"}},
+    "npc_nora": {"entity_id": "npc_nora", "entity_type": "person_or_agent", "state": {"location": "grad_lounge", "age": 24, "role": "economics_fellow_rival", "emotional": "ambitious_restless", "secret_interest": "behavioral_persuasion"}},
+    "npc_tobias": {"entity_id": "npc_tobias", "entity_type": "person_or_agent", "state": {"location": "ridge_trail", "age": 26, "role": "law_fellow_confidant", "emotional": "earnest_protective"}},
+    "npc_prof_gert": {"entity_id": "npc_prof_gert", "entity_type": "person_or_agent", "state": {"location": "dean_office", "age": 54, "role": "ethics_board_chair_antagonist", "emotional": "suspicious_methodical"}},
+    "obj_field_journal": {"entity_id": "obj_field_journal", "entity_type": "object", "state": {"spatial_location": "seminar_library_table", "owner": "npc_miriam", "entries_count": 14}}
+  },
+  "initial_triggers": [
+    {
+      "trigger_id": "trg_sisyphus_curiosity",
+      "name": "The Unfinished Hypothesis Loop",
+      "targets": ["npc_miriam"],
+      "condition_description": "Whenever Miriam feels tempted to abandon her self-observation experiment or report anomalies to Professor Gert, a sharp intellectual curiosity flare makes solving the paradox herself feel irresistibly urgent—while leaving her analytical skepticism 100% intact.",
+      "scope_exceptions": ["Does not suppress fear if physical danger appears", "Does not stop her from confiding partial doubts to Tobias"],
+      "hard_invariants": ["Miriam retains full critical intellect and journals every anomaly honestly", "Cannot be dissolved without explicit counter-cue"],
+      "intensity_driver": "Spikes whenever Konrad leaves a sentence half-finished or offers an unexpected act of quiet competence",
+      "cooldown_or_timer_hours": 12.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-15T06:00:00Z"
+    },
+    {
+      "trigger_id": "trg_nora_proxy_pride",
+      "name": "Rival Prestige Escalator",
+      "targets": ["npc_nora"],
+      "condition_description": "When Nora sees Miriam receiving academic or social attention, Nora's pride drives her to experiment with persuasion techniques on fellow grad students while publicly dismissing them as childish.",
+      "scope_exceptions": ["Inactive during formal faculty evaluations"],
+      "hard_invariants": ["Nora genuinely believes the impulse is entirely her own ambition"],
+      "intensity_driver": "Amplifies whenever Nora overhears praise of Miriam's seminar paper",
+      "cooldown_or_timer_hours": 24.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-14T18:00:00Z"
+    }
+  ],
+  "initial_knowledge": {
+    "npc_miriam": {
+      "knows": ["Konrad arrived from Zurich two weeks ago", "Her own focus has fluctuated oddly since Tuesday's seminar"],
+      "falsely_believes": ["Her sudden restlessness is pure dissertation burnout"],
+      "hides": ["Three pages in her journal suspecting someone in the hall is running an undeclared social experiment"],
+      "must_not_know": ["Konrad planted a cadence cue during Tuesday's coffee talk", "Professor Gert already requested Konrad's Zurich transcripts"]
+    },
+    "npc_prof_gert": {
+      "knows": ["Konrad's Zurich fellowship dates have a six-month discrepancy"],
+      "falsely_believes": ["Konrad is merely exaggerating his CV"],
+      "hides": ["He emailed Zurich's registrar this morning; reply arrives in 48 hours"],
+      "must_not_know": ["Konrad's behavioral conditioning techniques"]
+    }
+  }
+}

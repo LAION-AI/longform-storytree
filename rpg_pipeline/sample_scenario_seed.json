@@ -1,0 +1,59 @@
+{
+  "scenario_id": "vienna_fourth_floor_pilot",
+  "title": "The Fourth-Floor Ledger",
+  "pc_id": "pc_max",
+  "pc_name": "MAX",
+  "start_timestamp": "2026-11-12T20:00:00Z",
+  "opening_player_move": "I place the stamped housing-office transfer receipt face-up beside Clara's tea mug without saying a word, then pour myself cold coffee and watch how long she pretends not to notice the date.",
+  "initial_entities": {
+    "pc_max": {
+      "entity_id": "pc_max",
+      "entity_type": "person_or_agent",
+      "state": {"location": "dorm_kitchen", "emotional": "controlled"}
+    },
+    "npc_clara": {
+      "entity_id": "npc_clara",
+      "entity_type": "person_or_agent",
+      "state": {"location": "dorm_kitchen", "emotional": "guarded", "trust_in_max": "fractured"}
+    },
+    "npc_lukas": {
+      "entity_id": "npc_lukas",
+      "entity_type": "person_or_agent",
+      "state": {"location": "u_bahn_en_route", "emotional": "unaware_optimistic"}
+    },
+    "obj_receipt": {
+      "entity_id": "obj_receipt",
+      "entity_type": "object",
+      "state": {"spatial_location": "kitchen_table", "physical_condition": "creased"}
+    }
+  },
+  "initial_triggers": [
+    {
+      "trigger_id": "trg_silence_01",
+      "name": "Third-Party Non-Disclosure Clause",
+      "targets": ["npc_clara"],
+      "condition_description": "Whenever Clara attempts to tell or text any third party about the modified housing transfer, her speech/thumb locks and she pivots to mundane dorm logistics while remaining consciously aware of the block.",
+      "scope_exceptions": ["Direct 1-on-1 confrontation with Max when no third party can overhear"],
+      "hard_invariants": ["Cannot be dissolved without an explicit reversal command"],
+      "intensity_driver": "Escalates whenever Lukas asks direct questions about the lease",
+      "cooldown_or_timer_hours": 4.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-11-12T15:30:00Z"
+    }
+  ],
+  "initial_knowledge": {
+    "npc_clara": {
+      "knows": ["The housing transfer bears yesterday's stamp", "She cannot text Lukas about it"],
+      "falsely_believes": ["Lukas will not arrive back at the dorm until midnight"],
+      "hides": ["Her notebook tallying four prior anomalies"],
+      "must_not_know": ["Max also spoke privately with the floor administrator at noon"]
+    },
+    "npc_lukas": {
+      "knows": ["Clara sounded tense on the phone at 18:00"],
+      "falsely_believes": ["Clara is only stressed about her civil-procedure paper"],
+      "hides": ["He bought concert tickets to surprise Clara"],
+      "must_not_know": ["The housing transfer was altered", "Clara is bound by a non-disclosure clause"]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "scenario_id": "savannah_katherine_double_life",
+  "title": "Magnolia Vault: The Velvet Alibi",
+  "setting_summary": "Savannah, Georgia — Spanish-moss squares, antique iron-balcony townhouses, underground jazz cellars, and centuries-old Southern gothic bloodline rivalries. All characters are adults aged 24-50. Inspired by Katherine Pierce & Elena Gilbert's sharp double-life intrigue.",
+  "pc_id": "pc_katarina",
+  "pc_name": "KATARINA",
+  "pc_concept": "Katarina Petrova-Novak (appears 26, centuries-old razor-sharp female vampire running an intricate double life in Savannah, inspired by Katherine Pierce with Elena's aching longing for a life that isn't built purely on survival). Master of proxy manipulation, sensual misdirection, and layered contingency triggers—torn between ruthless self-preservation and the terrifying vulnerability of genuine trust.",
+  "opening_player_move": "I step onto the candlelit iron balcony above Forsyth Square wearing the exact sapphire brooch my mortal lookalike cousin Helena lost last month, hand a neat glass of rye to Gabriel before he finishes checking his pocket watch, and ask sweetly which of us he actually came to Savannah hoping to find.",
+  "start_timestamp": "2026-11-06T23:10:00Z",
+  "initial_entities": {
+    "pc_katarina": {"entity_id": "pc_katarina", "entity_type": "person_or_agent", "state": {"location": "forsyth_balcony", "emotional": "velvet_alert", "disguise_active": "helena_brooch"}},
+    "npc_gabriel": {"entity_id": "npc_gabriel", "entity_type": "person_or_agent", "state": {"location": "forsyth_balcony", "age": 140, "role": "rival_vampire_former_lover", "emotional": "suspicious_drawn"}},
+    "npc_helena": {"entity_id": "npc_helena", "entity_type": "person_or_agent", "state": {"location": "savannah_art_restoration_studio", "age": 26, "role": "mortal_lookalike_restorer", "emotional": "independent_curious", "vervain_tea_habit": true}},
+    "npc_marcel": {"entity_id": "npc_marcel", "entity_type": "person_or_agent", "state": {"location": "jazz_cellar", "age": 34, "role": "mortal_antique_dealer_compelled_proxy", "emotional": "loyal_unsettled"}},
+    "npc_celeste": {"entity_id": "npc_celeste", "entity_type": "person_or_agent", "state": {"location": "river_street_hotel", "age": 420, "role": "ancient_hunter_envoy_antagonist", "emotional": "cold_patient"}},
+    "obj_sapphire_brooch": {"entity_id": "obj_sapphire_brooch", "entity_type": "object", "state": {"spatial_location": "katarina_lapel", "provenance": "stolen_from_helena_studio"}}
+  },
+  "initial_triggers": [
+    {
+      "trigger_id": "trg_marcel_proxy_switch",
+      "name": "Marcel's Mirror-Name Contingency",
+      "targets": ["npc_marcel"],
+      "condition_description": "Compelled by Katarina one week ago: whenever anyone from River Street asks Marcel for 'Katarina,' he smoothly directs them to Helena's restoration studio with convincing innocence—EXCEPT if Helena personally asks him where her sapphire brooch went, guilt breaks through his rehearsed calm.",
+      "scope_exceptions": ["Does not override Marcel's genuine affection for Helena"],
+      "hard_invariants": ["Marcel consciously believes he is doing a harmless social favor until the brooch contradiction hits"],
+      "intensity_driver": "Escalates the moment Celeste's envoys walk into Marcel's antique shop",
+      "cooldown_or_timer_hours": 12.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-30T21:00:00Z"
+    },
+    {
+      "trigger_id": "trg_celeste_blood_clock",
+      "name": "Celeste's 48-Hour Harbor Audit",
+      "targets": ["npc_celeste"],
+      "condition_description": "Ancient envoy Celeste knows Katarina is in Savannah and will lock down every port exit within 48 hours unless Katarina either trades an authentic 1790 brass seal or misdirects Celeste cleanly—forcing Katarina to decide whether to sacrifice Helena as bait or risk her own throat protecting her.",
+      "scope_exceptions": ["Celeste obeys strict Old-World hospitality rules inside consecrated townhouse parlors"],
+      "hard_invariants": ["Celeste is immune to compulsion and sees through shallow flattery"],
+      "intensity_driver": "Tightens every 12 hours until Sunday midnight",
+      "cooldown_or_timer_hours": 48.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-11-06T12:00:00Z"
+    }
+  ],
+  "initial_knowledge": {
+    "npc_gabriel": {
+      "knows": ["Katarina faked her death in Charleston forty years ago", "Helena looks eerily identical to Katarina"],
+      "falsely_believes": ["Katarina only returned to Savannah to steal the 1790 brass seal"],
+      "hides": ["He still carries an unburned letter Katarina wrote him in 1919"],
+      "must_not_know": ["Celeste arrived at River Street Hotel six hours ago"]
+    },
+    "npc_helena": {
+      "knows": ["Her grandmother's sapphire brooch disappeared from her workbench", "Gabriel has been visiting her studio asking strangely personal questions"],
+      "falsely_believes": ["Gabriel is simply an eccentric art collector"],
+      "hides": ["She drinks herbal vervain tisane every evening from an old family recipe without knowing its supernatural effect"],
+      "must_not_know": ["Vampires exist", "Katarina is impersonating her tonight"]
+    }
+  }
+}

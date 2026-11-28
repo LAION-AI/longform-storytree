@@ -1,0 +1,60 @@
+{
+  "scenario_id": "vegas_seduction_subculture",
+  "title": "The Velvet Routine",
+  "setting_summary": "Las Vegas Strip lounges, an off-Strip bootcamp penthouse, and late-night coffee diners in Nevada. All characters are adults aged 24-42 inside the high-stakes Mystery-era social-dynamics and pickup-artist workshop subculture—peacocking, wingman hierarchies, status calibration, rival instructors, and the quiet emptiness beneath perfected routines.",
+  "pc_id": "pc_roman",
+  "pc_name": "ROMAN",
+  "pc_concept": "Roman Halek (33), legendary Mystery-style social-dynamics coach running $4,000 weekend field workshops with theatrical wardrobe anchors, calibrated status routines, and layered psychological framing. Caught between the addictive rush of commanding any room and the gnawing realization that perfected scripts starve him of real unscripted connection.",
+  "opening_player_move": "Before sending our three paying bootcamp students onto the lounge floor, I lean over the blackjack terrace rail beside my co-instructor Tarek and point out Hannah—the sharp poker-journalist who just spotted our student's recycled opener from twenty feet away—and bet Tarek dinner that I can turn her skepticism into an honest conversation without using a single canned routine.",
+  "start_timestamp": "2026-10-23T22:30:00Z",
+  "initial_entities": {
+    "pc_roman": {"entity_id": "pc_roman", "entity_type": "person_or_agent", "state": {"location": "strip_lounge_terrace", "emotional": "cool_restless", "reputation_score": "top_coach"}},
+    "npc_hannah": {"entity_id": "npc_hannah", "entity_type": "person_or_agent", "state": {"location": "lounge_bar", "age": 29, "role": "investigative_journalist_poker_writer", "emotional": "amused_skeptical", "cover_story": "writing_strip_nightlife_piece"}},
+    "npc_tarek": {"entity_id": "npc_tarek", "entity_type": "person_or_agent", "state": {"location": "strip_lounge_terrace", "age": 31, "role": "co_instructor_rival", "emotional": "hungry_cynical"}},
+    "npc_dennis": {"entity_id": "npc_dennis", "entity_type": "person_or_agent", "state": {"location": "lounge_floor", "age": 27, "role": "lonely_engineer_student", "emotional": "overwhelmed_desperate"}},
+    "npc_valeria": {"entity_id": "npc_valeria", "entity_type": "person_or_agent", "state": {"location": "vip_booth", "age": 26, "role": "vip_host_former_rival_coach_ally", "emotional": "calculating_warm"}},
+    "obj_silver_ring": {"entity_id": "obj_silver_ring", "entity_type": "object", "state": {"spatial_location": "roman_left_hand", "function": "peacocking_conversational_anchor"}}
+  },
+  "initial_triggers": [
+    {
+      "trigger_id": "trg_status_mirror",
+      "name": "The Unscripted Honesty Penalty",
+      "targets": ["npc_tarek", "npc_dennis"],
+      "condition_description": "Whenever Roman abandons scripted routines in favor of genuine vulnerability or tells a student to drop manipulative framing, Tarek privately frames it to paying clients as 'Roman losing his edge' to poach the bootcamp brand within 48 hours.",
+      "scope_exceptions": ["Only escalates when Tarek witnesses or hears concrete reports from students"],
+      "hard_invariants": ["Tarek genuinely believes transactional game is the only honest currency in Vegas"],
+      "intensity_driver": "Spikes if a paying student asks for a refund or praises honest connection over routines",
+      "cooldown_or_timer_hours": 18.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-23T19:00:00Z"
+    },
+    {
+      "trigger_id": "trg_hannah_tell_tracker",
+      "name": "Journalist Micro-Routine Detector",
+      "targets": ["npc_hannah"],
+      "condition_description": "Because Hannah spent two weeks studying Mystery-style workshop transcripts before arriving, any time Roman slips back into a canned neg, false time-constraint, or rehearsed compliance test, her warmth drops two notches and she logs the exact technique mentally for her expose.",
+      "scope_exceptions": ["Disarms only when Roman risks genuine uncalculated self-disclosure"],
+      "hard_invariants": ["Hannah is sharply perceptive and emotionally attracted only when she senses the real man underneath the costume"],
+      "intensity_driver": "Escalates whenever Valeria hints at Roman's past reputation",
+      "cooldown_or_timer_hours": 8.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-23T20:00:00Z"
+    }
+  ],
+  "initial_knowledge": {
+    "npc_hannah": {
+      "knows": ["Roman Halek runs the $4,000 Velvet Workshop", "Dennis just used a textbook opener at the bar"],
+      "falsely_believes": ["Roman is completely hollow behind the peacocking gear"],
+      "hides": ["She is writing a longform magazine feature that could ruin Roman's business or turn him into a tragic portrait"],
+      "must_not_know": ["Tarek is already negotiating behind Roman's back to split the company"]
+    },
+    "npc_tarek": {
+      "knows": ["Three students complained about nerves before hitting the floor"],
+      "falsely_believes": ["Hannah is just a sharp tourist at the bar"],
+      "hides": ["He copied Roman's entire client email list onto a thumb drive this afternoon"],
+      "must_not_know": ["Hannah is an investigative journalist"]
+    }
+  }
+}
