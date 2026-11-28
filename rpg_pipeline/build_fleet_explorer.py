@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """
-Cross-audit all 5 long-form Text-RPG Rollouts (Season 1, 64 beats each = 320 beats)
-and build modular JSON data bundles + interactive Fleet Explorer for GitHub Pages.
+Cross-audit all 5 long-form Text-RPG Rollouts (any season/beat count)
+and build modular JSON data bundles + interactive Fleet Explorer for GitHub Pages,
+complete with formatted Storyteller System Prompt v2, Player Persona specification,
+and per-world t=0 Scenario Premise / Opening Setup (Auftakt).
 """
 
 from __future__ import annotations
@@ -14,9 +16,12 @@ from typing import Any, Dict, List
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 
+from rpg_pipeline.player_personas import PERSONA_LIBRARY  # noqa: E402
 from rpg_pipeline.state_engine import RPGStateEngine  # noqa: E402
 
 ROLLOUTS_DIR = REPO_ROOT / "rpg_rollouts"
+SEEDS_DIR = ROLLOUTS_DIR / "seeds"
+PROMPT_PATH = REPO_ROOT / "rpg_pipeline" / "prompts" / "storyteller_system_v2.txt"
 DOCS_DIR = REPO_ROOT / "docs"
 DOCS_DATA_DIR = DOCS_DIR / "data" / "rpg_rollouts"
 
@@ -59,8 +64,61 @@ SCENARIO_META = [
 ]
 
 
+def _latest_handoff(sdir: pathlib.Path) -> tuple[str, str]:
+    handoffs = sorted(sdir.glob("chunk_*_handoff.md"))
+    if not handoffs:
+        return "", ""
+    latest = handoffs[-1]
+    return latest.name, latest.read_text(encoding="utf-8")
+
+
 def audit_and_export() -> Dict[str, Any]:
     DOCS_DATA_DIR.mkdir(parents=True, exist_ok=True)
+
+    system_prompt_text = PROMPT_PATH.read_text(encoding="utf-8")
+    persona = PERSONA_LIBRARY["intellectual_mind_control_fan"].to_dict()
+
+    prompt_spec = {
+        "system_prompt_path": "rpg_pipeline/prompts/storyteller_system_v2.txt",
+        "system_prompt_version": "Storyteller Engine v2 (Dramaturgy + W/M/N + Trigger State)",
+        "system_prompt_raw": system_prompt_text,
+        "player_persona": persona,
+        "pipeline_highlights": [
+            {
+                "step": "Hard Firewall & Format",
+                "title": "PC-Agency Firewall & Single-JSON Output",
+                "summary": "The Storyteller controls all NPCs, institutions, clocks, objects, and hidden triggers, while NEVER inventing PC dialogue, thoughts, decisions, or touches. Every turn advances a monotonic ISO clock and emits one validated JSON object.",
+            },
+            {
+                "step": "Step 1 · author_simulation",
+                "title": "Dramaturgy Pulse, Active Trigger Audit & Fog of War",
+                "summary": "Locks beat function, escalation pattern, Mamet test, value-charge flip, active opposition clock, strict causal 'because/therefore' chains, nested 3rd-order Theory of Mind, and explicit auditing of every active conditional trigger.",
+            },
+            {
+                "step": "Step 2 · anti_cliche_simulation",
+                "title": "Branching Anti-Cliché & Voice-Swap Discipline",
+                "summary": "Forces rejection of predictable LLM reactions, enforces attribution-free character voice fingerprints, and mechanically blocks stock body clichés, AI templates, em-dashes, promptonyms, and rolling lexical tics.",
+            },
+            {
+                "step": "Step 3 · character_simulations",
+                "title": "Inner Worlds & People-Not-Puppets (Present + Absent)",
+                "summary": "Simulates unconscious trigger effects first, mundane whole-life pressures, all 5 senses, associative memories, surface vs. hidden emotions, intentions, internal monologue, and off-screen activity for absent NPCs.",
+            },
+            {
+                "step": "Step 4 · screenplay_beat",
+                "title": "80/20 HBO Screenplay + Inline W/M/N State Changes",
+                "summary": "Writes camera-and-microphone-only dialogue-forward beats (350-500 words, >=80% dialogue, zero private NPC thoughts in script) with inline JSON state_change ops across World (W), Mind (M), and Narrative/Rule (N) layers.",
+            },
+            {
+                "step": "Intimacy & Content Policy",
+                "title": "Consenting Adults (23+) · 50% Soft-Erotic / 50% Fade-to-Black",
+                "summary": "Strictly consenting adults (zero minors, zero disabled characters, zero graphic pornography or assault). Intimate encounters alternate ~50% non-graphic soft-erotic sensual prose and ~50% crisp HBO fade-to-black into aftermath reckoning.",
+            },
+        ],
+    }
+    (DOCS_DATA_DIR / "prompt_spec.json").write_text(
+        json.dumps(prompt_spec, ensure_ascii=False), encoding="utf-8"
+    )
 
     fleet_rollouts: List[Dict[str, Any]] = []
     totals = {
@@ -73,8 +131,8 @@ def audit_and_export() -> Dict[str, Any]:
         "approx_total_tokens": 0,
         "inline_state_changes": 0,
         "triggers_total": 0,
-        "triggers_active_s2": 0,
-        "triggers_expired_s1": 0,
+        "triggers_active": 0,
+        "triggers_retired": 0,
         "entities_total": 0,
         "qa_items": 0,
         "parse_errors": 0,
@@ -83,16 +141,17 @@ def audit_and_export() -> Dict[str, Any]:
 
     for meta in SCENARIO_META:
         sdir = ROLLOUTS_DIR / meta["dir"]
-        eng = RPGStateEngine.load_checkpoint(sdir)
-        assert eng.beat_count == 64, f"{meta['dir']} expected 64 beats, got {eng.beat_count}"
+        seed_path = SEEDS_DIR / f"{meta['dir']}.json"
+        seed = json.loads(seed_path.read_text(encoding="utf-8")) if seed_path.exists() else {}
 
+        eng = RPGStateEngine.load_checkpoint(sdir)
         ws = json.loads((sdir / "world_state.json").read_text(encoding="utf-8"))
         beats = [
             json.loads(line)
             for line in (sdir / "beats.jsonl").read_text(encoding="utf-8").splitlines()
             if line.strip()
         ]
-        assert len(beats) == 64, f"{meta['dir']} beats.jsonl count={len(beats)}"
+        assert eng.beat_count == len(beats), f"{meta['dir']} mismatch beat_count={eng.beat_count} vs jsonl={len(beats)}"
 
         qa_items = [
             json.loads(line)
@@ -100,7 +159,7 @@ def audit_and_export() -> Dict[str, Any]:
             if line.strip()
         ]
         fountain_text = (sdir / "FULL_SCREENPLAY.fountain").read_text(encoding="utf-8")
-        handoff_md = (sdir / "chunk_07_handoff.md").read_text(encoding="utf-8")
+        handoff_name, handoff_md = _latest_handoff(sdir)
 
         em_dashes = fountain_text.count("—")
         assert em_dashes == 0, f"{meta['dir']} has {em_dashes} em-dashes in FULL_SCREENPLAY.fountain"
@@ -146,22 +205,28 @@ def audit_and_export() -> Dict[str, Any]:
         triggers_dict = ws.get("triggers", {})
         triggers_list = list(triggers_dict.values())
         active_t = sum(1 for t in triggers_list if t.get("status") == "active")
-        expired_t = sum(1 for t in triggers_list if t.get("status") != "active")
+        retired_t = sum(1 for t in triggers_list if t.get("status") != "active")
         entities_dict = ws.get("entities", {})
         arc_summaries = ws.get("arc_summaries", [])
         fountain_words = len(fountain_text.split())
+        seasons_done = len(beats) // 64
 
         summary_entry = {
             "dir": meta["dir"],
             "short_label": meta["short_label"],
             "scenario_id": ws.get("scenario_id", meta["dir"]),
             "title": ws.get("title", meta["short_label"]),
-            "pc_id": ws.get("pc_id", ""),
-            "pc_name": ws.get("pc_name", ""),
+            "pc_id": ws.get("pc_id", seed.get("pc_id", "")),
+            "pc_name": ws.get("pc_name", seed.get("pc_name", "")),
             "setting": meta["setting"],
             "subgenre": meta["subgenre"],
             "tagline": meta["tagline"],
+            "setting_summary": seed.get("setting_summary", meta["tagline"]),
+            "pc_concept": seed.get("pc_concept", ""),
+            "opening_player_move": seed.get("opening_player_move", ""),
+            "start_timestamp": seed.get("start_timestamp", beats[0]["in_world_timestamp"]),
             "beats": len(beats),
+            "seasons_completed": seasons_done,
             "clock_start": beats[0]["in_world_timestamp"],
             "clock_end": ws.get("clock_iso", beats[-1]["in_world_timestamp"]),
             "visible_words": vis_words,
@@ -171,25 +236,27 @@ def audit_and_export() -> Dict[str, Any]:
             "approx_total_tokens": int(round(total_notes_words * 1.33)),
             "inline_state_changes": inline_ops,
             "triggers_total": len(triggers_list),
-            "triggers_active_s2": active_t,
-            "triggers_expired_s1": expired_t,
+            "triggers_active": active_t,
+            "triggers_retired": retired_t,
             "entities_count": len(entities_dict),
             "arc_summaries_count": len(arc_summaries),
             "qa_count": len(qa_items),
             "parse_errors": parse_errors,
             "em_dashes": em_dashes,
+            "latest_handoff_file": handoff_name,
             "data_file": f"data/rpg_rollouts/{meta['dir']}.json",
         }
         fleet_rollouts.append(summary_entry)
 
-        # Write per-world modular JSON bundle for instant on-demand loading
         world_bundle = {
             "meta": summary_entry,
+            "scenario_seed": seed,
             "arc_summaries": arc_summaries,
             "triggers": triggers_list,
             "entities": entities_dict,
             "rolling_lexicon_counts": ws.get("rolling_lexicon_counts", {}),
-            "chunk_07_handoff_md": handoff_md,
+            "latest_handoff_file": handoff_name,
+            "latest_handoff_md": handoff_md,
             "beats": compact_beats,
             "qa_items": qa_items,
         }
@@ -204,8 +271,8 @@ def audit_and_export() -> Dict[str, Any]:
         totals["total_words_with_notes"] += total_notes_words
         totals["inline_state_changes"] += inline_ops
         totals["triggers_total"] += len(triggers_list)
-        totals["triggers_active_s2"] += active_t
-        totals["triggers_expired_s1"] += expired_t
+        totals["triggers_active"] += active_t
+        totals["triggers_retired"] += retired_t
         totals["entities_total"] += len(entities_dict)
         totals["qa_items"] += len(qa_items)
         totals["parse_errors"] += parse_errors
@@ -214,12 +281,16 @@ def audit_and_export() -> Dict[str, Any]:
     totals["approx_visible_tokens"] = int(round(totals["visible_words"] * 1.33))
     totals["approx_total_tokens"] = int(round(totals["total_words_with_notes"] * 1.33))
 
+    min_beats = min(r["beats"] for r in fleet_rollouts)
+    max_beats = max(r["beats"] for r in fleet_rollouts)
+    beat_span = f"{min_beats}" if min_beats == max_beats else f"{min_beats}-{max_beats}"
+
     manifest = {
-        "schema_version": "rpg-fleet-manifest-2.0",
+        "schema_version": "rpg-fleet-manifest-2.1",
         "persona": "intellectual_mind_control_fan",
-        "season": "Season 1 Complete (Chunks 1-6 · 64 Beats/World)",
+        "beat_span_per_world": beat_span,
         "intimacy_policy": "Strictly consenting adults (23+); zero minors, zero disabled characters, zero graphic pornography; 50% non-graphic soft-erotic sensual subtext / 50% crisp HBO fade-to-black.",
-        "validation_summary": "320/320 beats verified at 0 errors, 0 warnings, 0 parse errors, 0 em-dashes.",
+        "validation_summary": f"{totals['beats']}/{totals['beats']} beats verified at 0 errors, 0 warnings, 0 parse errors, 0 em-dashes.",
         "totals": totals,
         "rollouts": fleet_rollouts,
     }
@@ -228,8 +299,7 @@ def audit_and_export() -> Dict[str, Any]:
     (DOCS_DATA_DIR / "fleet_manifest.json").write_text(manifest_json, encoding="utf-8")
     (ROLLOUTS_DIR / "fleet_manifest.json").write_text(manifest_json, encoding="utf-8")
 
-    # Write interactive HTML explorer to docs/rpg-rollouts.html and rpg_rollouts/ROLLOUT_EXPLORER.html
-    html = build_explorer_html(manifest)
+    html = build_explorer_html(manifest, prompt_spec)
     (DOCS_DIR / "rpg-rollouts.html").write_text(html, encoding="utf-8")
 
     local_html = html.replace(
@@ -241,15 +311,16 @@ def audit_and_export() -> Dict[str, Any]:
     return manifest
 
 
-def build_explorer_html(manifest: Dict[str, Any]) -> str:
+def build_explorer_html(manifest: Dict[str, Any], prompt_spec: Dict[str, Any]) -> str:
     t = manifest["totals"]
     inline_manifest = json.dumps(manifest, ensure_ascii=False)
+    inline_prompt = json.dumps(prompt_spec, ensure_ascii=False)
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Long-Form Text-RPG Fleet Explorer — 5 Season-1 Worlds · 320 Verified HBO Beats</title>
+<title>Long-Form Text-RPG Fleet Explorer — System Prompt, Premise &amp; {t["beats"]} Verified HBO Beats</title>
 <style>
   :root {{
     --bg: #0b0d13;
@@ -277,7 +348,7 @@ def build_explorer_html(manifest: Dict[str, Any]) -> str:
     background: var(--bg);
     color: var(--ink);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-    line-height: 1.6;
+    line-height: 1.62;
   }}
   header.topbar {{
     background: linear-gradient(125deg, #090b10 0%, #261121 52%, #10242d 100%);
@@ -291,150 +362,72 @@ def build_explorer_html(manifest: Dict[str, Any]) -> str:
     flex-wrap: wrap;
     gap: 12px;
   }}
-  .brand h1 {{
-    margin: 0 0 4px;
-    font-size: 21px;
-    letter-spacing: -0.015em;
-  }}
-  .brand .sub {{
-    color: var(--muted);
-    font-size: 13px;
-    max-width: 900px;
-  }}
-  .nav-links {{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    align-items: center;
-  }}
+  .brand h1 {{ margin: 0 0 4px; font-size: 21px; letter-spacing: -0.015em; }}
+  .brand .sub {{ color: var(--muted); font-size: 13px; max-width: 920px; }}
+  .nav-links {{ display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }}
   .badge {{
-    font-size: 12px;
-    font-weight: 600;
-    padding: 5px 11px;
-    border-radius: 999px;
-    background: rgba(255,255,255,0.08);
-    border: 1px solid rgba(255,255,255,0.18);
-    color: #f8fafc;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
+    font-size: 12px; font-weight: 600; padding: 5px 11px; border-radius: 999px;
+    background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18);
+    color: #f8fafc; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
   }}
   .badge:hover {{ background: rgba(255,255,255,0.16); }}
   .badge.ok {{ background: rgba(16,185,129,0.18); border-color: rgba(52,211,153,0.45); color: #a7f3d0; }}
   .badge.dark {{ background: rgba(139,30,45,0.42); border-color: rgba(244,114,182,0.45); }}
 
-  .kpis {{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 9px;
-    margin-top: 14px;
-  }}
+  .kpis {{ display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; }}
   .kpi {{
-    background: rgba(255,255,255,0.05);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 7px 13px;
-    font-size: 12.5px;
-    color: var(--muted);
+    background: rgba(255,255,255,0.05); border: 1px solid var(--border);
+    border-radius: 8px; padding: 7px 13px; font-size: 12.5px; color: var(--muted);
   }}
   .kpi strong {{ color: var(--gold); font-size: 14.5px; margin-right: 4px; }}
 
   .world-tabs {{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    padding: 12px 26px;
-    background: var(--surface);
-    border-bottom: 1px solid var(--border);
-    position: sticky;
-    top: 0;
-    z-index: 30;
+    display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 26px;
+    background: var(--surface); border-bottom: 1px solid var(--border);
+    position: sticky; top: 0; z-index: 30;
   }}
   .world-tab {{
-    border: 1px solid var(--border);
-    background: var(--surface2);
-    color: var(--ink);
-    padding: 8px 14px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-size: 13px;
-    font-weight: 600;
+    border: 1px solid var(--border); background: var(--surface2); color: var(--ink);
+    padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 13px; font-weight: 600;
     transition: all 0.14s;
   }}
   .world-tab:hover {{ border-color: var(--indigo); }}
-  .world-tab.active {{
-    background: var(--crimson);
-    border-color: var(--crimson);
-    color: #fff;
-  }}
+  .world-tab.active {{ background: var(--crimson); border-color: var(--crimson); color: #fff; }}
+  .world-tab.overview-tab {{ border-color: rgba(245,158,11,0.45); color: #fde68a; }}
+  .world-tab.overview-tab.active {{ background: #b45309; border-color: #f59e0b; color: #fff; }}
 
-  main {{
-    max-width: 1320px;
-    margin: 22px auto 80px;
-    padding: 0 24px;
-  }}
+  main {{ max-width: 1320px; margin: 22px auto 80px; padding: 0 24px; }}
   .panel {{
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 22px 26px;
-    margin-bottom: 18px;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 22px 26px; margin-bottom: 18px;
   }}
   .panel h2 {{ margin: 0 0 6px; font-size: 21px; }}
   .panel h3 {{ margin: 18px 0 10px; font-size: 15.5px; color: #f6e7c8; border-bottom: 1px solid var(--border); padding-bottom: 5px; }}
   .muted {{ color: var(--muted); font-size: 13.5px; }}
 
-  .subtabs {{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: 16px 0 18px;
-  }}
+  .subtabs {{ display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 18px; }}
   .subtab {{
-    border: 1px solid var(--border);
-    background: var(--bg);
-    color: var(--muted);
-    padding: 7px 13px;
-    border-radius: 7px;
-    cursor: pointer;
-    font-size: 12.5px;
-    font-weight: 600;
+    border: 1px solid var(--border); background: var(--bg); color: var(--muted);
+    padding: 7px 13px; border-radius: 7px; cursor: pointer; font-size: 12.5px; font-weight: 600;
   }}
   .subtab:hover {{ color: var(--ink); border-color: #46537a; }}
   .subtab.active {{ background: #263663; color: #fff; border-color: #5474cc; }}
 
   .toolbar {{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    align-items: center;
-    margin-bottom: 16px;
-    padding: 12px 14px;
-    background: var(--surface2);
-    border: 1px solid var(--border);
-    border-radius: 9px;
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+    margin-bottom: 16px; padding: 12px 14px; background: var(--surface2);
+    border: 1px solid var(--border); border-radius: 9px;
   }}
   .toolbar input[type="text"], .toolbar select {{
-    background: var(--bg);
-    color: var(--ink);
-    border: 1px solid var(--border);
-    border-radius: 7px;
-    padding: 7px 10px;
-    font-size: 13px;
+    background: var(--bg); color: var(--ink); border: 1px solid var(--border);
+    border-radius: 7px; padding: 7px 10px; font-size: 13px;
   }}
   .toolbar input[type="text"] {{ min-width: 240px; flex: 1; }}
   .toolbar label {{ font-size: 12.5px; color: var(--muted); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }}
 
   .pill {{
-    display: inline-block;
-    font-size: 11px;
-    font-weight: 700;
-    padding: 2px 8px;
-    border-radius: 999px;
-    margin: 0 5px 5px 0;
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
+    display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px;
+    border-radius: 999px; margin: 0 5px 5px 0; text-transform: uppercase; letter-spacing: 0.03em;
   }}
   .pill.teal {{ background: var(--teal-soft); color: var(--teal); border: 1px solid rgba(45,212,191,0.35); }}
   .pill.gold {{ background: var(--gold-soft); color: var(--gold); border: 1px solid rgba(245,158,11,0.35); }}
@@ -445,74 +438,63 @@ def build_explorer_html(manifest: Dict[str, Any]) -> str:
   .grid-2 {{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }}
   .grid-3 {{ display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }}
   .box {{
-    background: var(--surface2);
-    border: 1px solid var(--border);
-    border-radius: 9px;
-    padding: 14px 16px;
+    background: var(--surface2); border: 1px solid var(--border);
+    border-radius: 9px; padding: 14px 16px;
+  }}
+  .world-card {{
+    background: linear-gradient(145deg, #171b29 0%, #131724 100%);
+    border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px;
+    cursor: pointer; transition: border-color 0.16s, transform 0.16s;
+  }}
+  .world-card:hover {{ border-color: var(--crimson); transform: translateY(-2px); }}
+
+  .auftakt-banner {{
+    background: linear-gradient(135deg, rgba(245,158,11,0.10) 0%, rgba(217,70,96,0.08) 100%);
+    border: 1px solid rgba(245,158,11,0.35);
+    border-radius: 10px; padding: 16px 20px; margin-bottom: 18px;
+  }}
+  .auftakt-banner h4 {{ margin: 0 0 8px; color: #fde68a; font-size: 14.5px; letter-spacing: 0.02em; text-transform: uppercase; }}
+  .quote-box {{
+    background: rgba(122, 162, 255, 0.09); border-left: 3px solid var(--gold);
+    padding: 11px 15px; border-radius: 0 8px 8px 0; font-size: 13.5px; color: #f6eedc; margin-top: 8px;
   }}
 
   .beat-card {{
-    background: #10121a;
-    border: 1px solid #282d3e;
-    border-radius: 10px;
-    padding: 18px 22px;
-    margin-bottom: 16px;
+    background: #10121a; border: 1px solid #282d3e; border-radius: 10px;
+    padding: 18px 22px; margin-bottom: 16px;
   }}
   .beat-head {{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 8px;
-    border-bottom: 1px solid #24293a;
-    padding-bottom: 10px;
-    margin-bottom: 12px;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 8px; border-bottom: 1px solid #24293a;
+    padding-bottom: 10px; margin-bottom: 12px;
   }}
   .beat-title {{ font-size: 15px; font-weight: 700; color: #f8d49a; }}
   .player-box {{
-    background: rgba(122, 162, 255, 0.08);
-    border-left: 3px solid var(--indigo);
-    padding: 10px 14px;
-    border-radius: 0 7px 7px 0;
-    font-size: 13px;
-    color: #d6e2ff;
-    margin-bottom: 12px;
+    background: rgba(122, 162, 255, 0.08); border-left: 3px solid var(--indigo);
+    padding: 10px 14px; border-radius: 0 7px 7px 0; font-size: 13px; color: #d6e2ff; margin-bottom: 12px;
   }}
   pre.script {{
-    margin: 0;
-    white-space: pre-wrap;
+    margin: 0; white-space: pre-wrap;
     font-family: "Courier Prime", "Courier New", Courier, monospace;
-    font-size: 13.7px;
-    line-height: 1.58;
-    color: #efe8dc;
+    font-size: 13.7px; line-height: 1.58; color: #efe8dc;
   }}
   pre.notes {{
-    margin: 0;
-    white-space: pre-wrap;
+    margin: 0; white-space: pre-wrap;
     font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    font-size: 12.3px;
-    line-height: 1.5;
-    color: #cfd8ea;
-    background: #0d1018;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 14px;
-    max-height: 540px;
-    overflow-y: auto;
+    font-size: 12.3px; line-height: 1.52; color: #cfd8ea;
+    background: #0d1018; border: 1px solid var(--border);
+    border-radius: 8px; padding: 14px; max-height: 560px; overflow-y: auto;
   }}
   details.meta-fold {{
-    margin-top: 12px;
-    background: #151926;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 8px 12px;
+    margin-top: 12px; background: #151926; border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 12px;
   }}
-  details.meta-fold summary {{
-    cursor: pointer;
-    font-size: 12.5px;
-    font-weight: 600;
-    color: var(--teal);
+  details.meta-fold summary {{ cursor: pointer; font-size: 12.5px; font-weight: 600; color: var(--teal); }}
+  .btn-copy {{
+    background: #263663; color: #fff; border: 1px solid #5474cc;
+    border-radius: 6px; padding: 5px 11px; font-size: 12px; font-weight: 600; cursor: pointer;
   }}
+  .btn-copy:hover {{ background: #334882; }}
   table {{ width: 100%; border-collapse: collapse; font-size: 13px; }}
   th, td {{ padding: 9px 10px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }}
   th {{ color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; background: var(--surface2); }}
@@ -526,11 +508,11 @@ def build_explorer_html(manifest: Dict[str, Any]) -> str:
 <header class="topbar">
   <div class="top-row">
     <div class="brand">
-      <h1>Long-Form Text-RPG Fleet Explorer — <code>intellectual_mind_control_fan</code> (Season 1 · 320 Beats)</h1>
-      <div class="sub">5 parallel HBO-grade adult text-RPG worlds · deterministic W/M/N state-folding · complex conditional triggers &amp; multi-hop QA · 50% non-graphic soft-erotic subtext / 50% crisp fade-to-black · Season 2 launchpads ready</div>
+      <h1>Long-Form Text-RPG Fleet Explorer — <code>intellectual_mind_control_fan</code> ({t["beats"]} Verified Beats)</h1>
+      <div class="sub">Storyteller System Prompt v2 · Scenario Opening Seeds (t=0) · 5 parallel HBO-grade adult text-RPG worlds · deterministic W/M/N state-folding · complex conditional triggers &amp; multi-hop Benchmark QA</div>
     </div>
     <div class="nav-links">
-      <span class="badge ok">320/320 Beats · 0 Errors · 0 Em-Dashes</span>
+      <span class="badge ok">{t["beats"]}/{t["beats"]} Beats · 0 Errors · 0 Em-Dashes</span>
       <a class="badge" href="index.html">StoryTree Standard Cut</a>
       <a class="badge dark" href="dark-edition.html">Nocturne Cut (18+)</a>
       <a class="badge" href="GUIDE.html">Architecture Guide</a>
@@ -539,25 +521,28 @@ def build_explorer_html(manifest: Dict[str, Any]) -> str:
   </div>
   <div class="kpis">
     <div class="kpi"><strong>{t["worlds"]}</strong> Distinct Worlds</div>
-    <div class="kpi"><strong>{t["beats"]}</strong> Validated Beats (64/World)</div>
+    <div class="kpi"><strong>{t["beats"]}</strong> Validated Beats ({manifest["beat_span_per_world"]}/World)</div>
     <div class="kpi"><strong>{t["visible_words"]:,}</strong> Visible Words (~{t["approx_visible_tokens"]:,} tok)</div>
     <div class="kpi"><strong>{t["total_words_with_notes"]:,}</strong> Total Words w/ Notes (~{t["approx_total_tokens"]:,} tok)</div>
     <div class="kpi"><strong>{t["inline_state_changes"]:,}</strong> Inline W/M/N Ops</div>
-    <div class="kpi"><strong>{t["triggers_total"]}</strong> Conditional Triggers ({t["triggers_active_s2"]} S2 Live)</div>
+    <div class="kpi"><strong>{t["triggers_total"]}</strong> Conditional Triggers ({t["triggers_active"]} Active)</div>
     <div class="kpi"><strong>{t["qa_items"]:,}</strong> Benchmark QA Items</div>
   </div>
 </header>
 
 <div class="world-tabs" id="world-tabs"></div>
-<main id="stage"><div class="loading">Loading Season 1 fleet manifest...</div></main>
+<main id="stage"><div class="loading">Loading Fleet Overview &amp; System Prompt...</div></main>
 
 <script>
 const MANIFEST = {inline_manifest};
+const PROMPT_SPEC = {inline_prompt};
 const DATA_BASE = 'data/rpg_rollouts/';
 const CACHE = {{}};
-let activeWorldIdx = 0;
-let activeSubtab = 'screenplay';
-let chunkFilter = 'all';
+
+// activeWorldIdx === -1 means "System Prompt & Fleet Overview" landing tab
+let activeWorldIdx = -1;
+let activeSubtab = 'premise';
+let seasonChunkFilter = 'all';
 let searchQuery = '';
 let showPlayerMoves = true;
 let showStateOps = false;
@@ -574,13 +559,28 @@ function esc(s) {{
     .replace(/"/g, '&quot;');
 }}
 
-function chunkForBeat(id) {{
-  if (id <= 8) return 1;
-  if (id <= 16) return 2;
-  if (id <= 28) return 3;
-  if (id <= 40) return 4;
-  if (id <= 52) return 5;
-  return 6;
+function seasonForBeat(id) {{
+  return Math.floor((id - 1) / 64) + 1;
+}}
+
+function chunkLabelForBeat(id) {{
+  if (id <= 8) return 'S1 · Ch 1';
+  if (id <= 16) return 'S1 · Ch 2';
+  if (id <= 28) return 'S1 · Ch 3';
+  if (id <= 40) return 'S1 · Ch 4';
+  if (id <= 52) return 'S1 · Ch 5';
+  if (id <= 64) return 'S1 · Ch 6';
+  const s = seasonForBeat(id);
+  const idx = Math.floor((id - 65) / 16) + 7;
+  return `S${{s}} · Ch ${{idx}}`;
+}}
+
+function copyText(text, btn) {{
+  navigator.clipboard.writeText(text).then(() => {{
+    const orig = btn.textContent;
+    btn.textContent = 'Copied!';
+    setTimeout(() => {{ btn.textContent = orig; }}, 1500);
+  }});
 }}
 
 async function loadWorld(dir) {{
@@ -594,17 +594,120 @@ async function loadWorld(dir) {{
 
 function renderWorldTabs() {{
   const el = document.getElementById('world-tabs');
-  el.innerHTML = MANIFEST.rollouts.map((r, idx) => `
-    <button class="world-tab ${{idx === activeWorldIdx ? 'active' : ''}}" onclick="selectWorld(${{idx}})">
+  const overviewBtn = `
+    <button class="world-tab overview-tab ${{activeWorldIdx === -1 ? 'active' : ''}}" onclick="selectOverview()">
+      &#9733; System Prompt &amp; Overview
+    </button>
+  `;
+  const worldBtns = MANIFEST.rollouts.map((r, idx) => `
+    <button class="world-tab ${{idx === activeWorldIdx ? 'active' : ''}}" onclick="selectWorld(${{idx}}, 'premise')">
       ${{esc(r.short_label)}} · ${{r.beats}} Beats
     </button>
   `).join('');
+  el.innerHTML = overviewBtn + worldBtns;
 }}
 
-async function selectWorld(idx) {{
+function selectOverview() {{
+  activeWorldIdx = -1;
+  renderWorldTabs();
+  renderOverview();
+}}
+
+function renderOverview() {{
+  const stage = document.getElementById('stage');
+  const p = PROMPT_SPEC.player_persona;
+  stage.innerHTML = `
+    <div class="panel">
+      <span class="pill gold">Start Here · Architecture &amp; Opening Framework</span>
+      <span class="pill teal">5 Parallel Adult RPG Worlds</span>
+      <h2 style="margin-top:6px;">How Every Rollout Starts: System Prompt, Player Persona &amp; World Seeds (t=0)</h2>
+      <p class="muted" style="margin-bottom:16px;">
+        Every scenario below begins from two explicit layers: (1) the shared <strong>Storyteller Engine v2 System Prompt</strong> + <strong>Player Persona</strong> shown on this page, and (2) each world's dedicated <strong>t=0 Scenario Premise &amp; Opening Seed</strong> (cast, starting clock, initial conditional triggers, and opening player move) shown right at the start of every story.
+      </p>
+
+      <h3>1. Choose a World (Jump Straight to Scenario Premise &amp; Beat 1)</h3>
+      <div class="grid-2">
+        ${{MANIFEST.rollouts.map((r, idx) => `
+          <div class="world-card" onclick="selectWorld(${{idx}}, 'premise')">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span class="pill crimson">${{esc(r.short_label)}} · PC: ${{esc(r.pc_name)}}</span>
+              <span class="pill teal">${{r.beats}} Beats · ${{r.qa_count}} QA</span>
+            </div>
+            <div style="font-size:17px;font-weight:700;margin:6px 0 4px;color:#fff;">${{esc(r.title)}}</div>
+            <div class="muted" style="font-size:12.5px;margin-bottom:8px;">${{esc(r.setting)}} · ${{esc(r.subgenre)}}</div>
+            <div style="font-size:13px;color:#d6dced;margin-bottom:10px;">${{esc(r.setting_summary)}}</div>
+            <div style="font-size:12px;color:var(--gold);">
+              <strong>Start Clock:</strong> <code>${{esc(r.start_timestamp)}}</code> ·
+              <strong>Visible:</strong> ${{r.visible_words.toLocaleString()}} w (~${{r.approx_visible_tokens.toLocaleString()}} tok) ·
+              <strong>With Notes:</strong> ${{r.total_words_with_notes.toLocaleString()}} w (~${{r.approx_total_tokens.toLocaleString()}} tok)
+            </div>
+          </div>
+        `).join('')}}
+      </div>
+    </div>
+
+    <div class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div>
+          <span class="pill plum">Player Simulator Persona</span>
+          <h2 style="margin-top:4px;"><code>${{esc(p.persona_id)}}</code> — ${{esc(p.label)}}</h2>
+        </div>
+        <span class="pill indigo">Mode: ${{esc(p.role_mode)}}</span>
+      </div>
+      <div class="grid-2" style="margin-top:12px;">
+        <div class="box">
+          <strong style="color:#fde68a;">Pacing &amp; Trigger Style</strong>
+          <p style="font-size:13px;margin:6px 0;"><strong>Pacing:</strong> ${{esc(p.pacing_preference)}}</p>
+          <p style="font-size:13px;margin:6px 0;"><strong>Trigger Complexity:</strong> ${{esc(p.trigger_complexity_style)}}</p>
+          <strong style="color:#fde68a;display:block;margin-top:10px;">Exact Player System Instruction</strong>
+          <div class="quote-box">${{esc(p.system_instruction)}}</div>
+        </div>
+        <div class="box">
+          <strong style="color:#fde68a;">Core Thematic Drivers</strong>
+          <ul style="font-size:13px;padding-left:18px;margin:6px 0 10px;">
+            ${{(p.thematic_drivers || []).map(x => `<li>${{esc(x)}}</li>`).join('')}}
+          </ul>
+          <strong style="color:#fde68a;">Interaction &amp; Content Rules</strong>
+          <ul style="font-size:13px;padding-left:18px;margin:6px 0 0;">
+            ${{(p.interaction_habits || []).map(x => `<li>${{esc(x)}}</li>`).join('')}}
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div>
+          <span class="pill teal">Storyteller System Prompt v2</span>
+          <h2 style="margin-top:4px;">${{esc(PROMPT_SPEC.system_prompt_version)}}</h2>
+          <div class="muted">Source: <code>${{esc(PROMPT_SPEC.system_prompt_path)}}</code> — enforced deterministically on every single beat.</div>
+        </div>
+        <button class="btn-copy" onclick="copyText(PROMPT_SPEC.system_prompt_raw, this)">Copy Full System Prompt</button>
+      </div>
+
+      <div class="grid-3" style="margin-top:14px;">
+        ${{(PROMPT_SPEC.pipeline_highlights || []).map(h => `
+          <div class="box">
+            <span class="pill gold">${{esc(h.step)}}</span>
+            <div style="font-weight:700;font-size:14px;margin:4px 0 6px;color:#fff;">${{esc(h.title)}}</div>
+            <div style="font-size:13px;color:#cdd5e6;">${{esc(h.summary)}}</div>
+          </div>
+        `).join('')}}
+      </div>
+
+      <details class="meta-fold" open style="margin-top:16px;">
+        <summary>Full Formatted Storyteller System Prompt v2 &amp; Mandatory JSON Schema (click to collapse/expand)</summary>
+        <pre class="notes" style="margin-top:10px;max-height:680px;">${{esc(PROMPT_SPEC.system_prompt_raw)}}</pre>
+      </details>
+    </div>
+  `;
+}}
+
+async function selectWorld(idx, initialSubtab) {{
   activeWorldIdx = idx;
+  activeSubtab = initialSubtab || 'premise';
   selectedBeatId = 1;
-  chunkFilter = 'all';
+  seasonChunkFilter = 'all';
   searchQuery = '';
   qaCategoryFilter = 'all';
   qaSearchQuery = '';
@@ -612,7 +715,7 @@ async function selectWorld(idx) {{
   renderWorldTabs();
   const meta = MANIFEST.rollouts[idx];
   const stage = document.getElementById('stage');
-  stage.innerHTML = `<div class="panel"><div class="loading">Loading <strong>${{esc(meta.title)}}</strong> (64 beats, ${{meta.qa_count}} QA items)...</div></div>`;
+  stage.innerHTML = `<div class="panel"><div class="loading">Loading <strong>${{esc(meta.title)}}</strong> (${{meta.beats}} beats, ${{meta.qa_count}} QA items)...</div></div>`;
   try {{
     const bundle = await loadWorld(meta.dir);
     renderStage(bundle);
@@ -630,7 +733,7 @@ function setSubtab(tab) {{
 function renderStage(bundle) {{
   const m = bundle.meta;
   const stage = document.getElementById('stage');
-  const headerHtml = `
+  stage.innerHTML = `
     <div class="panel">
       <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;">
         <div>
@@ -643,25 +746,26 @@ function renderStage(bundle) {{
         <div style="text-align:right;font-size:12.5px;color:var(--muted);">
           <div><strong>Clock:</strong> <code>${{esc(m.clock_start)}}</code> &rarr; <code>${{esc(m.clock_end)}}</code></div>
           <div><strong>Visible:</strong> ${{m.visible_words.toLocaleString()}} w (~${{m.approx_visible_tokens.toLocaleString()}} tok) · <strong>With Notes:</strong> ${{m.total_words_with_notes.toLocaleString()}} w (~${{m.approx_total_tokens.toLocaleString()}} tok)</div>
-          <div><strong>Ops:</strong> ${{m.inline_state_changes}} · <strong>Triggers:</strong> ${{m.triggers_total}} (${{m.triggers_active_s2}} S2 live, ${{m.triggers_expired_s1}} retired) · <strong>Entities:</strong> ${{m.entities_count}} · <strong>QA:</strong> ${{m.qa_count}}</div>
+          <div><strong>Ops:</strong> ${{m.inline_state_changes}} · <strong>Triggers:</strong> ${{m.triggers_total}} (${{m.triggers_active}} active, ${{m.triggers_retired}} retired) · <strong>Entities:</strong> ${{m.entities_count}} · <strong>QA:</strong> ${{m.qa_count}}</div>
         </div>
       </div>
 
       <div class="subtabs">
-        <button class="subtab ${{activeSubtab==='screenplay'?'active':''}}" onclick="setSubtab('screenplay')">1. Full Season 1 Screenplay (64 Beats)</button>
+        <button class="subtab ${{activeSubtab==='premise'?'active':''}}" onclick="setSubtab('premise')">0. Scenario Premise &amp; Opening (t=0)</button>
+        <button class="subtab ${{activeSubtab==='screenplay'?'active':''}}" onclick="setSubtab('screenplay')">1. Full Screenplay (${{m.beats}} Beats)</button>
         <button class="subtab ${{activeSubtab==='inspector'?'active':''}}" onclick="setSubtab('inspector')">2. Beat &amp; Thinking Inspector</button>
         <button class="subtab ${{activeSubtab==='triggers'?'active':''}}" onclick="setSubtab('triggers')">3. Conditional Triggers (${{m.triggers_total}})</button>
         <button class="subtab ${{activeSubtab==='entities'?'active':''}}" onclick="setSubtab('entities')">4. Folded Entities (${{m.entities_count}})</button>
-        <button class="subtab ${{activeSubtab==='chronicle'?'active':''}}" onclick="setSubtab('chronicle')">5. Chronicle &amp; Season 2 Handoff</button>
+        <button class="subtab ${{activeSubtab==='chronicle'?'active':''}}" onclick="setSubtab('chronicle')">5. Chronicle &amp; Next-Season Handoff</button>
         <button class="subtab ${{activeSubtab==='qa'?'active':''}}" onclick="setSubtab('qa')">6. Benchmark QA Pack (${{m.qa_count}})</button>
       </div>
       <div id="substage"></div>
     </div>
   `;
-  stage.innerHTML = headerHtml;
   const sub = document.getElementById('substage');
 
-  if (activeSubtab === 'screenplay') renderScreenplay(sub, bundle);
+  if (activeSubtab === 'premise') renderPremise(sub, bundle);
+  else if (activeSubtab === 'screenplay') renderScreenplay(sub, bundle);
   else if (activeSubtab === 'inspector') renderInspector(sub, bundle);
   else if (activeSubtab === 'triggers') renderTriggers(sub, bundle);
   else if (activeSubtab === 'entities') renderEntities(sub, bundle);
@@ -669,10 +773,82 @@ function renderStage(bundle) {{
   else if (activeSubtab === 'qa') renderQA(sub, bundle);
 }}
 
+function renderPremise(el, bundle) {{
+  const seed = bundle.scenario_seed || {{}};
+  const initEnts = seed.initial_entities || {{}};
+  const initTrigs = seed.initial_triggers || [];
+  const initKnow = seed.initial_knowledge || {{}};
+  el.innerHTML = `
+    <div class="auftakt-banner">
+      <h4>Scenario Opening Seed (Auftakt · t=0 · <code>${{esc(seed.start_timestamp || bundle.meta.clock_start)}}</code>)</h4>
+      <div class="grid-2">
+        <div>
+          <strong style="color:#fff;">World &amp; Setting</strong>
+          <p style="margin:5px 0 10px;font-size:13.8px;color:#ebe5d8;">${{esc(seed.setting_summary || bundle.meta.setting_summary)}}</p>
+          <strong style="color:#fff;">Protagonist (${{esc(seed.pc_name || bundle.meta.pc_name)}})</strong>
+          <p style="margin:5px 0 0;font-size:13.8px;color:#ebe5d8;">${{esc(seed.pc_concept || bundle.meta.pc_concept)}}</p>
+        </div>
+        <div>
+          <strong style="color:#fff;">Inciting Player Opening Move (Leads Directly into Beat 1)</strong>
+          <div class="quote-box">${{esc(seed.opening_player_move || bundle.meta.opening_player_move)}}</div>
+          <div style="margin-top:12px;">
+            <button class="btn-copy" onclick="setSubtab('screenplay')">Start Reading Beat 1 &rarr;</button>
+            <button class="subtab" style="margin-left:8px;" onclick="selectOverview()">View Full System Prompt</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3>Starting Cast, Locations &amp; Props at t=0 (${{Object.keys(initEnts).length}})</h3>
+    <div class="grid-2">
+      ${{Object.entries(initEnts).map(([eid, ent]) => `
+        <div class="box">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+            <code>${{esc(eid)}}</code>
+            <span class="pill indigo">${{esc(ent.entity_type || ent.type || 'entity')}}</span>
+          </div>
+          <pre class="notes" style="margin-top:8px;max-height:190px;">${{esc(JSON.stringify(ent.state || ent, null, 2))}}</pre>
+        </div>
+      `).join('')}}
+    </div>
+
+    <h3>Initial Active Conditional Triggers at t=0 (${{initTrigs.length}})</h3>
+    <div class="grid-2">
+      ${{initTrigs.map(tr => `
+        <div class="box">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+            <strong>${{esc(tr.name || tr.trigger_id)}}</strong>
+            <span class="pill teal">${{esc(tr.status || 'active')}}</span>
+          </div>
+          <div style="font-size:12px;color:var(--muted);margin:4px 0 6px;">
+            <code>${{esc(tr.trigger_id)}}</code> · Targets: <code>${{esc((tr.targets||[]).join(', '))}}</code> · Timer: ${{tr.cooldown_or_timer_hours ?? '—'}}h
+          </div>
+          <div style="font-size:13px;margin-bottom:6px;"><strong>Condition:</strong> ${{esc(tr.condition_description)}}</div>
+          ${{(tr.scope_exceptions && tr.scope_exceptions.length) ? `<div style="font-size:12.5px;color:#cbd5e1;"><strong>Exceptions:</strong><ul>${{tr.scope_exceptions.map(x=>`<li>${{esc(x)}}</li>`).join('')}}</ul></div>` : ''}}
+          ${{(tr.hard_invariants && tr.hard_invariants.length) ? `<div style="font-size:12.5px;color:#cbd5e1;"><strong>Hard Invariants:</strong><ul>${{tr.hard_invariants.map(x=>`<li>${{esc(x)}}</li>`).join('')}}</ul></div>` : ''}}
+        </div>
+      `).join('')}}
+    </div>
+
+    ${{Object.keys(initKnow).length ? `
+      <h3>Initial Epistemic State / Fog of War at t=0</h3>
+      <pre class="notes">${{esc(JSON.stringify(initKnow, null, 2))}}</pre>
+    ` : ''}}
+  `;
+}}
+
 function renderScreenplay(el, bundle) {{
+  const totalBeats = bundle.beats.length;
+  const maxSeason = seasonForBeat(totalBeats);
   const q = searchQuery.trim().toLowerCase();
   const filtered = bundle.beats.filter(b => {{
-    if (chunkFilter !== 'all' && String(chunkForBeat(b.beat_id)) !== chunkFilter) return false;
+    if (seasonChunkFilter.startsWith('season:')) {{
+      const s = Number(seasonChunkFilter.split(':')[1]);
+      if (seasonForBeat(b.beat_id) !== s) return false;
+    }} else if (seasonChunkFilter.startsWith('chunk:')) {{
+      const lbl = seasonChunkFilter.split(':')[1];
+      if (chunkLabelForBeat(b.beat_id) !== lbl) return false;
+    }}
     if (q) {{
       const hay = (b.scene_title + ' ' + b.player_input + ' ' + b.clean_script).toLowerCase();
       if (!hay.includes(q)) return false;
@@ -680,28 +856,42 @@ function renderScreenplay(el, bundle) {{
     return true;
   }});
 
+  const chunkLabels = Array.from(new Set(bundle.beats.map(b => chunkLabelForBeat(b.beat_id))));
+  const seed = bundle.scenario_seed || {{}};
+
   el.innerHTML = `
+    <details class="auftakt-banner" ${{(!q && seasonChunkFilter === 'all') ? 'open' : ''}}>
+      <summary style="cursor:pointer;font-weight:700;color:#fde68a;font-size:14px;">
+        Scenario Opening Setup (Auftakt · t=0 · ${{esc(seed.start_timestamp || bundle.meta.clock_start)}}) — Read Before Beat 1
+      </summary>
+      <div style="margin-top:10px;font-size:13.5px;color:#ebe5d8;">
+        <p style="margin:0 0 8px;"><strong>Setting:</strong> ${{esc(seed.setting_summary || bundle.meta.setting_summary)}}</p>
+        <p style="margin:0 0 8px;"><strong>Protagonist (${{esc(seed.pc_name || bundle.meta.pc_name)}}):</strong> ${{esc(seed.pc_concept || bundle.meta.pc_concept)}}</p>
+        <div class="quote-box"><strong>Opening Player Move (t=0):</strong> ${{esc(seed.opening_player_move || bundle.meta.opening_player_move)}}</div>
+      </div>
+    </details>
+
     <div class="toolbar">
-      <select onchange="chunkFilter=this.value; renderStage(CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);">
-        <option value="all" ${{chunkFilter==='all'?'selected':''}}>All 64 Beats (Season 1)</option>
-        <option value="1" ${{chunkFilter==='1'?'selected':''}}>Chunk 1 · Beats 1–8 (Act I Setup)</option>
-        <option value="2" ${{chunkFilter==='2'?'selected':''}}>Chunk 2 · Beats 9–16 (Act I Turn)</option>
-        <option value="3" ${{chunkFilter==='3'?'selected':''}}>Chunk 3 · Beats 17–28 (Act II Escalation)</option>
-        <option value="4" ${{chunkFilter==='4'?'selected':''}}>Chunk 4 · Beats 29–40 (Act II Reversal)</option>
-        <option value="5" ${{chunkFilter==='5'?'selected':''}}>Chunk 5 · Beats 41–52 (Act III Crisis)</option>
-        <option value="6" ${{chunkFilter==='6'?'selected':''}}>Chunk 6 · Beats 53–64 (Season 1 Finale)</option>
+      <select onchange="seasonChunkFilter=this.value; renderScreenplay(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);">
+        <option value="all" ${{seasonChunkFilter==='all'?'selected':''}}>All ${{totalBeats}} Beats</option>
+        ${{Array.from({{length: maxSeason}}, (_, i) => i + 1).map(s => `
+          <option value="season:${{s}}" ${{seasonChunkFilter==='season:'+s?'selected':''}}>Season ${{s}} (Beats ${{(s-1)*64+1}}–${{Math.min(totalBeats, s*64)}})</option>
+        `).join('')}}
+        ${{chunkLabels.map(lbl => `
+          <option value="chunk:${{esc(lbl)}}" ${{seasonChunkFilter==='chunk:'+lbl?'selected':''}}>${{esc(lbl)}}</option>
+        `).join('')}}
       </select>
       <input type="text" placeholder="Search dialogue, characters, cues, or scenes..." value="${{esc(searchQuery)}}" oninput="searchQuery=this.value; renderScreenplay(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);" />
       <label><input type="checkbox" ${{showPlayerMoves?'checked':''}} onchange="showPlayerMoves=this.checked; renderScreenplay(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);" /> Show Player Moves</label>
       <label><input type="checkbox" ${{showStateOps?'checked':''}} onchange="showStateOps=this.checked; renderScreenplay(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);" /> Expand W/M/N Ops</label>
-      <span class="muted">Showing <strong>${{filtered.length}}</strong> / 64 beats</span>
+      <span class="muted">Showing <strong>${{filtered.length}}</strong> / ${{totalBeats}} beats</span>
     </div>
     ${{filtered.map(b => `
       <div class="beat-card">
         <div class="beat-head">
           <div class="beat-title">BEAT ${{b.beat_id}} — ${{esc(b.scene_title)}}</div>
           <div style="font-size:12px;color:var(--muted);">
-            <span class="pill plum">Chunk ${{chunkForBeat(b.beat_id)}}</span>
+            <span class="pill plum">${{esc(chunkLabelForBeat(b.beat_id))}}</span>
             <code>${{esc(b.in_world_timestamp)}}</code> · ${{b.visible_words}} w · ${{(b.inline_state_changes||[]).length}} ops
           </div>
         </div>
@@ -719,14 +909,15 @@ function renderScreenplay(el, bundle) {{
 }}
 
 function renderInspector(el, bundle) {{
+  const totalBeats = bundle.beats.length;
   const b = bundle.beats.find(x => x.beat_id === selectedBeatId) || bundle.beats[0];
   el.innerHTML = `
     <div class="toolbar">
       <button class="subtab" onclick="selectedBeatId=Math.max(1, selectedBeatId-1); renderInspector(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);">&larr; Prev Beat</button>
       <select onchange="selectedBeatId=Number(this.value); renderInspector(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);">
-        ${{bundle.beats.map(x => `<option value="${{x.beat_id}}" ${{x.beat_id===b.beat_id?'selected':''}}>Beat ${{x.beat_id}} (Chunk ${{chunkForBeat(x.beat_id)}}) — ${{esc(x.scene_title)}}</option>`).join('')}}
+        ${{bundle.beats.map(x => `<option value="${{x.beat_id}}" ${{x.beat_id===b.beat_id?'selected':''}}>Beat ${{x.beat_id}} (${{esc(chunkLabelForBeat(x.beat_id))}}) — ${{esc(x.scene_title)}}</option>`).join('')}}
       </select>
-      <button class="subtab" onclick="selectedBeatId=Math.min(64, selectedBeatId+1); renderInspector(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);">Next Beat &rarr;</button>
+      <button class="subtab" onclick="selectedBeatId=Math.min(${{totalBeats}}, selectedBeatId+1); renderInspector(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);">Next Beat &rarr;</button>
       <span class="muted">Clock: <code>${{esc(b.in_world_timestamp)}}</code> · Visible: <strong>${{b.visible_words}} w</strong> · With Notes: <strong>${{b.total_words_with_notes}} w</strong></span>
     </div>
     <div class="player-box"><strong>Player Input (${{esc(bundle.meta.pc_name)}}):</strong> ${{esc(b.player_input)}}</div>
@@ -752,7 +943,7 @@ function renderTriggers(el, bundle) {{
     return (a.planted_at_beat || 0) - (b.planted_at_beat || 0);
   }});
   el.innerHTML = `
-    <div class="muted" style="margin-bottom:14px;">Every conditional trigger is mechanically tracked with explicit activation conditions, scope exceptions, hard character invariants, timers, and chronological firing history. Active triggers at Beat 64 represent enduring world rules or live Season 2 hooks.</div>
+    <div class="muted" style="margin-bottom:14px;">Every conditional trigger is mechanically tracked with explicit activation conditions, scope exceptions, hard character invariants, timers, and chronological firing history.</div>
     <div class="grid-2">
       ${{sorted.map(tr => `
         <div class="box">
@@ -789,10 +980,10 @@ function renderEntities(el, bundle) {{
   el.innerHTML = `
     <div class="toolbar">
       <input type="text" placeholder="Filter entities by ID, role, location, or folded state..." value="${{esc(entitySearchQuery)}}" oninput="entitySearchQuery=this.value; renderEntities(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);" />
-      <span class="muted">Showing <strong>${{entries.length}}</strong> / ${{Object.keys(bundle.entities || {{}}).length}} folded entities at Beat 64</span>
+      <span class="muted">Showing <strong>${{entries.length}}</strong> / ${{Object.keys(bundle.entities || {{}}).length}} folded entities at Beat ${{bundle.meta.beats}}</span>
     </div>
     <table>
-      <thead><tr><th>Entity ID</th><th>Type / Role</th><th>Folded Terminal State (Beat 64)</th><th>History</th></tr></thead>
+      <thead><tr><th>Entity ID</th><th>Type / Role</th><th>Folded Terminal State (Beat ${{bundle.meta.beats}})</th><th>History</th></tr></thead>
       <tbody>
         ${{entries.map(([eid, ent]) => {{
           const st = ent.state || {{}};
@@ -819,7 +1010,7 @@ function renderChronicle(el, bundle) {{
   el.innerHTML = `
     <div class="grid-2">
       <div class="box">
-        <h3 style="margin-top:0;">Season 1 Arc Chronicle (${{arcs.length}} Entries)</h3>
+        <h3 style="margin-top:0;">Arc Chronicle (${{arcs.length}} Entries)</h3>
         ${{arcs.map((a, i) => `
           <div style="padding:10px 0;border-bottom:1px solid var(--border);">
             <div style="font-size:12px;color:var(--gold);font-weight:700;margin-bottom:4px;">
@@ -830,8 +1021,8 @@ function renderChronicle(el, bundle) {{
         `).join('')}}
       </div>
       <div class="box">
-        <h3 style="margin-top:0;">Season 2 Launchpad Handoff (<code>chunk_07_handoff.md</code>)</h3>
-        <pre class="notes" style="max-height:700px;">${{esc(bundle.chunk_07_handoff_md || '')}}</pre>
+        <h3 style="margin-top:0;">Latest Handoff Brief (<code>${{esc(bundle.latest_handoff_file || 'handoff.md')}}</code>)</h3>
+        <pre class="notes" style="max-height:700px;">${{esc(bundle.latest_handoff_md || '')}}</pre>
       </div>
     </div>
   `;
@@ -879,7 +1070,7 @@ function renderQA(el, bundle) {{
 }}
 
 renderWorldTabs();
-selectWorld(0);
+renderOverview();
 </script>
 </body>
 </html>
@@ -893,6 +1084,6 @@ if __name__ == "__main__":
         print(
             f"  {r['dir']}: {r['beats']} beats | {r['visible_words']} vis w (~{r['approx_visible_tokens']} tok) | "
             f"{r['total_words_with_notes']} tot w (~{r['approx_total_tokens']} tok) | "
-            f"{r['inline_state_changes']} ops | {r['triggers_total']} triggers ({r['triggers_active_s2']} S2) | "
+            f"{r['inline_state_changes']} ops | {r['triggers_total']} triggers ({r['triggers_active']} active) | "
             f"{r['qa_count']} QA | em_dash={r['em_dashes']}"
         )

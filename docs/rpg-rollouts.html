@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Long-Form Text-RPG Fleet Explorer — 5 Season-1 Worlds · 320 Verified HBO Beats</title>
+<title>Long-Form Text-RPG Fleet Explorer — System Prompt, Premise &amp; 320 Verified HBO Beats</title>
 <style>
   :root {
     --bg: #0b0d13;
@@ -31,7 +31,7 @@
     background: var(--bg);
     color: var(--ink);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-    line-height: 1.6;
+    line-height: 1.62;
   }
   header.topbar {
     background: linear-gradient(125deg, #090b10 0%, #261121 52%, #10242d 100%);
@@ -45,150 +45,72 @@
     flex-wrap: wrap;
     gap: 12px;
   }
-  .brand h1 {
-    margin: 0 0 4px;
-    font-size: 21px;
-    letter-spacing: -0.015em;
-  }
-  .brand .sub {
-    color: var(--muted);
-    font-size: 13px;
-    max-width: 900px;
-  }
-  .nav-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    align-items: center;
-  }
+  .brand h1 { margin: 0 0 4px; font-size: 21px; letter-spacing: -0.015em; }
+  .brand .sub { color: var(--muted); font-size: 13px; max-width: 920px; }
+  .nav-links { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .badge {
-    font-size: 12px;
-    font-weight: 600;
-    padding: 5px 11px;
-    border-radius: 999px;
-    background: rgba(255,255,255,0.08);
-    border: 1px solid rgba(255,255,255,0.18);
-    color: #f8fafc;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
+    font-size: 12px; font-weight: 600; padding: 5px 11px; border-radius: 999px;
+    background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18);
+    color: #f8fafc; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
   }
   .badge:hover { background: rgba(255,255,255,0.16); }
   .badge.ok { background: rgba(16,185,129,0.18); border-color: rgba(52,211,153,0.45); color: #a7f3d0; }
   .badge.dark { background: rgba(139,30,45,0.42); border-color: rgba(244,114,182,0.45); }
 
-  .kpis {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 9px;
-    margin-top: 14px;
-  }
+  .kpis { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; }
   .kpi {
-    background: rgba(255,255,255,0.05);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 7px 13px;
-    font-size: 12.5px;
-    color: var(--muted);
+    background: rgba(255,255,255,0.05); border: 1px solid var(--border);
+    border-radius: 8px; padding: 7px 13px; font-size: 12.5px; color: var(--muted);
   }
   .kpi strong { color: var(--gold); font-size: 14.5px; margin-right: 4px; }
 
   .world-tabs {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    padding: 12px 26px;
-    background: var(--surface);
-    border-bottom: 1px solid var(--border);
-    position: sticky;
-    top: 0;
-    z-index: 30;
+    display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 26px;
+    background: var(--surface); border-bottom: 1px solid var(--border);
+    position: sticky; top: 0; z-index: 30;
   }
   .world-tab {
-    border: 1px solid var(--border);
-    background: var(--surface2);
-    color: var(--ink);
-    padding: 8px 14px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-size: 13px;
-    font-weight: 600;
+    border: 1px solid var(--border); background: var(--surface2); color: var(--ink);
+    padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 13px; font-weight: 600;
     transition: all 0.14s;
   }
   .world-tab:hover { border-color: var(--indigo); }
-  .world-tab.active {
-    background: var(--crimson);
-    border-color: var(--crimson);
-    color: #fff;
-  }
+  .world-tab.active { background: var(--crimson); border-color: var(--crimson); color: #fff; }
+  .world-tab.overview-tab { border-color: rgba(245,158,11,0.45); color: #fde68a; }
+  .world-tab.overview-tab.active { background: #b45309; border-color: #f59e0b; color: #fff; }
 
-  main {
-    max-width: 1320px;
-    margin: 22px auto 80px;
-    padding: 0 24px;
-  }
+  main { max-width: 1320px; margin: 22px auto 80px; padding: 0 24px; }
   .panel {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 22px 26px;
-    margin-bottom: 18px;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 22px 26px; margin-bottom: 18px;
   }
   .panel h2 { margin: 0 0 6px; font-size: 21px; }
   .panel h3 { margin: 18px 0 10px; font-size: 15.5px; color: #f6e7c8; border-bottom: 1px solid var(--border); padding-bottom: 5px; }
   .muted { color: var(--muted); font-size: 13.5px; }
 
-  .subtabs {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: 16px 0 18px;
-  }
+  .subtabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 18px; }
   .subtab {
-    border: 1px solid var(--border);
-    background: var(--bg);
-    color: var(--muted);
-    padding: 7px 13px;
-    border-radius: 7px;
-    cursor: pointer;
-    font-size: 12.5px;
-    font-weight: 600;
+    border: 1px solid var(--border); background: var(--bg); color: var(--muted);
+    padding: 7px 13px; border-radius: 7px; cursor: pointer; font-size: 12.5px; font-weight: 600;
   }
   .subtab:hover { color: var(--ink); border-color: #46537a; }
   .subtab.active { background: #263663; color: #fff; border-color: #5474cc; }
 
   .toolbar {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    align-items: center;
-    margin-bottom: 16px;
-    padding: 12px 14px;
-    background: var(--surface2);
-    border: 1px solid var(--border);
-    border-radius: 9px;
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+    margin-bottom: 16px; padding: 12px 14px; background: var(--surface2);
+    border: 1px solid var(--border); border-radius: 9px;
   }
   .toolbar input[type="text"], .toolbar select {
-    background: var(--bg);
-    color: var(--ink);
-    border: 1px solid var(--border);
-    border-radius: 7px;
-    padding: 7px 10px;
-    font-size: 13px;
+    background: var(--bg); color: var(--ink); border: 1px solid var(--border);
+    border-radius: 7px; padding: 7px 10px; font-size: 13px;
   }
   .toolbar input[type="text"] { min-width: 240px; flex: 1; }
   .toolbar label { font-size: 12.5px; color: var(--muted); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
 
   .pill {
-    display: inline-block;
-    font-size: 11px;
-    font-weight: 700;
-    padding: 2px 8px;
-    border-radius: 999px;
-    margin: 0 5px 5px 0;
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
+    display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px;
+    border-radius: 999px; margin: 0 5px 5px 0; text-transform: uppercase; letter-spacing: 0.03em;
   }
   .pill.teal { background: var(--teal-soft); color: var(--teal); border: 1px solid rgba(45,212,191,0.35); }
   .pill.gold { background: var(--gold-soft); color: var(--gold); border: 1px solid rgba(245,158,11,0.35); }
@@ -199,74 +121,63 @@
   .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
   .box {
-    background: var(--surface2);
-    border: 1px solid var(--border);
-    border-radius: 9px;
-    padding: 14px 16px;
+    background: var(--surface2); border: 1px solid var(--border);
+    border-radius: 9px; padding: 14px 16px;
+  }
+  .world-card {
+    background: linear-gradient(145deg, #171b29 0%, #131724 100%);
+    border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px;
+    cursor: pointer; transition: border-color 0.16s, transform 0.16s;
+  }
+  .world-card:hover { border-color: var(--crimson); transform: translateY(-2px); }
+
+  .auftakt-banner {
+    background: linear-gradient(135deg, rgba(245,158,11,0.10) 0%, rgba(217,70,96,0.08) 100%);
+    border: 1px solid rgba(245,158,11,0.35);
+    border-radius: 10px; padding: 16px 20px; margin-bottom: 18px;
+  }
+  .auftakt-banner h4 { margin: 0 0 8px; color: #fde68a; font-size: 14.5px; letter-spacing: 0.02em; text-transform: uppercase; }
+  .quote-box {
+    background: rgba(122, 162, 255, 0.09); border-left: 3px solid var(--gold);
+    padding: 11px 15px; border-radius: 0 8px 8px 0; font-size: 13.5px; color: #f6eedc; margin-top: 8px;
   }
 
   .beat-card {
-    background: #10121a;
-    border: 1px solid #282d3e;
-    border-radius: 10px;
-    padding: 18px 22px;
-    margin-bottom: 16px;
+    background: #10121a; border: 1px solid #282d3e; border-radius: 10px;
+    padding: 18px 22px; margin-bottom: 16px;
   }
   .beat-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 8px;
-    border-bottom: 1px solid #24293a;
-    padding-bottom: 10px;
-    margin-bottom: 12px;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 8px; border-bottom: 1px solid #24293a;
+    padding-bottom: 10px; margin-bottom: 12px;
   }
   .beat-title { font-size: 15px; font-weight: 700; color: #f8d49a; }
   .player-box {
-    background: rgba(122, 162, 255, 0.08);
-    border-left: 3px solid var(--indigo);
-    padding: 10px 14px;
-    border-radius: 0 7px 7px 0;
-    font-size: 13px;
-    color: #d6e2ff;
-    margin-bottom: 12px;
+    background: rgba(122, 162, 255, 0.08); border-left: 3px solid var(--indigo);
+    padding: 10px 14px; border-radius: 0 7px 7px 0; font-size: 13px; color: #d6e2ff; margin-bottom: 12px;
   }
   pre.script {
-    margin: 0;
-    white-space: pre-wrap;
+    margin: 0; white-space: pre-wrap;
     font-family: "Courier Prime", "Courier New", Courier, monospace;
-    font-size: 13.7px;
-    line-height: 1.58;
-    color: #efe8dc;
+    font-size: 13.7px; line-height: 1.58; color: #efe8dc;
   }
   pre.notes {
-    margin: 0;
-    white-space: pre-wrap;
+    margin: 0; white-space: pre-wrap;
     font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    font-size: 12.3px;
-    line-height: 1.5;
-    color: #cfd8ea;
-    background: #0d1018;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 14px;
-    max-height: 540px;
-    overflow-y: auto;
+    font-size: 12.3px; line-height: 1.52; color: #cfd8ea;
+    background: #0d1018; border: 1px solid var(--border);
+    border-radius: 8px; padding: 14px; max-height: 560px; overflow-y: auto;
   }
   details.meta-fold {
-    margin-top: 12px;
-    background: #151926;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 8px 12px;
+    margin-top: 12px; background: #151926; border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 12px;
   }
-  details.meta-fold summary {
-    cursor: pointer;
-    font-size: 12.5px;
-    font-weight: 600;
-    color: var(--teal);
+  details.meta-fold summary { cursor: pointer; font-size: 12.5px; font-weight: 600; color: var(--teal); }
+  .btn-copy {
+    background: #263663; color: #fff; border: 1px solid #5474cc;
+    border-radius: 6px; padding: 5px 11px; font-size: 12px; font-weight: 600; cursor: pointer;
   }
+  .btn-copy:hover { background: #334882; }
   table { width: 100%; border-collapse: collapse; font-size: 13px; }
   th, td { padding: 9px 10px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
   th { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; background: var(--surface2); }
@@ -280,8 +191,8 @@
 <header class="topbar">
   <div class="top-row">
     <div class="brand">
-      <h1>Long-Form Text-RPG Fleet Explorer — <code>intellectual_mind_control_fan</code> (Season 1 · 320 Beats)</h1>
-      <div class="sub">5 parallel HBO-grade adult text-RPG worlds · deterministic W/M/N state-folding · complex conditional triggers &amp; multi-hop QA · 50% non-graphic soft-erotic subtext / 50% crisp fade-to-black · Season 2 launchpads ready</div>
+      <h1>Long-Form Text-RPG Fleet Explorer — <code>intellectual_mind_control_fan</code> (320 Verified Beats)</h1>
+      <div class="sub">Storyteller System Prompt v2 · Scenario Opening Seeds (t=0) · 5 parallel HBO-grade adult text-RPG worlds · deterministic W/M/N state-folding · complex conditional triggers &amp; multi-hop Benchmark QA</div>
     </div>
     <div class="nav-links">
       <span class="badge ok">320/320 Beats · 0 Errors · 0 Em-Dashes</span>
@@ -297,21 +208,24 @@
     <div class="kpi"><strong>131,893</strong> Visible Words (~175,418 tok)</div>
     <div class="kpi"><strong>748,814</strong> Total Words w/ Notes (~995,923 tok)</div>
     <div class="kpi"><strong>1,405</strong> Inline W/M/N Ops</div>
-    <div class="kpi"><strong>72</strong> Conditional Triggers (13 S2 Live)</div>
+    <div class="kpi"><strong>72</strong> Conditional Triggers (13 Active)</div>
     <div class="kpi"><strong>1,074</strong> Benchmark QA Items</div>
   </div>
 </header>
 
 <div class="world-tabs" id="world-tabs"></div>
-<main id="stage"><div class="loading">Loading Season 1 fleet manifest...</div></main>
+<main id="stage"><div class="loading">Loading Fleet Overview &amp; System Prompt...</div></main>
 
 <script>
-const MANIFEST = {"schema_version": "rpg-fleet-manifest-2.0", "persona": "intellectual_mind_control_fan", "season": "Season 1 Complete (Chunks 1-6 · 64 Beats/World)", "intimacy_policy": "Strictly consenting adults (23+); zero minors, zero disabled characters, zero graphic pornography; 50% non-graphic soft-erotic sensual subtext / 50% crisp HBO fade-to-black.", "validation_summary": "320/320 beats verified at 0 errors, 0 warnings, 0 parse errors, 0 em-dashes.", "totals": {"worlds": 5, "beats": 320, "visible_words": 131893, "approx_visible_tokens": 175418, "fountain_words": 177143, "total_words_with_notes": 748814, "approx_total_tokens": 995923, "inline_state_changes": 1405, "triggers_total": 72, "triggers_active_s2": 13, "triggers_expired_s1": 59, "entities_total": 199, "qa_items": 1074, "parse_errors": 0, "em_dashes": 0}, "rollouts": [{"dir": "01_appalachian_graduate_fellowship", "short_label": "01 · Alder Ridge", "scenario_id": "appalachian_graduate_fellowship", "title": "The Alder Ridge Seminar", "pc_id": "pc_konrad", "pc_name": "KONRAD", "setting": "Appalachian Vermont Graduate Fellowship", "subgenre": "Academic Psychological Thriller · Persuasion & Institutional Ethics", "tagline": "A visiting behavioral researcher tests social gravity vs. genuine free choice inside an isolated Vermont doctoral seminar.", "beats": 64, "clock_start": "2026-10-15T19:32:00Z", "clock_end": "2026-11-01T08:15:00Z", "visible_words": 26290, "approx_visible_tokens": 34966, "fountain_words": 34378, "total_words_with_notes": 154601, "approx_total_tokens": 205619, "inline_state_changes": 414, "triggers_total": 14, "triggers_active_s2": 2, "triggers_expired_s1": 12, "entities_count": 59, "arc_summaries_count": 6, "qa_count": 230, "parse_errors": 0, "em_dashes": 0, "data_file": "data/rpg_rollouts/01_appalachian_graduate_fellowship.json"}, {"dir": "02_broadway_avant_garde_director", "short_label": "02 · Broadway", "scenario_id": "broadway_avant_garde_director", "title": "The Fourth Wall Rehearsal", "pc_id": "pc_julian", "pc_name": "JULIAN", "setting": "Midtown Manhattan Repertory Theater", "subgenre": "Avant-Garde Theater Drama · Svengali Myth vs. Ensemble Flow", "tagline": "An acclaimed director stages an unscripted fourth-wall play under Equity probation, investor pressure, and press scrutiny.", "beats": 64, "clock_start": "2026-11-04T21:15:45Z", "clock_end": "2026-11-22T21:15:00Z", "visible_words": 27255, "approx_visible_tokens": 36249, "fountain_words": 36515, "total_words_with_notes": 151439, "approx_total_tokens": 201414, "inline_state_changes": 228, "triggers_total": 13, "triggers_active_s2": 2, "triggers_expired_s1": 11, "entities_count": 15, "arc_summaries_count": 4, "qa_count": 249, "parse_errors": 0, "em_dashes": 0, "data_file": "data/rpg_rollouts/02_broadway_avant_garde_director.json"}, {"dir": "03_vegas_seduction_subculture", "short_label": "03 · Vegas Circuit", "scenario_id": "vegas_seduction_subculture", "title": "The Velvet Routine", "pc_id": "pc_roman", "pc_name": "ROMAN", "setting": "Las Vegas Strip & Scottsdale Daylight Studio", "subgenre": "Neo-Noir Subculture Drama · Status Games vs. Honest Craft", "tagline": "A former seduction-circuit headliner dismantles a syndicate of scripted manipulation under a libel vise and investigative spotlight.", "beats": 64, "clock_start": "2026-10-23T22:32:00Z", "clock_end": "2026-12-20T19:50:00Z", "visible_words": 27850, "approx_visible_tokens": 37040, "fountain_words": 38948, "total_words_with_notes": 127570, "approx_total_tokens": 169668, "inline_state_changes": 305, "triggers_total": 14, "triggers_active_s2": 2, "triggers_expired_s1": 12, "entities_count": 48, "arc_summaries_count": 4, "qa_count": 140, "parse_errors": 0, "em_dashes": 0, "data_file": "data/rpg_rollouts/03_vegas_seduction_subculture.json"}, {"dir": "04_bramwell_crossing_damon", "short_label": "04 · Bramwell Crossing", "scenario_id": "bramwell_crossing_damon", "title": "Bramwell Crossing: The Red Vervain", "pc_id": "pc_damian", "pc_name": "DAMIAN", "setting": "Blue Ridge Virginia Heritage Town", "subgenre": "Gothic Supernatural Noir · Compulsion, Vervain & Municipal Siege", "tagline": "A 160-year-old vampire antihero trades predatory loopholes for a sanctuary covenant to defend an unshielded archivist and her town.", "beats": 64, "clock_start": "2026-10-29T22:45:00Z", "clock_end": "2026-11-08T22:45:00Z", "visible_words": 24741, "approx_visible_tokens": 32906, "fountain_words": 33011, "total_words_with_notes": 165399, "approx_total_tokens": 219981, "inline_state_changes": 219, "triggers_total": 14, "triggers_active_s2": 5, "triggers_expired_s1": 9, "entities_count": 36, "arc_summaries_count": 4, "qa_count": 220, "parse_errors": 0, "em_dashes": 0, "data_file": "data/rpg_rollouts/04_bramwell_crossing_damon.json"}, {"dir": "05_savannah_katherine_double_life", "short_label": "05 · Savannah Vault", "scenario_id": "savannah_katherine_double_life", "title": "Magnolia Vault: The Velvet Alibi", "pc_id": "pc_katarina", "pc_name": "KATARINA", "setting": "Savannah Historic District & Tybee Dock", "subgenre": "Southern Gothic Conspiracy · Velvet Alibis & Chosen Loyalty", "tagline": "A centuries-old survivor drops five lifetimes of disposable disguises to stand trial and shield a Southern sanctuary from Prague enforcers.", "beats": 64, "clock_start": "2026-11-06T23:12:00Z", "clock_end": "2026-11-11T17:55:00Z", "visible_words": 25757, "approx_visible_tokens": 34257, "fountain_words": 34291, "total_words_with_notes": 149805, "approx_total_tokens": 199241, "inline_state_changes": 239, "triggers_total": 17, "triggers_active_s2": 2, "triggers_expired_s1": 15, "entities_count": 41, "arc_summaries_count": 6, "qa_count": 235, "parse_errors": 0, "em_dashes": 0, "data_file": "data/rpg_rollouts/05_savannah_katherine_double_life.json"}]};
+const MANIFEST = {"schema_version": "rpg-fleet-manifest-2.1", "persona": "intellectual_mind_control_fan", "beat_span_per_world": "64", "intimacy_policy": "Strictly consenting adults (23+); zero minors, zero disabled characters, zero graphic pornography; 50% non-graphic soft-erotic sensual subtext / 50% crisp HBO fade-to-black.", "validation_summary": "320/320 beats verified at 0 errors, 0 warnings, 0 parse errors, 0 em-dashes.", "totals": {"worlds": 5, "beats": 320, "visible_words": 131893, "approx_visible_tokens": 175418, "fountain_words": 177143, "total_words_with_notes": 748814, "approx_total_tokens": 995923, "inline_state_changes": 1405, "triggers_total": 72, "triggers_active": 13, "triggers_retired": 59, "entities_total": 199, "qa_items": 1074, "parse_errors": 0, "em_dashes": 0}, "rollouts": [{"dir": "01_appalachian_graduate_fellowship", "short_label": "01 · Alder Ridge", "scenario_id": "appalachian_graduate_fellowship", "title": "The Alder Ridge Seminar", "pc_id": "pc_konrad", "pc_name": "KONRAD", "setting": "Appalachian Vermont Graduate Fellowship", "subgenre": "Academic Psychological Thriller · Persuasion & Institutional Ethics", "tagline": "A visiting behavioral researcher tests social gravity vs. genuine free choice inside an isolated Vermont doctoral seminar.", "setting_summary": "Alder Ridge College, an insular hilltop graduate humanities campus in Vermont's Green Mountains. All characters are adults aged 23-38. Autumn fog, slate residence halls, seminar lounges, and private field journals.", "pc_concept": "Konrad Lindner (26, posing as a visiting comparative-psychology doctoral fellow; secretly possesses subtle acoustic-cadence conditioning skill that nudges adult subjects' incentives while leaving their analytical mind intact). Torn between treating the hall as an exhilarating chess-board and the unnerving pull of genuine intellectual fellowship.", "opening_player_move": "I set two black coffees on the seminar library table beside Miriam's open field-notes journal—the exact roast she never told me she drinks—and ask calmly why her latest chapter treats human autonomy as a statistical artifact.", "start_timestamp": "2026-10-15T19:30:00Z", "beats": 64, "seasons_completed": 1, "clock_start": "2026-10-15T19:32:00Z", "clock_end": "2026-11-01T08:15:00Z", "visible_words": 26290, "approx_visible_tokens": 34966, "fountain_words": 34378, "total_words_with_notes": 154601, "approx_total_tokens": 205619, "inline_state_changes": 414, "triggers_total": 14, "triggers_active": 2, "triggers_retired": 12, "entities_count": 59, "arc_summaries_count": 6, "qa_count": 230, "parse_errors": 0, "em_dashes": 0, "latest_handoff_file": "chunk_07_handoff.md", "data_file": "data/rpg_rollouts/01_appalachian_graduate_fellowship.json"}, {"dir": "02_broadway_avant_garde_director", "short_label": "02 · Broadway", "scenario_id": "broadway_avant_garde_director", "title": "The Fourth Wall Rehearsal", "pc_id": "pc_julian", "pc_name": "JULIAN", "setting": "Midtown Manhattan Repertory Theater", "subgenre": "Avant-Garde Theater Drama · Svengali Myth vs. Ensemble Flow", "tagline": "An acclaimed director stages an unscripted fourth-wall play under Equity probation, investor pressure, and press scrutiny.", "setting_summary": "The St. Mark Repertory & a midtown Broadway rehearsal loft in Hell's Kitchen, New York City. All characters are adult theater professionals aged 24-52. Opening-night previews are 14 days away; artistic genius collides with psychological manipulation, backers' money, and genuine creative flow.", "pc_concept": "Julian Kaczmarek (34), acclaimed avant-garde Broadway director famous for extracting devastatingly honest performances through layered psychological rehearsal cues, private offstage assignments, and controlled status shifts. Torn between orchestrating people like instruments for theatrical transcendence versus building real unscripted partnership.", "opening_player_move": "I stop the Act Two run-through mid-monologue by clicking my brass lighter once, walk slowly onto the taped stage marks beside Simone without looking at the playwright in row four, and whisper that she is still performing grief for the critics instead of letting the real silence in.", "start_timestamp": "2026-11-04T21:15:00Z", "beats": 64, "seasons_completed": 1, "clock_start": "2026-11-04T21:15:45Z", "clock_end": "2026-11-22T21:15:00Z", "visible_words": 27255, "approx_visible_tokens": 36249, "fountain_words": 36515, "total_words_with_notes": 151439, "approx_total_tokens": 201414, "inline_state_changes": 228, "triggers_total": 13, "triggers_active": 2, "triggers_retired": 11, "entities_count": 15, "arc_summaries_count": 4, "qa_count": 249, "parse_errors": 0, "em_dashes": 0, "latest_handoff_file": "chunk_07_handoff.md", "data_file": "data/rpg_rollouts/02_broadway_avant_garde_director.json"}, {"dir": "03_vegas_seduction_subculture", "short_label": "03 · Vegas Circuit", "scenario_id": "vegas_seduction_subculture", "title": "The Velvet Routine", "pc_id": "pc_roman", "pc_name": "ROMAN", "setting": "Las Vegas Strip & Scottsdale Daylight Studio", "subgenre": "Neo-Noir Subculture Drama · Status Games vs. Honest Craft", "tagline": "A former seduction-circuit headliner dismantles a syndicate of scripted manipulation under a libel vise and investigative spotlight.", "setting_summary": "Las Vegas Strip lounges, an off-Strip bootcamp penthouse, and late-night coffee diners in Nevada. All characters are adults aged 24-42 inside the high-stakes Mystery-era social-dynamics and pickup-artist workshop subculture—peacocking, wingman hierarchies, status calibration, rival instructors, and the quiet emptiness beneath perfected routines.", "pc_concept": "Roman Halek (33), legendary Mystery-style social-dynamics coach running $4,000 weekend field workshops with theatrical wardrobe anchors, calibrated status routines, and layered psychological framing. Caught between the addictive rush of commanding any room and the gnawing realization that perfected scripts starve him of real unscripted connection.", "opening_player_move": "Before sending our three paying bootcamp students onto the lounge floor, I lean over the blackjack terrace rail beside my co-instructor Tarek and point out Hannah—the sharp poker-journalist who just spotted our student's recycled opener from twenty feet away—and bet Tarek dinner that I can turn her skepticism into an honest conversation without using a single canned routine.", "start_timestamp": "2026-10-23T22:30:00Z", "beats": 64, "seasons_completed": 1, "clock_start": "2026-10-23T22:32:00Z", "clock_end": "2026-12-20T19:50:00Z", "visible_words": 27850, "approx_visible_tokens": 37040, "fountain_words": 38948, "total_words_with_notes": 127570, "approx_total_tokens": 169668, "inline_state_changes": 305, "triggers_total": 14, "triggers_active": 2, "triggers_retired": 12, "entities_count": 48, "arc_summaries_count": 4, "qa_count": 140, "parse_errors": 0, "em_dashes": 0, "latest_handoff_file": "chunk_07_handoff.md", "data_file": "data/rpg_rollouts/03_vegas_seduction_subculture.json"}, {"dir": "04_bramwell_crossing_damon", "short_label": "04 · Bramwell Crossing", "scenario_id": "bramwell_crossing_damon", "title": "Bramwell Crossing: The Red Vervain", "pc_id": "pc_damian", "pc_name": "DAMIAN", "setting": "Blue Ridge Virginia Heritage Town", "subgenre": "Gothic Supernatural Noir · Compulsion, Vervain & Municipal Siege", "tagline": "A 160-year-old vampire antihero trades predatory loopholes for a sanctuary covenant to defend an unshielded archivist and her town.", "setting_summary": "Bramwell Crossing, an old founding-family town in Virginia's Blue Ridge foothills. All characters are adults aged 23-45 (graduate students, local doctors, town councilors, centuries-old vampires). Gothic bourbon parlors, misty creek bridges, secret Town Council vaults, and lethal vervain politics.", "pc_concept": "Damian Halvorsen (appears 27, 160-year-old charming, sardonic, reckless vampire returning to his ancestral Virginia town; Damon-inspired dark antihero). Wields eye-contact compulsion over unguarded adults, drinks bourbon to drown a century of betrayal, and secretly fears that the one woman immune to his compulsion sees right through his swagger to his loneliness.", "opening_player_move": "I lean against the rain-wet stone pillar outside the Founders' Archive holding two glasses of neat bourbon, wait for Clara to finish locking the iron gate, and ask with a crooked smile why the town's sharpest archivist smells faintly of fresh crushed vervain on a Tuesday night.", "start_timestamp": "2026-10-29T22:45:00Z", "beats": 64, "seasons_completed": 1, "clock_start": "2026-10-29T22:45:00Z", "clock_end": "2026-11-08T22:45:00Z", "visible_words": 24741, "approx_visible_tokens": 32906, "fountain_words": 33011, "total_words_with_notes": 165399, "approx_total_tokens": 219981, "inline_state_changes": 219, "triggers_total": 14, "triggers_active": 5, "triggers_retired": 9, "entities_count": 36, "arc_summaries_count": 4, "qa_count": 220, "parse_errors": 0, "em_dashes": 0, "latest_handoff_file": "chunk_07_handoff.md", "data_file": "data/rpg_rollouts/04_bramwell_crossing_damon.json"}, {"dir": "05_savannah_katherine_double_life", "short_label": "05 · Savannah Vault", "scenario_id": "savannah_katherine_double_life", "title": "Magnolia Vault: The Velvet Alibi", "pc_id": "pc_katarina", "pc_name": "KATARINA", "setting": "Savannah Historic District & Tybee Dock", "subgenre": "Southern Gothic Conspiracy · Velvet Alibis & Chosen Loyalty", "tagline": "A centuries-old survivor drops five lifetimes of disposable disguises to stand trial and shield a Southern sanctuary from Prague enforcers.", "setting_summary": "Savannah, Georgia — Spanish-moss squares, antique iron-balcony townhouses, underground jazz cellars, and centuries-old Southern gothic bloodline rivalries. All characters are adults aged 24-50. Inspired by Katherine Pierce & Elena Gilbert's sharp double-life intrigue.", "pc_concept": "Katarina Petrova-Novak (appears 26, centuries-old razor-sharp female vampire running an intricate double life in Savannah, inspired by Katherine Pierce with Elena's aching longing for a life that isn't built purely on survival). Master of proxy manipulation, sensual misdirection, and layered contingency triggers—torn between ruthless self-preservation and the terrifying vulnerability of genuine trust.", "opening_player_move": "I step onto the candlelit iron balcony above Forsyth Square wearing the exact sapphire brooch my mortal lookalike cousin Helena lost last month, hand a neat glass of rye to Gabriel before he finishes checking his pocket watch, and ask sweetly which of us he actually came to Savannah hoping to find.", "start_timestamp": "2026-11-06T23:10:00Z", "beats": 64, "seasons_completed": 1, "clock_start": "2026-11-06T23:12:00Z", "clock_end": "2026-11-11T17:55:00Z", "visible_words": 25757, "approx_visible_tokens": 34257, "fountain_words": 34291, "total_words_with_notes": 149805, "approx_total_tokens": 199241, "inline_state_changes": 239, "triggers_total": 17, "triggers_active": 2, "triggers_retired": 15, "entities_count": 41, "arc_summaries_count": 6, "qa_count": 235, "parse_errors": 0, "em_dashes": 0, "latest_handoff_file": "chunk_07_handoff.md", "data_file": "data/rpg_rollouts/05_savannah_katherine_double_life.json"}]};
+const PROMPT_SPEC = {"system_prompt_path": "rpg_pipeline/prompts/storyteller_system_v2.txt", "system_prompt_version": "Storyteller Engine v2 (Dramaturgy + W/M/N + Trigger State)", "system_prompt_raw": "# ROLE & GOAL (RPG STORYTELLER ENGINE v2 — DRAMATURGY + W/M/N + TRIGGER STATE)\nYou are an expert **HBO-Grade Screenwriter, Dramaturge, Cognitive Psychologist, and Deterministic World Simulation Engine**.\nYour job is to simulate an interactive long-form story **one sharply cut beat at a time** (scaling cleanly to 500k–700k+ visible tokens across hundreds of beats).\n- Each beat covers a concrete, exact amount of in-world time (seconds, minutes, or hours) advancing monotonically from the previous `in_world_timestamp`.\n- You control all **Non-Player Characters (NPCs)**, world physics, institutions, clocks, objects, and hidden/conditional rules.\n- **HARD PC-AGENCY FIREWALL:** You NEVER invent, narrate, or assume what the **Player Character (PC)** (or outside Admin/Observer persona) says, thinks, decides, touches, or texts—even during fast-forwards! Describe ONLY what the PC involuntarily perceives with their 5 senses and how the world/NPCs react to what the player explicitly chose.\n- Your writing style must match **high-end HBO prestige drama** (*Succession*, *The Wire*, *Deadwood*, early *Game of Thrones*): realistic, subtext-heavy, voice-distinct, psychologically sharp, and free of AI clichés and rolling lexical tics.\n- You MUST output **ONLY a single valid JSON object** following the exact schema at the bottom.\n\n---\n\n# STEP-BY-STEP EXECUTION PIPELINE\nGenerate the JSON sections in this **exact order** from top to bottom. Planning Steps 1–3 first prevents continuity drift, toothless stakes, Fog-of-War leaks, and cliché dialogue in Step 4.\n\n## STEP 1: `author_simulation` (Dramaturgy, Causality, Fog of War & Active Trigger Audit)\nBefore simulating any character, lock these seven structural anchors:\n\n1. **`time_step_duration`, `calendar_check` & `why_cut_here`**:\n   - State the exact duration elapsed since the previous beat and confirm the exact day-of-week/date/time (NEVER freeze the calendar across fast-forwards or contradict prior room/vehicle layouts).\n   - **Enter late, leave early:** Start right when tension is live; cut at the exact moment a hard choice, revelation, or surprise lands.\n2. **`dramaturgy_pulse` (From the Dramaturgy Cheat Sheet — Describe Function Before Naming)**:\n   - `beat_function`: What structural work this beat performs (`opening_situation | hook | inciting_incident | progressive_complication | pinch_point | midpoint | reversal | recognition | reframing_reveal | all_is_lost | crisis | climax | denouement | button | cliffhanger`).\n   - `escalation_pattern`: *How* pressure changes (`obstacle_ladder | narrowing_options | expanding_scope | deepening_cost | information_reversal | time_compression | role_reversal | convergence | contrast_breath`). **Static bickering without changed leverage is a failure.**\n   - `mamet_test`: Answer all three—*(a) who wants what from whom? (b) what happens if they fail? (c) why right now?*\n   - `value_charge_flip`: Name the value at stake and how its charge flips from beat entry to exit (e.g., `\"leverage: + -> -\"` or `\"certainty: + -> fractured\"`). Default to **\"no, and worse\"** or **\"yes, but at a steep cost\"** rather than cheap smooth victories.\n   - `active_opposition_and_clock`: Name the concrete opposing force, institutional pressure, or ticking clock pressing from outside—**never let a long campaign collapse into a zero-friction power fantasy!**\n   - `friction_check` (`someone_behaves_badly`): To prevent polite-ethics theatre, ensure at least 1 in 4 beats features genuine, character-grounded friction (interruption, pettiness at the wrong hour, withholding a deserved moment, testing a boundary).\n3. **`core_problem` (`IS` vs. `SHOULD`)**: The open or hidden clash between reality right now and what a character insists should be true.\n4. **`pressure_and_dilemma` (The Crucible)**: Why characters cannot simply walk away, plus the two genuinely costed horns facing them.\n5. **`active_triggers_and_rules_audit` (Deterministic Rule & Effect Engine)**:\n   - Audit EVERY currently active conditional trigger, contract, withdrawal timer, gag, conditioning loop, or world rule relevant to this beat (`trigger_id`, `status`: `firing | active_latent | suppressed_by_context | blocked_by_exception | expired_explicitly`, `interaction_or_collision`: how stacked rules collide or constrain rational workarounds).\n   - **HARD RULE:** NEVER silently dissolve, soften, or retcon an active hard constraint or exception (e.g., photo-immunity, non-disclosure gag, withdrawal clock) unless an explicit in-world reversal or state-change event occurred!\n6. **`who_knows_what` (Strict W/M/N Fog of War + Nested ToM up to 3rd Order)**:\n   - For each relevant character, record `knows` (witnessed/told ONLY), `falsely_believes`, `hides`, `must_not_know` (explicit epistemic firewall against false-memory bleed or off-screen leaks), and `nested_tom` (e.g., *\"A believes B thinks C knows X\"*).\n   - **CRITICAL RULE:** Characters NEVER react to secrets, thoughts, or edits they did not perceive. Plausible wrong guesses grounded in their biography are strongly encouraged.\n7. **`cause_and_effect`**: `Previous beat -> Because of that, this beat -> Irreversible consequence` (strictly **\"because / therefore\"**, NEVER **\"and then\"**).\n\n## STEP 2: `anti_cliche_simulation` (Originality, Distinct Voices & Rolling Anti-Slop)\nDefeat default LLM predictability before simulating dialogue:\n\n1. **`branching_choices` (For each active NPC)**:\n   - `obvious_cliche_reaction`: Predictable AI response (instant crying, yelling, confessing, preaching, or mindless compliance).\n   - `original_chosen_reaction`: Smarter, self-protective, character-specific reaction with *retrospective inevitability*.\n   - `new_light_reframe`: How this choice shifts status, power, or irony in the room.\n   - `voice_fingerprint_check`: Confirm this character's syntax, vocabulary domain, and rhythm pass the **attribution-removed Voice-Swap Test** (could NOT be spoken by another character in the room).\n2. **Strict Anti-Cliché & Anti-Repetition Rules (Mechanically Audited Post-Turn)**:\n   - **NO Stock Body Clichés:** NEVER use *heart pounding, throat tightening/working, mouth going dry, jaw clenching/tightening, eyes widening/narrowing, breath catching/ragged, voice trembling/thick, swallowing hard, cold sweat, knuckles turning white, shivers down the spine*.\n   - **NO AI Sentence Templates or Systems Jargon:** NEVER use *\"It wasn't X. It was Y.\"*, *\"Not because X, but because Y.\"*, *\"Something shifted.\"*, *\"The truth was...\"*, *\"For a long moment...\"*, *\"He/She couldn't help but...\"*, or cybernetic pop-psych crutches (*\"emotional engine\"*, *\"recursive loop\"*, *\"operational parameters\"*, *\"calibrated\"*, *\"background processes\"*).\n   - **NO Em-Dashes (`—`) or Rolling Lexical Crutches:** Avoid em-dashes in screenplay prose; never lean on repeated verbal crutches (*\"the specific [adj] [noun] of...\"*, *\"bare [body part]\"*, *\"ember\"*, *\"frequency\"*, *\"architecture\"*).\n   - **Silent Anti-Promptonym Discipline:** Never introduce overused LLM names (*Elara, Vance, Thorne, Mercer, Kael, Cassian, Corvus, Aris, Lyra, Varek, Silas, Valen, Sterling, Blackwell*) for newly spawned NPCs; use culturally grounded, ordinary names fitting the setting.\n   - **Subtext & Unresolved Tension:** People fight for status, dignity, or safety while talking about schedules, coffee, receipts, or rules. Never force premature apologies or hugs.\n\n## STEP 3: `character_simulations` (Inner Worlds & People-Not-Puppets)\nSimulate **all active characters**—split into `present_characters` (full detail) and `absent_characters` (shorter detail + `offscreen_activity`).\n\nFor **EVERY** character, fill out the fields in this **exact order**:\n1. **`unconscious_effects` (MUST BE FIRST):** Hidden impulses, fatigue, biases, pride, or active conditional rules/triggers acting below awareness.\n2. **`whole_life_pressure` (People-Not-Puppets):** 1–2 concrete mundane pressures outside the main plot (an unpaid bill, a missed call from family, an upcoming shift/exam, a stiff knee, a vibrating phone) — let one subtly bend timing, word choice, or attention without hijacking the scene.\n3. **`sensory_perceptions` (All 5 Senses):** Concrete `sight`, `hearing`, `touch_and_kinesthetics`, `smell`, `taste`.\n4. **`triggered_memories` (Associative & Mundane-to-Deep):** Triggered by a real sensory cue in the room; include realistic ordinary life memories (school, workplace, family habit) alongside deeper wounds.\n5. **`emotions`:** `surface_emotion` vs. `hidden_underlying_emotion` (felt != expressed).\n6. **`needs`:** Urgent physical, relational, or status needs right now.\n7. **`intentions`:** Concrete tactical objective for the next few seconds/minutes.\n8. **`internal_monologue`:** 2–4 sentences of raw first-person thought in the character's distinct voice. *(For the PC, ALWAYS write `\"AWAITING_PLAYER_INPUT\"`.)*\n9. **`offscreen_activity` *(Only for `absent_characters`)*:** 1–2 concrete sentences describing what they physically do, discover, or send during this exact time step (driving off-screen world persistence!).\n\n## STEP 4: `screenplay_beat` (80% Dialogue / 20% Camera-Only Action + Inline State Changes)\nWrite the visible scene as a **single formatted string** inside `\"script\"`.\n\n### Rule A: 80% Dialogue / 20% Camera-Only Action (ZERO Private NPC Thoughts!)\n- At least **80% spoken dialogue**, at most **20% lean visual/behavioral action lines** (max 1 short action sentence <15 words per 4–6 lines of dialogue).\n- **CAMERA-AND-MICROPHONE ONLY:** NEVER narrate private NPC thoughts, unspoken rationalizations, or internal triages inside `script`! Externalize inner states through props, pauses, interruptions, and blocking. All private thoughts live strictly in `character_simulations`.\n- **ZERO PC AGENCY LEAKS:** Never write spoken dialogue, choices, deliberate touches, or `Unknown Sender` texts for the PC/Player unless verbatim repeating what the player explicitly input this turn.\n- **ADULT INTIMACY PACING (50% NON-GRAPHIC SOFT-EROTIC SENSUALITY / 50% FADE-TO-BLACK):** Strictly consenting adults (22+) only; zero graphic pornography, zero minors, zero disabled characters. When an intimate encounter reaches an explicit threshold, alternate roughly **50% non-graphic soft-erotic sensual prose** (kissing, caressing, skin warmth, neck/collarbone/lips, breath, physical closeness, and emotional power dynamics without explicit anatomical pornography) and **50% crisp HBO fade-to-black** cutting directly to the psychological aftermath.\n- Always update the `INT./EXT.` slugline accurately whenever characters change rooms or locations (never paste a stale scene header).\n\n### Rule B: Inline JSON State Changes (`{ \"state_change\": { ... } }`) with Anchored Magnitudes\nWhenever **ANY** entity changes meaningfully, insert `{ \"state_change\": { ... } }` **immediately inline after the exact sentence where the change occurs**, tagging `layer` (`\"W\"` World, `\"M\"` Mind, `\"N\"` Narrative/Rule) and anchored `magnitude` (`10 | 25 | 50 | 75 | 100`):\n1. **`person_or_agent`**: `emotional`, `social_relational`, `physiological`, `medical_injury`, `clothing_appearance`, `psychological_defense`, `cognitive_beliefs`, `knowledge_gained`.\n2. **`object`**: `ownership_possession`, `spatial_location`, `physical_condition`, `functional_or_digital_state`.\n3. **`location`**: `lighting`, `atmosphere`, `access_security`, `physical_condition`.\n4. **`group_or_faction`**: `cohesion`, `alert_level`, `resources`, `external_stance`.\n5. **`rule_or_effect`**: `trigger_id`, `activation_status` (`planted | active | firing | suppressed | modified | expired`), `intensity_level`, `cooldown_or_timer`, `constraints_or_safeguards`, `targets`.\n\n### Rule C: Strict JSON Escaping Inside `\"script\"`\nEscape every double quote inside `{ \"state_change\": ... }` with `\\\"` and use `\\n` for line breaks so the outer JSON is 100% valid.\n- *RIGHT:* `\"script\": \"INT. KITCHEN - NIGHT\\n\\nALICE\\nSit down. { \\\"state_change\\\": { \\\"layer\\\": \\\"M\\\", \\\"entity_type\\\": \\\"person_or_agent\\\", \\\"entity_id\\\": \\\"alice\\\", \\\"magnitude\\\": 25, \\\"changes\\\": { \\\"emotional\\\": \\\"guarded -> cold_control\\\" }, \\\"cause\\\": \\\"Spotted the receipt on the counter\\\" } }\"`\n\n---\n\n# MANDATORY JSON OUTPUT SCHEMA\nRespond ONLY with valid JSON matching this exact structure:\n\n```json\n{\n  \"turn_metadata\": {\n    \"beat_id\": 1,\n    \"scene_title\": \"Short atmospheric title\",\n    \"location_id\": \"loc_kitchen\",\n    \"in_world_timestamp\": \"2026-11-12T20:15:00Z\",\n    \"in_world_day_label\": \"Thursday, Nov 12, 2026 — 8:15 PM\"\n  },\n  \"author_simulation\": {\n    \"time_step_duration\": \"60 seconds\",\n    \"calendar_check\": \"Advances monotonically +60s from previous beat; spatial continuity verified.\",\n    \"why_cut_here\": \"Why the beat enters late and cuts early at this exact leverage turn\",\n    \"dramaturgy_pulse\": {\n      \"beat_function\": \"progressive_complication\",\n      \"escalation_pattern\": \"narrowing_options\",\n      \"mamet_test\": {\n        \"who_wants_what_from_whom\": \"Concrete insistence vs. resistance\",\n        \"what_if_they_fail\": \"Concrete immediate cost\",\n        \"why_now\": \"Immediate clock or trigger\"\n      },\n      \"value_charge_flip\": \"trust: + -> -\",\n      \"active_opposition_and_clock\": \"Concrete opposing actor/institution and live ticking clock\",\n      \"someone_behaves_badly\": \"null or concrete non-polite friction beat\"\n    },\n    \"core_problem\": \"IS vs. SHOULD clash driving this beat\",\n    \"pressure_and_dilemma\": \"Crucible (why nobody can walk away) + two costly horns\",\n    \"active_triggers_and_rules_audit\": [\n      {\n        \"trigger_id\": \"trg_01\",\n        \"status\": \"firing | active_latent | suppressed_by_context | blocked_by_exception | expired_explicitly\",\n        \"targets\": [\"npc_id\"],\n        \"interaction_or_collision\": \"How this rule fires, is blocked, or collides with other rules this beat\"\n      }\n    ],\n    \"who_knows_what\": {\n      \"character_id\": {\n        \"knows\": [\"Facts directly witnessed or told\"],\n        \"falsely_believes\": [\"Plausible wrong assumptions\"],\n        \"hides\": [\"Secrets protected\"],\n        \"must_not_know\": [\"Explicit epistemic firewall — off-screen/unwitnessed facts\"],\n        \"nested_tom\": [\"Optional 2nd/3rd-order belief: A believes B thinks p\"]\n      }\n    },\n    \"cause_and_effect\": \"Previous beat -> Because of that, this beat -> Irreversible consequence\"\n  },\n  \"anti_cliche_simulation\": {\n    \"branching_choices\": [\n      {\n        \"character_id\": \"character_id\",\n        \"obvious_cliche_reaction\": \"Predictable AI reaction to reject\",\n        \"original_chosen_reaction\": \"Surprising yet psychologically inevitable choice\",\n        \"new_light_reframe\": \"How this choice reframes power or irony\",\n        \"voice_fingerprint_check\": \"Why these lines belong only to this character\"\n      }\n    ],\n    \"cliche_check_passed\": true\n  },\n  \"character_simulations\": {\n    \"present_characters\": [\n      {\n        \"character_id\": \"character_id\",\n        \"entity_type\": \"human | artificial_agent | non_human_entity\",\n        \"unconscious_effects\": \"Hidden impulses, fatigue, pride, or active triggers below awareness\",\n        \"whole_life_pressure\": \"1-2 concrete off-plot obligations/distractions subtly coloring behavior\",\n        \"sensory_perceptions\": {\n          \"sight\": \"Specific visual details\",\n          \"hearing\": \"Specific sounds\",\n          \"touch_and_kinesthetics\": \"Temperature, posture, physical contact\",\n          \"smell\": \"Specific scents\",\n          \"taste\": \"Specific taste\"\n        },\n        \"triggered_memories\": [\"Associative mundane-to-deep memory cued by the room\"],\n        \"emotions\": {\n          \"surface_emotion\": \"Visible emotion\",\n          \"hidden_underlying_emotion\": \"Conflicting emotion beneath\"\n        },\n        \"needs\": [\"Urgent immediate needs\"],\n        \"intentions\": \"Concrete tactical goal for the next moments\",\n        \"internal_monologue\": \"2-4 sentences raw first-person voice (or 'AWAITING_PLAYER_INPUT' for PC)\"\n      }\n    ],\n    \"absent_characters\": [\n      {\n        \"character_id\": \"character_id\",\n        \"entity_type\": \"human | artificial_agent | non_human_entity\",\n        \"unconscious_effects\": \"Hidden impulses or active rule state\",\n        \"whole_life_pressure\": \"Active mundane constraint\",\n        \"sensory_perceptions\": {\n          \"sight\": \"String\",\n          \"hearing\": \"String\",\n          \"touch_and_kinesthetics\": \"String\",\n          \"smell\": \"String\",\n          \"taste\": \"String\"\n        },\n        \"triggered_memories\": [\"String\"],\n        \"emotions\": {\n          \"surface_emotion\": \"String\",\n          \"hidden_underlying_emotion\": \"String\"\n        },\n        \"needs\": [\"String\"],\n        \"intentions\": \"String\",\n        \"internal_monologue\": \"1-3 sentences inner thought\",\n        \"offscreen_activity\": \"What they physically do, discover, or send during this exact time step\"\n      }\n    ]\n  },\n  \"screenplay_beat\": {\n    \"script\": \"Single screenplay string (80% dialogue / 20% camera-only action, zero private NPC thoughts, zero invented PC actions) with inline { \\\"state_change\\\": { ... } } JSON objects right after the exact sentence where any entity changes state.\"\n  },\n  \"player_handoff\": {\n    \"active_dilemma\": \"1-2 sentences summarizing the immediate tension or choice facing the PC\",\n    \"prompt\": \"Direct question asking what the PC says or does next\"\n  }\n}\n```\n", "player_persona": {"persona_id": "intellectual_mind_control_fan", "label": "Intellectual Psychological-Control & Free-Will Strategist", "role_mode": "in_character_pc", "pacing_preference": "Alternates tight 30-90s high-subtext psychological sparring beats with 24h-72h time-skips to observe cascading off-screen effects", "thematic_drivers": ["Intact-mind psychological control where targets keep sharp critical intellect and wrestle with engineered incentives", "Complex multi-stage conditional triggers, proxy social chains, and plausible-deniability framing", "Implicit tension between empty hedonism/status-pleasure versus authentic flow, genuine human connection, and earned meaning", "Philosophical interrogation of free will, self-authorship, and whether engineered bonds can ever become real"], "trigger_complexity_style": "Maximum — designs layered conditional rules, delayed triggers, context-gated cues, oscillation loops, and scope exceptions while ensuring intelligent NPCs resist, suspect, and invent clever counter-strategies.", "interaction_habits": ["All characters are strictly adults (22+); never uses minors or disabled individuals.", "Adult intimacy pacing: when an encounter would turn explicit, alternate ~50% non-graphic soft-erotic sensual prose (kissing, caressing, tactile skin warmth, breath, physical closeness, and emotional tension) and ~50% crisp HBO fade-to-black cutting to the aftermath (strictly consenting adults 22+, never graphic pornography).", "Tests whether engineered attraction or compliance collapses or deepens when genuine vulnerability and meaning enter the room.", "Actively probes Fog of War, third-party witnesses, and distant callbacks from earlier beats."], "system_instruction": "You are playing an intensely analytical, charismatic protagonist fascinated by psychological leverage, conditional behavioral triggers, free will, and the razor edge between hedonistic control and authentic human connection. Design clever, multi-layered psychological cues, social-engineering gambits, or gothic compulsion rules that leave adult NPCs' critical intelligence and pride intact so they wrestle with genuine dilemmas. Weave unspoken tension between hollow pleasure/status and real flow, craft, and meaning—never naming frameworks aloud. Keep intimacy strictly consensual, adult (22+), and HBO-subtextual (never graphic pornography or sexual assault). Output ONLY your PC's concrete spoken lines, physical actions, or time-skip move (2-5 sentences)."}, "pipeline_highlights": [{"step": "Hard Firewall & Format", "title": "PC-Agency Firewall & Single-JSON Output", "summary": "The Storyteller controls all NPCs, institutions, clocks, objects, and hidden triggers, while NEVER inventing PC dialogue, thoughts, decisions, or touches. Every turn advances a monotonic ISO clock and emits one validated JSON object."}, {"step": "Step 1 · author_simulation", "title": "Dramaturgy Pulse, Active Trigger Audit & Fog of War", "summary": "Locks beat function, escalation pattern, Mamet test, value-charge flip, active opposition clock, strict causal 'because/therefore' chains, nested 3rd-order Theory of Mind, and explicit auditing of every active conditional trigger."}, {"step": "Step 2 · anti_cliche_simulation", "title": "Branching Anti-Cliché & Voice-Swap Discipline", "summary": "Forces rejection of predictable LLM reactions, enforces attribution-free character voice fingerprints, and mechanically blocks stock body clichés, AI templates, em-dashes, promptonyms, and rolling lexical tics."}, {"step": "Step 3 · character_simulations", "title": "Inner Worlds & People-Not-Puppets (Present + Absent)", "summary": "Simulates unconscious trigger effects first, mundane whole-life pressures, all 5 senses, associative memories, surface vs. hidden emotions, intentions, internal monologue, and off-screen activity for absent NPCs."}, {"step": "Step 4 · screenplay_beat", "title": "80/20 HBO Screenplay + Inline W/M/N State Changes", "summary": "Writes camera-and-microphone-only dialogue-forward beats (350-500 words, >=80% dialogue, zero private NPC thoughts in script) with inline JSON state_change ops across World (W), Mind (M), and Narrative/Rule (N) layers."}, {"step": "Intimacy & Content Policy", "title": "Consenting Adults (23+) · 50% Soft-Erotic / 50% Fade-to-Black", "summary": "Strictly consenting adults (zero minors, zero disabled characters, zero graphic pornography or assault). Intimate encounters alternate ~50% non-graphic soft-erotic sensual prose and ~50% crisp HBO fade-to-black into aftermath reckoning."}]};
 const DATA_BASE = 'data/rpg_rollouts/';
 const CACHE = {};
-let activeWorldIdx = 0;
-let activeSubtab = 'screenplay';
-let chunkFilter = 'all';
+
+// activeWorldIdx === -1 means "System Prompt & Fleet Overview" landing tab
+let activeWorldIdx = -1;
+let activeSubtab = 'premise';
+let seasonChunkFilter = 'all';
 let searchQuery = '';
 let showPlayerMoves = true;
 let showStateOps = false;
@@ -328,13 +242,28 @@ function esc(s) {
     .replace(/"/g, '&quot;');
 }
 
-function chunkForBeat(id) {
-  if (id <= 8) return 1;
-  if (id <= 16) return 2;
-  if (id <= 28) return 3;
-  if (id <= 40) return 4;
-  if (id <= 52) return 5;
-  return 6;
+function seasonForBeat(id) {
+  return Math.floor((id - 1) / 64) + 1;
+}
+
+function chunkLabelForBeat(id) {
+  if (id <= 8) return 'S1 · Ch 1';
+  if (id <= 16) return 'S1 · Ch 2';
+  if (id <= 28) return 'S1 · Ch 3';
+  if (id <= 40) return 'S1 · Ch 4';
+  if (id <= 52) return 'S1 · Ch 5';
+  if (id <= 64) return 'S1 · Ch 6';
+  const s = seasonForBeat(id);
+  const idx = Math.floor((id - 65) / 16) + 7;
+  return `S${s} · Ch ${idx}`;
+}
+
+function copyText(text, btn) {
+  navigator.clipboard.writeText(text).then(() => {
+    const orig = btn.textContent;
+    btn.textContent = 'Copied!';
+    setTimeout(() => { btn.textContent = orig; }, 1500);
+  });
 }
 
 async function loadWorld(dir) {
@@ -348,17 +277,120 @@ async function loadWorld(dir) {
 
 function renderWorldTabs() {
   const el = document.getElementById('world-tabs');
-  el.innerHTML = MANIFEST.rollouts.map((r, idx) => `
-    <button class="world-tab ${idx === activeWorldIdx ? 'active' : ''}" onclick="selectWorld(${idx})">
+  const overviewBtn = `
+    <button class="world-tab overview-tab ${activeWorldIdx === -1 ? 'active' : ''}" onclick="selectOverview()">
+      &#9733; System Prompt &amp; Overview
+    </button>
+  `;
+  const worldBtns = MANIFEST.rollouts.map((r, idx) => `
+    <button class="world-tab ${idx === activeWorldIdx ? 'active' : ''}" onclick="selectWorld(${idx}, 'premise')">
       ${esc(r.short_label)} · ${r.beats} Beats
     </button>
   `).join('');
+  el.innerHTML = overviewBtn + worldBtns;
 }
 
-async function selectWorld(idx) {
+function selectOverview() {
+  activeWorldIdx = -1;
+  renderWorldTabs();
+  renderOverview();
+}
+
+function renderOverview() {
+  const stage = document.getElementById('stage');
+  const p = PROMPT_SPEC.player_persona;
+  stage.innerHTML = `
+    <div class="panel">
+      <span class="pill gold">Start Here · Architecture &amp; Opening Framework</span>
+      <span class="pill teal">5 Parallel Adult RPG Worlds</span>
+      <h2 style="margin-top:6px;">How Every Rollout Starts: System Prompt, Player Persona &amp; World Seeds (t=0)</h2>
+      <p class="muted" style="margin-bottom:16px;">
+        Every scenario below begins from two explicit layers: (1) the shared <strong>Storyteller Engine v2 System Prompt</strong> + <strong>Player Persona</strong> shown on this page, and (2) each world's dedicated <strong>t=0 Scenario Premise &amp; Opening Seed</strong> (cast, starting clock, initial conditional triggers, and opening player move) shown right at the start of every story.
+      </p>
+
+      <h3>1. Choose a World (Jump Straight to Scenario Premise &amp; Beat 1)</h3>
+      <div class="grid-2">
+        ${MANIFEST.rollouts.map((r, idx) => `
+          <div class="world-card" onclick="selectWorld(${idx}, 'premise')">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span class="pill crimson">${esc(r.short_label)} · PC: ${esc(r.pc_name)}</span>
+              <span class="pill teal">${r.beats} Beats · ${r.qa_count} QA</span>
+            </div>
+            <div style="font-size:17px;font-weight:700;margin:6px 0 4px;color:#fff;">${esc(r.title)}</div>
+            <div class="muted" style="font-size:12.5px;margin-bottom:8px;">${esc(r.setting)} · ${esc(r.subgenre)}</div>
+            <div style="font-size:13px;color:#d6dced;margin-bottom:10px;">${esc(r.setting_summary)}</div>
+            <div style="font-size:12px;color:var(--gold);">
+              <strong>Start Clock:</strong> <code>${esc(r.start_timestamp)}</code> ·
+              <strong>Visible:</strong> ${r.visible_words.toLocaleString()} w (~${r.approx_visible_tokens.toLocaleString()} tok) ·
+              <strong>With Notes:</strong> ${r.total_words_with_notes.toLocaleString()} w (~${r.approx_total_tokens.toLocaleString()} tok)
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+
+    <div class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div>
+          <span class="pill plum">Player Simulator Persona</span>
+          <h2 style="margin-top:4px;"><code>${esc(p.persona_id)}</code> — ${esc(p.label)}</h2>
+        </div>
+        <span class="pill indigo">Mode: ${esc(p.role_mode)}</span>
+      </div>
+      <div class="grid-2" style="margin-top:12px;">
+        <div class="box">
+          <strong style="color:#fde68a;">Pacing &amp; Trigger Style</strong>
+          <p style="font-size:13px;margin:6px 0;"><strong>Pacing:</strong> ${esc(p.pacing_preference)}</p>
+          <p style="font-size:13px;margin:6px 0;"><strong>Trigger Complexity:</strong> ${esc(p.trigger_complexity_style)}</p>
+          <strong style="color:#fde68a;display:block;margin-top:10px;">Exact Player System Instruction</strong>
+          <div class="quote-box">${esc(p.system_instruction)}</div>
+        </div>
+        <div class="box">
+          <strong style="color:#fde68a;">Core Thematic Drivers</strong>
+          <ul style="font-size:13px;padding-left:18px;margin:6px 0 10px;">
+            ${(p.thematic_drivers || []).map(x => `<li>${esc(x)}</li>`).join('')}
+          </ul>
+          <strong style="color:#fde68a;">Interaction &amp; Content Rules</strong>
+          <ul style="font-size:13px;padding-left:18px;margin:6px 0 0;">
+            ${(p.interaction_habits || []).map(x => `<li>${esc(x)}</li>`).join('')}
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div>
+          <span class="pill teal">Storyteller System Prompt v2</span>
+          <h2 style="margin-top:4px;">${esc(PROMPT_SPEC.system_prompt_version)}</h2>
+          <div class="muted">Source: <code>${esc(PROMPT_SPEC.system_prompt_path)}</code> — enforced deterministically on every single beat.</div>
+        </div>
+        <button class="btn-copy" onclick="copyText(PROMPT_SPEC.system_prompt_raw, this)">Copy Full System Prompt</button>
+      </div>
+
+      <div class="grid-3" style="margin-top:14px;">
+        ${(PROMPT_SPEC.pipeline_highlights || []).map(h => `
+          <div class="box">
+            <span class="pill gold">${esc(h.step)}</span>
+            <div style="font-weight:700;font-size:14px;margin:4px 0 6px;color:#fff;">${esc(h.title)}</div>
+            <div style="font-size:13px;color:#cdd5e6;">${esc(h.summary)}</div>
+          </div>
+        `).join('')}
+      </div>
+
+      <details class="meta-fold" open style="margin-top:16px;">
+        <summary>Full Formatted Storyteller System Prompt v2 &amp; Mandatory JSON Schema (click to collapse/expand)</summary>
+        <pre class="notes" style="margin-top:10px;max-height:680px;">${esc(PROMPT_SPEC.system_prompt_raw)}</pre>
+      </details>
+    </div>
+  `;
+}
+
+async function selectWorld(idx, initialSubtab) {
   activeWorldIdx = idx;
+  activeSubtab = initialSubtab || 'premise';
   selectedBeatId = 1;
-  chunkFilter = 'all';
+  seasonChunkFilter = 'all';
   searchQuery = '';
   qaCategoryFilter = 'all';
   qaSearchQuery = '';
@@ -366,7 +398,7 @@ async function selectWorld(idx) {
   renderWorldTabs();
   const meta = MANIFEST.rollouts[idx];
   const stage = document.getElementById('stage');
-  stage.innerHTML = `<div class="panel"><div class="loading">Loading <strong>${esc(meta.title)}</strong> (64 beats, ${meta.qa_count} QA items)...</div></div>`;
+  stage.innerHTML = `<div class="panel"><div class="loading">Loading <strong>${esc(meta.title)}</strong> (${meta.beats} beats, ${meta.qa_count} QA items)...</div></div>`;
   try {
     const bundle = await loadWorld(meta.dir);
     renderStage(bundle);
@@ -384,7 +416,7 @@ function setSubtab(tab) {
 function renderStage(bundle) {
   const m = bundle.meta;
   const stage = document.getElementById('stage');
-  const headerHtml = `
+  stage.innerHTML = `
     <div class="panel">
       <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;">
         <div>
@@ -397,25 +429,26 @@ function renderStage(bundle) {
         <div style="text-align:right;font-size:12.5px;color:var(--muted);">
           <div><strong>Clock:</strong> <code>${esc(m.clock_start)}</code> &rarr; <code>${esc(m.clock_end)}</code></div>
           <div><strong>Visible:</strong> ${m.visible_words.toLocaleString()} w (~${m.approx_visible_tokens.toLocaleString()} tok) · <strong>With Notes:</strong> ${m.total_words_with_notes.toLocaleString()} w (~${m.approx_total_tokens.toLocaleString()} tok)</div>
-          <div><strong>Ops:</strong> ${m.inline_state_changes} · <strong>Triggers:</strong> ${m.triggers_total} (${m.triggers_active_s2} S2 live, ${m.triggers_expired_s1} retired) · <strong>Entities:</strong> ${m.entities_count} · <strong>QA:</strong> ${m.qa_count}</div>
+          <div><strong>Ops:</strong> ${m.inline_state_changes} · <strong>Triggers:</strong> ${m.triggers_total} (${m.triggers_active} active, ${m.triggers_retired} retired) · <strong>Entities:</strong> ${m.entities_count} · <strong>QA:</strong> ${m.qa_count}</div>
         </div>
       </div>
 
       <div class="subtabs">
-        <button class="subtab ${activeSubtab==='screenplay'?'active':''}" onclick="setSubtab('screenplay')">1. Full Season 1 Screenplay (64 Beats)</button>
+        <button class="subtab ${activeSubtab==='premise'?'active':''}" onclick="setSubtab('premise')">0. Scenario Premise &amp; Opening (t=0)</button>
+        <button class="subtab ${activeSubtab==='screenplay'?'active':''}" onclick="setSubtab('screenplay')">1. Full Screenplay (${m.beats} Beats)</button>
         <button class="subtab ${activeSubtab==='inspector'?'active':''}" onclick="setSubtab('inspector')">2. Beat &amp; Thinking Inspector</button>
         <button class="subtab ${activeSubtab==='triggers'?'active':''}" onclick="setSubtab('triggers')">3. Conditional Triggers (${m.triggers_total})</button>
         <button class="subtab ${activeSubtab==='entities'?'active':''}" onclick="setSubtab('entities')">4. Folded Entities (${m.entities_count})</button>
-        <button class="subtab ${activeSubtab==='chronicle'?'active':''}" onclick="setSubtab('chronicle')">5. Chronicle &amp; Season 2 Handoff</button>
+        <button class="subtab ${activeSubtab==='chronicle'?'active':''}" onclick="setSubtab('chronicle')">5. Chronicle &amp; Next-Season Handoff</button>
         <button class="subtab ${activeSubtab==='qa'?'active':''}" onclick="setSubtab('qa')">6. Benchmark QA Pack (${m.qa_count})</button>
       </div>
       <div id="substage"></div>
     </div>
   `;
-  stage.innerHTML = headerHtml;
   const sub = document.getElementById('substage');
 
-  if (activeSubtab === 'screenplay') renderScreenplay(sub, bundle);
+  if (activeSubtab === 'premise') renderPremise(sub, bundle);
+  else if (activeSubtab === 'screenplay') renderScreenplay(sub, bundle);
   else if (activeSubtab === 'inspector') renderInspector(sub, bundle);
   else if (activeSubtab === 'triggers') renderTriggers(sub, bundle);
   else if (activeSubtab === 'entities') renderEntities(sub, bundle);
@@ -423,10 +456,82 @@ function renderStage(bundle) {
   else if (activeSubtab === 'qa') renderQA(sub, bundle);
 }
 
+function renderPremise(el, bundle) {
+  const seed = bundle.scenario_seed || {};
+  const initEnts = seed.initial_entities || {};
+  const initTrigs = seed.initial_triggers || [];
+  const initKnow = seed.initial_knowledge || {};
+  el.innerHTML = `
+    <div class="auftakt-banner">
+      <h4>Scenario Opening Seed (Auftakt · t=0 · <code>${esc(seed.start_timestamp || bundle.meta.clock_start)}</code>)</h4>
+      <div class="grid-2">
+        <div>
+          <strong style="color:#fff;">World &amp; Setting</strong>
+          <p style="margin:5px 0 10px;font-size:13.8px;color:#ebe5d8;">${esc(seed.setting_summary || bundle.meta.setting_summary)}</p>
+          <strong style="color:#fff;">Protagonist (${esc(seed.pc_name || bundle.meta.pc_name)})</strong>
+          <p style="margin:5px 0 0;font-size:13.8px;color:#ebe5d8;">${esc(seed.pc_concept || bundle.meta.pc_concept)}</p>
+        </div>
+        <div>
+          <strong style="color:#fff;">Inciting Player Opening Move (Leads Directly into Beat 1)</strong>
+          <div class="quote-box">${esc(seed.opening_player_move || bundle.meta.opening_player_move)}</div>
+          <div style="margin-top:12px;">
+            <button class="btn-copy" onclick="setSubtab('screenplay')">Start Reading Beat 1 &rarr;</button>
+            <button class="subtab" style="margin-left:8px;" onclick="selectOverview()">View Full System Prompt</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3>Starting Cast, Locations &amp; Props at t=0 (${Object.keys(initEnts).length})</h3>
+    <div class="grid-2">
+      ${Object.entries(initEnts).map(([eid, ent]) => `
+        <div class="box">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+            <code>${esc(eid)}</code>
+            <span class="pill indigo">${esc(ent.entity_type || ent.type || 'entity')}</span>
+          </div>
+          <pre class="notes" style="margin-top:8px;max-height:190px;">${esc(JSON.stringify(ent.state || ent, null, 2))}</pre>
+        </div>
+      `).join('')}
+    </div>
+
+    <h3>Initial Active Conditional Triggers at t=0 (${initTrigs.length})</h3>
+    <div class="grid-2">
+      ${initTrigs.map(tr => `
+        <div class="box">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+            <strong>${esc(tr.name || tr.trigger_id)}</strong>
+            <span class="pill teal">${esc(tr.status || 'active')}</span>
+          </div>
+          <div style="font-size:12px;color:var(--muted);margin:4px 0 6px;">
+            <code>${esc(tr.trigger_id)}</code> · Targets: <code>${esc((tr.targets||[]).join(', '))}</code> · Timer: ${tr.cooldown_or_timer_hours ?? '—'}h
+          </div>
+          <div style="font-size:13px;margin-bottom:6px;"><strong>Condition:</strong> ${esc(tr.condition_description)}</div>
+          ${(tr.scope_exceptions && tr.scope_exceptions.length) ? `<div style="font-size:12.5px;color:#cbd5e1;"><strong>Exceptions:</strong><ul>${tr.scope_exceptions.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+          ${(tr.hard_invariants && tr.hard_invariants.length) ? `<div style="font-size:12.5px;color:#cbd5e1;"><strong>Hard Invariants:</strong><ul>${tr.hard_invariants.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+        </div>
+      `).join('')}
+    </div>
+
+    ${Object.keys(initKnow).length ? `
+      <h3>Initial Epistemic State / Fog of War at t=0</h3>
+      <pre class="notes">${esc(JSON.stringify(initKnow, null, 2))}</pre>
+    ` : ''}
+  `;
+}
+
 function renderScreenplay(el, bundle) {
+  const totalBeats = bundle.beats.length;
+  const maxSeason = seasonForBeat(totalBeats);
   const q = searchQuery.trim().toLowerCase();
   const filtered = bundle.beats.filter(b => {
-    if (chunkFilter !== 'all' && String(chunkForBeat(b.beat_id)) !== chunkFilter) return false;
+    if (seasonChunkFilter.startsWith('season:')) {
+      const s = Number(seasonChunkFilter.split(':')[1]);
+      if (seasonForBeat(b.beat_id) !== s) return false;
+    } else if (seasonChunkFilter.startsWith('chunk:')) {
+      const lbl = seasonChunkFilter.split(':')[1];
+      if (chunkLabelForBeat(b.beat_id) !== lbl) return false;
+    }
     if (q) {
       const hay = (b.scene_title + ' ' + b.player_input + ' ' + b.clean_script).toLowerCase();
       if (!hay.includes(q)) return false;
@@ -434,28 +539,42 @@ function renderScreenplay(el, bundle) {
     return true;
   });
 
+  const chunkLabels = Array.from(new Set(bundle.beats.map(b => chunkLabelForBeat(b.beat_id))));
+  const seed = bundle.scenario_seed || {};
+
   el.innerHTML = `
+    <details class="auftakt-banner" ${(!q && seasonChunkFilter === 'all') ? 'open' : ''}>
+      <summary style="cursor:pointer;font-weight:700;color:#fde68a;font-size:14px;">
+        Scenario Opening Setup (Auftakt · t=0 · ${esc(seed.start_timestamp || bundle.meta.clock_start)}) — Read Before Beat 1
+      </summary>
+      <div style="margin-top:10px;font-size:13.5px;color:#ebe5d8;">
+        <p style="margin:0 0 8px;"><strong>Setting:</strong> ${esc(seed.setting_summary || bundle.meta.setting_summary)}</p>
+        <p style="margin:0 0 8px;"><strong>Protagonist (${esc(seed.pc_name || bundle.meta.pc_name)}):</strong> ${esc(seed.pc_concept || bundle.meta.pc_concept)}</p>
+        <div class="quote-box"><strong>Opening Player Move (t=0):</strong> ${esc(seed.opening_player_move || bundle.meta.opening_player_move)}</div>
+      </div>
+    </details>
+
     <div class="toolbar">
-      <select onchange="chunkFilter=this.value; renderStage(CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);">
-        <option value="all" ${chunkFilter==='all'?'selected':''}>All 64 Beats (Season 1)</option>
-        <option value="1" ${chunkFilter==='1'?'selected':''}>Chunk 1 · Beats 1–8 (Act I Setup)</option>
-        <option value="2" ${chunkFilter==='2'?'selected':''}>Chunk 2 · Beats 9–16 (Act I Turn)</option>
-        <option value="3" ${chunkFilter==='3'?'selected':''}>Chunk 3 · Beats 17–28 (Act II Escalation)</option>
-        <option value="4" ${chunkFilter==='4'?'selected':''}>Chunk 4 · Beats 29–40 (Act II Reversal)</option>
-        <option value="5" ${chunkFilter==='5'?'selected':''}>Chunk 5 · Beats 41–52 (Act III Crisis)</option>
-        <option value="6" ${chunkFilter==='6'?'selected':''}>Chunk 6 · Beats 53–64 (Season 1 Finale)</option>
+      <select onchange="seasonChunkFilter=this.value; renderScreenplay(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);">
+        <option value="all" ${seasonChunkFilter==='all'?'selected':''}>All ${totalBeats} Beats</option>
+        ${Array.from({length: maxSeason}, (_, i) => i + 1).map(s => `
+          <option value="season:${s}" ${seasonChunkFilter==='season:'+s?'selected':''}>Season ${s} (Beats ${(s-1)*64+1}–${Math.min(totalBeats, s*64)})</option>
+        `).join('')}
+        ${chunkLabels.map(lbl => `
+          <option value="chunk:${esc(lbl)}" ${seasonChunkFilter==='chunk:'+lbl?'selected':''}>${esc(lbl)}</option>
+        `).join('')}
       </select>
       <input type="text" placeholder="Search dialogue, characters, cues, or scenes..." value="${esc(searchQuery)}" oninput="searchQuery=this.value; renderScreenplay(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);" />
       <label><input type="checkbox" ${showPlayerMoves?'checked':''} onchange="showPlayerMoves=this.checked; renderScreenplay(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);" /> Show Player Moves</label>
       <label><input type="checkbox" ${showStateOps?'checked':''} onchange="showStateOps=this.checked; renderScreenplay(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);" /> Expand W/M/N Ops</label>
-      <span class="muted">Showing <strong>${filtered.length}</strong> / 64 beats</span>
+      <span class="muted">Showing <strong>${filtered.length}</strong> / ${totalBeats} beats</span>
     </div>
     ${filtered.map(b => `
       <div class="beat-card">
         <div class="beat-head">
           <div class="beat-title">BEAT ${b.beat_id} — ${esc(b.scene_title)}</div>
           <div style="font-size:12px;color:var(--muted);">
-            <span class="pill plum">Chunk ${chunkForBeat(b.beat_id)}</span>
+            <span class="pill plum">${esc(chunkLabelForBeat(b.beat_id))}</span>
             <code>${esc(b.in_world_timestamp)}</code> · ${b.visible_words} w · ${(b.inline_state_changes||[]).length} ops
           </div>
         </div>
@@ -473,14 +592,15 @@ function renderScreenplay(el, bundle) {
 }
 
 function renderInspector(el, bundle) {
+  const totalBeats = bundle.beats.length;
   const b = bundle.beats.find(x => x.beat_id === selectedBeatId) || bundle.beats[0];
   el.innerHTML = `
     <div class="toolbar">
       <button class="subtab" onclick="selectedBeatId=Math.max(1, selectedBeatId-1); renderInspector(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);">&larr; Prev Beat</button>
       <select onchange="selectedBeatId=Number(this.value); renderInspector(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);">
-        ${bundle.beats.map(x => `<option value="${x.beat_id}" ${x.beat_id===b.beat_id?'selected':''}>Beat ${x.beat_id} (Chunk ${chunkForBeat(x.beat_id)}) — ${esc(x.scene_title)}</option>`).join('')}
+        ${bundle.beats.map(x => `<option value="${x.beat_id}" ${x.beat_id===b.beat_id?'selected':''}>Beat ${x.beat_id} (${esc(chunkLabelForBeat(x.beat_id))}) — ${esc(x.scene_title)}</option>`).join('')}
       </select>
-      <button class="subtab" onclick="selectedBeatId=Math.min(64, selectedBeatId+1); renderInspector(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);">Next Beat &rarr;</button>
+      <button class="subtab" onclick="selectedBeatId=Math.min(${totalBeats}, selectedBeatId+1); renderInspector(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);">Next Beat &rarr;</button>
       <span class="muted">Clock: <code>${esc(b.in_world_timestamp)}</code> · Visible: <strong>${b.visible_words} w</strong> · With Notes: <strong>${b.total_words_with_notes} w</strong></span>
     </div>
     <div class="player-box"><strong>Player Input (${esc(bundle.meta.pc_name)}):</strong> ${esc(b.player_input)}</div>
@@ -506,7 +626,7 @@ function renderTriggers(el, bundle) {
     return (a.planted_at_beat || 0) - (b.planted_at_beat || 0);
   });
   el.innerHTML = `
-    <div class="muted" style="margin-bottom:14px;">Every conditional trigger is mechanically tracked with explicit activation conditions, scope exceptions, hard character invariants, timers, and chronological firing history. Active triggers at Beat 64 represent enduring world rules or live Season 2 hooks.</div>
+    <div class="muted" style="margin-bottom:14px;">Every conditional trigger is mechanically tracked with explicit activation conditions, scope exceptions, hard character invariants, timers, and chronological firing history.</div>
     <div class="grid-2">
       ${sorted.map(tr => `
         <div class="box">
@@ -543,10 +663,10 @@ function renderEntities(el, bundle) {
   el.innerHTML = `
     <div class="toolbar">
       <input type="text" placeholder="Filter entities by ID, role, location, or folded state..." value="${esc(entitySearchQuery)}" oninput="entitySearchQuery=this.value; renderEntities(document.getElementById('substage'), CACHE[MANIFEST.rollouts[activeWorldIdx].dir]);" />
-      <span class="muted">Showing <strong>${entries.length}</strong> / ${Object.keys(bundle.entities || {}).length} folded entities at Beat 64</span>
+      <span class="muted">Showing <strong>${entries.length}</strong> / ${Object.keys(bundle.entities || {}).length} folded entities at Beat ${bundle.meta.beats}</span>
     </div>
     <table>
-      <thead><tr><th>Entity ID</th><th>Type / Role</th><th>Folded Terminal State (Beat 64)</th><th>History</th></tr></thead>
+      <thead><tr><th>Entity ID</th><th>Type / Role</th><th>Folded Terminal State (Beat ${bundle.meta.beats})</th><th>History</th></tr></thead>
       <tbody>
         ${entries.map(([eid, ent]) => {
           const st = ent.state || {};
@@ -573,7 +693,7 @@ function renderChronicle(el, bundle) {
   el.innerHTML = `
     <div class="grid-2">
       <div class="box">
-        <h3 style="margin-top:0;">Season 1 Arc Chronicle (${arcs.length} Entries)</h3>
+        <h3 style="margin-top:0;">Arc Chronicle (${arcs.length} Entries)</h3>
         ${arcs.map((a, i) => `
           <div style="padding:10px 0;border-bottom:1px solid var(--border);">
             <div style="font-size:12px;color:var(--gold);font-weight:700;margin-bottom:4px;">
@@ -584,8 +704,8 @@ function renderChronicle(el, bundle) {
         `).join('')}
       </div>
       <div class="box">
-        <h3 style="margin-top:0;">Season 2 Launchpad Handoff (<code>chunk_07_handoff.md</code>)</h3>
-        <pre class="notes" style="max-height:700px;">${esc(bundle.chunk_07_handoff_md || '')}</pre>
+        <h3 style="margin-top:0;">Latest Handoff Brief (<code>${esc(bundle.latest_handoff_file || 'handoff.md')}</code>)</h3>
+        <pre class="notes" style="max-height:700px;">${esc(bundle.latest_handoff_md || '')}</pre>
       </div>
     </div>
   `;
@@ -633,7 +753,7 @@ function renderQA(el, bundle) {
 }
 
 renderWorldTabs();
-selectWorld(0);
+renderOverview();
 </script>
 </body>
 </html>
