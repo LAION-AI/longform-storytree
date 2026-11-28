@@ -1,0 +1,87 @@
+{
+  "series_id": "ashen-covenant",
+  "season_id": "s01",
+  "season_number": 1,
+  "title": "Season 1: The Three Seals of Cragmoor",
+  "season_premise": "When estranged twins hunt their vanished merchant father through a corrupt feudal province, they discover that the demonic cult offering power to the oppressed devours the very love and meaning that make survival worth having.",
+  "season_question": "Can Culmineo and Cassian rescue their father and stop Malvorn's Cragmoor ritual without becoming as ruthless and hollow as the feudal lords and cultists hunting them?",
+  "serialization": {
+    "mode": "serialized",
+    "episode_autonomy": "low_to_medium — every episode resolves a tight 25-30 minute investigation or ambush turn while detonating a hard cliffhanger into the next episode",
+    "episode_count": 8,
+    "installment_label": "episode",
+    "cliffhanger_policy": {
+      "enabled": true,
+      "frequency": "maximum — 7 of 8 episodes end on a split-event or reframing cliffhanger; Episode 8 settles Season 1's Cragmoor ritual while detonating a Season 2 hook",
+      "allowed_types": [
+        "split_event_bridge",
+        "reframing_reveal",
+        "moral_reversal",
+        "ticking_clock_cut"
+      ],
+      "resolution_window": "Immediate pickup in next episode's opening scene or Act 1; zero fake-out resets",
+      "multi_episode_bridge_events_expected": true
+    },
+    "transition_style": {
+      "cold_open": true,
+      "recap_assumption": "none — transitions stand cleanly on sharp dialogue, physical props, and continuity cues without narrator recaps",
+      "inter_episode_time_gap": "immediate (seconds) for split-event cliffhangers; up to 36 hours for mountain-travel cuts"
+    },
+    "pacing_and_density": {
+      "pacing": "taut_prestige_half_hour",
+      "plot_density": "high — 3 braided faction threads per episode; zero filler scenes",
+      "scenes_per_episode_target": 6,
+      "target_words_per_episode": 6500,
+      "target_tokens_season": 75000
+    }
+  },
+  "carryover": {
+    "previous_season_id": null,
+    "carryover_snapshot_path": null,
+    "inter_season_time_skip": null,
+    "canonical_changes_during_skip": []
+  },
+  "pov": {
+    "person": "third_limited",
+    "narrators": 1,
+    "tense": "present",
+    "screenplay_focalization": "camera_objective_with_ensemble_tracking"
+  },
+  "constraints": {
+    "plot_count": 6,
+    "event_count_target": 32,
+    "scene_count_target": 48,
+    "target_word_count": 52000,
+    "must_include": [
+      "Twin reunion at Varnhold Lantern-Tide Festival after Bramwell fails to appear",
+      "Culmineo's playful courtly illusions, unreliable rudimentary healing, hobbyist artifact sight, and nostalgia for The Book of a Thousand and One Intoxications",
+      "Cassian's corroded mercenary morality and secret carved wooden mule",
+      "Grey-on-grey Robin-Hood bandit captain Serina Thorne with dark moral compromises",
+      "Varnhold city intrigue with Lady Yvaine Mercer, Preceptor Varek Holdt, Veyra of Qadira, and Brother Anselm of Orenth",
+      "3rd-order Theory of Mind standoff in the Cragmoor cistern",
+      "Delayed mountain-pass rider courier (M3 latency invariant)"
+    ],
+    "must_avoid": [
+      "omniscience leaks behind closed doors or basalt vaults",
+      "PG-13 chosen-one heroics or cost-free magic",
+      "voice homogenization across twins, nobles, outlaws, and priests",
+      "copyrighted DSA or Game of Thrones names"
+    ]
+  },
+  "mmb48_benchmark_plan": {
+    "enabled": true,
+    "target_clean_tokens": 75000,
+    "planned_mmb48_families": ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"],
+    "world_motifs_for_tom": [
+      "Malvorn's public alias 'Lord-Steward Corvus' known only to a subset of characters (F02)",
+      "Cragmoor 3-day horse-only rider latency with zero raven traffic (F10, F29)",
+      "False belief that Bramwell died at the river dock vs. hidden survival in Cragmoor mines (F12, F13, F15)",
+      "Lead-lined Ozymar basalt blocking astral-sight and speech (F07, F08)",
+      "Cinder-Pact thumbnail vein & hearth-salt nausea physical tell (F38, F41)"
+    ]
+  },
+  "keep_in_mind": [
+    "Season 1 is a focused 8-episode vertical slice (~75k tokens) architected to scale seamlessly via s01->s05 carryover into a 500k-700k token multi-season benchmark.",
+    "Keep HBO dialogue ratio 65-75%; cut every decorative transition."
+  ]
+}

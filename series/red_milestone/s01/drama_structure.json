@@ -1,0 +1,177 @@
+{
+  "season_id": "s01",
+  "version": "plan-1.0",
+  "scope": "season",
+  "mode": {
+    "narration_mode": "parallel",
+    "primary_lens": "parallel_ensemble",
+    "why_this_lens": "Five self-interested factions (the Riemer twins, Halden War-College, Sabina Wirtz's salt-guild, Marta Kolb's forest outlaws, and Balthas Krenn's Kaltenbrück debt-network) operate from sharply asymmetric information before converging on Kaltenbrück's drowned copper-works.",
+    "alternative_lenses_considered": [
+      {
+        "lens": "three_act",
+        "why_secondary_or_rejected": "Tracks the geographic path Osterbruck -> Sunken Forest -> Kaltenbrück, but flattens the multi-faction political cross-cutting and Episode 7 penultimate explosion."
+      },
+      {
+        "lens": "five_act",
+        "why_secondary_or_rejected": "Describes individual episode turns well, while season-wide momentum runs on braided faction convergence."
+      }
+    ],
+    "central_dramatic_question": "Can Culmineo and Tilman rescue their father and break Krenn's Kaltenbrück soul-tithe without either surrendering to mercenary ruthlessness or letting the Debt-Eater swallow an entire valley?",
+    "values_at_stake": [
+      "authentic human memory and flourishing (PERMA) vs. painless demonic oblivion",
+      "fraternal trust vs. self-protective cynicism",
+      "institutional obedience vs. individual conscience"
+    ],
+    "clock_and_urgency": "Two of Kaltenbrück's three mountain parishes have already signed Master-Factor Ludger's Grand Tithe-Charter; the third parish signs at Winter Solstice before the high snow locks the pass."
+  },
+  "planned_anchors": [
+    {
+      "anchor_id": "ds-01",
+      "kind": "opening_situation",
+      "secondary_kinds": ["cold_open", "hook"],
+      "intended_episode_window": ["ep-01"],
+      "intended_change": "Establishes the copper-taste apple cold open, the twins' raw abandonment eruption at Goose-Market, and Jakob's ominous absence.",
+      "why_this_function": "Grounds both the supernatural sensory motif and the fraternal wound immediately before plot mechanics accelerate."
+    },
+    {
+      "anchor_id": "ds-02",
+      "kind": "inciting_incident",
+      "secondary_kinds": ["cliffhanger"],
+      "intended_episode_window": ["ep-01", "ep-02"],
+      "intended_change": "Discovery of Tarmesh copper-script under Sabina's wax and Jakob's bloody medallion, immediately collided by Brenner's cellar raid and Jost's canal-bridge murder.",
+      "why_this_function": "Turns a local missing-merchant search into a lethal conspiracy tied to presumed-drowned Magister Balthas Krenn."
+    },
+    {
+      "anchor_id": "ds-03",
+      "kind": "commitment_threshold",
+      "secondary_kinds": ["act_break", "reframing_reveal"],
+      "intended_episode_window": ["ep-03"],
+      "intended_change": "Culmineo risks his cover saving a captive clerk with anise-and-spark illusions, prompting Marta Kolb to reveal Jakob's stolen route-book and the lethal copper basin.",
+      "why_this_function": "Commits the brothers to the northern mountain trail and brings their moral conflict into operational collision."
+    },
+    {
+      "anchor_id": "ds-04",
+      "kind": "midpoint",
+      "secondary_kinds": ["reversal", "recognition"],
+      "intended_episode_window": ["ep-04"],
+      "intended_change": "Tilman's ruthless gorge execution fractures the twins at the exact moment a frost-nailed Halden pupil reveals Jakob is alive in Kaltenbrück and two parishes have already signed Krenn's charter.",
+      "why_this_function": "Inverts both Tilman's false belief (Jakob is alive!) and the brothers' partnership just as the valley-wide stakes come into focus."
+    },
+    {
+      "anchor_id": "ds-05",
+      "kind": "all_is_lost",
+      "secondary_kinds": ["act_break", "reframing_reveal"],
+      "intended_episode_window": ["ep-05"],
+      "intended_change": "Brenner uncovers Rector Wenzel's twenty-one-year cover-up while Balthas Krenn walks calmly into Sabina's parlor in grey wool, stripping away every guild and institutional safety net.",
+      "why_this_function": "Eliminates any hope of Crown or College rescue; only a battered fugitive alliance remains."
+    },
+    {
+      "anchor_id": "ds-06",
+      "kind": "crisis",
+      "secondary_kinds": ["cliffhanger", "reversal"],
+      "intended_episode_window": ["ep-06", "ep-07"],
+      "intended_change": "Krenn traps the twins with living Jakob inside Kaltenbrück's flooded copper-works and offers Tilman an agonizingly gentle Debt-Pledge; Tilman's unspoken wooden-horse deception breaks the moment at the price of Brenner's death and Jakob's wound.",
+      "why_this_function": "Tests every principal character's true values under maximum personal temptation and cost."
+    },
+    {
+      "anchor_id": "ds-07",
+      "kind": "climax",
+      "secondary_kinds": ["denouement", "button"],
+      "intended_episode_window": ["ep-08"],
+      "intended_change": "Culmineo weaves a valley-wide sensory memory-harmonic with Nadira's eastern glass-reagents so Kaltenbrück's villagers break their own charter while Tilman spares a weeping smith's boy and takes a crippling shoulder wound; Halden brands Culmineo an outlaw and Krenn escapes with two debt-plates.",
+      "why_this_function": "Proves authentic sensory tenderness and costly mercy defeat Ghor-Baal's ledger while launching Season 2 cleanly."
+    }
+  ],
+  "acts": [
+    {
+      "act_id": "act-1",
+      "label": "Movement I — Goose-Market Smoke & Old Wounds",
+      "start_anchor": "START",
+      "end_anchor": "ds-03",
+      "episode_span": ["ep-01", "ep-02", "ep-03"],
+      "escalation_pattern": "expanding_scope",
+      "governing_question": "Who took Jakob's copper crate, and can Culmineo and Tilman survive Osterbruck and the Sunken Forest long enough to read his trail?"
+    },
+    {
+      "act_id": "act-2",
+      "label": "Movement II — Copper Taste & Broken Institutions",
+      "start_anchor": "ds-03",
+      "end_anchor": "ds-05",
+      "episode_span": ["ep-04", "ep-05"],
+      "escalation_pattern": "information_reversal",
+      "governing_question": "When brother, outlaw scout, guild magistrate, and College Rector all hide deadly bargains, who can still be trusted?"
+    },
+    {
+      "act_id": "act-3",
+      "label": "Movement III — The Sulfur Pass & Bread and Anise",
+      "start_anchor": "ds-05",
+      "end_anchor": "END",
+      "episode_span": ["ep-06", "ep-07", "ep-08"],
+      "escalation_pattern": "convergence",
+      "governing_question": "Inside isolated Kaltenbrück, how do you break a soul-debt contract the starving people themselves signed willingly?"
+    }
+  ],
+  "episode_rhythm": {
+    "ep-01": {
+      "episode_lens": "parallel_ensemble",
+      "episode_escalation": "expanding_scope",
+      "closing_anchor_kind": "cliffhanger",
+      "deferred_threads": ["sa-01", "sa-02"]
+    },
+    "ep-02": {
+      "episode_lens": "five_act",
+      "episode_escalation": "narrowing_options",
+      "closing_anchor_kind": "cliffhanger",
+      "deferred_threads": ["sa-01", "sa-03"]
+    },
+    "ep-03": {
+      "episode_lens": "parallel_ensemble",
+      "episode_escalation": "deepening_cost",
+      "closing_anchor_kind": "cliffhanger",
+      "deferred_threads": ["sa-01", "sa-02"]
+    },
+    "ep-04": {
+      "episode_lens": "parallel_ensemble",
+      "episode_escalation": "information_reversal",
+      "closing_anchor_kind": "cliffhanger",
+      "deferred_threads": ["sa-01", "sa-02"]
+    },
+    "ep-05": {
+      "episode_lens": "parallel_ensemble",
+      "episode_escalation": "role_reversal",
+      "closing_anchor_kind": "cliffhanger",
+      "deferred_threads": ["sa-01", "sa-03"]
+    },
+    "ep-06": {
+      "episode_lens": "five_act",
+      "episode_escalation": "time_compression",
+      "closing_anchor_kind": "cliffhanger",
+      "deferred_threads": ["sa-01"]
+    },
+    "ep-07": {
+      "episode_lens": "five_act",
+      "episode_escalation": "deepening_cost",
+      "closing_anchor_kind": "cliffhanger",
+      "deferred_threads": ["sa-01", "sa-02"]
+    },
+    "ep-08": {
+      "episode_lens": "parallel_ensemble",
+      "episode_escalation": "convergence",
+      "closing_anchor_kind": "reframing_reveal",
+      "deferred_threads": ["sa-01", "sa-02", "sa-03"]
+    }
+  },
+  "heros_journey": {
+    "applicability": "not_applicable",
+    "rationale": "Multi-faction HBO dark-feudal ensemble centered on twin wounds, mercantile politics, and economic-ritual seduction; monomyth slots would flatten competing faction agency.",
+    "stages": {}
+  },
+  "ending_plan": {
+    "plot_closure": "partially_closed",
+    "central_question_result": "affirmed",
+    "fortune_direction": "mixed",
+    "character_movement": "changed",
+    "final_gesture": "reframing_reveal",
+    "deferred_to_next_season": ["sa-01", "sa-02", "sa-03"]
+  }
+}

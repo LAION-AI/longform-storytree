@@ -1,0 +1,1208 @@
+{
+  "season_id": "s01",
+  "scenes": {
+    "sc-001": {
+      "scene_id": "sc-001",
+      "episode_id": "ep-01",
+      "episode_scene_index": 1,
+      "discourse_index": 1,
+      "primary_event": "ev-001",
+      "events": ["ev-001"],
+      "primary_plot": "pl-06",
+      "plots": ["pl-06", "pl-01"],
+      "branch": "canonical",
+      "focalization": "camera_objective",
+      "story_time_label": "Day 1, 04:40",
+      "location": "lo-01",
+      "pov": "ch-11",
+      "narrative_mode": "scene",
+      "present": ["ch-11"],
+      "offstage_referenced": ["ch-03", "ch-04"],
+      "mamet_test": {
+        "who_wants_what_from_whom": "Pip wants to escape the warehouse alive after witnessing an unnatural break-in on Bramwell's freight.",
+        "what_if_they_fail": "The soot-veined courier cuts his throat and no witness survives to tell Bramwell's sons where he was taken.",
+        "why_now": "The hooded agent just cracked the lead-lined Ozymar crate at low tide before dawn watches change."
+      },
+      "value_turn": {"value": "safety_vs_dread", "charge_in": "0", "charge_out": "-"},
+      "entry_states": {
+        "lo-01": {"scorched": false},
+        "ob-01": {"custody": "lo-01_crate"},
+        "ob-02": {"custody": "lo-01_crate"},
+        "ch-11": {"location": "lo-01"}
+      },
+      "trajectories": {
+        "ch-11": [
+          {"phase": 1, "state": "frozen_hiding", "trigger": "Black flames gutter from Bramwell's crate"},
+          {"phase": 2, "state": "panicked_flight", "trigger": "Hears Steward of Cragmoor and bolts for Anselm's hospice"}
+        ]
+      },
+      "beats": [
+        {
+          "beat": 1,
+          "beat_id": "sc-001#b1",
+          "event_id": "ev-001",
+          "type": "action",
+          "dramatic_function": "Cold open hook establishing the soot-veined Cinder-Pact tell and spilling the two dockside clues onto the floor.",
+          "participants": ["ch-11"],
+          "sensory_access": {
+            "ch-11": {"access": "partial", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Sees black flame, left thumbnail veins, falling talisman and wax seal through barrel slats", "omitted_span": "Cannot see the hooded agent's face"}
+          },
+          "text": "Before dawn inside the foggy Salt-Dock warehouse, an unidentified hooded courier bearing faint soot-black veins under his left thumbnail cracks open Bramwell's lead-lined Ozymar crate. Violet ash-flames scorch the planks, spilling Bramwell's silver Saint-Orlov talisman and a half-melted crimson council wax seal onto the wet floor.",
+          "dialogue_plan": "Minimal muttered exchange between the unseen dock courier and his lookout—clipped, cold, establishing that Bramwell was shipped north alive while his mule-talisman stayed behind in spilled ash-blood.",
+          "minds_delta": {
+            "ch-11": {
+              "wants": "Stay invisible behind the salt-barrels.",
+              "feels": "Ice-cold terror and guilt for freezing.",
+              "shows": "Clamped palm over his own mouth.",
+              "conceals_from": {},
+              "tom_nested": [
+                {"order": 1, "path": ["ch-11"], "content": "Believes these men will kill him instantly if a barrel creaks.", "accuracy_gap": "Accurate."}
+              ],
+              "whole_life_pressure": [
+                "BODILY_NEED: Soaked thin boots from sleeping under the quay awning.",
+                "HABIT: Clutches a bent horseshoe nail in his pocket for luck."
+              ],
+              "whole_life_effect": "His wet boot slips slightly on brine, forcing him to bolt the moment the lookout turns."
+            }
+          },
+          "changes": [
+            {
+              "layer": "W",
+              "entity": "lo-01",
+              "variable": "scorched",
+              "dimension": "world",
+              "before": false,
+              "after": true,
+              "magnitude": 50,
+              "provenance": {"origin_event": "ev-001", "source_agent": "ch-04", "acquisition_time": "Day 1, 04:40"},
+              "plot_justification": "pl-06:st1 — leaves observable Hollow-Weave scorch residue for Culmineo and Varek.",
+              "op": {"op": "replace", "path": "/lo-01/state/scorched", "value": true}
+            },
+            {
+              "layer": "W",
+              "entity": "ob-01",
+              "variable": "custody",
+              "dimension": "material",
+              "before": "lo-01_crate",
+              "after": "lo-01_floor",
+              "magnitude": 25,
+              "provenance": {"origin_event": "ev-001", "source_agent": "ch-04", "acquisition_time": "Day 1, 04:40"},
+              "plot_justification": "pl-01:st1 — drops Bramwell's talisman into ash-blood to create Cassian's false-death inference later.",
+              "op": {"op": "replace", "path": "/ob-01/state/custody", "value": "lo-01_floor"}
+            },
+            {
+              "layer": "W",
+              "entity": "ob-02",
+              "variable": "custody",
+              "dimension": "material",
+              "before": "lo-01_crate",
+              "after": "lo-01_floor",
+              "magnitude": 25,
+              "provenance": {"origin_event": "ev-001", "source_agent": "ch-04", "acquisition_time": "Day 1, 04:40"},
+              "plot_justification": "pl-01:st1 — leaves double-stamped wax seal linking Yvaine to Ozymar.",
+              "op": {"op": "replace", "path": "/ob-02/state/custody", "value": "lo-01_floor"}
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": [
+            {
+              "fact_id": "imp-001",
+              "content": "The courier's left thumbnail carries faint soot-black veins and he wipes salt-spray off his mouth with sharp revulsion.",
+              "surface_clue": "Close shot on his left thumb prying the lead clasp and spitting sharply when sea-brine hits his lip.",
+              "benchmark_relevance": "Foreshadows the Cinder-Pact physical tell and Orenth hearth-salt nausea established in Episode 4."
+            }
+          ]
+        },
+        {
+          "beat": 2,
+          "beat_id": "sc-001#b2",
+          "event_id": "ev-001",
+          "type": "discovery",
+          "dramatic_function": "Pip catches the Cragmoor title and escapes unseen to Brother Anselm's hospice.",
+          "participants": ["ch-11"],
+          "sensory_access": {
+            "ch-11": {"access": "partial", "modality": "auditory", "attention": "focused", "perceived_span": "Overhears 'Steward of Cragmoor' and sees brass dock token drop", "omitted_span": "Does not know the Steward is Malvorn"}
+          },
+          "text": "Hiding behind the brine barrels, Pip hears the courier confirm the northern freight belongs to the Steward of Cragmoor before snatching a dropped brass dock-token and slipping out a river-shutter toward Brother Anselm's Mud-Quarter hospice.",
+          "dialogue_plan": "The courier snaps one cold line confirming the old merchant is already halfway up the Cragmoor road; Pip stays silent and flees.",
+          "minds_delta": {
+            "ch-11": {
+              "wants": "Reach Brother Anselm's hearth before sunrise.",
+              "feels": "Frantic resolve.",
+              "shows": "Bare heels splashing through river mud.",
+              "conceals_from": {},
+              "tom_nested": [
+                {"order": 1, "path": ["ch-11"], "content": "Believes Brother Anselm will shelter him without telling the watch.", "accuracy_gap": "Accurate."}
+              ],
+              "whole_life_pressure": ["LOYALTY: Owes his life to Old Bram pulling him from a frozen ditch."],
+              "whole_life_effect": "Risking a split second to pocket the dropped brass token gives him proof for Bramwell's sons."
+            }
+          },
+          "changes": [
+            {
+              "layer": "M",
+              "entity": "ch-11",
+              "variable": "mind.beliefs.bel-abductor.value",
+              "dimension": "epistemic",
+              "before": "unknown_client",
+              "after": "steward_of_cragmoor",
+              "magnitude": 50,
+              "provenance": {"origin_event": "ev-001", "source_agent": "ch-11", "acquisition_time": "Day 1, 04:45"},
+              "plot_justification": "pl-01:st1 — arms Pip with the partial alias he will whisper to the twins in sc-005.",
+              "op": {"op": "replace", "path": "/ch-11/mind/beliefs/bel-abductor/value", "value": "steward_of_cragmoor"}
+            },
+            {
+              "layer": "W",
+              "entity": "ch-11",
+              "variable": "location",
+              "dimension": "spatial",
+              "before": "lo-01",
+              "after": "lo-04",
+              "magnitude": 25,
+              "provenance": {"origin_event": "ev-001", "source_agent": "ch-11", "acquisition_time": "Day 1, 04:50"},
+              "plot_justification": "pl-01:st1 — positions Pip at Anselm's hospice for sc-005.",
+              "op": {"op": "replace", "path": "/ch-11/state/location", "value": "lo-04"}
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": [
+            {
+              "fact_id": "imp-002",
+              "content": "The blood pooled beside Bramwell's talisman is from a slain dock-guard, not Bramwell, who was already hauled north alive.",
+              "surface_clue": "The lookout curses about dragging a dead watchman off the planks into the river before sunrise.",
+              "benchmark_relevance": "Directly explains why Cassian's assumption in sc-004 that Bramwell died at the dock is a false belief."
+            }
+          ]
+        }
+      ],
+      "exit_states": {
+        "lo-01": {"scorched": true},
+        "ob-01": {"custody": "lo-01_floor"},
+        "ob-02": {"custody": "lo-01_floor"},
+        "ch-11": {"location": "lo-04"}
+      },
+      "specimen_exchange": {
+        "lines": [
+          {"speaker": "ch-11", "line": "(silent — clasps hand over his own mouth behind the brine staves)", "subtext": "Every breath risks betraying his hiding place."}
+        ],
+        "voice_swap_test": "Cold open centers Pip's nonverbal dread against the unseen courier's clipped business cadence."
+      },
+      "dramatic_function": "Opens Episode 1 with immediate arcane dread, establishes the Cinder-Pact tell visually, and plants the physical clues.",
+      "tension_in": 40,
+      "tension_out": 72,
+      "questions_opened": {"q01": "Who is the Steward of Cragmoor and what was inside Bramwell's lead-lined crate?"},
+      "questions_closed": [],
+      "target_words": 650,
+      "continuity_facts": {
+        "ch-11": {"present": true, "conscious": "awake", "position": "fleeing river mud flats toward Mud-Quarter", "holding": [], "condition": "soaked boots, terrified"}
+      },
+      "someone_behaves_badly": null
+    },
+    "sc-002": {
+      "scene_id": "sc-002",
+      "episode_id": "ep-01",
+      "episode_scene_index": 2,
+      "discourse_index": 2,
+      "primary_event": "ev-002",
+      "events": ["ev-002"],
+      "primary_plot": "pl-02",
+      "plots": ["pl-02", "pl-01"],
+      "branch": "canonical",
+      "focalization": "camera_objective",
+      "story_time_label": "Day 1, 13:15",
+      "location": "lo-02",
+      "pov": "ch-01",
+      "narrative_mode": "scene",
+      "present": ["ch-01", "ch-02"],
+      "offstage_referenced": ["ch-03", "ch-06"],
+      "mamet_test": {
+        "who_wants_what_from_whom": "Culmineo wants one warm hour with his twin brother without fighting; Cassian wants Culmineo to drop his polite court veneer and admit their father never really wanted them both.",
+        "what_if_they_fail": "They part bitter strangers again—until Bramwell's failure to arrive forces them together.",
+        "why_now": "Lantern-Tide is the one week each year Bramwell insists both sons sit at the same table."
+      },
+      "value_turn": {"value": "fraternal_bond", "charge_in": "+/-", "charge_out": "-"},
+      "entry_states": {
+        "ch-01": {"location": "lo-02", "trust_in_cassian": 45},
+        "ch-02": {"location": "lo-02", "faith_in_decency": 10}
+      },
+      "trajectories": {
+        "ch-01": [
+          {"phase": 1, "state": "playful_hopeful", "trigger": "Cleans street-boy's boots with light illusion and greets Cassian warmly"},
+          {"phase": 2, "state": "stung_rigid", "trigger": "Cassian mocks Lady Elara's wedding and twists a debt-collector's wrist"},
+          {"phase": 3, "state": "alarmed_focused", "trigger": "Sunset bells ring and gate-runner reports Bramwell never arrived"}
+        ],
+        "ch-02": [
+          {"phase": 1, "state": "drunk_sardonic", "trigger": "Three cups deep waiting at Bramwell's empty table"},
+          {"phase": 2, "state": "cruelly_defensive", "trigger": "Provokes Culmineo over gods and Drakenshield"},
+          {"phase": 3, "state": "cold_tactical", "trigger": "Realizes Bramwell has never missed Lantern-Tide in eleven years"}
+        ]
+      },
+      "beats": [
+        {
+          "beat": 1,
+          "beat_id": "sc-002#b1",
+          "event_id": "ev-002",
+          "type": "conflict",
+          "dramatic_function": "Establishes Culmineo's whimsical courtly craft, Elara heartbreak, and Cassian's godless mercenary cynicism through sharp dialogue.",
+          "participants": ["ch-01", "ch-02"],
+          "sensory_access": {
+            "ch-01": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Sees Cassian's split knuckles, iron-tallow coat, and brutal wrist-twist on debt collector", "omitted_span": "Does not know Cassian keeps the carved wooden mule inside his belt pouch"},
+            "ch-02": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Sees Culmineo's mended cloak, cardamom spark-trick, and rigid shoulders when Elara is named", "omitted_span": "Does not realize how much Culmineo envies his freedom from Drakenshield"}
+          },
+          "text": "Culmineo arrives at the Brass Mule cleaning mud off an errand boy's boots with minor illusion craft and cardamom scent, then slides onto Bramwell's hearth bench opposite Cassian. Their banter turns sharp as Cassian mocks Culmineo's faith in the Twelve Sovereigns and Lady Elara's timber-rights marriage, then twists a loud debt-collector's wrist to the table edge to rattle his twin.",
+          "dialogue_plan": "Rapid HBO fraternal sparring: Culmineo deflects with wry eastern fables and Sablex proverbs; Cassian punctures every polite line with blunt mercenary arithmetic until Culmineo's posture snaps briefly into stiff Iron Spire cadence.",
+          "minds_delta": {
+            "ch-01": {
+              "wants": "Find a trace of the brother who laughed beside their father's mule-cart.",
+              "feels": "Humiliated over Elara and deeply saddened by Cassian's cruelty.",
+              "shows": "Polite deflective humor that stiffens into clipped academy tone.",
+              "conceals_from": {"ch-02": "How badly Elara's wedding hurt and how lonely his provincial baron's tower felt."},
+              "tom_nested": [
+                {"order": 2, "path": ["ch-01", "ch-02"], "content": "Believes Cassian thinks he is a soft court pet who forgot where he came from.", "accuracy_gap": "Partially true, yet misses that Cassian rode three nights in sleet just to sit at this table."}
+              ],
+              "whole_life_pressure": [
+                "RECENT_GRIEF: Lady Elara married Lord Vane's cousin two weeks ago.",
+                "HABIT: Dog-eared copy of Thousand and One Intoxications tucked in his inner pocket.",
+                "DEBT: Still owes 400 silver crowns on his Iron Spire recall bond."
+              ],
+              "whole_life_effect": "Pulls out a playful scent-illusion to mask the tavern's sour ale smell—triggering Cassian's sneer."
+            },
+            "ch-02": {
+              "wants": "Push Culmineo into dropping the polite mage act before he gets disappointed.",
+              "feels": "Raw resentment layered over unspoken guilt for leaving Bramwell at fourteen.",
+              "shows": "Hard drinking, crooked smirk, casual intimidation of the debt-collector.",
+              "conceals_from": {"ch-01": "Still carries the whittled wooden mule in his belt pouch and worries constantly about Bramwell."},
+              "tom_nested": [
+                {"order": 2, "path": ["ch-02", "ch-01"], "content": "Believes Culmineo judges him as a godless butcher who broke their father's heart.", "accuracy_gap": "Misses Culmineo's deep guilt over Bramwell spending his life savings on Drakenshield tuition."}
+              ],
+              "whole_life_pressure": [
+                "INJURY: Split knuckles from an Iron-Tallow escort brawl two days ago.",
+                "KEEPSAKE: Touches the wooden mule bulge on his belt when Culmineo isn't looking."
+              ],
+              "whole_life_effect": "Picks a needless fight with a tavern debt-collector just to prove the world isn't Culmineo's storybook."
+            }
+          },
+          "changes": [
+            {
+              "layer": "W",
+              "entity": "ch-01",
+              "variable": "trust_in_cassian",
+              "dimension": "social",
+              "before": 45,
+              "after": 35,
+              "magnitude": 25,
+              "provenance": {"origin_event": "ev-002", "source_agent": "ch-02", "acquisition_time": "Day 1, 13:40"},
+              "plot_justification": "pl-02:st1 — sharpens the brothers' moral gulf before necessity binds them.",
+              "op": {"op": "replace", "path": "/ch-01/state/trust_in_cassian", "value": 35}
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": [
+            {
+              "fact_id": "imp-003",
+              "content": "Cassian unconsciously taps the small wooden shape inside his belt pouch whenever Bramwell's name comes up.",
+              "surface_clue": "His bruised thumb presses a small worn lump on his left belt-flap before he reaches for his ale.",
+              "benchmark_relevance": "Plants the carved wooden mule (ob-03) five episodes before the Episode 7 cistern deception."
+            },
+            {
+              "fact_id": "imp-004",
+              "content": "Culmineo's rudimentary healing is unreliable—he tried to mend a stable-boy's sprained wrist last month and left it purple for a week.",
+              "surface_clue": "Cassian mocks his 'half-baked healing charm' when Culmineo offers to look at his split knuckles.",
+              "benchmark_relevance": "Grounds Culmineo's tragic failure to heal dying Pip in Episode 2."
+            }
+          ]
+        },
+        {
+          "beat": 2,
+          "beat_id": "sc-002#b2",
+          "event_id": "ev-002",
+          "type": "discovery",
+          "dramatic_function": "Sunset toll-bells confirm Bramwell missed Lantern-Tide for the first time in eleven years, uniting the twins into action.",
+          "participants": ["ch-01", "ch-02"],
+          "sensory_access": {
+            "ch-01": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Hears East Gate tally report no Vance wagon checked in; learns a Salt-Dock clerk logged an unclaimed mule-cart", "omitted_span": "Does not know what happened at dawn"},
+            "ch-02": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Same toll-tally report", "omitted_span": "Same"}
+          },
+          "text": "When the Lantern-Tide sunset bells ring and the bribed gate-clerk reports Bramwell's wagon never checked through the East Gate—only an unclaimed axle-marked cart dumped near the Salt-Dock—both twins drop their mockery and head into the rain.",
+          "dialogue_plan": "Instant tonal shift from sharp banter to cold focus: Cassian checks his belt-knife; Culmineo grabs his lantern and storybook coat without hesitation.",
+          "minds_delta": {
+            "ch-01": {
+              "wants": "Reach the Salt-Dock before dark closes the wharves.",
+              "feels": "Rising dread overriding hurt pride.",
+              "shows": "Drops jokes; pays the runner cleanly.",
+              "conceals_from": {"ch-02": "Fear that his own patron's petty court drama kept him away too long."},
+              "tom_nested": [],
+              "whole_life_pressure": [],
+              "whole_life_effect": "Matches Cassian's pace out the door."
+            },
+            "ch-02": {
+              "wants": "Find Bramwell's cart and whoever touched it.",
+              "feels": "Tight gut dread beneath flat calm.",
+              "shows": "Pushes his unfinished cup away.",
+              "conceals_from": {"ch-01": "Terrified Bramwell died before they ever settled their nine-year quarrel."},
+              "tom_nested": [],
+              "whole_life_pressure": [],
+              "whole_life_effect": "Checks tavern exit hinges automatically on the way out."
+            }
+          },
+          "changes": [
+            {
+              "layer": "M",
+              "entity": "ch-01",
+              "variable": "mind.beliefs.bel-bramwell.value",
+              "dimension": "epistemic",
+              "before": "expected_at_fair",
+              "after": "missing_overdue",
+              "magnitude": 50,
+              "provenance": {"origin_event": "ev-002", "source_agent": "ch-01", "acquisition_time": "Day 1, 13:55"},
+              "plot_justification": "pl-01:st1 — moves Culmineo from reunion expectation to active investigation.",
+              "op": {"op": "replace", "path": "/ch-01/mind/beliefs/bel-bramwell/value", "value": "missing_overdue"}
+            },
+            {
+              "layer": "M",
+              "entity": "ch-02",
+              "variable": "mind.beliefs.bel-bramwell.value",
+              "dimension": "epistemic",
+              "before": "expected_at_fair",
+              "after": "missing_overdue",
+              "magnitude": 50,
+              "provenance": {"origin_event": "ev-002", "source_agent": "ch-02", "acquisition_time": "Day 1, 13:55"},
+              "plot_justification": "pl-01:st1 — moves Cassian into active search.",
+              "op": {"op": "replace", "path": "/ch-02/mind/beliefs/bel-bramwell/value", "value": "missing_overdue"}
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": []
+        }
+      ],
+      "exit_states": {
+        "ch-01": {"location": "lo-02", "trust_in_cassian": 35},
+        "ch-02": {"location": "lo-02", "faith_in_decency": 10}
+      },
+      "specimen_exchange": {
+        "lines": [
+          {"speaker": "ch-02", "line": "Save the cardamom smoke, Magister. Nobody in Varnhold mistakes a barnyard for Qadira.", "subtext": "Mocks Culmineo's eastern escapism to hide how glad he is to see him."},
+          {"speaker": "ch-01", "line": "By Sablex's scales, Cass, you smell like wet horse and three dead tax-collectors. Consider the scent a civic charity.", "subtext": "Hides hurt behind courtly wit."},
+          {"speaker": "ch-02", "line": "Better dead taxmen than weeping over some timber-baron's niece who traded you for forty acres of pine.", "subtext": "Strikes Culmineo's freshest wound to test if he'll drop the soft mask."},
+          {"speaker": "ch-01", "line": "Sit straight and lower your voice. If you came to drink through Lantern-Tide, drink alone.", "subtext": "Reflexive Iron Spire cadence snaps out under stress."},
+          {"speaker": "ch-02", "line": "There he is. Hello, Drakenshield. Took four minutes to find the cane under the velvet.", "subtext": "Triumphed and secretly saddened that the Academy still lives inside his twin."}
+        ],
+        "voice_swap_test": "Swapping lines fails instantly: Culmineo invokes Sablex, cardamom, and snaps into military posture ('Sit straight'); Cassian uses blunt barnyard/taxman cynicism and mocks 'Drakenshield'."
+      },
+      "dramatic_function": "Establishes the twins' opposing worldviews, shared father-love, and launches the Salt-Dock hunt.",
+      "tension_in": 30,
+      "tension_out": 62,
+      "questions_opened": {"q02": "Why did Bramwell's cart end up unclaimed at the Salt-Dock?"},
+      "questions_closed": [],
+      "target_words": 1350,
+      "continuity_facts": {
+        "ch-01": {"present": true, "conscious": "awake", "position": "exiting Brass Mule into rain", "holding": [], "condition": "dry cloak, stung pride"},
+        "ch-02": {"present": true, "conscious": "awake", "position": "striding beside Culmineo", "holding": ["ob-03"], "condition": "bruised knuckles, three cups of ale"}
+      },
+      "someone_behaves_badly": {
+        "who": "ch-02",
+        "what": "Cruelly twists a mouthy tavern debt-collector's wrist against the oak table and mocks Lady Elara's wedding to provoke Culmineo."
+      }
+    },
+    "sc-003": {
+      "scene_id": "sc-003",
+      "episode_id": "ep-01",
+      "episode_scene_index": 3,
+      "discourse_index": 3,
+      "primary_event": "ev-003",
+      "events": ["ev-003"],
+      "primary_plot": "pl-04",
+      "plots": ["pl-04"],
+      "branch": "canonical",
+      "focalization": "camera_objective",
+      "story_time_label": "Day 1, 16:30",
+      "location": "lo-03",
+      "pov": "ch-07",
+      "narrative_mode": "scene",
+      "present": ["ch-07", "ch-09"],
+      "offstage_referenced": ["ch-04", "ch-06"],
+      "mamet_test": {
+        "who_wants_what_from_whom": "Lady Yvaine wants Veyra to recover her vanished Salt-Dock freight quietly before Preceptor Varek connects it to her council wax; Veyra wants double silver and honest risk disclosure.",
+        "what_if_they_fail": "Varek traces the rosette wax seal straight to Yvaine's civic seat and hangs her under Aureon's Concordat.",
+        "why_now": "Varek Holdt rode into Varnhold yesterday hunting an unlicensed astral spike."
+      },
+      "value_turn": {"value": "control_vs_exposure", "charge_in": "+", "charge_out": "+/-"},
+      "entry_states": {
+        "ch-07": {"location": "lo-03", "political_standing": "secure"},
+        "ch-09": {"location": "lo-03", "allegiance": "yvaine_hired"}
+      },
+      "trajectories": {
+        "ch-07": [
+          {"phase": 1, "state": "serene_commanding", "trigger": "Maintains devout civic poise while latching heavy oak door"},
+          {"phase": 2, "state": "brittle_calculating", "trigger": "Veyra names Preceptor Varek and forces double silver"}
+        ],
+        "ch-09": [
+          {"phase": 1, "state": "amused_transactional", "trigger": "Expects routine contraband spice recovery"},
+          {"phase": 2, "state": "wary_alert", "trigger": "Notices Yvaine's signet-tapping panic and Varek's involvement"}
+        ]
+      },
+      "beats": [
+        {
+          "beat": 1,
+          "beat_id": "sc-003#b1",
+          "event_id": "ev-003",
+          "type": "dialogue",
+          "dramatic_function": "Establishes Varnhold city politics, Yvaine's secret financing of Lord-Steward Corvus, and the acoustic oak door boundary.",
+          "participants": ["ch-07", "ch-09"],
+          "sensory_access": {
+            "ch-07": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Reads courier slip confirming freight vanished at Salt-Dock", "omitted_span": "Does not know Lord-Steward Corvus is Malvorn"},
+            "ch-09": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Hears Yvaine's double-silver urgency and watches her gilded signet tap mahogany", "omitted_span": "Does not yet know what was inside the crate"}
+          },
+          "text": "Behind the latched heavy oak doors of Varnhold's Guildhall, Lady Yvaine burns a dock-clerk's slip confirming her northern freight vanished at the Salt-Dock and summons eastern reagent-broker Veyra of Qadira.",
+          "dialogue_plan": "Polished HBO council-room chess: Yvaine disguises panic as civic prudence ('what does the ledger say?'); Veyra pricks her propriety with dry Qadiran skepticism.",
+          "minds_delta": {
+            "ch-07": {
+              "wants": "Quiet retrieval before Varek's wardens trace the rosette wax.",
+              "feels": "Cold alarm masked by parliamentary grace.",
+              "shows": "Taps her right-hand gilded signet ring on mahogany.",
+              "conceals_from": {"ch-09": "That the shipment belonged to Cragmoor's Lord-Steward Corvus and crossed Guild wards."},
+              "tom_nested": [
+                {"order": 2, "path": ["ch-07", "ch-09"], "content": "Believes Veyra is purely mercenary and will never ask what is inside the crate if paid double.", "accuracy_gap": "Underestimates Veyra's survival instinct and knowledge of Ozymar ciphers."}
+              ],
+              "whole_life_pressure": ["SUPERSTITION: Refuses to touch wax with her left hand."],
+              "whole_life_effect": "Switches the burning slip awkwardly to her right hand, catching Veyra's sharp eye."
+            }
+          },
+          "changes": [
+            {
+              "layer": "M",
+              "entity": "ch-07",
+              "variable": "mind.beliefs.bel-freight.value",
+              "dimension": "epistemic",
+              "before": "in_transit_to_cragmoor",
+              "after": "missing_at_salt_dock",
+              "magnitude": 50,
+              "provenance": {"origin_event": "ev-003", "source_agent": "ch-07", "acquisition_time": "Day 1, 16:35"},
+              "plot_justification": "pl-04:st1 — triggers Yvaine's covert deployment of Veyra.",
+              "op": {"op": "replace", "path": "/ch-07/mind/beliefs/bel-freight/value", "value": "missing_at_salt_dock"}
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": [
+            {
+              "fact_id": "imp-005",
+              "content": "Lady Yvaine believes Lord-Steward Corvus is a compliant mountain financier helping her break the Dukes' salt-tariff monopoly.",
+              "surface_clue": "Offhand remark that 'the northern steward keeps his ledgers cleaner than any Duke in the Seven Marches.'",
+              "benchmark_relevance": "Sets up her catastrophic Episode 5 false-belief collapse when Malvorn drops his alias."
+            }
+          ]
+        },
+        {
+          "beat": 2,
+          "beat_id": "sc-003#b2",
+          "event_id": "ev-003",
+          "type": "decision",
+          "dramatic_function": "Veyra extracts double silver and realizes Iron Spire's Varek Holdt makes this job dangerously hot.",
+          "participants": ["ch-07", "ch-09"],
+          "sensory_access": {
+            "ch-07": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Watches Veyra weigh the silver purse and accept the Salt-Dock watch", "omitted_span": "Misses Veyra memorizing the council rosette impression on the desk"},
+            "ch-09": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Notes Varek's name and Yvaine's tense ring-tapping", "omitted_span": "Still thinks the freight is political contraband rather than an Under-Abyssal shard"}
+          },
+          "text": "Veyra raises the price when Preceptor Varek Holdt's arrival from Drakenshield enters the negotiation, accepts double silver to shadow the Salt-Dock trail, and secretly notes the hazard of a Guild-sensitive job.",
+          "dialogue_plan": "Veyra delivers her trademark 'that costs extra' while forcing Yvaine to concede Varek's warrant.",
+          "minds_delta": {
+            "ch-09": {
+              "wants": "Double fee and an exit strategy if the Iron Spire gets close.",
+              "feels": "Wry suspicion.",
+              "shows": "Lazy shrug while mentally logging every detail.",
+              "conceals_from": {"ch-07": "She keeps backup wax impressions of every client's seal as insurance."},
+              "tom_nested": [
+                {"order": 2, "path": ["ch-09", "ch-07"], "content": "Knows Yvaine thinks foreigners only care about coin and is hiding who owns the freight.", "accuracy_gap": "Accurate on Yvaine's contempt; still underestimates the demonic stakes."}
+              ],
+              "whole_life_pressure": ["HABIT: Adjusts saffron smoke-ampoule stitched in her sleeve cuff."],
+              "whole_life_effect": "Checks her hidden cuff-vial before stepping out into the hallway."
+            }
+          },
+          "changes": [
+            {
+              "layer": "M",
+              "entity": "ch-09",
+              "variable": "mind.beliefs.bel-job.value",
+              "dimension": "epistemic",
+              "before": "routine_smuggled_cargo",
+              "after": "urgent_guild_sensitive_freight",
+              "magnitude": 25,
+              "provenance": {"origin_event": "ev-003", "source_agent": "ch-07", "acquisition_time": "Day 1, 16:45"},
+              "plot_justification": "pl-04:st1 — explains why Veyra tracks the twins to the Chapterhouse in Episode 2.",
+              "op": {"op": "replace", "path": "/ch-09/mind/beliefs/bel-job/value", "value": "urgent_guild_sensitive_freight"}
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": []
+        }
+      ],
+      "exit_states": {
+        "ch-07": {"location": "lo-03", "political_standing": "secure"},
+        "ch-09": {"location": "lo-03", "allegiance": "yvaine_hired"}
+      },
+      "specimen_exchange": {
+        "lines": [
+          {"speaker": "ch-07", "line": "What does the ledger say, Veyra? Three crates cleared Nereth's wharf. Two reached the toll-road. Civic prudence hates untidy arithmetic.", "subtext": "Conceals sheer terror over her council seal behind merchant polish."},
+          {"speaker": "ch-09", "line": "Untidy arithmetic does not make a Guild Syndic lock an oak door twice. And Iron Varek rode through the North Gate yesterday. That costs extra.", "subtext": "Calls Yvaine's bluff and doubles her fee."},
+          {"speaker": "ch-07", "line": "Preceptor Holdt chases shadows to justify Drakenshield's stipend. Find the wandering cart before he invents a heresy out of wet wool.", "subtext": "Tries to dismiss Varek while betraying how badly she fears him."},
+          {"speaker": "ch-09", "line": "Wet wool does not smell like burnt lead, Lady Yvaine. Double silver now, double if I have to smile at an Inquisitor.", "subtext": "Already suspects magical contraband."}
+        ],
+        "voice_swap_test": "Swapping fails completely: Yvaine speaks in silky Aureon council euphemisms ('civic prudence', 'untidy arithmetic'); Veyra slices through with crisp, amused eastern pragmatism ('that costs extra')."
+      },
+      "dramatic_function": "Introduces Varnhold's competing power-brokers and plants Yvaine's dangerous false belief about Corvus.",
+      "tension_in": 35,
+      "tension_out": 58,
+      "questions_opened": {"q03": "Will Veyra find the twins before Varek does?"},
+      "questions_closed": [],
+      "target_words": 950,
+      "continuity_facts": {
+        "ch-07": {"present": true, "conscious": "awake", "position": "behind mahogany council desk", "holding": [], "condition": "composed, tapping signet ring"},
+        "ch-09": {"present": true, "conscious": "awake", "position": "exiting Guildhall side stair", "holding": [], "condition": "alert, coin purse tucked inside cuff"}
+      },
+      "someone_behaves_badly": null
+    },
+    "sc-004": {
+      "scene_id": "sc-004",
+      "episode_id": "ep-01",
+      "episode_scene_index": 4,
+      "discourse_index": 4,
+      "primary_event": "ev-004",
+      "events": ["ev-004"],
+      "primary_plot": "pl-01",
+      "plots": ["pl-01", "pl-02"],
+      "branch": "canonical",
+      "focalization": "camera_objective",
+      "story_time_label": "Day 1, 18:45",
+      "location": "lo-01",
+      "pov": "ch-01",
+      "narrative_mode": "scene",
+      "present": ["ch-01", "ch-02"],
+      "offstage_referenced": ["ch-03", "ch-07", "ch-08"],
+      "mamet_test": {
+        "who_wants_what_from_whom": "Culmineo wants to prove Bramwell is still alive through careful astral analysis; Cassian wants Culmineo to stop denying the blood on the floor and prepare to kill whoever did this.",
+        "what_if_they_fail": "They misread the dock clues or break apart before finding Pip.",
+        "why_now": "Nightfall is closing the Salt-Dock and the astral trace on the wax is fading fast."
+      },
+      "value_turn": {"value": "hope_vs_despair", "charge_in": "+/-", "charge_out": "-"},
+      "entry_states": {
+        "ch-01": {"location": "lo-02", "trust_in_cassian": 35},
+        "ch-02": {"location": "lo-02"},
+        "ob-01": {"custody": "lo-01_floor"},
+        "ob-02": {"custody": "lo-01_floor"}
+      },
+      "trajectories": {
+        "ch-01": [
+          {"phase": 1, "state": "methodical_focused", "trigger": "Reads the Ozymar rune beneath Yvaine's rosette wax"},
+          {"phase": 2, "state": "shaken_defiant", "trigger": "Nose bleeds and Cassian holds up Bramwell's bloody talisman"}
+        ],
+        "ch-02": [
+          {"phase": 1, "state": "tactical_alert", "trigger": "Sweeps the scorched warehouse beams for ambushers"},
+          {"phase": 2, "state": "hollow_grief_fury", "trigger": "Pulls Bramwell's Saint-Orlov talisman from ash-black blood"}
+        ]
+      },
+      "beats": [
+        {
+          "beat": 1,
+          "beat_id": "sc-004#b1",
+          "event_id": "ev-004",
+          "type": "discovery",
+          "dramatic_function": "Showcases Culmineo's hobbyist artifact analysis (competent yet taxing) linking Yvaine's civic rosette to ancient Ozymar sorcery.",
+          "participants": ["ch-01", "ch-02"],
+          "sensory_access": {
+            "ch-01": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Reads cold Ozymar star-rune layered beneath Yvaine's crimson wax rosette", "omitted_span": "Does not know Malvorn's cipher yet"},
+            "ch-02": {"access": "full", "modality": "visual_auditory", "attention": "split", "perceived_span": "Watches Culmineo's nose bleed while scanning the dark warehouse rafters", "omitted_span": "Cannot see astral layers directly"}
+          },
+          "text": "Entering the scorched Salt-Dock warehouse at dusk, Culmineo pulls off his gloves and focuses his hobbyist artifact-sight on the melted crimson wax seal. A cold Ozymar star-rune glimmers beneath Lady Yvaine Mercer's civic rosette, triggering a thin trickle of blood from Culmineo's nose.",
+          "dialogue_plan": "Culmineo explains what he sees cleanly without exposition-dumping; Cassian guards the doorway with sharp impatience.",
+          "minds_delta": {
+            "ch-01": {
+              "wants": "Identify who stamped the crate before the astral trace decays.",
+              "feels": "Cold intellectual chill mixed with sudden fear—this is far older than smuggling.",
+              "shows": "Wipes his bleeding nose on his sleeve while pocketing the wax seal.",
+              "conceals_from": {"ch-02": "How much the Ozymar resonance physically rattled his nerves."},
+              "tom_nested": [],
+              "whole_life_pressure": ["CRAFT: Hobbyist artifact notebooks paid off where battle-spells would be blind."],
+              "whole_life_effect": "Recognizes pre-Shattering Ozymar star-geometry immediately."
+            }
+          },
+          "changes": [
+            {
+              "layer": "W",
+              "entity": "ch-01",
+              "variable": "location",
+              "dimension": "spatial",
+              "before": "lo-02",
+              "after": "lo-01",
+              "magnitude": 10,
+              "provenance": {"origin_event": "ev-004", "source_agent": "ch-01", "acquisition_time": "Day 1, 18:45"},
+              "plot_justification": "pl-01:st1 — brings Culmineo to the Salt-Dock crime scene.",
+              "op": {"op": "replace", "path": "/ch-01/state/location", "value": "lo-01"}
+            },
+            {
+              "layer": "W",
+              "entity": "ch-02",
+              "variable": "location",
+              "dimension": "spatial",
+              "before": "lo-02",
+              "after": "lo-01",
+              "magnitude": 10,
+              "provenance": {"origin_event": "ev-004", "source_agent": "ch-02", "acquisition_time": "Day 1, 18:45"},
+              "plot_justification": "pl-01:st1 — brings Cassian to the Salt-Dock crime scene.",
+              "op": {"op": "replace", "path": "/ch-02/state/location", "value": "lo-01"}
+            },
+            {
+              "layer": "W",
+              "entity": "ob-02",
+              "variable": "custody",
+              "dimension": "material",
+              "before": "lo-01_floor",
+              "after": "ch-01",
+              "magnitude": 25,
+              "provenance": {"origin_event": "ev-004", "source_agent": "ch-01", "acquisition_time": "Day 1, 18:50"},
+              "plot_justification": "pl-01:st1 — puts Yvaine's wax seal into Culmineo's pocket (where Varek will spot it in sc-006).",
+              "op": {"op": "replace", "path": "/ob-02/state/custody", "value": "ch-01"}
+            },
+            {
+              "layer": "M",
+              "entity": "ch-01",
+              "variable": "mind.beliefs.bel-yvaine.value",
+              "dimension": "epistemic",
+              "before": "unconnected_magistrate",
+              "after": "rosette_over_ozymar_rune",
+              "magnitude": 50,
+              "provenance": {"origin_event": "ev-004", "source_agent": "ch-01", "acquisition_time": "Day 1, 18:52"},
+              "plot_justification": "pl-01:st1 — links Lady Yvaine to the Ozymar cargo in Culmineo's mind.",
+              "op": {"op": "replace", "path": "/ch-01/mind/beliefs/bel-yvaine/value", "value": "rosette_over_ozymar_rune"}
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": [
+            {
+              "fact_id": "imp-006",
+              "content": "Culmineo notes the scorch marks on the planks burned cold rather than hot—matching Under-Abyssal Hollow-Weave rather than mundane fire.",
+              "surface_clue": "Culmineo presses his bare fingers to the blackened oak and mutters that the resin never even blistered.",
+              "benchmark_relevance": "Links forward to Varek's ash inspection in Episode 3 and Malvorn's magic."
+            }
+          ]
+        },
+        {
+          "beat": 2,
+          "beat_id": "sc-004#b2",
+          "event_id": "ev-004",
+          "type": "reversal",
+          "dramatic_function": "Cassian pulls Bramwell's talisman from ash-black blood, forming the critical multi-episode false belief that Bramwell is dead.",
+          "participants": ["ch-01", "ch-02"],
+          "sensory_access": {
+            "ch-01": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Sees Saint-Orlov talisman slick with dark blood; notices no corpse and a dockside beggar pointing toward the Mud-Quarter", "omitted_span": "Does not know whose blood it actually is"},
+            "ch-02": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Recognizes Bramwell's frayed leather cord snapped in half in a heavy pool of blood", "omitted_span": "Misses that the blood came from the murdered dock-watchman (imp-002)"}
+          },
+          "text": "Five paces away, Cassian pulls Bramwell's battered silver Saint-Orlov talisman from a thick pool of ash-black blood. Convinced their father never took that cord off alive, Cassian shuts down into cold fury and declares Bramwell dead; Culmineo refuses death without a body and spots a dockside beggar who whispers that Bramwell's boy Pip ran to Brother Anselm's Mud-Quarter hospice.",
+          "dialogue_plan": "Devastating fraternal collision: Cassian goes frighteningly flat and quiet; Culmineo argues fiercely from hope and clues until the beggar's whisper sends them running.",
+          "minds_delta": {
+            "ch-02": {
+              "wants": "Find whoever killed Bramwell and carve an answer out of them.",
+              "feels": "Crushing grief instantly welded into cold, lethal calm.",
+              "shows": "Stops swearing; wipes the silver talisman clean on his cuff and pockets it.",
+              "conceals_from": {"ch-01": "Blinding self-hatred for wasting nine years fighting their father."},
+              "tom_nested": [
+                {"order": 1, "path": ["ch-02"], "content": "Believes Bramwell was butchered right here on these planks.", "accuracy_gap": "False belief! Bramwell is alive in Cragmoor's mines; this blood belonged to a dock-watchman."}
+              ],
+              "whole_life_pressure": ["MEMORY: Bramwell wore that Saint-Orlov silver every single day since their mother died."],
+              "whole_life_effect": "Closes off emotionally and treats the hunt as vengeance rather than rescue."
+            }
+          },
+          "changes": [
+            {
+              "layer": "W",
+              "entity": "ob-01",
+              "variable": "custody",
+              "dimension": "material",
+              "before": "lo-01_floor",
+              "after": "ch-02",
+              "magnitude": 25,
+              "provenance": {"origin_event": "ev-004", "source_agent": "ch-02", "acquisition_time": "Day 1, 18:56"},
+              "plot_justification": "pl-01:st1 — puts Bramwell's talisman into Cassian's custody.",
+              "op": {"op": "replace", "path": "/ob-01/state/custody", "value": "ch-02"}
+            },
+            {
+              "layer": "M",
+              "entity": "ch-02",
+              "variable": "mind.beliefs.bel-bramwell.value",
+              "dimension": "epistemic",
+              "before": "missing_overdue",
+              "after": "presumed_murdered_at_dock",
+              "magnitude": 75,
+              "provenance": {"origin_event": "ev-004", "source_agent": "ch-02", "acquisition_time": "Day 1, 18:57"},
+              "plot_justification": "pl-01:st1 — plants Cassian's multi-episode false belief (reversed only in ep-04).",
+              "op": {"op": "replace", "path": "/ch-02/mind/beliefs/bel-bramwell/value", "value": "presumed_murdered_at_dock"}
+            },
+            {
+              "layer": "M",
+              "entity": "ch-02",
+              "variable": "mind.beliefs.bel-bramwell.epistemic_status",
+              "dimension": "epistemic",
+              "before": "true_belief",
+              "after": "false_belief",
+              "magnitude": 50,
+              "provenance": {"origin_event": "ev-004", "source_agent": "ch-02", "acquisition_time": "Day 1, 18:57"},
+              "plot_justification": "pl-01:st1 — explicitly marks epistemic divergence from World truth (ch-03.alive == true).",
+              "op": {"op": "replace", "path": "/ch-02/mind/beliefs/bel-bramwell/epistemic_status", "value": "false_belief"}
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": []
+        }
+      ],
+      "exit_states": {
+        "ch-01": {"location": "lo-01"},
+        "ch-02": {"location": "lo-01"},
+        "ob-01": {"custody": "ch-02"},
+        "ob-02": {"custody": "ch-01"}
+      },
+      "specimen_exchange": {
+        "lines": [
+          {"speaker": "ch-01", "line": "Cold scorch. The pine resin didn't even blister. And under Syndic Mercer's rosette -- Cass, that is pre-Shattering Ozymar star-script.", "subtext": "His analytical excitement is immediately undercut by fear."},
+          {"speaker": "ch-02", "line": "Leave the wax, Culm. Look at the floor.", "subtext": "Voice dropped flat and hollow upon seeing the silver amulet."},
+          {"speaker": "ch-01", "line": "There is no body. A broken cord proves a struggle, not a grave.", "subtext": "Desperately refusing to surrender hope."},
+          {"speaker": "ch-02", "line": "Old Bram slept in that silver for twenty-three winters. Nobody unlaces Saint Orlov off him while he can still breathe.", "subtext": "Convinced Bramwell is dead and already locking into vengeance."}
+        ],
+        "voice_swap_test": "Swapping breaks immediately: Culmineo diagnoses resin/star-script and argues from missing physical evidence; Cassian speaks in stark, fatalistic concrete memory ('slept in that silver')."
+      },
+      "dramatic_function": "Creates the twin epistemic split (Cassian believes Bramwell dead, Culmineo holds out) and links Yvaine's wax to Ozymar.",
+      "tension_in": 55,
+      "tension_out": 80,
+      "questions_opened": {"q04": "Why is Lady Yvaine Mercer's civic rosette pressed over an ancient Ozymar star-rune?"},
+      "questions_closed": ["q02"],
+      "target_words": 1150,
+      "continuity_facts": {
+        "ch-01": {"present": true, "conscious": "awake", "position": "leaving Salt-Dock toward Mud-Quarter", "holding": ["ob-02"], "condition": "smudge of nosebleed on sleeve"},
+        "ch-02": {"present": true, "conscious": "awake", "position": "walking ahead through rain", "holding": ["ob-01", "ob-03"], "condition": "dead-calm grief"}
+      },
+      "someone_behaves_badly": null
+    },
+    "sc-005": {
+      "scene_id": "sc-005",
+      "episode_id": "ep-01",
+      "episode_scene_index": 5,
+      "discourse_index": 5,
+      "primary_event": "ev-005",
+      "events": ["ev-005"],
+      "primary_plot": "pl-01",
+      "plots": ["pl-01", "pl-02"],
+      "branch": "canonical",
+      "focalization": "camera_objective",
+      "story_time_label": "Day 1, 20:10",
+      "location": "lo-04",
+      "pov": "ch-02",
+      "narrative_mode": "scene",
+      "present": ["ch-01", "ch-02", "ch-08", "ch-11"],
+      "offstage_referenced": ["ch-03", "ch-04"],
+      "mamet_test": {
+        "who_wants_what_from_whom": "The twins want Brother Anselm to hand over Pip so they can learn what happened to Bramwell; Anselm wants to protect a terrified fourteen-year-old boy from armed strangers until they prove their blood.",
+        "what_if_they_fail": "They lose their sole eyewitness to the Salt-Dock break-in.",
+        "why_now": "Night curfew is falling and someone is already hunting Pip."
+      },
+      "value_turn": {"value": "cynicism_vs_grace", "charge_in": "-", "charge_out": "+"},
+      "entry_states": {
+        "ch-01": {"location": "lo-01"},
+        "ch-02": {"location": "lo-01", "faith_in_decency": 10},
+        "ch-08": {"location": "lo-04"},
+        "ch-11": {"location": "lo-04"}
+      },
+      "trajectories": {
+        "ch-02": [
+          {"phase": 1, "state": "hostile_transactional", "trigger": "Slaps silver coin onto Anselm's table expecting a corrupt priest"},
+          {"phase": 2, "state": "disarmed_unsettled", "trigger": "Anselm pushes coin back, feeds them hearth-salt bread, and remembers Bramwell's free flour"}
+        ],
+        "ch-11": [
+          {"phase": 1, "state": "cowering_mute", "trigger": "Sees Cassian's mercenary sword on the cellar stairs"},
+          {"phase": 2, "state": "urgent_confessing", "trigger": "Recognizes Culmineo's voice and whispers about the Steward of Cragmoor"}
+        ]
+      },
+      "beats": [
+        {
+          "beat": 1,
+          "beat_id": "sc-005#b1",
+          "event_id": "ev-005",
+          "type": "dialogue",
+          "dramatic_function": "Provides the episode's warm PERMA moral contrast: Brother Anselm's unsentimental Orenth decency pierces Cassian's cynicism.",
+          "participants": ["ch-01", "ch-02", "ch-08"],
+          "sensory_access": {
+            "ch-01": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Watches Anselm refuse silver, share hearth-salt bread, and honor Bramwell's kindness", "omitted_span": "none"},
+            "ch-02": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Feels genuinely caught off-balance by a priest who cannot be bribed", "omitted_span": "none"},
+            "ch-08": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Recognizes Bramwell's eyes in both twins despite their mud and swords", "omitted_span": "none"}
+          },
+          "text": "Inside the Mud-Quarter hospice, Cassian slams a silver crown onto Brother Anselm's scarred table to buy Pip's hiding spot. Anselm slides the silver back without preaching, presses warm barley bread dipped in consecrated Orenth hearth-salt into both twins' hands, and quietly tells them Bramwell was the only trader who dropped off free flour every autumn.",
+          "dialogue_plan": "Grounded, unsentimental warmth—zero syrupy sermons. Anselm's dry humor strips Cassian of his usual cynical script.",
+          "minds_delta": {
+            "ch-02": {
+              "wants": "Get downstairs fast before his armor cracks.",
+              "feels": "Shocked, reluctant respect—maybe not every priest is a thief.",
+              "shows": "Pockets his silver awkwardly and eats the salted crust in silence.",
+              "conceals_from": {"ch-01": "Hearing Anselm speak of Bramwell's quiet generosity makes his chest ache."},
+              "tom_nested": [
+                {"order": 1, "path": ["ch-02"], "content": "Realizes Anselm genuinely does not want his coin.", "accuracy_gap": "Accurate."}
+              ],
+              "whole_life_pressure": ["HUNGER: Has not eaten solid food since dawn, only sour tavern ale."],
+              "whole_life_effect": "Swallows the warm salted bread faster than he meant to, softening his posture."
+            }
+          },
+          "changes": [
+            {
+              "layer": "W",
+              "entity": "ch-01",
+              "variable": "location",
+              "dimension": "spatial",
+              "before": "lo-01",
+              "after": "lo-04",
+              "magnitude": 10,
+              "provenance": {"origin_event": "ev-005", "source_agent": "ch-01", "acquisition_time": "Day 1, 20:10"},
+              "plot_justification": "pl-01:st1 — moves Culmineo to Anselm's hospice.",
+              "op": {"op": "replace", "path": "/ch-01/state/location", "value": "lo-04"}
+            },
+            {
+              "layer": "W",
+              "entity": "ch-02",
+              "variable": "location",
+              "dimension": "spatial",
+              "before": "lo-01",
+              "after": "lo-04",
+              "magnitude": 10,
+              "provenance": {"origin_event": "ev-005", "source_agent": "ch-02", "acquisition_time": "Day 1, 20:10"},
+              "plot_justification": "pl-01:st1 — moves Cassian to Anselm's hospice.",
+              "op": {"op": "replace", "path": "/ch-02/state/location", "value": "lo-04"}
+            },
+            {
+              "layer": "W",
+              "entity": "ch-02",
+              "variable": "faith_in_decency",
+              "dimension": "psychological",
+              "before": 10,
+              "after": 20,
+              "magnitude": 25,
+              "provenance": {"origin_event": "ev-005", "source_agent": "ch-08", "acquisition_time": "Day 1, 20:16"},
+              "plot_justification": "pl-02:st1 — first genuine crack in Cassian's total cynicism via Anselm's unbought decency.",
+              "op": {"op": "replace", "path": "/ch-02/state/faith_in_decency", "value": 20}
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": [
+            {
+              "fact_id": "imp-007",
+              "content": "Brother Anselm keeps a stone crock of consecrated Orenth hearth-salt right beside the cellar steps.",
+              "surface_clue": "Anselm pinches coarse white salt from a cracked stone crock by the cellar latch onto their bread.",
+              "benchmark_relevance": "Directly seeds the hearth-salt countermeasure discovered in Episode 4 and used on Malvorn in Episode 7."
+            }
+          ]
+        },
+        {
+          "beat": 2,
+          "beat_id": "sc-005#b2",
+          "event_id": "ev-005",
+          "type": "revelation",
+          "dramatic_function": "Pip reveals Bramwell was hauled north toward the Steward of Cragmoor—creating immediate hope right before the raid.",
+          "participants": ["ch-01", "ch-02", "ch-08", "ch-11"],
+          "sensory_access": {
+            "ch-01": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Hears Pip say Old Bram was hauled north alive for the Steward of Cragmoor", "omitted_span": "Cut off before hearing the Varnhold buyer's name"},
+            "ch-02": {"access": "full", "modality": "visual_auditory", "attention": "split", "perceived_span": "Hears Pip yet remains skeptical because of the bloody talisman in his pocket", "omitted_span": "Cut off before seeing the brass token"},
+            "ch-08": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Watches street-level cellar grate as heavy boots approach outside", "omitted_span": "none"},
+            "ch-11": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Confesses Cragmoor lead and reaches into coat for the dropped brass dock-token", "omitted_span": "none"}
+          },
+          "text": "Down in the salt-barrel cellar, shivering Pip whispers that Bramwell was not slaughtered on the dock—armed riders hauled him north for the Steward of Cragmoor. Culmineo seizes the hope while Pip reaches into his coat pocket for the dropped brass token bearing the Varnhold buyer's mark.",
+          "dialogue_plan": "Pip speaks in breathless fragments; Culmineo gently steadies him with a tiny warm amber spark in his palm while Cassian hears iron boots grinding on the street cobbles overhead.",
+          "minds_delta": {
+            "ch-01": {
+              "wants": "Get the buyer's name from Pip and ride north tonight.",
+              "feels": "Surging relief—Bramwell may still live.",
+              "shows": "Crouches to Pip's eye level, conjuring one tiny warm lantern-spark.",
+              "conceals_from": {},
+              "tom_nested": [
+                {"order": 1, "path": ["ch-01"], "content": "Believes Bramwell is alive in the hands of Cragmoor's steward.", "accuracy_gap": "Accurate! Contrasts sharply with Cassian's lingering fear."}
+              ],
+              "whole_life_pressure": [],
+              "whole_life_effect": "Uses a gentle playful spark to calm a terrified boy—the exact opposite of Battle-Mage intimidation."
+            }
+          },
+          "changes": [
+            {
+              "layer": "M",
+              "entity": "ch-01",
+              "variable": "mind.beliefs.bel-bramwell.value",
+              "dimension": "epistemic",
+              "before": "missing_overdue",
+              "after": "abducted_toward_cragmoor",
+              "magnitude": 50,
+              "provenance": {"origin_event": "ev-005", "source_agent": "ch-11", "acquisition_time": "Day 1, 20:25"},
+              "plot_justification": "pl-01:st1 — updates Culmineo's belief to north-bound abduction while Cassian remains unconvinced.",
+              "op": {"op": "replace", "path": "/ch-01/mind/beliefs/bel-bramwell/value", "value": "abducted_toward_cragmoor"}
+            },
+            {
+              "layer": "M",
+              "entity": "ch-01",
+              "variable": "mind.known_names_and_aliases.ch-04.known_as",
+              "dimension": "epistemic",
+              "before": "unknown",
+              "after": "Steward of Cragmoor",
+              "magnitude": 25,
+              "provenance": {"origin_event": "ev-005", "source_agent": "ch-11", "acquisition_time": "Day 1, 20:25"},
+              "plot_justification": "pl-01:st1 — introduces Malvorn's public alias into Culmineo's mind without leaking his true identity (MMB-48 F02).",
+              "op": {"op": "replace", "path": "/ch-01/mind/known_names_and_aliases/ch-04/known_as", "value": "Steward of Cragmoor"}
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": []
+        }
+      ],
+      "exit_states": {
+        "ch-01": {"location": "lo-04"},
+        "ch-02": {"location": "lo-04", "faith_in_decency": 20},
+        "ch-08": {"location": "lo-04"},
+        "ch-11": {"location": "lo-04"}
+      },
+      "specimen_exchange": {
+        "lines": [
+          {"speaker": "ch-02", "line": "One silver crown. Point to the boy and keep praying to whoever listens in this mud.", "subtext": "Expects every clergyman to have a price."},
+          {"speaker": "ch-08", "line": "Keep your crown, son. Orenth's hearth does not sell frightened boys, and your father dropped four sacks of winter flour at that door without asking a receipt. Eat first.", "subtext": "Disarms Cassian cleanly without self-righteousness."},
+          {"speaker": "ch-01", "line": "Thank you, Brother. Really.", "subtext": "Genuinely moved by ordinary decency in a dark night."},
+          {"speaker": "ch-11", "line": "They didn't stick Old Bram, I swear it! They shoved him on the high cart before the fog came up -- said the Steward of Cragmoor paid for the iron box and the driver both!", "subtext": "Desperate to prove he didn't abandon Bramwell to die."}
+        ],
+        "voice_swap_test": "Swapping breaks immediately: Anselm uses earthy hearth-and-flour humility; Cassian leads with transactional coin; Pip speaks in breathless run-on dock testimony."
+      },
+      "dramatic_function": "Anchors the series' moral contrast through Brother Anselm and hands Culmineo the Cragmoor lead seconds before Varek strikes.",
+      "tension_in": 60,
+      "tension_out": 78,
+      "questions_opened": {"q05": "Whose name is stamped on the brass dock-token inside Pip's coat?"},
+      "questions_closed": [],
+      "target_words": 1250,
+      "continuity_facts": {
+        "ch-01": {"present": true, "conscious": "awake", "position": "crouched beside salt-barrels in hospice cellar", "holding": ["ob-02"], "condition": "warmed slightly, hopeful"},
+        "ch-02": {"present": true, "conscious": "awake", "position": "foot of cellar stair listening to street boots", "holding": ["ob-01", "ob-03"], "condition": "alert, hand on belt-knife"},
+        "ch-08": {"present": true, "conscious": "awake", "position": "beside salt-barrel alcove", "holding": ["ob-05"], "condition": "calm, watchful"},
+        "ch-11": {"present": true, "conscious": "awake", "position": "behind salt-barrels", "holding": [], "condition": "shivering, reaching into coat"}
+      },
+      "someone_behaves_badly": null
+    },
+    "sc-006": {
+      "scene_id": "sc-006",
+      "episode_id": "ep-01",
+      "episode_scene_index": 6,
+      "discourse_index": 6,
+      "primary_event": "ev-006",
+      "events": ["ev-006"],
+      "primary_plot": "pl-03",
+      "plots": ["pl-03", "pl-01"],
+      "branch": "canonical",
+      "focalization": "camera_objective",
+      "story_time_label": "Day 1, 20:32",
+      "location": "lo-04",
+      "pov": "ch-01",
+      "narrative_mode": "scene",
+      "present": ["ch-01", "ch-02", "ch-06", "ch-08", "ch-11"],
+      "offstage_referenced": ["gr-01", "ch-03"],
+      "mamet_test": {
+        "who_wants_what_from_whom": "Preceptor Varek wants to seize the unlicensed Ozymar relic and force his former cadet into compliance; Culmineo wants to protect Pip's hiding spot and stop Cassian from getting cut down by Aureon's wardens.",
+        "what_if_they_fail": "Cassian dies fighting six wardens on the cellar stairs or Pip is discovered with the token.",
+        "why_now": "Varek's astral compass tracked the melted Ozymar wax straight from the Salt-Dock to Anselm's cellar."
+      },
+      "value_turn": {"value": "freedom_vs_captivity", "charge_in": "+", "charge_out": "--"},
+      "entry_states": {
+        "lo-04": {"cellar_breached": false},
+        "ch-01": {"location": "lo-04", "legal_status": "free", "academy_mask": false},
+        "ch-02": {"location": "lo-04", "legal_status": "free"},
+        "ch-06": {"location": "lo-05"}
+      },
+      "trajectories": {
+        "ch-01": [
+          {"phase": 1, "state": "startled_protective", "trigger": "Signals Pip to hide behind salt-barrels as latch explodes"},
+          {"phase": 2, "state": "conditioned_rigid_captive", "trigger": "Varek taps iron ferrule, crushes Culmineo's eastern storybook, and slaps recall warrant on his chest"}
+        ],
+        "ch-06": [
+          {"phase": 1, "state": "clinical_authoritarian", "trigger": "Enters cellar tracking Ozymar resonance"},
+          {"phase": 2, "state": "coldly_vindicated", "trigger": "Spots melted Ozymar wax seal in Culmineo's hand and orders both twins ironed"}
+        ]
+      },
+      "beats": [
+        {
+          "beat": 1,
+          "beat_id": "sc-006#b1",
+          "event_id": "ev-006",
+          "type": "conflict",
+          "dramatic_function": "Shatters the brief warmth of Anselm's hospice with Varek's terrifying entrance and triggers Culmineo's ingrained Academy trauma.",
+          "participants": ["ch-01", "ch-02", "ch-06", "ch-08", "ch-11"],
+          "sensory_access": {
+            "ch-01": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Recognizes Varek's iron-ferruled staff instantly and snaps straight into cadet posture", "omitted_span": "Does not know Varek's superiors hid Malvorn's survival"},
+            "ch-02": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Sees six wardens on the stair and watches his twin flinch like a beaten ten-year-old", "omitted_span": "none"},
+            "ch-06": {"access": "partial", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Locks onto Culmineo, Cassian, Anselm, and the wax seal", "omitted_span": "Misses Pip crouched silently behind Anselm's wide oak salt-barrels"},
+            "ch-08": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Steps squarely in front of the barrel gap hiding Pip", "omitted_span": "none"},
+            "ch-11": {"access": "partial", "modality": "auditory", "attention": "focused", "perceived_span": "Hears Varek's voice and Anselm's boot planting in front of him", "omitted_span": "Cannot see past Anselm's robe"}
+          },
+          "text": "Iron-shod boots splinter Brother Anselm's cellar latch. Preceptor Varek Holdt descends flanked by Aureon's wardens, taps his iron-ferruled staff once on the flagstones, and levels it at Culmineo's throat. Anselm steps smoothly in front of the salt-barrels shielding unseen Pip while Culmineo's shoulders snap automatically into stiff Drakenshield cadet posture.",
+          "dialogue_plan": "Varek speaks in ice-cold statutory citations; Culmineo's voice tightens into involuntary Academy deference, infuriating Cassian.",
+          "minds_delta": {
+            "ch-01": {
+              "wants": "Keep Cassian from drawing steel and keep Varek's eyes off the salt-barrels.",
+              "feels": "Instant childhood terror warring with shame at his own reflex.",
+              "shows": "Spine locks straight, chin tilts up, hands flatten at his seams.",
+              "conceals_from": {"ch-06": "Pip is three feet behind Anselm holding the buyer's token."},
+              "tom_nested": [
+                {"order": 2, "path": ["ch-01", "ch-06"], "content": "Believes Varek sees him only as a defective cadet breaking Guild Concordat law.", "accuracy_gap": "Misses that Varek secretly remembers Culmineo's analytical brilliance."}
+              ],
+              "whole_life_pressure": ["TRAUMA: Six winters of iron-staff drills trigger an instant physical reflex."],
+              "whole_life_effect": "Drops out of warm brotherly speech into stiff military formality."
+            }
+          },
+          "changes": [
+            {
+              "layer": "W",
+              "entity": "lo-04",
+              "variable": "cellar_breached",
+              "dimension": "world",
+              "before": false,
+              "after": true,
+              "magnitude": 50,
+              "provenance": {"origin_event": "ev-006", "source_agent": "ch-06", "acquisition_time": "Day 1, 20:32"},
+              "plot_justification": "pl-03:st1 — physically violates Anselm's cellar sanctuary.",
+              "op": {"op": "replace", "path": "/lo-04/state/cellar_breached", "value": true}
+            },
+            {
+              "layer": "W",
+              "entity": "ch-06",
+              "variable": "location",
+              "dimension": "spatial",
+              "before": "lo-05",
+              "after": "lo-04",
+              "magnitude": 25,
+              "provenance": {"origin_event": "ev-006", "source_agent": "ch-06", "acquisition_time": "Day 1, 20:32"},
+              "plot_justification": "pl-03:st1 — brings Preceptor Varek into direct collision with the twins.",
+              "op": {"op": "replace", "path": "/ch-06/state/location", "value": "lo-04"}
+            },
+            {
+              "layer": "W",
+              "entity": "ch-01",
+              "variable": "academy_mask",
+              "dimension": "psychological",
+              "before": false,
+              "after": true,
+              "magnitude": 50,
+              "provenance": {"origin_event": "ev-006", "source_agent": "ch-06", "acquisition_time": "Day 1, 20:33"},
+              "plot_justification": "pl-03:st1 — triggers Culmineo's conditioned Drakenshield stiffness in front of Cassian.",
+              "op": {"op": "replace", "path": "/ch-01/state/academy_mask", "value": true}
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": [
+            {
+              "fact_id": "imp-008",
+              "content": "Preceptor Varek's brass sighting-compass needle twitches violently toward Culmineo's coat pocket before Varek even speaks.",
+              "surface_clue": "Varek glances down at his open brass compass, then straight at Culmineo's right pocket.",
+              "benchmark_relevance": "Explains mechanically how Varek tracked the Ozymar wax seal without omniscience."
+            }
+          ]
+        },
+        {
+          "beat": 2,
+          "beat_id": "sc-006#b2",
+          "event_id": "ev-006",
+          "type": "reversal",
+          "dramatic_function": "Episode 1 split-event cliffhanger: Varek crushes Culmineo's eastern storybook, spots the Ozymar wax, and puts both twins in irons.",
+          "participants": ["ch-01", "ch-02", "ch-06", "ch-08", "ch-11"],
+          "sensory_access": {
+            "ch-01": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Watches his battered storybook crushed underfoot and iron cuffs lock on both twins", "omitted_span": "none"},
+            "ch-02": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Yields his knife only when Culmineo silently pleads with his eyes; furious watching his brother submit", "omitted_span": "none"},
+            "ch-06": {"access": "partial", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Sees melted Ozymar wax seal in Culmineo's fingers and declares both brothers under arrest", "omitted_span": "Still unaware Pip crouches behind Anselm clutching the buyer's token"},
+            "ch-08": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Holds position shielding Pip while quoting Orenth's hearth-right", "omitted_span": "none"},
+            "ch-11": {"access": "partial", "modality": "auditory", "attention": "focused", "perceived_span": "Grips the unseen brass token in the dark behind the barrels", "omitted_span": "none"}
+          },
+          "text": "Varek knocks Culmineo's dog-eared eastern storybook onto the wet flagstones under his iron ferrule, plucks the melted Ozymar wax seal from Culmineo's coat, and slams a seven-year Iron Spire recall warrant against his chest—ordering Aureon's wardens to iron both twins for unlicensed black-artifact smuggling as Anselm stands silently between the pikes and hidden Pip.",
+          "dialogue_plan": "Sharp cliffhanger crescendo ending on Varek's cold statutory verdict and Cassian's furious glare as the iron shackles snap shut.",
+          "minds_delta": {
+            "ch-06": {
+              "wants": "Get Culmineo inside a lead-lined Chapterhouse cell before whatever is loose in Varnhold kills more citizens.",
+              "feels": "Grim disgust that a Drakenshield graduate appears to be trafficking Ozymar relics.",
+              "shows": "Pours cold contempt onto the storybook and snaps commands without raising his voice.",
+              "conceals_from": {"ch-01": "Knows the Ozymar resonance matches Malvorn's twenty-two-year-old file."},
+              "tom_nested": [
+                {"order": 1, "path": ["ch-06"], "content": "Believes Culmineo was caught red-handed handling banned Ozymar contraband.", "accuracy_gap": "Wrong — Culmineo only picked up the wax ten minutes ago looking for his father."}
+              ],
+              "whole_life_pressure": ["WOUND: Missing left ear aches in damp river fog, reminding him of three dead cadets."],
+              "whole_life_effect": "Shows zero patience for courtly banter or explanations."
+            }
+          },
+          "changes": [
+            {
+              "layer": "M",
+              "entity": "ch-06",
+              "variable": "mind.beliefs.bel-culmineo-guilt.value",
+              "dimension": "epistemic",
+              "before": "unverified_lead",
+              "after": "caught_holding_ozymar_seal",
+              "magnitude": 50,
+              "provenance": {"origin_event": "ev-006", "source_agent": "ch-06", "acquisition_time": "Day 1, 20:35"},
+              "plot_justification": "pl-03:st1 — locks in Varek's honest false belief driving Episode 2's interrogation.",
+              "op": {"op": "replace", "path": "/ch-06/mind/beliefs/bel-culmineo-guilt/value", "value": "caught_holding_ozymar_seal"}
+            },
+            {
+              "layer": "W",
+              "entity": "ch-01",
+              "variable": "legal_status",
+              "dimension": "legal",
+              "before": "free",
+              "after": "arrested",
+              "magnitude": 75,
+              "provenance": {"origin_event": "ev-006", "source_agent": "ch-06", "acquisition_time": "Day 1, 20:36"},
+              "plot_justification": "pl-03:st1 — places Culmineo in Iron Spire irons at the Episode 1 cut to black.",
+              "op": {"op": "replace", "path": "/ch-01/state/legal_status", "value": "arrested"}
+            },
+            {
+              "layer": "W",
+              "entity": "ch-02",
+              "variable": "legal_status",
+              "dimension": "legal",
+              "before": "free",
+              "after": "arrested",
+              "magnitude": 75,
+              "provenance": {"origin_event": "ev-006", "source_agent": "ch-06", "acquisition_time": "Day 1, 20:36"},
+              "plot_justification": "pl-03:st1 — places Cassian in irons alongside his twin.",
+              "op": {"op": "replace", "path": "/ch-02/state/legal_status", "value": "arrested"}
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": []
+        }
+      ],
+      "exit_states": {
+        "lo-04": {"cellar_breached": true},
+        "ch-01": {"location": "lo-04", "legal_status": "arrested", "academy_mask": true},
+        "ch-02": {"location": "lo-04", "legal_status": "arrested"},
+        "ch-06": {"location": "lo-04"}
+      },
+      "specimen_exchange": {
+        "lines": [
+          {"speaker": "ch-06", "line": "Article Four of Aureon's Concordat. Seven-year Recall Bond unpaid. And an unlicensed Ozymar star-seal warm in your coat pocket, Cadet Vance.", "subtext": "Uses Culmineo's old cadet title deliberately to strip away his adult confidence."},
+          {"speaker": "ch-01", "line": "Preceptor Holdt. Sir. My father's wagon was broken into at the Salt-Dock -- I only read the wax--", "subtext": "Conditioned academy deference hijacks his voice while desperately keeping Varek's eyes off Pip."},
+          {"speaker": "ch-02", "line": "Calling him 'sir' while his boot sits on your book, Culm? Drop the stick, old man, or pull it out of my ribs.", "subtext": "Furious at watching Drakenshield shrink his brother, ready to die swinging."},
+          {"speaker": "ch-08", "line": "Take your irons if Aureon's writ demands it, Preceptor. Touch one barrel in Orenth's cellar without the Arch-Prior's seal, and the whole Mud-Quarter wakes before you reach the river.", "subtext": "Quietly shields Pip using sanctuary law."},
+          {"speaker": "ch-06", "line": "Iron them both. Keep your barrels, Priest -- I have the relic and the mage.", "subtext": "Confident he already holds the real culprit, completely unaware Pip hides three feet away."}
+        ],
+        "voice_swap_test": "Swapping breaks instantly: Varek cites statutory articles and iron drill rank; Culmineo snaps to 'Sir' under stress; Cassian threatens violence with dry mockery; Anselm holds sanctuary law calmly."
+      },
+      "dramatic_function": "Episode 1 split-event cliffhanger slamming both twins into Iron Spire custody while Anselm silently protects hidden Pip.",
+      "tension_in": 78,
+      "tension_out": 95,
+      "questions_opened": {"q06": "Will Culmineo break under Varek's interrogation or uncover why the Iron Spire really cares about the wax seal?"},
+      "questions_closed": [],
+      "target_words": 1150,
+      "continuity_facts": {
+        "ch-01": {"present": true, "conscious": "awake", "position": "ironed at foot of cellar stairs", "holding": [], "condition": "rigid cadet posture, storybook trampled"},
+        "ch-02": {"present": true, "conscious": "awake", "position": "ironed beside Culmineo, blade confiscated", "holding": ["ob-03"], "condition": "cold rage"},
+        "ch-06": {"present": true, "conscious": "awake", "position": "center of cellar facing Anselm", "holding": ["ob-02"], "condition": "commanding, compass closed"},
+        "ch-08": {"present": true, "conscious": "awake", "position": "blocking salt-barrel alcove", "holding": ["ob-05"], "condition": "immovable"},
+        "ch-11": {"present": true, "conscious": "awake", "position": "crouched unseen behind salt-barrels", "holding": [], "condition": "frozen silent"}
+      },
+      "someone_behaves_badly": {
+        "who": "ch-06",
+        "what": "Deliberately knocks Culmineo's treasured eastern storybook into the cellar mud and grinds his iron staff ferrule across the cover to humiliate him in front of his twin."
+      }
+    }
+  }
+}

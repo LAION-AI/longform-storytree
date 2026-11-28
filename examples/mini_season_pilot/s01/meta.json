@@ -1,0 +1,102 @@
+{
+  "season_id": "s01",
+  "version": "plan-1.0",
+  "themes": {
+    "big_questions": [
+      {
+        "question": "When an institution weaponizes its own rules, does hiding the record protect the truth or destroy the only trust keeping allies together?",
+        "why_central": "Mira and Ada both want the dock pensions saved, yet their incompatible rules on unilateral concealment fracture their alliance.",
+        "synopsis_refs": ["s01", "s02", "s05"]
+      },
+      {
+        "question": "How fast can a mistaken belief about what someone else knows manufacture the very suspicion it tried to avoid?",
+        "why_central": "Sol's mistaken warning drives Felix to flee Lena, turning Lena's ignorance into first-time curiosity.",
+        "synopsis_refs": ["s03", "s05"]
+      }
+    ],
+    "central_dilemma": {
+      "name": "Transparent Protocol vs. Secret Protection",
+      "horn_a": "Obey the two-signature transparent audit trail—preserving integrity and trust with allies, at the cost of letting Sol's premature subpoena seize the ledger.",
+      "horn_b": "Hide the original ledger unilaterally behind closed doors—keeping it out of Sol's hands today, at the cost of betraying Mira and mimicking the exact secrecy they are fighting.",
+      "why_genuine": "Both paths aim to save the same 320 dock pensions, and Sol's moved-up audit deadline makes deferral impossible.",
+      "synopsis_refs": ["s01", "s02", "s04", "s05"]
+    }
+  },
+  "external_conflicts": [
+    {
+      "conflict_id": "xc-01",
+      "name": "Custody of the Harbor Charter Ledger",
+      "scope": "season",
+      "parties": ["Mira Vale", "Ada Bell", "Sol Ardent"],
+      "crucible": "All three are bound to the Marrowbridge Port audit clock and the two-signature vault statute.",
+      "stakes": "Control of the only physical original proving the 2004 charter addendum was forged.",
+      "how_it_develops": "Starts as a stalled signature, escalates into secret relocation, and breaks open into an explicit custody standoff.",
+      "synopsis_refs": ["s01", "s02", "s04", "s05"]
+    },
+    {
+      "conflict_id": "xc-02",
+      "name": "Mr. Gray's Cover vs. Lena's Investigation",
+      "scope": "series",
+      "parties": ["Felix Hart", "Sol Ardent", "Lena Orr"],
+      "crucible": "Felix must stay inside the archive to locate the ledger while Lena covers the same audit for the city paper.",
+      "stakes": "Exposure of Town Hall's covert intelligence asset inside a civilian pension dispute.",
+      "how_it_develops": "Sol's false suspicion triggers Felix's defensive evasion before Lena even suspects an alias exists.",
+      "synopsis_refs": ["s03", "s05"]
+    }
+  ],
+  "internal_conflicts": [
+    {
+      "conflict_id": "ic-01",
+      "character": "Mira Vale",
+      "torn_between": ["Trusting the mentor who trained her for six years", "Enforcing transparent chain-of-custody rules without exceptions"],
+      "what_it_costs": "Either surrendering control of the proof or treating her only ally like an adversary.",
+      "synopsis_refs": ["s01", "s04", "s05"]
+    },
+    {
+      "conflict_id": "ic-02",
+      "character": "Ada Bell",
+      "torn_between": ["Respecting Mira's authority as Chief Archivist", "Deceiving Mira to shield the ledger from Sol's legal ambush"],
+      "what_it_costs": "Keeping the paper safe at the price of breaking Mira's trust.",
+      "synopsis_refs": ["s02", "s05"]
+    }
+  ],
+  "relationship_arcs": [
+    {
+      "rel_arc_id": "ra-01",
+      "pair": ["Mira Vale", "Ada Bell"],
+      "arc": "deteriorates",
+      "initial_contract": "Mutual institutional respect built over six years of archive stewardship.",
+      "fault_line": "Ada's unilateral decision to lock the ledger away behind Mira's back.",
+      "what_changes": "Warm mentoring partnership cracks into guarded operational distrust.",
+      "turning_points": 2,
+      "episode_span": ["ep-01", "ep-02"],
+      "synopsis_refs": ["s01", "s02", "s04", "s05"]
+    }
+  ],
+  "perspectives": [
+    {
+      "throughline": "objective_story",
+      "label": "THEY — The Harbor Audit Machine",
+      "stance_on_dilemma": "Rules exist to be timed and gamed; whoever holds the physical ledger at noon wins.",
+      "synopsis_refs": ["s01", "s03"]
+    },
+    {
+      "throughline": "main_character",
+      "label": "I — Mira's Chain-of-Custody Creed",
+      "stance_on_dilemma": "An unlogged secret move corrupts the proof even when done with good intentions.",
+      "synopsis_refs": ["s01", "s04"]
+    },
+    {
+      "throughline": "impact_character",
+      "label": "YOU — Ada's Survival Pragmatism",
+      "stance_on_dilemma": "A clean paper trail handed to a rigged subpoena saves nobody's pension.",
+      "synopsis_refs": ["s02", "s05"]
+    },
+    {
+      "throughline": "relationship",
+      "label": "WE — Mira and Ada's Archive Pact",
+      "stance_on_dilemma": "Once one partner curates the other's reality, loyalty turns into management.",
+      "synopsis_refs": ["s04", "s05"]
+    }
+  ]
+}

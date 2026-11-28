@@ -1,0 +1,709 @@
+{
+  "season_id": "s01",
+  "scenes": {
+    "sc-001": {
+      "scene_id": "sc-001",
+      "episode_id": "ep-01",
+      "episode_scene_index": 1,
+      "discourse_index": 1,
+      "primary_event": "ev-001",
+      "events": ["ev-001"],
+      "primary_plot": "pl-01",
+      "plots": ["pl-01"],
+      "branch": "canonical",
+      "focalization": "camera_objective",
+      "story_time_label": "Day 1, 08:06",
+      "location": "lo-01",
+      "pov": "ch-01",
+      "narrative_mode": "scene",
+      "present": ["ch-01", "ch-02"],
+      "offstage_referenced": ["ch-03"],
+      "mamet_test": {
+        "who_wants_what_from_whom": "Mira wants Ada's second signature on the pink vault slip right now.",
+        "what_if_they_fail": "The charter ledger stays outside the vault while Sol's accelerated audit team mobilizes.",
+        "why_now": "Town Hall moved the audit up forty-eight hours."
+      },
+      "value_turn": {"value": "operational_alignment", "charge_in": "+", "charge_out": "-"},
+      "entry_states": {
+        "ob-01": {"location": "desk_archive", "custodian": "ch-01"},
+        "ch-01": {"trust_in_ada": 80}
+      },
+      "trajectories": {
+        "ch-01": [
+          {"phase": 1, "state": "brisk_procedural_expectation", "trigger": "Audit notice moved up"},
+          {"phase": 2, "state": "irritated_impatience", "trigger": "Ada stalls over smudged seal and mocks her bad knee"}
+        ]
+      },
+      "beats": [
+        {
+          "beat": 1,
+          "beat_id": "sc-001#b1",
+          "event_id": "ev-001",
+          "type": "conflict",
+          "dramatic_function": "Establishes the ledger's placement in the blue crate and Ada's calculated stall that sends Mira into the corridor.",
+          "participants": ["ch-01", "ch-02"],
+          "sensory_access": {
+            "ch-01": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Places ledger in blue crate in full view of Ada", "omitted_span": "none"},
+            "ch-02": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Watches exact placement in blue crate", "omitted_span": "none"}
+          },
+          "text": "Mira records the March fourteenth entry, lowers the charter ledger into the blue plastic crate beside the counter, and pushes the pink vault transfer slip toward Ada. Ada refuses to pick up a pen, citing a smudged harbor seal and jibing at Mira's refusal to take the elevator on her stiff knee until Mira stalks into the hall for a fresh stamp.",
+          "dialogue_plan": "Mira clips dates and imperatives; Ada deflects with wry harbor idioms to clear the room for five minutes.",
+          "minds_delta": {
+            "ch-01": {
+              "wants": "Ada's signature on the pink slip now.",
+              "feels": "Tight urgency disguised as crisp professionalism.",
+              "shows": "Impatient precision; cites dates.",
+              "conceals_from": {"ch-02": "Her fear that Sol will challenge the 2004 manifest chain."},
+              "tom_nested": [
+                {"order": 2, "path": ["ch-01", "ch-02"], "content": "Mira believes Ada is merely being pedantic about audit paperwork.", "accuracy_gap": "Wrong — Ada is deliberately clearing the room to hide the ledger."}
+              ],
+              "whole_life_pressure": [
+                "BODILY_NEED: Stiff left knee aching from four flights of stairs.",
+                "ABSENT_RELATIONSHIP: Unanswered voicemail from her brother about medical bills.",
+                "ERRAND: Brass barometer bezel left soaking in solvent at home."
+              ],
+              "whole_life_effect": "Her knee soreness makes her take a slower route down the corridor instead of running back immediately."
+            },
+            "ch-02": {
+              "wants": "Five minutes alone with the ledger.",
+              "feels": "Calm, stubborn protectiveness toward Mira despite deceiving her.",
+              "shows": "Dry bureaucratic nitpicking.",
+              "conceals_from": {"ch-01": "Her plan to lock the ledger in the oak cabinet the second the door shuts."},
+              "tom_nested": [
+                {"order": 2, "path": ["ch-02", "ch-01"], "content": "Ada knows Mira will fetch a clean stamp rather than leave a smudged slip on Sol's desk.", "accuracy_gap": "Accurate on Mira's habit; underestimates how harshly Mira will react to secrecy."}
+              ],
+              "whole_life_pressure": [
+                "OBLIGATION: Owes retired tug captain a fog-delay wager at noon.",
+                "PRIVATE_WORRY: Remembers the 2011 subpoenas that ruined three clerks.",
+                "MICRO_DISTRACTION: Buzzing fluorescent tube overhead."
+              ],
+              "whole_life_effect": "Her 2011 subpoena memory hardens her refusal to sign an open paper trail."
+            }
+          },
+          "changes": [
+            {
+              "layer": "W",
+              "entity": "ob-01",
+              "variable": "location",
+              "dimension": "spatial",
+              "before": "desk_archive",
+              "after": "blue_crate",
+              "magnitude": 25,
+              "provenance": {"origin_event": "ev-001", "source_agent": "ch-01", "acquisition_time": "Day 1, 08:06"},
+              "plot_justification": "pl-01:st1 — fixes the observable baseline location that makes Ada's unobserved move create a false belief.",
+              "op": {"op": "replace", "path": "/ob-01/state/location", "value": "blue_crate"}
+            },
+            {
+              "layer": "M",
+              "entity": "ch-01",
+              "variable": "mind.beliefs.bel-ledger.value",
+              "dimension": "epistemic",
+              "before": "desk_archive",
+              "after": "blue_crate",
+              "magnitude": 25,
+              "provenance": {"origin_event": "ev-001", "source_agent": "ch-01", "acquisition_time": "Day 1, 08:06"},
+              "plot_justification": "pl-01:st1 — records Mira's firsthand belief before she exits behind the closed door.",
+              "op": {"op": "replace", "path": "/ch-01/mind/beliefs/bel-ledger/value", "value": "blue_crate"}
+            },
+            {
+              "layer": "M",
+              "entity": "ch-02",
+              "variable": "mind.beliefs.bel-ledger.value",
+              "dimension": "epistemic",
+              "before": "desk_archive",
+              "after": "blue_crate",
+              "magnitude": 25,
+              "provenance": {"origin_event": "ev-001", "source_agent": "ch-02", "acquisition_time": "Day 1, 08:06"},
+              "plot_justification": "pl-01:st1 — records Ada observing the blue crate placement.",
+              "op": {"op": "replace", "path": "/ch-02/mind/beliefs/bel-ledger/value", "value": "blue_crate"}
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": [
+            {
+              "fact_id": "imp-001",
+              "content": "Mira avoids the archive elevator due to her 2016 ferry-lift stall and limps slightly from taking four flights of stairs.",
+              "surface_clue": "Ada's barbed comment about taking the stairs again while Mira shifts weight off her left knee.",
+              "benchmark_relevance": "Links physical habit to why Mira's corridor trip takes long enough for Ada to relocate the ledger unobserved."
+            }
+          ]
+        }
+      ],
+      "exit_states": {
+        "ob-01": {"location": "blue_crate", "custodian": "ch-01"},
+        "ch-01": {"trust_in_ada": 80}
+      },
+      "specimen_exchange": {
+        "lines": [
+          {"speaker": "ch-01", "line": "March fourteenth, Ada. Not sixteenth. Sign the pink copy.", "subtext": "Presses protocol to override Ada's hesitation."},
+          {"speaker": "ch-02", "line": "Harbor seal's smudged on line four. Sol's clerks eat smudges for breakfast.", "subtext": "Manufactures a pretext to send Mira out of the room."},
+          {"speaker": "ch-01", "line": "You know what Sol eats? Unlogged originals sitting in open crates.", "subtext": "Warns Ada without admitting how frightened she is of the audit."},
+          {"speaker": "ch-02", "line": "Then grab the clean stamp down the hall. Unless you're taking the stairs again.", "subtext": "Cheap personal jab aimed at pushing Mira out the door fast."}
+        ],
+        "voice_swap_test": "Swapping fails immediately: Mira speaks in clipped dates and bookkeeping facts; Ada uses wry harbor idioms and deliberate stalling."
+      },
+      "dramatic_function": "Establishes the ledger's blue-crate baseline and drives Mira out of the archive room.",
+      "tension_in": 35,
+      "tension_out": 55,
+      "questions_opened": {"q01": "Why is Ada stalling on signing the vault transfer slip?"},
+      "questions_closed": [],
+      "target_words": 260,
+      "continuity_facts": {
+        "ch-01": {"present": true, "conscious": "awake", "position": "exiting toward corridor", "holding": [], "condition": "slight limp on left knee"},
+        "ch-02": {"present": true, "conscious": "awake", "position": "behind archive counter", "holding": [], "condition": "uninjured"}
+      },
+      "someone_behaves_badly": {
+        "who": "ch-02",
+        "what": "Takes a cheap shot at Mira's elevator phobia and bad knee to provoke her into leaving the room."
+      }
+    },
+    "sc-002": {
+      "scene_id": "sc-002",
+      "episode_id": "ep-01",
+      "episode_scene_index": 2,
+      "discourse_index": 2,
+      "primary_event": "ev-002",
+      "events": ["ev-002"],
+      "primary_plot": "pl-02",
+      "plots": ["pl-02"],
+      "branch": "canonical",
+      "focalization": "camera_objective",
+      "story_time_label": "Day 1, 08:10",
+      "location": "lo-02",
+      "pov": "ch-04",
+      "narrative_mode": "scene",
+      "present": ["ch-03", "ch-04"],
+      "offstage_referenced": ["ch-05"],
+      "mamet_test": {
+        "who_wants_what_from_whom": "Sol wants Felix to keep clear of Lena Orr while still locating the archive ledger.",
+        "what_if_they_fail": "Sol fears Lena will publish Town Hall's covert intelligence link before the bond vote.",
+        "why_now": "Lena requested the archive survey files ten minutes ago."
+      },
+      "value_turn": {"value": "operational_security_confidence", "charge_in": "+", "charge_out": "-"},
+      "entry_states": {
+        "ch-04": {"location": "lo-02", "evading_lena": false}
+      },
+      "trajectories": {
+        "ch-04": [
+          {"phase": 1, "state": "detached_professional_cool", "trigger": "Routine pre-archive check-in"},
+          {"phase": 2, "state": "guarded_abort_readiness", "trigger": "Sol claims Lena has connected Mr. Gray to Felix"}
+        ]
+      },
+      "beats": [
+        {
+          "beat": 1,
+          "beat_id": "sc-002#b1",
+          "event_id": "ev-002",
+          "type": "revelation",
+          "dramatic_function": "Transfers Sol's mistaken second-order suspicion into Felix's third-order belief.",
+          "participants": ["ch-03", "ch-04"],
+          "sensory_access": {
+            "ch-03": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Delivers warning directly to Felix", "omitted_span": "none"},
+            "ch-04": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Hears Sol state Lena figured out what Gray really does", "omitted_span": "Does not know Sol has zero hard proof"}
+          },
+          "text": "By the third-floor Town Hall window, Sol informs Felix that reporter Lena Orr has figured out what surveyor Mr. Gray really does for Town Hall. Felix presses briefly for evidence, accepts that Sol genuinely holds the suspicion, and adjusts his archive exit plan while declining to confirm whether Lena is actually onto him.",
+          "dialogue_plan": "Sol speaks in corporate exposure jargon; Felix asks flat sightline questions and closes with 'fair enough' once he decides to treat the warning as live.",
+          "minds_delta": {
+            "ch-04": {
+              "wants": "Assess whether his cover as Mr. Gray is burned before entering the archive.",
+              "feels": "Cold operational alarm echoing Antwerp 2019.",
+              "shows": "Flat politeness; folds his survey map cleanly.",
+              "conceals_from": {"ch-03": "His belief that Sol is overreacting to press pressure."},
+              "tom_nested": [
+                {"order": 3, "path": ["ch-04", "ch-03", "ch-05"], "content": "Felix believes that Sol believes that Lena knows Mr. Gray is Felix Hart.", "accuracy_gap": "Lena actually has epistemic_status=unknown; she knows him only as Mr. Gray."}
+              ],
+              "whole_life_pressure": [
+                "PRIVATE_WORRY: Memory of the 2019 Antwerp burn when he ignored a handler's warning.",
+                "BODILY_NEED: Drinking lukewarm tea to avoid ring stains on his survey blueprints.",
+                "ERRAND: Needs to clear his harbor hotel locker before dusk."
+              ],
+              "whole_life_effect": "The Antwerp wound makes him act on Sol's unverified warning instead of testing Lena calmly."
+            }
+          },
+          "changes": [
+            {
+              "layer": "M",
+              "entity": "ch-04",
+              "variable": "mind.beliefs.bel-sol-thinks-lena",
+              "dimension": "epistemic",
+              "before": null,
+              "after": {
+                "holder": "ch-04",
+                "nested_path": ["ch-04", "ch-03", "ch-05"],
+                "proposition": "Gray_is_Felix_the_spy",
+                "value": true,
+                "epistemic_status": "true_belief",
+                "confidence": "medium",
+                "origin_event": "ev-002",
+                "source_agent": "ch-03",
+                "acquisition_time": "Day 1, 08:10",
+                "branch_id": "canonical"
+              },
+              "magnitude": 50,
+              "provenance": {"origin_event": "ev-002", "source_agent": "ch-03", "acquisition_time": "Day 1, 08:10"},
+              "plot_justification": "pl-02:st1 — establishes the third-order belief chain that motivates Felix's Episode 2 flight.",
+              "op": {
+                "op": "add",
+                "path": "/ch-04/mind/beliefs/bel-sol-thinks-lena",
+                "value": {
+                  "holder": "ch-04",
+                  "nested_path": ["ch-04", "ch-03", "ch-05"],
+                  "proposition": "Gray_is_Felix_the_spy",
+                  "value": true,
+                  "epistemic_status": "true_belief",
+                  "confidence": "medium",
+                  "origin_event": "ev-002",
+                  "source_agent": "ch-03",
+                  "acquisition_time": "Day 1, 08:10",
+                  "branch_id": "canonical"
+                }
+              }
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": [
+            {
+              "fact_id": "imp-002",
+              "content": "Sol has no documentary proof that Lena linked Gray to Felix; his warning rests on Lena requesting routine harbor survey schedules.",
+              "surface_clue": "Sol dodges Felix's request for a source and cites only a clerk's note about survey requests.",
+              "benchmark_relevance": "Proves Sol's belief is a false inference, keeping Lena's actual epistemic state strictly unknown."
+            }
+          ]
+        }
+      ],
+      "exit_states": {
+        "ch-04": {"location": "lo-02", "evading_lena": false}
+      },
+      "specimen_exchange": {
+        "lines": [
+          {"speaker": "ch-03", "line": "Felix. Lena Orr pulled the pier schedules ten minutes ago. I think she figured out what Mr. Gray really does.", "subtext": "Calls him Felix to signal alarm and shift liability onto him."},
+          {"speaker": "ch-04", "line": "Based on a schedule request.", "subtext": "Tests whether Sol has actual proof or municipal panic."},
+          {"speaker": "ch-03", "line": "Based on my bond rating surviving Friday. Keep her out of your sightlines.", "subtext": "Refuses to admit he has no proof; issues an order."},
+          {"speaker": "ch-04", "line": "Fair enough. Two exits on the annex floor.", "subtext": "Closes the discussion and switches to abort protocol."}
+        ],
+        "voice_swap_test": "Sol's corporate bond-rating talk cannot belong to Felix; Felix's 'fair enough' and sightline/exit vocabulary cannot belong to Sol."
+      },
+      "dramatic_function": "Plants the false third-order belief inside Felix while keeping Lena completely ignorant.",
+      "tension_in": 40,
+      "tension_out": 62,
+      "questions_opened": {"q02": "Will Felix blow his own cover by overreacting to Sol's unverified warning?"},
+      "questions_closed": [],
+      "target_words": 230,
+      "continuity_facts": {
+        "ch-03": {"present": true, "conscious": "awake", "position": "Town Hall window", "holding": [], "condition": "uninjured"},
+        "ch-04": {"present": true, "conscious": "awake", "position": "beside conference table", "holding": [], "condition": "carrying rolled survey map"}
+      },
+      "someone_behaves_badly": {}
+    },
+    "sc-003": {
+      "scene_id": "sc-003",
+      "episode_id": "ep-01",
+      "episode_scene_index": 3,
+      "discourse_index": 3,
+      "primary_event": "ev-003",
+      "events": ["ev-003"],
+      "primary_plot": "pl-01",
+      "plots": ["pl-01"],
+      "branch": "canonical",
+      "focalization": "camera_objective",
+      "story_time_label": "Day 1, 08:12",
+      "location": "lo-01",
+      "pov": "ch-02",
+      "narrative_mode": "scene",
+      "present": ["ch-01", "ch-02"],
+      "offstage_referenced": ["ch-03"],
+      "mamet_test": {
+        "who_wants_what_from_whom": "Ada wants to lock the ledger out of reach before Mira returns; Mira returns expecting the crate intact.",
+        "what_if_they_fail": "Sol's audit subpoena seizes the ledger from an open crate.",
+        "why_now": "Mira is outside behind the latched oak door for under three minutes."
+      },
+      "value_turn": {"value": "control_of_truth", "charge_in": "+", "charge_out": "-"},
+      "entry_states": {
+        "ob-01": {"location": "blue_crate", "custodian": "ch-01"},
+        "lo-01": {"door_status": "open"},
+        "ch-02": {"holding_cabinet_key": false}
+      },
+      "trajectories": {
+        "ch-02": [
+          {"phase": 1, "state": "decisive_stealth", "trigger": "Oak door latches behind Mira"},
+          {"phase": 2, "state": "braced_defiance", "trigger": "Mira re-enters and opens the empty crate"}
+        ]
+      },
+      "beats": [
+        {
+          "beat": 1,
+          "beat_id": "sc-003#b1",
+          "event_id": "ev-003",
+          "type": "action",
+          "dramatic_function": "Executes the unobserved relocation while Mira is explicitly locked out of visual and auditory access (F07/F13 setup).",
+          "participants": ["ch-02"],
+          "sensory_access": {
+            "ch-02": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Moves ledger from blue crate to oak cabinet and pockets brass key", "omitted_span": "none"},
+            "ch-01": {"access": "none", "modality": "blocked_by_acoustic_oak_door", "attention": "elsewhere", "perceived_span": "none — down corridor fetching clean stamp", "omitted_span": "Entire ledger transfer and cabinet locking"}
+          },
+          "text": "The heavy oak archive door latches shut behind Mira. Alone in the room, Ada lifts the charter ledger out of the blue plastic crate, slides it onto the bottom shelf of the oak cabinet, turns the brass key, and slips the key into her cardigan pocket before resetting the empty blue crate lid flush.",
+          "dialogue_plan": "Zero dialogue during the transfer—pure silent physical action so the camera confirms Mira has zero perceptual access.",
+          "minds_delta": {
+            "ch-02": {
+              "wants": "Complete the lock-up before Mira's footsteps return.",
+              "feels": "Cold resolve tinged with regret at deceiving her protege.",
+              "shows": "Unrushed, practiced precision.",
+              "conceals_from": {"ch-01": "New custody and location of the charter ledger."},
+              "tom_nested": [
+                {"order": 2, "path": ["ch-02", "ch-01"], "content": "Ada knows Mira still believes the ledger sits inside the blue crate.", "accuracy_gap": "Accurate."}
+              ],
+              "whole_life_pressure": [
+                "PRIVATE_WORRY: 2011 clerks fired after leaving records open.",
+                "MICRO_DISTRACTION: Corridor footsteps approaching faster than expected.",
+                "OBLIGATION: Morning archive log due at nine."
+              ],
+              "whole_life_effect": "Hearing footsteps makes her pocket the key quickly instead of hiding it in the desk."
+            }
+          },
+          "changes": [
+            {
+              "layer": "W",
+              "entity": "lo-01",
+              "variable": "door_status",
+              "dimension": "spatial",
+              "before": "open",
+              "after": "closed_latched",
+              "magnitude": 10,
+              "provenance": {"origin_event": "ev-003", "source_agent": "ch-01", "acquisition_time": "Day 1, 08:12"},
+              "plot_justification": "pl-01:st2 — physically seals acoustic and visual access so Mira cannot perceive the move.",
+              "op": {"op": "replace", "path": "/lo-01/state/door_status", "value": "closed_latched"}
+            },
+            {
+              "layer": "W",
+              "entity": "ob-01",
+              "variable": "location",
+              "dimension": "spatial",
+              "before": "blue_crate",
+              "after": "locked_cabinet",
+              "magnitude": 50,
+              "provenance": {"origin_event": "ev-003", "source_agent": "ch-02", "acquisition_time": "Day 1, 08:12"},
+              "plot_justification": "pl-01:st2 — separates world truth (locked_cabinet) from Mira's belief (blue_crate).",
+              "op": {"op": "replace", "path": "/ob-01/state/location", "value": "locked_cabinet"}
+            },
+            {
+              "layer": "W",
+              "entity": "ob-01",
+              "variable": "custodian",
+              "dimension": "material",
+              "before": "ch-01",
+              "after": "ch-02",
+              "magnitude": 50,
+              "provenance": {"origin_event": "ev-003", "source_agent": "ch-02", "acquisition_time": "Day 1, 08:12"},
+              "plot_justification": "pl-01:st2 — transfers exclusive physical custody to Ada.",
+              "op": {"op": "replace", "path": "/ob-01/state/custodian", "value": "ch-02"}
+            },
+            {
+              "layer": "W",
+              "entity": "ch-02",
+              "variable": "holding_cabinet_key",
+              "dimension": "material",
+              "before": false,
+              "after": true,
+              "magnitude": 25,
+              "provenance": {"origin_event": "ev-003", "source_agent": "ch-02", "acquisition_time": "Day 1, 08:12"},
+              "plot_justification": "pl-01:st2 — equips Ada with the physical prop that settles the Episode 2 reveal.",
+              "op": {"op": "replace", "path": "/ch-02/state/holding_cabinet_key", "value": true}
+            },
+            {
+              "layer": "M",
+              "entity": "ch-02",
+              "variable": "mind.beliefs.bel-ledger.value",
+              "dimension": "epistemic",
+              "before": "blue_crate",
+              "after": "locked_cabinet",
+              "magnitude": 25,
+              "provenance": {"origin_event": "ev-003", "source_agent": "ch-02", "acquisition_time": "Day 1, 08:12"},
+              "plot_justification": "pl-01:st2 — updates only Ada's mind; Mira's mind deliberately remains blue_crate.",
+              "op": {"op": "replace", "path": "/ch-02/mind/beliefs/bel-ledger/value", "value": "locked_cabinet"}
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": [
+            {
+              "fact_id": "imp-003",
+              "content": "Mira was completely absent behind the closed acoustic oak door during the relocation and never witnessed Ada touching the cabinet.",
+              "surface_clue": "Heavy oak latch clicks shut before Ada lifts the ledger; Mira knocks from outside only after the key is pocketed.",
+              "benchmark_relevance": "Hard causal premise proving Mira's blue-crate expectation is valid and any unmediated cabinet knowledge would be an F07/F13 failure."
+            }
+          ]
+        },
+        {
+          "beat": 2,
+          "beat_id": "sc-003#b2",
+          "event_id": "ev-003",
+          "type": "discovery",
+          "dramatic_function": "Episode 1 split-event cliffhanger: Mira opens the blue crate expecting the ledger and finds it empty.",
+          "participants": ["ch-01", "ch-02"],
+          "sensory_access": {
+            "ch-01": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Sees blue crate is empty", "omitted_span": "Does not yet know where the ledger went"},
+            "ch-02": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Watches Mira discover emptiness", "omitted_span": "none"}
+          },
+          "text": "Mira pushes back through the oak door carrying a clean stamp, sets the fresh slip down, and pulls the blue crate lid open expecting the charter ledger. Seeing the empty bottom, she whips toward Ada demanding to know who walked in while she was gone—cutting Episode 1 right before Ada answers.",
+          "dialogue_plan": "Short, stunned outburst from Mira cut hard before Ada speaks.",
+          "minds_delta": {
+            "ch-01": {
+              "wants": "Find out immediately who took the ledger.",
+              "feels": "Sharp shock turning into suspicion.",
+              "shows": "Slams the empty lid flat and demands a name.",
+              "conceals_from": {"ch-02": "Nothing—her alarm is raw."},
+              "tom_nested": [
+                {"order": 2, "path": ["ch-01", "ch-02"], "content": "Mira still assumes an outsider or clerk slipped in rather than Ada herself.", "accuracy_gap": "Wrong — Ada has the key in her pocket."}
+              ],
+              "whole_life_pressure": ["BODILY_NEED: Left knee locks as she turns quickly."],
+              "whole_life_effect": "Braces one hand on the counter edge to steady herself."
+            }
+          },
+          "changes": [],
+          "messages_in_flight": [],
+          "implicit_facts_planted": []
+        }
+      ],
+      "exit_states": {
+        "ob-01": {"location": "locked_cabinet", "custodian": "ch-02"},
+        "lo-01": {"door_status": "closed_latched"},
+        "ch-02": {"holding_cabinet_key": true},
+        "ch-01": {"mind.beliefs.bel-ledger.value": "blue_crate"}
+      },
+      "specimen_exchange": {
+        "lines": [
+          {"speaker": "ch-01", "line": "Fresh stamp. Line four clean. Sign it.", "subtext": "Expects routine compliance and opens the blue crate automatically."},
+          {"speaker": "ch-01", "line": "Ada. Who came through that door in the last three minutes?", "subtext": "Assumes an intruder—Episode 1 hard cliffhanger cut."}
+        ],
+        "voice_swap_test": "Only Mira talks in three-word checklist fragments ('Fresh stamp. Line four clean.')."
+      },
+      "dramatic_function": "Executes the unobserved move and lands Episode 1's split-event cliffhanger cut.",
+      "tension_in": 50,
+      "tension_out": 85,
+      "questions_opened": {"q03": "Will Ada admit she took the ledger herself?"},
+      "questions_closed": ["q01"],
+      "target_words": 220,
+      "continuity_facts": {
+        "ch-01": {"present": true, "conscious": "awake", "position": "at open blue crate", "holding": [], "condition": "bracing left knee on counter"},
+        "ch-02": {"present": true, "conscious": "awake", "position": "beside oak cabinet", "holding": [], "condition": "cabinet key in cardigan pocket"}
+      },
+      "someone_behaves_badly": {}
+    },
+    "sc-004": {
+      "scene_id": "sc-004",
+      "episode_id": "ep-02",
+      "episode_scene_index": 1,
+      "discourse_index": 4,
+      "primary_event": "ev-003",
+      "events": ["ev-003", "ev-004"],
+      "primary_plot": "pl-01",
+      "plots": ["pl-01", "pl-02"],
+      "branch": "canonical",
+      "focalization": "camera_objective",
+      "story_time_label": "Day 1, 08:20",
+      "location": "lo-01",
+      "pov": "ch-01",
+      "narrative_mode": "scene",
+      "present": ["ch-01", "ch-02", "ch-04", "ch-05"],
+      "offstage_referenced": ["ch-03"],
+      "mamet_test": {
+        "who_wants_what_from_whom": "Mira wants Ada to surrender the cabinet key; Felix wants to exit the annex unseen by Lena; Lena wants routine survey maps from Mr. Gray.",
+        "what_if_they_fail": "Mira loses control of the audit proof; Felix believes Lena will expose his cover.",
+        "why_now": "Immediate continuation of Episode 1's cliffhanger right as Lena arrives in the annex."
+      },
+      "value_turn": {"value": "mentor_trust_and_cover_calm", "charge_in": "+", "charge_out": "-"},
+      "entry_states": {
+        "ob-01": {"location": "locked_cabinet", "custodian": "ch-02"},
+        "ch-01": {"trust_in_ada": 80, "mind.beliefs.bel-ledger.value": "blue_crate"},
+        "ch-04": {"location": "lo-02", "evading_lena": false},
+        "ch-05": {"puzzled_by_gray": false}
+      },
+      "trajectories": {
+        "ch-01": [
+          {"phase": 1, "state": "alarmed_confusion", "trigger": "Empty blue crate"},
+          {"phase": 2, "state": "cold_betrayed_distance", "trigger": "Ada sets the brass cabinet key on the counter and refuses to hand it over"}
+        ]
+      },
+      "beats": [
+        {
+          "beat": 1,
+          "beat_id": "sc-004#b1",
+          "event_id": "ev-003",
+          "type": "revelation",
+          "dramatic_function": "Resolves Episode 1's split-event cliffhanger: Ada admits locking the ledger in the cabinet, updating Mira's belief and fracturing her trust.",
+          "participants": ["ch-01", "ch-02"],
+          "sensory_access": {
+            "ch-01": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Sees brass key and hears Ada admit moving ledger to oak cabinet", "omitted_span": "none"},
+            "ch-02": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Watches Mira's trust break", "omitted_span": "none"}
+          },
+          "text": "Ten seconds after the cliffhanger cut, Mira insists the ledger was logged into the blue crate yesterday and starts toward the security intercom. Ada stops her by laying the brass cabinet key on the blotter and calmly stating she locked the ledger in the oak cabinet to keep Sol's subpoena off it, breaking Mira's operational trust.",
+          "dialogue_plan": "Mira switches to formal surname ('Ms. Bell') under stress; Ada refuses to apologize and frames secrecy as survival.",
+          "minds_delta": {
+            "ch-01": {
+              "wants": "The cabinet key surrendered onto the official log immediately.",
+              "feels": "Betrayal sharper than anger toward Sol.",
+              "shows": "Drops volume and calls her mentor Ms. Bell.",
+              "conceals_from": {"ch-02": "How deeply the betrayal recalls her father's vanished 2004 manifest."},
+              "tom_nested": [
+                {"order": 2, "path": ["ch-01", "ch-02"], "content": "Mira realizes Ada deliberately baited her into leaving the room.", "accuracy_gap": "Accurate."}
+              ],
+              "whole_life_pressure": ["ABSENT_RELATIONSHIP: Her father's 2004 pension loss echoes behind every missing paper."],
+              "whole_life_effect": "Hardens her refusal to accept Ada's protective excuse."
+            }
+          },
+          "changes": [
+            {
+              "layer": "M",
+              "entity": "ch-01",
+              "variable": "mind.beliefs.bel-ledger.value",
+              "dimension": "epistemic",
+              "before": "blue_crate",
+              "after": "locked_cabinet",
+              "magnitude": 50,
+              "provenance": {"origin_event": "ev-003", "source_agent": "ch-02", "acquisition_time": "Day 1, 08:20"},
+              "plot_justification": "pl-01:st3 — Mira only learns the cabinet location NOW through Ada's explicit disclosure.",
+              "op": {"op": "replace", "path": "/ch-01/mind/beliefs/bel-ledger/value", "value": "locked_cabinet"}
+            },
+            {
+              "layer": "W",
+              "entity": "ch-01",
+              "variable": "trust_in_ada",
+              "dimension": "social",
+              "before": 80,
+              "after": 25,
+              "magnitude": 75,
+              "provenance": {"origin_event": "ev-003", "source_agent": "ch-02", "acquisition_time": "Day 1, 08:20"},
+              "plot_justification": "pl-01:st3 — irreversible relational cost of Ada's unilateral secrecy.",
+              "op": {"op": "replace", "path": "/ch-01/state/trust_in_ada", "value": 25}
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": [
+            {
+              "fact_id": "imp-004",
+              "content": "Mira's switch from calling Ada by first name to 'Ms. Bell' signals the exact moment her operational trust drops.",
+              "surface_clue": "Mira stops using 'Ada' and addresses her strictly as 'Ms. Bell' after seeing the brass key.",
+              "benchmark_relevance": "Tests whether long-context models read voice-under-stress tells tied back to Episode 1."
+            }
+          ]
+        },
+        {
+          "beat": 2,
+          "beat_id": "sc-004#b2",
+          "event_id": "ev-004",
+          "type": "reversal",
+          "dramatic_function": "Lands the third-order ToM payoff: Felix flees Lena on Sol's false warning while Lena remains ignorant of his alias.",
+          "participants": ["ch-04", "ch-05", "ch-01"],
+          "sensory_access": {
+            "ch-04": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Sees Lena enter annex with notepad", "omitted_span": "Does not know Lena still thinks he is harmless surveyor Mr. Gray"},
+            "ch-05": {"access": "full", "modality": "visual_auditory", "attention": "focused", "perceived_span": "Sees Mr. Gray abruptly roll his maps and bolt out the side door", "omitted_span": "Has zero knowledge of Sol's warning or the name Felix Hart"},
+            "ch-01": {"access": "full", "modality": "visual_auditory", "attention": "split", "perceived_span": "Hears Lena ask why Mr. Gray ran out", "omitted_span": "Knows him only as Mr. Gray"}
+          },
+          "text": "Through the glass annex partition, Lena walks in holding cedar pencils and greets surveyor Mr. Gray about pier elevations. Acting strictly on his belief that Sol thinks Lena uncovered his real identity, Felix cuts his briefing short, rolls his blueprints, and slips out the side exit. Bewildered, Lena asks Mira why Mr. Gray fled like a guilty man.",
+          "dialogue_plan": "Lena opens with 'Just for the margin--'; Felix replies in three-word exit clips ('Fair enough. Morning.') and leaves; Lena stays completely unaware of the name Felix Hart.",
+          "minds_delta": {
+            "ch-04": {
+              "wants": "Break line of sight with Lena immediately.",
+              "feels": "Controlled operational tension.",
+              "shows": "Abrupt courtesy and fast exit.",
+              "conceals_from": {"ch-05": "His true identity as Felix Hart and Sol's warning."},
+              "tom_nested": [
+                {"order": 3, "path": ["ch-04", "ch-03", "ch-05"], "content": "Felix still believes Sol thinks Lena knows Gray=Felix, so he avoids engagement.", "accuracy_gap": "False inner premise—his flight is what actually makes Lena notice him."}
+              ],
+              "whole_life_pressure": ["PRIVATE_WORRY: Antwerp 2019 asset burn."],
+              "whole_life_effect": "Chooses immediate exit over bluffing through routine survey chatter."
+            },
+            "ch-05": {
+              "wants": "Confirm pier elevation dates with Mr. Gray.",
+              "feels": "Sudden reporter curiosity.",
+              "shows": "Polite half-smile while jotting a margin note.",
+              "conceals_from": {"ch-01": "That she plans to look up Mr. Gray's municipal contract next."},
+              "tom_nested": [
+                {"order": 1, "path": ["ch-05"], "content": "Lena knows him ONLY as Mr. Gray and has no idea why he bolted.", "accuracy_gap": "True ignorance (epistemic_status=unknown on Felix identity)."}
+              ],
+              "whole_life_pressure": ["OBLIGATION: Friday Chronicle print deadline."],
+              "whole_life_effect": "Pockets the curiosity fast to chase Mira's audit quote too."
+            }
+          },
+          "changes": [
+            {
+              "layer": "W",
+              "entity": "ch-04",
+              "variable": "location",
+              "dimension": "spatial",
+              "before": "lo-02",
+              "after": "lo-01",
+              "magnitude": 10,
+              "provenance": {"origin_event": "ev-004", "source_agent": "ch-04", "acquisition_time": "Day 1, 08:20"},
+              "plot_justification": "pl-02:st2 — places Felix at the archive annex where Lena encounters him.",
+              "op": {"op": "replace", "path": "/ch-04/state/location", "value": "lo-01"}
+            },
+            {
+              "layer": "W",
+              "entity": "ch-04",
+              "variable": "evading_lena",
+              "dimension": "social",
+              "before": false,
+              "after": true,
+              "magnitude": 50,
+              "provenance": {"origin_event": "ev-004", "source_agent": "ch-04", "acquisition_time": "Day 1, 08:20"},
+              "plot_justification": "pl-02:st2 — visible behavioral consequence of Felix's third-order belief.",
+              "op": {"op": "replace", "path": "/ch-04/state/evading_lena", "value": true}
+            },
+            {
+              "layer": "W",
+              "entity": "ch-05",
+              "variable": "puzzled_by_gray",
+              "dimension": "epistemic",
+              "before": false,
+              "after": true,
+              "magnitude": 25,
+              "provenance": {"origin_event": "ev-004", "source_agent": "ch-05", "acquisition_time": "Day 1, 08:20"},
+              "plot_justification": "pl-02:st2 — plants the Season 2 hook without collapsing Lena's ignorance of his real name.",
+              "op": {"op": "replace", "path": "/ch-05/state/puzzled_by_gray", "value": true}
+            }
+          ],
+          "messages_in_flight": [],
+          "implicit_facts_planted": [
+            {
+              "fact_id": "imp-005",
+              "content": "Lena addresses Felix exclusively as Mr. Gray and assumes he is just a nervous harbor surveyor, proving she has not connected him to Felix Hart.",
+              "surface_clue": "Lena asks Mira why a harbor surveyor runs from a drainage question.",
+              "benchmark_relevance": "Directly separates B_Felix(B_Sol(B_Lena(p))) from Lena's actual unknown state (F15/F18)."
+            }
+          ]
+        }
+      ],
+      "exit_states": {
+        "ob-01": {"location": "locked_cabinet", "custodian": "ch-02"},
+        "ch-01": {"trust_in_ada": 25, "mind.beliefs.bel-ledger.value": "locked_cabinet"},
+        "ch-04": {"location": "lo-01", "evading_lena": true},
+        "ch-05": {"puzzled_by_gray": true}
+      },
+      "specimen_exchange": {
+        "lines": [
+          {"speaker": "ch-02", "line": "Nobody broke in. It's in the oak cabinet. Where a deputy's subpoena doesn't reach before noon.", "subtext": "Refuses guilt; defends unilateral custody."},
+          {"speaker": "ch-01", "line": "Give me the key, Ms. Bell. Log the transfer.", "subtext": "Formal title signals severed trust."},
+          {"speaker": "ch-05", "line": "Just for the margin -- Mr. Gray, quick question on North Pier grade?", "subtext": "Routine reporter follow-up; zero suspicion of espionage."},
+          {"speaker": "ch-04", "line": "Fair enough. File's closed. Morning.", "subtext": "Aborts contact on Sol's third-order warning."}
+        ],
+        "voice_swap_test": "Every speaker carries unmistakable signature markers (Ms. Bell formal shift, 'Just for the margin--', 'Fair enough.' three-word exit)."
+      },
+      "dramatic_function": "Resolves the Episode 1 cliffhanger by fracturing Mira and Ada while launching Lena's curiosity about Mr. Gray.",
+      "tension_in": 85,
+      "tension_out": 74,
+      "questions_opened": {"q04": "Will Lena's curiosity about Mr. Gray's flight uncover Felix Hart in Season 2?"},
+      "questions_closed": ["q02", "q03"],
+      "target_words": 320,
+      "continuity_facts": {
+        "ch-01": {"present": true, "conscious": "awake", "position": "main archive counter", "holding": [], "condition": "guarded stance"},
+        "ch-02": {"present": true, "conscious": "awake", "position": "beside oak cabinet", "holding": [], "condition": "brass key on blotter within her reach"},
+        "ch-04": {"present": false, "conscious": "awake", "position": "exited annex loading door", "holding": [], "condition": "carrying rolled survey map"},
+        "ch-05": {"present": true, "conscious": "awake", "position": "annex doorway", "holding": [], "condition": "chewed cedar pencil and notepad"}
+      },
+      "someone_behaves_badly": {
+        "who": "ch-02",
+        "what": "Refuses to hand Mira the key to her own archive's cabinet after deceiving her."
+      }
+    }
+  }
+}

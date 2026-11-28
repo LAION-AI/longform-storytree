@@ -1,0 +1,89 @@
+{
+  "season_id": "s01",
+  "version": "plan-1.0",
+  "scope": "season",
+  "mode": {
+    "narration_mode": "parallel",
+    "primary_lens": "parallel_ensemble",
+    "why_this_lens": "Two concurrent information tracks (Archive ledger custody and Town Hall spy-cover paranoia) run in parallel and collide at the archive annex without a single monomyth hero.",
+    "alternative_lenses_considered": [
+      {"lens": "three_act", "why_secondary_or_rejected": "Works for macro pacing, but obscures the parallel epistemic asymmetry driving both episodes."}
+    ],
+    "central_dramatic_question": "Can Mira preserve both the charter ledger and her alliance with Ada before Sol's audit closes the room?",
+    "values_at_stake": ["truth vs. protective secrecy", "ally trust vs. institutional survival"],
+    "clock_and_urgency": "Sol moved the preliminary harbor audit up by forty-eight hours."
+  },
+  "planned_anchors": [
+    {
+      "anchor_id": "ds-01",
+      "kind": "opening_situation",
+      "secondary_kinds": ["hook"],
+      "intended_episode_window": ["ep-01"],
+      "intended_change": "Establishes Mira's reliance on the two-signature rule and Ada's first subtle stall.",
+      "why_this_function": "Creates the baseline custody belief that makes the subsequent unobserved move create a genuine false belief."
+    },
+    {
+      "anchor_id": "ds-02",
+      "kind": "cliffhanger",
+      "secondary_kinds": ["reversal"],
+      "intended_episode_window": ["ep-01", "ep-02"],
+      "intended_change": "Mira opens the blue crate expecting the ledger and discovers it gone while Ada stands beside the cabinet.",
+      "why_this_function": "Flips Mira's expectation against reality across the episode boundary and forces immediate confrontation in Episode 2."
+    },
+    {
+      "anchor_id": "ds-03",
+      "kind": "climax",
+      "secondary_kinds": ["button"],
+      "intended_episode_window": ["ep-02"],
+      "intended_change": "Ada admits the secret move, fracturing Mira's trust, while Felix's third-order paranoia makes him flee an unsuspecting Lena.",
+      "why_this_function": "Settles the immediate custody mystery while launching the wider season-two intelligence confrontation."
+    }
+  ],
+  "acts": [
+    {
+      "act_id": "act-1",
+      "label": "Movement I — Setup & Divergence of Minds",
+      "start_anchor": "START",
+      "end_anchor": "ds-02",
+      "episode_span": ["ep-01"],
+      "escalation_pattern": "information_reversal",
+      "governing_question": "Will Mira get the ledger safely into the vault before stepping away?"
+    },
+    {
+      "act_id": "act-2",
+      "label": "Movement II — Collision & Fracture",
+      "start_anchor": "ds-02",
+      "end_anchor": "END",
+      "episode_span": ["ep-02"],
+      "escalation_pattern": "convergence",
+      "governing_question": "What breaks when hidden moves and false third-order fears collide in the same room?"
+    }
+  ],
+  "episode_rhythm": {
+    "ep-01": {
+      "episode_lens": "parallel_ensemble",
+      "episode_escalation": "information_reversal",
+      "closing_anchor_kind": "cliffhanger",
+      "deferred_threads": ["sa-01"]
+    },
+    "ep-02": {
+      "episode_lens": "parallel_ensemble",
+      "episode_escalation": "convergence",
+      "closing_anchor_kind": "button",
+      "deferred_threads": ["sa-01"]
+    }
+  },
+  "heros_journey": {
+    "applicability": "not_applicable",
+    "rationale": "Chamber ensemble thriller organized around epistemic asymmetry rather than a monomyth journey.",
+    "stages": {}
+  },
+  "ending_plan": {
+    "plot_closure": "partially_closed",
+    "central_question_result": "reframed",
+    "fortune_direction": "mixed",
+    "character_movement": "changed_by_revelation",
+    "final_gesture": "button",
+    "deferred_to_next_season": ["sa-01"]
+  }
+}

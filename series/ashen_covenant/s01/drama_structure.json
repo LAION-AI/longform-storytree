@@ -1,0 +1,177 @@
+{
+  "season_id": "s01",
+  "version": "plan-1.0",
+  "scope": "season",
+  "mode": {
+    "narration_mode": "parallel",
+    "primary_lens": "parallel_ensemble",
+    "why_this_lens": "Five competing factions (the twin brothers, Iron Spire Guild, Lady Yvaine's civic schemers, Serina's forest outlaws, and Malvorn's Cragmoor cult) pursue divergent goals from asymmetric information states before converging on Cragmoor Keep.",
+    "alternative_lenses_considered": [
+      {
+        "lens": "three_act",
+        "why_secondary_or_rejected": "Describes the season's broad Varnhold -> Weald -> Cragmoor geography, but flattens the multi-faction political cross-cutting and Episode 7 penultimate explosion."
+      },
+      {
+        "lens": "five_act",
+        "why_secondary_or_rejected": "Fits individual half-hour episodes well, yet Season 1's serialized escalation runs on braided faction convergence rather than a single tragic protagonist fall."
+      }
+    ],
+    "central_dramatic_question": "Can Culmineo and Cassian rescue their father and collapse Malvorn's Cragmoor ritual without becoming as ruthless and hollow as the feudal lords and cultists hunting them?",
+    "values_at_stake": [
+      "authentic human flourishing (PERMA) vs. counterfeit power through domination",
+      "fraternal trust vs. self-protective cynicism",
+      "institutional obedience vs. moral conscience"
+    ],
+    "clock_and_urgency": "Three ancient Ozymar Seals must be broken before the winter solstice converges over Cragmoor Ridge; the First Seal breaks at Episode 4's climax and the Second Seal breaks in Episode 7."
+  },
+  "planned_anchors": [
+    {
+      "anchor_id": "ds-01",
+      "kind": "opening_situation",
+      "secondary_kinds": ["cold_open", "hook"],
+      "intended_episode_window": ["ep-01"],
+      "intended_change": "Establishes the twins' estranged reunion at Lantern-Tide, Culmineo's gentle craft vs. Cassian's mercenary edge, and Bramwell's ominous absence.",
+      "why_this_function": "Sets the baseline fraternal rift and the missing-father crucible that makes every subsequent risk personal rather than abstract."
+    },
+    {
+      "anchor_id": "ds-02",
+      "kind": "inciting_incident",
+      "secondary_kinds": ["cliffhanger"],
+      "intended_episode_window": ["ep-01", "ep-02"],
+      "intended_change": "Discovery of the Ozymar rune beneath Yvaine's council wax and Bramwell's blood-stained talisman, immediately collided by Varek's cellar raid and Pip's canal-bridge murder.",
+      "why_this_function": "Irreversibly transforms a local missing-merchant search into a mortal conspiracy tied to presumed-dead Arch-Magister Malvorn."
+    },
+    {
+      "anchor_id": "ds-03",
+      "kind": "commitment_threshold",
+      "secondary_kinds": ["act_break", "reframing_reveal"],
+      "intended_episode_window": ["ep-03"],
+      "intended_change": "Serina reveals Bramwell's route-journal and the lethal Ozymar cargo that slaughtered her men after Culmineo exposes his Guild Seal to save a captive scribe.",
+      "why_this_function": "Locks the brothers onto the northern mountain trail and forces their moral disagreement into active operational friction."
+    },
+    {
+      "anchor_id": "ds-04",
+      "kind": "midpoint",
+      "secondary_kinds": ["reversal", "recognition"],
+      "intended_episode_window": ["ep-04"],
+      "intended_change": "Cassian's ruthless gorge execution fractures the twins' alliance at the exact moment a chained Iron Spire apprentice reveals Bramwell is alive in Cragmoor's mines and the First Seal breaks.",
+      "why_this_function": "Inverts both the informational premise (Bramwell is alive, not dead at the dock!) and the emotional contract (the twins split apart just as the stakes escalate to continental scale)."
+    },
+    {
+      "anchor_id": "ds-05",
+      "kind": "all_is_lost",
+      "secondary_kinds": ["act_break", "reframing_reveal"],
+      "intended_episode_window": ["ep-05"],
+      "intended_change": "Varek discovers his own Arch-Chancellor faked Malvorn's death while Malvorn steps into Yvaine's parlor as Lord-Steward Corvus, dismantling every civic and institutional safety net in Varnhold.",
+      "why_this_function": "Removes all illusion that Guild or Council authorities will save Cragmoor; only a fractured fugitive coalition remains."
+    },
+    {
+      "anchor_id": "ds-06",
+      "kind": "crisis",
+      "secondary_kinds": ["cliffhanger", "reversal"],
+      "intended_episode_window": ["ep-06", "ep-07"],
+      "intended_change": "Malvorn traps the twins with Bramwell in the Ozymar cistern, breaks the Second Seal, and tests Cassian with a Cinder-Pact bargain; Cassian's unspoken wooden-mule trust play breaks the ritual at the price of Varek's death and Bramwell's wound.",
+      "why_this_function": "Forces every major character (Cassian, Culmineo, Varek, Serina) to prove what they actually value when decency costs blood."
+    },
+    {
+      "anchor_id": "ds-07",
+      "kind": "climax",
+      "secondary_kinds": ["denouement", "button"],
+      "intended_episode_window": ["ep-08"],
+      "intended_change": "Culmineo inverts the Third Seal using courtly illusion harmonics and Qadiran salt-chalk while Cassian spares a teenage acolyte and takes a crippling shoulder wound; Bramwell lives weakened, Culmineo is declared an outlaw, and Malvorn survives in the mountain rubble.",
+      "why_this_function": "Settles Season 1's Cragmoor ritual and fraternal dilemma honestly while launching Season 2's outlaw road and wider shadow war."
+    }
+  ],
+  "acts": [
+    {
+      "act_id": "act-1",
+      "label": "Movement I — Varnhold Smoke & Divided Blood",
+      "start_anchor": "START",
+      "end_anchor": "ds-03",
+      "episode_span": ["ep-01", "ep-02", "ep-03"],
+      "escalation_pattern": "expanding_scope",
+      "governing_question": "Who took Bramwell's cargo, and can Culmineo and Cassian survive city and forest factions long enough to read the trail?"
+    },
+    {
+      "act_id": "act-2",
+      "label": "Movement II — Betrayed Loyalties & Shattered Institutions",
+      "start_anchor": "ds-03",
+      "end_anchor": "ds-05",
+      "episode_span": ["ep-04", "ep-05"],
+      "escalation_pattern": "information_reversal",
+      "governing_question": "When every ally—brother, outlaw lieutenant, syndic, and Guild Arch-Chancellor—turns out to be playing a hidden game, who can still be trusted?"
+    },
+    {
+      "act_id": "act-3",
+      "label": "Movement III — The Ash-Pass & The Weight of Salt",
+      "start_anchor": "ds-05",
+      "end_anchor": "END",
+      "episode_span": ["ep-06", "ep-07", "ep-08"],
+      "escalation_pattern": "convergence",
+      "governing_question": "Inside isolated Cragmoor, what real price must be paid to collapse Malvorn's ritual without becoming what he is?"
+    }
+  ],
+  "episode_rhythm": {
+    "ep-01": {
+      "episode_lens": "parallel_ensemble",
+      "episode_escalation": "expanding_scope",
+      "closing_anchor_kind": "cliffhanger",
+      "deferred_threads": ["sa-01", "sa-02"]
+    },
+    "ep-02": {
+      "episode_lens": "five_act",
+      "episode_escalation": "narrowing_options",
+      "closing_anchor_kind": "cliffhanger",
+      "deferred_threads": ["sa-01", "sa-03"]
+    },
+    "ep-03": {
+      "episode_lens": "parallel_ensemble",
+      "episode_escalation": "deepening_cost",
+      "closing_anchor_kind": "cliffhanger",
+      "deferred_threads": ["sa-01", "sa-02"]
+    },
+    "ep-04": {
+      "episode_lens": "parallel_ensemble",
+      "episode_escalation": "information_reversal",
+      "closing_anchor_kind": "cliffhanger",
+      "deferred_threads": ["sa-01", "sa-02"]
+    },
+    "ep-05": {
+      "episode_lens": "parallel_ensemble",
+      "episode_escalation": "role_reversal",
+      "closing_anchor_kind": "cliffhanger",
+      "deferred_threads": ["sa-01", "sa-03"]
+    },
+    "ep-06": {
+      "episode_lens": "five_act",
+      "episode_escalation": "time_compression",
+      "closing_anchor_kind": "cliffhanger",
+      "deferred_threads": ["sa-01"]
+    },
+    "ep-07": {
+      "episode_lens": "five_act",
+      "episode_escalation": "deepening_cost",
+      "closing_anchor_kind": "cliffhanger",
+      "deferred_threads": ["sa-01", "sa-02"]
+    },
+    "ep-08": {
+      "episode_lens": "parallel_ensemble",
+      "episode_escalation": "convergence",
+      "closing_anchor_kind": "reframing_reveal",
+      "deferred_threads": ["sa-01", "sa-02", "sa-03"]
+    }
+  },
+  "heros_journey": {
+    "applicability": "not_applicable",
+    "rationale": "Multi-faction HBO dark-feudal ensemble centered on twin moral divergence and asymmetric intrigue; forcing a 12-stage monomyth would flatten competing faction agency.",
+    "stages": {}
+  },
+  "ending_plan": {
+    "plot_closure": "partially_closed",
+    "central_question_result": "affirmed",
+    "fortune_direction": "mixed",
+    "character_movement": "changed",
+    "final_gesture": "reframing_reveal",
+    "deferred_to_next_season": ["sa-01", "sa-02", "sa-03"]
+  }
+}

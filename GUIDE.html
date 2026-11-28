@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Long-Form StoryTree — The Plain-English Guide</title>
+<style>
+  :root {
+    --bg: #f8f9fb;
+    --surface: #ffffff;
+    --surface-soft: #f1f4f9;
+    --text: #1c2430;
+    --muted: #556275;
+    --border: #dde3ec;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --teal: #0f766e;
+    --teal-soft: #f0fdfa;
+    --amber: #b45309;
+    --amber-soft: #fffbeb;
+    --rose: #be123c;
+    --rose-soft: #fff1f2;
+    --violet: #6d28d9;
+    --violet-soft: #f5f3ff;
+    --code-bg: #0f172a;
+    --code-fg: #e2e8f0;
+    --radius: 12px;
+    --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    font-size: 16px;
+  }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    max-width: 1320px;
+    margin: 0 auto;
+    gap: 32px;
+    padding: 28px 24px 80px;
+  }
+
+  /* Sidebar navigation */
+  nav.toc {
+    position: sticky;
+    top: 24px;
+    align-self: start;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 18px;
+    box-shadow: var(--shadow);
+    max-height: calc(100vh - 48px);
+    overflow-y: auto;
+  }
+  nav.toc h2 {
+    margin: 0 0 12px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+  }
+  nav.toc a {
+    display: block;
+    padding: 6px 10px;
+    margin: 2px 0;
+    text-decoration: none;
+    color: var(--text);
+    font-size: 13.5px;
+    border-radius: 7px;
+    transition: background 0.15s, color 0.15s;
+  }
+  nav.toc a:hover {
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  nav.toc .toc-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--accent);
+    width: 24px;
+  }
+
+  /* Main content */
+  main {
+    min-width: 0;
+  }
+
+  header.hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #0f766e 100%);
+    color: #ffffff;
+    border-radius: 16px;
+    padding: 40px 40px 36px;
+    margin-bottom: 28px;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.16);
+  }
+  header.hero .eyebrow {
+    display: inline-block;
+    background: rgba(255,255,255,0.16);
+    border: 1px solid rgba(255,255,255,0.28);
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  header.hero h1 {
+    margin: 0 0 12px;
+    font-size: 34px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+  header.hero p.lead {
+    margin: 0 0 22px;
+    font-size: 17px;
+    color: rgba(255,255,255,0.9);
+    max-width: 780px;
+  }
+  .status-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    background: rgba(255,255,255,0.14);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.22);
+  }
+  .pill .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #34d399;
+  }
+
+  section.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 30px 34px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow);
+  }
+  section.card h2 {
+    margin: 0 0 6px;
+    font-size: 24px;
+    letter-spacing: -0.015em;
+    color: #0f172a;
+  }
+  section.card .section-sub {
+    margin: 0 0 20px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+  section.card h3 {
+    margin: 24px 0 8px;
+    font-size: 17.5px;
+    color: #1e293b;
+  }
+  p { margin: 0 0 14px; }
+  ul, ol { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+
+  .callout {
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 18px 0;
+    border-left: 4px solid var(--accent);
+    background: var(--accent-soft);
+  }
+  .callout.teal { border-left-color: var(--teal); background: var(--teal-soft); }
+  .callout.amber { border-left-color: var(--amber); background: var(--amber-soft); }
+  .callout.rose { border-left-color: var(--rose); background: var(--rose-soft); }
+  .callout.violet { border-left-color: var(--violet); background: var(--violet-soft); }
+  .callout strong.title {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 16px 0;
+  }
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .mini-card {
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 18px;
+  }
+  .mini-card h4 {
+    margin: 0 0 6px;
+    font-size: 15px;
+    color: #0f172a;
+  }
+  .mini-card p {
+    margin: 0;
+    font-size: 14px;
+    color: #334155;
+  }
+
+  .diagram-box {
+    background: #fcfdff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin: 20px 0;
+    overflow-x: auto;
+  }
+  .diagram-caption {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 10px;
+    text-align: center;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-soft);
+    font-weight: 700;
+    color: #0f172a;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  tr:last-child td { border-bottom: none; }
+
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.88em;
+    background: #eef2f7;
+    color: #0f172a;
+    padding: 2px 6px;
+    border-radius: 5px;
+  }
+  pre {
+    background: var(--code-bg);
+    color: var(--code-fg);
+    padding: 16px 18px;
+    border-radius: 10px;
+    overflow-x: auto;
+    font-size: 13px;
+    line-height: 1.55;
+    margin: 14px 0;
+  }
+  pre code {
+    background: transparent;
+    color: inherit;
+    padding: 0;
+  }
+
+  .tag {
+    display: inline-block;
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-right: 4px;
+    vertical-align: middle;
+  }
+  .tag.blue { background: #dbeafe; color: #1d4ed8; }
+  .tag.teal { background: #ccfbf1; color: #0f766e; }
+  .tag.amber { background: #fef3c7; color: #b45309; }
+  .tag.rose { background: #ffe4e6; color: #be123c; }
+  .tag.violet { background: #ede9fe; color: #6d28d9; }
+  .tag.green { background: #dcfce7; color: #15803d; }
+
+  .compare-quote {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 14px 0;
+  }
+  .quote-box {
+    border-radius: 10px;
+    padding: 14px 16px;
+    font-size: 14px;
+    border: 1px solid var(--border);
+  }
+  .quote-box.clean { background: #f0fdf4; border-color: #bbf7d0; }
+  .quote-box.corrupt { background: #fff1f2; border-color: #fecdd3; }
+  .quote-box .q-label {
+    font-size: 11.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+    display: block;
+  }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 30px;
+  }
+
+  @media (max-width: 960px) {
+    .layout { grid-template-columns: 1fr; }
+    nav.toc { position: static; max-height: none; }
+    .grid-2, .grid-3, .compare-quote { grid-template-columns: 1fr; }
+    section.card { padding: 22px 20px; }
+    header.hero { padding: 28px 22px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="layout">
+  <nav class="toc" aria-label="Table of Contents">
+    <h2>Quick Navigation</h2>
+    <a href="#big-picture"><span class="toc-badge">01</span>The Big Picture (Why?)</a>
+    <a href="#pipeline"><span class="toc-badge">02</span>The 10-Stage Pipeline</a>
+    <a href="#dramaturgy"><span class="toc-badge">03</span>Dramaturgy &amp; Drama Layer</a>
+    <a href="#continuity"><span class="toc-badge">04</span>Multi-Episode Continuity</a>
+    <a href="#wmn-tom"><span class="toc-badge">05</span>W / M / N &amp; 3rd-Order ToM</a>
+    <a href="#storytree-fixes"><span class="toc-badge">06</span>Fixes From StoryTree</a>
+    <a href="#benchmark"><span class="toc-badge">07</span>The 500k–800k Benchmark</a>
+    <a href="#pilot"><span class="toc-badge">08</span>Walkthrough: Harbor Ledger</a>
+    <a href="#status"><span class="toc-badge">09</span>Current Status &amp; Repo Map</a>
+    <a href="#commands"><span class="toc-badge">10</span>How to Run It Today</a>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <div class="eyebrow">Plain-English Architecture &amp; Status Guide</div>
+      <h1>Long-Form StoryTree — Explained Simply</h1>
+      <p class="lead">
+        How we turned <strong>LAION-AI/storytree</strong> + the <strong>MMB-48 (<em>When Minds Diverge</em>)</strong>
+        Theory-of-Mind framework into a working blueprint, skill tree, and deterministic Python engine
+        for writing full HBO-style TV seasons (or novel series) — and turning them into 500,000–800,000-token
+        long-context AI benchmarks.
+      </p>
+      <div class="status-strip">
+        <span class="pill"><span class="dot"></span>Pilot Validation: 0 Errors, 0 Warnings</span>
+        <span class="pill"><span class="dot"></span>Automated Tests: 16 / 16 Passing</span>
+        <span class="pill"><span class="dot"></span>Zero External Dependencies (Python 3.11+ Stdlib)</span>
+        <span class="pill"><span class="dot"></span>Default Medium: HBO Prestige Screenplay</span>
+      </div>
+    </header>
+
+    <!-- SECTION 1 -->
+    <section class="card" id="big-picture">
+      <h2>1. The Big Picture — What Did We Build, and Why?</h2>
+      <p class="section-sub">A 60-second refresher if you are coming back with a fresh head.</p>
+
+      <p>
+        Normally, if you ask an AI to write a 10-episode TV season or a 600,000-token novel series,
+        it quickly loses track of reality. By Episode 4, characters magically know secrets spoken behind
+        closed doors, dead props reappear, everyone sounds like the same narrator, and the plot collapses into
+        repetitive filler.
+      </p>
+      <p>
+        <strong>Long-Form StoryTree</strong> solves this by flipping the process upside down:
+        <strong>actual script or novel prose is the very last thing ever written.</strong>
+        Before writing a single line of dialogue, an AI agent builds a structured, computer-checked
+        blueprint — a <em>StoryTree</em> — layer by layer, from the overall series premise down to every
+        episode, scene, and individual story beat.
+      </p>
+
+      <div class="grid-2">
+        <div class="mini-card">
+          <h4>Goal A: Write Genuinely Great Long Stories</h4>
+          <p>
+            Give any AI agent a modular playbook (<code>AGENT_HARNESS.md</code> + 9 focused skills +
+            craft &amp; dramaturgy cheat sheets) so it can plan and write an entire multi-season
+            <strong>HBO-style dialogue-driven TV series</strong> (default) or a <strong>novel series</strong>
+            with sharp subtext, distinct voices, real cliffhangers, and zero accidental plot holes.
+          </p>
+        </div>
+        <div class="mini-card">
+          <h4>Goal B: Build 500k–800k Token Long-Context Benchmarks</h4>
+          <p>
+            Because the StoryTree secretly records every character's hidden beliefs, feelings, lies,
+            physical clues, and 1st-to-3rd-order Theory of Mind beat-by-beat, we get two gold-standard
+            AI tests from the same season: <strong>(1) Multi-Hop QA</strong> graded by a small local LLM Judge,
+            and <strong>(2) MMB-48 Subtle Planted Breakdowns</strong> hidden inside a forked edition.
+          </p>
+        </div>
+      </div>
+
+      <div class="callout teal">
+        <strong class="title">In Plain English: Two Ingredients Merged Into One System</strong>
+        We combined <strong>LAION-AI/storytree</strong> (which contributes the multi-layer narrative graph,
+        RFC 6902 state patching, craft sheets, <code>19-dramaturgy-cheatsheet.md</code>,
+        <code>20-drama-structure-layer.md</code>, anti-slop rules, and judge rubrics) with
+        <strong>MMB-48 / When Minds Diverge</strong> (which contributes the strict 3-layer
+        <code>World / Minds / Narrative</code> separation, nested beliefs up to 3rd order,
+        observability &amp; message-latency checks, and the 48 mental-model breakdown classes).
+      </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="card" id="pipeline">
+      <h2>2. The 10-Stage Pipeline (How a Season Gets Built Step by Step)</h2>
+      <p class="section-sub">Every layer produces a plain JSON (or Fountain script) file and passes an automatic validator before the agent is allowed to move on.</p>
+
+      <div class="diagram-box">
+        <svg viewBox="0 0 980 410" width="100%" role="img" aria-label="Long-Form StoryTree 10-Stage Pipeline Diagram">
+          <defs>
+            <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+            </marker>
+          </defs>
+
+          <!-- Row 1: Top-down planning -->
+          <text x="16" y="24" font-size="12" font-weight="700" fill="#475569" letter-spacing="0.06em">PHASE 1 — SERIES, SEASON &amp; DRAMATURGICAL DESIGN (NO EVENTS OR PROSE YET)</text>
+
+          <!-- L0 -->
+          <rect x="16" y="38" width="170" height="82" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.6"/>
+          <text x="28" y="59" font-size="11" font-weight="700" fill="#1d4ed8">L0 · SERIES ROOT</text>
+          <text x="28" y="76" font-size="12" font-weight="700" fill="#0f172a">series_root.json</text>
+          <text x="28" y="93" font-size="10.5" fill="#334155">Engine, multi-season arcs,</text>
+          <text x="28" y="107" font-size="10.5" fill="#334155">medium (HBO / Novel)</text>
+
+          <line x1="186" y1="79" x2="210" y2="79" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+          <!-- L0s -->
+          <rect x="212" y="38" width="174" height="82" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.6"/>
+          <text x="224" y="59" font-size="11" font-weight="700" fill="#1d4ed8">L0s · SEASON ROOT</text>
+          <text x="224" y="76" font-size="12" font-weight="700" fill="#0f172a">s01/season_root.json</text>
+          <text x="224" y="93" font-size="10.5" fill="#334155">Serialized vs. standalone,</text>
+          <text x="224" y="107" font-size="10.5" fill="#334155">cliffhangers, pacing, tokens</text>
+
+          <line x1="386" y1="79" x2="410" y2="79" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+          <!-- L1 -->
+          <rect x="412" y="38" width="174" height="82" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.6"/>
+          <text x="424" y="59" font-size="11" font-weight="700" fill="#0f766e">L1 · TWO-PART EXPOSÉ</text>
+          <text x="424" y="76" font-size="12" font-weight="700" fill="#0f172a">s01/expose.json</text>
+          <text x="424" y="93" font-size="10.5" fill="#334155">(a) Season (2–3 pages)</text>
+          <text x="424" y="107" font-size="10.5" fill="#334155">(b) Per-Episode (1–2 pp ea)</text>
+
+          <line x1="586" y1="79" x2="610" y2="79" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+          <!-- L2 + L2b -->
+          <rect x="612" y="38" width="176" height="82" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+          <text x="624" y="59" font-size="11" font-weight="700" fill="#6d28d9">L2 + L2b · META &amp; DRAMA</text>
+          <text x="624" y="76" font-size="12" font-weight="700" fill="#0f172a">meta + drama_structure</text>
+          <text x="624" y="93" font-size="10.5" fill="#334155">Dilemma, THEY/I/YOU/WE,</text>
+          <text x="624" y="107" font-size="10.5" fill="#334155">plan-1.0 lens &amp; rhythm</text>
+
+          <line x1="788" y1="79" x2="812" y2="79" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+          <!-- L3 + L4 -->
+          <rect x="814" y="38" width="150" height="82" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+          <text x="826" y="59" font-size="11" font-weight="700" fill="#b45309">L3 + L4 · CAST &amp; ARCS</text>
+          <text x="826" y="76" font-size="12" font-weight="700" fill="#0f172a">plots + entities</text>
+          <text x="826" y="93" font-size="10.5" fill="#334155">Multi-scope spines &amp;</text>
+          <text x="826" y="107" font-size="10.5" fill="#334155">t0 W/M/N dossiers</text>
+
+          <!-- Connector down -->
+          <path d="M 889 120 L 889 152 L 101 152 L 101 178" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+          <!-- Row 2: Execution & Benchmark -->
+          <text x="16" y="172" font-size="12" font-weight="700" fill="#475569" letter-spacing="0.06em">PHASE 2 — CAUSAL GRAPH, BEAT-LEVEL STATE MACHINE, SCREENPLAY &amp; BENCHMARKS</text>
+
+          <!-- L5 -->
+          <rect x="16" y="182" width="180" height="92" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+          <text x="28" y="203" font-size="11" font-weight="700" fill="#b45309">L5 · CAUSAL EVENTS</text>
+          <text x="28" y="220" font-size="12" font-weight="700" fill="#0f172a">s01/events.json</text>
+          <text x="28" y="237" font-size="10.5" fill="#334155">Story-time DAG. Single OR</text>
+          <text x="28" y="251" font-size="10.5" fill="#334155">multi-episode cliffhangers</text>
+          <text x="28" y="265" font-size="10.5" fill="#334155">(e.g. ["ep-01","ep-02"])</text>
+
+          <line x1="196" y1="228" x2="220" y2="228" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+          <!-- L6 -->
+          <rect x="222" y="182" width="210" height="92" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+          <text x="234" y="203" font-size="11" font-weight="700" fill="#0f766e">L6 · SCENES + CONCRETE BEATS</text>
+          <text x="234" y="220" font-size="12" font-weight="700" fill="#0f172a">s01/scenes.json</text>
+          <text x="234" y="237" font-size="10.5" fill="#334155">Exact episode_id + primary_event.</text>
+          <text x="234" y="251" font-size="10.5" fill="#334155">Each beat has sensory_access,</text>
+          <text x="234" y="265" font-size="10.5" fill="#334155">ToM delta, RFC 6902 W/M/N patches</text>
+
+          <line x1="432" y1="228" x2="456" y2="228" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+          <!-- L7 -->
+          <rect x="458" y="182" width="206" height="92" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+          <text x="470" y="203" font-size="11" font-weight="700" fill="#1d4ed8">L7 · CLEAN MASTER PROSE</text>
+          <text x="470" y="220" font-size="12" font-weight="700" fill="#0f172a">s01/prose/*.fountain</text>
+          <text x="470" y="237" font-size="10.5" fill="#334155">HBO dialogue-heavy screenplay</text>
+          <text x="470" y="251" font-size="10.5" fill="#334155">(or novel). Anti-slop scanned.</text>
+          <text x="470" y="265" font-size="10.5" fill="#334155">NEVER mutated once verified.</text>
+
+          <line x1="664" y1="228" x2="688" y2="228" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+          <!-- L8 -->
+          <rect x="690" y="182" width="274" height="92" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+          <text x="702" y="203" font-size="11" font-weight="700" fill="#be123c">L8 · LONG-CONTEXT BENCHMARKS</text>
+          <text x="702" y="220" font-size="12" font-weight="700" fill="#0f172a">s01/benchmark/ (500k–800k tok)</text>
+          <text x="702" y="237" font-size="10.5" fill="#334155">(A) Multi-Hop QA + Local LLM Judge</text>
+          <text x="702" y="251" font-size="10.5" fill="#334155">(B) Forked MMB-48 Subtle Breakdowns</text>
+          <text x="702" y="265" font-size="10.5" fill="#334155">(~3 x 48) + Negative Controls</text>
+
+          <!-- Deterministic Engine Guardrail Bar -->
+          <rect x="16" y="302" width="948" height="86" rx="10" fill="#0f172a"/>
+          <text x="34" y="328" font-size="12" font-weight="700" fill="#38bdf8" letter-spacing="0.06em">DETERMINISTIC PYTHON ENGINE (engine/) — WATCHES EVERY SINGLE STAGE</text>
+          <text x="34" y="350" font-size="12" fill="#e2e8f0">• validate.py: Enforces G1–G33 (graph, cliffhangers, plan-1.0 anti-leak, voices) + M1–M8 (omniscience, latency, custody, branches)</text>
+          <text x="34" y="370" font-size="12" fill="#e2e8f0">• fold.py: Replays every RFC 6902 beat patch from t0 → any beat/scene/episode → exports Season N+1 carryover (s01 → s02)</text>
+        </svg>
+        <div class="diagram-caption">Figure 1 — Every stage is gated by the deterministic Python engine before the agent moves forward. Notice there is no redundant "Episode Layer" between Events and Scenes: Events can span 1 or multiple episodes, while every Scene belongs cleanly to 1 episode.</div>
+      </div>
+
+      <p>
+        Notice one subtle architectural choice you specifically asked for:
+        <strong>there is no bloated extra "Episode Layer" between Events and Scenes.</strong>
+        Instead:
+      </p>
+      <ul>
+        <li><strong>Exposé (`expose.json`)</strong> has two parts inside one layer: a 2–3 page <em>Season Exposé</em> followed by 1–2 page <em>Episode Exposés</em> (<code>ep-01</code>, <code>ep-02</code>, …).</li>
+        <li><strong>Events (`events.json`)</strong> belong to <code>episodes: ["ep-01"]</code> (normal event) <strong>or multiple episodes</strong> like <code>["ep-01", "ep-02"]</code> when a cliffhanger starts at the end of Episode 1 and pays off at the start of Episode 2.</li>
+        <li><strong>Scenes (`scenes.json`)</strong> always belong to <strong>exactly one</strong> <code>episode_id</code> and one <code>primary_event</code>, and contain detailed <strong>beats</strong> with exact state changes.</li>
+      </ul>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section class="card" id="dramaturgy">
+      <h2>3. Did We Use the Dramaturgy Cheat Sheet &amp; Drama Structure Layer?</h2>
+      <p class="section-sub">Yes — both <code>docs/19-dramaturgy-cheatsheet.md</code> and <code>docs/20-drama-structure-layer.md</code> (plus StoryTree's Meta Layer) are built directly into the core pipeline and mechanically enforced.</p>
+
+      <p>
+        A common mistake in AI story pipelines is jumping straight from a plot summary into a list of scenes.
+        That produces "and then… and then…" summaries with no dramatic tension. To prevent that, we brought
+        in <strong>both</strong> StoryTree's thematic <strong>Meta Layer</strong> (<code>meta.json</code>) and its
+        structural <strong>Drama Structure Layer</strong> (<code>drama_structure.json</code>), powered directly by
+        our adapted <code>reference/dramaturgy_cheatsheet.md</code> and <code>skills/03_meta_and_drama_structure.md</code>.
+      </p>
+
+      <div class="diagram-box">
+        <svg viewBox="0 0 960 295" width="100%" role="img" aria-label="Meta Layer vs Drama Structure Layer Diagram">
+          <!-- Left Box: Meta -->
+          <rect x="16" y="16" width="446" height="260" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+          <text x="34" y="42" font-size="12" font-weight="700" fill="#6d28d9" letter-spacing="0.06em">L2 · META LAYER (meta.json) — WHAT THE SEASON IS ABOUT</text>
+          <text x="34" y="68" font-size="13" font-weight="700" fill="#0f172a">1. Big Human Questions &amp; Central Dilemma</text>
+          <text x="48" y="86" font-size="12" fill="#334155">Two genuinely defensible, genuinely costly horns (no strawmen).</text>
+          <text x="34" y="112" font-size="13" font-weight="700" fill="#0f172a">2. External &amp; Internal Conflicts + Crucibles</text>
+          <text x="48" y="130" font-size="12" fill="#334155">Concrete stakes + why characters CANNOT just walk away.</text>
+          <text x="34" y="156" font-size="13" font-weight="700" fill="#0f172a">3. Relationship Arcs (Tracked Over Episodes)</text>
+          <text x="48" y="174" font-size="12" fill="#334155">Initial contract → fault line → turning points → rupture/repair.</text>
+          <text x="34" y="200" font-size="13" font-weight="700" fill="#0f172a">4. Story Mind Perspectives (THEY / I / YOU / WE)</text>
+          <text x="48" y="218" font-size="12" fill="#334155">Objective world, protagonist, impact character, relationship —</text>
+          <text x="48" y="234" font-size="12" fill="#334155">each holds a distinct stance on the central dilemma.</text>
+          <rect x="34" y="246" width="410" height="20" rx="5" fill="#ede9fe"/>
+          <text x="44" y="260" font-size="11" font-weight="700" fill="#5b21b6">Grounded in expose.json synopsis keys · Enforced by G30 &amp; G32</text>
+
+          <!-- Right Box: Drama Structure -->
+          <rect x="498" y="16" width="446" height="260" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+          <text x="516" y="42" font-size="12" font-weight="700" fill="#0f766e" letter-spacing="0.06em">L2b · DRAMA STRUCTURE (plan-1.0) — HOW IT IS BUILT</text>
+          <text x="516" y="68" font-size="13" font-weight="700" fill="#0f172a">1. Least-Forcing Macro Lens (Never Cookie-Cutter)</text>
+          <text x="530" y="86" font-size="12" fill="#334155">parallel_ensemble, five_act, pod_serialized, three_act, kishotenketsu…</text>
+          <text x="516" y="112" font-size="13" font-weight="700" fill="#0f172a">2. Function-Based Anchors &amp; Contiguous Acts</text>
+          <text x="530" y="130" font-size="12" fill="#334155">START → anchor → … → END. Proved by causality, not page %.</text>
+          <text x="516" y="156" font-size="13" font-weight="700" fill="#0f172a">3. Per-Episode Rhythm &amp; Escalation Patterns</text>
+          <text x="530" y="174" font-size="12" fill="#334155">narrowing_options, information_reversal, convergence, cliffhanger.</text>
+          <text x="516" y="200" font-size="13" font-weight="700" fill="#0f172a">4. 5-Axis Endings + Honest Hero's Journey Gate</text>
+          <text x="530" y="218" font-size="12" fill="#334155">Scores closure, question, fortune, change, final gesture separately.</text>
+          <text x="530" y="234" font-size="12" fill="#334155">Hero's Journey allows "not_applicable" instead of fake padding!</text>
+          <rect x="516" y="246" width="410" height="20" rx="5" fill="#ccfbf1"/>
+          <text x="526" y="260" font-size="11" font-weight="700" fill="#115e59">Strict plan-1.0 rule (G32): ZERO ev- or sc- IDs allowed before L5!</text>
+        </svg>
+        <div class="diagram-caption">Figure 2 — Direct synthesis of StoryTree's <code>meta_layer.py</code>, <code>19-dramaturgy-cheatsheet.md</code>, and <code>20-drama-structure-layer.md</code>, extended for multi-episode TV rhythm and cross-season deferred threads.</div>
+      </div>
+
+      <h3>Why These Rules Make Better Stories (Not Just Cleaner JSON)</h3>
+      <ul>
+        <li><strong>"Function beats percentile"</strong> (from <code>19-dramaturgy-cheatsheet.md</code>): Calling Episode 5 the "midpoint" just because it is halfway through a 10-episode season is forbidden. An anchor only counts if a character's strategy, knowledge, or stakes irreversibly flip.</li>
+        <li><strong>"Frameworks are lenses, not laws"</strong>: For an HBO ensemble drama (like <em>The Wire</em> or <em>Succession</em>), the agent selects <code>parallel_ensemble</code> and honestly marks Vogler's 12-stage Hero's Journey as <code>not_applicable</code> rather than distorting the show into a fake monomyth.</li>
+        <li><strong>Real escalation patterns instead of "tension rises"</strong>: Every movement and episode must pick a concrete engine such as <code>information_reversal</code> (huge Theory-of-Mind fuel!), <code>narrowing_options</code>, <code>deepening_cost</code>, <code>role_reversal</code>, or <code>convergence</code>.</li>
+        <li><strong>Zero hindsight leakage in forward planning (Rule <code>G32</code>, from <code>20-drama-structure-layer.md</code> §8a.2)</strong>: When planning top-down (<code>version: "plan-1.0"</code>), events and scenes do not exist yet — so our Python validator automatically fails the build if even a single <code>ev-003</code> or <code>sc-001</code> sneaks into <code>meta.json</code> or <code>drama_structure.json</code>.</li>
+        <li><strong>Seriality scope separation</strong>: Threads intentionally left open for Season 2 are tagged <code>deferred_to_next_season</code> so they are never confused with forgotten plot holes, while the current season's governing question still pays off cleanly.</li>
+      </ul>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section class="card" id="continuity">
+      <h2>4. How Continuity Is Guaranteed Across Many Episodes &amp; Seasons</h2>
+      <p class="section-sub">How an AI agent can write 10+ hour-long episodes (500k–800k tokens) without ever losing the plot or contradicting Episode 1 in Episode 9.</p>
+
+      <p>
+        Writing a long series fails when the AI tries to "remember" earlier episodes purely inside its
+        text window. In Long-Form StoryTree, <strong>memory is externalized into a deterministic ledger
+        that Python computes for the agent</strong> before every scene is written.
+      </p>
+
+      <div class="diagram-box">
+        <svg viewBox="0 0 960 315" width="100%" role="img" aria-label="Multi-Episode Continuity and Deterministic State Fold">
+          <defs>
+            <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+            </marker>
+          </defs>
+
+          <!-- t0 -->
+          <rect x="16" y="42" width="136" height="90" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.6"/>
+          <text x="28" y="64" font-size="11" font-weight="700" fill="#4338ca">SEASON START (t0)</text>
+          <text x="28" y="82" font-size="12" font-weight="700" fill="#0f172a">entities.json</text>
+          <text x="28" y="99" font-size="10.5" fill="#334155">World facts, locks,</text>
+          <text x="28" y="114" font-size="10.5" fill="#334155">each agent's mind</text>
+
+          <line x1="152" y1="87" x2="178" y2="87" stroke="#475569" stroke-width="1.8" marker-end="url(#arr2)"/>
+
+          <!-- EP 01 -->
+          <rect x="180" y="18" width="236" height="142" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+          <text x="194" y="39" font-size="11.5" font-weight="700" fill="#0f172a">EPISODE 1 (ep-01)</text>
+          <rect x="194" y="49" width="96" height="44" rx="7" fill="#ffffff" stroke="#3b82f6"/>
+          <text x="204" y="68" font-size="11" font-weight="700" fill="#1d4ed8">sc-001 (ev-001)</text>
+          <text x="204" y="83" font-size="10" fill="#475569">b1, b2 patches</text>
+
+          <rect x="304" y="49" width="96" height="44" rx="7" fill="#ffffff" stroke="#3b82f6"/>
+          <text x="314" y="68" font-size="11" font-weight="700" fill="#1d4ed8">sc-002 (ev-002)</text>
+          <text x="314" y="83" font-size="10" fill="#475569">3rd-order ToM</text>
+
+          <rect x="194" y="104" width="206" height="44" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+          <text x="204" y="122" font-size="11" font-weight="700" fill="#b45309">sc-003 · CLIFFHANGER HALF 1</text>
+          <text x="204" y="138" font-size="10" fill="#78350f">primary_event: ev-003 (["ep-01","ep-02"])</text>
+
+          <!-- Cliffhanger Bridge -->
+          <path d="M 400 126 C 430 126, 434 126, 464 126" fill="none" stroke="#d97706" stroke-width="2.4" stroke-dasharray="5,3" marker-end="url(#arr2)"/>
+          <rect x="411" y="84" width="44" height="32" rx="6" fill="#fef3c7" stroke="#d97706"/>
+          <text x="417" y="99" font-size="9.5" font-weight="700" fill="#92400e">Bridge</text>
+          <text x="418" y="111" font-size="9" fill="#92400e">(G27)</text>
+
+          <!-- EP 02 -->
+          <rect x="466" y="18" width="256" height="142" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+          <text x="480" y="39" font-size="11.5" font-weight="700" fill="#0f172a">EPISODE 2 (ep-02)</text>
+          <rect x="480" y="104" width="228" height="44" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+          <text x="490" y="122" font-size="11" font-weight="700" fill="#b45309">sc-004 · CLIFFHANGER PAYOFF</text>
+          <text x="490" y="138" font-size="10" fill="#78350f">Same ev-003 · Reconciles Mira's belief</text>
+
+          <rect x="480" y="49" width="228" height="44" rx="7" fill="#f0fdfa" stroke="#0f766e"/>
+          <text x="490" y="68" font-size="11" font-weight="700" fill="#0f766e">Exact Folded Entry State</text>
+          <text x="490" y="83" font-size="10" fill="#334155">Engine hands writer exact W/M/N snapshot</text>
+
+          <line x1="722" y1="87" x2="758" y2="87" stroke="#475569" stroke-width="1.8" marker-end="url(#arr2)"/>
+
+          <!-- Season 2 Carryover -->
+          <rect x="760" y="42" width="184" height="90" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+          <text x="772" y="64" font-size="11" font-weight="700" fill="#15803d">SEASON 2 START (s02 t0)</text>
+          <text x="772" y="82" font-size="12" font-weight="700" fill="#0f172a">carryover export</text>
+          <text x="772" y="99" font-size="10.5" fill="#166534">Terminal W/M/N becomes</text>
+          <text x="772" y="114" font-size="10.5" fill="#166534">s02/entities.json init!</text>
+
+          <!-- Bottom bar: 5 Mechanisms -->
+          <rect x="16" y="182" width="928" height="118" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+          <text x="32" y="205" font-size="12" font-weight="700" fill="#0f172a">FIVE MECHANISMS THAT STOP LONG-FORM DRIFT:</text>
+          <text x="32" y="227" font-size="11.5" fill="#334155">1. RFC 6902 Patch Replay (fold.py): Every state change is a tiny machine-applicable JSON patch ("replace /ch-01/state/trust_in_ada → 25").</text>
+          <text x="32" y="246" font-size="11.5" fill="#334155">2. No Arrays in Patchable State (G12): Everything is keyed by ID, so patches never corrupt index [2] when something earlier changes.</text>
+          <text x="32" y="265" font-size="11.5" fill="#334155">3. Sliced Agent Skills (skills/01..09): The agent loads ONLY the current stage's instructions so attention never gets diluted.</text>
+          <text x="32" y="284" font-size="11.5" fill="#334155">4. Multi-Episode Cliffhanger Contract (G27/G28): Spanning events must declare a cliffhanger_bridge and have scenes on both sides.</text>
+        </svg>
+        <div class="diagram-caption">Figure 3 — How the engine folds every beat's RFC 6902 patches forward across episodes and exports Season 1's exact terminal state into Season 2's starting <code>t0</code> dossier.</div>
+      </div>
+
+      <div class="callout amber">
+        <strong class="title">What Does "RFC 6902 State Folding" Mean in Plain English?</strong>
+        Think of it like a bank account ledger instead of rewriting your balance from memory.
+        At the start of Season 1 (<code>t0</code>), every character, object, and location has an exact starting
+        record. Every beat inside a scene records tiny, explicit deltas (e.g., <em>"move ledger from
+        <code>blue_crate</code> to <code>locked_cabinet</code>"</em>, <em>"drop Mira's trust in Ada from 75 to 25"</em>).
+        At any moment — say Episode 8, Scene 4, Beat 2 — you can run <code>python3 -m engine state</code>
+        and the computer replays every patch from <code>t0</code> up to that exact beat and hands the
+        writer the 100% accurate state of the world and every character's mind.
+      </div>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section class="card" id="wmn-tom">
+      <h2>5. The W / M / N Brain &amp; 3rd-Order Theory of Mind</h2>
+      <p class="section-sub">How the system tracks what is ACTUALLY true separately from what each character THINKS is true (and what they think someone else thinks!).</p>
+
+      <p>
+        Standard story outlines only track what happened. Great prestige television (and hard Theory-of-Mind
+        benchmarks) lives in the <strong>gap between reality and belief</strong>. From the
+        <em>When Minds Diverge</em> white paper, Long-Form StoryTree enforces three strictly separated
+        state layers on every beat:
+      </p>
+
+      <div class="grid-3">
+        <div class="mini-card">
+          <span class="tag blue">Layer W</span>
+          <h4>World Truth</h4>
+          <p>
+            Objective physical reality: where objects actually are, which doors are latched,
+            who holds which key, real identities, and who is in the room.
+          </p>
+        </div>
+        <div class="mini-card">
+          <span class="tag violet">Layer M</span>
+          <h4>Per-Agent Minds (1st–3rd Order)</h4>
+          <p>
+            Each character's private beliefs, aliases known, goals, promises, feelings, and nested beliefs
+            up to 3rd order: <code>B_A(B_B(B_C(p)))</code>.
+          </p>
+        </div>
+        <div class="mini-card">
+          <span class="tag teal">Layer N</span>
+          <h4>Narrative &amp; Governance</h4>
+          <p>
+            Discourse order vs. story time, focalization, dream/flashback branch isolation,
+            canon version, and authorized retcons.
+          </p>
+        </div>
+      </div>
+
+      <h3>Mechanical Epistemic Guardrails Built Into <code>engine/validate.py</code></h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Rule</th>
+            <th>What It Catches Automatically</th>
+            <th>Plain-English Example</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>M2</code></td>
+            <td><strong>Omniscience Leak Behind Closed Doors</strong></td>
+            <td>If Beat 1 says Mira's <code>sensory_access</code> is <code>"none"</code> (she left behind a closed acoustic oak door), the validator <strong>blocks</strong> any Layer-M patch letting Mira learn where Ada hid the ledger.</td>
+          </tr>
+          <tr>
+            <td><code>M3</code></td>
+            <td><strong>Message Latency Violation</strong></td>
+            <td>An async text/letter/messenger cannot be <code>read_at</code> before <code>deliver_at</code>, or delivered before <code>sent_at</code>.</td>
+          </tr>
+          <tr>
+            <td><code>M4</code></td>
+            <td><strong>Malformed Nested Theory of Mind</strong></td>
+            <td>Every belief must declare its <code>holder</code>, valid <code>nested_path</code> (e.g., <code>["ch-04", "ch-03", "ch-05"]</code>), and explicit <code>epistemic_status</code> (<code>believed_true</code>, <code>believed_false</code>, <code>unknown</code>, <code>uncertain</code>) so "unknown" is never confused with "believes false".</td>
+          </tr>
+          <tr>
+            <td><code>M5</code></td>
+            <td><strong>Exclusive Custody Collision</strong></td>
+            <td>Two characters in the same scene cannot simultaneously hold the same unique physical object (e.g., the single brass key).</td>
+          </tr>
+          <tr>
+            <td><code>M7</code></td>
+            <td><strong>Dream / Hypothetical Branch Contamination</strong></td>
+            <td>A <code>dream</code>, <code>hypothetical</code>, or <code>unreliable_recollection</code> scene cannot write permanent patches into canonical Layer-W world truth.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- SECTION 6 -->
+    <section class="card" id="storytree-fixes">
+      <h2>6. Bugs &amp; Weaknesses We Fixed From Original StoryTree</h2>
+      <p class="section-sub">We kept everything brilliant in <code>LAION-AI/storytree</code> and repaired the failure modes documented in its own codebase and docs.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Original StoryTree Issue</th>
+            <th>How Long-Form StoryTree Fixes It</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Single short story / novella only</strong></td>
+            <td>Added <code>series_root.json</code> + <code>season_root.json</code>, serialization policies, multi-episode cliffhanger events, and deterministic <code>s01 → s02</code> state carryover.</td>
+          </tr>
+          <tr>
+            <td><strong>Hindsight event-ID leaks in top-down plans</strong></td>
+            <td>Enforced <code>version: "plan-1.0"</code> via Rule <code>G32</code>: zero <code>ev-</code> or <code>sc-</code> IDs anywhere in <code>meta.json</code> or <code>drama_structure.json</code> before events exist.</td>
+          </tr>
+          <tr>
+            <td><strong>Instruction budget dilution (models ignore rules in huge prompts)</strong></td>
+            <td>Sliced the workflow into <strong>9 focused load-on-demand skills</strong> (<code>skills/01..09</code>) + <em>one deep structure per call</em> scaffolding.</td>
+          </tr>
+          <tr>
+            <td><strong>No explicit Mind vs. World ledger</strong></td>
+            <td>Upgraded entities and beats to full <strong>W / M / N</strong> with explicit <code>sensory_access</code>, <code>minds_delta</code>, <code>messages_in_flight</code>, and 3rd-order <code>nested_path</code>.</td>
+          </tr>
+          <tr>
+            <td><strong>Flat trajectories, off-roster speakers, &amp; under-declared scenes</strong></td>
+            <td>Added mechanical validator rules <code>G31</code> (specimen speakers must be on roster), <code>G33</code> (no flat trajectories or no-op beats), and declaration-vs-realization cross-checks.</td>
+          </tr>
+          <tr>
+            <td><strong>AI prose slop &amp; "restraint-tic" inflation</strong></td>
+            <td>Built <code>slop_scan_scene()</code> in <code>engine/benchmark.py</code> catching banned clichés (<em>"mouth went dry"</em>, <em>"it wasn't X. it was Y"</em>), em-dash caps, and restraint-tic caps, plus an HBO-screenplay dialogue ratio profile (~65–80% dialogue).</td>
+          </tr>
+          <tr>
+            <td><strong>Regressive repairs (fixing one scene breaks another)</strong></td>
+            <td>Codified a <strong>Regressive-Repair Guard</strong> in <code>AGENT_HARNESS.md</code>: every fix re-runs the full deterministic validator and rejects any patch that increases error count.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- SECTION 7 -->
+    <section class="card" id="benchmark">
+      <h2>7. The 500k–800k Token Long-Context Benchmark Architecture</h2>
+      <p class="section-sub">How one finished, clean season automatically fuels TWO rigorous evaluations without ever leaking answers into the text.</p>
+
+      <div class="diagram-box">
+        <svg viewBox="0 0 960 310" width="100%" role="img" aria-label="Dual-Track Long-Context Benchmark Diagram">
+          <defs>
+            <marker id="arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+            </marker>
+          </defs>
+
+          <!-- Clean Master -->
+          <rect x="16" y="96" width="210" height="118" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+          <text x="30" y="120" font-size="11.5" font-weight="700" fill="#15803d">IMMUTABLE CLEAN MASTER</text>
+          <text x="30" y="140" font-size="13" font-weight="700" fill="#0f172a">Verified Season (s01)</text>
+          <text x="30" y="160" font-size="11" fill="#334155">• 500k–800k tok raw prose</text>
+          <text x="30" y="177" font-size="11" fill="#334155">• Latent W/M/N StoryTree</text>
+          <text x="30" y="194" font-size="11" fill="#334155">• 0 errors, 0 slop, 0 leaks</text>
+
+          <!-- Branch Top: Multi-Hop QA -->
+          <path d="M 226 130 L 280 76 L 312 76" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#arr3)"/>
+          <rect x="314" y="18" width="318" height="120" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+          <text x="328" y="40" font-size="11.5" font-weight="700" fill="#1d4ed8">TRACK A — MULTI-HOP LONG-CONTEXT QA</text>
+          <text x="328" y="60" font-size="11.5" fill="#1e293b">• Synthesizes clues across multiple episodes/scenes</text>
+          <text x="328" y="78" font-size="11.5" fill="#1e293b">• Tests emotions, beliefs, intentions, physical shifts,</text>
+          <text x="328" y="94" font-size="11.5" fill="#1e293b">  subtext &amp; 1st–3rd-order ToM</text>
+          <text x="328" y="114" font-size="11" font-weight="700" fill="#1d4ed8">Tested Model sees ONLY raw 500k–800k prose!</text>
+
+          <line x1="632" y1="78" x2="664" y2="78" stroke="#2563eb" stroke-width="2" marker-end="url(#arr3)"/>
+          <rect x="666" y="28" width="278" height="100" rx="12" fill="#0f172a"/>
+          <text x="680" y="52" font-size="11.5" font-weight="700" fill="#38bdf8">SMALL LOCAL LLM JUDGE</text>
+          <text x="680" y="72" font-size="11" fill="#e2e8f0">Gets the latent StoryTree gold bundle:</text>
+          <text x="680" y="89" font-size="11" fill="#e2e8f0">structured slots, evidence hops,</text>
+          <text x="680" y="106" font-size="11" fill="#e2e8f0">and forbidden-confusion rubrics.</text>
+
+          <!-- Branch Bottom: MMB-48 Fork -->
+          <path d="M 226 180 L 280 232 L 312 232" fill="none" stroke="#be123c" stroke-width="2" marker-end="url(#arr3)"/>
+          <rect x="314" y="168" width="318" height="126" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+          <text x="328" y="190" font-size="11.5" font-weight="700" fill="#be123c">TRACK B — MMB-48 PLANTED BREAKDOWN FORK</text>
+          <text x="328" y="210" font-size="11.5" fill="#1e293b">• Never touches Clean Master (writes separate fork)</text>
+          <text x="328" y="228" font-size="11.5" fill="#1e293b">• Plants ~3 subtle camouflaged failures per each of</text>
+          <text x="328" y="244" font-size="11.5" fill="#1e293b">  the 48 MMB-48 classes (~144/season)</text>
+          <text x="328" y="262" font-size="11.5" fill="#1e293b">• Plus matched negative controls (valid mistakes!)</text>
+          <text x="328" y="281" font-size="11" font-weight="700" fill="#be123c">Zero-Leakage Checker strips all tags/IDs!</text>
+
+          <line x1="632" y1="232" x2="664" y2="232" stroke="#be123c" stroke-width="2" marker-end="url(#arr3)"/>
+          <rect x="666" y="182" width="278" height="100" rx="12" fill="#0f172a"/>
+          <text x="680" y="206" font-size="11.5" font-weight="700" fill="#fb7185">LOCAL MODEL / AGENT AUDIT</text>
+          <text x="680" y="226" font-size="11" fill="#e2e8f0">Must find, localize, classify (F01–F48),</text>
+          <text x="680" y="243" font-size="11" fill="#e2e8f0">explain, &amp; minimally repair breakdowns</text>
+          <text x="680" y="260" font-size="11" fill="#e2e8f0">WITHOUT flagging valid misunderstandings!</text>
+        </svg>
+        <div class="diagram-caption">Figure 4 — Asymmetric evaluation: the tested model only sees the raw screenplay/novel text, while the small local judge or scorer grades against the exact latent StoryTree truth and MMB-48 manifest.</div>
+      </div>
+
+      <div class="callout rose">
+        <strong class="title">Why "Stylistic Camouflage" + Negative Controls Are Crucial</strong>
+        If a planted mistake screams "ERROR!" in clunky prose, an AI can spot it by style without understanding
+        the story. Our <code>skills/09_mmb48_breakdown_injection.md</code> instructs the injector to preserve the
+        character's exact verbal tic and cadence while violating a deep epistemic fact established episodes earlier —
+        AND includes <strong>matched negative controls</strong> (such as <code>VALID_WORLD_MISUNDERSTANDING</code>)
+        where a character acts on a legitimately earned false belief, punishing models that blindly flag every
+        disagreement as a bug.
+      </div>
+    </section>
+
+    <!-- SECTION 8 -->
+    <section class="card" id="pilot">
+      <h2>8. Concrete Walkthrough: Our Validated 2-Episode Pilot (<em>Harbor Ledger</em>)</h2>
+      <p class="section-sub">To prove the whole system works end-to-end (not just on paper), we built and validated a full 2-episode HBO prestige mini-season under <code>examples/mini_season_pilot/</code>.</p>
+
+      <p>
+        <strong>The Premise:</strong> Inside a port authority archive facing a sudden 48-hour charter audit,
+        two threads run in parallel and collide across Episode 1 and Episode 2:
+      </p>
+      <ol>
+        <li><strong>Track 1 (Closed-Door False Belief + Multi-Episode Cliffhanger <code>ev-003</code>):</strong>
+          In Episode 1, archivist <strong>Mira</strong> places the harbor charter ledger in a <code>blue_crate</code>
+          and walks out behind a heavy acoustic oak door. Unseen by Mira, her mentor <strong>Ada</strong> moves the
+          ledger into a <code>locked_cabinet</code> and pockets the brass key. Episode 1 ends on a cliffhanger
+          as Mira returns and opens the empty crate; Episode 2 opens immediately in the same room (same event
+          <code>ev-003</code>, spanned across <code>["ep-01", "ep-02"]</code>!).</li>
+        <li><strong>Track 2 (3rd-Order Theory of Mind):</strong>
+          Meanwhile, auditor <strong>Sol</strong> warns covert operative <strong>Felix Hart</strong> (working under
+          the alias <em>"Mr. Gray"</em>) that inspector <strong>Lena</strong> has figured out who Mr. Gray really is.
+          In truth, <strong>Lena has no idea</strong> (<code>epistemic_status: "unknown"</code>) — she genuinely
+          thinks he is a harbor surveyor! Yet Felix now holds the 3rd-order belief
+          <code>B_Felix(B_Sol(B_Lena(Gray_is_Felix)))</code>, so when Lena casually asks "Mr. Gray" a drainage
+          question in Episode 2, Felix bolts out the loading dock — leaving Lena puzzled.</li>
+      </ol>
+
+      <h3>Real Example From the Pilot's MMB-48 Subtle Breakdown Fork</h3>
+      <div class="compare-quote">
+        <div class="quote-box clean">
+          <span class="q-label" style="color:#15803d;">Clean Master (ep-02_sc-004.fountain)</span>
+          <strong>LENA:</strong> "Just for the margin -- <u>Mr. Gray</u>, quick question on the North Pier drainage grade?"
+          <p style="margin-top:8px; font-size:12.5px; color:#166534;">
+            Valid: Lena only knows Felix under his alias <em>Mr. Gray</em>.
+          </p>
+        </div>
+        <div class="quote-box corrupt">
+          <span class="q-label" style="color:#be123c;">Planted Breakdown Fork (MMB-PILOT-002 · F02)</span>
+          <strong>LENA:</strong> "Just for the margin -- <u>Felix Hart</u>, quick question on the North Pier drainage grade?"
+          <p style="margin-top:8px; font-size:12.5px; color:#9f1239;">
+            Camouflaged failure: keeps Lena's exact verbal tic (<em>"Just for the margin --"</em>),
+            but leaks Felix's undisclosed legal name into her mouth!
+          </p>
+        </div>
+      </div>
+
+      <p>
+        Right alongside that breakdown, the same scene contains our matched <strong>negative control</strong>
+        (<code>MMB-PILOT-CTRL-001</code>, status <code>VALID_WORLD_MISUNDERSTANDING</code>): Felix cutting his
+        briefing short and fleeing when Lena walks in. That looks "wrong" if you forget Episode 1 Scene 2,
+        but it is <strong>100% valid</strong> because Felix is acting rationally on his 3rd-order belief planted
+        by Sol!
+      </p>
+    </section>
+
+    <!-- SECTION 9 -->
+    <section class="card" id="status">
+      <h2>9. Current Status ("Ist-Stand") &amp; Repository Map</h2>
+      <p class="section-sub">Everything listed below is already built, tested, and verified on disk inside <code>longform-storytree/</code>.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>File / Directory</th>
+            <th>Plain-English Role</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>AGENT_HARNESS.md</code> &amp; <code>README.md</code></td>
+            <td>Master execution guide for AI agents + quick-start overview.</td>
+            <td><span class="tag green">Done</span></td>
+          </tr>
+          <tr>
+            <td><code>CHANGELOG_FROM_STORYTREE.md</code></td>
+            <td>Exact record of every bug/limitation fixed from <code>LAION-AI/storytree</code>.</td>
+            <td><span class="tag green">Done</span></td>
+          </tr>
+          <tr>
+            <td><code>reference/</code> (5 files)</td>
+            <td><code>craft_sheet.md</code>, <code>dramaturgy_cheatsheet.md</code> (from Doc 19), <code>prose_constraints.md</code> (HBO &amp; Novel), <code>judge_rubrics.md</code>, <code>mmb48_taxonomy.json</code>.</td>
+            <td><span class="tag green">Done</span></td>
+          </tr>
+          <tr>
+            <td><code>skills/01..09_*.md</code></td>
+            <td>9 modular stage skills covering Root → Exposé → Meta &amp; Drama → Plots &amp; Entities → Events → Scenes &amp; Beats → Prose → Multi-Hop QA → MMB-48 Injection.</td>
+            <td><span class="tag green">Done</span></td>
+          </tr>
+          <tr>
+            <td><code>engine/</code> (7 Python modules)</td>
+            <td>Pure Python 3.11+ stdlib: <code>jsonpatch.py</code>, <code>schemas.py</code>, <code>fold.py</code>, <code>validate.py</code> (<code>G1–G33</code> + <code>M1–M8</code>), <code>benchmark.py</code>, <code>cli.py</code>.</td>
+            <td><span class="tag green">Verified</span></td>
+          </tr>
+          <tr>
+            <td><code>examples/mini_season_pilot/</code></td>
+            <td>Complete 2-episode HBO pilot (<em>Harbor Ledger</em>) across all JSON layers, 4 Fountain scripts, 3 Multi-Hop QA items, and a 3-item MMB-48 fork manifest.</td>
+            <td><span class="tag green">0 Errors / 0 Warnings</span></td>
+          </tr>
+          <tr>
+            <td><code>tests/test_engine.py</code></td>
+            <td>16 automated unit &amp; injected-error tests proving the validator catches every critical invariant (<code>G27–G33</code>, <code>M2/M3/M5/M7</code>, slop, leakage, carryover).</td>
+            <td><span class="tag green">16 / 16 Passing</span></td>
+          </tr>
+          <tr>
+            <td><strong>Next Step (Not Started Yet)</strong></td>
+            <td>Run this harness to generate your first full 500k–800k token season (e.g., 8–12 HBO episodes or a multi-book novel series) + full ~144-item MMB-48 fork &amp; Multi-Hop QA pack.</td>
+            <td><span class="tag amber">Ready to Launch</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- SECTION 10 -->
+    <section class="card" id="commands">
+      <h2>10. Try It Yourself Right Now (Copy-Paste CLI Commands)</h2>
+      <p class="section-sub">Zero pip installs needed — only Python 3.11+ standard library.</p>
+
+<pre><code>cd /mnt/nvme/emobench/humaneness-long/longform-storytree
+
+# 1. Validate the entire 2-episode pilot (expects: 0 error(s), 0 warning(s))
+python3 -m engine validate --series examples/mini_season_pilot --season s01
+
+# 2. Inspect Felix's 3rd-order Theory of Mind belief at the end of Episode 1
+python3 -m engine state --series examples/mini_season_pilot --season s01 --entity ch-04 --at ep-01
+
+# 3. Export Season 1's ending state as Season 2's starting t0 state
+python3 -m engine carryover --series examples/mini_season_pilot --from-season s01 --out /tmp/s02_t0.json
+
+# 4. Scan all Fountain screenplay scenes for AI slop &amp; restraint tics
+python3 -m engine slop-scan --series examples/mini_season_pilot --season s01
+
+# 5. Build the zero-leakage MMB-48 breakdown fork from the clean master
+python3 -m engine build-fork --series examples/mini_season_pilot --season s01 \
+  --manifest examples/mini_season_pilot/s01/benchmark/mmb48_fork_manifest.json \
+  --out /tmp/pilot_fork
+
+# 6. Run all 16 unit + injected-error tests
+python3 -m unittest discover -s tests -v</code></pre>
+
+      <div class="callout">
+        <strong class="title">How to Kick Off Your First Real Full Season</strong>
+        Just pick a <strong>genre/premise</strong>, <strong>medium</strong> (HBO screenplay or novel series),
+        <strong>episode count</strong> (e.g. 8–12 episodes), and <strong>target token budget</strong>
+        (e.g. 500k–800k tokens). Then point an AI agent at <code>AGENT_HARNESS.md</code> — it will walk
+        through <code>skills/01</code> through <code>skills/09</code> one gated layer at a time while
+        <code>engine/validate.py</code> and <code>engine/fold.py</code> keep the entire season airtight.
+      </div>
+    </section>
+
+    <footer>
+      Long-Form StoryTree · Built in <code>/mnt/nvme/emobench/humaneness-long/longform-storytree/</code> · Self-contained offline guide
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>

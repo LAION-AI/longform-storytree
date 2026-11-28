@@ -1,0 +1,77 @@
+{
+  "season_id": "s01",
+  "plots": [
+    {
+      "plot_id": "pl-01",
+      "scope": "season_arc",
+      "episode_span": ["ep-01", "ep-02"],
+      "type": "investigation",
+      "title": "Custody of the Charter Ledger",
+      "agent": ["ch-01"],
+      "resistance": ["ch-02", "ch-03"],
+      "goal": "Keep the contested harbor charter ledger logged and protected inside the two-signature vault.",
+      "stakes": "Loss of the only physical proof protecting 320 dock pensions from a forged charter addendum.",
+      "outcome": "partial_success",
+      "spine": {
+        "st1": {
+          "step": 1,
+          "function": "baseline_custody",
+          "intent": "Mira places the ledger in the blue crate and leaves briefly after Ada stalls on signing.",
+          "because": []
+        },
+        "st2": {
+          "step": 2,
+          "function": "unobserved_relocation",
+          "intent": "Behind the closed oak door, Ada locks the ledger in the cabinet without Mira witnessing it.",
+          "because": ["pl-01:st1"]
+        },
+        "st3": {
+          "step": 3,
+          "function": "confrontation_and_fracture",
+          "intent": "Mira returns to an empty crate across the episode cliffhanger and Ada admits moving it, fracturing Mira's trust.",
+          "because": ["pl-01:st2"]
+        }
+      },
+      "resolution_step": "st3",
+      "thematic_function": "Tests transparent protocol against protective secrecy between mentor and protege.",
+      "screen_time_share": 0.6,
+      "interference": [
+        {"with": "pl-02", "kind": "Felix's covert presence in the archive annex intersects Mira and Ada's standoff."}
+      ],
+      "covers_synopsis": ["s01", "s02", "s04", "s05", "ep01_s01", "ep01_s03", "ep02_s01"]
+    },
+    {
+      "plot_id": "pl-02",
+      "scope": "series_arc",
+      "episode_span": ["ep-01", "ep-02"],
+      "type": "intrigue",
+      "title": "Mr. Gray's Compromised Cover",
+      "agent": ["ch-04", "ch-03"],
+      "resistance": ["ch-05"],
+      "goal": "Maintain Felix Hart's public surveyor cover as Mr. Gray while retrieving intelligence on the archive audit.",
+      "stakes": "Public exposure of Town Hall's covert operative inside a civilian pension audit.",
+      "outcome": "deferred_to_next_season",
+      "spine": {
+        "st1": {
+          "step": 1,
+          "function": "mistaken_warning",
+          "intent": "Sol privately warns Felix that Lena has figured out what Mr. Gray really does, creating a third-order belief.",
+          "because": []
+        },
+        "st2": {
+          "step": 2,
+          "function": "paranoid_evasion",
+          "intent": "Felix abruptly exits the archive annex when Lena walks in, leaving an ignorant Lena puzzled by his flight.",
+          "because": ["pl-02:st1", "pl-01:st2"]
+        }
+      },
+      "resolution_step": "st2",
+      "thematic_function": "Shows how a false third-order belief produces visible behavior that threatens to create real suspicion.",
+      "screen_time_share": 0.4,
+      "interference": [
+        {"with": "pl-01", "kind": "Sol's audit pressure accelerates both the ledger hiding and Felix's archive visit."}
+      ],
+      "covers_synopsis": ["s03", "ep01_s02", "ep02_s02"]
+    }
+  ]
+}

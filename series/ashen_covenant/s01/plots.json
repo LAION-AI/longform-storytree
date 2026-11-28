@@ -1,0 +1,252 @@
+{
+  "season_id": "s01",
+  "plots": [
+    {
+      "plot_id": "pl-01",
+      "scope": "season_arc",
+      "episode_span": ["ep-01", "ep-02", "ep-03", "ep-04", "ep-05", "ep-06", "ep-07", "ep-08"],
+      "type": "investigation",
+      "title": "The Vanished Merchant and the Three Seals",
+      "agent": ["ch-01", "ch-02"],
+      "resistance": ["ch-04", "ch-07", "ch-05"],
+      "goal": "Find their missing father Bramwell Vance and stop the Ozymar ritual powered by the reliquary stolen from his wagon.",
+      "stakes": "Bramwell's life and the subjugation of the northern marches beneath Malakor-Vex's Under-Abyssal bridgehead.",
+      "outcome": "partial_success",
+      "spine": {
+        "st1": {
+          "step": 1,
+          "function": "disturbance",
+          "intent": "At the burned Salt-Dock warehouse, Culmineo reads an Ozymar rune under Yvaine's wax seal while Cassian finds Bramwell's blood-stained Saint-Orlov talisman.",
+          "because": ["pl-06:st1", "pl-02:st1"]
+        },
+        "st2": {
+          "step": 2,
+          "function": "stakes",
+          "intent": "Veyra identifies Malvorn's sigil on the wax just as a soot-veined cultist kills Pip on the canal bridge, leaving Pip's dying clue to Blackbriar and Cragmoor.",
+          "because": ["pl-01:st1", "pl-04:st1"]
+        },
+        "st3": {
+          "step": 3,
+          "function": "information_reversal",
+          "intent": "A chained Iron Spire apprentice in a raided Cragmoor convoy reveals Bramwell is alive in Cragmoor's salt-mines as the First Seal breaks.",
+          "because": ["pl-01:st2", "pl-05:st1"]
+        },
+        "st4": {
+          "step": 4,
+          "function": "crisis",
+          "intent": "The twins reach Bramwell alive beside Cragmoor's obsidian ley-cistern, only for Malvorn to seal the portcullis and spring his bargain.",
+          "because": ["pl-01:st3", "pl-06:st2"]
+        },
+        "st5": {
+          "step": 5,
+          "function": "climax",
+          "intent": "Culmineo inverts and collapses the Third Seal using courtly illusion counter-harmonics fed by Veyra's Qadiran salt-chalk.",
+          "because": ["pl-01:st4", "pl-02:st3", "pl-03:st4"]
+        }
+      },
+      "resolution_step": "st5",
+      "thematic_function": "Proves that humble sensory craft and careful curiosity succeed where brute battle-magic fails.",
+      "screen_time_share": 0.30,
+      "interference": [
+        {"with": "pl-02", "kind": "Fear of Bramwell's death drives Cassian toward ruthless shortcuts that fracture his bond with Culmineo."},
+        {"with": "pl-03", "kind": "Investigating the Ozymar seal puts Culmineo directly in Preceptor Varek's crosshairs."}
+      ],
+      "covers_synopsis": ["s02", "s03", "s05", "s07", "s09", "ep01_s03", "ep02_s02", "ep02_s03", "ep04_s03", "ep06_s02", "ep06_s03", "ep08_s01"]
+    },
+    {
+      "plot_id": "pl-02",
+      "scope": "series_arc",
+      "episode_span": ["ep-01", "ep-02", "ep-03", "ep-04", "ep-05", "ep-06", "ep-07", "ep-08"],
+      "type": "relationship",
+      "title": "Divided Twins, One Wooden Mule",
+      "agent": ["ch-01", "ch-02"],
+      "resistance": ["pl-01", "ch-04"],
+      "goal": "Bridge nine years of divergent trauma, faith, and class resentment without surrendering either truth or loyalty.",
+      "stakes": "If the twins break permanently, neither survives Malvorn's trap or saves Bramwell.",
+      "outcome": "partial_success",
+      "spine": {
+        "st1": {
+          "step": 1,
+          "function": "initial_situation",
+          "intent": "Culmineo and Cassian reunite bitterly at Varnhold's Lantern-Tide Fair, clashing over faith and mercenary work before uniting to hunt Bramwell.",
+          "because": []
+        },
+        "st2": {
+          "step": 2,
+          "function": "turn",
+          "intent": "Cassian's cold-blooded gorge execution of a surrendering guard shatters Culmineo's trust and drives Cassian to split off alone in Varnhold.",
+          "because": ["pl-02:st1", "pl-05:st1"]
+        },
+        "st3": {
+          "step": 3,
+          "function": "reversal",
+          "intent": "Inside Malvorn's trap, Cassian silently slips Culmineo the carved wooden mule to execute a 3rd-order deception using Anselm's hearth-salt.",
+          "because": ["pl-02:st2", "pl-01:st4"]
+        },
+        "st4": {
+          "step": 4,
+          "function": "resolution",
+          "intent": "Holding the aqueduct bridge, Cassian spares a terrified teenage acolyte at the cost of a crippling shoulder wound, earning honest fraternal reconciliation at dawn.",
+          "because": ["pl-02:st3", "pl-01:st5"]
+        }
+      },
+      "resolution_step": "st4",
+      "thematic_function": "Tests whether authentic relationship (PERMA) can survive blood, cynicism, and opposite moral wounds.",
+      "screen_time_share": 0.22,
+      "interference": [
+        {"with": "pl-04", "kind": "Cassian's mid-season split sends him directly into Lady Yvaine's parlor just as Malvorn arrives."}
+      ],
+      "covers_synopsis": ["s01", "s08", "s10", "ep01_s01", "ep04_s02", "ep05_s01", "ep07_s01", "ep08_s02"]
+    },
+    {
+      "plot_id": "pl-03",
+      "scope": "series_arc",
+      "episode_span": ["ep-01", "ep-02", "ep-03", "ep-04", "ep-05", "ep-06", "ep-07", "ep-08"],
+      "type": "institutional",
+      "title": "The Iron Spire Cover-Up",
+      "agent": ["ch-06", "ch-01"],
+      "resistance": ["gr-01", "ch-04"],
+      "goal": "Varek seeks to enforce Guild Seal order until uncovering his own Arch-Chancellor's twenty-two-year lie forces him to choose duty over hierarchy.",
+      "stakes": "Varek's life and honor, and Culmineo's legal standing across the Seven Marches.",
+      "outcome": "deferred_to_next_season",
+      "spine": {
+        "st1": {
+          "step": 1,
+          "function": "obstacle",
+          "intent": "Preceptor Varek raids Brother Anselm's cellar, arrests both twins under Culmineo's recall bond, and interrogates Culmineo at the Chapterhouse.",
+          "because": ["pl-01:st1"]
+        },
+        "st2": {
+          "step": 2,
+          "function": "turn",
+          "intent": "Varek verifies Hollow-Weave ash on Pip's body and discovers the consecrated Orenth hearth-salt tell alongside Brother Anselm.",
+          "because": ["pl-03:st1", "pl-01:st2"]
+        },
+        "st3": {
+          "step": 3,
+          "function": "reframing_reveal",
+          "intent": "Culmineo and Varek open the Iron Spire archive coffer and uncover sealed writs proving the Arch-Chancellor faked Malvorn's execution.",
+          "because": ["pl-03:st2", "pl-01:st3"]
+        },
+        "st4": {
+          "step": 4,
+          "function": "cost",
+          "intent": "Varek dies smashing Cragmoor's lead ward-glass to save Culmineo, and the Arch-Chancellor subsequently declares Culmineo an outlaw traitor.",
+          "because": ["pl-03:st3", "pl-02:st3"]
+        }
+      },
+      "resolution_step": "st4",
+      "thematic_function": "Contrasts hollow institutional obedience with individual conscience.",
+      "screen_time_share": 0.16,
+      "interference": [
+        {"with": "pl-01", "kind": "Varek's arrest stalls the twins in Episode 1-2, yet his archive key and final sacrifice save them in Episodes 5-7."}
+      ],
+      "covers_synopsis": ["s06", "ep01_s04", "ep02_s01", "ep03_s01", "ep04_s01", "ep05_s02", "ep07_s03", "ep08_s03"]
+    },
+    {
+      "plot_id": "pl-04",
+      "scope": "multi_episode_arc",
+      "episode_span": ["ep-01", "ep-02", "ep-03", "ep-04", "ep-05"],
+      "type": "intrigue",
+      "title": "Lady Yvaine's Borrowed Dagger",
+      "agent": ["ch-07", "ch-09"],
+      "resistance": ["ch-04", "ch-06"],
+      "goal": "Lady Yvaine attempts to leverage Cragmoor's mysterious steward to break the aristocratic Dukes' monopoly while keeping her smuggling hidden.",
+      "stakes": "Civic rule of Varnhold and Veyra's freedom from debt.",
+      "outcome": "failure",
+      "spine": {
+        "st1": {
+          "step": 1,
+          "function": "subplot",
+          "intent": "Lady Yvaine covertly hires Veyra of Qadira to locate the missing Salt-Dock freight and quietly bail the twins out of Varek's holding cells.",
+          "because": ["pl-06:st1"]
+        },
+        "st2": {
+          "step": 2,
+          "function": "reversal",
+          "intent": "Malvorn walks into Yvaine's parlor as Lord-Steward Corvus, strips her of leverage in front of hidden Cassian, and ends her coup.",
+          "because": ["pl-04:st1", "pl-02:st2"]
+        }
+      },
+      "resolution_step": "st2",
+      "thematic_function": "Demonstrates the hubris of political brokers who think they can lease demonic power safely.",
+      "screen_time_share": 0.12,
+      "interference": [
+        {"with": "pl-01", "kind": "Yvaine's covert bail frees the twins and inadvertently pairs them with Veyra."}
+      ],
+      "covers_synopsis": ["ep01_s02", "ep05_s03"]
+    },
+    {
+      "plot_id": "pl-05",
+      "scope": "multi_episode_arc",
+      "episode_span": ["ep-03", "ep-04", "ep-06", "ep-07", "ep-08"],
+      "type": "thematic",
+      "title": "The Thorn-Crown Reckoning",
+      "agent": ["ch-05", "ch-01"],
+      "resistance": ["ch-10", "ch-04"],
+      "goal": "Serina fights Baron Haldrick's feudal starvation levies while wrestling with whether outlaw executions turn rebels into tyrants.",
+      "stakes": "The lives of Blackbriar peasants, Cragmoor hostages, and Serina's moral center.",
+      "outcome": "transformation_of_goal",
+      "spine": {
+        "st1": {
+          "step": 1,
+          "function": "obstacle",
+          "intent": "Serina captures the trio in Blackbriar Weald; Culmineo saves a condemned scribe with illusion craft, prompting Serina to reveal Bramwell's journal and lethal cargo.",
+          "because": ["pl-01:st2"]
+        },
+        "st2": {
+          "step": 2,
+          "function": "theme",
+          "intent": "At Cragmoor's burning gate, Serina kicks away Baron Haldrick's silver chest to pull trapped peasant families clear, choosing costly solidarity over plunder.",
+          "because": ["pl-05:st1", "pl-06:st2"]
+        }
+      },
+      "resolution_step": "st2",
+      "thematic_function": "Examines grey-on-grey rebellion and the boundary between justice and dehumanization.",
+      "screen_time_share": 0.10,
+      "interference": [
+        {"with": "pl-02", "kind": "Serina's ruthless camp sharpens Cassian's cynicism and provokes Culmineo's first public stand."}
+      ],
+      "covers_synopsis": ["s04", "ep03_s02", "ep03_s03", "ep07_s02"]
+    },
+    {
+      "plot_id": "pl-06",
+      "scope": "series_arc",
+      "episode_span": ["ep-01", "ep-02", "ep-03", "ep-04", "ep-05", "ep-06", "ep-07", "ep-08"],
+      "type": "antagonist",
+      "title": "The Crowned Hunger of Malvorn",
+      "agent": ["ch-04"],
+      "resistance": ["ch-01", "ch-02", "ch-06", "ch-08"],
+      "goal": "Break three ancient Ozymar seals beneath Cragmoor Keep to tether Arch-Fiend Malakor-Vex into the mortal plane and build a sorcerous dominion.",
+      "stakes": "Subjugation of the Seven Marches through Cinder-Pact domination.",
+      "outcome": "deferred_to_next_season",
+      "spine": {
+        "st1": {
+          "step": 1,
+          "function": "disturbance",
+          "intent": "Malvorn's soot-veined agent cracks Bramwell's Ozymar reliquary at Varnhold's Salt-Dock, launching the shard retrieval.",
+          "because": []
+        },
+        "st2": {
+          "step": 2,
+          "function": "obstacle",
+          "intent": "Malvorn's newly empowered commoner-acolytes kill Baron Haldrick's courier rider in Cragmoor's isolated snow pass, sealing the valley off from Crown relief.",
+          "because": ["pl-06:st1", "pl-04:st2"]
+        },
+        "st3": {
+          "step": 3,
+          "function": "cost",
+          "intent": "Though Malvorn's Third Seal collapses after the Second Seal breaks, his burned hand emerges from Cragmoor's side-vault clutching a surviving shard of the Crown.",
+          "because": ["pl-06:st2", "pl-01:st5"]
+        }
+      },
+      "resolution_step": "st3",
+      "thematic_function": "Embodies counterfeit empowerment that destroys relationships and meaning to purchase domination.",
+      "screen_time_share": 0.10,
+      "interference": [
+        {"with": "pl-04", "kind": "Malvorn uses Lady Yvaine's civic seals purely as courier camouflage before discarding her."}
+      ],
+      "covers_synopsis": ["ep06_s01"]
+    }
+  ]
+}

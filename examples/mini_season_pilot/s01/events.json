@@ -1,0 +1,289 @@
+{
+  "season_id": "s01",
+  "events": {
+    "ev-001": {
+      "event_id": "ev-001",
+      "story_time": {"index": 1, "label": "Day 1, 08:06", "duration_min": 5},
+      "branch": "canonical",
+      "primary_plot": "pl-01",
+      "plots": ["pl-01"],
+      "plot_bindings": [{"plot": "pl-01", "step": "st1"}],
+      "primary_episode": "ep-01",
+      "episodes": ["ep-01"],
+      "cliffhanger_bridge": null,
+      "location": "lo-01",
+      "participants": ["ch-01", "ch-02"],
+      "observability": {
+        "ch-01": {"access": "full", "modality": "visual_auditory"},
+        "ch-02": {"access": "full", "modality": "visual_auditory"},
+        "ch-03": {"access": "none", "reason": "At Town Hall (lo-02)"},
+        "ch-04": {"access": "none", "reason": "At Town Hall (lo-02)"},
+        "ch-05": {"access": "none", "reason": "Not yet at the Archive"}
+      },
+      "summary": "Mira logs the charter ledger into the blue crate while Ada stalls on signing the vault transfer slip.",
+      "action": "Inside the Marrowbridge Archive, Mira Vale logs the contested 2004 harbor charter ledger and sets it inside the blue plastic crate beside the counter while Ada Bell watches closely. Because the two-signature vault protocol prevents unilateral sealing, Mira presses Ada to sign the pink transfer slip immediately. Ada stalls by pointing out a smudged harbor seal and taunting Mira about avoiding the building elevator on her stiff knee, pushing Mira to step into the corridor for a clean stamp.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ob-01",
+          "variable": "location",
+          "path": "/ob-01/state/location",
+          "dimension": "spatial",
+          "before": "desk_archive",
+          "after": "blue_crate",
+          "magnitude": 25
+        },
+        {
+          "layer": "M",
+          "entity": "ch-01",
+          "variable": "mind.beliefs.bel-ledger.value",
+          "path": "/ch-01/mind/beliefs/bel-ledger/value",
+          "dimension": "epistemic",
+          "before": "desk_archive",
+          "after": "blue_crate",
+          "magnitude": 25
+        },
+        {
+          "layer": "M",
+          "entity": "ch-02",
+          "variable": "mind.beliefs.bel-ledger.value",
+          "path": "/ch-02/mind/beliefs/bel-ledger/value",
+          "dimension": "epistemic",
+          "before": "desk_archive",
+          "after": "blue_crate",
+          "magnitude": 25
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [],
+      "causes": ["ev-003"],
+      "causal_note": "Places the ledger in the blue crate and creates the brief corridor exit Ada exploits.",
+      "reversal": false,
+      "plot_function": "baseline_custody",
+      "is_root": true,
+      "is_sink": false
+    },
+    "ev-002": {
+      "event_id": "ev-002",
+      "story_time": {"index": 2, "label": "Day 1, 08:10", "duration_min": 4},
+      "branch": "canonical",
+      "primary_plot": "pl-02",
+      "plots": ["pl-02"],
+      "plot_bindings": [{"plot": "pl-02", "step": "st1"}],
+      "primary_episode": "ep-01",
+      "episodes": ["ep-01"],
+      "cliffhanger_bridge": null,
+      "location": "lo-02",
+      "participants": ["ch-03", "ch-04"],
+      "observability": {
+        "ch-03": {"access": "full", "modality": "visual_auditory"},
+        "ch-04": {"access": "full", "modality": "visual_auditory"},
+        "ch-01": {"access": "none", "reason": "At Archive (lo-01)"},
+        "ch-02": {"access": "none", "reason": "At Archive (lo-01)"},
+        "ch-05": {"access": "none", "reason": "En route to Archive"}
+      },
+      "summary": "Sol privately warns Felix at Town Hall that reporter Lena has uncovered Mr. Gray's real identity.",
+      "action": "In a closed third-floor suite at Marrowbridge Town Hall, deputy director Sol Ardent pulls Felix Hart aside before Felix heads to the archive annex under his surveyor alias. Acting on his own paranoid misreading of a press inquiry, Sol warns Felix that reporter Lena Orr has figured out what Mr. Gray really does. Felix accepts Sol's claim as genuine without independent corroboration, adopting a third-order belief that Sol thinks Lena knows his cover even while Lena remains unaware.",
+      "state_changes": [
+        {
+          "layer": "M",
+          "entity": "ch-04",
+          "variable": "mind.beliefs.bel-sol-thinks-lena",
+          "path": "/ch-04/mind/beliefs/bel-sol-thinks-lena",
+          "dimension": "epistemic",
+          "before": null,
+          "after": {
+            "holder": "ch-04",
+            "nested_path": ["ch-04", "ch-03", "ch-05"],
+            "proposition": "Gray_is_Felix_the_spy",
+            "value": true,
+            "epistemic_status": "true_belief",
+            "confidence": "medium",
+            "origin_event": "ev-002",
+            "source_agent": "ch-03",
+            "acquisition_time": "Day 1, 08:10",
+            "branch_id": "canonical"
+          },
+          "magnitude": 50
+        }
+      ],
+      "async_messages": [],
+      "caused_by": [],
+      "causes": ["ev-004"],
+      "causal_note": "Plants Felix's third-order belief that drives his abrupt evasion of Lena in Episode 2.",
+      "reversal": false,
+      "plot_function": "mistaken_warning",
+      "is_root": true,
+      "is_sink": false
+    },
+    "ev-003": {
+      "event_id": "ev-003",
+      "story_time": {"index": 3, "label": "Day 1, 08:12", "duration_min": 6},
+      "branch": "canonical",
+      "primary_plot": "pl-01",
+      "plots": ["pl-01"],
+      "plot_bindings": [
+        {"plot": "pl-01", "step": "st2"},
+        {"plot": "pl-01", "step": "st3"}
+      ],
+      "primary_episode": "ep-01",
+      "episodes": ["ep-01", "ep-02"],
+      "cliffhanger_bridge": {
+        "split_after_episode": "ep-01",
+        "resumes_in_episode": "ep-02",
+        "withheld_outcome": "Whether an outsider stole the ledger or Ada hid it herself—and whether Ada will surrender the key.",
+        "bridge_mode": "immediate_pickup"
+      },
+      "location": "lo-01",
+      "participants": ["ch-01", "ch-02"],
+      "observability": {
+        "ch-02": {"access": "full", "modality": "visual_auditory"},
+        "ch-01": {"access": "partial", "modality": "visual_auditory", "note": "Missed relocation behind closed oak door; present for discovery and Episode 2 admission"},
+        "ch-03": {"access": "none", "reason": "At Town Hall (lo-02)"}
+      },
+      "summary": "Ada secretly locks the ledger in the oak cabinet behind Mira's back; Mira returns to an empty crate across the episode cliffhanger and Ada admits the move in Episode 2.",
+      "action": "Once the acoustic oak door latches behind Mira, Ada Bell immediately transfers the charter ledger from the blue crate into a locked oak cabinet and pockets the brass key. When Mira returns expecting the ledger in the blue crate, she lifts the lid to find it empty—cutting Episode 1 on a stark confrontation. Ten seconds later in Episode 2, before Mira can call security, Ada shows the brass key and admits she hid the volume to keep Sol's premature subpoena off it, shattering Mira's operational trust.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "lo-01",
+          "variable": "door_status",
+          "path": "/lo-01/state/door_status",
+          "dimension": "spatial",
+          "before": "open",
+          "after": "closed_latched",
+          "magnitude": 10
+        },
+        {
+          "layer": "W",
+          "entity": "ob-01",
+          "variable": "location",
+          "path": "/ob-01/state/location",
+          "dimension": "spatial",
+          "before": "blue_crate",
+          "after": "locked_cabinet",
+          "magnitude": 50
+        },
+        {
+          "layer": "W",
+          "entity": "ob-01",
+          "variable": "custodian",
+          "path": "/ob-01/state/custodian",
+          "dimension": "material",
+          "before": "ch-01",
+          "after": "ch-02",
+          "magnitude": 50
+        },
+        {
+          "layer": "W",
+          "entity": "ch-02",
+          "variable": "holding_cabinet_key",
+          "path": "/ch-02/state/holding_cabinet_key",
+          "dimension": "material",
+          "before": false,
+          "after": true,
+          "magnitude": 25
+        },
+        {
+          "layer": "M",
+          "entity": "ch-02",
+          "variable": "mind.beliefs.bel-ledger.value",
+          "path": "/ch-02/mind/beliefs/bel-ledger/value",
+          "dimension": "epistemic",
+          "before": "blue_crate",
+          "after": "locked_cabinet",
+          "magnitude": 25
+        },
+        {
+          "layer": "M",
+          "entity": "ch-01",
+          "variable": "mind.beliefs.bel-ledger.value",
+          "path": "/ch-01/mind/beliefs/bel-ledger/value",
+          "dimension": "epistemic",
+          "before": "blue_crate",
+          "after": "locked_cabinet",
+          "magnitude": 50
+        },
+        {
+          "layer": "W",
+          "entity": "ch-01",
+          "variable": "trust_in_ada",
+          "path": "/ch-01/state/trust_in_ada",
+          "dimension": "social",
+          "before": 80,
+          "after": 25,
+          "magnitude": 75
+        }
+      ],
+      "async_messages": [],
+      "caused_by": ["ev-001"],
+      "causes": ["ev-004"],
+      "causal_note": "Completes the unobserved relocation, bridges the ep-01/ep-02 cliffhanger, and raises tension in the archive right as Lena enters.",
+      "reversal": true,
+      "plot_function": "cliffhanger_and_trust_fracture",
+      "is_root": false,
+      "is_sink": false
+    },
+    "ev-004": {
+      "event_id": "ev-004",
+      "story_time": {"index": 4, "label": "Day 1, 08:20", "duration_min": 5},
+      "branch": "canonical",
+      "primary_plot": "pl-02",
+      "plots": ["pl-02"],
+      "plot_bindings": [{"plot": "pl-02", "step": "st2"}],
+      "primary_episode": "ep-02",
+      "episodes": ["ep-02"],
+      "cliffhanger_bridge": null,
+      "location": "lo-01",
+      "participants": ["ch-04", "ch-05", "ch-01"],
+      "observability": {
+        "ch-04": {"access": "full", "modality": "visual_auditory"},
+        "ch-05": {"access": "full", "modality": "visual_auditory"},
+        "ch-01": {"access": "full", "modality": "visual_auditory"},
+        "ch-03": {"access": "none", "reason": "Remains at Town Hall"}
+      },
+      "summary": "Felix abruptly evades an unsuspecting Lena inside the archive annex on Sol's mistaken warning, sparking Lena's curiosity.",
+      "action": "Having arrived at the Archive map annex under his surveyor alias, Felix Hart spots Lena Orr entering with routine elevation questions for Mr. Gray. Acting strictly on his third-order belief that Sol thinks Lena has uncovered his real identity, Felix cuts his briefing short and slips out the side exit. Lena, who still knows him solely as Mr. Gray and has no suspicion of espionage, is left bewildered by the surveyor's sudden flight and asks Mira what spooked him.",
+      "state_changes": [
+        {
+          "layer": "W",
+          "entity": "ch-04",
+          "variable": "location",
+          "path": "/ch-04/state/location",
+          "dimension": "spatial",
+          "before": "lo-02",
+          "after": "lo-01",
+          "magnitude": 10
+        },
+        {
+          "layer": "W",
+          "entity": "ch-04",
+          "variable": "evading_lena",
+          "path": "/ch-04/state/evading_lena",
+          "dimension": "social",
+          "before": false,
+          "after": true,
+          "magnitude": 50
+        },
+        {
+          "layer": "W",
+          "entity": "ch-05",
+          "variable": "puzzled_by_gray",
+          "path": "/ch-05/state/puzzled_by_gray",
+          "dimension": "epistemic",
+          "before": false,
+          "after": true,
+          "magnitude": 25
+        }
+      ],
+      "async_messages": [],
+      "caused_by": ["ev-002", "ev-003"],
+      "causes": [],
+      "causal_note": "Demonstrates how a false third-order belief produces real defensive behavior that draws an ignorant observer's attention.",
+      "reversal": false,
+      "plot_function": "paranoid_evasion_button",
+      "is_root": false,
+      "is_sink": true
+    }
+  }
+}

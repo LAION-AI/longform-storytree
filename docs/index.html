@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Long-Form StoryTree Explorer — The Red Milestone (Season 1)</title>
+<style>
+  :root {
+    --bg: #f6f5f1;
+    --surface: #ffffff;
+    --surface-2: #f1efe9;
+    --ink: #1a1f28;
+    --muted: #5a6475;
+    --border: #e1ded6;
+    --crimson: #8b1e2d;
+    --crimson-soft: #fdf2f3;
+    --indigo: #2c4380;
+    --indigo-soft: #eef2fb;
+    --teal: #0f6b64;
+    --teal-soft: #eefaf8;
+    --amber: #9c5709;
+    --amber-soft: #fef7ea;
+    --plum: #5b2d86;
+    --plum-soft: #f5effb;
+    --header-bg: #12161f;
+    --radius: 11px;
+    --shadow: 0 2px 10px rgba(18, 22, 31, 0.05);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif; line-height: 1.6; }
+
+  /* Top Bar */
+  header.topbar {
+    background: linear-gradient(125deg, #11151d 0%, #241926 55%, #162a33 100%);
+    color: #f8fafc;
+    padding: 18px 28px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    position: sticky; top: 0; z-index: 40;
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;
+  }
+  .brand h1 { margin: 0; font-size: 20px; letter-spacing: -0.015em; display: flex; align-items: center; gap: 10px; }
+  .brand .sub { font-size: 12.5px; color: rgba(248,250,252,0.72); margin-top: 2px; }
+  .top-badges { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .badge {
+    font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
+    background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.18); color: #f8fafc;
+    text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+  }
+  .badge.ok { background: rgba(16,185,129,0.18); border-color: rgba(52,211,153,0.45); color: #a7f3d0; }
+  .badge.link:hover { background: rgba(255,255,255,0.2); }
+
+  /* Main App Shell */
+  .app {
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr);
+    min-height: calc(100vh - 72px);
+  }
+  aside.sidebar {
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    padding: 18px 14px;
+    position: sticky; top: 72px; height: calc(100vh - 72px); overflow-y: auto;
+  }
+  .nav-group-label {
+    font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--muted); padding: 12px 10px 6px;
+  }
+  button.nav-btn {
+    width: 100%; text-align: left; background: transparent; border: none; border-radius: 8px;
+    padding: 9px 11px; margin: 2px 0; cursor: pointer; font-size: 13.5px; font-weight: 500;
+    color: var(--ink); display: flex; align-items: center; justify-content: space-between;
+    transition: background 0.14s, color 0.14s;
+  }
+  button.nav-btn:hover { background: var(--surface-2); }
+  button.nav-btn.active { background: var(--crimson); color: #fff; font-weight: 600; }
+  button.nav-btn .ltag {
+    font-size: 10.5px; font-weight: 700; padding: 1px 6px; border-radius: 5px;
+    background: var(--surface-2); color: var(--muted);
+  }
+  button.nav-btn.active .ltag { background: rgba(255,255,255,0.2); color: #fff; }
+
+  main.stage { padding: 26px 34px 80px; max-width: 1220px; width: 100%; }
+
+  /* Cards & Typography */
+  .panel {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 24px 28px; margin-bottom: 20px; box-shadow: var(--shadow);
+  }
+  .panel h2 { margin: 0 0 6px; font-size: 22px; letter-spacing: -0.015em; }
+  .panel h3 { margin: 18px 0 8px; font-size: 16px; color: #1f2937; }
+  .lead-muted { color: var(--muted); font-size: 14.5px; margin: 0 0 16px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .box {
+    background: var(--surface-2); border: 1px solid var(--border); border-radius: 9px; padding: 14px 16px;
+  }
+  .box h4 { margin: 0 0 6px; font-size: 14px; }
+  .box p { margin: 0; font-size: 13.5px; }
+
+  .pill {
+    display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+    margin: 0 4px 4px 0; text-transform: uppercase; letter-spacing: 0.03em;
+  }
+  .pill.crimson { background: var(--crimson-soft); color: var(--crimson); border: 1px solid #f2c8ce; }
+  .pill.indigo { background: var(--indigo-soft); color: var(--indigo); border: 1px solid #c9d6f4; }
+  .pill.teal { background: var(--teal-soft); color: var(--teal); border: 1px solid #b8e3de; }
+  .pill.amber { background: var(--amber-soft); color: var(--amber); border: 1px solid #f5d8a8; }
+  .pill.plum { background: var(--plum-soft); color: var(--plum); border: 1px solid #dec9f3; }
+  .pill.neutral { background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); }
+
+  /* Filter tabs / episode buttons */
+  .tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+  .tab {
+    border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+    padding: 6px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer;
+  }
+  .tab:hover { background: var(--surface-2); }
+  .tab.active { background: var(--indigo); color: #fff; border-color: var(--indigo); }
+
+  /* Tables */
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin: 10px 0; }
+  th, td { padding: 9px 11px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { background: var(--surface-2); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+
+  /* Entity Time Scrubber */
+  .scrubber-bar {
+    background: #141923; color: #f8fafc; border-radius: 10px; padding: 16px 20px; margin-bottom: 18px;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .scrubber-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .scrubber-bar input[type=range] { flex: 1; min-width: 200px; accent-color: #f59e0b; cursor: pointer; }
+  .cp-label { font-family: ui-monospace, monospace; font-size: 14px; font-weight: 700; color: #fbbf24; min-width: 90px; }
+
+  /* Event Swimlane */
+  .ep-lane {
+    border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin-bottom: 14px; background: var(--surface);
+  }
+  .ep-lane-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; flex-wrap: wrap; gap: 8px; }
+  .ev-card {
+    border-left: 4px solid var(--indigo); background: var(--surface-2); border-radius: 8px; padding: 12px 14px; margin-bottom: 10px;
+  }
+  .ev-card.bridge { border-left-color: #d97706; background: var(--amber-soft); }
+
+  /* Screenplay Fountain Renderer */
+  .script-controls {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+    background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-bottom: 18px;
+  }
+  .script-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .script-layout.with-overlay { grid-template-columns: minmax(0, 1.45fr) minmax(290px, 0.9fr); align-items: start; }
+  .script-paper {
+    background: #fffdf8; border: 1px solid #d9d4c7; border-radius: 8px; padding: 36px 46px;
+    font-family: "Courier Prime", "Courier New", Courier, monospace; font-size: 14.5px; line-height: 1.55;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.06); color: #15171a;
+  }
+  .sp-slug { font-weight: 700; text-transform: uppercase; margin: 22px 0 10px; letter-spacing: 0.03em; color: #111827; border-bottom: 1px dashed #ddd6c5; padding-bottom: 4px; }
+  .sp-action { margin: 8px 0; }
+  .sp-char { font-weight: 700; text-transform: uppercase; margin: 14px 0 0 28%; letter-spacing: 0.04em; color: #7f1d1d; }
+  .sp-paren { margin: 0 0 0 22%; font-style: italic; color: #4b5563; }
+  .sp-dial { margin: 0 14% 8px 16%; }
+  .sp-trans { text-align: right; font-weight: 700; text-transform: uppercase; margin: 16px 0; color: #475569; }
+  .sp-hl { background: #fef08a; border-radius: 4px; padding: 1px 4px; }
+  .overlay-box {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px;
+    font-size: 13px; position: sticky; top: 92px; max-height: calc(100vh - 110px); overflow-y: auto;
+  }
+  code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; }
+  code { background: #eceae3; padding: 1px 5px; border-radius: 4px; }
+  pre { background: #141923; color: #e2e8f0; padding: 12px 14px; border-radius: 8px; overflow-x: auto; }
+  .prose-block { white-space: pre-line; font-size: 14.5px; }
+  .loading { padding: 60px; text-align: center; color: var(--muted); font-size: 16px; }
+
+  @media (max-width: 920px) {
+    .app { grid-template-columns: 1fr; }
+    aside.sidebar { position: static; height: auto; border-right: none; border-bottom: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 4px; }
+    aside.sidebar .nav-group-label { width: 100%; }
+    button.nav-btn { width: auto; }
+    main.stage { padding: 18px 14px 60px; }
+    .grid-2, .grid-3, .script-layout.with-overlay { grid-template-columns: 1fr; }
+    .script-paper { padding: 20px 18px; }
+    .sp-char { margin-left: 14%; }
+    .sp-dial { margin: 0 4% 8px 8%; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <h1>The Red Milestone <span style="font-weight:400;opacity:0.65;">· StoryTree &amp; Screenplay Explorer</span></h1>
+    <div class="sub" id="top-subtitle">Loading validated Season 1 bundle…</div>
+  </div>
+  <div class="top-badges" id="top-badges">
+    <a class="badge link" href="GUIDE.html" target="_blank">Architecture Guide</a>
+    <a class="badge link" href="https://github.com/christophschuhmann/longform-storytree" target="_blank">GitHub Repo</a>
+  </div>
+</header>
+
+<div class="app">
+  <aside class="sidebar">
+    <div class="nav-group-label">Season Blueprint</div>
+    <button class="nav-btn active" data-view="roots"><span>Series &amp; Season Root</span><span class="ltag">L0</span></button>
+    <button class="nav-btn" data-view="expose"><span>Exposé (Season + 8 Eps)</span><span class="ltag">L1</span></button>
+    <button class="nav-btn" data-view="meta"><span>Meta &amp; Drama Plan</span><span class="ltag">L2</span></button>
+    <button class="nav-btn" data-view="plots"><span>Multi-Scope Plots</span><span class="ltag">L3</span></button>
+
+    <div class="nav-group-label">W / M / N State Graph</div>
+    <button class="nav-btn" data-view="entities"><span>Entities &amp; ToM Scrubber</span><span class="ltag">L4</span></button>
+    <button class="nav-btn" data-view="events"><span>Events &amp; Cliffhangers</span><span class="ltag">L5</span></button>
+    <button class="nav-btn" data-view="scenes"><span>Scenes &amp; Concrete Beats</span><span class="ltag">L6</span></button>
+
+    <div class="nav-group-label">Finished Screenplay</div>
+    <button class="nav-btn" data-view="screenplay"><span>HBO Screenplay Reader</span><span class="ltag">L7</span></button>
+    <button class="nav-btn" data-view="worldbible"><span>World Bible &amp; Pantheon</span><span class="ltag">Lore</span></button>
+  </aside>
+
+  <main class="stage" id="stage">
+    <div class="loading">Loading <em>The Red Milestone</em> Season 1 StoryTree…</div>
+  </main>
+</div>
+
+<script>
+const STATE = {
+  data: null,
+  view: 'roots',
+  exposeTab: 'season',
+  entityFilter: 'all',
+  entityCheckpointIdx: 0,
+  selectedEntityId: 'ch-01',
+  sceneEp: 'ep-01',
+  selectedSceneId: 'sc-001',
+  scriptEp: 'ep-01',
+  scriptHighlight: '',
+  scriptOverlay: true
+};
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function epName(epId) {
+  const ep = STATE.data.expose.episode_exposes[epId];
+  return ep ? `EP ${String(ep.episode_number).padStart(2,'0')}: ${ep.title}` : epId;
+}
+
+function entName(eid) {
+  const e = STATE.data.entities.entities[eid];
+  return e ? `${e.canonical_name} (${eid})` : eid;
+}
+
+function renderTopbar() {
+  const m = STATE.data.meta_export;
+  document.getElementById('top-subtitle').textContent =
+    `${STATE.data.series_root.title} · ${STATE.data.season_root.title} · ${m.total_events} Events · ${m.total_scenes} Scenes · ${m.total_words.toLocaleString()} Words (~${m.estimated_tokens.toLocaleString()} tok)`;
+  const badges = document.getElementById('top-badges');
+  badges.innerHTML = `
+    <span class="badge ok">Validator: ${m.validation_errors} err / ${m.validation_warnings} warn</span>
+    <span class="badge ok">G34 Anti-Cliché: Clean</span>
+    <span class="badge ok">Slop-Scan: ${m.slop_all_ok ? '22/22 OK' : 'Check'}</span>
+    <a class="badge link" href="GUIDE.html" target="_blank">Architecture Guide</a>
+    <a class="badge link" href="https://github.com/christophschuhmann/longform-storytree" target="_blank">GitHub Repo</a>
+  `;
+}
+
+function renderRoots() {
+  const sr = STATE.data.series_root;
+  const sn = STATE.data.season_root;
+  return `
+    <div class="panel">
+      <span class="pill crimson">L0 · Series Root</span>
+      <span class="pill indigo">${esc(sr.medium)}</span>
+      <span class="pill teal">${sr.planned_seasons} Planned Seasons</span>
+      <h2>${esc(sr.title)}</h2>
+      <p class="lead-muted">${esc(sr.logline)}</p>
+      <div class="grid-2">
+        <div class="box"><h4>Series Engine</h4><p>${esc(sr.series_engine)}</p></div>
+        <div class="box"><h4>Overarching Premise (PERMA)</h4><p>${esc(sr.overarching_premise)}</p></div>
+        <div class="box"><h4>Protagonist Admire (${esc(sr.protagonist_identification.protagonist_ref)})</h4><p>${esc(sr.protagonist_identification.admire)}</p></div>
+        <div class="box"><h4>Protagonist Open the Heart</h4><p>${esc(sr.protagonist_identification.open_the_heart)}</p></div>
+      </div>
+
+      <h3>Anti-Promptonym Onomastic Palette &amp; Structural Antitheses (Rule G34)</h3>
+      <div class="grid-2">
+        <div class="box">
+          <h4>Grounded Naming Palette</h4>
+          ${Object.entries(sr.onomastic_palette || {}).map(([k,v]) => `<p style="margin-bottom:6px"><strong>${esc(k.replace(/_/g,' '))}:</strong> ${esc(v)}</p>`).join('')}
+        </div>
+        <div class="box">
+          <h4>Explicit Structural Antitheses</h4>
+          <ul style="margin:0;padding-left:18px;font-size:13.5px;">
+            ${(sr.structural_antitheses || []).map(a => `<li>${esc(a)}</li>`).join('')}
+          </ul>
+        </div>
+      </div>
+
+      <h3>Executable Rules of the World (MMB-48 Guardrails)</h3>
+      <ul style="font-size:14px;">
+        ${(sr.setting.rules_of_the_world || []).map(r => `<li>${esc(r)}</li>`).join('')}
+      </ul>
+    </div>
+
+    <div class="panel">
+      <span class="pill amber">L0s · Season 1 Root</span>
+      <span class="pill indigo">${esc(sn.serialization.mode)}</span>
+      <span class="pill crimson">${sn.serialization.episode_count} Episodes</span>
+      <h2>${esc(sn.title)}</h2>
+      <p class="lead-muted"><strong>Governing Season Question:</strong> ${esc(sn.season_question)}</p>
+      <div class="grid-3">
+        <div class="box">
+          <h4>Cliffhanger Policy</h4>
+          <p>${esc(sn.serialization.cliffhanger_policy.frequency)}</p>
+          <p style="margin-top:6px;color:var(--muted)">${esc(sn.serialization.cliffhanger_policy.resolution_window)}</p>
+        </div>
+        <div class="box">
+          <h4>Pacing &amp; Transition Style</h4>
+          <p><strong>Pacing:</strong> ${esc(sn.serialization.pacing_and_density.pacing)}</p>
+          <p><strong>Density:</strong> ${esc(sn.serialization.pacing_and_density.plot_density)}</p>
+          <p><strong>Transitions:</strong> ${esc(sn.serialization.transition_style.recap_assumption)}</p>
+        </div>
+        <div class="box">
+          <h4>MMB-48 Long-Context Motifs</h4>
+          <ul style="margin:0;padding-left:16px;font-size:12.5px;">
+            ${(sn.mmb48_benchmark_plan.world_motifs_for_tom || []).map(x => `<li>${esc(x)}</li>`).join('')}
+          </ul>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderExpose() {
+  const ex = STATE.data.expose;
+  const se = ex.season_expose;
+  const eps = Object.values(ex.episode_exposes).sort((a,b) => a.episode_number - b.episode_number);
+
+  const tabs = `
+    <div class="tabs">
+      <button class="tab ${STATE.exposeTab==='season'?'active':''}" onclick="STATE.exposeTab='season';render()">Season Overview</button>
+      ${eps.map(e => `<button class="tab ${STATE.exposeTab===e.episode_id?'active':''}" onclick="STATE.exposeTab='${e.episode_id}';render()">EP ${String(e.episode_number).padStart(2,'0')}: ${esc(e.title)}</button>`).join('')}
+    </div>
+  `;
+
+  if (STATE.exposeTab === 'season') {
+    return `
+      <div class="panel">
+        <span class="pill teal">L1 · Two-Part Exposé</span>
+        <h2>Season 1 Overview &amp; Episode Exposés</h2>
+        ${tabs}
+        <div class="grid-3" style="margin-bottom:16px;">
+          <div class="box" style="border-left:4px solid var(--crimson);"><h4>Ending-First Target</h4><p>${esc(se.ending_first.ending)}</p></div>
+          <div class="box" style="border-left:4px solid var(--amber);"><h4>Irredeemable Cost</h4><p>${esc(se.ending_first.cost)}</p></div>
+          <div class="box" style="border-left:4px solid var(--indigo);"><h4>Final Closing Image</h4><p>${esc(se.ending_first.final_image)}</p></div>
+        </div>
+        <h3>Jacket Copy (Spoiler-Free)</h3>
+        <div class="box" style="margin-bottom:16px;"><p>${esc(se.jacket_copy)}</p></div>
+        <h3>Full Season Exposé (Chronological, Full Spoilers)</h3>
+        <div class="prose-block">${esc(se.season_summary_long)}</div>
+        <h3>Addressable Season Synopsis Keys</h3>
+        <table>
+          <thead><tr><th>Key</th><th>Function</th><th>Episodes</th><th>Beat Sentence</th></tr></thead>
+          <tbody>
+            ${Object.entries(se.season_synopsis).map(([k,v]) => `
+              <tr><td><code>${esc(k)}</code></td><td><span class="pill neutral">${esc(v.function)}</span></td><td>${(v.episode_window||[]).map(x=>`<code>${x}</code>`).join(' ')}</td><td>${esc(v.text)}</td></tr>
+            `).join('')}
+          </tbody>
+        </table>
+      </div>
+    `;
+  }
+
+  const ep = ex.episode_exposes[STATE.exposeTab];
+  return `
+    <div class="panel">
+      <span class="pill teal">L1 · Episode Exposé</span>
+      <span class="pill amber">${esc(ep.cliffhanger_or_button.kind)}</span>
+      <h2>Episode ${ep.episode_number}: ${esc(ep.title)}</h2>
+      ${tabs}
+      <p class="lead-muted"><strong>Episode Question:</strong> ${esc(ep.episode_question)}</p>
+      <div class="box" style="border-left:4px solid var(--crimson);margin-bottom:14px;">
+        <h4>Cold Open / Hook</h4><p>${esc(ep.cold_open_or_hook)}</p>
+      </div>
+      <div class="grid-3" style="margin-bottom:14px;">
+        <div class="box"><h4>A-Thread</h4><p>${esc(ep.a_b_c_threads.a_thread)}</p></div>
+        <div class="box"><h4>B-Thread</h4><p>${esc(ep.a_b_c_threads.b_thread)}</p></div>
+        <div class="box"><h4>C-Thread</h4><p>${esc(ep.a_b_c_threads.c_thread)}</p></div>
+      </div>
+      <h3>Full Episode Summary</h3>
+      <div class="prose-block" style="margin-bottom:16px;">${esc(ep.episode_summary_long)}</div>
+      <div class="grid-2">
+        <div class="box" style="background:var(--amber-soft);border-color:#f3d299;">
+          <h4>Cliffhanger / Button (${esc(ep.cliffhanger_or_button.kind)})</h4>
+          <p>${esc(ep.cliffhanger_or_button.description)}</p>
+          <p style="margin-top:6px;color:var(--amber);font-weight:600;">Bridges into: ${esc(ep.cliffhanger_or_button.bridges_into_episode)}</p>
+        </div>
+        <div class="box">
+          <h4>Episode Climax &amp; Transition</h4>
+          <p><strong>Climax:</strong> ${esc(ep.episode_climax)}</p>
+          <p style="margin-top:6px;"><strong>Transition:</strong> ${esc(ep.transition_to_next)}</p>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderMeta() {
+  const m = STATE.data.meta;
+  const d = STATE.data.drama_structure;
+  return `
+    <div class="panel">
+      <span class="pill plum">L2 · Meta Layer (${esc(m.version)})</span>
+      <h2>Central Dilemma, Themes &amp; Story Mind Perspectives</h2>
+      <div class="box" style="background:var(--plum-soft);border-color:#d8c2f0;margin-bottom:16px;">
+        <h4>Central Dilemma: ${esc(m.themes.central_dilemma.name)}</h4>
+        <div class="grid-2" style="margin-top:10px;">
+          <div class="box" style="background:#fff;"><h4>Horn A (The Ruthless Shortcut)</h4><p>${esc(m.themes.central_dilemma.horn_a)}</p></div>
+          <div class="box" style="background:#fff;"><h4>Horn B (Costly Human Flourishing · PERMA)</h4><p>${esc(m.themes.central_dilemma.horn_b)}</p></div>
+        </div>
+        <p style="margin-top:10px;font-size:13.5px;"><strong>Why Genuine:</strong> ${esc(m.themes.central_dilemma.why_genuine)}</p>
+      </div>
+
+      <h3>Story Mind Perspectives (THEY / I / YOU / WE / SOCIETY)</h3>
+      <div class="grid-2">
+        ${m.perspectives.map(p => `
+          <div class="box">
+            <span class="pill plum">${esc(p.throughline)}</span>
+            <h4>${esc(p.label)}</h4>
+            <p>${esc(p.stance_on_dilemma)}</p>
+          </div>
+        `).join('')}
+      </div>
+
+      <h3>Relationship Arcs</h3>
+      <table>
+        <thead><tr><th>Pair</th><th>Arc</th><th>Initial Contract</th><th>Fault Line &amp; Evolution</th></tr></thead>
+        <tbody>
+          ${m.relationship_arcs.map(r => `
+            <tr>
+              <td><strong>${esc(r.pair.join(' & '))}</strong></td>
+              <td><span class="pill teal">${esc(r.arc)}</span></td>
+              <td>${esc(r.initial_contract)}</td>
+              <td><strong>Fault:</strong> ${esc(r.fault_line)}<br><strong>Arc:</strong> ${esc(r.what_changes)}</td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <span class="pill teal">L2b · Drama Structure Plan (${esc(d.version)} · Zero Hindsight Leaks G32)</span>
+      <span class="pill indigo">Primary Lens: ${esc(d.mode.primary_lens)}</span>
+      <h2>Macro Architecture, Acts &amp; 8-Episode Rhythm</h2>
+      <p class="lead-muted">${esc(d.mode.why_this_lens)}</p>
+      <p><strong>Clock &amp; Urgency:</strong> ${esc(d.mode.clock_and_urgency)}</p>
+
+      <h3>Three Movements (Contiguous START → END)</h3>
+      <div class="grid-3">
+        ${d.acts.map(a => `
+          <div class="box" style="border-top:4px solid var(--teal);">
+            <span class="pill neutral">${esc(a.start_anchor)} → ${esc(a.end_anchor)}</span>
+            <span class="pill amber">${esc(a.escalation_pattern)}</span>
+            <h4>${esc(a.label)}</h4>
+            <p>${esc(a.governing_question)}</p>
+            <p style="margin-top:6px;color:var(--muted);">Episodes: ${a.episode_span.map(x=>`<code>${x}</code>`).join(' ')}</p>
+          </div>
+        `).join('')}
+      </div>
+
+      <h3>Per-Episode Structural Rhythm</h3>
+      <table>
+        <thead><tr><th>Episode</th><th>Lens</th><th>Escalation Engine</th><th>Closing Anchor</th><th>Deferred Multi-Season Threads</th></tr></thead>
+        <tbody>
+          ${Object.entries(d.episode_rhythm).map(([epId, r]) => `
+            <tr>
+              <td><strong>${esc(epName(epId))}</strong></td>
+              <td><code>${esc(r.episode_lens)}</code></td>
+              <td><span class="pill indigo">${esc(r.episode_escalation)}</span></td>
+              <td><span class="pill amber">${esc(r.closing_anchor_kind)}</span></td>
+              <td>${(r.deferred_threads||[]).map(t=>`<code>${t}</code>`).join(' ')}</td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+
+      <h3>5-Axis Ending Plan &amp; Honest Hero's Journey Gate</h3>
+      <div class="grid-2">
+        <div class="box">
+          <h4>5 Independent Ending Axes</h4>
+          ${Object.entries(d.ending_plan).map(([k,v]) => `<p><strong>${esc(k)}:</strong> <code>${esc(Array.isArray(v)?v.join(', '):v)}</code></p>`).join('')}
+        </div>
+        <div class="box">
+          <h4>Hero's Journey Applicability: <code>${esc(d.heros_journey.applicability)}</code></h4>
+          <p>${esc(d.heros_journey.rationale)}</p>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderPlots() {
+  const plots = STATE.data.plots.plots;
+  return `
+    <div class="panel">
+      <span class="pill indigo">L3 · Multi-Scope Causal Plots</span>
+      <h2>6 Interlocking Storylines (Screen-Time Sum = 1.00)</h2>
+      <div style="display:flex;height:22px;border-radius:8px;overflow:hidden;margin:14px 0 22px;border:1px solid var(--border);">
+        ${plots.map((p,i) => {
+          const colors = ['#8b1e2d','#2c4380','#0f6b64','#9c5709','#5b2d86','#374151'];
+          return `<div title="${esc(p.title)} (${Math.round(p.screen_time_share*100)}%)" style="width:${p.screen_time_share*100}%;background:${colors[i%colors.length]};color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;">${p.plot_id} (${Math.round(p.screen_time_share*100)}%)</div>`;
+        }).join('')}
+      </div>
+      ${plots.map(p => `
+        <div class="box" style="margin-bottom:16px;background:#fff;">
+          <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:6px;">
+            <div>
+              <span class="pill crimson">${esc(p.plot_id)}</span>
+              <span class="pill indigo">${esc(p.scope)}</span>
+              <span class="pill teal">${esc(p.type)}</span>
+              <span class="pill amber">${esc(p.outcome)}</span>
+            </div>
+            <strong>${Math.round(p.screen_time_share*100)}% share</strong>
+          </div>
+          <h3 style="margin:4px 0 8px;">${esc(p.title)}</h3>
+          <p><strong>Goal:</strong> ${esc(p.goal)} &nbsp;|&nbsp; <strong>Stakes:</strong> ${esc(p.stakes)}</p>
+          <p style="font-size:13px;color:var(--muted);"><strong>Agents:</strong> ${p.agent.map(entName).join(', ')} &nbsp;·&nbsp; <strong>Resistance:</strong> ${p.resistance.map(entName).join(', ')}</p>
+          <table>
+            <thead><tr><th>Step</th><th>Function</th><th>Intent</th><th>Causal Predecessors (<code>because</code>)</th></tr></thead>
+            <tbody>
+              ${Object.entries(p.spine).map(([sk,st]) => `
+                <tr>
+                  <td><code>${sk}</code></td>
+                  <td><span class="pill neutral">${esc(st.function)}</span></td>
+                  <td>${esc(st.intent)}</td>
+                  <td>${(st.because||[]).length ? st.because.map(b=>`<code>${b}</code>`).join(' ') : '<span style="color:var(--muted)">root</span>'}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      `).join('')}
+    </div>
+  `;
+}
+
+function renderEntities() {
+  const ents = STATE.data.entities.entities;
+  const cps = STATE.data.meta_export.checkpoints;
+  const cp = cps[STATE.entityCheckpointIdx] || 't0';
+  const folded = STATE.data.folded_states[cp] || {};
+  const list = Object.values(ents).filter(e => STATE.entityFilter === 'all' || e.type === STATE.entityFilter);
+  if (!ents[STATE.selectedEntityId]) STATE.selectedEntityId = list[0]?.entity_id || 'ch-01';
+  const cur = ents[STATE.selectedEntityId];
+  const curFold = folded[cur.entity_id] || {state: cur.state || {}, mind: cur.mind || {}};
+
+  return `
+    <div class="panel">
+      <span class="pill plum">L4 · W / M / N Entities &amp; Interactive Time-Machine</span>
+      <h2>Deterministic Fold State Inspector</h2>
+      <p class="lead-muted">Scrub across Season 1 to inspect exact folded <strong>World truth (Layer W)</strong> vs. <strong>private agent beliefs &amp; nested ToM (Layer M)</strong> at any episode boundary.</p>
+
+      <div class="scrubber-bar">
+        <div class="scrubber-row">
+          <span style="font-size:12px;text-transform:uppercase;letter-spacing:0.06em;color:#94a3b8;font-weight:700;">Timeline Checkpoint:</span>
+          <input type="range" min="0" max="${cps.length-1}" value="${STATE.entityCheckpointIdx}" oninput="STATE.entityCheckpointIdx=+this.value;render()">
+          <span class="cp-label">${cp === 't0' ? 't0 (Start)' : epName(cp)}</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:11px;color:#94a3b8;font-family:monospace;">
+          ${cps.map((c,i) => `<span style="cursor:pointer;${i===STATE.entityCheckpointIdx?'color:#fbbf24;font-weight:700;':''}" onclick="STATE.entityCheckpointIdx=${i};render()">${c}</span>`).join('')}
+        </div>
+      </div>
+
+      <div class="tabs">
+        ${['all','character','location','object','group','concept'].map(t => `<button class="tab ${STATE.entityFilter===t?'active':''}" onclick="STATE.entityFilter='${t}';render()">${t.toUpperCase()}</button>`).join('')}
+      </div>
+
+      <div style="display:grid;grid-template-columns:260px minmax(0,1fr);gap:18px;align-items:start;">
+        <div style="border:1px solid var(--border);border-radius:9px;max-height:680px;overflow-y:auto;padding:6px;">
+          ${list.map(e => {
+            const st = (folded[e.entity_id]?.state) || {};
+            const dead = st.alive === false ? ' ☠' : '';
+            return `<button class="nav-btn ${e.entity_id===cur.entity_id?'active':''}" onclick="STATE.selectedEntityId='${e.entity_id}';render()">
+              <span>${esc(e.canonical_name)}${dead}</span><span class="ltag">${esc(e.entity_id)}</span>
+            </button>`;
+          }).join('')}
+        </div>
+
+        <div class="box" style="background:#fff;">
+          <span class="pill crimson">${esc(cur.entity_id)}</span>
+          <span class="pill indigo">${esc(cur.type)}</span>
+          <span class="pill amber">State @ ${esc(cp)}</span>
+          <h3 style="margin:6px 0 4px;font-size:20px;">${esc(cur.canonical_name)}</h3>
+          <p style="font-size:13px;color:var(--muted);margin-bottom:12px;">Aliases: ${(cur.aliases||[]).join(', ') || 'none'}</p>
+
+          <div class="grid-2">
+            <div class="box" style="border-left:4px solid var(--indigo);">
+              <h4>Layer W · Folded World State (@ ${esc(cp)})</h4>
+              ${Object.entries(curFold.state || {}).map(([k,v]) => {
+                const initVal = (cur.state || {})[k];
+                const changed = JSON.stringify(initVal) !== JSON.stringify(v);
+                return `<p style="margin-bottom:5px;"><code>${esc(k)}</code>: <strong>${esc(JSON.stringify(v))}</strong> ${changed ? `<span class="pill amber">was ${esc(JSON.stringify(initVal))}</span>` : ''}</p>`;
+              }).join('')}
+            </div>
+
+            <div class="box" style="border-left:4px solid var(--plum);">
+              <h4>Layer M · Private Mind &amp; Beliefs (@ ${esc(cp)})</h4>
+              ${cur.type === 'character' ? `
+                ${Object.entries((curFold.mind||{}).beliefs || {}).map(([bk,b]) => `
+                  <div style="background:#fff;border:1px solid var(--border);border-radius:7px;padding:8px 10px;margin-bottom:8px;font-size:12.5px;">
+                    <div><code>${esc(bk)}</code> <span class="pill ${b.epistemic_status==='false_belief'?'crimson':b.epistemic_status==='true_belief'?'teal':'neutral'}">${esc(b.epistemic_status)}</span>
+                    <span class="pill indigo">Order ${(b.nested_path||[cur.entity_id]).length}</span></div>
+                    <div><strong>Path:</strong> <code>${esc((b.nested_path||[]).join(' → '))}</code></div>
+                    <div><strong>${esc(b.proposition)}</strong> = <strong>${esc(JSON.stringify(b.value))}</strong></div>
+                  </div>
+                `).join('') || '<p>No tracked belief slots.</p>'}
+                ${Object.keys((curFold.mind||{}).known_names_and_aliases || {}).length ? `
+                  <p style="font-size:12px;margin-top:8px;"><strong>Known Aliases:</strong> ${Object.entries(curFold.mind.known_names_and_aliases).map(([k,v])=>`<code>${k}</code>="${esc(v.known_as)}"`).join(' · ')}</p>
+                ` : ''}
+              ` : '<p style="color:var(--muted);">Non-cognitive world entity (Layer W only).</p>'}
+            </div>
+          </div>
+
+          ${cur.profile?.speech_signature ? `
+            <h3>Distinct Speech Signature (G25)</h3>
+            <div class="box">
+              ${Object.entries(cur.profile.speech_signature).map(([k,v]) => `<p><strong>${esc(k.replace(/_/g,' '))}:</strong> ${esc(v)}</p>`).join('')}
+            </div>
+          ` : ''}
+
+          <h3>t0 Backstory &amp; Profile</h3>
+          <ul style="font-size:13.5px;">
+            ${Object.entries(cur.profile?.backstory || {}).map(([k,v]) => `<li><code>${k}</code> (${esc(v.when||'')}) — ${esc(v.text)}</li>`).join('')}
+          </ul>
+          ${cur.arc ? `<div class="box"><strong>Arc:</strong> ${esc(cur.arc.start_state)} <strong>→</strong> ${esc(cur.arc.end_state)}</div>` : ''}
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderEvents() {
+  const evs = Object.values(STATE.data.events.events).sort((a,b) => a.story_time.index - b.story_time.index);
+  const eps = Object.values(STATE.data.expose.episode_exposes).sort((a,b) => a.episode_number - b.episode_number);
+  return `
+    <div class="panel">
+      <span class="pill amber">L5 · Causal Event DAG &amp; Multi-Episode Cliffhangers</span>
+      <h2>22 Causal Events Across 8 Episodes (7 Split-Event Cliffhanger Bridges)</h2>
+      <p class="lead-muted">Events highlighted in amber span <strong>multiple episodes</strong> (e.g. <code>["ep-01", "ep-02"]</code>) with an explicit <code>cliffhanger_bridge</code>.</p>
+      ${eps.map(ep => {
+        const list = evs.filter(e => e.primary_episode === ep.episode_id);
+        return `
+          <div class="ep-lane">
+            <div class="ep-lane-head">
+              <strong>EP ${String(ep.episode_number).padStart(2,'0')}: ${esc(ep.title)}</strong>
+              <span class="pill neutral">${list.length} event(s)</span>
+            </div>
+            ${list.map(e => {
+              const isBridge = (e.episodes||[]).length > 1;
+              return `
+                <div class="ev-card ${isBridge?'bridge':''}">
+                  <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+                    <div>
+                      <code>${e.event_id}</code>
+                      <span class="pill indigo">${esc(e.primary_plot)}</span>
+                      <span class="pill neutral">${esc(e.story_time.label)}</span>
+                      ${isBridge ? `<span class="pill amber">CLIFFHANGER BRIDGE: ${e.episodes.join(' → ')}</span>` : ''}
+                      ${e.reversal ? `<span class="pill crimson">Reversal</span>` : ''}
+                    </div>
+                    <span style="font-size:12px;color:var(--muted);">${esc(entName(e.location))}</span>
+                  </div>
+                  <p style="margin:4px 0;"><strong>${esc(e.summary)}</strong></p>
+                  <p style="font-size:13px;color:#334155;margin:4px 0;">${esc(e.action)}</p>
+                  <div style="font-size:12px;margin-top:6px;">
+                    <strong>State Changes:</strong> ${e.state_changes.map(c => `<span class="pill ${c.layer==='M'?'plum':'teal'}">${c.layer} ${esc(c.entity)}.${esc(c.variable)}: ${esc(JSON.stringify(c.before))} → ${esc(JSON.stringify(c.after))}</span>`).join(' ')}
+                  </div>
+                  ${e.cliffhanger_bridge ? `<p style="font-size:12.5px;margin:6px 0 0;color:var(--amber);"><strong>Withheld Outcome:</strong> ${esc(e.cliffhanger_bridge.withheld_outcome)}</p>` : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `;
+      }).join('')}
+    </div>
+  `;
+}
+
+function renderScenes() {
+  const scenes = Object.values(STATE.data.scenes.scenes).sort((a,b) => a.discourse_index - b.discourse_index);
+  const eps = Object.values(STATE.data.expose.episode_exposes).sort((a,b) => a.episode_number - b.episode_number);
+  const epScenes = scenes.filter(s => s.episode_id === STATE.sceneEp);
+  if (!epScenes.some(s => s.scene_id === STATE.selectedSceneId)) {
+    STATE.selectedSceneId = epScenes[0]?.scene_id || 'sc-001';
+  }
+  const sc = STATE.data.scenes.scenes[STATE.selectedSceneId];
+
+  return `
+    <div class="panel">
+      <span class="pill teal">L6 · Episode-Bound Scenes &amp; Concrete Beats</span>
+      <h2>Scene Cards, Beats, 3rd-Order ToM &amp; RFC 6902 Patches</h2>
+      <div class="tabs">
+        ${eps.map(e => `<button class="tab ${STATE.sceneEp===e.episode_id?'active':''}" onclick="STATE.sceneEp='${e.episode_id}';render()">EP ${String(e.episode_number).padStart(2,'0')}</button>`).join('')}
+      </div>
+      <div class="tabs">
+        ${epScenes.map(s => `<button class="tab ${STATE.selectedSceneId===s.scene_id?'active':''}" onclick="STATE.selectedSceneId='${s.scene_id}';render()">${s.scene_id} · ${esc(entName(s.location).split(' (')[0])}</button>`).join('')}
+      </div>
+
+      <div class="box" style="background:#fff;">
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+          <div>
+            <span class="pill crimson">${sc.scene_id}</span>
+            <span class="pill indigo">${esc(epName(sc.episode_id))} · Scene ${sc.episode_scene_index}</span>
+            <span class="pill amber">Event ${sc.primary_event}</span>
+            <span class="pill teal">Tension ${sc.tension_in} → ${sc.tension_out}</span>
+          </div>
+          <button class="tab" onclick="STATE.view='screenplay';STATE.scriptEp='${sc.episode_id}';render();syncNav()">Read in Screenplay →</button>
+        </div>
+
+        <p><strong>Location:</strong> ${esc(entName(sc.location))} &nbsp;·&nbsp; <strong>Present:</strong> ${sc.present.map(entName).join(', ')}</p>
+        <div class="grid-3" style="margin:12px 0;">
+          <div class="box"><h4>Mamet: Wants</h4><p>${esc(sc.mamet_test.who_wants_what_from_whom)}</p></div>
+          <div class="box"><h4>Mamet: If They Fail</h4><p>${esc(sc.mamet_test.what_if_they_fail)}</p></div>
+          <div class="box"><h4>Mamet: Why Now</h4><p>${esc(sc.mamet_test.why_now)}</p></div>
+        </div>
+
+        <h3>Concrete Beats &amp; RFC 6902 W/M/N Patches</h3>
+        ${sc.beats.map(b => `
+          <div class="ev-card" style="background:#faf9f6;">
+            <span class="pill indigo">${esc(b.beat_id)}</span>
+            <span class="pill neutral">${esc(b.type)}</span>
+            <p style="margin:6px 0;"><strong>${esc(b.dramatic_function)}</strong></p>
+            <p style="font-size:13.5px;">${esc(b.text)}</p>
+            <p style="font-size:13px;color:var(--muted);"><strong>Dialogue Plan:</strong> ${esc(b.dialogue_plan)}</p>
+            ${Object.entries(b.minds_delta||{}).map(([cid,md]) => (md.tom_nested||[]).map(t => `
+              <div style="background:var(--plum-soft);border:1px solid #dcc8f2;border-radius:7px;padding:8px 10px;margin:6px 0;font-size:12.5px;">
+                <span class="pill plum">ToM Order ${t.order}</span> <code>${t.path.join(' → ')}</code>: ${esc(t.content)}<br>
+                <strong>Accuracy Gap:</strong> ${esc(t.accuracy_gap)}
+              </div>
+            `).join('')).join('')}
+            ${(b.implicit_facts_planted||[]).map(f => `
+              <div style="background:var(--teal-soft);border:1px solid #bce4df;border-radius:7px;padding:8px 10px;margin:6px 0;font-size:12.5px;">
+                <span class="pill teal">Implicit QA Seed ${esc(f.fact_id)}</span> ${esc(f.content)}<br>
+                <strong>Surface Clue:</strong> ${esc(f.surface_clue)}
+              </div>
+            `).join('')}
+            <pre><code>${esc(JSON.stringify(b.changes.map(c => ({layer:c.layer, before:c.before, after:c.after, op:c.op})), null, 2))}</code></pre>
+          </div>
+        `).join('')}
+
+        <h3>Falsifiable Dialogue Specimen &amp; Voice-Swap Test (G31)</h3>
+        <div class="box">
+          ${(sc.specimen_exchange?.lines||[]).map(l => `<p style="margin-bottom:6px;"><strong>${esc(entName(l.speaker))}:</strong> "${esc(l.line)}" <span style="color:var(--muted);font-size:12.5px;">— ${esc(l.subtext)}</span></p>`).join('')}
+          <p style="margin-top:8px;color:var(--teal);font-size:13px;"><strong>Voice-Swap Test:</strong> ${esc(sc.specimen_exchange?.voice_swap_test)}</p>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function formatFountain(rawText, highlightName) {
+  const lines = rawText.split('\n');
+  let html = '';
+  let inDial = false;
+  const hl = highlightName ? highlightName.toUpperCase() : '';
+  let currentSpeaker = '';
+  for (const raw of lines) {
+    const s = raw.trim();
+    if (!s) { inDial = false; currentSpeaker = ''; continue; }
+    if (/^(INT\.|EXT\.|INT\.\/EXT\.|I\/E\.)/.test(s)) {
+      inDial = false;
+      html += `<div class="sp-slug">${esc(s)}</div>`;
+    } else if (/^(CUT TO:|SMASH TO BLACK\.|END OF EPISODE|END OF SEASON|FADE)/.test(s)) {
+      inDial = false;
+      html += `<div class="sp-trans">${esc(s)}</div>`;
+    } else if (/^[A-Z][A-Z0-9 .'\-]{1,35}(\s*\([^)]+\))?$/.test(s) && !/[.!?]$/.test(s)) {
+      inDial = true;
+      currentSpeaker = s.replace(/\s*\([^)]+\)/, '').trim();
+      const hit = hl && currentSpeaker.includes(hl);
+      html += `<div class="sp-char">${hit ? `<span class="sp-hl">${esc(s)}</span>` : esc(s)}</div>`;
+    } else if (inDial && s.startsWith('(') && s.endsWith(')')) {
+      html += `<div class="sp-paren">${esc(s)}</div>`;
+    } else if (inDial) {
+      const hit = hl && currentSpeaker.includes(hl);
+      html += `<div class="sp-dial">${hit ? `<span class="sp-hl">${esc(s)}</span>` : esc(s)}</div>`;
+    } else {
+      html += `<div class="sp-action">${esc(s)}</div>`;
+    }
+  }
+  return html;
+}
+
+function renderScreenplay() {
+  const eps = Object.values(STATE.data.expose.episode_exposes).sort((a,b) => a.episode_number - b.episode_number);
+  const allScenes = Object.values(STATE.data.scenes.scenes).sort((a,b) => a.discourse_index - b.discourse_index);
+  const filtered = STATE.scriptEp === 'ALL' ? allScenes : allScenes.filter(s => s.episode_id === STATE.scriptEp);
+  const epWords = filtered.reduce((acc, s) => acc + (STATE.data.slop_stats[s.scene_id]?.words || 0), 0);
+
+  const speakers = ['', 'CULMINEO', 'TILMAN', 'KRENN', 'BRENNER', 'NADIRA', 'MARTA', 'LUKAS', 'SABINA', 'JAKOB', 'JOST'];
+
+  return `
+    <div class="panel">
+      <span class="pill crimson">L7 · Complete HBO Prestige Screenplay (Fountain Format)</span>
+      <h2>The Red Milestone — Season 1 Scripts (${epWords.toLocaleString()} words shown)</h2>
+
+      <div class="tabs">
+        ${eps.map(e => `<button class="tab ${STATE.scriptEp===e.episode_id?'active':''}" onclick="STATE.scriptEp='${e.episode_id}';render()">EP ${String(e.episode_number).padStart(2,'0')}: ${esc(e.title)}</button>`).join('')}
+        <button class="tab ${STATE.scriptEp==='ALL'?'active':''}" onclick="STATE.scriptEp='ALL';render()">ALL 8 EPISODES</button>
+      </div>
+
+      <div class="script-controls">
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <label style="font-size:13px;font-weight:600;">Highlight Character:</label>
+          <select onchange="STATE.scriptHighlight=this.value;render()" style="padding:5px 10px;border-radius:7px;border:1px solid var(--border);font-size:13px;">
+            ${speakers.map(sp => `<option value="${sp}" ${STATE.scriptHighlight===sp?'selected':''}>${sp || '— None —'}</option>`).join('')}
+          </select>
+        </div>
+        <label style="font-size:13px;font-weight:600;cursor:pointer;display:flex;align-items:center;gap:6px;">
+          <input type="checkbox" ${STATE.scriptOverlay?'checked':''} onchange="STATE.scriptOverlay=this.checked;render()">
+          Show Latent StoryTree W/M/N Overlay
+        </label>
+      </div>
+
+      <div class="script-layout ${STATE.scriptOverlay?'with-overlay':''}">
+        <div class="script-paper">
+          ${filtered.map(sc => `
+            <div style="font-family:sans-serif;font-size:11.5px;color:#64748b;margin-top:18px;padding:4px 8px;background:#f3f0e6;border-radius:5px;display:flex;justify-content:space-between;">
+              <span><strong>${esc(epName(sc.episode_id))}</strong> · Scene ${sc.episode_scene_index} (<code>${sc.scene_id}</code>)</span>
+              <span>${STATE.data.slop_stats[sc.scene_id]?.words || 0} words · Slop: OK</span>
+            </div>
+            ${formatFountain(STATE.data.prose[sc.scene_id] || '', STATE.scriptHighlight)}
+          `).join('')}
+        </div>
+
+        ${STATE.scriptOverlay ? `
+          <div class="overlay-box">
+            <h3 style="margin:0 0 10px;font-size:15px;">Latent StoryTree W/M/N Truth</h3>
+            <p style="font-size:12px;color:var(--muted);margin-bottom:12px;">Hidden ground truth tracked beneath the raw screenplay for Multi-Hop QA &amp; MMB-48 benchmarking:</p>
+            ${filtered.map(sc => `
+              <div style="border-top:1px solid var(--border);padding-top:10px;margin-top:10px;">
+                <div><span class="pill crimson">${sc.scene_id}</span> <span class="pill neutral">${sc.primary_event}</span></div>
+                <p style="margin:4px 0;font-size:12.5px;"><strong>Function:</strong> ${esc(sc.dramatic_function)}</p>
+                ${sc.beats.flatMap(b => b.changes).map(c => `
+                  <div style="font-size:11.5px;margin:3px 0;">
+                    <span class="pill ${c.layer==='M'?'plum':'teal'}">${c.layer}</span>
+                    <code>${esc(c.entity)}.${esc(c.variable)}</code>: ${esc(JSON.stringify(c.before))} → <strong>${esc(JSON.stringify(c.after))}</strong>
+                  </div>
+                `).join('')}
+                ${sc.beats.flatMap(b => b.implicit_facts_planted||[]).map(f => `
+                  <div style="background:var(--teal-soft);padding:6px 8px;border-radius:6px;margin-top:6px;font-size:11.5px;">
+                    <strong>QA Seed (${esc(f.fact_id)}):</strong> ${esc(f.content)}
+                  </div>
+                `).join('')}
+              </div>
+            `).join('')}
+          </div>
+        ` : ''}
+      </div>
+    </div>
+  `;
+}
+
+function renderWorldBible() {
+  const md = STATE.data.world_bible_md || '';
+  const lines = md.split('\n');
+  let out = [];
+  let inTable = false;
+  let inList = false;
+  const inline = s => esc(s)
+    .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*(.*?)\*/g, '<em>$1</em>')
+    .replace(/`([^`]+)`/g, '<code>$1</code>');
+
+  for (let i = 0; i < lines.length; i++) {
+    const raw = lines[i];
+    const t = raw.trim();
+    if (inList && !t.startsWith('- ')) { out.push('</ul>'); inList = false; }
+    if (inTable && !t.startsWith('|')) { out.push('</tbody></table>'); inTable = false; }
+
+    if (!t) continue;
+    if (t === '---') { out.push('<hr style="border:none;border-top:1px solid var(--border);margin:18px 0;">'); continue; }
+    if (t.startsWith('|')) {
+      const cells = t.slice(1, -1).split('|').map(c => c.trim());
+      if (cells.every(c => /^:?-{2,}:?$/.test(c))) continue;
+      if (!inTable) {
+        inTable = true;
+        out.push('<table><thead><tr>' + cells.map(c => `<th>${inline(c)}</th>`).join('') + '</tr></thead><tbody>');
+      } else {
+        out.push('<tr>' + cells.map(c => `<td>${inline(c)}</td>`).join('') + '</tr>');
+      }
+      continue;
+    }
+    if (t.startsWith('### ')) { out.push(`<h3>${inline(t.slice(4))}</h3>`); continue; }
+    if (t.startsWith('## ')) { out.push(`<h2 style="margin-top:20px;">${inline(t.slice(3))}</h2>`); continue; }
+    if (t.startsWith('# ')) { out.push(`<h2>${inline(t.slice(2))}</h2>`); continue; }
+    if (t.startsWith('> ')) { out.push(`<div class="box" style="border-left:4px solid var(--crimson);margin:10px 0;">${inline(t.slice(2))}</div>`); continue; }
+    if (t.startsWith('- ')) {
+      if (!inList) { inList = true; out.push('<ul style="font-size:14px;">'); }
+      out.push(`<li>${inline(t.slice(2))}</li>`);
+      continue;
+    }
+    out.push(`<p>${inline(t)}</p>`);
+  }
+  if (inList) out.push('</ul>');
+  if (inTable) out.push('</tbody></table>');
+
+  return `
+    <div class="panel">
+      <span class="pill crimson">World Bible · Cosmology &amp; Pantheon</span>
+      ${out.join('\n')}
+    </div>
+  `;
+}
+
+function syncNav() {
+  document.querySelectorAll('button.nav-btn[data-view]').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.view === STATE.view);
+  });
+}
+
+function render(scrollTop = false) {
+  if (!STATE.data) return;
+  const stage = document.getElementById('stage');
+  const map = {
+    roots: renderRoots,
+    expose: renderExpose,
+    meta: renderMeta,
+    plots: renderPlots,
+    entities: renderEntities,
+    events: renderEvents,
+    scenes: renderScenes,
+    screenplay: renderScreenplay,
+    worldbible: renderWorldBible
+  };
+  stage.innerHTML = (map[STATE.view] || renderRoots)();
+  if (scrollTop) window.scrollTo({top: 0, behavior: 'instant'});
+}
+
+document.querySelectorAll('button.nav-btn[data-view]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    STATE.view = btn.dataset.view;
+    syncNav();
+    render(true);
+  });
+});
+
+fetch('data/red_milestone_s01.json')
+  .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+  .then(data => {
+    STATE.data = data;
+    renderTopbar();
+    render();
+  })
+  .catch(err => {
+    document.getElementById('stage').innerHTML =
+      `<div class="panel"><h2>Could not load Explorer bundle</h2><p>${esc(err.message)}</p><p>If viewing locally via <code>file://</code>, serve <code>docs/</code> via <code>python3 -m http.server</code> or open the live GitHub Pages URL.</p></div>`;
+  });
+</script>
+</body>
+</html>

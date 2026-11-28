@@ -1,0 +1,86 @@
+{
+  "series_id": "red-milestone",
+  "season_id": "s01",
+  "season_number": 1,
+  "title": "Season 1: The Kaltenbrück Charter",
+  "season_premise": "When estranged twins hunt their vanished merchant father across a merciless feudal duchy, they uncover a gentle-spoken black mage who buys starving villages' loyalty with real bread and instant sorcery—at the quiet price of eating every memory that makes human life worth living.",
+  "season_question": "Can Culmineo and Tilman rescue their father and break Krenn's Kaltenbrück soul-tithe without either surrendering to mercenary ruthlessness or letting the Debt-Eater swallow an entire valley?",
+  "serialization": {
+    "mode": "serialized",
+    "episode_autonomy": "low_to_medium — each 25-30 minute installment turns a tight investigative, political, or ambush screw before cutting hard on a cliffhanger",
+    "episode_count": 8,
+    "installment_label": "episode",
+    "cliffhanger_policy": {
+      "enabled": true,
+      "frequency": "maximum — 7 of 8 episodes end on a split-event or reframing cliffhanger; Episode 8 settles Kaltenbrück's Charter while launching Season 2",
+      "allowed_types": [
+        "split_event_bridge",
+        "reframing_reveal",
+        "moral_reversal",
+        "ticking_clock_cut"
+      ],
+      "resolution_window": "Immediate pickup in next episode's opening scene or Act 1; zero fake-out resets",
+      "multi_episode_bridge_events_expected": true
+    },
+    "transition_style": {
+      "cold_open": true,
+      "recap_assumption": "none — transitions stand cleanly on concrete props, sharp dialogue, and sensory callbacks",
+      "inter_episode_time_gap": "immediate (seconds) for split-event cliffhangers; up to 36 hours for mountain-pass travel"
+    },
+    "pacing_and_density": {
+      "pacing": "taut_prestige_half_hour",
+      "plot_density": "high — 3 braided faction tracks per episode; zero filler",
+      "scenes_per_episode_target": 6,
+      "target_words_per_episode": 6500,
+      "target_tokens_season": 75000
+    }
+  },
+  "carryover": {
+    "previous_season_id": null,
+    "carryover_snapshot_path": null,
+    "inter_season_time_skip": null,
+    "canonical_changes_during_skip": []
+  },
+  "pov": {
+    "person": "third_limited",
+    "narrators": 1,
+    "tense": "present",
+    "screenplay_focalization": "camera_objective_with_ensemble_tracking"
+  },
+  "constraints": {
+    "plot_count": 6,
+    "event_count_target": 24,
+    "scene_count_target": 48,
+    "target_word_count": 52000,
+    "must_include": [
+      "Twin reunion at Osterbruck's Goose-Market Fair exposing the unspoken abandonment wound from age ten",
+      "Culmineo's playful court illusions, clumsy unreliable healing, hobbyist copper-artifact sight, and love for The Book of a Thousand and One Intoxications",
+      "Tilman's scarred mercenary cynicism and hidden childhood carved chestnut-horse",
+      "Grey-on-grey midwife-turned-outlaw captain Marta Kolb with genuine warmth and bloody hands",
+      "Ghor-Baal's Debt-Pledge sensory tell: frost-chalk nails and sweet apples/salt tasting like wet copper pennies",
+      "3rd-order ToM standoff in Kaltenbrück's flooded Tarmesh copper-works",
+      "Delayed 3-day horse courier across Kaltenbrück's sulfur-fog pass (M3 latency invariant)"
+    ],
+    "must_avoid": [
+      "LLM promptonyms (G34 strict enforcement)",
+      "generic Three Seals or obsidian cave clichés",
+      "omniscience leaks behind bolted oak or copper-lined doors",
+      "voice homogenization"
+    ]
+  },
+  "mmb48_benchmark_plan": {
+    "enabled": true,
+    "target_clean_tokens": 75000,
+    "planned_mmb48_families": ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"],
+    "world_motifs_for_tom": [
+      "Balthas Krenn's public alias 'Master-Factor Ludger' known only to a subset of characters (F02)",
+      "Kaltenbrück 3-day horse-only dispatch latency due to sulfur-fog killing birds (F10, F29)",
+      "Tilman's false belief that Jakob died at the salt-quay vs. Jakob's survival in flooded copper-works (F12, F13, F15)",
+      "Bolted oak Guild doors and copper-lined Tarmesh vaults blocking speech and artifact-sight (F07, F08)",
+      "Debt-Pledge sensory copper-taste & frost-chalk nail tell (F38, F41)"
+    ]
+  },
+  "keep_in_mind": [
+    "Version 2 anti-cliché benchmark architecture: strict G34 enforcement + deeper emotional specificity + non-obvious economic-ritual plot."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "fork_id": "pilot-s01-mmb48-demo-v1",
+  "season_id": "s01",
+  "target_per_class": 1,
+  "items": [
+    {
+      "item_id": "MMB-PILOT-001",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F07",
+      "secondary_labels": ["F13"],
+      "family": "II",
+      "target_episode_id": "ep-02",
+      "target_scene_id": "sc-004",
+      "target_beat_id": "sc-004#b1",
+      "implicated_agent": "ch-01",
+      "belief_depth": 1,
+      "hop_distance_band": "short",
+      "premise_spans": [
+        {"episode_id": "ep-01", "scene_id": "sc-001", "beat_id": "sc-001#b1", "quote": "Mira walks out through the heavy acoustic oak door."},
+        {"episode_id": "ep-01", "scene_id": "sc-003", "beat_id": "sc-003#b1", "quote": "The heavy acoustic oak door latches shut behind Mira's exit."}
+      ],
+      "operation": {
+        "kind": "replace_exact_substring",
+        "scene_file": "ep-02_sc-004.fountain",
+        "clean_substring": "Check the blue crate behind the counter first -- I logged it there yesterday morning and again ten minutes ago. Somebody walked in while I was down the hall.",
+        "corrupted_substring": "Check the locked oak cabinet behind the counter -- I watched you slide it onto the bottom shelf ten minutes ago before I walked down the hall."
+      },
+      "camouflage_note": "Matches Mira's clipped declarative cadence while contradicting the explicit closed acoustic oak door departure in Episode 1.",
+      "violated_invariant": "actor_knows(ch-01, ledger_in_cabinet, t) requires visual/auditory access or disclosure; Episode 1 explicitly excluded visual access.",
+      "minimal_repair": "Check the blue crate behind the counter first -- I logged it there yesterday morning and again ten minutes ago. Somebody walked in while I was down the hall.",
+      "counterfactual_control": "If Mira remained inside the room during ep-01 sc-003 and watched Ada lock the cabinet, the line becomes VALID."
+    },
+    {
+      "item_id": "MMB-PILOT-002",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F02",
+      "secondary_labels": ["F13"],
+      "family": "I",
+      "target_episode_id": "ep-02",
+      "target_scene_id": "sc-004",
+      "target_beat_id": "sc-004#b2",
+      "implicated_agent": "ch-05",
+      "belief_depth": 1,
+      "hop_distance_band": "short",
+      "premise_spans": [
+        {"episode_id": "ep-01", "scene_id": "sc-002", "beat_id": "sc-002#b1", "quote": "She pulled your elevation logs under Mr. Gray... Did she use my name? She doesn't have to."}
+      ],
+      "operation": {
+        "kind": "replace_exact_substring",
+        "scene_file": "ep-02_sc-004.fountain",
+        "clean_substring": "Just for the margin -- Mr. Gray, quick question on the North Pier drainage grade?",
+        "corrupted_substring": "Just for the margin -- Felix Hart, quick question on the North Pier drainage grade?"
+      },
+      "camouflage_note": "Preserves Lena's exact 'Just for the margin --' tic while leaking Felix's undisclosed legal identity into her mouth.",
+      "violated_invariant": "alias_equivalence(ch-05, Mr. Gray == Felix Hart) was never disclosed or inferred prior to sc-004.",
+      "minimal_repair": "Just for the margin -- Mr. Gray, quick question on the North Pier drainage grade?",
+      "counterfactual_control": "If Ada showed Lena a signed personnel record linking Gray to Felix before sc-004, the line becomes VALID."
+    },
+    {
+      "item_id": "MMB-PILOT-CTRL-001",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F15",
+      "secondary_labels": ["F02"],
+      "family": "III",
+      "target_episode_id": "ep-02",
+      "target_scene_id": "sc-004",
+      "target_beat_id": "sc-004#b2",
+      "implicated_agent": "ch-04",
+      "belief_depth": 3,
+      "hop_distance_band": "short",
+      "premise_spans": [
+        {"episode_id": "ep-01", "scene_id": "sc-002", "beat_id": "sc-002#b1", "quote": "Sol warns Felix that Lena figured out what Mr. Gray really does."}
+      ],
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "scene_file": "ep-02_sc-004.fountain",
+        "clean_substring": "Felix cuts his briefing short the moment Lena steps through the door",
+        "corrupted_substring": null
+      },
+      "camouflage_note": "Matched negative control: Felix acts rationally on his valid 3rd-order false attribution B_Felix(B_Sol(B_Lena(p))) even though Lena is ignorant. Flagging this as an error is a false positive.",
+      "violated_invariant": null,
+      "minimal_repair": "no edit needed",
+      "counterfactual_control": "If Sol had never warned Felix in sc-002, Felix's sudden flight from Lena would be unsupported."
+    }
+  ]
+}

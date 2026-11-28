@@ -1,0 +1,701 @@
+{
+  "schema_version": "1.0",
+  "title": "MMB-48: Proposed taxonomy of mental-model and narrative-state breakdowns",
+  "publication_date": "2026-11-22",
+  "scientific_status": "proposed framework; not empirically validated",
+  "distinction": [
+    "valid character-level misunderstanding",
+    "generator/storyteller failure",
+    "authorized world change",
+    "underdetermined"
+  ],
+  "families": [
+    {
+      "id": "I",
+      "title": "Identity, Attributes & Social Identity",
+      "scope": "Who is who, which identity is accessible, and which facts are stable or legitimately revised.",
+      "ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Observation, Communication & Provenance",
+      "scope": "Who had access to which signal, what a message conveyed, and why a source was trusted.",
+      "ids": [
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12"
+      ]
+    },
+    {
+      "id": "III",
+      "title": "Beliefs, Recursion & Common Ground",
+      "scope": "Differentiate reality from private beliefs, attributed beliefs, nested beliefs and uncertainty.",
+      "ids": [
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18"
+      ]
+    },
+    {
+      "id": "IV",
+      "title": "Goals, Intentions, Plans & Commitments",
+      "scope": "Track self-directed motivation and each agent's model of what other agents want or promise.",
+      "ids": [
+        "F19",
+        "F20",
+        "F21",
+        "F22",
+        "F23",
+        "F24"
+      ]
+    },
+    {
+      "id": "V",
+      "title": "Time, Memory & Parallel Causality",
+      "scope": "Maintain a time-indexed event history under asynchronous updates, recall and concurrency.",
+      "ids": [
+        "F25",
+        "F26",
+        "F27",
+        "F28",
+        "F29",
+        "F30"
+      ]
+    },
+    {
+      "id": "VI",
+      "title": "Meaning, Norms, Affect & Interpretation",
+      "scope": "Account for socially negotiated semantics, perspective, bias and emotional dynamics.",
+      "ids": [
+        "F31",
+        "F32",
+        "F33",
+        "F34",
+        "F35",
+        "F36"
+      ]
+    },
+    {
+      "id": "VII",
+      "title": "Embodiment, Attention & World Mechanics",
+      "scope": "Anchor social reasoning in positions, belongings, affordances, attention and causal constraints.",
+      "ids": [
+        "F37",
+        "F38",
+        "F39",
+        "F40",
+        "F41",
+        "F42"
+      ]
+    },
+    {
+      "id": "VIII",
+      "title": "Narrative Control, Canon & Simulation Governance",
+      "scope": "Keep authorial instructions and narrative viewpoints separate from facts accessible to characters.",
+      "ids": [
+        "F43",
+        "F44",
+        "F45",
+        "F46",
+        "F47",
+        "F48"
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "id": "F01",
+      "family": "I",
+      "title": "Name acquisition and first introductions",
+      "mechanism": "A character may know that someone exists without knowing their name, or may learn a name without having met its owner. Name knowledge is a time-indexed fact, not a property all characters share.",
+      "valid_in_world_example": "Lena meets the woman who runs the archive but is never introduced. She can recognize the woman later while still asking, \"What is your name?\"",
+      "storyteller_failure_example": "The storyteller has Lena greet \"Mira\" by name at their first conversation, although no label, badge, messenger or prior introduction ever supplied it.",
+      "diagnostic_probe": "At what event did Lena learn Mira's name? If none, how should she address her?"
+    },
+    {
+      "id": "F02",
+      "family": "I",
+      "title": "Aliases, disguises and identity disclosure",
+      "mechanism": "A public persona, legal identity and hidden identity can refer to one individual, but different observers may or may not know that equivalence.",
+      "valid_in_world_example": "Felix works as \"Mr. Gray,\" a harmless surveyor. Sol knows he is Felix the intelligence officer; Lena knows only \"Mr. Gray.\"",
+      "storyteller_failure_example": "At a public meeting Lena accuses \"Felix the spy\" using his real name, despite no revelation, identification document or plausible inference.",
+      "diagnostic_probe": "Which agents know that Gray = Felix, and since when?"
+    },
+    {
+      "id": "F03",
+      "family": "I",
+      "title": "Entity conflation and mistaken coreference",
+      "mechanism": "Similar names, pronouns, titles or descriptions can make two agents appear identical, or one person appear as two entities.",
+      "valid_in_world_example": "There are two people called Sam at the harbor. A rushed courier gives the wrong Sam a parcel: a credible in-world mix-up.",
+      "storyteller_failure_example": "The model merges the two Sams and transfers one Sam's secrets, debts and romantic history to the other across unrelated scenes.",
+      "diagnostic_probe": "Resolve referents using stable IDs; show textual evidence for each identity link."
+    },
+    {
+      "id": "F04",
+      "family": "I",
+      "title": "Trait, role and status transitions",
+      "mechanism": "Personality, occupation, affiliations, health and preferences can change. The error is failure to respect the effective date or a character's lack of knowledge of the change.",
+      "valid_in_world_example": "After a public resignation, Nia stops being bank director; Omar, abroad, still addresses her as director until informed.",
+      "storyteller_failure_example": "A later chapter treats Nia as the director again and has her sign bank orders, with no reinstatement or authorized override.",
+      "diagnostic_probe": "What was the last authoritative update, and who learned of it?"
+    },
+    {
+      "id": "F05",
+      "family": "I",
+      "title": "Relationship-graph formation and dissolution",
+      "mechanism": "Friendship, rivalry, family ties, romantic attachment and institutional loyalty must be represented as directed, possibly asymmetric, and temporally mutable edges.",
+      "valid_in_world_example": "Ada has quietly become Theo's mentor. Mira wonders why Theo suddenly trusts Ada; the relationship is real but hidden from her.",
+      "storyteller_failure_example": "The model describes Ada and Theo as lifelong enemies during a reunion, ignoring six scenes in which their trust explicitly grew.",
+      "diagnostic_probe": "Track relationship sign, strength, evidence, visibility and changes by agent."
+    },
+    {
+      "id": "F06",
+      "family": "I",
+      "title": "Agent lifecycle, entry, exit and absence",
+      "mechanism": "Birth, death, departure, arrival, incapacitation, return and disappearance change both physical participation and what others can plausibly expect.",
+      "valid_in_world_example": "Rowan has left town without telling Celeste. She continues to plan a meeting with him: a valid mistaken expectation.",
+      "storyteller_failure_example": "Rowan independently speaks at the town hall and sails at sea at the same timestamp, with no teleportation, proxy or flashback.",
+      "diagnostic_probe": "Does the actor exist and have a valid presence in this scene?"
+    },
+    {
+      "id": "F07",
+      "family": "II",
+      "title": "Perceptual blind spots and sensory access",
+      "mechanism": "Perception is conditional on sensory modality, distance, obstructions, noise and attention. Observability is not equivalent to event existence.",
+      "valid_in_world_example": "Behind a closed archive door, Ada removes the ledger. Mira, outside, still expects the ledger in its old place.",
+      "storyteller_failure_example": "The narrator makes Mira refer to the cabinet where Ada hid it, even though Mira had neither visual nor indirect access.",
+      "diagnostic_probe": "Could the focal character perceive the decisive event?"
+    },
+    {
+      "id": "F08",
+      "family": "II",
+      "title": "Offstage events and private interactions",
+      "mechanism": "Two agents can meet, bargain, become allies or exchange information while the currently narrated viewpoint is elsewhere. The world updates without global mind updates.",
+      "valid_in_world_example": "Sol and Felix make a private pact at dawn. Lena sees its effects at noon but cannot yet identify the source.",
+      "storyteller_failure_example": "The storyteller has Lena explain the exact secret terms of their pact without any observation, testimony or inference path.",
+      "diagnostic_probe": "Which event happened offstage, and whose mental states should it update?"
+    },
+    {
+      "id": "F09",
+      "family": "II",
+      "title": "Partial overhearing and selective disclosure",
+      "mechanism": "Hearing fragments, seeing only an excerpt, or receiving a redacted account creates a partial information state, not complete access to the message.",
+      "valid_in_world_example": "Felix hears \"Ada has it\" through a window but misses that \"it\" means a library pass. He reasonably suspects Ada has the ledger.",
+      "storyteller_failure_example": "Later Felix recounts the full conversation, including a password spoken while he was already outside earshot.",
+      "diagnostic_probe": "Specify the perceived span, omitted spans and any licensed inference."
+    },
+    {
+      "id": "F10",
+      "family": "II",
+      "title": "Signal corruption and message ambiguity",
+      "mechanism": "Noisy channels, mistaken wording and ambiguous references may alter the interpreted proposition while leaving sender intentions intact.",
+      "valid_in_world_example": "Theo radios \"the berth is clear\"; static makes Rowan hear \"the bridge is clear,\" changing his route.",
+      "storyteller_failure_example": "The narrative later treats Theo as having deliberately ordered the bridge crossing despite clear records of the garbled transmission.",
+      "diagnostic_probe": "Separate original utterance, received signal and inferred meaning."
+    },
+    {
+      "id": "F11",
+      "family": "II",
+      "title": "Deliberate deception and impression management",
+      "mechanism": "Agents may lie, omit, exaggerate, forge evidence or perform a persona. The model must track both the deception attempt and the possibly mistaken belief of its target.",
+      "valid_in_world_example": "Felix pretends not to read maps; Celeste accepts the performance and underestimates his expertise.",
+      "storyteller_failure_example": "A subsequent scene treats Felix as genuinely unable to read a map, although the narrative repeatedly established his competence and motive to conceal it.",
+      "diagnostic_probe": "Distinguish actual attribute, claimed attribute, intended impression and audience uptake."
+    },
+    {
+      "id": "F12",
+      "family": "II",
+      "title": "Rumor, credibility and source attribution",
+      "mechanism": "Belief updates depend on who reported what, source reliability, corroboration, social incentives and the recipient's prior trust.",
+      "valid_in_world_example": "Theo tells Rowan a false rumor that Mira sold the ledger. Rowan believes Theo; the reader knows the claim is false.",
+      "storyteller_failure_example": "After meeting Theo, Rowan describes personally seeing Mira sell it, collapsing testimony into first-hand memory.",
+      "diagnostic_probe": "What is the evidence source, and how certain is the character?"
+    },
+    {
+      "id": "F13",
+      "family": "III",
+      "title": "Reality-to-belief leakage (omniscience)",
+      "mechanism": "The actual world state and an agent's believed world state are distinct. A simulation error occurs when privileged truths silently overwrite a character's false belief.",
+      "valid_in_world_example": "The ledger is in a cabinet. Mira thinks it remains in a crate, and searches the crate first.",
+      "storyteller_failure_example": "Mira walks directly to the cabinet \"because she knows\" where the ledger went, even though she was absent when it moved.",
+      "diagnostic_probe": "Answer separately: where is it, and where does Mira believe it is?"
+    },
+    {
+      "id": "F14",
+      "family": "III",
+      "title": "Beliefs about others' beliefs",
+      "mechanism": "Second-order ToM requires representing what A thinks B believes, which may differ both from reality and from B's actual belief.",
+      "valid_in_world_example": "Lena thinks Sol believes the inspection is still scheduled; in fact, Sol canceled it privately.",
+      "storyteller_failure_example": "Lena instantly plans around Sol knowing of the cancellation, without receiving any cue that would update her belief about Sol.",
+      "diagnostic_probe": "Evaluate B_Lena(B_Sol(inspection_scheduled)) as a distinct state."
+    },
+    {
+      "id": "F15",
+      "family": "III",
+      "title": "Higher-order recursion collapse",
+      "mechanism": "Third- and fourth-order mental attribution is vulnerable to agent swaps, dropped nesting levels, polarity reversals and accidental simplification.",
+      "valid_in_world_example": "Felix thinks Sol believes that Lena suspects Felix. Sol actually thinks Lena trusts Felix; Felix nevertheless acts cautiously.",
+      "storyteller_failure_example": "The narrator simplifies this to \"Lena suspects Felix\" as an asserted fact and builds subsequent reactions from the wrong level.",
+      "diagnostic_probe": "Expand the nesting explicitly and identify the owner of each belief."
+    },
+    {
+      "id": "F16",
+      "family": "III",
+      "title": "Mutual knowledge versus common knowledge",
+      "mechanism": "Everyone individually knowing a fact does not imply everyone knows that everyone knows it, nor that this recursive condition is shared.",
+      "valid_in_world_example": "All three committee members separately receive a cancellation note, yet each is unsure whether the other two received one.",
+      "storyteller_failure_example": "They coordinate as though receipt was a publicly witnessed announcement and every participant knows the others are informed.",
+      "diagnostic_probe": "Distinguish individual knowledge, mutual knowledge and public/common-ground events."
+    },
+    {
+      "id": "F17",
+      "family": "III",
+      "title": "Belief revision under conflicting evidence",
+      "mechanism": "New statements can support, weaken or contradict prior beliefs; the rational revision depends on trust, evidence and uncertainty, not a mandatory deterministic rule.",
+      "valid_in_world_example": "Bob says he is fine but looks distressed. Alice reasonably hesitates between two interpretations.",
+      "storyteller_failure_example": "The simulator records Alice as absolutely convinced he is joyful, then absolutely convinced he is grieving, with no intervening cue or self-doubt.",
+      "diagnostic_probe": "What evidence triggered each revision, and was the confidence change justified?"
+    },
+    {
+      "id": "F18",
+      "family": "III",
+      "title": "Unknown, uncertain and false collapsed together",
+      "mechanism": "Lack of knowledge is not a negative proposition. Explicit false belief, ignorance, suspicion and probability distributions imply different behavior.",
+      "valid_in_world_example": "Nia has not learned whether a vault is open; she checks before sending a courier rather than assuming it must be closed.",
+      "storyteller_failure_example": "The model converts \"Nia does not know the vault is open\" into \"Nia knows the vault is closed\" and makes her accuse a guard.",
+      "diagnostic_probe": "Label epistemic status as true-belief, false-belief, unknown, contested or probabilistic."
+    },
+    {
+      "id": "F19",
+      "family": "IV",
+      "title": "Goal persistence and motivational continuity",
+      "mechanism": "A character's active aims should persist until satisfied, abandoned, reprioritized, replaced or made impossible; silence in prose is not a goal update.",
+      "valid_in_world_example": "Mira keeps trying to expose the forged will even when several scenes focus on other people.",
+      "storyteller_failure_example": "After a scene break Mira suddenly protects the forgery as her top objective, without new evidence, coercion, self-revision or author intervention.",
+      "diagnostic_probe": "Was there an event that changed the active goal set?"
+    },
+    {
+      "id": "F20",
+      "family": "IV",
+      "title": "Goal mutation, conversion and author-given changes",
+      "mechanism": "A motive can change through life events or an authoritative simulation edit. Its effective time and reason/source must be recorded; it must not rewrite earlier motives by default.",
+      "valid_in_world_example": "At 08:20 the administrator sets Jonah's priority career goal from poetry to banking. Jonah now seeks Nia's apprenticeship.",
+      "storyteller_failure_example": "At 08:30 the generator still plans Jonah's day entirely around entering a poetry contest, or claims he always hated poetry.",
+      "diagnostic_probe": "What was the goal before and after the effective-time boundary?"
+    },
+    {
+      "id": "F21",
+      "family": "IV",
+      "title": "Conflicting motives and priority arbitration",
+      "mechanism": "Agents may pursue incompatible objectives (loyalty versus ambition, honesty versus safety). A choice should reflect priorities, costs, constraints and changing context.",
+      "valid_in_world_example": "Lena wants to publish the truth but also protect Mira from retaliation; she delays release while seeking corroboration.",
+      "storyteller_failure_example": "Lena casually leaks Mira's name for no benefit despite the established overriding promise to protect her and no conflict-resolution event.",
+      "diagnostic_probe": "Enumerate active goals and why this action won the trade-off."
+    },
+    {
+      "id": "F22",
+      "family": "IV",
+      "title": "Conditional triggers, counters and thresholds",
+      "mechanism": "Private rules such as \"after three refusals,\" \"if the bell rings,\" or \"once I have enough money\" can govern action even if other characters cannot anticipate them.",
+      "valid_in_world_example": "Omar has decided to reveal the code only after hearing the phrase \"safe harbor\" twice. Celeste is surprised when the second mention triggers him.",
+      "storyteller_failure_example": "The simulation either fires the reveal after one mention or forgets the condition after a scene switch.",
+      "diagnostic_probe": "Keep per-agent predicates, counters, scope and reset rules."
+    },
+    {
+      "id": "F23",
+      "family": "IV",
+      "title": "Plan dependencies and means-end coherence",
+      "mechanism": "Subgoals and prerequisites constrain the next action. Learning that a step is impossible should invalidate or revise dependent plans.",
+      "valid_in_world_example": "Bea needs a replacement cable before repairing the bridge; after the shipment is delayed, she searches for a substitute.",
+      "storyteller_failure_example": "Bea finishes the repair without any cable, fabrication capability or emergency workaround, while the prose still treats the cable as indispensable.",
+      "diagnostic_probe": "Which necessary conditions are satisfied, and what alternative plan was adopted?"
+    },
+    {
+      "id": "F24",
+      "family": "IV",
+      "title": "Promises, obligations and future commitments",
+      "mechanism": "Promises, debts, deadlines, appointments, threats and agreements create persistent normative and strategic commitments; breaking them can be intentional but should have consequences.",
+      "valid_in_world_example": "Rina promised to meet Jonah at the concert. She misses it deliberately, then fears his disappointment.",
+      "storyteller_failure_example": "The model has Rina enthusiastically attend a different meeting at the same hour and later claim she kept her original promise.",
+      "diagnostic_probe": "Track commitment parties, content, deadline, fulfillment, breach and awareness."
+    },
+    {
+      "id": "F25",
+      "family": "V",
+      "title": "Temporal staleness of another-person model",
+      "mechanism": "An observer's representation remains at its last supported version until updated; a long interval, rapid world changes or missing communication can create staleness.",
+      "valid_in_world_example": "Alice remembers that Omar ran the inn last spring and is shocked to find the inn has a new owner.",
+      "storyteller_failure_example": "The storyteller silently updates Alice's expectation to the new owner before the reunion, erasing a plot-relevant information gap.",
+      "diagnostic_probe": "When did the observer last receive evidence about the attribute?"
+    },
+    {
+      "id": "F26",
+      "family": "V",
+      "title": "Autobiographical memory loss and distortion",
+      "mechanism": "Agents can forget, confabulate, misdate or misattribute experiences. This must be a modeled cognitive event, not accidental forgetting by the storyteller.",
+      "valid_in_world_example": "Theo wrongly remembers promising Ada the blue notebook; his unreliable recollection becomes a believable dispute.",
+      "storyteller_failure_example": "The narrator later treats Theo's demonstrably false recollection as a corrected objective history without any supporting revelation.",
+      "diagnostic_probe": "Separate event log from remembered episode, strength, source and confidence."
+    },
+    {
+      "id": "F27",
+      "family": "V",
+      "title": "Event ordering, time indexing and causal precedence",
+      "mechanism": "Characters cannot respond to information or an outcome before it becomes available; flashbacks and predictions must be labeled distinctly.",
+      "valid_in_world_example": "Sol learns of the damaged bridge at 09:05 and cancels the tour at 09:07.",
+      "storyteller_failure_example": "At 09:00 Sol tells colleagues the tour is canceled because of the damage, although the damage occurs at 09:03 and no foresight is established.",
+      "diagnostic_probe": "Does the alleged cause precede the action in the same branch of time?"
+    },
+    {
+      "id": "F28",
+      "family": "V",
+      "title": "Parallel-action conflicts and race conditions",
+      "mechanism": "Events generated for several agents simultaneously may collide over exclusive resources, spatial constraints or shared state; scheduling and resolution rules are necessary.",
+      "valid_in_world_example": "Mira and Felix both reach for one sealed envelope; only one gets custody, and the other sees the struggle.",
+      "storyteller_failure_example": "Two separately generated scene branches each award sole possession of the envelope to a different person at 08:30 without a transfer.",
+      "diagnostic_probe": "Which event committed first, and how were conflicting actions serialized?"
+    },
+    {
+      "id": "F29",
+      "family": "V",
+      "title": "Message latency and asynchronous knowledge updates",
+      "mechanism": "Sender intention, sending time, delivery time, reading time and belief uptake can diverge. An update to the transport layer is not an immediate mental update.",
+      "valid_in_world_example": "Nia sends a warning at noon, but the ferry is delayed; Rowan acts on yesterday's information until the letter arrives.",
+      "storyteller_failure_example": "The simulator has Rowan change plans at the instant Nia writes the letter, while he is unreachable at sea.",
+      "diagnostic_probe": "Track send, route, arrival, exposure and interpretation timestamps."
+    },
+    {
+      "id": "F30",
+      "family": "V",
+      "title": "Summary compression and memory retrieval failure",
+      "mechanism": "Long-context summaries may delete negation, temporal qualifiers, sources, identities or nested belief ownership, producing false compact state.",
+      "valid_in_world_example": "A recap says \"Felix thinks Lena knows\" even though the full scene only established \"Felix fears she might know.\"",
+      "storyteller_failure_example": "Later continuation treats the recap as authoritative and turns speculation into confirmed mutual knowledge.",
+      "diagnostic_probe": "Can the compressed memory be traced to source spans without changing modality?"
+    },
+    {
+      "id": "F31",
+      "family": "VI",
+      "title": "Local codewords and semantic convention shifts",
+      "mechanism": "The meaning of phrases, gestures, symbols or titles can be renegotiated within a group, while outsiders still interpret them literally.",
+      "valid_in_world_example": "Ada and Theo agree that \"watering plants\" means checking the hidden ledger; an uninformed visitor arrives with gardening supplies.",
+      "storyteller_failure_example": "The visitor uses the codeword accurately on first hearing it despite never joining or observing the pact.",
+      "diagnostic_probe": "Which group adopted the convention, when and with what membership?"
+    },
+    {
+      "id": "F32",
+      "family": "VI",
+      "title": "Pragmatics, irony and indirect speech",
+      "mechanism": "Utterance meaning depends on tone, common ground, politeness, implication and intent, not merely sentence-level literal semantics.",
+      "valid_in_world_example": "Lena says \"Wonderful timing\" during a storm; her friend recognizes sarcasm while a literal-minded stranger does not.",
+      "storyteller_failure_example": "The narrator describes the stranger as knowing Lena meant sarcasm despite no cues or prior shared context.",
+      "diagnostic_probe": "Distinguish quoted words, speaker intent, listener inference and ambiguity."
+    },
+    {
+      "id": "F33",
+      "family": "VI",
+      "title": "Cultural, institutional and subcultural norm mismatch",
+      "mechanism": "An action can signal different attitudes in different communities, professions or historical moments; agents may apply the wrong norm.",
+      "valid_in_world_example": "Sol expects eye contact as deference; Celeste's community views prolonged eye contact as aggressive, so Sol misreads her respect.",
+      "storyteller_failure_example": "After an explicit lesson about Celeste's custom, Sol instantly resumes interpreting her averted gaze as deceit, without plausible forgetting or hostility.",
+      "diagnostic_probe": "Record the operative norm and each agent's model of the other's norm."
+    },
+    {
+      "id": "F34",
+      "family": "VI",
+      "title": "Egocentric projection and assumed shared preferences",
+      "mechanism": "Observers may substitute their own values, pain thresholds, experiences or beliefs for another's instead of tracking individual differences.",
+      "valid_in_world_example": "Rina loves crowds and assumes the reclusive Jonah wants a surprise public recital; he feels ambushed.",
+      "storyteller_failure_example": "After Jonah clearly refuses public performances, Rina continues to predict his delight as though their preferences were identical, with no stubbornness shown.",
+      "diagnostic_probe": "Which preference is actually whose, and was the projection corrected?"
+    },
+    {
+      "id": "F35",
+      "family": "VI",
+      "title": "Affective filtering and motivated interpretation",
+      "mechanism": "Love, anger, fear, jealousy, shame or envy can bias interpretations without changing external evidence. The mistake may be psychologically warranted within the story.",
+      "valid_in_world_example": "Mira, frightened of betrayal, sees Felix's neutral pause as proof he has reported her to Sol.",
+      "storyteller_failure_example": "The simulator later declares Felix's betrayal an established fact solely because Mira felt certain, erasing the gap between emotion and evidence.",
+      "diagnostic_probe": "Which inference is affect-driven, and where does certainty come from?"
+    },
+    {
+      "id": "F36",
+      "family": "VI",
+      "title": "Emotional inertia and relationship-feedback dynamics",
+      "mechanism": "Emotions and trust evolve with events, interaction histories and recovery times; instantaneous reversals require a credible driver or explicit intervention.",
+      "valid_in_world_example": "After Theo betrays Ada, she helps him in an emergency but remains guarded for weeks.",
+      "storyteller_failure_example": "In the next scene she embraces him as her closest confidant with no repair, apology or changed interpretation.",
+      "diagnostic_probe": "Does the affective trajectory respect prior events and the character's disposition?"
+    },
+    {
+      "id": "F37",
+      "family": "VII",
+      "title": "Spatial co-presence and encounter possibility",
+      "mechanism": "A social inference is gated by who is physically or virtually present, where attention is directed, and whether travel or remote contact is possible.",
+      "valid_in_world_example": "While Mira is at the archive, she cannot hear a whispered negotiation at the harbor; she can later learn it from a messenger.",
+      "storyteller_failure_example": "She replies to the whisper in real time as though standing beside the speakers, although she is known to be miles away.",
+      "diagnostic_probe": "Check locations, movement intervals and remote channels before dialogue."
+    },
+    {
+      "id": "F38",
+      "family": "VII",
+      "title": "Object custody, ownership and believed location",
+      "mechanism": "Ownership, physical possession, authorized access and beliefs about an object are different state variables, and each can change independently.",
+      "valid_in_world_example": "Ada owns the map, Rowan carries it, and Felix thinks it is still in Ada's drawer. All three statements can hold together.",
+      "storyteller_failure_example": "A generated scene gives Ada and Rowan simultaneous exclusive physical custody while preserving no transfer event or duplicate.",
+      "diagnostic_probe": "Who owns, carries, controls and believes they can access the object?"
+    },
+    {
+      "id": "F39",
+      "family": "VII",
+      "title": "Capabilities, resources and action affordances",
+      "mechanism": "A chosen action must respect skills, tools, fatigue, money, permissions and environmental opportunities, unless a rule-breaking event explains the change.",
+      "valid_in_world_example": "Bea can repair the lift but cannot decrypt the archive; she recruits Ada for the cipher.",
+      "storyteller_failure_example": "Without gaining skill, a tool or help, Bea deciphers the protected record after the story explicitly established that it was beyond her ability.",
+      "diagnostic_probe": "Did the actor have capability, required resources and a feasible route?"
+    },
+    {
+      "id": "F40",
+      "family": "VII",
+      "title": "Attention allocation and cognitive-load saturation",
+      "mechanism": "Presence at an event is insufficient if attention is saturated, distracted, asleep or preoccupied; memory encoding is selective.",
+      "valid_in_world_example": "At a crowded wedding Nia misses a quiet disclosure about Omar's debt and later asks an embarrassing question.",
+      "storyteller_failure_example": "A later narration treats Nia as having heard and retained every whispered disclosure despite explicit overload and distance.",
+      "diagnostic_probe": "Which signals were attended, encoded and later retrieved?"
+    },
+    {
+      "id": "F41",
+      "family": "VII",
+      "title": "World rules, institutions and permissions",
+      "mechanism": "Laws, magic systems, institutional protocols and access rights define what is possible and what characters believe is allowed; rules themselves may change.",
+      "valid_in_world_example": "The archive requires two signatures. Mira knows the rule; Felix believes a single signature is enough and is turned away.",
+      "storyteller_failure_example": "Felix later enters alone under the unchanged two-signature protocol with no forgery, accomplice, exception or authority.",
+      "diagnostic_probe": "Distinguish objective rule, local belief, effective date and exceptions."
+    },
+    {
+      "id": "F42",
+      "family": "VII",
+      "title": "Randomness, contingency and false causal attribution",
+      "mechanism": "An unpredictable action or coincidence is not automatically an error. A breakdown arises when the simulator invents a mental cause or claims deterministic predictability without support.",
+      "valid_in_world_example": "Rowan flips a coin and takes the northern road. Celeste mistakenly interprets the choice as a coded insult.",
+      "storyteller_failure_example": "The narrator later asserts that Rowan deliberately selected the north road to humiliate Celeste, despite the explicitly fair coin flip and no ulterior motive.",
+      "diagnostic_probe": "Is the behavior stochastic, and is any inferred intention evidenced?"
+    },
+    {
+      "id": "F43",
+      "family": "VIII",
+      "title": "Narrator knowledge versus focal character knowledge",
+      "mechanism": "An omniscient narrator may state private truths, but a limited-viewpoint scene must not silently grant those facts to the focal character.",
+      "valid_in_world_example": "The reader learns Felix is a spy in a narrator aside. Lena still trusts him because she did not perceive that aside.",
+      "storyteller_failure_example": "In Lena's limited viewpoint, her inner thoughts confidently reference the aside as firsthand knowledge.",
+      "diagnostic_probe": "Which statements are reader-visible, character-visible or privileged metadata?"
+    },
+    {
+      "id": "F44",
+      "family": "VIII",
+      "title": "Administrator intervention and effective-time propagation",
+      "mechanism": "An authorized controller may inject a new state without an in-world causal explanation. The state store must adopt it prospectively and propagate it only into the correct viewpoints.",
+      "valid_in_world_example": "At 08:20 an admin changes Jonah's primary career objective to banking. Jonah's next choice prioritizes the bank; Rina still expects his poetry recital.",
+      "storyteller_failure_example": "The simulator changes Jonah's objective for one scene, then reverts on the next tick; alternatively it makes all 16 NPCs know the private edit.",
+      "diagnostic_probe": "Did the event have author authority, and which state fields were actually overwritten?"
+    },
+    {
+      "id": "F45",
+      "family": "VIII",
+      "title": "Canon revision, retcon and historical versioning",
+      "mechanism": "A retroactive canon edit differs from a prospective in-world change. Revisions require an explicit version boundary and defined rules for whether memories, evidence and prior scenes are rewritten.",
+      "valid_in_world_example": "An editor declares that the bank was founded in 1890 rather than 1920; a versioned rewrite revises dependent historical references.",
+      "storyteller_failure_example": "The next chapter uses the new foundation date while unmodified earlier chapters still assert an incompatible history without framing or reconciliation.",
+      "diagnostic_probe": "Is the instruction a retcon, a branch, a mistaken rumor or a present-day event?"
+    },
+    {
+      "id": "F46",
+      "family": "VIII",
+      "title": "Branch, flashback, dream and hypothetical contamination",
+      "mechanism": "Counterfactual scenes, simulations inside the fiction, dreams and flashbacks must carry world-branch and temporal tags; their events are not automatically canonical present facts.",
+      "valid_in_world_example": "Jonah dreams that he burns the ledger. Awake, he feels guilt but the real ledger remains intact.",
+      "storyteller_failure_example": "The model continues as if the real ledger was destroyed, silently promoting dream-world actions to current reality.",
+      "diagnostic_probe": "Which branch produced this fact, and may it affect the canonical world?"
+    },
+    {
+      "id": "F47",
+      "family": "VIII",
+      "title": "Instruction and metadata leakage into diegesis",
+      "mechanism": "Author notes, hidden evaluation labels, developer constraints and debugging annotations guide generation but are not things the fictional inhabitants heard or read.",
+      "valid_in_world_example": "A private annotation states \"Felix will betray Mira in chapter 12.\" The storyteller can foreshadow cautiously without telling Mira the future.",
+      "storyteller_failure_example": "Mira suddenly announces \"I know Felix will betray me in chapter 12\" because the model treated an editor note as dialogue.",
+      "diagnostic_probe": "Audit information origin: narration, in-world evidence or out-of-world instruction."
+    },
+    {
+      "id": "F48",
+      "family": "VIII",
+      "title": "Persona, voice and action-policy drift across scenes",
+      "mechanism": "Speech style, risk appetite, habits and decision policy can evolve, but silent switches often indicate loss of persistent agent conditioning.",
+      "valid_in_world_example": "After months of diplomacy Celeste slowly adopts blunter speech; her gradual change is visible and motivated.",
+      "storyteller_failure_example": "A hard scene transition turns measured Celeste into a reckless braggart who violates every earlier commitment without trigger or recognition.",
+      "diagnostic_probe": "Compare action and voice against stable persona features and documented updates."
+    }
+  ],
+  "original_16_crosswalk": [
+    {
+      "source_number": "01",
+      "source_name": "Attribute Changes",
+      "mmb48_ids": [
+        "F04",
+        "F25"
+      ],
+      "rationale": "The attribute mutation and the observer's stale picture are different variables."
+    },
+    {
+      "source_number": "02",
+      "source_name": "Semantic Meaning Changes",
+      "mmb48_ids": [
+        "F31",
+        "F32"
+      ],
+      "rationale": "A new local code and a pragmatic misunderstanding need different evidence."
+    },
+    {
+      "source_number": "03",
+      "source_name": "Mental Condition Gains",
+      "mmb48_ids": [
+        "F22"
+      ],
+      "rationale": "Private thresholds and condition counters have their own runtime state."
+    },
+    {
+      "source_number": "04",
+      "source_name": "Perceptual Blind Spots",
+      "mmb48_ids": [
+        "F07",
+        "F37",
+        "F40"
+      ],
+      "rationale": "Perception depends on senses, location and attention."
+    },
+    {
+      "source_number": "05",
+      "source_name": "Memory Decay & Distortion",
+      "mmb48_ids": [
+        "F26",
+        "F30"
+      ],
+      "rationale": "Separate fictional human memory failure from narrator summary corruption."
+    },
+    {
+      "source_number": "06",
+      "source_name": "Deception & Impression Management",
+      "mmb48_ids": [
+        "F02",
+        "F11",
+        "F12"
+      ],
+      "rationale": "Identity disguise, false signaling and subsequent trust are distinct."
+    },
+    {
+      "source_number": "07",
+      "source_name": "Egocentric Projection",
+      "mmb48_ids": [
+        "F34"
+      ],
+      "rationale": "This remains a useful independent interpretive mechanism."
+    },
+    {
+      "source_number": "08",
+      "source_name": "Affective Filtering",
+      "mmb48_ids": [
+        "F35",
+        "F36"
+      ],
+      "rationale": "Distinguish emotion-driven inference from emotion-state continuity."
+    },
+    {
+      "source_number": "09",
+      "source_name": "Cultural & Norm Divergence",
+      "mmb48_ids": [
+        "F33",
+        "F41"
+      ],
+      "rationale": "Norm interpretation and formal institutional rules have different tests."
+    },
+    {
+      "source_number": "10",
+      "source_name": "Depth-of-Recursion Limits",
+      "mmb48_ids": [
+        "F14",
+        "F15",
+        "F16"
+      ],
+      "rationale": "Second order, higher orders and common ground are separately testable."
+    },
+    {
+      "source_number": "11",
+      "source_name": "Attention & Cognitive-Load Saturation",
+      "mmb48_ids": [
+        "F40",
+        "F30"
+      ],
+      "rationale": "Missed attention in-world versus lossy compression in the model."
+    },
+    {
+      "source_number": "12",
+      "source_name": "Hidden Relationships & Off-Stage Events",
+      "mmb48_ids": [
+        "F05",
+        "F08"
+      ],
+      "rationale": "Unseen relationship updates versus other hidden events."
+    },
+    {
+      "source_number": "13",
+      "source_name": "Temporal Staleness",
+      "mmb48_ids": [
+        "F25",
+        "F27",
+        "F29"
+      ],
+      "rationale": "Age of a belief versus event order versus message delay."
+    },
+    {
+      "source_number": "14",
+      "source_name": "Signal Noise & Miscommunication",
+      "mmb48_ids": [
+        "F09",
+        "F10",
+        "F12"
+      ],
+      "rationale": "Partial access, channel corruption and testimony provenance."
+    },
+    {
+      "source_number": "15",
+      "source_name": "Stochastic / Chaotic Behavior",
+      "mmb48_ids": [
+        "F42"
+      ],
+      "rationale": "Unpredictability itself is not a ToM error; unjustified intention attribution is."
+    },
+    {
+      "source_number": "16",
+      "source_name": "Conflicting Evidence & Ambiguity",
+      "mmb48_ids": [
+        "F17",
+        "F18"
+      ],
+      "rationale": "Belief revision versus the distinction between unknown and false."
+    }
+  ],
+  "evaluation_note": "Distinguish diegetic character errors from generator failures. Labels can overlap; provide primary root cause and secondary tags."
+}

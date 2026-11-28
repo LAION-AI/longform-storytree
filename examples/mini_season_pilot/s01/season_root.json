@@ -1,0 +1,65 @@
+{
+  "series_id": "marrowbridge-ledger",
+  "season_id": "s01",
+  "season_number": 1,
+  "title": "Season 1 Pilot: Closed Doors",
+  "season_premise": "Treating paper proof as safer than human trust costs Mira her closest ally before the audit even begins.",
+  "season_question": "Will Mira recover the charter ledger before Sol's audit seals the archive, and at what cost to her bond with Ada?",
+  "serialization": {
+    "mode": "serialized",
+    "episode_autonomy": "medium — each episode turns on a concrete operational confrontation while tightening one continuous audit clock",
+    "episode_count": 2,
+    "installment_label": "episode",
+    "cliffhanger_policy": {
+      "enabled": true,
+      "frequency": "Episode 1 ends on a split-event cliffhanger bridge picked up immediately in Episode 2; Episode 2 closes on an ironic button/reveal",
+      "allowed_types": ["split_event_bridge", "reframing_reveal", "button"],
+      "resolution_window": "Immediate cold-open pickup in the following episode",
+      "multi_episode_bridge_events_expected": true
+    },
+    "transition_style": {
+      "cold_open": false,
+      "recap_assumption": "none — Episode 2 resumes the exact physical moment Episode 1 cut on",
+      "inter_episode_time_gap": "seconds across the split-event cliffhanger"
+    },
+    "pacing_and_density": {
+      "pacing": "taut_prestige",
+      "plot_density": "high — two tightly braided threads across all scenes with zero filler",
+      "scenes_per_episode_target": 2,
+      "target_words_per_episode": 900,
+      "target_tokens_season": 2400
+    }
+  },
+  "carryover": {
+    "previous_season_id": null,
+    "carryover_snapshot_path": null,
+    "inter_season_time_skip": null,
+    "canonical_changes_during_skip": []
+  },
+  "pov": {
+    "person": "third_limited",
+    "narrators": 1,
+    "tense": "present",
+    "screenplay_focalization": "camera_objective"
+  },
+  "constraints": {
+    "plot_count": 2,
+    "event_count_target": 4,
+    "scene_count_target": 3,
+    "target_word_count": 1800,
+    "must_include": ["Unobserved ledger relocation (F07/F13 control)", "3rd-order ToM chain B_Felix(B_Sol(B_Lena(Gray=Felix))) (F15)", "Split-event cliffhanger bridging ep-01 and ep-02"],
+    "must_avoid": ["Omniscience leaks", "Voice homogenization"]
+  },
+  "mmb48_benchmark_plan": {
+    "enabled": true,
+    "target_clean_tokens": 2400,
+    "planned_mmb48_families": ["I", "II", "III"],
+    "world_motifs_for_tom": [
+      "Closed oak archive door blocking Mira's perception",
+      "Felix Hart operating publicly under surveyor alias Mr. Gray"
+    ]
+  },
+  "keep_in_mind": [
+    "This 2-episode pilot is a compact, fully validated structural fixture demonstrating all Long-Form StoryTree and MMB-48 mechanics."
+  ]
+}

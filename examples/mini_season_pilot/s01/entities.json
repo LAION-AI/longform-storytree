@@ -1,0 +1,463 @@
+{
+  "season_id": "s01",
+  "control": {
+    "canon_version": 1,
+    "active_branch": "canonical",
+    "admin_edits": {}
+  },
+  "entities": {
+    "ch-01": {
+      "entity_id": "ch-01",
+      "type": "character",
+      "canonical_name": "Mira Vale",
+      "aliases": ["The Archivist"],
+      "salience": "major",
+      "plots": ["pl-01"],
+      "profile": {
+        "demographics": {"age": "39", "role": "Chief Archivist, Marrowbridge Port"},
+        "ruling_passion": "No public record altered or hidden on her watch.",
+        "internal_conflict": "Enforce transparent chain-of-custody protocol vs. trust the mentor who trained her.",
+        "off_cliche_interests": {
+          "i01": {"text": "Restores antique brass marine barometers on Sunday mornings."},
+          "i02": {"text": "Refuses elevators after a 2016 ferry-lift stall, taking stairs even with a bad left knee."}
+        },
+        "speech_signature": {
+          "sentence_shape": "Short declarative imperatives; clips adjectives; cites exact dates.",
+          "vocabulary_domain": "Bookkeeping, stamps, signatures, maritime dockets.",
+          "verbal_tic": "Repeats an incorrect date or figure verbatim before correcting it.",
+          "never_says": "Never uses therapeutic language like 'space' or 'feelings'.",
+          "under_stress": "Drops volume and switches to formal surnames."
+        },
+        "backstory": {
+          "b01": {"text": "Her father lost his dock pension in 2004 when a paper manifest disappeared during a strike.", "when": "2004", "tags": ["wound"]},
+          "b02": {"text": "She believes an uncorrupted public log is the only shield working families have.", "when": "standing", "tags": ["belief"]}
+        }
+      },
+      "relationships": {
+        "ch-02": {
+          "kind": "mentor_colleague",
+          "valence": 80,
+          "visibility": "public",
+          "what_they_want": "Ada's counter-signature to seal the charter ledger in the vault.",
+          "what_they_think_other_thinks": "Believes Ada respects her procedural rigor unconditionally.",
+          "never_say_to_them": "Fears Ada once looked away during the 2004 audit.",
+          "notes": {"r01": {"text": "Ada trained Mira in the basement archive for six years."}}
+        },
+        "ch-03": {
+          "kind": "institutional_adversary",
+          "valence": -65,
+          "visibility": "public",
+          "what_they_want": "Keep Sol's auditors out of unlogged originals.",
+          "what_they_think_other_thinks": "Knows Sol regards her as an annoying clerk.",
+          "never_say_to_them": "Admits how understaffed her vault room actually is.",
+          "notes": {"r01": {"text": "Sol tried to freeze archive funding last autumn."}}
+        }
+      },
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Physical location ID", "dimension": "spatial", "domain": ["lo-01", "lo-02"], "init": "lo-01"},
+        "trust_in_ada": {"kind": "scalar", "description": "Operational trust in Ada Bell", "dimension": "social", "range": [0, 100], "init": 80},
+        "alive": {"kind": "bool", "description": "Actor lifecycle flag", "dimension": "physiological", "init": true}
+      },
+      "state": {"location": "lo-01", "trust_in_ada": 80, "alive": true},
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-02": {"knows_name": true, "known_as": "Ada Bell", "knows_real_identity": true, "learned_at": "t0"},
+          "ch-04": {"knows_name": true, "known_as": "Mr. Gray", "knows_real_identity": false, "learned_at": "t0"},
+          "ch-05": {"knows_name": true, "known_as": "Lena Orr", "knows_real_identity": true, "learned_at": "t0"}
+        },
+        "beliefs": {
+          "bel-ledger": {
+            "holder": "ch-01",
+            "nested_path": ["ch-01"],
+            "proposition": "ob-01.location",
+            "value": "desk_archive",
+            "epistemic_status": "true_belief",
+            "confidence": "high",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          }
+        },
+        "goals": {
+          "g-01": {"proposition": "Lock the harbor charter ledger inside the two-signature vault", "priority": 1, "status": "active", "effective_time": "t0", "source": "self"}
+        },
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {"ch-02": {"emotion": "trusting_respect", "intensity": "high", "since": "t0"}},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Relies unconditionally on Ada's partnership inside the Archive.",
+        "end_state": "Confronts Ada's secret relocation and operates in guarded isolation."
+      }
+    },
+    "ch-02": {
+      "entity_id": "ch-02",
+      "type": "character",
+      "canonical_name": "Ada Bell",
+      "aliases": ["Senior Archivist"],
+      "salience": "major",
+      "plots": ["pl-01"],
+      "profile": {
+        "demographics": {"age": "58", "role": "Senior Archivist, Marrowbridge Port"},
+        "ruling_passion": "Protect living people over pristine paperwork.",
+        "internal_conflict": "Honor Mira's transparent authority vs. hide the ledger unilaterally before Sol seizes it.",
+        "off_cliche_interests": {
+          "i01": {"text": "Keeps a betting ledger on harbor fog delays with retired tug captains."},
+          "i02": {"text": "Collects discontinued railway timetables."}
+        },
+        "speech_signature": {
+          "sentence_shape": "Measured, wry compound sentences that pivot late.",
+          "vocabulary_domain": "Weather, old harbor folklore, kitchen idioms.",
+          "verbal_tic": "Answers urgent demands with a calm procedural side-question.",
+          "never_says": "Never apologizes for a deliberate move.",
+          "under_stress": "Becomes dryly sarcastic and slows her delivery."
+        },
+        "backstory": {
+          "b01": {"text": "Watched three honest clerks get subpoenaed and fired in 2011 for leaving paper trails open.", "when": "2011", "tags": ["wound"]},
+          "b02": {"text": "Concluded that only physical custody, not signatures, stops Town Hall.", "when": "standing", "tags": ["belief"]}
+        }
+      },
+      "relationships": {
+        "ch-01": {
+          "kind": "protege_boss",
+          "valence": 70,
+          "visibility": "public",
+          "what_they_want": "Keep Mira out of Sol's legal crosshairs.",
+          "what_they_think_other_thinks": "Knows Mira expects total procedural transparency.",
+          "never_say_to_them": "Believes Mira's rigidity will get both of them indicted.",
+          "notes": {"r01": {"text": "Recommended Mira for Chief Archivist two years ago."}}
+        }
+      },
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Physical location ID", "dimension": "spatial", "domain": ["lo-01", "lo-02"], "init": "lo-01"},
+        "holding_cabinet_key": {"kind": "bool", "description": "Carries brass cabinet key", "dimension": "material", "init": false},
+        "alive": {"kind": "bool", "description": "Actor lifecycle flag", "dimension": "physiological", "init": true}
+      },
+      "state": {"location": "lo-01", "holding_cabinet_key": false, "alive": true},
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-01": {"knows_name": true, "known_as": "Mira Vale", "knows_real_identity": true, "learned_at": "t0"}
+        },
+        "beliefs": {
+          "bel-ledger": {
+            "holder": "ch-02",
+            "nested_path": ["ch-02"],
+            "proposition": "ob-01.location",
+            "value": "desk_archive",
+            "epistemic_status": "true_belief",
+            "confidence": "high",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          }
+        },
+        "goals": {
+          "g-01": {"proposition": "Keep the harbor charter ledger out of Sol's subpoena reach", "priority": 1, "status": "active", "effective_time": "t0", "source": "self"}
+        },
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {"ch-01": {"emotion": "protective_worry", "intensity": "moderate", "since": "t0"}},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Hides her unilateral move behind procedural stalling.",
+        "end_state": "Openly defends keeping the cabinet key despite losing Mira's trust."
+      }
+    },
+    "ch-03": {
+      "entity_id": "ch-03",
+      "type": "character",
+      "canonical_name": "Sol Ardent",
+      "aliases": ["Deputy Director Ardent"],
+      "salience": "major",
+      "plots": ["pl-01", "pl-02"],
+      "profile": {
+        "demographics": {"age": "51", "role": "Town Hall Deputy Director"},
+        "ruling_passion": "Keep the municipal bond rating intact at any ethical price.",
+        "internal_conflict": "Contain the archive scandal quietly vs. protect his covert operative Felix.",
+        "off_cliche_interests": {
+          "i01": {"text": "Breeds competitive homing pigeons on the municipal roof."},
+          "i02": {"text": "Counts footsteps between offices to time hallway ambushes."}
+        },
+        "speech_signature": {
+          "sentence_shape": "Smooth, clipped corporate euphemisms layered over blunt threats.",
+          "vocabulary_domain": "Municipal bonds, exposure, liabilities, containment.",
+          "verbal_tic": "Calls people by first name only when warning them.",
+          "never_says": "Never admits a mistake without shifting blame to timing.",
+          "under_stress": "Switches to rapid-fire yes/no questions."
+        },
+        "backstory": {
+          "b01": {"text": "Survived a 2015 port insolvency probe by sacrificing his deputy.", "when": "2015", "tags": ["wound"]},
+          "b02": {"text": "Assumes every reporter already knows twice as much as they print.", "when": "standing", "tags": ["belief"]}
+        }
+      },
+      "relationships": {
+        "ch-04": {
+          "kind": "handler_asset",
+          "valence": 10,
+          "visibility": "secret",
+          "what_they_want": "Felix to stay quiet and locate the ledger discreetly.",
+          "what_they_think_other_thinks": "Knows Felix distrusts municipal bureaucrats.",
+          "never_say_to_them": "Would burn Felix's cover immediately if bonds dipped.",
+          "notes": {"r01": {"text": "Worked with Felix Hart during a 2021 port inquiry."}}
+        }
+      },
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Physical location ID", "dimension": "spatial", "domain": ["lo-01", "lo-02"], "init": "lo-02"},
+        "alive": {"kind": "bool", "description": "Actor lifecycle flag", "dimension": "physiological", "init": true}
+      },
+      "state": {"location": "lo-02", "alive": true},
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-04": {"knows_name": true, "known_as": "Felix Hart", "knows_real_identity": true, "learned_at": "t0"},
+          "ch-05": {"knows_name": true, "known_as": "Lena Orr", "knows_real_identity": true, "learned_at": "t0"}
+        },
+        "beliefs": {
+          "bel-lena-knows-gray": {
+            "holder": "ch-03",
+            "nested_path": ["ch-03", "ch-05"],
+            "proposition": "Gray_is_Felix_the_spy",
+            "value": true,
+            "epistemic_status": "false_belief",
+            "confidence": "medium",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          }
+        },
+        "goals": {
+          "g-01": {"proposition": "Contain the charter scandal and prevent Lena from exposing Felix", "priority": 1, "status": "active", "effective_time": "t0", "source": "self"}
+        },
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {"ch-05": {"emotion": "paranoid_hostility", "intensity": "moderate", "since": "t0"}},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Mistakenly convinced Lena has uncovered Felix's alias.",
+        "end_state": "Unintentionally triggers Felix's panic in front of Lena."
+      }
+    },
+    "ch-04": {
+      "entity_id": "ch-04",
+      "type": "character",
+      "canonical_name": "Felix Hart",
+      "aliases": ["Mr. Gray"],
+      "salience": "major",
+      "plots": ["pl-02"],
+      "profile": {
+        "demographics": {"age": "42", "role": "Covert intelligence officer posing as surveyor Mr. Gray"},
+        "ruling_passion": "Never leave a verified footprint inside a civilian jurisdiction.",
+        "internal_conflict": "Finish locating the ledger for Sol vs. abort contact the instant his cover seems blown.",
+        "off_cliche_interests": {
+          "i01": {"text": "Sketches bridge truss geometry on coffee napkins."},
+          "i02": {"text": "Drinks lukewarm black tea because hot cups leave rings on maps."}
+        },
+        "speech_signature": {
+          "sentence_shape": "Polite, slightly under-stressed questions that deflect attention onto the room.",
+          "vocabulary_domain": "Sightlines, elevations, drainage grades, exits.",
+          "verbal_tic": "Says 'fair enough' whenever ending a topic abruptly.",
+          "never_says": "Never volunteers biographical details.",
+          "under_stress": "Cuts sentences to three words and moves toward the nearest exit."
+        },
+        "backstory": {
+          "b01": {"text": "Lost an asset in Antwerp when he ignored a handler's early burn warning.", "when": "2019", "tags": ["wound"]},
+          "b02": {"text": "Treats any second-hand cover warning as actionable until disproven.", "when": "standing", "tags": ["belief"]}
+        }
+      },
+      "relationships": {
+        "ch-03": {
+          "kind": "client_handler",
+          "valence": -15,
+          "visibility": "secret",
+          "what_they_want": "Clean extraction once the ledger is located.",
+          "what_they_think_other_thinks": "Believes Sol panics easily around local press.",
+          "never_say_to_them": "Knows Sol's audit numbers don't add up either.",
+          "notes": {"r01": {"text": "Operates publicly in Marrowbridge solely as surveyor Mr. Gray."}}
+        }
+      },
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Physical location ID", "dimension": "spatial", "domain": ["lo-01", "lo-02"], "init": "lo-02"},
+        "evading_lena": {"kind": "bool", "description": "Actively avoiding contact with Lena Orr", "dimension": "social", "init": false},
+        "alive": {"kind": "bool", "description": "Actor lifecycle flag", "dimension": "physiological", "init": true}
+      },
+      "state": {"location": "lo-02", "evading_lena": false, "alive": true},
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-03": {"knows_name": true, "known_as": "Sol Ardent", "knows_real_identity": true, "learned_at": "t0"},
+          "ch-05": {"knows_name": true, "known_as": "Lena Orr", "knows_real_identity": true, "learned_at": "t0"}
+        },
+        "beliefs": {},
+        "goals": {
+          "g-01": {"proposition": "Locate the charter ledger while preserving the Mr. Gray alias", "priority": 1, "status": "active", "effective_time": "t0", "source": "self"}
+        },
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {"ch-05": {"emotion": "neutral_caution", "intensity": "low", "since": "t0"}},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Confident his Mr. Gray surveyor cover is intact.",
+        "end_state": "Flees Lena on a false third-order warning, drawing her notice."
+      }
+    },
+    "ch-05": {
+      "entity_id": "ch-05",
+      "type": "character",
+      "canonical_name": "Lena Orr",
+      "aliases": ["Harbor Beat Reporter"],
+      "salience": "supporting",
+      "plots": ["pl-02"],
+      "profile": {
+        "demographics": {"age": "31", "role": "Investigative reporter, Marrowbridge Chronicle"},
+        "ruling_passion": "Follow small municipal anomalies until someone slips.",
+        "internal_conflict": "Publish quickly to beat the audit lock vs. wait for verified documents.",
+        "off_cliche_interests": {
+          "i01": {"text": "Plays competitive Blitz chess at the ferry terminal canteen."},
+          "i02": {"text": "Always carries two chewed cedar pencils instead of pens."}
+        },
+        "speech_signature": {
+          "sentence_shape": "Conversational, quick-paced follow-ups disguised as casual small talk.",
+          "vocabulary_domain": "Deadlines, public filings, footnotes, ink.",
+          "verbal_tic": "Starts pointed questions with 'Just for the margin--'.",
+          "never_says": "Never announces what she suspects before getting a quote.",
+          "under_stress": "Smiles politely and writes faster."
+        },
+        "backstory": {
+          "b01": {"text": "Got burned on a libel retraction at twenty-five for trusting an unverified tip.", "when": "2020", "tags": ["wound"]},
+          "b02": {"text": "Treats politeness from officials as a bigger tell than anger.", "when": "standing", "tags": ["belief"]}
+        }
+      },
+      "relationships": {
+        "ch-04": {
+          "kind": "acquaintance_source",
+          "valence": 25,
+          "visibility": "public",
+          "what_they_want": "Routine pier survey elevation maps from Mr. Gray.",
+          "what_they_think_other_thinks": "Thinks Mr. Gray is a mildly boring visiting surveyor.",
+          "never_say_to_them": "Thinks his maps are more accurate than Town Hall's.",
+          "notes": {"r01": {"text": "Met him solely as surveyor Mr. Gray; has never heard the name Felix Hart."}}
+        }
+      },
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Physical location ID", "dimension": "spatial", "domain": ["lo-01", "lo-02"], "init": "lo-01"},
+        "puzzled_by_gray": {"kind": "bool", "description": "Noticed Mr. Gray's abrupt flight", "dimension": "epistemic", "init": false},
+        "alive": {"kind": "bool", "description": "Actor lifecycle flag", "dimension": "physiological", "init": true}
+      },
+      "state": {"location": "lo-01", "puzzled_by_gray": false, "alive": true},
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-04": {"knows_name": true, "known_as": "Mr. Gray", "knows_real_identity": false, "learned_at": "t0"},
+          "ch-01": {"knows_name": true, "known_as": "Mira Vale", "knows_real_identity": true, "learned_at": "t0"}
+        },
+        "beliefs": {
+          "bel-gray-identity": {
+            "holder": "ch-05",
+            "nested_path": ["ch-05"],
+            "proposition": "Gray_is_Felix_the_spy",
+            "value": null,
+            "epistemic_status": "unknown",
+            "confidence": "unknown",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          }
+        },
+        "goals": {
+          "g-01": {"proposition": "Verify the harbor pension audit timeline for Friday's edition", "priority": 1, "status": "active", "effective_time": "t0", "source": "self"}
+        },
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {"ch-04": {"emotion": "mild_professional_curiosity", "intensity": "low", "since": "t0"}},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Treats Mr. Gray as an ordinary visiting surveyor.",
+        "end_state": "Notices Mr. Gray's bizarre flight without yet knowing his real identity."
+      }
+    },
+    "lo-01": {
+      "entity_id": "lo-01",
+      "type": "location",
+      "canonical_name": "Marrowbridge Archive",
+      "aliases": ["The Archive"],
+      "salience": "major",
+      "plots": ["pl-01", "pl-02"],
+      "profile": {
+        "geography": {"layout": "Main counter room behind an acoustic oak door, flanked by a public map annex."},
+        "backstory": {"b01": {"text": "Built in 1920 to hold port shipping manifests and pension charters.", "when": "1920", "tags": ["history"]}}
+      },
+      "relationships": {},
+      "state_variables": {
+        "door_status": {"kind": "enum", "description": "Main oak door state", "dimension": "spatial", "domain": ["open", "closed_latched"], "init": "open"}
+      },
+      "state": {"door_status": "open"},
+      "arc": {"start_state": "Open routine morning archive.", "end_state": "Divided standoff room around a locked cabinet."}
+    },
+    "lo-02": {
+      "entity_id": "lo-02",
+      "type": "location",
+      "canonical_name": "Marrowbridge Town Hall",
+      "aliases": ["Town Hall"],
+      "salience": "supporting",
+      "plots": ["pl-02"],
+      "profile": {
+        "geography": {"layout": "Third-floor municipal deputy suite overlooking the docks."},
+        "backstory": {"b01": {"text": "Headquarters of the port bond oversight committee.", "when": "standing", "tags": ["history"]}}
+      },
+      "relationships": {},
+      "state_variables": {
+        "audit_status": {"kind": "enum", "description": "Audit readiness", "dimension": "political", "domain": ["scheduled", "accelerated"], "init": "accelerated"}
+      },
+      "state": {"audit_status": "accelerated"},
+      "arc": {"start_state": "Accelerated audit posture.", "end_state": "Accelerated audit posture."}
+    },
+    "ob-01": {
+      "entity_id": "ob-01",
+      "type": "object",
+      "canonical_name": "Harbor Charter Ledger",
+      "aliases": ["The Ledger"],
+      "salience": "major",
+      "plots": ["pl-01"],
+      "profile": {
+        "description": {"physical": "Cloth-bound 2004 charter volume with a contested pension addendum."},
+        "backstory": {"b01": {"text": "Only surviving original showing the wet-ink 2004 trustee signatures.", "when": "2004", "tags": ["provenance"]}}
+      },
+      "relationships": {},
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Exact physical location", "dimension": "spatial", "domain": ["desk_archive", "blue_crate", "locked_cabinet", "vault"], "init": "desk_archive"},
+        "custodian": {"kind": "enum", "description": "Current exclusive custodian", "dimension": "material", "domain": ["ch-01", "ch-02", "unattended"], "init": "ch-01"}
+      },
+      "state": {"location": "desk_archive", "custodian": "ch-01"},
+      "arc": {"start_state": "Open on Mira's desk.", "end_state": "Locked inside Ada's oak cabinet."}
+    },
+    "cn-01": {
+      "entity_id": "cn-01",
+      "type": "concept",
+      "canonical_name": "Two-Signature Vault Protocol",
+      "aliases": ["Dual-Key Rule"],
+      "salience": "supporting",
+      "plots": ["pl-01"],
+      "profile": {
+        "content": {"rule": "Opening the archive basement vault requires both Chief and Senior Archivist signatures."},
+        "backstory": {"b01": {"text": "Instituted after the 2004 manifest disappearance.", "when": "2005", "tags": ["rule"]}}
+      },
+      "relationships": {},
+      "state_variables": {
+        "enforced": {"kind": "bool", "description": "Whether protocol is strictly active", "dimension": "legal", "init": true}
+      },
+      "state": {"enforced": true},
+      "arc": {"start_state": "Strictly enforced.", "end_state": "Strictly enforced."}
+    }
+  }
+}

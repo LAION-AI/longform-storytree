@@ -1,0 +1,1015 @@
+{
+  "season_id": "s01",
+  "control": {
+    "canon_version": 1,
+    "active_branch": "canonical",
+    "admin_edits": {}
+  },
+  "entities": {
+    "ch-01": {
+      "entity_id": "ch-01",
+      "type": "character",
+      "canonical_name": "Culmineo Vance",
+      "aliases": ["Culm", "Magister Vance"],
+      "salience": "major",
+      "plots": ["pl-01", "pl-02", "pl-03", "pl-05"],
+      "profile": {
+        "demographics": {"age": "23", "role": "Provincial court mage and Iron Spire graduate"},
+        "internal_conflict": "Clings to naive kindness and eastern storybook escapism while wearing a stiff battle-mage veneer.",
+        "ruling_passion": "Protect the last family he has without letting cruelty turn him into his old drillmasters.",
+        "off_cliche_interests": {
+          "i01": {"text": "Collects eastern spice recipes and fables from The Book of a Thousand and One Intoxications."},
+          "i02": {"text": "Compulsively cleans mud off strangers' boots with minor illusion craft when nervous."}
+        },
+        "speech_signature": {
+          "sentence_shape": "Polite, slightly ornate rhythms that snap into clipped military syntax when cornered.",
+          "vocabulary_domain": "Astral harmonics, courtly etiquette, eastern spices, merchant ledgers.",
+          "verbal_tic": "Softens blunt truths with 'by Sablex's scales' or a quick deflective joke.",
+          "never_says": "Never uses crude mercenary gutter-slang unless mocking Cassian.",
+          "under_stress": "Locks posture ramrod-straight like an Iron Spire cadet before his warmth breaks back through."
+        },
+        "backstory": {
+          "b01": {"text": "His mother Maren died birthing him and twin brother Cassian under Caelis's spring bells.", "when": "t0-23y", "tags": ["wound"]},
+          "b02": {"text": "At age ten, Bramwell sent Culmineo against his will to Drakenshield's Iron Spire Battle-Mage Academy.", "when": "t0-13y", "tags": ["wound"]},
+          "b03": {"text": "He graduated wearing pseudo-tough discipline yet swore never to live like his brutal preceptors.", "when": "t0-5y", "tags": ["habit"]},
+          "b04": {"text": "Now a minor court mage, he practices playful illusions, unreliable healing, and hobbyist artifact theory.", "when": "t0-1y", "tags": ["craft"]},
+          "b05": {"text": "Two weeks ago Baron Dunmore married off his niece Lady Elara for timber rights, breaking Culmineo's heart.", "when": "t0-2w", "tags": ["wound"]},
+          "b06": {"text": "He still believes the Twelve Sovereigns and human decency outweigh feudal ruthlessness.", "when": "standing", "tags": ["belief"]}
+        }
+      },
+      "relationships": {
+        "ch-02": {
+          "kind": "estranged_twin_brother",
+          "valence": 35,
+          "visibility": "public",
+          "what_they_want": "To find the laughing brother from their childhood wagon roads beneath the mercenary shell.",
+          "what_they_think_other_thinks": "Thinks Cassian views him as a pampered soft court-pet who sold out to nobles.",
+          "never_say_to_them": "He still feels guilty that Bramwell spent his savings on his tuition instead of Cassian.",
+          "notes": {"r01": {"text": "They meet once a year at Varnhold's Lantern-Tide Fair for Bramwell's sake."}}
+        },
+        "ch-03": {
+          "kind": "father",
+          "valence": 85,
+          "visibility": "public",
+          "what_they_want": "To make Bramwell proud without pretending he loved the Academy.",
+          "what_they_think_other_thinks": "Knows Bramwell sacrificed everything so his mage son would never starve.",
+          "never_say_to_them": "How terrified he was during his first winter at Drakenshield.",
+          "notes": {"r01": {"text": "Bramwell gave him his battered copy of Thousand and One Intoxications."}}
+        },
+        "ch-06": {
+          "kind": "former_drillmaster",
+          "valence": -70,
+          "visibility": "public",
+          "what_they_want": "To stay clear of Varek's seven-year recall charter forever.",
+          "what_they_think_other_thinks": "Believes Varek sees him as a soft failure wasting Battle-Mage training on parlor tricks.",
+          "never_say_to_them": "His shoulders still flinch at the scrape of an iron-shod staff.",
+          "notes": {"r01": {"text": "Varek drilled Culmineo for six winters at the Iron Spire."}}
+        }
+      },
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Current location ID", "dimension": "spatial", "domain": ["lo-01", "lo-02", "lo-03", "lo-04", "lo-05", "lo-06", "lo-07", "lo-08"], "init": "lo-02"},
+        "trust_in_cassian": {"kind": "scalar", "description": "Operational and moral trust in twin brother Cassian", "dimension": "social", "range": [0, 100], "init": 45},
+        "legal_status": {"kind": "enum", "description": "Legal standing under Guild Concordat", "dimension": "legal", "domain": ["free", "arrested", "bailed", "fugitive", "outlaw"], "init": "free"},
+        "academy_mask": {"kind": "bool", "description": "Whether Culmineo is hiding behind stiff Iron Spire posture", "dimension": "psychological", "init": false},
+        "alive": {"kind": "bool", "description": "Lifecycle status", "dimension": "physiological", "init": true}
+      },
+      "state": {
+        "location": "lo-02",
+        "trust_in_cassian": 45,
+        "legal_status": "free",
+        "academy_mask": false,
+        "alive": true
+      },
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-02": {"knows_name": true, "known_as": "Cassian", "knows_real_identity": true, "learned_at": "t0"},
+          "ch-03": {"knows_name": true, "known_as": "Bramwell", "knows_real_identity": true, "learned_at": "t0"},
+          "ch-04": {"knows_name": false, "known_as": "unknown", "knows_real_identity": false, "learned_at": "t0"},
+          "ch-06": {"knows_name": true, "known_as": "Preceptor Varek", "knows_real_identity": true, "learned_at": "t0"},
+          "ch-07": {"knows_name": true, "known_as": "Syndic Yvaine Mercer", "knows_real_identity": true, "learned_at": "t0"}
+        },
+        "beliefs": {
+          "bel-bramwell": {
+            "holder": "ch-01",
+            "nested_path": ["ch-01"],
+            "proposition": "ch-03.status",
+            "value": "expected_at_fair",
+            "epistemic_status": "true_belief",
+            "confidence": "high",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          },
+          "bel-yvaine": {
+            "holder": "ch-01",
+            "nested_path": ["ch-01"],
+            "proposition": "ch-07.involvement",
+            "value": "unconnected_magistrate",
+            "epistemic_status": "unknown",
+            "confidence": "low",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          },
+          "bel-malvorn": {
+            "holder": "ch-01",
+            "nested_path": ["ch-01"],
+            "proposition": "ch-04.alive",
+            "value": "dead_heretic_from_history",
+            "epistemic_status": "false_belief",
+            "confidence": "high",
+            "origin_event": "t0",
+            "source_agent": "gr-01",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          }
+        },
+        "goals": {
+          "g-01": {"proposition": "Spend Lantern-Tide week with Bramwell and survive dinner with Cassian", "priority": 1, "status": "active", "effective_time": "t0", "source": "self"}
+        },
+        "commitments": {
+          "cm-01": {"promisor": "ch-01", "promisee": "gr-01", "content": "Seven-year Iron Spire Recall Bond unless bought out for 400 silver crowns", "due": "t0+2y", "status": "active"}
+        },
+        "private_thresholds": {},
+        "affect": {
+          "ch-02": {"emotion": "wounded_affection", "intensity": "high", "since": "t0"}
+        },
+        "memories": {},
+        "known_codewords": {
+          "cw-01": {"phrase": "wooden_mule_pass", "meaning": "Boyhood twin signal: hold your nerve and wait for my sudden drop.", "learned_at": "t0-14y"}
+        }
+      },
+      "arc": {
+        "start_state": "Escapist court illusionist hiding loneliness behind a brittle academy posture.",
+        "end_state": "Outlaw mage who proves humble sensory craft and stubborn decency can shatter a demonic seal."
+      }
+    },
+    "ch-02": {
+      "entity_id": "ch-02",
+      "type": "character",
+      "canonical_name": "Cassian Vance",
+      "aliases": ["Cass", "Iron-Tallow Cass"],
+      "salience": "major",
+      "plots": ["pl-01", "pl-02", "pl-05"],
+      "profile": {
+        "demographics": {"age": "23", "role": "Free-company mercenary and caravan guard"},
+        "internal_conflict": "Armors himself in godless cynicism while secretly clutching childhood love for his twin and father.",
+        "ruling_passion": "Never let anyone strip away the only two people who belong to him.",
+        "off_cliche_interests": {
+          "i01": {"text": "Secretly keeps a thumb-worn wooden mule Culmineo whittled for him at age nine."},
+          "i02": {"text": "Counts tavern exits, stair railings, and knife-hands before touching his tankard."}
+        },
+        "speech_signature": {
+          "sentence_shape": "Blunt, sardonic, clipped fragments; cuts pious rhetoric with dry coin-math.",
+          "vocabulary_domain": "Swords, road-mud, mercenary wages, tavern odds, bone and blood.",
+          "verbal_tic": "Drops short mocking imperatives like 'save the hymn' or 'check the hinges.'",
+          "never_says": "Never invokes the Twelve Sovereigns except as profanity.",
+          "under_stress": "Stops joking altogether; voice drops flat and deadly calm."
+        },
+        "backstory": {
+          "b01": {"text": "Mother died at his birth; at ten his inseparable twin Culmineo was hauled off to Drakenshield.", "when": "t0-13y", "tags": ["wound"]},
+          "b02": {"text": "At fourteen Cassian fought Bramwell over taking over the trade wagon and ran away from home.", "when": "t0-9y", "tags": ["wound"]},
+          "b03": {"text": "He joined the Iron-Tallow Free Company, fighting dirty feudal border skirmishes for fast silver.", "when": "t0-8y", "tags": ["habit"]},
+          "b04": {"text": "He lost all faith in the Twelve Sovereigns and believes mercy only invites a knife in the ribs.", "when": "standing", "tags": ["belief"]}
+        }
+      },
+      "relationships": {
+        "ch-01": {
+          "kind": "estranged_twin_brother",
+          "valence": 40,
+          "visibility": "public",
+          "what_they_want": "To keep Culmineo breathing despite his brother's foolish optimism.",
+          "what_they_think_other_thinks": "Thinks Culmineo looks down on him as a butcher who broke their father's heart.",
+          "never_say_to_them": "He still carries the carved wooden mule inside his belt pouch.",
+          "notes": {"r01": {"text": "Will mock Culmineo mercilessly yet step in front of steel for him."}}
+        },
+        "ch-03": {
+          "kind": "father",
+          "valence": 65,
+          "visibility": "public",
+          "what_they_want": "To settle unspoken guilt without ever apologizing aloud.",
+          "what_they_think_other_thinks": "Thinks Bramwell always favored his magically gifted twin.",
+          "never_say_to_them": "He rode three nights through sleet just to reach Varnhold on time.",
+          "notes": {"r01": {"text": "Bramwell never stopped leaving a chair open for Cassian at Lantern-Tide."}}
+        }
+      },
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Current location ID", "dimension": "spatial", "domain": ["lo-01", "lo-02", "lo-03", "lo-04", "lo-05", "lo-06", "lo-07", "lo-08"], "init": "lo-02"},
+        "faith_in_decency": {"kind": "scalar", "description": "Willingness to believe genuine goodness exists", "dimension": "psychological", "range": [0, 100], "init": 10},
+        "legal_status": {"kind": "enum", "description": "Legal standing in Varnhold", "dimension": "legal", "domain": ["free", "arrested", "bailed", "fugitive"], "init": "free"},
+        "shoulder_injured": {"kind": "bool", "description": "Crippling wound to sword shoulder", "dimension": "physiological", "init": false},
+        "alive": {"kind": "bool", "description": "Lifecycle status", "dimension": "physiological", "init": true}
+      },
+      "state": {
+        "location": "lo-02",
+        "faith_in_decency": 10,
+        "legal_status": "free",
+        "shoulder_injured": false,
+        "alive": true
+      },
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-01": {"knows_name": true, "known_as": "Culmineo", "knows_real_identity": true, "learned_at": "t0"},
+          "ch-03": {"knows_name": true, "known_as": "Bramwell", "knows_real_identity": true, "learned_at": "t0"},
+          "ch-04": {"knows_name": false, "known_as": "unknown", "knows_real_identity": false, "learned_at": "t0"}
+        },
+        "beliefs": {
+          "bel-bramwell": {
+            "holder": "ch-02",
+            "nested_path": ["ch-02"],
+            "proposition": "ch-03.status",
+            "value": "expected_at_fair",
+            "epistemic_status": "true_belief",
+            "confidence": "high",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          },
+          "bel-malvorn-bargain": {
+            "holder": "ch-02",
+            "nested_path": ["ch-02"],
+            "proposition": "ch-04.trust_in_cassian",
+            "value": "unmet",
+            "epistemic_status": "unknown",
+            "confidence": "low",
+            "origin_event": "t0",
+            "source_agent": "self",
+            "acquisition_time": "t0",
+            "branch_id": "canonical"
+          }
+        },
+        "goals": {
+          "g-01": {"proposition": "Drink with Bramwell at Lantern-Tide and leave town before old debts catch up", "priority": 1, "status": "active", "effective_time": "t0", "source": "self"}
+        },
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {
+          "ch-01": {"emotion": "guarded_resentful_loyalty", "intensity": "high", "since": "t0"}
+        },
+        "memories": {},
+        "known_codewords": {
+          "cw-01": {"phrase": "wooden_mule_pass", "meaning": "Boyhood twin signal: hold your nerve and wait for my sudden drop.", "learned_at": "t0-14y"}
+        }
+      },
+      "arc": {
+        "start_state": "Godless mercenary convinced mercy is suicide.",
+        "end_state": "Scarred brother who spares a teenage acolyte and risks real trust."
+      }
+    },
+    "ch-03": {
+      "entity_id": "ch-03",
+      "type": "character",
+      "canonical_name": "Bramwell Vance",
+      "aliases": ["Old Bram"],
+      "salience": "supporting",
+      "plots": ["pl-01", "pl-02"],
+      "profile": {
+        "demographics": {"age": "51", "role": "Traveling merchant devoted to Sablex and Saint Orlov"},
+        "internal_conflict": "Grieves how sending Culmineo to the Academy broke his sons apart, yet believes he did what love required.",
+        "ruling_passion": "Bring his twin sons back under one roof.",
+        "off_cliche_interests": {
+          "i01": {"text": "Marks secret merchant road-chalks in Sablex shorthand on stone mileposts."},
+          "i02": {"text": "Tells stories from eastern caravan books to quiet tired horses."}
+        },
+        "speech_signature": {
+          "sentence_shape": "Warm, measured trader cadence with practical proverbs and quiet humor.",
+          "vocabulary_domain": "Axle grease, road tolls, Sablex weights, Lantern-Tide fairs.",
+          "verbal_tic": "Taps his knuckles twice on wood before quoting a price.",
+          "never_says": "Never curses his sons even in anger.",
+          "under_stress": "Counts distances and rations aloud to steady terrified companions."
+        },
+        "backstory": {
+          "b01": {"text": "Raised twin sons alone on a merchant wagon after his wife Maren died in childbirth.", "when": "t0-23y", "tags": ["wound"]},
+          "b02": {"text": "Paid his life savings to send gifted Culmineo to Drakenshield so the boy would have a future.", "when": "t0-13y", "tags": ["sacrifice"]},
+          "b03": {"text": "Unwittingly hauled an Ozymar reliquary hired by Lady Yvaine's clerk and was abducted north.", "when": "t0-3d", "tags": ["inciting"]}
+        }
+      },
+      "relationships": {
+        "ch-01": {"kind": "son", "valence": 90, "visibility": "public", "what_they_want": "For Culmineo to forgive him for Drakenshield.", "what_they_think_other_thinks": "Fears Culmineo hates him for the Academy.", "never_say_to_them": "How quiet the wagon felt after he left.", "notes": {}},
+        "ch-02": {"kind": "son", "valence": 85, "visibility": "public", "what_they_want": "For Cassian to come home without shame.", "what_they_think_other_thinks": "Knows Cassian carries deep guilt for running away.", "never_say_to_them": "He still keeps Cassian's boy-coat patched in the chest.", "notes": {}}
+      },
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Actual World location of Bramwell", "dimension": "spatial", "domain": ["lo-01", "lo-06", "lo-07", "lo-08"], "init": "lo-08"},
+        "captive": {"kind": "bool", "description": "Held prisoner in Cragmoor salt-mines", "dimension": "legal", "init": true},
+        "wounded": {"kind": "bool", "description": "Injured by ritual blade", "dimension": "physiological", "init": false},
+        "alive": {"kind": "bool", "description": "Lifecycle status", "dimension": "physiological", "init": true}
+      },
+      "state": {"location": "lo-08", "captive": true, "wounded": false, "alive": true},
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-04": {"knows_name": true, "known_as": "Lord-Steward Corvus", "knows_real_identity": false, "learned_at": "t0"}
+        },
+        "beliefs": {
+          "bel-sons": {"holder": "ch-03", "nested_path": ["ch-03"], "proposition": "twins.searching", "value": "waiting_at_varnhold", "epistemic_status": "true_belief", "confidence": "medium", "origin_event": "t0", "source_agent": "self", "acquisition_time": "t0", "branch_id": "canonical"}
+        },
+        "goals": {"g-01": {"proposition": "Survive captivity and leave merchant chalk trails for his sons", "priority": 1, "status": "active", "effective_time": "t0", "source": "self"}},
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Secretly alive captive in Cragmoor's salt-mines.",
+        "end_state": "Rescued alive though weakened, reunited with both sons."
+      }
+    },
+    "ch-04": {
+      "entity_id": "ch-04",
+      "type": "character",
+      "canonical_name": "Arch-Magister Malvorn the Unburned",
+      "aliases": ["Lord-Steward Corvus", "The Unburned"],
+      "salience": "major",
+      "plots": ["pl-01", "pl-04", "pl-06"],
+      "profile": {
+        "demographics": {"age": "62", "role": "Presumed-dead black mage posing as Cragmoor's steward"},
+        "internal_conflict": "Genuinely despises hereditary feudal lords yet turns his liberated followers into hollow tools of Malakor-Vex.",
+        "ruling_passion": "Break the Three Seals of Cragmoor and shatter the Twelve Sovereigns' monopoly on mortal destiny.",
+        "off_cliche_interests": {
+          "i01": {"text": "Collects antique Ozymar brass astrolabes and tunes them like musical instruments."},
+          "i02": {"text": "Drinks unsalted bitter barley tea because consecrated salt turns his stomach."}
+        },
+        "speech_signature": {
+          "sentence_shape": "Unhurried, lucid, devastatingly logical lectures that sound like liberation until the bill comes due.",
+          "vocabulary_domain": "Star-harmonics, debts, chains, fire, sovereign charters.",
+          "verbal_tic": "Frames cruel ultimatums as polite arithmetic ('count the cost cleanly').",
+          "never_says": "Never rants or cackles like a madman.",
+          "under_stress": "Lowers his voice to a courteous whisper while soot veins flare beneath his left nail."
+        },
+        "backstory": {
+          "b01": {"text": "Officially burned at the stake twenty-two years ago for Under-Abyssal heresy.", "when": "t0-22y", "tags": ["coverup"]},
+          "b02": {"text": "Secretly spared by the Iron Spire Arch-Chancellor in exchange for Ozymar ley-cistern charts.", "when": "t0-22y", "tags": ["secret"]},
+          "b03": {"text": "Bought Baron Haldrick's debts under the alias Lord-Steward Corvus to seize Cragmoor Keep.", "when": "t0-1y", "tags": ["scheme"]}
+        }
+      },
+      "relationships": {
+        "ch-07": {"kind": "disposable_broker", "valence": -20, "visibility": "secret", "what_they_want": "Her civic shipping seals to move Ozymar shards past Varnhold Guild wards.", "what_they_think_other_thinks": "Knows Yvaine arrogantly thinks she is leasing a tame steward.", "never_say_to_them": "Her council seat means nothing once the seals open.", "notes": {}}
+      },
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Current location ID", "dimension": "spatial", "domain": ["lo-01", "lo-03", "lo-07", "lo-08"], "init": "lo-08"},
+        "seals_broken": {"kind": "scalar", "description": "Number of Cragmoor Ozymar seals shattered", "dimension": "magical", "range": [0, 3], "init": 0},
+        "alias_exposed": {"kind": "bool", "description": "Whether Corvus == Malvorn is known in Varnhold", "dimension": "epistemic", "init": false},
+        "alive": {"kind": "bool", "description": "Lifecycle status", "dimension": "physiological", "init": true}
+      },
+      "state": {"location": "lo-08", "seals_broken": 0, "alias_exposed": false, "alive": true},
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-07": {"knows_name": true, "known_as": "Lady Yvaine Mercer", "knows_real_identity": true, "learned_at": "t0"}
+        },
+        "beliefs": {
+          "bel-yvaine-delusion": {"holder": "ch-04", "nested_path": ["ch-04", "ch-07"], "proposition": "ch-04.loyalty_to_yvaine", "value": "yvaine_thinks_corvus_obeys_her", "epistemic_status": "true_belief", "confidence": "high", "origin_event": "t0", "source_agent": "self", "acquisition_time": "t0", "branch_id": "canonical"},
+          "bel-cassian-corruptible": {"holder": "ch-04", "nested_path": ["ch-04", "ch-02"], "proposition": "ch-02.will_take_pact", "value": "unknown_yet", "epistemic_status": "unknown", "confidence": "low", "origin_event": "t0", "source_agent": "self", "acquisition_time": "t0", "branch_id": "canonical"}
+        },
+        "goals": {"g-01": {"proposition": "Retrieve the Third Chalice-Shard and shatter the Three Seals beneath Cragmoor", "priority": 1, "status": "active", "effective_time": "t0", "source": "self"}},
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Hidden puppet-master operating behind Lord-Steward Corvus and civic brokers.",
+        "end_state": "Thwarted at Cragmoor yet escapes into Season 2 with a surviving Crown shard."
+      }
+    },
+    "ch-05": {
+      "entity_id": "ch-05",
+      "type": "character",
+      "canonical_name": "Serina Thorne",
+      "aliases": ["Captain Thorne", "The Briar-Bailiff"],
+      "salience": "major",
+      "plots": ["pl-01", "pl-05"],
+      "profile": {
+        "demographics": {"age": "31", "role": "Captain of the Thorn-Crown outlaws in Blackbriar Weald"},
+        "internal_conflict": "Feeds starving villagers robbed by feudal taxes while hanging unarmed tax-scribes without mercy.",
+        "ruling_passion": "Make feudal lords bleed for every winter grave dug in Blackbriar.",
+        "off_cliche_interests": {
+          "i01": {"text": "Carves wooden whistles for orphaned village children in her timber camp."},
+          "i02": {"text": "Keeps meticulous stolen grain-tax ledgers so she knows exact village debts."}
+        },
+        "speech_signature": {
+          "sentence_shape": "Direct, earthy imperatives sharpened by former bailiff precision.",
+          "vocabulary_domain": "Bushels, winter levies, rope, timber tracks, hunger.",
+          "verbal_tic": "Measures human wrongdoing in 'empty bellies' and 'bushels owed.'",
+          "never_says": "Never uses noble courtesy titles without bitter irony.",
+          "under_stress": "Goes dead quiet and draws her hunting knife slowly."
+        },
+        "backstory": {
+          "b01": {"text": "Served as a village grain-bailiff until Baron Haldrick's winter levy starved her younger sister.", "when": "t0-6y", "tags": ["wound"]},
+          "b02": {"text": "Built the Thorn-Crown band to raid noble tax-wagons and redistribute flour to widows.", "when": "t0-4y", "tags": ["habit"]},
+          "b03": {"text": "Raided Bramwell's wagon three nights ago and lost four fighters to the Ozymar crate inside.", "when": "t0-3d", "tags": ["inciting"]}
+        }
+      },
+      "relationships": {
+        "ch-10": {"kind": "mortal_enemy", "valence": -95, "visibility": "public", "what_they_want": "Haldrick's granaries cracked open and his neck in a noose.", "what_they_think_other_thinks": "Knows Haldrick treats her as common vermin.", "never_say_to_them": "Nothing she would not shout from the gallows.", "notes": {}}
+      },
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Current location ID", "dimension": "spatial", "domain": ["lo-06", "lo-07", "lo-08"], "init": "lo-06"},
+        "mercy_restored": {"kind": "bool", "description": "Chose human rescue over plunder at Cragmoor gate", "dimension": "psychological", "init": false},
+        "alive": {"kind": "bool", "description": "Lifecycle status", "dimension": "physiological", "init": true}
+      },
+      "state": {"location": "lo-06", "mercy_restored": false, "alive": true},
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-03": {"knows_name": true, "known_as": "Bramwell Vance", "knows_real_identity": true, "learned_at": "t0-3d"}
+        },
+        "beliefs": {
+          "bel-bramwell-fate": {"holder": "ch-05", "nested_path": ["ch-05"], "proposition": "ch-03.status", "value": "vanished_after_crate_slaughter", "epistemic_status": "true_belief", "confidence": "high", "origin_event": "t0-3d", "source_agent": "self", "acquisition_time": "t0-3d", "branch_id": "canonical"}
+        },
+        "goals": {"g-01": {"proposition": "Ransom her captured scouts from Cragmoor convoys and starve Haldrick's garrison", "priority": 1, "status": "active", "effective_time": "t0", "source": "self"}},
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Grey-on-grey Robin Hood hardened into ruthless collective punishment.",
+        "end_state": "Abandons silver plunder to save village families at Cragmoor's burning gate."
+      }
+    },
+    "ch-06": {
+      "entity_id": "ch-06",
+      "type": "character",
+      "canonical_name": "Preceptor Varek Holdt",
+      "aliases": ["Iron Varek"],
+      "salience": "major",
+      "plots": ["pl-03", "pl-01"],
+      "profile": {
+        "demographics": {"age": "54", "role": "Iron Spire Battle-Mage Preceptor and Guild Inspector"},
+        "internal_conflict": "Believes iron discipline is the only wall against demonic chaos—until he learns his own Academy sold that wall.",
+        "ruling_passion": "Prevent another Under-Abyssal catastrophe through unyielding order.",
+        "off_cliche_interests": {
+          "i01": {"text": "Polishes his brass sighting-compass before every interrogation."},
+          "i02": {"text": "Secretly remembers every former cadet's handwriting years after graduation."}
+        },
+        "speech_signature": {
+          "sentence_shape": "Clipped military cadences, statutory citations, zero wasted syllables.",
+          "vocabulary_domain": "Concordat articles, drill ranks, containment wards, ash-burns.",
+          "verbal_tic": "Taps his iron-ferruled staff once on flagstones to demand silence.",
+          "never_says": "Never apologizes or offers soft comfort.",
+          "under_stress": "Barks exact distances and spell-forms like a siege commander."
+        },
+        "backstory": {
+          "b01": {"text": "Lost his left ear and three cadets fighting a rogue pact-mage twenty-two years ago.", "when": "t0-22y", "tags": ["wound"]},
+          "b02": {"text": "Drilled Culmineo ruthlessly at Drakenshield believing soft mages die first.", "when": "t0-10y", "tags": ["habit"]},
+          "b03": {"text": "Rode into Varnhold on Aureon's warrant after tracking an unlicensed Ozymar astral spike.", "when": "t0-1d", "tags": ["inciting"]}
+        }
+      },
+      "relationships": {
+        "ch-01": {"kind": "former_pupil", "valence": -45, "visibility": "public", "what_they_want": "Compliance with Guild Concordat and answers about the Salt-Dock seal.", "what_they_think_other_thinks": "Knows Culmineo fears and resents him.", "never_say_to_them": "Culmineo had the sharpest analytical eye in his cohort.", "notes": {}}
+      },
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Current location ID", "dimension": "spatial", "domain": ["lo-04", "lo-05", "lo-07", "lo-08"], "init": "lo-05"},
+        "loyal_to_arch_chancellor": {"kind": "bool", "description": "Blind obedience to Iron Spire leadership", "dimension": "political", "init": true},
+        "alive": {"kind": "bool", "description": "Lifecycle status", "dimension": "physiological", "init": true}
+      },
+      "state": {"location": "lo-05", "loyal_to_arch_chancellor": true, "alive": true},
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-01": {"knows_name": true, "known_as": "Cadet Vance", "knows_real_identity": true, "learned_at": "t0"},
+          "ch-04": {"knows_name": true, "known_as": "Malvorn", "knows_real_identity": false, "learned_at": "t0-22y"}
+        },
+        "beliefs": {
+          "bel-culmineo-guilt": {"holder": "ch-06", "nested_path": ["ch-06"], "proposition": "ch-01.smuggling_relics", "value": "unverified_lead", "epistemic_status": "uncertain", "confidence": "medium", "origin_event": "t0", "source_agent": "self", "acquisition_time": "t0", "branch_id": "canonical"},
+          "bel-arch-chancellor": {"holder": "ch-06", "nested_path": ["ch-06"], "proposition": "gr-01.malvorn_executed", "value": "executed_22_years_ago", "epistemic_status": "false_belief", "confidence": "high", "origin_event": "t0-22y", "source_agent": "gr-01", "acquisition_time": "t0-22y", "branch_id": "canonical"}
+        },
+        "goals": {"g-01": {"proposition": "Seize the unlicensed Ozymar artifact in Varnhold before an abyssal breach occurs", "priority": 1, "status": "active", "effective_time": "t0", "source": "gr-01"}},
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Brutal institutional enforcer hunting Culmineo.",
+        "end_state": "Shatters his blind loyalty and dies smashing Cragmoor's ward-glass to save his former pupil."
+      }
+    },
+    "ch-07": {
+      "entity_id": "ch-07",
+      "type": "character",
+      "canonical_name": "Lady Yvaine Mercer",
+      "aliases": ["Syndic Mercer"],
+      "salience": "major",
+      "plots": ["pl-04", "pl-01"],
+      "profile": {
+        "demographics": {"age": "36", "role": "Varnhold Civic Syndic of Wool and Salt"},
+        "internal_conflict": "Mistakes clever mercantile leverage for true mastery over dark forces she does not comprehend.",
+        "ruling_passion": "Break the hereditary Dukes' toll monopoly and install a merchant syndicate.",
+        "off_cliche_interests": {
+          "i01": {"text": "Collects miniature painted porcelain ledger-weights from southern ports."},
+          "i02": {"text": "Never signs a wax letter with her left hand out of guild superstition."}
+        },
+        "speech_signature": {
+          "sentence_shape": "Silky, double-edged parliamentary sentences wrapped in devout Aureon propriety.",
+          "vocabulary_domain": "Charters, freight margins, council quorums, civic prudence.",
+          "verbal_tic": "Smiles politely and asks 'what does the ledger say?' before threatening ruin.",
+          "never_says": "Never admits fear aloud in front of subordinates.",
+          "under_stress": "Taps her gilded signet ring rhythmically against mahogany."
+        },
+        "backstory": {
+          "b01": {"text": "Her merchant father was bankrupted by a ducal salt-tariff decree when she was nineteen.", "when": "t0-17y", "tags": ["wound"]},
+          "b02": {"text": "Secretly financed Baron Haldrick's debts through Cragmoor's Lord-Steward Corvus.", "when": "t0-6m", "tags": ["scheme"]},
+          "b03": {"text": "Used her civic rosette seal to smuggle Corvus's sealed Ozymar crate on Bramwell's wagon.", "when": "t0-4d", "tags": ["inciting"]}
+        }
+      },
+      "relationships": {
+        "ch-09": {"kind": "hired_fixer", "valence": 10, "visibility": "secret", "what_they_want": "Quiet recovery of the missing Salt-Dock freight without Guild involvement.", "what_they_think_other_thinks": "Believes Veyra only cares about silver coin.", "never_say_to_them": "What is actually inside Corvus's crate.", "notes": {}}
+      },
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Current location ID", "dimension": "spatial", "domain": ["lo-03", "lo-01"], "init": "lo-03"},
+        "political_standing": {"kind": "enum", "description": "Civic power in Varnhold", "dimension": "political", "domain": ["secure", "compromised", "fled_ruined"], "init": "secure"},
+        "alive": {"kind": "bool", "description": "Lifecycle status", "dimension": "physiological", "init": true}
+      },
+      "state": {"location": "lo-03", "political_standing": "secure", "alive": true},
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-04": {"knows_name": true, "known_as": "Lord-Steward Corvus", "knows_real_identity": false, "learned_at": "t0-6m"},
+          "ch-09": {"knows_name": true, "known_as": "Veyra of Qadira", "knows_real_identity": true, "learned_at": "t0-1y"}
+        },
+        "beliefs": {
+          "bel-corvus-control": {"holder": "ch-07", "nested_path": ["ch-07"], "proposition": "ch-04.true_role", "value": "ambitious_steward_i_control", "epistemic_status": "false_belief", "confidence": "high", "origin_event": "t0-6m", "source_agent": "ch-04", "acquisition_time": "t0-6m", "branch_id": "canonical"},
+          "bel-freight": {"holder": "ch-07", "nested_path": ["ch-07"], "proposition": "freight.status", "value": "in_transit_to_cragmoor", "epistemic_status": "false_belief", "confidence": "medium", "origin_event": "t0-4d", "source_agent": "self", "acquisition_time": "t0-4d", "branch_id": "canonical"}
+        },
+        "goals": {"g-01": {"proposition": "Recover the missing crate quietly and keep Varek away from her council seal", "priority": 1, "status": "active", "effective_time": "t0", "source": "self"}},
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Smug Varnhold power-broker convinced she owns Cragmoor's steward.",
+        "end_state": "Stripped of power by Malvorn and forced to flee Varnhold by river-barge."
+      }
+    },
+    "ch-08": {
+      "entity_id": "ch-08",
+      "type": "character",
+      "canonical_name": "Brother Anselm",
+      "aliases": ["Hearth-Keeper Anselm"],
+      "salience": "supporting",
+      "plots": ["pl-01", "pl-03", "pl-06"],
+      "profile": {
+        "demographics": {"age": "48", "role": "Orenth Hearth-Priest running Varnhold's Mud-Quarter Hospice"},
+        "internal_conflict": "Refuses to abandon helpless sick folk even when Varnhold's rulers and cultists turn deadly.",
+        "ruling_passion": "Keep one warm hearth open where bread and salt cost no one their soul.",
+        "off_cliche_interests": {
+          "i01": {"text": "Bakes coarse barley loaves every morning before sunrise while humming old dock songs."},
+          "i02": {"text": "Keeps a jar of consecrated Orenth hearth-salt beside the cellar steps."}
+        },
+        "speech_signature": {
+          "sentence_shape": "Plain, unsentimental, earthy sentences with dry warmth and zero preachiness.",
+          "vocabulary_domain": "Bread, salt, fever, wet wool, sweeping floors, sanctuary law.",
+          "verbal_tic": "Hands guests a bowl or towel before asking their name.",
+          "never_says": "Never delivers grand theological sermons.",
+          "under_stress": "Plants his boots squarely in the doorway and quotes Orenth's hearth-right softly."
+        },
+        "backstory": {
+          "b01": {"text": "Served as an army field-cook before taking Orenth's humble hearth-vows twenty years ago.", "when": "t0-20y", "tags": ["craft"]},
+          "b02": {"text": "Knew Bramwell Vance as the only merchant who dropped off free flour sacks every autumn.", "when": "t0-5y", "tags": ["bond"]}
+        }
+      },
+      "relationships": {
+        "ch-03": {"kind": "quiet_friend", "valence": 80, "visibility": "public", "what_they_want": "Bramwell returned safely to his sons.", "what_they_think_other_thinks": "Knows Bramwell trusts his hearth unconditionally.", "never_say_to_them": "Nothing hidden.", "notes": {}}
+      },
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Current location ID", "dimension": "spatial", "domain": ["lo-04"], "init": "lo-04"},
+        "salt_tell_known": {"kind": "bool", "description": "Knows Orenth salt triggers nausea in Cinder-Pact bearers", "dimension": "epistemic", "init": false},
+        "alive": {"kind": "bool", "description": "Lifecycle status", "dimension": "physiological", "init": true}
+      },
+      "state": {"location": "lo-04", "salt_tell_known": false, "alive": true},
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-11": {"knows_name": true, "known_as": "Pip", "knows_real_identity": true, "learned_at": "t0"}
+        },
+        "beliefs": {
+          "bel-pip": {"holder": "ch-08", "nested_path": ["ch-08"], "proposition": "ch-11.in_danger", "value": "quiet_evening", "epistemic_status": "true_belief", "confidence": "high", "origin_event": "t0", "source_agent": "self", "acquisition_time": "t0", "branch_id": "canonical"}
+        },
+        "goals": {"g-01": {"proposition": "Feed and shelter the Mud-Quarter sick under Orenth's hearth-law", "priority": 1, "status": "active", "effective_time": "t0", "source": "self"}},
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Quiet moral counterweight tending Varnhold's poor.",
+        "end_state": "Provides the consecrated hearth-salt that breaks Malvorn's trap and remains steadily serving."
+      }
+    },
+    "ch-09": {
+      "entity_id": "ch-09",
+      "type": "character",
+      "canonical_name": "Veyra of Qadira",
+      "aliases": ["The Spice-Broker"],
+      "salience": "major",
+      "plots": ["pl-04", "pl-01"],
+      "profile": {
+        "demographics": {"age": "27", "role": "Eastern alchemist and reagent smuggler from Qadira-Shams"},
+        "internal_conflict": "Tells herself every bond is transactional until Culmineo's stubborn integrity pulls her into real loyalty.",
+        "ruling_passion": "Stay debt-free and never let northern war-mages turn eastern alchemy into a weapon.",
+        "off_cliche_interests": {
+          "i01": {"text": "Carries dried Qadiran salt-chalk and saffron smoke-ampoules stitched into her cuff."},
+          "i02": {"text": "Teases northern readers who think Qadira-Shams resembles fairy-tale romances."}
+        },
+        "speech_signature": {
+          "sentence_shape": "Crisp, witty, skeptical observations with dry eastern idioms.",
+          "vocabulary_domain": "Alchemical salts, glass-seals, harbor tariffs, counterfeit myths.",
+          "verbal_tic": "Raises one brow and says 'that costs extra' before helping anyway.",
+          "never_says": "Never speaks with solemn mystic clichés.",
+          "under_stress": "Counts reagent ratios rapidly under her breath while uncorking vials."
+        },
+        "backstory": {
+          "b01": {"text": "Left Qadira-Shams after a guild patent dispute and built a covert reagent trade in Varnhold.", "when": "t0-4y", "tags": ["craft"]},
+          "b02": {"text": "Recognizes ancient Ozymar star-ciphers from eastern glass-archive manuscripts.", "when": "standing", "tags": ["knowledge"]}
+        }
+      },
+      "relationships": {
+        "ch-07": {"kind": "client", "valence": -10, "visibility": "secret", "what_they_want": "Clean silver fee without touching blood or Inquisition warrants.", "what_they_think_other_thinks": "Knows Yvaine treats foreigners as expendable tools.", "never_say_to_them": "She copies Yvaine's seals into her own insurance ledger.", "notes": {}}
+      },
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Current location ID", "dimension": "spatial", "domain": ["lo-01", "lo-03", "lo-05", "lo-06", "lo-07", "lo-08"], "init": "lo-03"},
+        "allegiance": {"kind": "enum", "description": "Current working alignment", "dimension": "social", "domain": ["yvaine_hired", "twins_ally"], "init": "yvaine_hired"},
+        "alive": {"kind": "bool", "description": "Lifecycle status", "dimension": "physiological", "init": true}
+      },
+      "state": {"location": "lo-03", "allegiance": "yvaine_hired", "alive": true},
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-07": {"knows_name": true, "known_as": "Lady Yvaine", "knows_real_identity": true, "learned_at": "t0"}
+        },
+        "beliefs": {
+          "bel-job": {"holder": "ch-09", "nested_path": ["ch-09"], "proposition": "freight.nature", "value": "routine_smuggled_cargo", "epistemic_status": "false_belief", "confidence": "medium", "origin_event": "t0", "source_agent": "ch-07", "acquisition_time": "t0", "branch_id": "canonical"}
+        },
+        "goals": {"g-01": {"proposition": "Collect Yvaine's fee and stay off Iron Spire's radar", "priority": 1, "status": "active", "effective_time": "t0", "source": "self"}},
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Cynical hired broker working for Lady Yvaine.",
+        "end_state": "Steadfast alchemical partner whose salt-chalk completes Culmineo's final counter-harmonic."
+      }
+    },
+    "ch-10": {
+      "entity_id": "ch-10",
+      "type": "character",
+      "canonical_name": "Baron Haldrick of Cragmoor",
+      "aliases": ["The Salt-Baron"],
+      "salience": "supporting",
+      "plots": ["pl-05", "pl-06"],
+      "profile": {
+        "demographics": {"age": "49", "role": "Bankrupt feudal baron of Cragmoor"},
+        "internal_conflict": "Squeezed his serfs to keep his stone keep, only to hand the keys to a demon-binder.",
+        "ruling_passion": "Cling to his family's mountain title at any human cost.",
+        "off_cliche_interests": {
+          "i01": {"text": "Hoards cracked antique drinking horns from his grandfather's hunting hall."}
+        },
+        "speech_signature": {
+          "sentence_shape": "Blustering feudal decrees that crack into frantic pleading when cornered.",
+          "vocabulary_domain": "Tithes, bloodlines, salt-mines, royal charters.",
+          "verbal_tic": "Clears his throat noisily before issuing harsh levies.",
+          "never_says": "Never admits his own mismanagement caused his debts.",
+          "under_stress": "Shouts at absent servants and grabs for wine."
+        },
+        "backstory": {
+          "b01": {"text": "Starved Blackbriar villages with brutal winter grain levies to service Varnhold loans.", "when": "t0-3y", "tags": ["wound"]},
+          "b02": {"text": "Allowed Lord-Steward Corvus to buy his mortgages and command Cragmoor's garrison.", "when": "t0-6m", "tags": ["scheme"]}
+        }
+      },
+      "relationships": {
+        "ch-04": {"kind": "creditor_steward", "valence": -40, "visibility": "public", "what_they_want": "To regain control of his own castle.", "what_they_think_other_thinks": "Realizing Corvus treats him as a prisoner.", "never_say_to_them": "He secretly dispatched a rider to warn the Crown.", "notes": {}}
+      },
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Current location ID", "dimension": "spatial", "domain": ["lo-07"], "init": "lo-07"},
+        "rider_status": {"kind": "enum", "description": "Status of Haldrick's mountain courier to the Crown", "dimension": "political", "domain": ["unsent", "in_transit", "intercepted_dead"], "init": "unsent"},
+        "alive": {"kind": "bool", "description": "Lifecycle status", "dimension": "physiological", "init": true}
+      },
+      "state": {"location": "lo-07", "rider_status": "unsent", "alive": true},
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-04": {"knows_name": true, "known_as": "Lord-Steward Corvus", "knows_real_identity": false, "learned_at": "t0-6m"}
+        },
+        "beliefs": {},
+        "goals": {"g-01": {"proposition": "Get a horse rider across the snow pass to warn the Crown", "priority": 1, "status": "active", "effective_time": "t0", "source": "self"}},
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Cruel bankrupt lord realizing his steward owns his keep.",
+        "end_state": "Humbled and powerless when his rider is killed and his keep burns."
+      }
+    },
+    "ch-11": {
+      "entity_id": "ch-11",
+      "type": "character",
+      "canonical_name": "Pip",
+      "aliases": ["Bramwell's Wagon-Boy"],
+      "salience": "supporting",
+      "plots": ["pl-01", "pl-03"],
+      "profile": {
+        "demographics": {"age": "14", "role": "Bramwell Vance's runaway orphan wagon-boy"},
+        "internal_conflict": "Terrified of the ash-veined dockmen yet fiercely loyal to Old Bram.",
+        "ruling_passion": "Tell Bramwell's sons what happened at the Salt-Dock without getting his throat cut.",
+        "off_cliche_interests": {
+          "i01": {"text": "Collects bent horseshoe nails in his coat pocket for luck."}
+        },
+        "speech_signature": {
+          "sentence_shape": "Breathless, darting run-on whispers full of dockside details.",
+          "vocabulary_domain": "Cart-wheels, river fog, boots, brass tokens, horses.",
+          "verbal_tic": "Swallows mid-sentence and glances over his shoulder toward doors.",
+          "never_says": "Never speaks calmly around armed guards.",
+          "under_stress": "Babbles exact descriptions of boots and voices."
+        },
+        "backstory": {
+          "b01": {"text": "Bramwell pulled him off a frozen ditch road two winters ago and taught him mule-harnessing.", "when": "t0-2y", "tags": ["bond"]}
+        }
+      },
+      "relationships": {
+        "ch-03": {"kind": "guardian_employer", "valence": 85, "visibility": "public", "what_they_want": "Old Bram brought back alive.", "what_they_think_other_thinks": "Knows Bramwell trusted him with the wagon lamps.", "never_say_to_them": "He ran when the black flames flared.", "notes": {}}
+      },
+      "state_variables": {
+        "location": {"kind": "enum", "description": "Current location ID", "dimension": "spatial", "domain": ["lo-01", "lo-04"], "init": "lo-01"},
+        "alive": {"kind": "bool", "description": "Lifecycle status", "dimension": "physiological", "init": true}
+      },
+      "state": {"location": "lo-01", "alive": true},
+      "mind": {
+        "known_names_and_aliases": {
+          "ch-03": {"knows_name": true, "known_as": "Old Bram", "knows_real_identity": true, "learned_at": "t0-2y"}
+        },
+        "beliefs": {
+          "bel-abductor": {"holder": "ch-11", "nested_path": ["ch-11"], "proposition": "abductor.name", "value": "unknown_client", "epistemic_status": "unknown", "confidence": "low", "origin_event": "t0", "source_agent": "self", "acquisition_time": "t0", "branch_id": "canonical"}
+        },
+        "goals": {"g-01": {"proposition": "Reach Brother Anselm's hospice and wait for Bramwell's sons", "priority": 1, "status": "active", "effective_time": "t0", "source": "self"}},
+        "commitments": {},
+        "private_thresholds": {},
+        "affect": {},
+        "memories": {},
+        "known_codewords": {}
+      },
+      "arc": {
+        "start_state": "Terrified eyewitness fleeing the Salt-Dock warehouse.",
+        "end_state": "Murdered on the canal bridge in Episode 2, passing on the vital Blackbriar/Cragmoor clue."
+      }
+    },
+    "lo-01": {
+      "entity_id": "lo-01",
+      "type": "location",
+      "canonical_name": "Varnhold Salt-Dock Warehouse",
+      "aliases": ["Salt-Dock"],
+      "salience": "major",
+      "plots": ["pl-01", "pl-06"],
+      "profile": {
+        "description": {"d01": {"text": "Tar-timber river warehouse along Varnhold's foggy salt-wharf where merchant crates clear Nereth toll-scales."}},
+        "backstory": {"b01": {"text": "Built atop sunken Ozymar stone pilings that echo strangely at low tide.", "when": "standing", "tags": ["place"]}}
+      },
+      "relationships": {},
+      "state_variables": {"scorched": {"kind": "bool", "description": "Marked by Hollow-Weave ash-flames", "dimension": "world", "init": false}},
+      "state": {"scorched": false}
+    },
+    "lo-02": {
+      "entity_id": "lo-02",
+      "type": "location",
+      "canonical_name": "The Sign of the Brass Mule",
+      "aliases": ["Brass Mule Tavern"],
+      "salience": "supporting",
+      "plots": ["pl-02", "pl-01"],
+      "profile": {
+        "description": {"d01": {"text": "Rowdy Lantern-Tide crossroads tavern smelling of roasted chestnuts, spilled ale, and wet wool."}},
+        "backstory": {"b01": {"text": "Bramwell Vance has reserved the corner hearth-table here every autumn for eleven years.", "when": "standing", "tags": ["bond"]}}
+      },
+      "relationships": {},
+      "state_variables": {"crowded": {"kind": "bool", "description": "Packed with Lantern-Tide festival guests", "dimension": "world", "init": true}},
+      "state": {"crowded": true}
+    },
+    "lo-03": {
+      "entity_id": "lo-03",
+      "type": "location",
+      "canonical_name": "Varnhold Civic Guildhall",
+      "aliases": ["Yvaine's Parlor"],
+      "salience": "major",
+      "plots": ["pl-04"],
+      "profile": {
+        "description": {"d01": {"text": "Oak-paneled council chamber and adjoining townhouse parlor with heavy latched acoustic doors."}},
+        "backstory": {"b01": {"text": "Seat of Varnhold's wool and salt syndics who resent the hereditary Dukes' river tariffs.", "when": "standing", "tags": ["politics"]}}
+      },
+      "relationships": {},
+      "state_variables": {"hearth_wards_lit": {"kind": "bool", "description": "Civic Orenth street lanterns intact", "dimension": "magical", "init": true}},
+      "state": {"hearth_wards_lit": true}
+    },
+    "lo-04": {
+      "entity_id": "lo-04",
+      "type": "location",
+      "canonical_name": "Brother Anselm's Orenth Hospice",
+      "aliases": ["Mud-Quarter Hospice"],
+      "salience": "major",
+      "plots": ["pl-01", "pl-03"],
+      "profile": {
+        "description": {"d01": {"text": "Low stone sanctuary and salt-barrel cellar in Varnhold's poorest district smelling of warm barley broth."}},
+        "backstory": {"b01": {"text": "Protected by ancient Orenth hearth-right law that even Aureon's wardens hesitate to break.", "when": "standing", "tags": ["law"]}}
+      },
+      "relationships": {},
+      "state_variables": {"cellar_breached": {"kind": "bool", "description": "Whether Varek's wardens kicked open the cellar latch", "dimension": "world", "init": false}},
+      "state": {"cellar_breached": false}
+    },
+    "lo-05": {
+      "entity_id": "lo-05",
+      "type": "location",
+      "canonical_name": "Iron Spire Chapterhouse",
+      "aliases": ["Varnhold Chapterhouse"],
+      "salience": "major",
+      "plots": ["pl-03"],
+      "profile": {
+        "description": {"d01": {"text": "Lead-lined basalt guild fortress housing interrogation cells and the sealed Drakenshield archive vault."}},
+        "backstory": {"b01": {"text": "Enforces the Guild Seal Concordat and tracks unlicensed astral surges across the river valley.", "when": "standing", "tags": ["institution"]}}
+      },
+      "relationships": {},
+      "state_variables": {"archive_opened": {"kind": "bool", "description": "Whether the sealed Malvorn dossier has been unlocked", "dimension": "epistemic", "init": false}},
+      "state": {"archive_opened": false}
+    },
+    "lo-06": {
+      "entity_id": "lo-06",
+      "type": "location",
+      "canonical_name": "Blackbriar Weald",
+      "aliases": ["Hollow-Pine Gorge"],
+      "salience": "major",
+      "plots": ["pl-05", "pl-02"],
+      "profile": {
+        "description": {"d01": {"text": "Dense sun-starved timberland and rocky gorge between Varnhold and the northern mountains where feudal sheriffs fear to ride."}},
+        "backstory": {"b01": {"text": "Sanctuary for Serina Thorne's Thorn-Crown outlaws and desperate peasants fleeing winter tax-levies.", "when": "standing", "tags": ["place"]}}
+      },
+      "relationships": {},
+      "state_variables": {"convoy_ambushed": {"kind": "bool", "description": "Whether the Cragmoor convoy has been hit", "dimension": "world", "init": false}},
+      "state": {"convoy_ambushed": false}
+    },
+    "lo-07": {
+      "entity_id": "lo-07",
+      "type": "location",
+      "canonical_name": "Cragmoor High Pass and Keep",
+      "aliases": ["Cragmoor Keep"],
+      "salience": "major",
+      "plots": ["pl-06", "pl-05"],
+      "profile": {
+        "description": {"d01": {"text": "Snow-choked mountain barony three hard days by horse north of Varnhold, ringed by raven-killing Cinder-Mist."}},
+        "backstory": {"b01": {"text": "Built directly atop ancient Ozymar salt-mines and obsidian drainage aqueducts.", "when": "standing", "tags": ["ruin"]}}
+      },
+      "relationships": {},
+      "state_variables": {"gate_burning": {"kind": "bool", "description": "Whether Serina's diversion ignited the timber gate", "dimension": "world", "init": false}},
+      "state": {"gate_burning": false}
+    },
+    "lo-08": {
+      "entity_id": "lo-08",
+      "type": "location",
+      "canonical_name": "Ozymar Obsidian Ley-Cistern",
+      "aliases": ["Cragmoor Salt-Mines"],
+      "salience": "major",
+      "plots": ["pl-01", "pl-06"],
+      "profile": {
+        "description": {"d01": {"text": "Subterranean circular vault of lead-lined Ozymar basalt humming with dormant star-empire conduits."}},
+        "backstory": {"b01": {"text": "Houses three ancient astral seals locking the Under-Abyssal rift beneath Cragmoor Ridge.", "when": "standing", "tags": ["ruin"]}}
+      },
+      "relationships": {},
+      "state_variables": {"cistern_collapsed": {"kind": "bool", "description": "Whether Culmineo's counter-harmonic collapsed the Third Seal", "dimension": "magical", "init": false}},
+      "state": {"cistern_collapsed": false}
+    },
+    "ob-01": {
+      "entity_id": "ob-01",
+      "type": "object",
+      "canonical_name": "Bramwell's Silver Saint-Orlov Talisman",
+      "aliases": ["Mule-and-Lantern Talisman"],
+      "salience": "major",
+      "plots": ["pl-01", "pl-02"],
+      "profile": {
+        "description": {"d01": {"text": "Dented silver road-amulet stamped with Saint Orlov's lantern and mule, worn on a frayed leather cord."}},
+        "backstory": {"b01": {"text": "Bramwell wore it on every single caravan haul since the twins were born.", "when": "standing", "tags": ["heirloom"]}}
+      },
+      "relationships": {},
+      "state_variables": {
+        "custody": {"kind": "enum", "description": "Who holds the talisman or where it lies", "dimension": "material", "domain": ["lo-01_crate", "lo-01_floor", "ch-02", "ch-03"], "init": "lo-01_crate"}
+      },
+      "state": {"custody": "lo-01_crate"}
+    },
+    "ob-02": {
+      "entity_id": "ob-02",
+      "type": "object",
+      "canonical_name": "Double-Stamped Wax Shipping Seal",
+      "aliases": ["Ozymar Wax Seal"],
+      "salience": "major",
+      "plots": ["pl-01", "pl-04"],
+      "profile": {
+        "description": {"d01": {"text": "Half-melted crimson council wax bearing Lady Yvaine's rosette pressed over a cold Ozymar star-cipher."}},
+        "backstory": {"b01": {"text": "Used to wave the Third Chalice-Shard past Varnhold's river customs without inspection.", "when": "t0-4d", "tags": ["evidence"]}}
+      },
+      "relationships": {},
+      "state_variables": {
+        "custody": {"kind": "enum", "description": "Current holder or resting spot", "dimension": "material", "domain": ["lo-01_crate", "lo-01_floor", "ch-01", "ch-09"], "init": "lo-01_crate"}
+      },
+      "state": {"custody": "lo-01_crate"}
+    },
+    "ob-03": {
+      "entity_id": "ob-03",
+      "type": "object",
+      "canonical_name": "Carved Wooden Mule",
+      "aliases": ["Childhood Mule"],
+      "salience": "major",
+      "plots": ["pl-02"],
+      "profile": {
+        "description": {"d01": {"text": "Thumb-sized lindenwood mule with one chipped ear, whittled by nine-year-old Culmineo for his twin."}},
+        "backstory": {"b01": {"text": "Cassian hid it in his belt pouch when he ran away at fourteen and never threw it out.", "when": "t0-9y", "tags": ["bond"]}}
+      },
+      "relationships": {},
+      "state_variables": {
+        "custody": {"kind": "enum", "description": "Who holds the carved mule", "dimension": "material", "domain": ["ch-02", "ch-01"], "init": "ch-02"}
+      },
+      "state": {"custody": "ch-02"}
+    },
+    "ob-04": {
+      "entity_id": "ob-04",
+      "type": "object",
+      "canonical_name": "Bramwell's Leather Route-Journal",
+      "aliases": ["Sablex Ledger"],
+      "salience": "supporting",
+      "plots": ["pl-01", "pl-05"],
+      "profile": {
+        "description": {"d01": {"text": "Scarred calfskin trade book packed with Sablex shorthand notes on tolls, clients, and northern passes."}},
+        "backstory": {"b01": {"text": "Taken from Bramwell's wagon by Serina Thorne's outlaws three nights before Lantern-Tide.", "when": "t0-3d", "tags": ["evidence"]}}
+      },
+      "relationships": {},
+      "state_variables": {
+        "custody": {"kind": "enum", "description": "Who holds the route-journal", "dimension": "material", "domain": ["ch-05", "ch-01"], "init": "ch-05"}
+      },
+      "state": {"custody": "ch-05"}
+    },
+    "ob-05": {
+      "entity_id": "ob-05",
+      "type": "object",
+      "canonical_name": "Consecrated Orenth Hearth-Salt Pouches",
+      "aliases": ["Hearth-Salt"],
+      "salience": "supporting",
+      "plots": ["pl-01", "pl-03", "pl-06"],
+      "profile": {
+        "description": {"d01": {"text": "Four coarse linen pouches of consecrated white hearth-salt from Brother Anselm's Mud-Quarter altar."}},
+        "backstory": {"b01": {"text": "Causes acute nausea and astral recoil in any bearer of Malakor-Vex's Cinder-Pact.", "when": "standing", "tags": ["rule"]}}
+      },
+      "relationships": {},
+      "state_variables": {
+        "custody": {"kind": "enum", "description": "Who carries the salt pouches", "dimension": "material", "domain": ["ch-08", "ch-01", "ch-02", "spent"], "init": "ch-08"}
+      },
+      "state": {"custody": "ch-08"}
+    },
+    "gr-01": {
+      "entity_id": "gr-01",
+      "type": "group",
+      "canonical_name": "Iron Spire Battle-Mage Academy",
+      "aliases": ["Drakenshield Guild"],
+      "salience": "major",
+      "plots": ["pl-03"],
+      "profile": {
+        "description": {"d01": {"text": "Elite imperial battle-mage college enforcing rigid discipline and seven-year graduate recall bonds."}},
+        "backstory": {"b01": {"text": "Its Arch-Chancellor secretly spared Malvorn twenty-two years ago in exchange for Ozymar ley-maps.", "when": "t0-22y", "tags": ["secret"]}}
+      },
+      "relationships": {},
+      "state_variables": {"coverup_exposed": {"kind": "bool", "description": "Whether Varek and Culmineo uncovered the writ", "dimension": "political", "init": false}},
+      "state": {"coverup_exposed": false}
+    },
+    "gr-02": {
+      "entity_id": "gr-02",
+      "type": "group",
+      "canonical_name": "Order of the Hollow Crown",
+      "aliases": ["Cinder-Pact Cult"],
+      "salience": "major",
+      "plots": ["pl-06"],
+      "profile": {
+        "description": {"d01": {"text": "Covert sorcerous cult led by Malvorn recruiting resentful commoners and ambitious minor mages with Hollow-Weave power."}},
+        "backstory": {"b01": {"text": "Inductees display soot-darkened veins beneath the left thumbnail and recoil from consecrated hearth-salt.", "when": "standing", "tags": ["tell"]}}
+      },
+      "relationships": {},
+      "state_variables": {"cragmoor_held": {"kind": "bool", "description": "Whether the cult controls Cragmoor Keep", "dimension": "political", "init": true}},
+      "state": {"cragmoor_held": true}
+    },
+    "cn-01": {
+      "entity_id": "cn-01",
+      "type": "concept",
+      "canonical_name": "Guild Seal Concordat and Cragmoor Courier Rule",
+      "aliases": ["Aureon's Law"],
+      "salience": "supporting",
+      "plots": ["pl-03", "pl-06"],
+      "profile": {
+        "description": {"d01": {"text": "Unlicensed sorcery in walled cities carries the noose; Cragmoor's Cinder-Mist kills ravens, enforcing 3-day rider latency."}},
+        "backstory": {"b01": {"text": "Codified after the Mage Wars to keep baronies and academies in uneasy check.", "when": "standing", "tags": ["law"]}}
+      },
+      "relationships": {},
+      "state_variables": {"active": {"kind": "bool", "description": "Rule active in canon", "dimension": "world", "init": true}},
+      "state": {"active": true}
+    }
+  }
+}
