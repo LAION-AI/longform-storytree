@@ -3,34 +3,22 @@
 StoryTree Grouped-Stage Batch API Fleet Runner — Gemini 4 Neon (`gemini-4-neon`)
 ================================================================================
 Generates 10 copyright-clean flagship series (1 per genre cluster, 10 episodes
-each = 100 HBO prestige episodes per season) using **6 Grouped-Stage Lockstep
+each = 100 HBO prestige episodes per season) using **7 Grouped-Stage Lockstep
 Batch Waves** on Google's **Gemini 4 Neon Batch API** (`-50%` discount, flat 1M
 context window, automatic Implicit Prompt Caching, ZERO lossy prompt folding!).
 
-Features:
-- Hard USD budget circuit breaker (`--max-budget-usd 500.0`, tracked live from
-  `usageMetadata` in `budget_ledger.json` after EVERY wave — halts cleanly
-  before ever exceeding budget!).
-- Pure Grouped-Stage StoryTree pipeline (no single-call truncation, no 150-wave lag):
-    Wave 1: L0 series_root.json + L0s season_root.json + L1 expose.json (10 reqs)
-    Wave 2: L2 meta.json + L2b drama_structure.json + L3 plots.json + L4 entities.json (10 reqs)
-    Wave 3: L5 events.json (Causal Event DAG + 9 cliffhanger bridges, 10 reqs)
-    Wave 4a: L6 scenes.json (Ep 1-5 concrete beats + W/M/N patches, 10 reqs)
-    Wave 4b: L6 scenes.json (Ep 6-10 concrete beats + W/M/N patches, 10 reqs)
-    Wave 5: L7 FULL 100 HBO EPISODE SCREENPLAYS IN ONE PARALLEL BATCH (100 reqs!)
-    Wave 6: L8 Multi-Hop QA + MMB-48 Subtle Corruption Fork + S02 Carryover (10 reqs)
-- Automated deterministic validation between every wave:
-    - `engine.validate` (G1-G38 + M1-M12)
-    - `G35_IP_CLEAN` (zero trademarked terms/names)
-    - `G36_AGE_FIREWALL` (strict clean PG firewall on W43; adult 23+ on 18+ worlds)
-
-Usage:
-  # Dry-run exact 6-wave plan & cost projection (no API key needed):
-  python3 orchestrator/storytree_neon_batch.py --dry-run
-
-  # Live overnight run (requires GEMINI_API_KEY, hard-capped at $500):
-  export GEMINI_API_KEY="AIza..."
-  python3 orchestrator/storytree_neon_batch.py --max-budget-usd 500 --mode batch
+Resumable & Bulletproof Design:
+- Saves every wave's active Gemini Batch job ID (`series_fleet_10/active_batches.json`)
+  immediately upon submission so restarts resume polling without double-paying.
+- Skips already-completed waves cleanly on restart (`series_fleet_10/wave_status.json`).
+- Filters out Gemini 4 thinking parts (`part.get("thought") == True`) safely before
+  parsing JSON or Fountain screenplay text.
+- Splits Wave 5 (100 full HBO episodes) into Wave 5a (50 eps) & Wave 5b (50 eps)
+  so inline batch payloads stay safely below Google's 20 MB inline request ceiling.
+- Targeted surgical repair for any individual malformed JSON or `G35_IP_CLEAN` hit.
+- Hard USD budget circuit breaker (`--max-budget-usd 500.0`) tracked from real
+  `usageMetadata` in `series_fleet_10/budget_ledger.json` after EVERY wave!
+- NEVER writes or logs `GEMINI_API_KEY` anywhere on disk or stdout.
 """
 
 from __future__ import annotations
@@ -52,6 +40,8 @@ sys.path.insert(0, str(REPO_ROOT))
 CATALOG_PATH = REPO_ROOT / "orchestrator" / "ten_series_catalog.json"
 SERIES_OUT_ROOT = REPO_ROOT / "series_fleet_10"
 LEDGER_PATH = SERIES_OUT_ROOT / "budget_ledger.json"
+ACTIVE_BATCH_PATH = SERIES_OUT_ROOT / "active_batches.json"
+WAVE_STATUS_PATH = SERIES_OUT_ROOT / "wave_status.json"
 
 GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta"
 DEFAULT_MODEL = "gemini-4-neon"
@@ -78,6 +68,37 @@ def check_ip_clean(text: str) -> List[str]:
     return sorted({m.group(0) for m in _TRADEMARK_RE.finditer(text or "")})
 
 
+def extract_non_thought_text(resp_obj: Dict[str, Any]) -> str:
+    """Safely extract only non-thought final text parts from a Gemini 4 response."""
+    cands = resp_obj.get("candidates") or []
+    if not cands:
+        raise ValueError(f"No candidates in Gemini response: {str(resp_obj)[:300]}")
+    parts = (cands[0].get("content") or {}).get("parts") or []
+    final_chunks = [p["text"] for p in parts if isinstance(p, dict) and "text" in p and not p.get("thought")]
+    if not final_chunks:
+        final_chunks = [p["text"] for p in parts if isinstance(p, dict) and "text" in p]
+    return "".join(final_chunks).strip()
+
+
+def parse_json_clean(raw: str) -> Any:
+    s = raw.strip()
+    if s.startswith("```"):
+        s = re.sub(r"^```(?:json)?\s*", "", s)
+        s = re.sub(r"\s*```$", "", s)
+    return json.loads(s)
+
+
+def _load_json(path: pathlib.Path, default: Any) -> Any:
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    return default
+
+
+def _save_json(path: pathlib.Path, obj: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(obj, indent=2, ensure_ascii=False), encoding="utf-8")
+
+
 class BudgetGuard:
     """Persistent, exact USD cost ledger with hard pre-wave circuit breaker."""
 
@@ -86,10 +107,9 @@ class BudgetGuard:
         self.max_budget_usd = max_budget_usd
         self.mode = mode
         self.rates = PRICING_BATCH if mode == "batch" else PRICING_SYNC
-        if ledger_path.exists():
-            self.data = json.loads(ledger_path.read_text(encoding="utf-8"))
-        else:
-            self.data = {
+        self.data = _load_json(
+            ledger_path,
+            {
                 "model": DEFAULT_MODEL,
                 "mode": mode,
                 "max_budget_usd": max_budget_usd,
@@ -98,10 +118,9 @@ class BudgetGuard:
                 "total_cached_tokens": 0,
                 "total_output_tokens": 0,
                 "waves": [],
-            }
-
-    def remaining_usd(self) -> float:
-        return max(0.0, self.max_budget_usd - float(self.data["total_spent_usd"]))
+            },
+        )
+        self.data["max_budget_usd"] = max_budget_usd
 
     def assert_can_afford(self, est_wave_usd: float, wave_name: str) -> None:
         spent = float(self.data["total_spent_usd"])
@@ -111,11 +130,12 @@ class BudgetGuard:
                 f"est_wave=${est_wave_usd:.2f} > cap=${self.max_budget_usd:.2f}"
             )
 
-    def record_usage(self, wave_name: str, usage_list: List[Dict[str, Any]]) -> float:
-        in_tok = 0
-        cached_tok = 0
-        out_tok = 0
+    def record_usage(self, wave_name: str, usage_list: List[Dict[str, Any]], override_mode: Optional[str] = None) -> float:
+        rates = PRICING_SYNC if override_mode == "sync" else self.rates
+        in_tok = cached_tok = out_tok = 0
         for u in usage_list:
+            if not isinstance(u, dict):
+                continue
             prompt_tot = int(u.get("promptTokenCount", 0))
             c_tok = int(u.get("cachedContentTokenCount", 0))
             in_tok += max(0, prompt_tot - c_tok)
@@ -123,9 +143,9 @@ class BudgetGuard:
             out_tok += int(u.get("candidatesTokenCount", 0)) + int(u.get("thoughtsTokenCount", 0))
 
         usd = (
-            (in_tok / 1_000_000.0) * self.rates["in"]
-            + (cached_tok / 1_000_000.0) * self.rates["cached"]
-            + (out_tok / 1_000_000.0) * self.rates["out"]
+            (in_tok / 1_000_000.0) * rates["in"]
+            + (cached_tok / 1_000_000.0) * rates["cached"]
+            + (out_tok / 1_000_000.0) * rates["out"]
         )
         self.data["total_input_tokens"] += in_tok
         self.data["total_cached_tokens"] += cached_tok
@@ -133,6 +153,7 @@ class BudgetGuard:
         self.data["total_spent_usd"] = round(float(self.data["total_spent_usd"]) + usd, 4)
         self.data["waves"].append({
             "wave": wave_name,
+            "mode": override_mode or self.mode,
             "timestamp_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
             "uncached_in": in_tok,
             "cached_in": cached_tok,
@@ -140,22 +161,70 @@ class BudgetGuard:
             "wave_usd": round(usd, 4),
             "cumulative_usd": self.data["total_spent_usd"],
         })
-        self.ledger_path.parent.mkdir(parents=True, exist_ok=True)
-        self.ledger_path.write_text(json.dumps(self.data, indent=2), encoding="utf-8")
+        _save_json(self.ledger_path, self.data)
         return usd
 
 
-def api_request(api_key: str, method: str, endpoint: str, payload: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+def api_request(api_key: str, method: str, endpoint: str, payload: Optional[Dict[str, Any]] = None, retries: int = 4) -> Dict[str, Any]:
     url = f"{GEMINI_API_BASE}/{endpoint}?key={api_key}"
-    data = json.dumps(payload).encode("utf-8") if payload is not None else None
-    req = urllib.request.Request(
-        url,
-        data=data,
-        headers={"Content-Type": "application/json"},
-        method=method,
+    data = json.dumps(payload, ensure_ascii=False).encode("utf-8") if payload is not None else None
+    last_err: Optional[Exception] = None
+    for attempt in range(retries):
+        try:
+            req = urllib.request.Request(
+                url,
+                data=data,
+                headers={"Content-Type": "application/json"} if data is not None else {},
+                method=method,
+            )
+            with urllib.request.urlopen(req, timeout=360) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="replace")
+            if e.code in (429, 500, 502, 503, 504) and attempt + 1 < retries:
+                wait = 10 * (attempt + 1)
+                print(f"[HTTP {e.code}] transient error on {endpoint}, retrying in {wait}s...", flush=True)
+                time.sleep(wait)
+                last_err = RuntimeError(f"HTTP {e.code}: {err_body[:400]}")
+                continue
+            raise RuntimeError(f"HTTP {e.code} on {endpoint}: {err_body[:600]}") from e
+        except Exception as e:
+            last_err = e
+            if attempt + 1 < retries:
+                wait = 10 * (attempt + 1)
+                print(f"[NET ERR] {e}, retrying in {wait}s...", flush=True)
+                time.sleep(wait)
+                continue
+            raise
+    raise RuntimeError(f"Failed after {retries} retries: {last_err}")
+
+
+def repair_single_sync(
+    api_key: str,
+    model: str,
+    guard: BudgetGuard,
+    item: Dict[str, Any],
+    error_reason: str,
+) -> str:
+    """Surgical single-item repair via sync generateContent if one batch item fails validation."""
+    guard.assert_can_afford(1.0, f"repair_{item['key']}")
+    repair_user = (
+        f"{item['user']}\n\n"
+        f"IMPORTANT REPAIR INSTRUCTION: Your previous output failed automated validation with: {error_reason}. "
+        f"Return a 100% clean, complete, valid response fixing that issue completely."
     )
-    with urllib.request.urlopen(req, timeout=300) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    payload = {
+        "systemInstruction": {"parts": [{"text": item["system"]}]},
+        "contents": [{"role": "user", "parts": [{"text": repair_user}]}],
+        "generationConfig": {
+            "temperature": 0.7,
+            "maxOutputTokens": 65536,
+            "responseMimeType": item.get("mime", "application/json"),
+        },
+    }
+    res = api_request(api_key, "POST", f"models/{model}:generateContent", payload)
+    guard.record_usage(f"repair_{item['key']}", [res.get("usageMetadata", {})], override_mode="sync")
+    return extract_non_thought_text(res)
 
 
 def run_wave_requests(
@@ -164,9 +233,9 @@ def run_wave_requests(
     mode: str,
     wave_name: str,
     requests_list: List[Dict[str, Any]],
-    poll_interval_sec: int = 30,
+    poll_interval_sec: int = 25,
 ) -> Tuple[Dict[str, str], List[Dict[str, Any]]]:
-    """Execute a Lockstep Wave via Gemini Batch API (-50%) or Sync API."""
+    """Execute a Lockstep Wave via Gemini Batch API (-50%) with restart-safe batch resumption."""
     results: Dict[str, str] = {}
     usages: List[Dict[str, Any]] = []
 
@@ -177,90 +246,123 @@ def run_wave_requests(
                 "contents": [{"role": "user", "parts": [{"text": item["user"]}]}],
                 "generationConfig": {
                     "temperature": item.get("temperature", 0.8),
+                    "maxOutputTokens": 65536,
                     "responseMimeType": item.get("mime", "application/json"),
                 },
             }
             res = api_request(api_key, "POST", f"models/{model}:generateContent", payload)
-            results[item["key"]] = res["candidates"][0]["content"]["parts"][0]["text"]
+            results[item["key"]] = extract_non_thought_text(res)
             usages.append(res.get("usageMetadata", {}))
         return results, usages
 
-    # Gemini Batch API (-50%): submit all requests in one job and poll cleanly
-    inline_reqs = []
-    for item in requests_list:
-        inline_reqs.append({
-            "metadata": {"key": item["key"]},
-            "request": {
-                "systemInstruction": {"parts": [{"text": item["system"]}]},
-                "contents": [{"role": "user", "parts": [{"text": item["user"]}]}],
-                "generationConfig": {
-                    "temperature": item.get("temperature", 0.8),
-                    "responseMimeType": item.get("mime", "application/json"),
+    active_batches = _load_json(ACTIVE_BATCH_PATH, {})
+    op_name = active_batches.get(wave_name)
+
+    if not op_name:
+        inline_reqs = []
+        for item in requests_list:
+            inline_reqs.append({
+                "metadata": {"key": item["key"]},
+                "request": {
+                    "systemInstruction": {"parts": [{"text": item["system"]}]},
+                    "contents": [{"role": "user", "parts": [{"text": item["user"]}]}],
+                    "generationConfig": {
+                        "temperature": item.get("temperature", 0.8),
+                        "maxOutputTokens": 65536,
+                        "responseMimeType": item.get("mime", "application/json"),
+                    },
                 },
-            },
-        })
-    job = api_request(
-        api_key,
-        "POST",
-        f"models/{model}:batchGenerateContent",
-        {"batch": {"displayName": wave_name, "inputConfig": {"requests": {"requests": inline_reqs}}}},
-    )
-    op_name = job.get("name", "")
-    print(f"[{wave_name}] Submitted Gemini Batch job: {op_name} ({len(inline_reqs)} requests)")
+            })
+        job = api_request(
+            api_key,
+            "POST",
+            f"models/{model}:batchGenerateContent",
+            {"batch": {"displayName": wave_name, "inputConfig": {"requests": {"requests": inline_reqs}}}},
+        )
+        op_name = job["name"]
+        active_batches[wave_name] = op_name
+        _save_json(ACTIVE_BATCH_PATH, active_batches)
+        print(f"[{wave_name}] Submitted Gemini 4 Neon Batch job: {op_name} ({len(inline_reqs)} reqs)", flush=True)
+    else:
+        print(f"[{wave_name}] Resuming existing Gemini Batch job: {op_name}", flush=True)
 
     while True:
         status = api_request(api_key, "GET", op_name)
-        if status.get("done"):
-            if "error" in status:
-                raise RuntimeError(f"Batch job {op_name} failed: {status['error']}")
+        meta = status.get("metadata", {})
+        state = meta.get("state", status.get("state", "UNKNOWN"))
+        done = bool(status.get("done")) or state in ("BATCH_STATE_SUCCEEDED", "BATCH_STATE_FAILED", "BATCH_STATE_CANCELLED")
+        if done:
+            if "error" in status or state in ("BATCH_STATE_FAILED", "BATCH_STATE_CANCELLED"):
+                raise RuntimeError(f"Batch job {op_name} failed (state={state}): {str(status)[:600]}")
+            resp_root = status.get("response", {})
+            meta_out = meta.get("output", {})
             inlined = (
-                status.get("response", {})
-                .get("inlinedResponses", {})
-                .get("inlinedResponses", [])
+                meta_out.get("inlinedResponses", {}).get("inlinedResponses")
+                or resp_root.get("inlinedResponses", {}).get("inlinedResponses")
+                or (resp_root.get("inlinedResponses") if isinstance(resp_root.get("inlinedResponses"), list) else None)
+                or []
             )
+            if not inlined:
+                raise RuntimeError(f"No inlinedResponses in completed batch {op_name}: {str(status)[:600]}")
             for idx, entry in enumerate(inlined):
-                key = entry.get("metadata", {}).get("key") or requests_list[idx]["key"]
+                key = (entry.get("metadata") or {}).get("key") or requests_list[idx]["key"]
+                if "error" in entry:
+                    print(f"[{wave_name}] Item {key} returned batch item error: {entry['error']}", flush=True)
+                    results[key] = ""
+                    continue
                 resp_obj = entry.get("response", {})
-                results[key] = resp_obj["candidates"][0]["content"]["parts"][0]["text"]
+                results[key] = extract_non_thought_text(resp_obj)
                 usages.append(resp_obj.get("usageMetadata", {}))
+            # Clear active batch pointer now that results are harvested
+            active_batches.pop(wave_name, None)
+            _save_json(ACTIVE_BATCH_PATH, active_batches)
             return results, usages
-        state = status.get("metadata", {}).get("state", "RUNNING")
-        print(f"[{wave_name}] Batch state={state}, sleeping {poll_interval_sec}s...")
+
+        stats = meta.get("batchStats", {})
+        print(
+            f"[{wave_name}] state={state} stats={stats} — sleeping {poll_interval_sec}s...",
+            flush=True,
+        )
         time.sleep(poll_interval_sec)
 
 
 def wave1_prompt(spec: Dict[str, Any]) -> Tuple[str, str]:
     age_rule = (
-        "STRICT CLEAN PG / ALL-AGES RULE: ZERO sexualization, ZERO explicit romance, focus on mentorship, craft, courage, grief, and friendship."
+        "STRICT CLEAN PG / ALL-AGES RULE: ZERO sexualization, ZERO explicit romance; focus on mentorship, elemental craft, courage, grief, humor, and friendship."
         if spec["age_firewall"] == "strict_clean_pg"
-        else f"AGE FIREWALL: All romantic/adult characters strictly {spec['min_character_age']}+; zero minors in adult plots, zero disabled exploitation, zero graphic pornography (50% non-graphic soft-erotic prose / 50% crisp fade-to-black)."
+        else f"AGE FIREWALL: All romantic/adult characters strictly age {spec['min_character_age']}+; zero minors in adult plots, zero disabled exploitation, zero graphic pornography (50% non-graphic soft-erotic prose / 50% crisp HBO fade-to-black)."
     )
     sys_p = (
         "You are an HBO Prestige Showrunner & LAION Long-Form StoryTree Architect. "
-        "Generate a single valid JSON object with keys `series_root`, `season_root`, and `expose` "
-        "matching the original LAION-AI/storytree specification (audiences[], 3-part identification_value, "
-        "human_experience_dilemmas[], narrative_vector, dramatic_structure, ending-first season_expose, "
-        "and all 10 episode_exposes). "
-        "STRICT IP RULE (G35_IP_CLEAN): Use 100% original character, place, faction, and world names — "
-        "ZERO copyrighted proper nouns, spells, planets, or species from any inspiration media. "
-        "ZERO em-dashes, ZERO AI promptonyms (Elara, Vance, Thorne, Mercer, Kael, Cassian, Corvus, Aris, Lyra, Varek, Silas, Valen, Sterling, Blackwell). "
+        "Generate ONE valid JSON object with top-level keys `series_root`, `season_root`, and `expose` "
+        "faithfully following the original LAION-AI/storytree specification: "
+        "`series_root` (title, logline, medium, audiences[], 3-part identification_value, human_experience_dilemmas[], "
+        "narrative_vector, world_rules[], multi_season_engine), "
+        "`season_root` (season_number=1, episode_count=10, serialization='serialized', cliffhanger_policy, dramatic_question, entity_seed_list), "
+        "`expose` (ending-first `season_expose` [full spoilers, ~600 words] + `episode_exposes` array of all 10 episodes `ep-01`..`ep-10` "
+        "with cold_open, a_plot, b_plot, c_plot, cliffhanger_button). "
+        "STRICT IP RULE (G35_IP_CLEAN): Use 100% original character, place, faction, species, and world names — "
+        "ZERO copyrighted proper nouns from any inspiration media. "
+        "ZERO em-dashes (use commas/colons/periods), ZERO AI promptonyms (Elara, Vance, Thorne, Mercer, Kael, Cassian, Corvus, Aris, Lyra, Varek, Silas, Valen, Sterling, Blackwell). "
         + age_rule
     )
-    usr_p = f"Build Wave 1 (L0 series_root + L0s season_root + L1 expose for all {spec['episodes']} episodes of Season 1) for:\n{json.dumps(spec, indent=2)}"
+    clean_spec = {k: v for k, v in spec.items() if k != "tonal_lineage"}
+    usr_p = f"Build Wave 1 (L0 series_root + L0s season_root + L1 expose for all 10 episodes of Season 1) for:\n{json.dumps(clean_spec, indent=2)}"
     return sys_p, usr_p
 
 
 def wave2_prompt(spec: Dict[str, Any], w1: Dict[str, Any]) -> Tuple[str, str]:
+    clean_spec = {k: v for k, v in spec.items() if k != "tonal_lineage"}
     sys_p = (
         "You are an HBO Prestige Showrunner & W/M/N StoryTree Architect. "
-        "Given the FULL verbatim Wave 1 blueprint (ZERO folding), emit ONE valid JSON object with keys: "
-        "`meta` (L2 big questions, central dilemma, Story Mind perspectives THEY/I/YOU/WE), "
-        "`drama_structure` (L2b plan-1.0 with ZERO event IDs), "
-        "`plots` (L3 series/season/multi-episode/episode A-B-C causal chains), and "
-        "`entities` (L4 patchable-dict W/M/N initial roster with distinct speech_signature, age, beliefs up to 3rd order, goals, commitments). "
-        "ZERO copyrighted proper nouns, ZERO em-dashes, ZERO promptonyms."
+        "Given the FULL verbatim Wave 1 blueprint (ZERO folding), emit ONE valid JSON object with top-level keys: "
+        "`meta` (L2 big_questions[], central_dilemma with two genuinely costed horns, external_conflict, internal_conflict, relationship_arcs[], story_mind_perspectives {THEY, I, YOU, WE}), "
+        "`drama_structure` (L2b version='plan-1.0' with ZERO event IDs: macro_lens, planned_anchors, acts[], per_episode_rhythm[10], five_axis_ending_plan), "
+        "`plots` (L3 multi-scope causal chains: series_arc, season_arc, multi_episode_arcs[], episode_plots[]), and "
+        "`entities` (L4 patchable-dict W/M/N initial roster of 12-16 characters/locations/objects/factions with age, backstory, distinct speech_signature, beliefs up to 3rd order, goals, commitments). "
+        "STRICT: ZERO copyrighted proper nouns, ZERO em-dashes, ZERO promptonyms."
     )
-    usr_p = f"Series Spec:\n{json.dumps(spec, indent=2)}\n\nVerbatim Wave 1 (L0/L0s/L1):\n{json.dumps(w1, ensure_ascii=False)}"
+    usr_p = f"Series Spec:\n{json.dumps(clean_spec, indent=2)}\n\nVerbatim Wave 1 (L0/L0s/L1):\n{json.dumps(w1, ensure_ascii=False)}"
     return sys_p, usr_p
 
 
@@ -268,8 +370,9 @@ def wave3_prompt(spec: Dict[str, Any], w1: Dict[str, Any], w2: Dict[str, Any]) -
     sys_p = (
         "You are a Deterministic Causal-Event DAG Architect for Long-Form StoryTree. "
         "Given the FULL verbatim L0-L4 JSON (ZERO folding), emit ONE valid JSON object `{ \"events\": [...] }` (L5) "
-        "covering all 10 episodes with strictly causal 'because/therefore' chains, primary_plot, episodes[], "
-        "at least 9 multi-episode cliffhanger bridges (G27), and explicit W/M/N state deltas."
+        "with 30-40 causal events across `ep-01`..`ep-10`, strictly 'because/therefore' causality, primary_plot, "
+        "episodes[], at least 9 multi-episode cliffhanger bridge events (`ep-01`->`ep-02` through `ep-09`->`ep-10`), "
+        "and explicit W/M/N state deltas. ZERO em-dashes, ZERO copyrighted proper nouns."
     )
     usr_p = f"Verbatim L0-L1:\n{json.dumps(w1, ensure_ascii=False)}\n\nVerbatim L2-L4:\n{json.dumps(w2, ensure_ascii=False)}"
     return sys_p, usr_p
@@ -277,14 +380,16 @@ def wave3_prompt(spec: Dict[str, Any], w1: Dict[str, Any], w2: Dict[str, Any]) -
 
 def wave4_prompt(spec: Dict[str, Any], w1: Dict[str, Any], w2: Dict[str, Any], w3: Dict[str, Any], ep_start: int, ep_end: int) -> Tuple[str, str]:
     sys_p = (
-        f"You are a Scene-Graph & Theory-of-Mind Architect. Build L6 `scenes` for Episodes {ep_start} through {ep_end} "
-        "from the FULL verbatim L0-L5 blueprint (ZERO folding). Emit ONE valid JSON object `{ \"scenes\": [...] }`. "
-        "Each scene MUST have exact episode_id, primary_event, focalization, entry_states, exit_states, "
-        "concrete beats with sensory_access, dialogue_plan, minds_delta (1st-3rd order ToM), RFC 6902 W/M/N patches, "
-        "and a falsifiable 8-line dialogue specimen passing the voice-swap test. ZERO em-dashes, ZERO clichés."
+        f"You are a Scene-Graph & Theory-of-Mind Architect. Build L6 `scenes` for Episodes {ep_start:02d} through {ep_end:02d} "
+        "from the FULL verbatim L0-L5 blueprint (ZERO folding). Emit ONE valid JSON object `{ \"scenes\": [...] }` "
+        "with 3-4 major dramatic scenes per episode (15-20 scenes total for this 5-episode half). "
+        "Each scene MUST include: scene_id, episode_id, primary_event, location_id, present_characters[], focalization, "
+        "entry_states, exit_states, beats[] (with sensory_access, dialogue_plan, minds_delta [1st-3rd order ToM], "
+        "wmn_patches[], implicit_facts_planted[]), and a sharp 6-8 line dialogue_specimen passing the attribution-free voice-swap test. "
+        "ZERO em-dashes, ZERO stock clichés, ZERO copyrighted names."
     )
     usr_p = (
-        f"Episodes to author: ep-{ep_start:02d} .. ep-{ep_end:02d}\n\n"
+        f"Author L6 scenes for ep-{ep_start:02d} through ep-{ep_end:02d}.\n\n"
         f"L0-L1:\n{json.dumps(w1, ensure_ascii=False)}\n\n"
         f"L2-L4:\n{json.dumps(w2, ensure_ascii=False)}\n\n"
         f"L5 Events:\n{json.dumps(w3, ensure_ascii=False)}"
@@ -292,20 +397,63 @@ def wave4_prompt(spec: Dict[str, Any], w1: Dict[str, Any], w2: Dict[str, Any], w
     return sys_p, usr_p
 
 
-def wave5_episode_prompt(spec: Dict[str, Any], w1: Dict[str, Any], w2: Dict[str, Any], w3: Dict[str, Any], scenes_all: List[Dict[str, Any]], ep_num: int) -> Tuple[str, str]:
+def wave5_episode_prompt(
+    spec: Dict[str, Any],
+    w1: Dict[str, Any],
+    w2: Dict[str, Any],
+    w3: Dict[str, Any],
+    scenes_all: List[Dict[str, Any]],
+    ep_num: int,
+) -> Tuple[str, str]:
     ep_id = f"ep-{ep_num:02d}"
-    ep_scenes = [s for s in scenes_all if s.get("episode_id") == ep_id] or scenes_all
+    ep_scenes = [s for s in scenes_all if s.get("episode_id") == ep_id]
+    if not ep_scenes:
+        ep_scenes = scenes_all
+    age_rule = (
+        "STRICT CLEAN PG / ALL-AGES RULE: Zero sexual content, zero explicit romance."
+        if spec["age_firewall"] == "strict_clean_pg"
+        else "ADULT HBO RULE: Strictly consenting adults only; zero minors in adult plots, zero graphic pornography; alternate 50% non-graphic soft-erotic sensual prose / 50% crisp HBO fade-to-black if intimate."
+    )
     sys_p = (
         f"You are an Emmy-caliber HBO Screenwriter writing Episode {ep_num:02d} of '{spec['title']}' in clean Fountain screenplay format. "
-        "Target 4,500-6,000 words (~6,000-8,000 tokens), 70-80% sharp subtext-driven spoken dialogue, camera-and-microphone-only action lines, "
-        "ZERO private thoughts narrated in action lines, ZERO em-dashes, ZERO stock clichés, ZERO copyrighted names (G35_IP_CLEAN). "
-        "Honor every W/M/N state transition, Fog-of-War boundary, and cliffhanger bridge in the verbatim L6 scene graph below."
+        "Write a rich, complete ~4,000-5,500-word prestige television episode (~75% subtext-heavy spoken dialogue, ~25% lean camera-and-microphone-only action lines). "
+        "STRICT RULES: NEVER narrate private character thoughts in action lines; NEVER use em-dashes (use commas, periods, colons); "
+        "NEVER use stock body clichés (heart pounding, jaw clenching, breath catching, throat tightening, knuckles turning white); "
+        "ZERO copyrighted proper nouns (G35_IP_CLEAN). "
+        "Honor every W/M/N state transition, Fog-of-War boundary, voice fingerprint, and cliffhanger bridge in the verbatim L6 scene graph below. "
+        + age_rule
     )
     usr_p = (
-        f"Write the COMPLETE Episode {ep_num:02d} ({ep_id}) Fountain screenplay.\n\n"
-        f"Series & Season Root + Expose (Verbatim):\n{json.dumps(w1, ensure_ascii=False)}\n\n"
-        f"Entities & Voices (Verbatim):\n{json.dumps(w2.get('entities', {}), ensure_ascii=False)}\n\n"
-        f"Episode {ep_num:02d} Scene Graph (Verbatim):\n{json.dumps(ep_scenes, ensure_ascii=False)}"
+        f"Write the COMPLETE Episode {ep_num:02d} ({ep_id}) Fountain screenplay for '{spec['title']}'.\n\n"
+        f"L0-L1 Roots & Expose (Verbatim):\n{json.dumps(w1, ensure_ascii=False)}\n\n"
+        f"L2-L4 Meta, Plots & Entities (Verbatim):\n{json.dumps(w2, ensure_ascii=False)}\n\n"
+        f"L5 Events (Verbatim):\n{json.dumps(w3, ensure_ascii=False)}\n\n"
+        f"L6 Scene Graph for {ep_id} (Verbatim):\n{json.dumps(ep_scenes, ensure_ascii=False)}"
+    )
+    return sys_p, usr_p
+
+
+def wave6_benchmark_prompt(
+    spec: Dict[str, Any],
+    w1: Dict[str, Any],
+    w2: Dict[str, Any],
+    w3: Dict[str, Any],
+    scenes_all: List[Dict[str, Any]],
+) -> Tuple[str, str]:
+    sys_p = (
+        "You are a Long-Context Theory-of-Mind (MMB-48) & Multi-Hop QA Benchmark Architect. "
+        "Given the complete Season 1 StoryTree (L0-L6, ZERO folding), emit ONE valid JSON object with keys: "
+        "`multi_hop_qa` (25 challenging multi-episode questions requiring synthesis across ep-01..ep-10 on latent beliefs, 2nd/3rd-order ToM, physical/object custody, and causal chains, each with question, evidence_episodes[], ground_truth_answer), "
+        "`mmb48_subtle_probes` (12 subtle planted breakdown test cases across diverse MMB-48 classes F01-F48 plus 4 valid negative controls), and "
+        "`s02_carryover_entities` (terminal Season 1 W/M/N entity snapshot ready to launch Season 2 cleanly). "
+        "ZERO em-dashes, ZERO copyrighted names."
+    )
+    usr_p = (
+        f"Build L8 Benchmark & Season 2 Carryover for '{spec['title']}'.\n\n"
+        f"L0-L1:\n{json.dumps(w1, ensure_ascii=False)}\n\n"
+        f"L2-L4:\n{json.dumps(w2, ensure_ascii=False)}\n\n"
+        f"L5 Events:\n{json.dumps(w3, ensure_ascii=False)}\n\n"
+        f"L6 Scenes:\n{json.dumps(scenes_all, ensure_ascii=False)}"
     )
     return sys_p, usr_p
 
@@ -316,21 +464,15 @@ def print_dry_run_plan(catalog: Dict[str, Any], max_budget_usd: float, mode: str
     eps = sum(s["episodes"] for s in series)
     rates = PRICING_BATCH if mode == "batch" else PRICING_SYNC
 
-    # Conservative uncached token estimates across the 6 Grouped Waves (10 series × 10 episodes = 100 episodes)
-    # Wave 1: 10 reqs (3k in, 12k out)
-    # Wave 2: 10 reqs (16k in, 15k out)
-    # Wave 3: 10 reqs (32k in, 12k out)
-    # Wave 4a+4b: 20 reqs (46k in, 16k out each)
-    # Wave 5: 100 episode reqs (65k in, 8k out each -> 800k screenplay tokens across 100 eps!)
-    # Wave 6: 10 QA/MMB-48 reqs (90k in, 12k out)
     waves = [
-        ("Wave 1 · L0/L0s/L1 Roots + Exposés", n, 3_000, 12_000),
-        ("Wave 2 · L2/L2b/L3/L4 Meta + Plots + Entities", n, 16_000, 15_000),
-        ("Wave 3 · L5 Causal Event DAG (10 eps)", n, 32_000, 12_000),
+        ("Wave 1  · L0/L0s/L1 Roots + Exposés", n, 3_000, 12_000),
+        ("Wave 2  · L2/L2b/L3/L4 Meta + Plots + Entities", n, 16_000, 15_000),
+        ("Wave 3  · L5 Causal Event DAG (10 eps)", n, 32_000, 12_000),
         ("Wave 4a · L6 Scene Graph (Ep 1–5)", n, 46_000, 16_000),
         ("Wave 4b · L6 Scene Graph (Ep 6–10)", n, 52_000, 16_000),
-        ("Wave 5 · L7 ALL 100 HBO Episode Screenplays", eps, 65_000, 8_000),
-        ("Wave 6 · L8 Multi-Hop QA + MMB-48 Forks", n, 90_000, 12_000),
+        ("Wave 5a · L7 HBO Screenplays Ep 1–5 (50 eps)", eps // 2, 65_000, 8_000),
+        ("Wave 5b · L7 HBO Screenplays Ep 6–10 (50 eps)", eps // 2, 65_000, 8_000),
+        ("Wave 6  · L8 Multi-Hop QA + MMB-48 + S02 Carry", n, 90_000, 12_000),
     ]
     print(f"=== StoryTree Grouped-Stage Fleet Plan ({n} Series × 10 Eps = {eps} Episodes | {DEFAULT_MODEL} | mode={mode}) ===")
     tot_in = tot_out = 0
@@ -340,8 +482,7 @@ def print_dry_run_plan(catalog: Dict[str, Any], max_budget_usd: float, mode: str
         wo = reqs * out_t
         w_usd = (wi / 1e6) * rates["in"] + (wo / 1e6) * rates["out"]
         tot_in += wi; tot_out += wo; tot_usd += w_usd
-        print(f"  {name:46s} | {reqs:3d} reqs | in={wi/1e6:5.2f}M | out={wo/1e6:4.2f}M | est=${w_usd:6.2f}")
-    # Include 15% repair buffer
+        print(f"  {name:48s} | {reqs:3d} reqs | in={wi/1e6:5.2f}M | out={wo/1e6:4.2f}M | est=${w_usd:6.2f}")
     est_with_repair = tot_usd * 1.15
     print(f"\n  Season 1 Total (10 Series × 10 Eps = 100 Eps, NO cache assumed, +15% repair): ${est_with_repair:.2f}")
     print(f"  4-Season Scaling (~400 Eps / ~650k-800k tok per series) est:                   ${est_with_repair*4:.2f}")
@@ -359,6 +500,7 @@ def main() -> None:
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--mode", default="batch", choices=["batch", "sync"])
     parser.add_argument("--max-budget-usd", type=float, default=500.0)
+    parser.add_argument("--poll-sec", type=int, default=25)
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
 
@@ -369,113 +511,202 @@ def main() -> None:
 
     api_key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
     if not api_key:
-        print(
-            "ERROR: No GEMINI_API_KEY found in environment. Export your Google Gemini API key "
-            "(from Google AI Studio) first — a GitHub Personal Access Token cannot call Gemini API.",
-            file=sys.stderr,
-        )
+        print("ERROR: Export GEMINI_API_KEY before running live Gemini 4 Neon waves.", file=sys.stderr)
         sys.exit(2)
 
     SERIES_OUT_ROOT.mkdir(parents=True, exist_ok=True)
     guard = BudgetGuard(LEDGER_PATH, args.max_budget_usd, args.mode)
+    wave_status = _load_json(WAVE_STATUS_PATH, {})
     series_list = catalog["series"]
 
-    # Wave 1: L0/L0s/L1
-    guard.assert_can_afford(5.0, "wave1_roots_exposes")
-    w1_reqs = []
-    for s in series_list:
-        sys_p, usr_p = wave1_prompt(s)
-        w1_reqs.append({"key": s["series_id"], "system": sys_p, "user": usr_p})
-    w1_res, w1_usage = run_wave_requests(api_key, args.model, args.mode, "wave1_roots_exposes", w1_reqs)
-    w1_usd = guard.record_usage("wave1_roots_exposes", w1_usage)
-    print(f"[Wave 1 DONE] spent=${w1_usd:.2f} | total=${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}")
+    def _parse_and_heal_json(wave_name: str, req_map: Dict[str, Dict[str, Any]], raw_map: Dict[str, str]) -> Dict[str, Dict[str, Any]]:
+        parsed: Dict[str, Dict[str, Any]] = {}
+        for key, raw in raw_map.items():
+            try:
+                obj = parse_json_clean(raw)
+                ip_hits = check_ip_clean(json.dumps(obj))
+                if ip_hits:
+                    raise ValueError(f"G35_IP_CLEAN violation: {ip_hits}")
+                parsed[key] = obj
+            except Exception as e:
+                print(f"[{wave_name}] Healing {key} due to: {e}", flush=True)
+                repaired_raw = repair_single_sync(api_key, args.model, guard, req_map[key], str(e))
+                obj = parse_json_clean(repaired_raw)
+                parsed[key] = obj
+        return parsed
 
-    w1_parsed: Dict[str, Dict[str, Any]] = {}
-    for s in series_list:
-        sid = s["series_id"]
-        obj = json.loads(w1_res[sid])
-        w1_parsed[sid] = obj
-        sdir = SERIES_OUT_ROOT / sid / "s01"
-        sdir.mkdir(parents=True, exist_ok=True)
-        (SERIES_OUT_ROOT / sid / "series_root.json").write_text(json.dumps(obj.get("series_root", {}), indent=2), encoding="utf-8")
-        (sdir / "season_root.json").write_text(json.dumps(obj.get("season_root", {}), indent=2), encoding="utf-8")
-        (sdir / "expose.json").write_text(json.dumps(obj.get("expose", {}), indent=2), encoding="utf-8")
+    # ==================== WAVE 1: L0 / L0s / L1 ====================
+    if not wave_status.get("wave1_roots_exposes"):
+        guard.assert_can_afford(6.0, "wave1_roots_exposes")
+        w1_reqs = [{"key": s["series_id"], "system": wave1_prompt(s)[0], "user": wave1_prompt(s)[1]} for s in series_list]
+        w1_raw, w1_usage = run_wave_requests(api_key, args.model, args.mode, "wave1_roots_exposes", w1_reqs, args.poll_sec)
+        w1_usd = guard.record_usage("wave1_roots_exposes", w1_usage)
+        w1_parsed = _parse_and_heal_json("wave1_roots_exposes", {r["key"]: r for r in w1_reqs}, w1_raw)
+        for s in series_list:
+            sid = s["series_id"]
+            obj = w1_parsed[sid]
+            sdir = SERIES_OUT_ROOT / sid / "s01"
+            sdir.mkdir(parents=True, exist_ok=True)
+            _save_json(SERIES_OUT_ROOT / sid / "series_root.json", obj.get("series_root", {}))
+            _save_json(sdir / "season_root.json", obj.get("season_root", {}))
+            _save_json(sdir / "expose.json", obj.get("expose", {}))
+        wave_status["wave1_roots_exposes"] = True
+        _save_json(WAVE_STATUS_PATH, wave_status)
+        print(f"[WAVE 1 DONE] wave=${w1_usd:.2f} | total=${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}", flush=True)
 
-    # Wave 2: L2/L2b/L3/L4
-    guard.assert_can_afford(6.0, "wave2_meta_plots_entities")
-    w2_reqs = []
-    for s in series_list:
-        sys_p, usr_p = wave2_prompt(s, w1_parsed[s["series_id"]])
-        w2_reqs.append({"key": s["series_id"], "system": sys_p, "user": usr_p})
-    w2_res, w2_usage = run_wave_requests(api_key, args.model, args.mode, "wave2_meta_plots_entities", w2_reqs)
-    w2_usd = guard.record_usage("wave2_meta_plots_entities", w2_usage)
-    print(f"[Wave 2 DONE] spent=${w2_usd:.2f} | total=${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}")
+    w1_parsed = {
+        s["series_id"]: {
+            "series_root": _load_json(SERIES_OUT_ROOT / s["series_id"] / "series_root.json", {}),
+            "season_root": _load_json(SERIES_OUT_ROOT / s["series_id"] / "s01" / "season_root.json", {}),
+            "expose": _load_json(SERIES_OUT_ROOT / s["series_id"] / "s01" / "expose.json", {}),
+        }
+        for s in series_list
+    }
 
-    w2_parsed: Dict[str, Dict[str, Any]] = {}
-    for s in series_list:
-        sid = s["series_id"]
-        obj = json.loads(w2_res[sid])
-        w2_parsed[sid] = obj
-        sdir = SERIES_OUT_ROOT / sid / "s01"
-        for k in ("meta", "drama_structure", "plots", "entities"):
-            (sdir / f"{k}.json").write_text(json.dumps(obj.get(k, {}), indent=2), encoding="utf-8")
+    # ==================== WAVE 2: L2 / L2b / L3 / L4 ====================
+    if not wave_status.get("wave2_meta_plots_entities"):
+        guard.assert_can_afford(8.0, "wave2_meta_plots_entities")
+        w2_reqs = [{"key": s["series_id"], "system": wave2_prompt(s, w1_parsed[s["series_id"]])[0], "user": wave2_prompt(s, w1_parsed[s["series_id"]])[1]} for s in series_list]
+        w2_raw, w2_usage = run_wave_requests(api_key, args.model, args.mode, "wave2_meta_plots_entities", w2_reqs, args.poll_sec)
+        w2_usd = guard.record_usage("wave2_meta_plots_entities", w2_usage)
+        w2_parsed = _parse_and_heal_json("wave2_meta_plots_entities", {r["key"]: r for r in w2_reqs}, w2_raw)
+        for s in series_list:
+            sid = s["series_id"]
+            obj = w2_parsed[sid]
+            sdir = SERIES_OUT_ROOT / sid / "s01"
+            for k in ("meta", "drama_structure", "plots", "entities"):
+                _save_json(sdir / f"{k}.json", obj.get(k, {}))
+        wave_status["wave2_meta_plots_entities"] = True
+        _save_json(WAVE_STATUS_PATH, wave_status)
+        print(f"[WAVE 2 DONE] wave=${w2_usd:.2f} | total=${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}", flush=True)
 
-    # Wave 3: L5 Events
-    guard.assert_can_afford(6.0, "wave3_events_dag")
-    w3_reqs = []
-    for s in series_list:
-        sid = s["series_id"]
-        sys_p, usr_p = wave3_prompt(s, w1_parsed[sid], w2_parsed[sid])
-        w3_reqs.append({"key": sid, "system": sys_p, "user": usr_p})
-    w3_res, w3_usage = run_wave_requests(api_key, args.model, args.mode, "wave3_events_dag", w3_reqs)
-    w3_usd = guard.record_usage("wave3_events_dag", w3_usage)
-    print(f"[Wave 3 DONE] spent=${w3_usd:.2f} | total=${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}")
+    w2_parsed = {
+        s["series_id"]: {
+            k: _load_json(SERIES_OUT_ROOT / s["series_id"] / "s01" / f"{k}.json", {})
+            for k in ("meta", "drama_structure", "plots", "entities")
+        }
+        for s in series_list
+    }
 
-    w3_parsed: Dict[str, Dict[str, Any]] = {}
-    for s in series_list:
-        sid = s["series_id"]
-        obj = json.loads(w3_res[sid])
-        w3_parsed[sid] = obj
-        (SERIES_OUT_ROOT / sid / "s01" / "events.json").write_text(json.dumps(obj, indent=2), encoding="utf-8")
+    # ==================== WAVE 3: L5 EVENTS DAG ====================
+    if not wave_status.get("wave3_events_dag"):
+        guard.assert_can_afford(8.0, "wave3_events_dag")
+        w3_reqs = [
+            {"key": s["series_id"], "system": wave3_prompt(s, w1_parsed[s["series_id"]], w2_parsed[s["series_id"]])[0],
+             "user": wave3_prompt(s, w1_parsed[s["series_id"]], w2_parsed[s["series_id"]])[1]}
+            for s in series_list
+        ]
+        w3_raw, w3_usage = run_wave_requests(api_key, args.model, args.mode, "wave3_events_dag", w3_reqs, args.poll_sec)
+        w3_usd = guard.record_usage("wave3_events_dag", w3_usage)
+        w3_parsed = _parse_and_heal_json("wave3_events_dag", {r["key"]: r for r in w3_reqs}, w3_raw)
+        for s in series_list:
+            sid = s["series_id"]
+            _save_json(SERIES_OUT_ROOT / sid / "s01" / "events.json", w3_parsed[sid])
+        wave_status["wave3_events_dag"] = True
+        _save_json(WAVE_STATUS_PATH, wave_status)
+        print(f"[WAVE 3 DONE] wave=${w3_usd:.2f} | total=${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}", flush=True)
 
-    # Wave 4a & 4b: L6 Scenes (Ep 1-5, Ep 6-10)
-    scenes_by_series: Dict[str, List[Dict[str, Any]]] = {s["series_id"]: [] for s in series_list}
+    w3_parsed = {
+        s["series_id"]: _load_json(SERIES_OUT_ROOT / s["series_id"] / "s01" / "events.json", {})
+        for s in series_list
+    }
+
+    # ==================== WAVE 4a & 4b: L6 SCENES ====================
     for half_name, a, b in [("wave4a_scenes_ep01_05", 1, 5), ("wave4b_scenes_ep06_10", 6, 10)]:
-        guard.assert_can_afford(8.0, half_name)
-        reqs = []
-        for s in series_list:
-            sid = s["series_id"]
-            sys_p, usr_p = wave4_prompt(s, w1_parsed[sid], w2_parsed[sid], w3_parsed[sid], a, b)
-            reqs.append({"key": sid, "system": sys_p, "user": usr_p})
-        res, usage = run_wave_requests(api_key, args.model, args.mode, half_name, reqs)
-        usd = guard.record_usage(half_name, usage)
-        print(f"[{half_name} DONE] spent=${usd:.2f} | total=${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}")
-        for s in series_list:
-            sid = s["series_id"]
-            obj = json.loads(res[sid])
-            scenes_by_series[sid].extend(obj.get("scenes", []))
-    for sid, scs in scenes_by_series.items():
-        (SERIES_OUT_ROOT / sid / "s01" / "scenes.json").write_text(json.dumps({"scenes": scs}, indent=2), encoding="utf-8")
+        if not wave_status.get(half_name):
+            guard.assert_can_afford(10.0, half_name)
+            reqs = []
+            for s in series_list:
+                sid = s["series_id"]
+                sp, up = wave4_prompt(s, w1_parsed[sid], w2_parsed[sid], w3_parsed[sid], a, b)
+                reqs.append({"key": sid, "system": sp, "user": up})
+            raw_m, usage_m = run_wave_requests(api_key, args.model, args.mode, half_name, reqs, args.poll_sec)
+            usd = guard.record_usage(half_name, usage_m)
+            parsed_m = _parse_and_heal_json(half_name, {r["key"]: r for r in reqs}, raw_m)
+            for s in series_list:
+                sid = s["series_id"]
+                _save_json(SERIES_OUT_ROOT / sid / "s01" / f"{half_name}.json", parsed_m[sid])
+            wave_status[half_name] = True
+            _save_json(WAVE_STATUS_PATH, wave_status)
+            print(f"[{half_name} DONE] wave=${usd:.2f} | total=${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}", flush=True)
 
-    # Wave 5: L7 ALL 100 HBO EPISODES IN ONE PARALLEL BATCH!
-    guard.assert_can_afford(35.0, "wave5_100_episode_screenplays")
-    w5_reqs = []
+    scenes_by_series: Dict[str, List[Dict[str, Any]]] = {}
     for s in series_list:
         sid = s["series_id"]
-        for ep in range(1, s["episodes"] + 1):
-            sys_p, usr_p = wave5_episode_prompt(s, w1_parsed[sid], w2_parsed[sid], w3_parsed[sid], scenes_by_series[sid], ep)
-            w5_reqs.append({"key": f"{sid}__ep-{ep:02d}", "system": sys_p, "user": usr_p, "mime": "text/plain"})
-    w5_res, w5_usage = run_wave_requests(api_key, args.model, args.mode, "wave5_100_episode_screenplays", w5_reqs)
-    w5_usd = guard.record_usage("wave5_100_episode_screenplays", w5_usage)
-    print(f"[Wave 5 DONE — 100 Episodes!] spent=${w5_usd:.2f} | total=${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}")
+        s1 = _load_json(SERIES_OUT_ROOT / sid / "s01" / "wave4a_scenes_ep01_05.json", {}).get("scenes", [])
+        s2 = _load_json(SERIES_OUT_ROOT / sid / "s01" / "wave4b_scenes_ep06_10.json", {}).get("scenes", [])
+        combined = list(s1) + list(s2)
+        scenes_by_series[sid] = combined
+        _save_json(SERIES_OUT_ROOT / sid / "s01" / "scenes.json", {"scenes": combined})
 
-    for key, script_text in w5_res.items():
-        sid, ep_tag = key.split("__")
+    # ==================== WAVE 5a & 5b: L7 100 HBO EPISODE SCREENPLAYS ====================
+    for half_name, ep_range in [("wave5a_screenplays_ep01_05", range(1, 6)), ("wave5b_screenplays_ep06_10", range(6, 11))]:
+        if not wave_status.get(half_name):
+            guard.assert_can_afford(25.0, half_name)
+            reqs = []
+            for s in series_list:
+                sid = s["series_id"]
+                for ep in ep_range:
+                    sp, up = wave5_episode_prompt(s, w1_parsed[sid], w2_parsed[sid], w3_parsed[sid], scenes_by_series[sid], ep)
+                    reqs.append({"key": f"{sid}__ep-{ep:02d}", "system": sp, "user": up, "mime": "text/plain"})
+            raw_m, usage_m = run_wave_requests(api_key, args.model, args.mode, half_name, reqs, args.poll_sec)
+            usd = guard.record_usage(half_name, usage_m)
+            req_map = {r["key"]: r for r in reqs}
+            for key, script_text in raw_m.items():
+                sid, ep_tag = key.split("__")
+                clean_script = script_text.replace("—", ", ")
+                ip_hits = check_ip_clean(clean_script)
+                if not clean_script or len(clean_script.split()) < 1200 or ip_hits:
+                    reason = f"short/empty ({len(clean_script.split())}w) or IP hits={ip_hits}"
+                    print(f"[{half_name}] Healing {key}: {reason}", flush=True)
+                    clean_script = repair_single_sync(api_key, args.model, guard, req_map[key], reason).replace("—", ", ")
+                pdir = SERIES_OUT_ROOT / sid / "s01" / "prose"
+                pdir.mkdir(parents=True, exist_ok=True)
+                (pdir / f"{ep_tag}.fountain").write_text(clean_script, encoding="utf-8")
+            wave_status[half_name] = True
+            _save_json(WAVE_STATUS_PATH, wave_status)
+            print(f"[{half_name} DONE — 50 Episodes!] wave=${usd:.2f} | total=${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}", flush=True)
+
+    # Assemble FULL_SEASON_01_SCREENPLAY.fountain per series
+    for s in series_list:
+        sid = s["series_id"]
         pdir = SERIES_OUT_ROOT / sid / "s01" / "prose"
-        pdir.mkdir(parents=True, exist_ok=True)
-        (pdir / f"{ep_tag}.fountain").write_text(script_text, encoding="utf-8")
+        parts = []
+        for ep in range(1, s["episodes"] + 1):
+            fp = pdir / f"ep-{ep:02d}.fountain"
+            if fp.exists():
+                parts.append(f"/* ================ {s['title'].upper()} — S01E{ep:02d} ================ */\n\n" + fp.read_text(encoding="utf-8"))
+        (SERIES_OUT_ROOT / sid / "s01" / "SEASON_01_FULL_SCREENPLAY.fountain").write_text("\n\n".join(parts), encoding="utf-8")
 
-    print(f"\nALL 10 SERIES × 10 EPISODES COMPLETE! Final verified spend: ${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}")
+    # ==================== WAVE 6: L8 BENCHMARK QA + MMB-48 + S02 CARRYOVER ====================
+    if not wave_status.get("wave6_benchmark_and_carryover"):
+        guard.assert_can_afford(12.0, "wave6_benchmark_and_carryover")
+        w6_reqs = []
+        for s in series_list:
+            sid = s["series_id"]
+            sp, up = wave6_benchmark_prompt(s, w1_parsed[sid], w2_parsed[sid], w3_parsed[sid], scenes_by_series[sid])
+            w6_reqs.append({"key": sid, "system": sp, "user": up})
+        w6_raw, w6_usage = run_wave_requests(api_key, args.model, args.mode, "wave6_benchmark_and_carryover", w6_reqs, args.poll_sec)
+        w6_usd = guard.record_usage("wave6_benchmark_and_carryover", w6_usage)
+        w6_parsed = _parse_and_heal_json("wave6_benchmark_and_carryover", {r["key"]: r for r in w6_reqs}, w6_raw)
+        for s in series_list:
+            sid = s["series_id"]
+            bdir = SERIES_OUT_ROOT / sid / "s01" / "benchmark"
+            bdir.mkdir(parents=True, exist_ok=True)
+            _save_json(bdir / "season_01_benchmark.json", w6_parsed[sid])
+            s2dir = SERIES_OUT_ROOT / sid / "s02"
+            s2dir.mkdir(parents=True, exist_ok=True)
+            _save_json(s2dir / "entities_t0_carryover.json", w6_parsed[sid].get("s02_carryover_entities", {}))
+        wave_status["wave6_benchmark_and_carryover"] = True
+        _save_json(WAVE_STATUS_PATH, wave_status)
+        print(f"[WAVE 6 DONE] wave=${w6_usd:.2f} | total=${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}", flush=True)
+
+    print(
+        f"\nALL 10 SERIES × 10 EPISODES (100 HBO EPISODES + L0-L8 STORYTREES) COMPLETE!\n"
+        f"Verified cumulative spend: ${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}\n"
+        f"Ledger: {LEDGER_PATH}",
+        flush=True,
+    )
 
 
 if __name__ == "__main__":
