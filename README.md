@@ -1,6 +1,6 @@
 # Long-Form StoryTree
 
-> **[Live Multi-Series Explorer (Standard Cut)](https://projects.laion.ai/longform-storytree/)** · **[Live Nocturne Cut 18+ Explorer](https://projects.laion.ai/longform-storytree/dark-edition.html)** · **[Live RPG Rollouts Explorer (5 Worlds · 320 Beats)](https://projects.laion.ai/longform-storytree/rpg-rollouts.html)** · **[Plain-English Architecture Guide](https://projects.laion.ai/longform-storytree/GUIDE.html)** · **[Scaling to 10–50+ Series (`orchestrator/`)](docs/SCALING_ARCHITECTURE.md)**
+> **[Live Multi-Series Explorer (Standard Cut)](https://projects.laion.ai/longform-storytree/)** · **[Live Nocturne Cut 18+ Explorer](https://projects.laion.ai/longform-storytree/dark-edition.html)** · **[Live RPG Rollouts Explorer (11 Worlds · 3,520 Beats)](https://projects.laion.ai/longform-storytree/rpg-rollouts.html)** · **[Plain-English Architecture Guide](https://projects.laion.ai/longform-storytree/GUIDE.html)** · **[Scaling to 10–50+ Series (`orchestrator/`)](docs/SCALING_ARCHITECTURE.md)**
 
 **An agentic harness, original-StoryTree-faithful Series & Season Root specification, craft playbook, silent anti-cliché guard (`G34`), deterministic W/M/N state/ToM engine, and multi-series API fleet orchestrator (`10–50+` series) for planning and writing multi-season TV series (HBO-style prestige screenplays by default) and long-form novel series — and for generating 500k–800k+ token long-context Theory-of-Mind (MMB-48) benchmarks.**
 
@@ -38,7 +38,7 @@ Because the clean season's latent StoryTree records every character's hidden men
 | [`examples/mini_season_pilot/`](examples/mini_season_pilot/) | Complete, zero-error validated 2-episode HBO prestige mini-season pilot exercising every layer, a multi-episode cliffhanger event, 3rd-order ToM beat patches, Fountain scripts, multi-hop QA, and a subtle MMB-48 fork. |
 | [`tests/test_engine.py`](tests/test_engine.py) | Deterministic unit and injected-error test suite verifying the fold, validator, carryover, leakage checks, and pilot fixture. |
 | [`rpg_pipeline/`](rpg_pipeline/) | Long-form Text-RPG Rollout Pipeline (`state_engine.py`, `validators.py`, `player_personas.py`, `rollout_runner.py`, `build_fleet_explorer.py`, `prompts/storyteller_system_v2.txt`, `test_rpg_pipeline.py`) for deterministic multi-chunk W/M/N text-RPG rollouts with complex conditional triggers & multi-hop QA export. |
-| [`rpg_rollouts/`](rpg_rollouts/) | **5 Complete Season 1 Adult Text-RPG Worlds (64 beats each = 320 validated HBO beats, 0 errors/0 warnings/0 em-dashes, ~996k total tokens w/ notes, 1,405 inline W/M/N ops, 72 triggers, 1,074 Benchmark QA items, Season 2 launchpads)** — explorable live at [`docs/rpg-rollouts.html`](https://projects.laion.ai/longform-storytree/rpg-rollouts.html). |
+| [`rpg_rollouts/`](rpg_rollouts/) | **11 Complete 5-Season Text-RPG Worlds (320 beats each = 3,520 validated beats, 0 errors/0 warnings/0 em-dashes, 1.45M visible words / ~8.62M total tokens w/ notes, 10,215 inline W/M/N ops, 387 conditional triggers, 8,522 Benchmark QA items)** — including 18+ HBO worlds & Strict Clean PG (`08_odd_tuesday_in_moss_creek`), explorable live at [`docs/rpg-rollouts.html`](https://projects.laion.ai/longform-storytree/rpg-rollouts.html). |
 
 ---
 

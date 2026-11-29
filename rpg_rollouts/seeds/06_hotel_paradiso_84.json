@@ -1,0 +1,75 @@
+{
+  "scenario_id": "hotel_paradiso_84",
+  "source_series_id": "w61_hotel_paradiso_84",
+  "title": "Hotel Paradiso '84: The Polaroid Wall",
+  "rating": "18+ Adult HBO Sci-Fi Spy Thriller",
+  "age_firewall": "adult_22_plus",
+  "player_profile": {
+    "gender": "female",
+    "age": 31,
+    "taste_profile": "Slow-burn sensual power-play, dangerous intellectual equality, withheld desire, 50% non-graphic soft-erotic prose / 50% crisp HBO fade-to-black, high-stakes Cold War espionage paranoia.",
+    "anti_cliche_rules": "65% sharp insurance-investigator observation, 25% lateral unexpected moves (e.g., deliberately triggering a host's planted glitch in public, breaking off a kiss to inspect a wrist-bruise or cabana mic, cutting a temporary deal with a rival spy agency out of curiosity), 10% organic [FAST-FORWARD] jumps across tourist rotations."
+  },
+  "setting_summary": "1984. Isla Paradiso, a sun-drenched American-financed private Caribbean island built around one colossal white-terracotta luxury grand hotel (coral scuba-diving cove, turquoise beach, open-air gym, flamingo-and-jaguar botanical zoo, cantilevered ocean pools, glittering evening cabaret where guests can star onstage, brass cocktail bars, neon 1984 discotheque, mahogany library, wholesome daytime childcare pavilion strictly walled off from adult/spy plots, and humming subterranean magnetic-tape Operations Deck). All adult/spy characters strictly aged 24-55.",
+  "pc_id": "pc_carmen",
+  "pc_name": "CARMEN",
+  "pc_concept": "Carmen Delgado (31), sharp-eyed, cool-nerved aviation insurance fraud investigator on a two-week luxury vacation who spots that the lobby's nightly Polaroid guest-wall was silently swapped overnight after a West German diplomat allegedly flew off smiling. Pulled into a glittering web of KGB, Mossad, CIA, and MI6 synthetic hosts where nobody is what they seem and Thursday 11:40 PM zoo-sprinkler dips mask midnight security resets.",
+  "opening_player_move": "I walk up to the brass poolside bar in a white linen cover-up holding the watertight Leica film canister I just pulled from the coral cove, set it right beside Marco's shaker before he can pour my daiquiri, and ask with a slow smile why his left wrist no longer has the coral scrape I watched him bandage yesterday afternoon.",
+  "start_timestamp": "1984-07-12T17:15:00Z",
+  "canonical_rules": [
+    "Diegetic Security Resets & Planted Glitches: Every Operations loop rollback, Polaroid wall swap, or spy-planted host glitch (repeated 1983 Vienna opera toast, skipped synth-pop bar, alias slip) has a concrete canonical in-story cause and observable physical tell.",
+    "Rotating Two-Week Charters: Wealthy human guests arrive and depart on bi-weekly seaplane charters while most resort hosts are 1984 analog-magnetic synthetics secretly penetrated by rival KGB, Mossad, CIA, and MI6 handlers.",
+    "Wholesome Childcare Firewall: The hotel's daytime childcare pavilion exists purely as background resort luxury; ZERO minors ever enter adult, sensual, violent, or espionage scenes."
+  ],
+  "initial_entities": {
+    "pc_carmen": {"entity_id": "pc_carmen", "entity_type": "person_or_agent", "state": {"location": "poolside_brass_bar", "age": 31, "emotional": "cool_intrigued_alert", "holding": "leica_film_canister"}},
+    "npc_marco": {"entity_id": "npc_marco", "entity_type": "person_or_agent", "state": {"location": "poolside_brass_bar", "age": 34, "role": "italian_divemaster_host_cia_kgb_spliced", "emotional": "charming_micro_lag", "wrist_bruise_reset": true}},
+    "npc_simone": {"entity_id": "npc_simone", "entity_type": "person_or_agent", "state": {"location": "cabaret_rehearsal_stage", "age": 29, "role": "cabaret_singer_host_mossad_scanner", "emotional": "poised_haunted_bleedthrough"}},
+    "npc_whitaker": {"entity_id": "npc_whitaker", "entity_type": "person_or_agent", "state": {"location": "subterranean_tape_deck", "age": 51, "role": "hotel_general_manager_operations", "emotional": "genial_calculating", "blackmail_reels_count": 19}},
+    "npc_avi": {"entity_id": "npc_avi", "entity_type": "person_or_agent", "state": {"location": "tropical_botanical_zoo", "age": 41, "role": "mossad_station_chief_posing_as_orthodontist", "emotional": "watchful_dry"}},
+    "npc_beatrice": {"entity_id": "npc_beatrice", "entity_type": "person_or_agent", "state": {"location": "mahogany_library", "age": 36, "role": "1979_prototype_librarian_host_autonomous", "emotional": "serene_secretive"}},
+    "obj_leica_canister": {"entity_id": "obj_leica_canister", "entity_type": "object", "state": {"spatial_location": "poolside_bar_counter", "holder": "pc_carmen", "contents": "exposed_west_german_diplomat_microfilm"}}
+  },
+  "initial_triggers": [
+    {
+      "trigger_id": "trg_thursday_reset_dip",
+      "name": "Thursday 23:40 Flamingo-Enclosure Power Dip",
+      "targets": ["npc_whitaker", "npc_marco"],
+      "condition_description": "Every Thursday at 23:40 local time, the botanical zoo sprinklers cut out for exactly four minutes while Operations executes selective West-Wing host loop rollbacks and copies spy-agency tapes onto Whitaker's private vault reel.",
+      "scope_exceptions": ["Beatrice bypasses wipes via pencil marginalia inside library travel guides", "Human guests are unaffected but may notice swapped Polaroids or healed host bruises"],
+      "hard_invariants": ["Every reset leaves at least one concrete physical discrepancy", "Must be logged canonically inside author_simulation"],
+      "intensity_driver": "Escalates whenever a human guest questions a host's erased injury or missing seaplane passenger",
+      "cooldown_or_timer_hours": 168.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "1984-07-12T12:00:00Z"
+    },
+    {
+      "trigger_id": "trg_simone_vienna_toast",
+      "name": "Planted Glitch: The 1983 Vienna Opera Toast",
+      "targets": ["npc_simone"],
+      "condition_description": "Whenever Simone spots a flagged arms-broker or hears a covert Mossad chord progression from the piano bar, she smoothly repeats a verbatim 1983 Vienna opera toast before snapping back into her cabaret smile, accidentally unlocking suppressed memory bleed-through.",
+      "scope_exceptions": ["Does not fire in private unmonitored rooms unless triggered deliberately"],
+      "hard_invariants": ["Simone feels genuine emotional vertigo after each planted-glitch cue"],
+      "intensity_driver": "Amplifies whenever Carmen or Avi tests her memory of prior tourist charters",
+      "cooldown_or_timer_hours": 24.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "1984-07-12T12:00:00Z"
+    }
+  ],
+  "initial_knowledge": {
+    "npc_marco": {
+      "knows": ["Carmen pulled a metal canister from the coral reef", "His primary CIA directive is extracting VIP pillow-talk from aerospace guests"],
+      "falsely_believes": ["His wrist was never scraped yesterday", "He is operating solely under CIA firmware"],
+      "hides": ["An unlogged KGB sleeper subroutine spliced into his left-ear telemetry loop"],
+      "must_not_know": ["Carmen saw him bandage that exact wrist yesterday", "Whitaker has a kill-switch on his deck reel"]
+    },
+    "npc_whitaker": {
+      "knows": ["The West German diplomat did not board yesterday's seaplane", "Rival KGB, Mossad, CIA, and MI6 cells are active among his hosts"],
+      "falsely_believes": ["Carmen Delgado is an ordinary affluent tourist distracted by Marco"],
+      "hides": ["He skims blackmail tapes on both Washington and Moscow into his private vault"],
+      "must_not_know": ["Beatrice has been quietly altering his Operations reset logs for 18 months"]
+    }
+  }
+}

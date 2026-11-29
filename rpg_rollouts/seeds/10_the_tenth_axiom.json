@@ -1,0 +1,74 @@
+{
+  "scenario_id": "the_tenth_axiom",
+  "source_series_id": "w57_the_tenth_axiom",
+  "title": "The Tenth Axiom: Eleven Seconds Off",
+  "rating": "18+ Adult HBO Philosophical Reality-Fracture Thriller",
+  "age_firewall": "adult_22_plus",
+  "player_profile": {
+    "gender": "female",
+    "age": 27,
+    "taste_profile": "Razor-sharp psychological & philosophical erotic tension, Mephistophelean verbal sparring, kinetic reality-escape action, consenting adults strictly 26+ (50% non-graphic soft-erotic sensual prose / 50% crisp HBO fade-to-black).",
+    "anti_cliche_rules": "65% obsessive brutalist architect checking physical geometry and structural seams, 25% daring lateral choices (e.g., deliberately accepting Antonin's second Faustian temptation just to clock the 11-second stutter, kissing a rewritten rival to test whether his scar migrated hands, walking straight into an impossible sea-cliff elevator), 10% organic [FAST-FORWARD] jumps across shifted European reality partitions."
+  },
+  "setting_summary": "A gleaming, rain-slicked modern Central Europe (Vienna jazz bars, Prague bridges, Trieste harbor apartments, Alpine glass villas) that occasionally slips a chilling seam inside a nested consciousness substrate presided over by urbane devil-like Administrator 'Antonin'. ALL characters strictly adults aged 26-44.",
+  "pc_id": "pc_klara",
+  "pc_name": "KLARA",
+  "pc_concept": "Klara Novak (27), razor-minded Viennese brutalist architect who discovers structural load-calculations proving her own apartment hides a sealed 14-square-meter doorless room that has existed for six years. When Mephistophelean Administrator Antonin sits across from her in a rainy jazz bar offering a tailored wager of wealth, breathtaking intimacy, and erased guilt, Klara decides to accept his game on her own dangerous terms to expose the substrate's Tenth Axiom.",
+  "opening_player_move": "I slide my brass architect's caliper across the wet mahogany jazz-bar table until its steel tips bracket Antonin's refilling wine glass, point calmly at the wall clock lagging exactly eleven seconds behind my mechanical wristwatch, and tell him I will take his second wager tonight on one condition: he lets me choose which memory of Marek Zielinski stays unedited.",
+  "start_timestamp": "2026-11-04T23:17:00Z",
+  "canonical_rules": [
+    "Canonical Reality-Switch Ledger: Every intentional reality-switch, timeline swap, or memory edit orchestrated by Antonin has an explicit philosophical wager trigger and concrete diegetic tell (11-second clock lag, self-refilling glass, migrating scar, burnt cedar scent) logged canonically in author_simulation.",
+    "The Tenth Axiom Constraint: Antonin is bound by the substrate's core rule: whenever a human refuses a tailored temptation out of uncalculated love or sacrifice, his control suffers an unpatchable 11-second clock-stutter.",
+    "Strictly Adult 26+ Cast: Zero minors; zero reference to any private non-public names; consenting-adult 18+ temptation balanced 50% non-graphic sensual prose / 50% crisp HBO fade-to-black."
+  ],
+  "initial_entities": {
+    "pc_klara": {"entity_id": "pc_klara", "entity_type": "person_or_agent", "state": {"location": "vienna_jazz_bar_basement", "age": 27, "emotional": "electrified_defiant_curious", "carrying": "brass_caliper_and_apartment_blueprint"}},
+    "npc_antonin": {"entity_id": "npc_antonin", "entity_type": "person_or_agent", "state": {"location": "vienna_jazz_bar_basement", "age": 42, "role": "mephistophelean_substrate_administrator", "emotional": "delighted_urbane_dangerous"}},
+    "npc_marek": {"entity_id": "npc_marek", "entity_type": "person_or_agent", "state": {"location": "vienna_ringstrasse_penthouse", "age": 31, "role": "venture_debt_negotiator_ex_lover", "emotional": "euphoric_subtly_hollow", "secret_wager_accepted": true}},
+    "npc_ines": {"entity_id": "npc_ines", "entity_type": "person_or_agent", "state": {"location": "prague_conservatory_loft", "age": 26, "role": "concert_cellist_haunted_by_erased_twin", "emotional": "raw_suspicious"}},
+    "npc_kwame": {"entity_id": "npc_kwame", "entity_type": "person_or_agent", "state": {"location": "vienna_university_library", "age": 34, "role": "consciousness_philosopher", "emotional": "alarmed_obsessive"}},
+    "obj_doorless_blueprint": {"entity_id": "obj_doorless_blueprint", "entity_type": "object", "state": {"spatial_location": "vienna_jazz_bar_table", "holder": "pc_klara", "anomaly": "14_sqm_sealed_room_inside_own_flat"}}
+  },
+  "initial_triggers": [
+    {
+      "trigger_id": "trg_eleven_second_stutter",
+      "name": "The Eleven-Second Axiom Stutter",
+      "targets": ["npc_antonin"],
+      "condition_description": "Whenever Klara, Marek, Ines, or Kwame refuses a tailored Faustian wager out of genuine uncalculated love or sacrifice, Antonin's partition loses synchronization for 11 seconds, revealing raw threshold corridors and base-layer invariants.",
+      "scope_exceptions": ["Does not fire when a refusal is purely tactical or self-interested"],
+      "hard_invariants": ["Every partition shift must leave a consistent physical tell (clock lag, scar position, or cello motif)"],
+      "intensity_driver": "Amplifies each time Klara maps another structural seam across Vienna, Prague, or Trieste",
+      "cooldown_or_timer_hours": 12.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-11-04T20:00:00Z"
+    },
+    {
+      "trigger_id": "trg_marek_cadence_crack",
+      "name": "Marek's Repeating Laughter Tell",
+      "targets": ["npc_marek"],
+      "condition_description": "Inside Marek's secretly accepted financial-and-erotic wager, whenever anyone asks his dazzling new partner about her childhood, her laughter repeats the exact same musical cadence, quietly fracturing his sanity.",
+      "scope_exceptions": ["Unnoticed while Marek avoids deep personal questions"],
+      "hard_invariants": ["Marek originally accepted Antonin's bargain before Klara met Antonin"],
+      "intensity_driver": "Escalates as soon as Klara compares Marek's current winter photographs against her own",
+      "cooldown_or_timer_hours": 24.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-11-01T12:00:00Z"
+    }
+  ],
+  "initial_knowledge": {
+    "npc_antonin": {
+      "knows": ["Klara, Marek, Ines, and Kwame were the four original ethicists who designed the consciousness substrate and wiped their own memories to prove human goodness survives unprompted"],
+      "falsely_believes": ["Klara's architectural pride will make her accept his wager on purely intellectual terms and lose"],
+      "hides": ["He is himself bound by the Tenth Axiom and secretly hopes one human beats him cleanly"],
+      "must_not_know": ["Dr. Kwame Boateng already found a non-existent book citation proving Partition 4 was patched last Tuesday"]
+    },
+    "npc_marek": {
+      "knows": ["He secretly signed Antonin's first financial-and-romance wager three weeks ago"],
+      "falsely_believes": ["Klara remembers their breakup the same way his edited memory does"],
+      "hides": ["The terrifying realization that his apartment window now faces the wrong Vienna street"],
+      "must_not_know": ["Klara is sitting across from Antonin right now negotiating over his memories"]
+    }
+  }
+}

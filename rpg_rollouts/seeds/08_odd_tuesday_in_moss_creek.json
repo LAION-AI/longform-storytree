@@ -1,0 +1,74 @@
+{
+  "scenario_id": "odd_tuesday_in_moss_creek",
+  "source_series_id": "w53_odd_tuesday_in_moss_creek",
+  "title": "Odd Tuesday in Moss Creek: Dryer Number Seven",
+  "rating": "PG / Kids 8-12 & Family Clean Adventure",
+  "age_firewall": "strict_clean_pg",
+  "player_profile": {
+    "gender": "female",
+    "age": 12,
+    "taste_profile": "100% STRICT CLEAN PG / KIDS 8-12: Zero sexualization, zero adult romance, zero gore. Hilarious sibling banter, clever puzzle-box mystery, cozy rainy Pacific Northwest charm, gentle eerie chills, absurd magical rules, and genuine family warmth.",
+    "anti_cliche_rules": "65% fearless peanut-butter-cracker-negotiating 12-year-old nerve, 25% hilariously lateral kid moves (e.g., offering a monster a trade before running, testing whether blueberry pie makes Deputy Barnaby forget parking tickets, deliberately mailing a postcard to herself three days ago), 10% organic [FAST-FORWARD] summer jumps across Odd Tuesdays."
+  },
+  "setting_summary": "Rain-dripping Moss Creek, Washington during summer break. The creaky 1926 Municipal Lost-and-Found Depot, Moss Creek's suspiciously calming blueberry-pie diner, the coin laundromat hiding sideways doorway Dryer #7, and thirteen vanished street addresses folded sideways behind ordinary storefronts. Strictly clean PG for ages 8-12 with zero sexualization.",
+  "pc_id": "pc_franny",
+  "pc_name": "FRANNY",
+  "pc_concept": "Franny (12), fearless, fast-talking older sister armed with a backpack of peanut-butter crackers, a yellow raincoat, and terrible impulse control, spending the summer with index-card-obsessed little brother Ollie (10) helping their hilariously dry-witted retired mail-carrier grandmother Nana Margie (68) run the Municipal Lost-and-Found Depot.",
+  "opening_player_move": "Before Ollie can finish color-coding the 1961 Postal Route Map, I shove two quarters into Coin Laundromat Dryer Number Seven, prop the round glass door open with my muddy sneaker, hold out a peanut-butter cracker into the foggy cedar alley that definitely shouldn't exist behind the lint trap, and call out cheerfully to whoever has been mailing us postcards from next Friday.",
+  "start_timestamp": "2026-07-14T14:20:00Z",
+  "canonical_rules": [
+    "STRICT CLEAN PG FIREWALL: ZERO sexualization, ZERO adult romance, ZERO graphic violence or profanity; all conflict resolves through wit, sibling teamwork, clever rule-lawyering, and heart.",
+    "Odd-Tuesday Lost-and-Found Physics: Every second Tuesday the depot receives impossible lost items bearing postmarks dated 3 days in the future from 'Postmaster #4'.",
+    "Thirteen Sideways Addresses: The 13 missing street numbers from 1961 are folded sideways behind ordinary Moss Creek buildings and governed by quirky politeness and trade rules."
+  ],
+  "initial_entities": {
+    "pc_franny": {"entity_id": "pc_franny", "entity_type": "person_or_agent", "state": {"location": "coin_laundromat_dryer_7", "age": 12, "emotional": "fearless_gleeful_curious", "backpack": "peanut_butter_crackers_and_1961_map"}},
+    "npc_ollie": {"entity_id": "npc_ollie", "entity_type": "person_or_agent", "state": {"location": "coin_laundromat_dryer_7", "age": 10, "role": "index_card_obsessed_little_brother", "emotional": "panicked_methodical_loyal"}},
+    "npc_nana_margie": {"entity_id": "npc_nana_margie", "entity_type": "person_or_agent", "state": {"location": "lost_and_found_depot_1926", "age": 68, "role": "retired_mail_carrier_grandmother", "emotional": "dry_witted_secretive", "carrying": "antique_brass_mail_key"}},
+    "npc_barnaby": {"entity_id": "npc_barnaby", "entity_type": "person_or_agent", "state": {"location": "moss_creek_blueberry_diner", "age": 29, "role": "sweet_literal_town_deputy", "emotional": "earnest_baffled"}},
+    "npc_collector": {"entity_id": "npc_collector", "entity_type": "person_or_agent", "state": {"location": "sideways_street_number_4", "age": 999, "role": "button_and_busticket_clockmender_trickster", "emotional": "charmingly_polite_scheming"}},
+    "obj_1961_route_map": {"entity_id": "obj_1961_route_map", "entity_type": "object", "state": {"spatial_location": "coin_laundromat_dryer_7", "holder": "pc_franny", "vanished_addresses_mapped": 13}}
+  },
+  "initial_triggers": [
+    {
+      "trigger_id": "trg_future_postmark_drop",
+      "name": "Three-Day-Future Postcard Delivery",
+      "targets": ["npc_nana_margie", "npc_ollie"],
+      "condition_description": "Every Odd Tuesday at 16:00, a mysterious parcel or postcard stamped three days in the future by 'Postmaster #4' drops through the Lost-and-Found brass slot, offering a riddle pointing to one of the thirteen sideways streets.",
+      "scope_exceptions": ["Never arrives if the brass slot is taped shut"],
+      "hard_invariants": ["Postmaster #4 is Nana Margie's 1969 childhood best friend trapped in a lost Tuesday"],
+      "intensity_driver": "Accelerates whenever Franny and Ollie unlock another sideways doorway",
+      "cooldown_or_timer_hours": 168.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-07-14T12:00:00Z"
+    },
+    {
+      "trigger_id": "trg_blueberry_pie_haze",
+      "name": "The Diner Blueberry Pie Forgetfulness",
+      "targets": ["npc_barnaby"],
+      "condition_description": "Whenever townsfolk eat a warm slice of Moss Creek Diner's signature bog-berry blueberry pie, they cheerfully shrug off floating sheds, polite swamp-squids, and missing town statues as totally normal weather.",
+      "scope_exceptions": ["Does not work on anyone who scrapes off the purple glaze or is allergic to bog-berries"],
+      "hard_invariants": ["Warm, cozy small-town charm; never dark or scary for 8-12 readers"],
+      "intensity_driver": "Noticeable whenever Ollie tries to show Deputy Barnaby solid evidence",
+      "cooldown_or_timer_hours": 24.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-07-14T12:00:00Z"
+    }
+  ],
+  "initial_knowledge": {
+    "npc_nana_margie": {
+      "knows": ["All 13 vanished street addresses are real sideways streets she delivered mail to in the 1970s", "Postmaster #4 is her childhood best friend Dot"],
+      "falsely_believes": ["Franny and Ollie are safely sorting old umbrellas at the depot"],
+      "hides": ["Her antique brass mail-key can open the 1969 Tuesday door"],
+      "must_not_know": ["Franny just propped open Dryer Number Seven with a muddy sneaker"]
+    },
+    "npc_collector": {
+      "knows": ["Someone just opened Sideways Door #7 with two quarters and a peanut-butter cracker"],
+      "falsely_believes": ["A 12-year-old kid will easily trade away a boring Tuesday for an exciting shortcut"],
+      "hides": ["He needs twelve more stolen Tuesdays to fold all of Moss Creek into his pocket snow-globe"],
+      "must_not_know": ["Ollie is already logging every single rule-loophole on numbered index cards"]
+    }
+  }
+}

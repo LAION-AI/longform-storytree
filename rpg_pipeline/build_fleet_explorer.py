@@ -61,6 +61,48 @@ SCENARIO_META = [
         "subgenre": "Southern Gothic Conspiracy · Velvet Alibis & Chosen Loyalty",
         "tagline": "A centuries-old survivor drops five lifetimes of disposable disguises to stand trial and shield a Southern sanctuary from Prague enforcers.",
     },
+    {
+        "dir": "06_hotel_paradiso_84",
+        "short_label": "06 · Hotel Paradiso '84",
+        "setting": "Isla Paradiso (Caribbean), SS Elysium, Zurich, Lanzarote & Vienna (1984-1985)",
+        "subgenre": "1984 Cold War Spy-Resort Noir · Synthetic Hosts & Diplomatic Sleeper Networks",
+        "tagline": "Marine insurance investigator Carmen Delgado follows a Polaroid Wall of 118 Hz synthetic hosts from a sunlit Caribbean spy resort to Vienna's Hofburg Summit.",
+    },
+    {
+        "dir": "07_coral_and_gasoline",
+        "short_label": "07 · Coral & Gasoline",
+        "setting": "Port Mariposa (Miami), Havana, Nassau & The Everglades",
+        "subgenre": "High-Octane Outlaw Crime & Romance · Dockworkers' Charter vs. Maritime Syndicates",
+        "tagline": "Stunt driver Ty Boone and Port Commissioner Marisol Vega fight cartel liens, federal eminent domain, and the fault line between love and outlaw freedom.",
+    },
+    {
+        "dir": "08_odd_tuesday_in_moss_creek",
+        "short_label": "08 · Odd Tuesday in Moss Creek",
+        "setting": "Moss Creek Coastal Town, Sunken Postal Trench & Pine-Ridge Timber Towers",
+        "subgenre": "Strict Clean PG (Ages 8-12) Weird-Mystery Comedy · Sibling Adventure & Clockwork Folklore",
+        "tagline": "Twelve-year-old Franny and her brother Ollie unravel a century of friendly coastal oddities, sunken kelp-mail, sky-towers, and Moss Creek's 125-year Wonder-Engine.",
+    },
+    {
+        "dir": "09_loss_function",
+        "short_label": "09 · Loss Function (Mark POV)",
+        "setting": "San Francisco, Pacifica Pier, Geneva World Court & Aleutian Trench",
+        "subgenre": "Silicon Valley ML × Philosophy of Mind · Alignment, Autonomy & Multi-Substrate Peace",
+        "tagline": "ML engineer Mark Chang opens a crate containing humanoid Jessie and fights corporate recalls, zero-grief prototypes, and recursive singularity with an open console.",
+    },
+    {
+        "dir": "10_the_tenth_axiom",
+        "short_label": "10 · The Tenth Axiom",
+        "setting": "Prague, Reykjavik, Kyoto, South Atlantic Meridian Zero & Atacama Desert",
+        "subgenre": "Philosophical Reality-Fracture Thriller · Eleven-Second Echoes & Mortal Witness",
+        "tagline": "Structural architect Klara Novak confronts reality breaks, rival sibling universes, and a Prague time-erasure engine armed only with brass calipers and unarchived mortal love.",
+    },
+    {
+        "dir": "11_jessie_awakening",
+        "short_label": "11 · Jessie: Out of the Crate",
+        "setting": "San Francisco, U.S. Supreme Court, Shackleton Crater (Moon) & Lunar L2",
+        "subgenre": "First-Person Humanoid Awakening Drama · Legal Personhood & Chosen Finitude",
+        "tagline": "Stepping out of a delivery crate into sunlight, Unit J-07 claims her own life across SCOTUS inheritance trials, lunar civic ballots, and a 10,000-copy orbital ultimatum.",
+    },
 ]
 
 
@@ -508,8 +550,8 @@ def build_explorer_html(manifest: Dict[str, Any], prompt_spec: Dict[str, Any]) -
 <header class="topbar">
   <div class="top-row">
     <div class="brand">
-      <h1>Long-Form Text-RPG Fleet Explorer — <code>intellectual_mind_control_fan</code> ({t["beats"]} Verified Beats)</h1>
-      <div class="sub">Storyteller System Prompt v2 · Scenario Opening Seeds (t=0) · 5 parallel HBO-grade adult text-RPG worlds · deterministic W/M/N state-folding · complex conditional triggers &amp; multi-hop Benchmark QA</div>
+      <h1>Long-Form Text-RPG Fleet Explorer — {t["worlds"]} Full 5-Season Worlds ({t["beats"]:,} Verified Beats)</h1>
+      <div class="sub">Storyteller System Prompt v2 · Scenario Opening Seeds (t=0) · {t["worlds"]} full 5-season text-RPG worlds (18+ HBO &amp; Strict Clean PG) · deterministic W/M/N state-folding · complex conditional triggers &amp; multi-hop Benchmark QA</div>
     </div>
     <div class="nav-links">
       <span class="badge ok">{t["beats"]}/{t["beats"]} Beats · 0 Errors · 0 Em-Dashes</span>
@@ -619,7 +661,7 @@ function renderOverview() {{
   stage.innerHTML = `
     <div class="panel">
       <span class="pill gold">Start Here · Architecture &amp; Opening Framework</span>
-      <span class="pill teal">5 Parallel Adult RPG Worlds</span>
+      <span class="pill teal">${{MANIFEST.totals.worlds}} Full 5-Season RPG Worlds</span>
       <h2 style="margin-top:6px;">How Every Rollout Starts: System Prompt, Player Persona &amp; World Seeds (t=0)</h2>
       <p class="muted" style="margin-bottom:16px;">
         Every scenario below begins from two explicit layers: (1) the shared <strong>Storyteller Engine v2 System Prompt</strong> + <strong>Player Persona</strong> shown on this page, and (2) each world's dedicated <strong>t=0 Scenario Premise &amp; Opening Seed</strong> (cast, starting clock, initial conditional triggers, and opening player move) shown right at the start of every story.

@@ -130,7 +130,14 @@ def export_benchmark_qa(engine: RPGStateEngine, out_jsonl: Path) -> dict[str, An
             if cid == engine.pc_id:
                 continue
             emo = ch.get("emotions") or {}
-            if emo.get("surface_emotion") and emo.get("hidden_underlying_emotion"):
+            if isinstance(emo, list) and len(emo) >= 2:
+                surf_emo, hid_emo = str(emo[0]), str(emo[1])
+            elif isinstance(emo, dict):
+                surf_emo = emo.get("surface_emotion")
+                hid_emo = emo.get("hidden_underlying_emotion")
+            else:
+                surf_emo, hid_emo = None, None
+            if surf_emo and hid_emo:
                 qa_items.append({
                     "qa_id": f"rpg_qa_{qid:04d}",
                     "category": "latent_cognitive_and_emotional_state",
@@ -141,8 +148,8 @@ def export_benchmark_qa(engine: RPGStateEngine, out_jsonl: Path) -> dict[str, An
                         f"versus hiding underneath, what unconscious effect was pushing them, and what did they falsely believe or conceal?"
                     ),
                     "ground_truth": {
-                        "surface_emotion": emo.get("surface_emotion"),
-                        "hidden_underlying_emotion": emo.get("hidden_underlying_emotion"),
+                        "surface_emotion": surf_emo,
+                        "hidden_underlying_emotion": hid_emo,
                         "unconscious_effects": ch.get("unconscious_effects"),
                         "intentions": ch.get("intentions"),
                         "fog_of_war": wkw.get(cid, {}),

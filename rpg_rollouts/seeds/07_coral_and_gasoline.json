@@ -1,0 +1,74 @@
+{
+  "scenario_id": "coral_and_gasoline",
+  "source_series_id": "w55_coral_and_gasoline",
+  "title": "Coral & Gasoline: High Tide in Mariposa",
+  "rating": "18+ Adult HBO Crime & Romance",
+  "age_firewall": "adult_22_plus",
+  "player_profile": {
+    "gender": "male",
+    "age": 30,
+    "taste_profile": "Kinetic high-adrenaline passion, visceral street combat & boat chases, dark humor, direct fiery consenting-adult desire (50% non-graphic soft-erotic prose / 50% crisp HBO fade-to-black), loyalty tested under betrayal.",
+    "anti_cliche_rules": "65% reckless repo-boat captain & ex-stunt-driver instincts, 25% lateral wildcards (e.g., stashing the stolen Cuban rum crate inside Marisol's own syndicate-enforcer brother's marina slip, letting a rival talk himself into a trap instead of shooting first, calling Marisol's bluff mid-embrace), 10% organic [FAST-FORWARD] jumps between scores and hurricane fronts."
+  },
+  "setting_summary": "Mariposa County, a sweaty, sun-stroked, hurricane-battered Gulf-coast sprawl of yacht-repo yards, neon strip-mall VIP lounges, crooked megachurch car-washes, mangrove smuggling canals, pastel roadside motels, and glass coastal penthouses. All characters strictly consenting adults aged 25-68.",
+  "pc_id": "pc_ty",
+  "pc_name": "TY",
+  "pc_concept": "Tyrell 'Ty' Boone (30), charming, bruised ex-stunt-driver and yacht-repo captain with a hopeless addiction to bad bets and a volatile, consuming obsession with fired marine-insurance fraud adjuster Marisol Vega (28). After a hurricane-night heist nets wet cash plus an antique Cuban rum crate holding port-terminal bearer bonds, Ty decides to play the wildest hiding game in Mariposa County.",
+  "opening_player_move": "I kick the motel bathroom door half-open with two damp stacks of twenties in one hand and the salt-crusted Cuban rum crate under my other arm, kiss the hurricane rain right off Marisol's collarbone before she can yell at me, and tell her I just rented Slip 14 at her brother Rafael's own marina to hide the bonds right under his nose.",
+  "start_timestamp": "2026-09-18T02:40:00Z",
+  "canonical_rules": [
+    "Mariposa Tide & Causeway Physics: Hurricane-swollen canals, drawbridge lift windows, and wet cash drying logistics enforce concrete spatial and temporal constraints.",
+    "18+ Adult HBO Realism: Street fights leave real bruises, ribs crack, alliances rot under money pressure, and consenting adult intimacy balances fiery passion with razor-sharp betrayal stakes."
+  ],
+  "initial_entities": {
+    "pc_ty": {"entity_id": "pc_ty", "entity_type": "person_or_agent", "state": {"location": "palmetto_motel_room_9", "age": 30, "emotional": "wired_reckless_infatuated", "cash_usd_wet": 1800000}},
+    "npc_marisol": {"entity_id": "npc_marisol", "entity_type": "person_or_agent", "state": {"location": "palmetto_motel_room_9", "age": 28, "role": "fired_marine_insurance_adjuster_partner", "emotional": "furious_aroused_calculating", "hidden_item": "prosecutor_immunity_card_in_boot"}},
+    "npc_rafael": {"entity_id": "npc_rafael", "entity_type": "person_or_agent", "state": {"location": "mariposa_harbor_marina", "age": 34, "role": "marisol_brother_syndicate_enforcer", "emotional": "cold_protective_deadly"}},
+    "npc_mrs_delacroix": {"entity_id": "npc_mrs_delacroix", "entity_type": "person_or_agent", "state": {"location": "coral_towers_hoa_penthouse", "age": 67, "role": "elderly_hoa_money_laundering_queen", "emotional": "serene_ruthless"}},
+    "npc_prosecutor_hale": {"entity_id": "npc_prosecutor_hale", "entity_type": "person_or_agent", "state": {"location": "federal_courthouse_garage", "age": 44, "role": "smiling_perverse_federal_prosecutor", "emotional": "amused_patient"}},
+    "npc_dentist_forger": {"entity_id": "npc_dentist_forger", "entity_type": "person_or_agent", "state": {"location": "bait_shop_backroom", "age": 53, "role": "disbarred_dentist_passport_forger", "emotional": "nervous_sloppy"}},
+    "obj_cuban_rum_crate": {"entity_id": "obj_cuban_rum_crate", "entity_type": "object", "state": {"spatial_location": "palmetto_motel_room_9", "holder": "pc_ty", "contents": "port_terminal_bearer_bonds"}}
+  },
+  "initial_triggers": [
+    {
+      "trigger_id": "trg_boot_immunity_card",
+      "name": "The Unburned Prosecutor Card",
+      "targets": ["npc_marisol"],
+      "condition_description": "Whenever Ty pushes a heist past Marisol's safety margin or risks getting her brother killed, Marisol feels the crisp corner of Prosecutor Hale's immunity card tucked inside her left boot lining, tempting her to hedge a secret exit plan.",
+      "scope_exceptions": ["Does not reduce her intense physical love for Ty; makes the conflict sharper"],
+      "hard_invariants": ["Marisol never confesses the card unprompted until confronted or forced by crisis"],
+      "intensity_driver": "Spikes whenever Rafael closes in on their motel or Ty makes a reckless gamble",
+      "cooldown_or_timer_hours": 12.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-09-17T16:00:00Z"
+    },
+    {
+      "trigger_id": "trg_port_bond_bounty",
+      "name": "Three-Faction Harbor Bounty",
+      "targets": ["npc_rafael", "npc_mrs_delacroix"],
+      "condition_description": "Once sunrise reveals the sunken cigarette boat was stripped of the Cuban rum crate, both Mrs. Delacroix's condo-HOA crew and Rafael's cold-chain syndicate lock down every marina fuel dock and bridge exit in Mariposa County.",
+      "scope_exceptions": ["Hurricane floodwaters slow highway pursuit for the first 18 hours"],
+      "hard_invariants": ["Rafael strictly forbids anyone else from harming Marisol, while hunting Ty relentlessly"],
+      "intensity_driver": "Escalates with every spent wet twenty-dollar bill that hits a local cash register",
+      "cooldown_or_timer_hours": 24.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-09-18T02:00:00Z"
+    }
+  ],
+  "initial_knowledge": {
+    "npc_marisol": {
+      "knows": ["The rum crate holds privatized port bearer-bonds worth ten times the wet cash", "Prosecutor Hale offered her full immunity to flip on either Ty or Rafael"],
+      "falsely_believes": ["Ty has no idea she ever met with Prosecutor Hale"],
+      "hides": ["The embossed immunity card inside her left boot lining"],
+      "must_not_know": ["Ty just signed Slip 14 at Rafael's marina under a bogus yacht-repo invoice"]
+    },
+    "npc_rafael": {
+      "knows": ["Someone hit the hurricane-anchored cigarette boat at 1:30 AM"],
+      "falsely_believes": ["It was a rival Colombian logistics crew"],
+      "hides": ["He quietly paid off a harbor patrolman to keep Marisol's name off the earlier insurance indictment"],
+      "must_not_know": ["Marisol and Ty are holding the crate six miles away"]
+    }
+  }
+}
