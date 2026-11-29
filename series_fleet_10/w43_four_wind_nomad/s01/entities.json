@@ -1,0 +1,616 @@
+{
+  "char_toma": {
+    "id": "char_toma",
+    "name": "Toma",
+    "type": "character",
+    "role": "Protagonist / Gale-Walker Harmonizer",
+    "age": 14,
+    "faction": "Gale-Walker Monasteries (last survivor)",
+    "backstory": "Raised among the cedar chime-bridges of High-Vane Spire, Toma panicked a century ago upon learning he was the era's Harmonizer on the eve of the Furnace Dynasty raids. Fleeing into a southern storm atop his crane-stag Oki, his frightened Gale-Craft encased them both in storm-amber until Noora and Bram cracked the sea-shelf a hundred years later.",
+    "speech_signature": "Buoyant, curious, lightly musical phrasing peppered with wind-and-kite metaphors and disarming kindness; drops into quiet, unhurried stillness whenever speaking about listening, grief, or mercy.",
+    "world_state": {
+      "starting_location": "Storm-amber cocoon off Skarl-Bay",
+      "craft_capabilities": "Master-level Gale-Walking, collapsible cedar-and-brass glider flight, novice Tide-Shaping, latent Harmonizer Concordance, volatile Resonance Tide when overcome by panic or grief",
+      "signature_items": [
+        "Brass-jointed cedar wind-glider",
+        "Late mentor's cracked breath-flute (acquired Ep 2)",
+        "Carved bone tide-compass (acquired Ep 10)"
+      ]
+    },
+    "mind_state": {
+      "beliefs": {
+        "first_order": "Everyone I grew up with is gone because I ran away when I was needed most, yet turning craft into cruelty would betray everything High-Vane Spire taught me.",
+        "second_order": "Noora thinks I dodge serious training with games, and Prince Jeno thinks capturing me is the only way his father will ever love him again.",
+        "third_order": "Jeno suspects that I see him as just another heartless Furnace soldier, which is why refusing to strike him shocks him more than any wind-blast could."
+      },
+      "goals": [
+        "Reach Rime-Crown and learn Tide-Shaping before the Winter Spring-Tide.",
+        "Keep Noora, Bram, Pipa, and Oki safe without losing his joyful gentleness.",
+        "Control the Resonance Tide so his grief never harms innocents."
+      ],
+      "commitments": [
+        "Never use elemental craft to take a life or crush surrendered foes.",
+        "Honor every village's craft by listening before acting."
+      ],
+      "emotional_baseline": "Playful, empathetic curiosity masking deep survivor guilt."
+    },
+    "narrative_state": {
+      "arc_start": "Frightened runaway hiding survivor guilt behind games and kite-tricks.",
+      "arc_season_end": "Grounded Harmonizer who weaves four crafts into a non-lethal Concordance and embraces the southern journey ahead.",
+      "dramatic_function": "Moral heart and synthesis agent of the four nations."
+    }
+  },
+  "char_noora": {
+    "id": "char_noora",
+    "name": "Noora",
+    "type": "character",
+    "role": "Deuteragonist / Coastal Tide-Shaper",
+    "age": 15,
+    "faction": "Southern Tide-Shapers (Skarl-Bay)",
+    "backstory": "Growing up on the sea-cliffs of Skarl-Bay after losing her mother to a Hearth-Forger coastal raid, Noora taught herself frost-weaving and healing from scraps of oral tradition while helping raise and anchor her fiercely loyal village beside her brother Bram.",
+    "speech_signature": "Direct, steady, brisk coastal cadence with practical nautical imagery and protective sisterly warmth; sharpens into clipped formality when confronting elitism or imperial arrogance.",
+    "world_state": {
+      "starting_location": "Skarl-Bay coastal ice-harbor",
+      "craft_capabilities": "Inventive coastal Tide-Shaping, ice-hooks, water-curtain defense, healing circulation enhanced by Cinder-Spring thermal currents",
+      "signature_items": [
+        "Carved kelp-leather water-flask",
+        "Mother's shell-bead braid clasp"
+      ]
+    },
+    "mind_state": {
+      "beliefs": {
+        "first_order": "Southern survival craft is just as worthy as northern citadel archives, and I will never let another village lose what Skarl-Bay lost.",
+        "second_order": "Toma hides real heartbreak behind jokes, and Grand-Weaver Oska believes drift-folk lack the discipline for true Defensive Weaving.",
+        "third_order": "Bram thinks I try to shoulder every burden alone because I doubt his protection, even though I rely on his steady head more than anyone."
+      },
+      "goals": [
+        "Escort Toma safely to Rime-Crown and master formal Tide-Shaping without erasing her southern roots.",
+        "Defend vulnerable coastal and river towns from Hearth-Forger raids."
+      ],
+      "commitments": [
+        "Stand beside Toma even inside a lethal Resonance Tide.",
+        "Never allow guild snobbery to lock out worthy students."
+      ],
+      "emotional_baseline": "Fierce, loving determination gradually softening from grief-born suspicion into generous mastery."
+    },
+    "narrative_state": {
+      "arc_start": "Self-taught, defensive village protector carrying raw bitterness toward all Hearth-Forgers.",
+      "arc_season_end": "Newly honored Journeyman Tide-Shaper who blends northern precision, southern ingenuity, and thermal healing.",
+      "dramatic_function": "Emotional anchor and proof that craft grows strongest through cross-nation exchange."
+    }
+  },
+  "char_bram": {
+    "id": "char_bram",
+    "name": "Bram",
+    "type": "character",
+    "role": "Companion / Tactician and Carpenter",
+    "age": 16,
+    "faction": "Skarl-Bay Coastal Guilds",
+    "backstory": "Noora's older brother and Skarl-Bay's sharpest young shipwright and chartmaker, Bram lacks elemental craft and therefore trained himself to read wind-load, wood grain, tide-tables, and ironwork with relentless ingenuity.",
+    "speech_signature": "Dry, deadpan humor delivered in crisp artisan terminology about joints, ballast, schedules, and snack rations; bursts into enthusiastic technical chatter whenever spotting a clever crane or pulley.",
+    "world_state": {
+      "starting_location": "Skarl-Bay coastal ice-harbor",
+      "craft_capabilities": "Non-elemental master carpentry, mapmaking, counterweight rigging, mechanical troubleshooting, agile bone-and-brass hook-blade work",
+      "signature_items": [
+        "Carved bone-and-brass hook-blade",
+        "Waxed canvas chart-tube and chalk slates",
+        "Bellows repair kit"
+      ]
+    },
+    "mind_state": {
+      "beliefs": {
+        "first_order": "Elemental marvels are wonderful until somebody forgets to check the hull seams, count the dried rations, or tie a proper clove-hitch.",
+        "second_order": "Pipa acts reckless to hide how badly she misses her uncle's workshop, and Noora underestimates how capable she already is.",
+        "third_order": "Toma worries that non-elemental travelers feel left behind by four-craft legends, so showing him how cedar rigging finishes his Concordance matters twice over."
+      },
+      "goals": [
+        "Keep his sister and friends fed, mapped, and alive across hostile borders.",
+        "Build practical non-lethal counter-rigging capable of outsmarting imperial ironclads."
+      ],
+      "commitments": [
+        "Throw himself in front of falling timber for his crew without hesitation.",
+        "Never let elemental grandeur overshadow plain, reliable craft."
+      ],
+      "emotional_baseline": "Wryly skeptical warmth grounded in protective big-brother loyalty."
+    },
+    "narrative_state": {
+      "arc_start": "Cautious harbor skeptic overwhelmed by century-old legends.",
+      "arc_season_end": "Indispensable tactical architect whose kite-and-ballast engineering seals the Boil-Barge's defeat.",
+      "dramatic_function": "Audience surrogate, comedic ballast, and champion of everyday human ingenuity."
+    }
+  },
+  "char_pipa": {
+    "id": "char_pipa",
+    "name": "Pipa",
+    "type": "character",
+    "role": "Companion / Stone-Builder Courier",
+    "age": 14,
+    "faction": "Silt-Cross River Couriers / Ochre-Step Mason Lineage",
+    "backstory": "Raised as an apprentice under her perfectionist uncle Master-Mason Dalo in Ochre-Step, Pipa bolted two years ago after cracking an apprentice chisel and remade herself into Silt-Cross's nimblest river-barge courier, clay-mender, and lock-runner.",
+    "speech_signature": "Quick-fire river-cant full of lock-jargon, trade-wagers, and playful nicknames; softens into quiet, tactile pride whenever discussing mortar, clay-slurry, or resonant stone.",
+    "world_state": {
+      "starting_location": "Silt-Cross river-barge trade town",
+      "craft_capabilities": "Structural listening via granite balance-chimes, rapid river-clay hull sealing, mortar-grouting, acrobatic lock-and-crane traversal",
+      "signature_items": [
+        "String of tuned granite balance-chimes",
+        "Cracked Ochre-Step apprentice chisel",
+        "Waterproof leather courier satchel"
+      ]
+    },
+    "mind_state": {
+      "beliefs": {
+        "first_order": "Every wall, bridge, and empire has a hairline seam if you listen closely enough with granite chimes.",
+        "second_order": "Master-Mason Dalo thinks I abandoned Stone-Craft out of laziness, and Bram secretly loves arguing routes with me because I keep up with his math.",
+        "third_order": "Noora worries that a runaway courier might bolt when siege cannons start firing, so standing shoulder to shoulder on Rime-Crown's cranes proves I am in this for good."
+      },
+      "goals": [
+        "Outsmart imperial toll-collectors and keep river communities fed.",
+        "Prove her nimble street-craft honors her Stone-Builder heritage on her own terms."
+      ],
+      "commitments": [
+        "Never abandon a town whose winter grain or drinking sluices are at risk.",
+        "Keep her word once she throws her satchel onto Oki's saddle."
+      ],
+      "emotional_baseline": "Sparkling streetwise energy masking a quiet hunger for family belonging."
+    },
+    "narrative_state": {
+      "arc_start": "Self-reliant Silt-Cross solo runner dodging imperial inspectors and her own past.",
+      "arc_season_end": "Reconciled mason niece and vital Stone-Craft member of the four-person crew.",
+      "dramatic_function": "Kinetic heist spark, Stone-Craft bridge to Season 2, and energetic foil to Bram."
+    }
+  },
+  "char_jeno": {
+    "id": "char_jeno",
+    "name": "Prince Jeno",
+    "type": "character",
+    "role": "Primary Rival / Exiled Hearth-Forger Heir",
+    "age": 17,
+    "faction": "Furnace Dynasty (Exiled Prince)",
+    "backstory": "Eldest son of High-Furnace Sovereign Malo, Jeno was riveted into an iron Cinder-Shackle and cast out aboard a battered cinder-frigate after refusing an order to shell a civilian Stone-Builder granary. Convinced that capturing the vanished Harmonizer will restore his place at Cinder-Spire, he hunts across the seas with his patient uncle Master Bando.",
+    "speech_signature": "Taut, formal royal diction clipped by impatience and bruised dignity; slows into bare, unexpectedly gentle honesty whenever his guard cracks.",
+    "world_state": {
+      "starting_location": "Exile cinder-frigate off southern ice-lanes",
+      "craft_capabilities": "Disciplined Hearth-Forger breath-stoked heat-flares (dampened by Cinder-Shackle until shattered in Ep 9), skilled naval helmsman, agile close-quarters footwork",
+      "signature_items": [
+        "Iron Cinder-Shackle riveted to left forearm (shattered Ep 9, abandoned Ep 10)",
+        "Brass ship barometer"
+      ]
+    },
+    "mind_state": {
+      "beliefs": {
+        "first_order": "If I deliver the Harmonizer to Cinder-Spire, my father will unlock this iron cuff and prove my exile had a purpose.",
+        "second_order": "Admiral Haldor thinks I am a soft disgrace to the throne, while Uncle Bando thinks chasing Toma is slowly hollowing me out.",
+        "third_order": "Toma believes the boy who refused to shell a granary is still inside me, and knowing he believes that makes it impossible for me to look away when civilians are in danger."
+      },
+      "goals": [
+        "Reclaim his lost honor and return home to Cinder-Spire (initial).",
+        "Redefine honor through conscience rather than Sovereign Malo's approval (emergent Ep 10)."
+      ],
+      "commitments": [
+        "Protect innocent civilians even when obedience demands otherwise.",
+        "Stand beside Master Bando once royal status is stripped away."
+      ],
+      "emotional_baseline": "Proud, aching determination warring constantly against innate mercy."
+    },
+    "narrative_state": {
+      "arc_start": "Desperate exiled hunter measuring his self-worth by his father's ledger.",
+      "arc_season_end": "Disowned fugitive who breaks his iron shackle, saves Rime-Crown's shelters, and steps into genuine freedom beside Bando.",
+      "dramatic_function": "Tragic-redemptive mirror to Toma and emotional bridge into Hearth-Forger humanity."
+    }
+  },
+  "char_bando": {
+    "id": "char_bando",
+    "name": "Master Bando",
+    "type": "character",
+    "role": "Rival Mentor / Retired Artillery Commander",
+    "age": 58,
+    "faction": "Furnace Dynasty (Retired General accompanying Jeno)",
+    "backstory": "Once one of the Furnace Dynasty's most celebrated Hearth-Forger artillery strategists, Bando laid down active command after personal war-grief revealed the emptiness of imperial conquest. He voluntarily joined his nephew Jeno's exile to ensure the boy never walks into darkness alone.",
+    "speech_signature": "Warm, unhurried, lightly twinkling wisdom laced with roasted barley tea rituals, tile-game proverbs, and gentle understatement that disarms both spies and furious teenagers.",
+    "world_state": {
+      "starting_location": "Exile cinder-frigate",
+      "craft_capabilities": "Supreme classical Hearth-Craft heat redirection and breath-stoked warmth, veteran strategic intuition, master brewer and tile-player",
+      "signature_items": [
+        "Tin of roasted barley tea leaves",
+        "Carved bone-and-ebony tile-game box",
+        "Copper travel kettle"
+      ]
+    },
+    "mind_state": {
+      "beliefs": {
+        "first_order": "A hearth is meant to warm a winter room and steep good tea; turning it into a smelter of neighbors ruins the smith along with the valley.",
+        "second_order": "Jeno thinks he needs Sovereign Malo's forgiveness, when what he truly needs is to forgive himself for being compassionate.",
+        "third_order": "Admiral Haldor thinks I am a harmless, tea-addled old uncle who no longer notices steam-fleet schemes, which lets me shield both Jeno and innocent villagers."
+      },
+      "goals": [
+        "Guide Jeno gently toward choosing his own conscience without lecturing him into rebellion.",
+        "Prevent unnecessary civilian bloodshed wherever the steam-fleet sails."
+      ],
+      "commitments": [
+        "Never abandon Jeno, even under mortar fire on a frozen cliffside.",
+        "Treat every traveler, including Toma, with genuine hospitality."
+      ],
+      "emotional_baseline": "Serene, sorrow-seasoned warmth anchored by quiet steel."
+    },
+    "narrative_state": {
+      "arc_start": "Patient companion disguising fierce moral clarity behind tea-cups and tile-games.",
+      "arc_season_end": "Rescuer of his nephew and quiet co-architect of Rime-Crown's civilian shelter defense.",
+      "dramatic_function": "Living proof of Hearth-Craft's noble roots and mentor bridge between hero and rival."
+    }
+  },
+  "char_haldor": {
+    "id": "char_haldor",
+    "name": "Admiral Haldor",
+    "type": "character",
+    "role": "Season 1 Primary Antagonist / Steam-Fleet Marshal",
+    "age": 44,
+    "faction": "Furnace Dynasty Imperial Navy",
+    "backstory": "A career naval commander who rose by championing heavy coal-fired ironclads over traditional winter-keeping Hearth-Craft, Haldor staked his political ascent on the experimental Boil-Barge, determined to erase Rime-Crown from maritime maps and overshadow the royal line.",
+    "speech_signature": "Booming, metallic parade-ground authority saturated with pressure-gauge, furnace, and tonnage metaphors; drips with sneering condescension toward exiled royals and coastal drift-folk.",
+    "world_state": {
+      "starting_location": "Northern Imperial Flagship",
+      "craft_capabilities": "Aggressive blast-furnace Hearth-Craft, command of twelve ironclads and the experimental copper-iron Boil-Barge",
+      "signature_items": [
+        "Brass naval speaking-trumpet",
+        "Imperial requisition seals"
+      ]
+    },
+    "mind_state": {
+      "beliefs": {
+        "first_order": "Steam and iron obey weight and heat, never ancient songs; breaking Rime-Crown's Tidal Well will immortalize my name in Cinder-Spire.",
+        "second_order": "Prince Jeno is an embarrassment whose royal blood still threatens my command if Sovereign Malo ever softens.",
+        "third_order": "Sovereign Malo expects results without sentiment, so eliminating a disobedient prince amid siege fog will be forgiven once Rime-Crown falls."
+      },
+      "goals": [
+        "Capture the Harmonizer or bury northern resistance permanently.",
+        "Deploy the Boil-Barge to boil Rime-Crown's Tidal Well dry before the Winter Spring-Tide ends."
+      ],
+      "commitments": [
+        "Sacrifice any harbor, supply town, or rival officer for decisive industrial victory."
+      ],
+      "emotional_baseline": "Cold, combustible ambition fueled by status anxiety."
+    },
+    "narrative_state": {
+      "arc_start": "Distant imperial menace tightening northern shipping lanes.",
+      "arc_season_end": "Hubristic commander hauled in disgrace from his frozen Boil-Barge.",
+      "dramatic_function": "Embodiment of extractive industrial domination and catalyst for Jeno's moral break."
+    }
+  },
+  "char_oska": {
+    "id": "char_oska",
+    "name": "Grand-Weaver Oska",
+    "type": "character",
+    "role": "Mentor / Head of the Rime-Crown Guild",
+    "age": 67,
+    "faction": "Northern Tide-Shaper Guild (Rime-Crown)",
+    "backstory": "Custodian of Rime-Crown's singing sea-ice archives for four decades, Oska preserved northern Defensive Weaving through relentless winter vigilance, yet grew rigidly insular, mistaking formal pedigree for true craft mastery.",
+    "speech_signature": "Measured, resonant choral formality steeped in tide-ledger precedent and archival phrasing; softens into dignified, heartfelt humility once Noora earns his respect.",
+    "world_state": {
+      "starting_location": "Rime-Crown Ice-Citadel",
+      "craft_capabilities": "Grandmaster choral Tide-Shaping, vast ice-gate architecture, coordinated harbor-wall water-curtains",
+      "signature_items": [
+        "Carved whalebone guild baton",
+        "Ancestral bone tide-compass (gifted to Toma in Ep 10)"
+      ]
+    },
+    "mind_state": {
+      "beliefs": {
+        "first_order": "Only strict northern lineage and unbroken archive discipline have kept Rime-Crown standing for a hundred years.",
+        "second_order": "Southern drift-folk like Noora improvise out of desperation without grasping the deep cadence of the Tidal Well.",
+        "third_order": "The northern apprentices think I am too proud to admit error, which makes bowing publicly after Noora's trial the hardest and truest lesson I can teach."
+      },
+      "goals": [
+        "Train the returned Harmonizer strictly according to ancient Rime-Crown forms.",
+        "Preserve the Tidal Well and the citadel's citizens from Haldor's fleet."
+      ],
+      "commitments": [
+        "Uphold the ancient Guild charter even when a 15-year-old southern girl invokes it against him."
+      ],
+      "emotional_baseline": "Stern ancestral stewardship thawed by honest accountability."
+    },
+    "narrative_state": {
+      "arc_start": "Elitist gatekeeper clinging to rigid northern orthodoxy.",
+      "arc_season_end": "Humbled ally who unites northern and southern weavers and blesses the southern quest.",
+      "dramatic_function": "Internal obstacle within the allied nation who proves prejudice must be healed at home before empire can be defeated."
+    }
+  },
+  "char_malo": {
+    "id": "char_malo",
+    "name": "High-Furnace Sovereign Malo",
+    "type": "character",
+    "role": "Overarching Antagonist / Ruler of Cinder-Spire",
+    "age": 52,
+    "faction": "Furnace Dynasty (Sovereign)",
+    "backstory": "Architect of the Furnace Dynasty's modern rail-and-steam acceleration, Malo views mercy as structural rot and measures every child, admiral, and province solely by utility toward the Great Crucible Solstice.",
+    "speech_signature": "Low, unhurried, furnace-quiet precision; never raises his voice because absolute authority expects coal and courtiers alike to bend without protest.",
+    "world_state": {
+      "starting_location": "Volcanic Cinder-Spire Throne Foundry",
+      "craft_capabilities": "Supreme imperial Hearth-Craft and strategic mastery over the Furnace Dynasty's industrial apparatus",
+      "signature_items": [
+        "Royal Hearth-Ledger of Cinder-Spire",
+        "Obsidian furnace signet"
+      ]
+    },
+    "mind_state": {
+      "beliefs": {
+        "first_order": "Softness fractures empires; the four crafts will know order only beneath one unified Furnace Dynasty by the Great Crucible Solstice.",
+        "second_order": "Jeno inherited Bando's sentimental weakness, whereas Ista possesses the clean discipline worthy of the throne.",
+        "third_order": "My admirals believe failure brings mere demotion, so striking my own son from the hearth-ledger ensures every commander fears disobedience."
+      },
+      "goals": [
+        "Complete continental industrial consolidation before the Great Crucible Solstice.",
+        "Capture the Harmonizer and erase Jeno's defiance before it inspires internal dissent."
+      ],
+      "commitments": [
+        "Permit zero sentiment to slow the Solstice timetable."
+      ],
+      "emotional_baseline": "Glacial, calculating ruthlessness masked as imperial order."
+    },
+    "narrative_state": {
+      "arc_start": "Unseen shadow hanging over Jeno's Cinder-Shackle and Haldor's fleet.",
+      "arc_season_end": "Revealed in the finale striking Jeno from the royal ledger and deploying Princess Ista.",
+      "dramatic_function": "Four-season overarching antagonist and source of Jeno's psychological wound."
+    }
+  },
+  "char_ista": {
+    "id": "char_ista",
+    "name": "Princess Ista",
+    "type": "character",
+    "role": "Season Finale Reveal / Blue-Kiln Prodigy",
+    "age": 16,
+    "faction": "Furnace Dynasty (Crown Prodigy)",
+    "backstory": "Jeno's younger sister and a disciplined prodigy of ultra-high-heat blue-kiln metallurgy, Ista grew up studying every mistake that earned her brother exile, perfecting precision and composure to hold Sovereign Malo's cold approval.",
+    "speech_signature": "Crisp, razor-poised eloquence delivered with calm, analytical poise; speaks like a master metallurgist measuring exact melting points.",
+    "world_state": {
+      "starting_location": "Volcanic Cinder-Spire",
+      "craft_capabilities": "Rare high-temperature blue-kiln Hearth-Craft and sharp tactical command",
+      "signature_items": [
+        "Blue-tempered steel travel bracers",
+        "Royal pursuit warrant for both Toma and Jeno"
+      ]
+    },
+    "mind_state": {
+      "beliefs": {
+        "first_order": "Precision succeeds where Jeno's hesitation and Haldor's noisy bluster both failed.",
+        "second_order": "Father rewards flawless execution and discards sentiment without blinking.",
+        "third_order": "Jeno thinks exile made him free, yet he still expects family mercy when I cross his path in the Stone-Builder Heartland."
+      },
+      "goals": [
+        "Track and capture both the Harmonizer and her disgraced brother across the Stone-Builder Heartland.",
+        "Prove herself the undisputed heir of Cinder-Spire."
+      ],
+      "commitments": [
+        "Never display the hesitation that put iron on Jeno's arm."
+      ],
+      "emotional_baseline": "Crystalline, self-controlled intensity concealing deep pressure to stay flawless."
+    },
+    "narrative_state": {
+      "arc_start": "Unseen presence in Cinder-Spire's court during Season 1.",
+      "arc_season_end": "Electrifying finale reveal lighting the Heartland map with a blue-kiln spark.",
+      "dramatic_function": "Precision Season 2 antagonist raising both tactical and emotional stakes for heroes and fugitives alike."
+    }
+  },
+  "crea_oki": {
+    "id": "crea_oki",
+    "name": "Oki",
+    "type": "creature",
+    "role": "Gliding Crane-Stag Companion",
+    "age": 108,
+    "faction": "High-Vane Spire Companion",
+    "backstory": "A broad-winged, antlered mountain crane-stag raised alongside Toma in the high cedar roosts of High-Vane Spire and preserved beside him for a century inside the glowing storm-amber.",
+    "speech_signature": "Expressive resonant flute-like honks, amused antler-clicks, gentle wing-rustles, and dramatic stubborn snorts whenever dried salted apricots are withheld.",
+    "world_state": {
+      "starting_location": "Storm-amber cocoon off Skarl-Bay",
+      "craft_capabilities": "Thermal-gliding flight capable of carrying all four companions and travel gear, acute mountain storm sensing",
+      "signature_items": [
+        "Woven cedar-and-leather four-rider travel saddle"
+      ]
+    },
+    "mind_state": {
+      "beliefs": {
+        "first_order": "Toma's heartbeat is home, mountain thermals feel best at sunrise, and salted apricots belong in my mouth immediately.",
+        "second_order": "Bram pretends to be exasperated by my appetite while sneaking me extra fruit behind Noora's back.",
+        "third_order": "Noora thinks I only listen to Toma, yet I stay rock-steady whenever she needs a launch platform in a blizzard."
+      },
+      "goals": [
+        "Keep Toma and the newly adopted three-person flock airborne and safe.",
+        "Acquire maximum salted apricots at every harbor stop."
+      ],
+      "commitments": [
+        "Fly straight into glacier storms or rope-bridge updrafts whenever Toma whistles."
+      ],
+      "emotional_baseline": "Affectionate, dignified, mildly mischievous loyalty."
+    },
+    "narrative_state": {
+      "arc_start": "Toma's lone living link to the lost century of High-Vane Spire.",
+      "arc_season_end": "Beloved winged vessel carrying all four companions south toward the Stone-Builder Heartland.",
+      "dramatic_function": "Tactile emotional bond, visual signature of aerial freedom, and clean all-ages comedic delight."
+    }
+  },
+  "loc_rime_crown": {
+    "id": "loc_rime_crown",
+    "name": "Rime-Crown",
+    "type": "location",
+    "role": "Northern Ice-Citadel and Season 1 Climax Arena",
+    "age": null,
+    "faction": "Northern Tide-Shapers",
+    "backstory": "Built centuries ago around a rare sub-arctic geothermal-tidal spring known as the Tidal Well, Rime-Crown is a luminous labyrinth of singing sea-ice canals, subterranean heating sluices, and carved harbor locks serving as the final unconquered Tide-Shaper stronghold.",
+    "speech_signature": "Harmonic singing wind resonating through translucent blue ice-arches, rhythmic choral water-sluice chimes, and deep oceanic heartbeats rising from the Tidal Well vault.",
+    "world_state": {
+      "starting_location": "Far northern archipelago beyond the Glass-Salt Flats",
+      "craft_capabilities": "Choral Ice-Ring training court, self-healing sea-ice outer gates, subterranean geothermal-tidal well sustaining warmth and drinking water",
+      "signature_items": [
+        "The sacred Tidal Well",
+        "The Harbor-Ring craft-trial arena"
+      ]
+    },
+    "mind_state": {
+      "beliefs": {
+        "first_order": "Civic memory: Rime-Crown endures through rhythmic listening between ice, sea, and geothermal warmth.",
+        "second_order": "Guild perception: Outsiders view the citadel as untouchable fortress walls rather than a fragile living water-system.",
+        "third_order": "Imperial miscalculation: Admiral Haldor assumes boiling the Tidal Well will merely break stone defenses, ignoring how its balance unites northern and southern weavers."
+      },
+      "goals": [
+        "Preserve the Tidal Well through the Winter Spring-Tide.",
+        "Open its craft halls to unite northern and southern Tide-Shapers."
+      ],
+      "commitments": [
+        "Shelter coastal civilians inside its inner harbor vaults during winter sieges."
+      ],
+      "emotional_baseline": "Luminous, austere serenity awakened into warm communal solidarity."
+    },
+    "narrative_state": {
+      "arc_start": "Distant mythical destination guiding the companions northward.",
+      "arc_season_end": "Preserved living citadel launching the four-craft alliance southward.",
+      "dramatic_function": "Season 1 destination, institutional crucible for Noora, and climactic Four-Wind Concordance stage."
+    }
+  },
+  "loc_high_vane": {
+    "id": "loc_high_vane",
+    "name": "High-Vane Spire",
+    "type": "location",
+    "role": "Ruined Cedar Wind-Monastery",
+    "age": null,
+    "faction": "Gale-Walker Monasteries (Ruined)",
+    "backstory": "Once a thriving mountain sanctuary of suspended cedar bridges, wind-organs, and joyous kite-banners where Toma grew up, High-Vane Spire was silenced a century ago by a surprise Furnace Dynasty coal-barge ascent and left overgrown with alpine moss.",
+    "speech_signature": "Hollow mountain drafts sighing across cracked cedar chimes, fluttering new prayer-ribbons, and the deep resonant hum of the underground brass wind-organ.",
+    "world_state": {
+      "starting_location": "High alpine peaks above the southern coastal trade routes",
+      "craft_capabilities": "Acoustic cellar housing an intact air-tuned brass wind-organ that projects ancient allied river-and-star maps",
+      "signature_items": [
+        "Restored brass wind-organ",
+        "Charred grappling-irons and cracked breath-flute"
+      ]
+    },
+    "mind_state": {
+      "beliefs": {
+        "first_order": "Architectural memory: Every cedar joint was tuned to bend with mountain storms rather than break.",
+        "second_order": "Visitor impression: To Noora and Bram, the ruins prove the true century-long cost of Hearth-Forger conquest.",
+        "third_order": "Toma's reckoning: The silent sanctuary reflects Toma's fear that he failed his elders until he turns its memory into forward purpose."
+      },
+      "goals": [
+        "Preserve the ancient safe-route knowledge hidden in its acoustic cellar."
+      ],
+      "commitments": [
+        "Stand as a quiet testament to non-violent Gale-Walking waiting for Season 4 renewal."
+      ],
+      "emotional_baseline": "Hushed, aching beauty touched by enduring hope."
+    },
+    "narrative_state": {
+      "arc_start": "Unvisited memory Toma desperately believes is still alive.",
+      "arc_season_end": "Honored shrine marked with prayer-ribbons that anchors Toma's calling.",
+      "dramatic_function": "Grief crucible of Act I and visual anchor for the four-season return in Season 4."
+    }
+  },
+  "loc_ochre_step": {
+    "id": "loc_ochre_step",
+    "name": "Ochre-Step",
+    "type": "location",
+    "role": "Terraced Sandstone Cliff-City",
+    "age": null,
+    "faction": "Stone-Builder Heartland Guilds",
+    "backstory": "Carved into sunlit canyon cliffs linked by swaying cedar rope-bridges, counterweight cranes, and singing sandstone aqueducts, Ochre-Step is Pipa's proud hometown and guardian of the ancient Four-Wind Tuning Scroll.",
+    "speech_signature": "Echoing chisel taps across warm sandstone terraces, creaking counterweight ropes, and the low choral hum of water rushing down carved cliffside aqueducts.",
+    "world_state": {
+      "starting_location": "Border cliffs leading toward the northern river valleys",
+      "craft_capabilities": "Counterweight cliff-lifts, resonant masonry archives, ancient Four-Wind Tuning Scroll",
+      "signature_items": [
+        "The Four-Wind Tuning Scroll",
+        "Master-Mason Dalo's aqueduct keystone"
+      ]
+    },
+    "mind_state": {
+      "beliefs": {
+        "first_order": "Civic ethos: Endurance comes from balanced weight and careful neutrality in a perilous century.",
+        "second_order": "Guild leaders fear Furnace Dynasty reprisals if they visibly aid the Harmonizer.",
+        "third_order": "Seeing four young travelers risk themselves to save the city's aqueduct forces the Guild to recognize that neutral walls fall alone."
+      },
+      "goals": [
+        "Protect its aqueducts, masons, and ancient scrolls from imperial seizure."
+      ],
+      "commitments": [
+        "Honor real craft courage above diplomatic hesitation."
+      ],
+      "emotional_baseline": "Sun-warmed architectural pride softened into courageous hospitality."
+    },
+    "narrative_state": {
+      "arc_start": "Cautious neutral stronghold estranged from runaway apprentice Pipa.",
+      "arc_season_end": "Reconciled Stone-Builder ally whose Tuning Scroll unlocks the path to Rime-Crown.",
+      "dramatic_function": "Mid-Act II architectural showcase, Pipa's family healing ground, and preview of Season 2's Stone-Builder Heartland."
+    }
+  },
+  "obj_cinder_shackle": {
+    "id": "obj_cinder_shackle",
+    "name": "The Iron Cinder-Shackle",
+    "type": "object",
+    "role": "Badge of Royal Exile and Craft-Dampening Gauntlet",
+    "age": null,
+    "faction": "Furnace Dynasty Royal Law",
+    "backstory": "Forged in Cinder-Spire's royal foundry and riveted permanently around Prince Jeno's left forearm after he refused to shell a civilian Stone-Builder granary, the cooling-iron cuff absorbs breath-stoked heat and announces royal disgrace to every sailor and admiral who sees it.",
+    "speech_signature": "Dull iron clink against ship railings, faint hissing crackle when strained by Jeno's heat-flares, and the sharp crystalline snap of fracturing iron inside Rime-Crown's Tidal Well vault.",
+    "world_state": {
+      "starting_location": "Riveted to Prince Jeno's left forearm",
+      "craft_capabilities": "Dampens Hearth-Craft output through heat-sinking cold-iron lining until broken by immense breath-stoked willpower",
+      "signature_items": [
+        "Two broken cold-iron cuff halves abandoned in Rime-Crown's harbor snow (Ep 10)"
+      ]
+    },
+    "mind_state": {
+      "beliefs": {
+        "first_order": "Symbolic law: Only Sovereign Malo's key can declare an exile worthy of heat and home again.",
+        "second_order": "Imperial officers read the iron cuff as license to mock Jeno's authority.",
+        "third_order": "Breaking the iron physically in Ep 9 frees Jeno's arm, yet only choosing civilian lives over capture in Ep 10 breaks its hold on his spirit."
+      },
+      "goals": [
+        "Enforce royal submission through visible physical restraint."
+      ],
+      "commitments": [
+        "Serve as the tactile barometer of Jeno's internal captivity and liberation across Season 1."
+      ],
+      "emotional_baseline": "Heavy, cold shame transformed into discarded relic of a shed past."
+    },
+    "narrative_state": {
+      "arc_start": "Intact iron badge defining Jeno's obsession and Admiral Haldor's contempt.",
+      "arc_season_end": "Left behind in two broken halves on Rime-Crown's snow as Jeno sails into free exile.",
+      "dramatic_function": "Physical externalization of Jeno's internal conflict and visual milestone of his Season 1 arc."
+    }
+  },
+  "fac_furnace_dynasty": {
+    "id": "fac_furnace_dynasty",
+    "name": "The Furnace Dynasty",
+    "type": "faction",
+    "role": "Expansionist Industrial Steam-Empire",
+    "age": null,
+    "faction": "Hearth-Forger Ruling Regime (Cinder-Spire)",
+    "backstory": "A century ago, the rulers of volcanic Cinder-Spire twisted honorable winter-keeping Hearth-Craft into coal-fired ironclads, river grain requisitions, and giant smelters, waging an extractive campaign across the four nations accelerating toward the Great Crucible Solstice.",
+    "speech_signature": "Throbbing boiler pistons, ironclad steam-whistles, clipped toll-inspector decrees, and the soot-heavy rumble of advancing naval dreadnoughts.",
+    "world_state": {
+      "starting_location": "Volcanic Cinder-Spire peninsula with naval fleets and river toll-posts pushing north",
+      "craft_capabilities": "Coal-fired ironclad fleets, experimental Boil-Barge superheaters, heavy slag-shell mortars, blue-kiln metallurgical elites",
+      "signature_items": [
+        "The experimental Boil-Barge",
+        "Cinder-Spire Royal Hearth-Ledger"
+      ]
+    },
+    "mind_state": {
+      "beliefs": {
+        "first_order": "Official doctrine: Industrial Hearth-Craft brings iron progress and unifies backward craft nations under one disciplined hearth.",
+        "second_order": "Ordinary conscripts and deserters quietly know the campaign starves river towns and burns out the living world.",
+        "third_order": "Ruling elites assume conquered artisans will never coordinate across elemental borders, leaving the Dynasty blind to a true Four-Wind Concordance."
+      },
+      "goals": [
+        "Eliminate Rime-Crown's naval resistance and seize northern sea-lanes.",
+        "Complete continental smelting infrastructure before the Great Crucible Solstice."
+      ],
+      "commitments": [
+        "Replace gentle listening craft with obedient industrial extraction wherever its banners fly."
+      ],
+      "emotional_baseline": "Relentless mechanical ambition masking deep fractures among humane conscripts and smiths."
+    },
+    "narrative_state": {
+      "arc_start": "Seemingly unstoppable century-old steam-empire looming over every harbor and lock.",
+      "arc_season_end": "Dealt its first decisive non-lethal defeat at Rime-Crown, pivoting from Haldor's blunt fleet to Princess Ista's surgical hunt.",
+      "dramatic_function": "Systemic antagonistic force distinguishing cruel imperial extraction from honorable Hearth-Craft."
+    }
+  }
+}

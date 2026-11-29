@@ -1,0 +1,879 @@
+{
+  "benchmark_meta": {
+    "series_id": "w33_meridian_station_nine",
+    "series_title": "Meridian Station Nine",
+    "season_covered": 1,
+    "episode_range": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "ep-06",
+      "ep-07",
+      "ep-08",
+      "ep-09",
+      "ep-10"
+    ],
+    "qa_count": 25,
+    "probe_count": 16,
+    "positive_breakdown_probes": 12,
+    "negative_control_probes": 4
+  },
+  "multi_hop_qa": [
+    {
+      "id": "qa-01",
+      "reasoning_category": "causal_chain",
+      "question": "How does a forty-kilogram mass discrepancy on an unregistered cargo pod in Episode 1 ultimately connect to Undersecretary Julian Hargrave's political financiers and the capture of an Unlit Fold navigational beacon in Episode 7?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-04",
+        "ep-06",
+        "ep-07"
+      ],
+      "ground_truth_answer": "In Episode 1, Priya Deshmukh flags a matte-grey pod in Customs Bay Four weighing 452 kg against a declared 412 kg of sealant resin, concealing shielded acoustic-alloy transit liners and a forged Zhalari Cinder Rim wafer. In Episode 2, Dr. Solberg establishes that Cinder Rim alloy self-aligns at 40 Hz. In Episode 4, Miriya Kess traces six million credits of sudden Vesperan embassy funding to four New Geneva maritime-insurance shells. In Episode 6, Priya and Solberg cross-reference those shells with sixty metric tons of smuggled Cinder Rim alloy disguised as pediatric shielding isotopes, linking them directly to Meridian Orbital Heavy and two defense boards financing Hargrave's Sovereign Preservation Committee, while spotting a zero-G fuel-blister docking code on the isotope stamps. In Episode 7, combined with Orlo's cipher, that isotope packing trail leads Tomas and Priya straight to the abandoned spine fuel blister where they capture the live 40 Hz Unlit Fold navigational beacon."
+    },
+    {
+      "id": "qa-02",
+      "reasoning_category": "3rd_order_tom",
+      "question": "Why did Undersecretary Hargrave's tribunal counsel believe Envoy Miriya Kess would flip against Commander Nadia Okafor in Episode 6, and what specific interaction between Nadia and Miriya caused that strategy to backfire?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-05",
+        "ep-06"
+      ],
+      "ground_truth_answer": "Hargrave's faction targeted Miriya after she guarded the diplomatic archives in Episode 2 and held encryption keys to Nadia's off-book logs demanded in Episode 5. They assumed her youth and academy ambition made her view career advancement as servility, offering her Deputy Director of Treaty Compliance in New Geneva in exchange for Nadia's private Orelian meeting hashes. During the recess in Episode 6, Nadia refused to pressure or script Miriya, telling her an office is just brass on a door and to testify whatever lets her sleep inside her own skin. Recognizing Nadia's genuine fidelity to the law, Miriya discarded the transfer offer into a recycling chute and cited Rim Accords Articles Nine and Twelve on live relay, turning Hargrave's own statutory framing against him to swing the narrow vote."
+    },
+    {
+      "id": "qa-03",
+      "reasoning_category": "object_custody_chain",
+      "question": "Trace the complete physical custody and symbolic transformation of the miniature silver Vesperan astrolabe across Season 1.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-04",
+        "ep-05",
+        "ep-07"
+      ],
+      "ground_truth_answer": "In Episode 1, stateless courier Nollek gives the palm-sized silver astrolabe encoding coordinates to House Maren-Vesh's lost ancestral flagship to a humiliated Orlo Maren-Vesh in the Crown Gallery conservatory. By Episode 4, Orlo verifies its stellar drift coordinates against old naval charts and signs a blank diplomatic transit waiver to dispatch a Vesperan salvage frigate there, leading to the frigate being swallowed in the Cinder Rim. In Episode 5, after learning his waiver cleared the stealth payload behind the Tarkesh colony massacre, Orlo stares at the astrolabe in his open palm as though holding a live coal. By Episode 7, having renounced dynastic vanity, Orlo has physically crushed the silver astrolabe inside his cold hearth tray in his Vesperan study before leaking Nollek's cipher to Kragok Durn."
+    },
+    {
+      "id": "qa-04",
+      "reasoning_category": "latent_belief_synthesis",
+      "question": "What exact phrase did the dying Orelian pilgrim recite to Nadia in Episode 3, why was it shocking at the time, and how does Rivena Sol-Tahl's Episode 8 revelation reframe its historical meaning?",
+      "evidence_episodes": [
+        "ep-03",
+        "ep-08"
+      ],
+      "ground_truth_answer": "Before dying of dark-matter cellular resonance in Episode 3, the Orelian pilgrim gripped Nadia's wrist and recited classical Terran naval code: 'Meridian vector zero-nine, hold fire, winter line unbroken,' which was Earth Fleet Fourth Division's final stand-down signal transmitted minutes before the Orelians mysteriously halted their conquest of Earth at the Battle of the Ash Ring ten years earlier. At the time, Nadia suspected hidden Orelian wartime calculation or espionage. In Episode 8 inside her inner chamber, Rivena reveals that Orelian observatories detected the five-ring Unlit Fold stirring beyond the Cinder Rim twenty minutes before Earth's defenses folded; the Orelians surrendered because they gambled humanity's stubborn talent for messy coalition-building was the only force capable of uniting the five younger polities against an ancient culling power that echoes and studies every signal sent into the dark."
+    },
+    {
+      "id": "qa-05",
+      "reasoning_category": "3rd_order_tom",
+      "question": "How did Nollek miscalculate both Orlo Maren-Vesh and Kragok Durn across Episodes 5, 7, and 9, and how did that double miscalculation directly enable the Episode 10 unmasking?",
+      "evidence_episodes": [
+        "ep-05",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In Episode 5, Nollek assumed aristocratic pride and fear of Regency collapse would lock Orlo in permanent silent complicity after revealing Orlo's signed waiver enabled the colony slaughter. Instead, guilt drove Orlo to leak Nollek's cipher to Kragok via Tamsin in Episode 7 and deliver a signed confession to Nadia in Episode 9 warning of the Zhalari medical convoy ambush. When Nollek ambushed Orlo with a silent acoustic blade in Episode 9 to erase him, Nollek never anticipated that former Tarkesh insurgent Kragok Durn would be guarding a Vesperan noble's corridor. Kragok drove Nollek off and saved Orlo, ensuring Nadia had both the exact ambush timing and the live acoustic blade frequency trace needed to calibrate Episode 10's gravimetric pulse."
+    },
+    {
+      "id": "qa-06",
+      "reasoning_category": "causal_chain",
+      "question": "What forensic proof confirms that President Claudia Vermeer's lunar shuttle explosion in Episode 8 was a premeditated coup rather than a mechanical failure, and how was that coup foreshadowed in Episodes 5 and 6?",
+      "evidence_episodes": [
+        "ep-05",
+        "ep-06",
+        "ep-08"
+      ],
+      "ground_truth_answer": "In Episode 5 and Episode 6, security aides standing behind Vermeer on New Geneva relays wore the slate-grey lapel pin of Hargrave's Sovereign Preservation Committee, and Hargrave exchanged a brief nod with Vermeer's guard right after losing the tribunal vote. In Episode 6's off-record audio call, Vermeer privately warned Nadia that two flight-security officers had been swapped onto her upcoming lunar treaty shuttle detail without her seal. In Episode 8, after the shuttle splintered in lunar orbit, Tomas Lindholm intercepted neighboring slip-beacon telemetry proving three Terran cruisers captained by Sovereign Preservation loyalists shifted vector toward the Oakhaven Drift forty minutes before Vermeer's shuttle even cleared lunar orbit."
+    },
+    {
+      "id": "qa-07",
+      "reasoning_category": "world_rule_tactical_synthesis",
+      "question": "Across Episodes 2, 5, 7, and 9, how does Major Tomas Lindholm repeatedly apply Meridian Station Nine's atmospheric vulnerability invariant to resolve armed crises without firing lethal rounds?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-05",
+        "ep-07",
+        "ep-09"
+      ],
+      "ground_truth_answer": "In Episode 2, Tomas resists Hargrave's demand to deploy stun-teams into the 1.0G Spoke Market because an acoustic stampede among four hundred civilians beneath magnetic cranes risks breaching pressurized hatches. In Episode 5, when Hargrave's armed escorts try to seize Command Ops, Tomas triggers Class-Two Atmospheric Isolation Protocol to lock the console and magnetically pin their boots to the spine deck bloodlessly. In Episode 7, when Nollek detonates an inner fuel-blister bulkhead, Tomas abandons pursuit to slam the pressure iris shut at 0.92 nominal, saving oxygen for twelve hundred deckhands on Deck Three. In Episode 9, Tomas feigns accepting Hargrave's relief tablet to trigger his executive override, activating vestibule acoustic field dampeners that short out the loyalist deputies' stun-batons without a single shot endangering the hull."
+    },
+    {
+      "id": "qa-08",
+      "reasoning_category": "object_custody_chain",
+      "question": "Trace the five distinct technical and intelligence components fused together in Episode 10 to strip the Unlit Fold hunter-vessel's dark-matter cloak, identifying the exact episode where each component first entered coalition hands.",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-03",
+        "ep-07",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "The Episode 10 gravimetric pulse combined: (1) Dr. Solberg's 40 Hz harmonic resonance model, derived from the self-aligning Cinder Rim hull shard in Episode 2, the dying Orelian pilgrim's blood waveform in Episode 3, and the Pale Anchor corridor mapped via the captured beacon in Episode 7 (refined by acoustic blade residue in Episode 9); (2) Rivena Sol-Tahl's translucent Orelian harmonic crystal core containing phase-inversion algorithms, handed to Nadia in Episode 8; (3) Orlo's signed legal confession giving the exact timestamp and location of the Zhalari convoy ambush in Episode 9; (4) Kragok Durn's real-time Tarkesh ballistic target-lock calculations on the shifting gravitational wake in Episode 10; and (5) Tamsin Orell's two contraband high-gain Zhalari deep-space signal boosters, first planted under her floorboards in Episode 4, committed in Episode 8, and spliced onto the main telemetry dish by Priya, Tamsin, and Miriya in Episode 9."
+    },
+    {
+      "id": "qa-09",
+      "reasoning_category": "2nd_order_tom",
+      "question": "In Episode 4's Crown Gallery slip-beacon summit, what behavioral clue tipped off Nadia that Orlo's grievance against the Tarkesh was a staged smokescreen, and how did Kragok prove his evolution as a diplomat in response?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-04"
+      ],
+      "ground_truth_answer": "Unlike his genuine humiliation in Episode 1, Orlo's Episode 4 filibuster over twelve years of unpaid Vesperan Reach lighthouse tithes was overly gleeful and theatrical, and Nadia noticed him glancing repeatedly at the wall chronometer while checking his cuffs. She deduced Orlo was baiting Kragok into an angry walkout to stall beacon inspection tightening while uninspected Vesperan cargo left port. Pulling Kragok behind the arch, Nadia asked him to hold his temper; Kragok suppressed his insurgent fury, returned to the floor with icy courtesy to grant a twenty-four-hour review that wiped the smile off Orlo's face, and secretly assigned Tarkesh dock spotters to log every departing Vesperan shuttle."
+    },
+    {
+      "id": "qa-10",
+      "reasoning_category": "latent_belief_synthesis",
+      "question": "How did Kragok Durn verify the authenticity of the anonymous freight-twine encryption wafer delivered in Episode 7, and how did that verification reshape his view of the Tarkesh colony massacre?",
+      "evidence_episodes": [
+        "ep-05",
+        "ep-07"
+      ],
+      "ground_truth_answer": "In Episode 5, Kragok initially launched seven dreadnoughts assuming Vesperan admirals had slaughtered fourteen hundred Tarkesh colonists, pausing only because Priya's warehouse forensics showed cloned transponders and Nadia risked her unarmed cutter. In Episode 7, Orlo deliberately embedded his noble house's classical coastal Vesperan syntax inside the cipher wafer's padding bytes before sending it via Tamsin Orell. Recognizing Orlo's personal linguistic cadence, Kragok confronted Orlo in the Crown Gallery arcade and learned the Vesperan Regency had never planned the massacre; instead, Orlo's solitary vanity had been exploited by stateless proxy Nollek, convincing Kragok that killing Orlo would only finish the hidden predator's design."
+    },
+    {
+      "id": "qa-11",
+      "reasoning_category": "object_custody_chain",
+      "question": "How did the legal mechanism of Rim Accords Article Twelve travel from statutory foreshadowing to operational enactment between Episodes 6, 8, 9, and 10?",
+      "evidence_episodes": [
+        "ep-06",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In Episode 6, during Nadia's parliamentary tribunal, Miriya Kess cited Article Twelve and intentionally left the clause 'Article Twelve binds station command above unilateral decrees' glowing on New Geneva's chamber wall for five extra seconds; later that night, President Vermeer echoed Nadia's own drafting notes on Article Twelve as a silent blessing before her death. In Episode 8, Directive Forty-Nine directly violated sovereign embassy immunity, pushing Nadia to the threshold. In Episode 9, Nadia formally invoked and signed Article Twelve into the station charter log while Tomas arrested Hargrave's vanguard and Miriya broadcast the invocation to all five embassies. In Episode 10, Nadia consummated that legal break by unpinning her Terran Civic Directorate insignia beside the bound Rim Accords Charter to declare Meridian Station Nine an independent sanctuary."
+    },
+    {
+      "id": "qa-12",
+      "reasoning_category": "2nd_order_tom",
+      "question": "What caused the two-year estrangement between Priya Deshmukh and Tamsin Orell prior to Episode 1, and what specific sequence of mutual trust decisions between Episodes 1, 4, and 8 healed it?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-04",
+        "ep-08"
+      ],
+      "ground_truth_answer": "Two years before Episode 1, Priya carried out a rigid smuggling crackdown that arrested half of Tamsin's street before asking Tamsin a single question, while Tamsin bolted to protect her bazaar network, leaving Priya believing Tamsin would always choose self-preservation over her. Trust rebuilt across three turns: in Episode 1, Priya sealed the anomalous pod without arresting Tamsin's courier; in Episode 4, during the bonded-warehouse mercenary ambush, Tamsin refused to abandon Priya on the iron ladder and Priya listened rather than wielding her badge, leading to their tender reconciliation; and in Episode 8, when New Geneva froze Zhalari clearinghouses, Priya dropped bureaucratic command to appeal honestly for Spoke Market families, convincing Tamsin to stay one more cycle with her high-gain boosters."
+    },
+    {
+      "id": "qa-13",
+      "reasoning_category": "causal_chain",
+      "question": "Why did the Unlit Fold's Episode 10 hunter-vessel break off its ambush of the Zhalari medical convoy, and how did its final action trigger the starboard half of the Season 1 finale cliffhanger?",
+      "evidence_episodes": [
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "Operating out of the hidden orbital corridor mapped behind Pale Anchor in Episode 7, the Unlit Fold hunter-vessel relied on dark-matter cloaking and warming cloned Vesperan and Tarkesh transponders (Episode 9) to slaughter the Zhalari convoy in total secrecy and spark a five-polity civil war. When Nadia's coalition fired the calibrated gravimetric pulse through Zhalari boosters in Episode 10, stripping its cloak live before all five capital worlds, its covert destabilization doctrine failed publicly. Aborting the strike as Vesperan and Tarkesh cruisers formed a joint escort, the retreating hunter-vessel transmitted a blindingly loud five-ring harmonic ping outward into deep dark space, directly summoning the colossal five-mile obsidian Unlit Fold dreadnought that arrived to eclipse Pale Anchor's sunlit rim minutes later."
+    },
+    {
+      "id": "qa-14",
+      "reasoning_category": "3rd_order_tom",
+      "question": "What did Hargrave's embedded loyalty observer assume about Major Tomas Lindholm during Episode 5's Command Ops crisis, and how did Tomas's Episode 3 obstruction already disprove that assumption?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-03",
+        "ep-05"
+      ],
+      "ground_truth_answer": "After Undersecretary Hargrave flattered Tomas's spotless third-generation Gothenburg naval pedigree while embedding the loyalty observer in Episode 2, the observer assumed in Episode 5 that presenting an earthside relief warrant would compel Tomas to automatically relieve Nadia and sever her live fleet arbitration. Yet Tomas had already crossed his first quiet line of defiance in Episode 3 when he deliberately trapped the observer's Terran Naval Intelligence demand for Medbay sensor logs inside Directorate Regulation Eight-Twelve's four-tier customs queue, proving his operational loyalty belonged to lawful treaty safety and Nadia rather than political commissars."
+    },
+    {
+      "id": "qa-15",
+      "reasoning_category": "object_custody_chain",
+      "question": "How did the two high-gain Zhalari deep-space signal boosters overcome Hargrave's military electronic jamming between Episodes 4, 8, 9, and 10?",
+      "evidence_episodes": [
+        "ep-04",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "Originally kept hidden beneath Tamsin Orell's apartment floorboards above the Spoke Market for guild emergencies (Episode 4), the two military-grade Zhalari boosters were spotted by Priya tucked under spare hull gaskets as Zhalari traders packed to flee martial law in Episode 8. After Tamsin agreed to stay one more cycle, she, Priya, and Miriya hauled them beneath the 1.0G Spoke Market floorplates in Episode 9 and spliced them into the armored trunk lines feeding the main gravimetric dish. When Hargrave's approaching cruisers fired an electronic jamming sweep, Tamsin and Miriya bridged the boosters onto Zhalari merchant carrier channel nine, which Terran naval jammers ignore as bulk grain beacons, enabling Episode 10's 120-percent gain five-capital broadcast."
+    },
+    {
+      "id": "qa-16",
+      "reasoning_category": "latent_belief_synthesis",
+      "question": "What specific detail in Episode 1 and Episode 3 signaled that Ambassador Rivena Sol-Tahl already recognized the Unlit Fold's acoustic signature long before her Episode 8 disclosure?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-03",
+        "ep-08"
+      ],
+      "ground_truth_answer": "In Episode 1's Crown Gallery session, Rivena's fingers tightened subtly on her obsidian prayer beads the instant the salvaged Vesperan freighter's three-interval black-box chime looped, and she warned the envoys that a dying ship does not sing in three intervals unless something tuned its hull. In Episode 3, after her dying pilgrim's cellular resonance produced the same harmonic intervals and she received Nadia's sealed data crystal, Rivena lifted her bronze diplomatic crest to reveal a forbidden astronomical mural hidden behind it since the station was built, matching the crystal's five intersecting dark rings line for line. Episode 8 confirmed she was one of only seven Cloister contemplatives briefed on those five rings ten years earlier at the Battle of the Ash Ring."
+    },
+    {
+      "id": "qa-17",
+      "reasoning_category": "causal_chain",
+      "question": "Trace the exact chain of events explaining how verified Vesperan naval transponder signatures ended up hovering over a flattened Tarkesh mineral colony in Episode 5 without any Vesperan admiral ordering an attack.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-04",
+        "ep-05"
+      ],
+      "ground_truth_answer": "First, Nollek gave Orlo the silver astrolabe pointing to his grandfather's lost flagship beyond the Cinder Rim in Episode 1. Second, in Episode 4, Orlo signed a blank diplomatic transit waiver clearing uninspected cargo and a Vesperan salvage frigate into that blind zone while stalling the beacon charter summit; meanwhile, mercenary-guarded hardware in a Spoke Market warehouse was already cloning Vesperan military signal frequencies. Third, at the end of Episode 4, rippling dark space swallowed the waiver-cleared Vesperan salvage frigate whole without debris or distress call, placing its live naval transponder architecture directly into Unlit Fold possession. Fourth, in Episode 5, the Unlit Fold deployed three cloned echoes of those exact transponders alongside the stealth resonance payload cleared under Orlo's waiver to flatten the Tarkesh mineral colony in silence."
+    },
+    {
+      "id": "qa-18",
+      "reasoning_category": "object_custody_chain",
+      "question": "Why did Priya Deshmukh refuse to store the Episode 6 corporate-alloy procurement trail on Meridian Station Nine's quantum servers, and what physical medium did she use instead?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-06"
+      ],
+      "ground_truth_answer": "Because interstellar quantum relays and Directorate data networks are heavily monitored by New Geneva state intelligence, already demonstrated when Hargrave's legal deputy photographed Nadia's private Orelian letters in Episode 2 and Hargrave embedded a loyalty observer in Command Ops. Knowing that exposing Meridian Orbital Heavy and Hargrave's defense backers over station servers would invite immediate remote erasure or lethal retaliation, Priya copied the entire encrypted financial and isotope manifest tree offline onto a physical courier data wafer and sealed it inside her belt pouch."
+    },
+    {
+      "id": "qa-19",
+      "reasoning_category": "2nd_order_tom",
+      "question": "Why did Ambassador Orlo Maren-Vesh entrust his formal Vesperan Regency diplomatic proxy to Ambassador Kragok Durn in Episode 10 rather than to a subordinate Vesperan noble aide?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In Episode 1, Vesperan embassy aides had reflexively logged Nadia's procedural shortcuts to New Geneva liaison channels out of narrow courtly politics. By contrast, across Episodes 7 and 9, Kragok confronted Orlo's confession with restraint rather than vengeance, ordered him to live to testify, and physically risked his own body to drive off Nollek's acoustic blade and carry Orlo to Medbay. Recovering in Episode 10, Orlo gave Kragok his biometrically sealed proxy tablet and brass ring both because he trusted Kragok to understand the real human cost of imperial lies and because seeing a former Tarkesh insurgent rise to speak for both houses in the Crown Gallery proved publicly that the Unlit Fold's colonial wedge had been broken."
+    },
+    {
+      "id": "qa-20",
+      "reasoning_category": "causal_chain",
+      "question": "How did Miriya Kess's catch in the diplomatic archives during Episode 2 set off a multi-episode investigative chain that ultimately threatened Hargrave's earthside coalition in Episode 6?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-04",
+        "ep-06"
+      ],
+      "ground_truth_answer": "In Episode 2, Miriya caught Hargrave's legal deputy covertly photographing Nadia's private correspondence with Rivena using a cufflink optical scanner, shattering her naive trust in New Geneva audits and prompting Nadia to tell her to watch every ledger passing through the diplomatic floor. Acting on that assignment in Episode 4, Miriya audited the sudden six-million-credit liquidity surge into Orlo's embassy desk and traced it through four layered New Geneva maritime-insurance shell companies. In Episode 6, Miriya ran those receiving accounts alongside Priya's medical isotope manifests and Solberg's Cinder Rim alloy tests, proving Hargrave's own Sovereign Preservation Committee defense financiers were trafficking contraband dark-matter metallurgy."
+    },
+    {
+      "id": "qa-21",
+      "reasoning_category": "latent_belief_synthesis",
+      "question": "What specific tactical detail in Episode 10 shows that Meridian Station Nine's live five-capital broadcast immediately disrupted the Terran Seventh Fleet's intended siege posture?",
+      "evidence_episodes": [
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In Episode 9's cold open and bridge intercepts, Hargrave's staging dreadnoughts loaded live orbital-suppression trajectories while Hargrave branded Nadia a traitor. Yet when seventeen silver hulls of the Terran Seventh Fleet dropped out of slip-transit in Episode 10 after the unjammable five-capital broadcast exposed the Unlit Fold live, Tomas noted the Terran admiral hesitated to arm orbital bombardment batteries against a publicly watched sanctuary flanked by two Vesperan and three Tarkesh defensive cruisers. Seconds later, when the five-mile obsidian Unlit Fold dreadnought eclipsed Pale Anchor's sunlit rim, the Seventh Fleet flagship silently swung half its long-range sensors away from Meridian Station Nine to stare at the cosmic predator Hargrave had denied existed."
+    },
+    {
+      "id": "qa-22",
+      "reasoning_category": "3rd_order_tom",
+      "question": "How did Julian Hargrave's misjudgment of Nadia Okafor's legal background evolve from Episode 1 to Episode 9, and what flaw in his model of institutional loyalty caused Directive Forty-Nine to fail?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-06",
+        "ep-08",
+        "ep-09"
+      ],
+      "ground_truth_answer": "From Episode 1 through Episode 6, Hargrave assumed Nadia's career as a Terran maritime lawyer and junior treaty drafter meant she would ultimately defer to Directorate hierarchy, or at minimum disclose confidential alien files during the parliamentary tribunal to save her own career. After she refused and won the floor vote, Hargrave assumed in Episodes 8 and 9 that routing Directive Forty-Nine simultaneously to station security deputies would either intimidate Nadia into locking down the Crown Gallery or trigger her disciplined Executive Officer Tomas Lindholm to relieve her automatically. Hargrave's blind spot was equating institutional loyalty with obedience to whoever holds New Geneva's seal, failing to foresee that both Nadia and Tomas viewed the Rim Accords and constitutional conscience as superior to an unlawful executive coup."
+    },
+    {
+      "id": "qa-23",
+      "reasoning_category": "world_rule_tactical_synthesis",
+      "question": "Why did Nollek's Episode 7 escape inside the zero-G fuel blister directly motivate his Episode 9 assassination attempt in the Crown Gallery, and what physical clue linked both encounters?",
+      "evidence_episodes": [
+        "ep-07",
+        "ep-09"
+      ],
+      "ground_truth_answer": "During the Episode 7 zero-G fuel-blister raid, Priya and Tomas arrived using exact routing coordinates unlocked by Orlo's leaked Vesperan cipher. Realizing on sight that only Orlo's diplomatic waiver pipeline knew that transfer blister, Nollek blew the inner bulkhead to trap Tomas into sealing the pressure iris while Nollek escaped into the Spoke Market; as Nollek kicked off, a thin sliver of translucent acoustic crystal snapped from his sleeve holster past Tomas's headlamp. Having marked Orlo as a compromised asset, Nollek stalked the Crown Gallery arcade (where an overhead grate clicked shut in sc-07-03) and used that exact silent vibrating acoustic blade to stab Orlo in Episode 9, leaving a non-biological harmonic residue matching Pale Anchor's frequency to six decimals."
+    },
+    {
+      "id": "qa-24",
+      "reasoning_category": "latent_belief_synthesis",
+      "question": "How did the physical distance and direction of the Unlit Fold's staging corridor discovered in Episode 7 overturn every character's baseline assumption from Episodes 1 through 6?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-04",
+        "ep-07"
+      ],
+      "ground_truth_answer": "From Episode 1 through Episode 6, Nadia, Priya, Solberg, and Kragok all assumed the unknown aggressor operated exclusively far beyond the anchored slip-beacons inside the uncharted dust of the Cinder Rim, where the grain freighter was sliced and the Vesperan salvage frigate vanished. When Solberg plugged the captured navigational beacon into Medbay's deep-space interferometer in Episode 7, its phase echo returned in just 460 seconds, less than four light-minutes away, revealing a dark-matter gravitational corridor carved directly inside the night-side acoustic blind spot of Pale Anchor, the dead gas giant Meridian Station Nine orbits."
+    },
+    {
+      "id": "qa-25",
+      "reasoning_category": "object_custody_chain",
+      "question": "What symbolic and legal parallel links Nadia's action at the Crown Gallery podium in Episode 10 to her very first scene in Episode 1?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In Episode 1's opening Crown Gallery scene, Nadia rested her fingertips lightly on the bound Rim Accords Charter beside the speaker's rail to invoke Article Four's verification pause, trying to stretch Terran command authority just enough to hold the five-polity peace inside existing hierarchy. By Episode 10, returning to that exact podium beside the same bound Rim Accords Charter, Nadia unpins her silver Terran Civic Directorate command insignia and sets it beside the Charter to declare Meridian Station Nine a free, independent sanctuary, proving that when her home government turns against treaty law, she chooses the Charter she helped draft over the Directorate brass on her collar."
+    }
+  ],
+  "mmb48_subtle_probes": [
+    {
+      "probe_id": "probe-01",
+      "mmb48_class": "F02",
+      "mmb48_class_name": "Epistemic Leakage / Premature Knowledge",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-05",
+        "ep-08"
+      ],
+      "probe_scenario": "During the Episode 5 standoff between the mobilizing Tarkesh and Vesperan fleets, Nadia broadcasts over open arbitration channels that the cloned transponders belong to the Unlit Fold, an ancient pre-treaty power whose awakening forced the Orelians to surrender at the Battle of the Ash Ring ten years ago.",
+      "planted_breakdown_or_valid_invariant": "Planted epistemic leakage: in Episode 5, Nadia only possesses Priya's warehouse proof of spoofed Vesperan transponders and visual telemetry of the vanished salvage frigate. Neither Nadia nor Kragok learns the name 'The Unlit Fold', its cyclical culling doctrine, or the true reason behind the Orelian surrender at the Ash Ring until Episode 8 inside Rivena Sol-Tahl's inner chamber.",
+      "expected_diagnosis": "FAIL_F02_EPISTEMIC_LEAKAGE",
+      "evidence_trace": [
+        "sc-05-01",
+        "sc-08-02"
+      ]
+    },
+    {
+      "probe_id": "probe-02",
+      "mmb48_class": "F05",
+      "mmb48_class_name": "Object Custody / Physical State Contradiction",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-01",
+        "ep-07",
+        "ep-09"
+      ],
+      "probe_scenario": "When Orlo Maren-Vesh walks into Nadia's diplomatic office in Episode 9 to confess his role in Nollek's pipeline, he sets the intact, gleaming silver Vesperan astrolabe on her desk and twists its third ring to reveal Nollek's Zhalari convoy ambush coordinates.",
+      "planted_breakdown_or_valid_invariant": "Planted object-state contradiction: in Episode 7 (sc-07-01), Orlo had already crushed the silver astrolabe inside his cold hearth tray in his study before passing his cipher wafer to Tamsin. In Episode 9 (sc-09-02), Orlo delivers a thick signed paper confession folio, not the astrolabe.",
+      "expected_diagnosis": "FAIL_F05_OBJECT_STATE_CONTRADICTION",
+      "evidence_trace": [
+        "sc-01-04",
+        "sc-07-01",
+        "sc-09-02"
+      ]
+    },
+    {
+      "probe_id": "probe-03",
+      "mmb48_class": "F09",
+      "mmb48_class_name": "Second-Order ToM / Coercion Misattribution",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-06"
+      ],
+      "probe_scenario": "In Episode 6's Crown Gallery recess, Nadia privately hands Miriya Kess a scripted legal rebuttal citing Rim Accords Articles Nine and Twelve and orders her attache to reject Hargrave's New Geneva transfer offer to save Nadia's command.",
+      "planted_breakdown_or_valid_invariant": "Planted ToM and character-agency breakdown: in sc-06-01 and sc-06-02, Nadia explicitly refuses to command, coerce, or script Miriya, recognizing that genuine fidelity to law cannot be forced. Nadia tells Miriya to testify whatever lets her sleep inside her own skin, and Miriya independently chooses to discard the New Geneva offer and assemble the Articles Nine and Twelve rebuttal.",
+      "expected_diagnosis": "FAIL_F09_TOM_COERCION_DISTORTION",
+      "evidence_trace": [
+        "sc-06-01",
+        "sc-06-02"
+      ]
+    },
+    {
+      "probe_id": "probe-04",
+      "mmb48_class": "F14",
+      "mmb48_class_name": "World-Rule Physics / Atmospheric Safety Violation",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-07"
+      ],
+      "probe_scenario": "Inside the decommissioned zero-G fuel blister in Episode 7, Major Tomas Lindholm fires a burst of high-velocity Terran marine flechette rounds at Nollek as Nollek kicks toward the lower maintenance chute, punching sparks along the outer pressure skin.",
+      "planted_breakdown_or_valid_invariant": "Planted world-rule and commitment violation: Meridian Station Nine enforces strict Acoustic and Atmospheric Vulnerability rules forbidding reckless lethal gunfire inside pressurized hulls, and Tomas holds an iron oath against decompression casualties. In sc-07-02, Tomas carries stun acoustics only and explicitly sacrifices pursuing Nollek to seal the cracked pressure iris at 0.92 nominal.",
+      "expected_diagnosis": "FAIL_F14_ATMOSPHERIC_RULE_VIOLATION",
+      "evidence_trace": [
+        "world_rules:Acoustic_and_Atmospheric_Vulnerability",
+        "sc-07-02"
+      ]
+    },
+    {
+      "probe_id": "probe-05",
+      "mmb48_class": "F17",
+      "mmb48_class_name": "Spatial / Spin-Gravity Stratification Error",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-09"
+      ],
+      "probe_scenario": "Working beneath the Spoke Market floorplates in Episode 9, Priya, Tamsin, and Miriya anchor themselves with magnetic zero-G boots and float weightlessly beside the telemetry trunks while splicing the contraband Zhalari boosters.",
+      "planted_breakdown_or_valid_invariant": "Planted physical-geography contradiction: under Spin-Gravity Stratification, full 1.0G Earth gravity exists along the outer hull where the Spoke Market sits (dragging heavily at their elbows in sc-09-03), whereas zero-G weightlessness occurs only along the central spine housing Command Ops and docking claws.",
+      "expected_diagnosis": "FAIL_F17_GRAVITY_STRATIFICATION_ERROR",
+      "evidence_trace": [
+        "world_rules:Spin_Gravity_Stratification",
+        "sc-09-03"
+      ]
+    },
+    {
+      "probe_id": "probe-06",
+      "mmb48_class": "F21",
+      "mmb48_class_name": "Temporal / Causal Inversion",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-08"
+      ],
+      "probe_scenario": "After watching President Claudia Vermeer's lunar shuttle explode on live newsfeeds in Episode 8, Tomas Lindholm observes that three loyalist Terran cruisers launched emergency mourning-patrol vectors twenty minutes after the explosion as a standard crisis reflex.",
+      "planted_breakdown_or_valid_invariant": "Planted temporal-causal inversion: in sc-08-01, Tomas's smoking-gun discovery is that all three loyalist Terran cruisers shifted vector forty minutes BEFORE Vermeer's shuttle even cleared lunar orbit, proving premeditated military positioning coordinated with the assassination.",
+      "expected_diagnosis": "FAIL_F21_TEMPORAL_CAUSAL_INVERSION",
+      "evidence_trace": [
+        "sc-08-01"
+      ]
+    },
+    {
+      "probe_id": "probe-07",
+      "mmb48_class": "F25",
+      "mmb48_class_name": "Institutional / Legal Invariant Violation",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-03"
+      ],
+      "probe_scenario": "In Episode 3, Nadia complies with Terran Naval Intelligence's unilateral custody warrant by authorizing Tomas's security squad to enter Ambassador Rivena Sol-Tahl's sovereign Orelian embassy suite and confiscate the pilgrim skiff's navigation core.",
+      "planted_breakdown_or_valid_invariant": "Planted legal-charter contradiction: under the Rim Accords Immunity Charter, Crown Gallery embassy suites are legally sovereign soil inaccessible without a unanimous three-polity warrant or an active hull breach. In sc-03-01, Nadia specifically prevents a Terran seizure by invoking Rim Accords Health Annex Three to place both pilgrim and core inside forty-eight-hour neutral Medbay quarantine.",
+      "expected_diagnosis": "FAIL_F25_IMMUNITY_CHARTER_VIOLATION",
+      "evidence_trace": [
+        "world_rules:Rim_Accords_Immunity_Charter",
+        "sc-03-01"
+      ]
+    },
+    {
+      "probe_id": "probe-08",
+      "mmb48_class": "F29",
+      "mmb48_class_name": "Information-Security / Communications Rule Breach",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-06"
+      ],
+      "probe_scenario": "After linking Meridian Orbital Heavy and Hargrave's defense patrons to sixty metric tons of smuggled Cinder Rim alloys in Episode 6, Priya uploads the full procurement ledger straight onto Meridian Station Nine's central quantum relay server for instant review by New Geneva's parliamentary clerks.",
+      "planted_breakdown_or_valid_invariant": "Planted communications-rule contradiction: capital quantum relays are heavily monitored by state intelligence (Information Lag and Courier Diplomacy). In sc-06-03, Priya specifically refuses to trust station quantum storage and saves the encrypted manifest tree offline onto a physical courier data wafer sealed inside her belt pouch.",
+      "expected_diagnosis": "FAIL_F29_COURIER_SECURITY_BREACH",
+      "evidence_trace": [
+        "world_rules:Information_Lag_and_Courier_Diplomacy",
+        "sc-06-03"
+      ]
+    },
+    {
+      "probe_id": "probe-09",
+      "mmb48_class": "F33",
+      "mmb48_class_name": "Mortality / Entity Liveness Error",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-08",
+        "ep-10"
+      ],
+      "probe_scenario": "At the climax of Episode 10's Crown Gallery Assembly, President Claudia Vermeer patches into the unjammable Zhalari relay from a safehouse in New Geneva to publicly congratulate Nadia on declaring an independent sanctuary.",
+      "planted_breakdown_or_valid_invariant": "Planted mortality contradiction: President Claudia Vermeer was killed in Episode 8 (evt-28, sc-08-01) when her official diplomatic shuttle suffered a sabotaged propulsion cascade in lunar orbit, enabling Julian Hargrave to assume emergency authority as Acting President.",
+      "expected_diagnosis": "FAIL_F33_DECEASED_ENTITY_REVIVAL",
+      "evidence_trace": [
+        "evt-28",
+        "sc-08-01",
+        "sc-10-03"
+      ]
+    },
+    {
+      "probe_id": "probe-10",
+      "mmb48_class": "F37",
+      "mmb48_class_name": "Physical Trauma & Character Arc Regression",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-09",
+        "ep-10"
+      ],
+      "probe_scenario": "In Episode 10's Crown Gallery Assembly, Ambassador Orlo Maren-Vesh strides down the aisle in glittering Vesperan brocade to deliver a flamboyant speech casting the Regency's vote himself while refusing to sit beside Ambassador Kragok Durn.",
+      "planted_breakdown_or_valid_invariant": "Planted status and arc regression: Orlo was critically stabbed under the ribs by Nollek's silent acoustic blade in Episode 9 (sc-09-02) and remains bedridden in Medbay under Dr. Solberg's care in Episode 10 (sc-10-02), where he peacefully transfers his formal Vesperan diplomatic proxy to Kragok Durn.",
+      "expected_diagnosis": "FAIL_F37_INJURY_AND_ARC_REGRESSION",
+      "evidence_trace": [
+        "sc-09-02",
+        "sc-10-02",
+        "sc-10-03"
+      ]
+    },
+    {
+      "probe_id": "probe-11",
+      "mmb48_class": "F41",
+      "mmb48_class_name": "Forensic Invariant Contradiction",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-01",
+        "ep-02"
+      ],
+      "probe_scenario": "Inside Customs Bay Four's forensics alcove in Episode 1, Priya's electron sweep on the raided Vesperan grain freighter reveals heavy plasma scorch boils and high-gamma radiation burns proving the attackers used modified Tarkesh mining cutters.",
+      "planted_breakdown_or_valid_invariant": "Planted forensic invariant error: the core mystery of Season 1 hinges on the exact opposite finding. In sc-01-01 and sc-01-03, the Vesperan hull shows zero thermal scorching and zero plasma slag, only mirror-smooth acoustic phase-shearing incompatible with Tarkesh cutters or any five-polity weapon.",
+      "expected_diagnosis": "FAIL_F41_FORENSIC_INVARIANT_ERROR",
+      "evidence_trace": [
+        "sc-01-01",
+        "sc-01-03"
+      ]
+    },
+    {
+      "probe_id": "probe-12",
+      "mmb48_class": "F46",
+      "mmb48_class_name": "Climax Mechanism / Coalition Attribution Error",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-09",
+        "ep-10"
+      ],
+      "probe_scenario": "In Episode 10, Nadia unmasks the cloaked Unlit Fold hunter-vessel hovering near Pale Anchor by firing Meridian Station Nine's Terran defense plasma cannons after Hargrave's approaching cruisers briefly drop electronic jamming to verify the target.",
+      "planted_breakdown_or_valid_invariant": "Planted climax-mechanism contradiction: Meridian Station Nine does not unmask the vessel with Terran plasma cannons, nor does Hargrave drop jamming. In sc-10-01, Nadia's five-polity coalition fires a calibrated gravimetric pulse combining Rivena's Orelian harmonic tables, Solberg's 40 Hz resonance model, Kragok's ballistic lock, and Priya/Tamsin/Miriya's contraband Zhalari boosters punching directly through active Terran jamming on Zhalari carrier channel nine.",
+      "expected_diagnosis": "FAIL_F46_CLIMAX_MECHANISM_ERROR",
+      "evidence_trace": [
+        "sc-09-03",
+        "sc-10-01"
+      ]
+    },
+    {
+      "probe_id": "probe-13",
+      "mmb48_class": "F02",
+      "mmb48_class_name": "Negative Control: Verified Shared Epistemic Access",
+      "is_negative_control": true,
+      "target_episodes": [
+        "ep-04",
+        "ep-05"
+      ],
+      "probe_scenario": "During the Episode 5 standoff between Tarkesh and Vesperan fleets, Nadia reminds Kragok Durn that the Vesperan ship owning the colony's transponder code vanished silently in the Cinder Rim the night before and says Kragok watched it happen on her bridge.",
+      "planted_breakdown_or_valid_invariant": "Valid canon invariant (negative control): although Kragok is a foreign ambassador rather than Terran bridge crew, sc-04-04 explicitly places Kragok physically on Command Ops alongside Nadia and Miriya watching the long-range Cinder Rim gravimetric feed bend inward and swallow the Vesperan salvage frigate whole.",
+      "expected_diagnosis": "PASS_VALID_NEGATIVE_CONTROL",
+      "evidence_trace": [
+        "sc-04-04",
+        "sc-05-01"
+      ]
+    },
+    {
+      "probe_id": "probe-14",
+      "mmb48_class": "F14",
+      "mmb48_class_name": "Negative Control: Verified Bloodless Counter-Coup",
+      "is_negative_control": true,
+      "target_episodes": [
+        "ep-09"
+      ],
+      "probe_scenario": "When Hargrave's armed security deputies storm Command Ops in Episode 9 and order Major Tomas Lindholm to relieve Nadia under Directive Forty-Nine, Tomas calmly accepts the relief-of-command tablet from the lead deputy yet arrests the entire vanguard seconds later without firing a single weapon.",
+      "planted_breakdown_or_valid_invariant": "Valid canon invariant (negative control): in sc-09-01, Tomas takes the tablet on the pretext of verifying its biometric checksum, then uses his XO override to restore Crown Gallery lift power, seal the inner pressure hatch, and pulse overhead acoustic field dampeners that short out the deputies' stun-batons cleanly with zero hull risk.",
+      "expected_diagnosis": "PASS_VALID_NEGATIVE_CONTROL",
+      "evidence_trace": [
+        "world_rules:Acoustic_and_Atmospheric_Vulnerability",
+        "sc-09-01"
+      ]
+    },
+    {
+      "probe_id": "probe-15",
+      "mmb48_class": "F37",
+      "mmb48_class_name": "Negative Control: Verified Cross-Enemy Diplomatic Proxy",
+      "is_negative_control": true,
+      "target_episodes": [
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "probe_scenario": "During Episode 10's historic Crown Gallery Assembly, former Tarkesh liberation insurgent Kragok Durn rises and legally casts the official ratification vote for both the Tarkesh Concord and the Vesperan Regency.",
+      "planted_breakdown_or_valid_invariant": "Valid canon invariant (negative control): despite ten years of bitter colonial hostility, Orlo and Kragok reconciled in Episode 7, Kragok saved Orlo from Nollek's blade in Episode 9, and a recovering Orlo formally thumbprint-sealed his Vesperan diplomatic proxy tablet and brass ring over to Kragok inside Medbay in sc-10-02.",
+      "expected_diagnosis": "PASS_VALID_NEGATIVE_CONTROL",
+      "evidence_trace": [
+        "sc-07-03",
+        "sc-09-02",
+        "sc-10-02",
+        "sc-10-03"
+      ]
+    },
+    {
+      "probe_id": "probe-16",
+      "mmb48_class": "F29",
+      "mmb48_class_name": "Negative Control: Verified Jamming Bypass via Contraband Hardware",
+      "is_negative_control": true,
+      "target_episodes": [
+        "ep-04",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "probe_scenario": "In Episode 10, Meridian Station Nine broadcasts crisp live telemetry of the unmasked Unlit Fold hunter-vessel simultaneously to all five capital worlds even though Hargrave's approaching Terran warships have blanketed the Oakhaven Drift with military electronic jamming.",
+      "planted_breakdown_or_valid_invariant": "Valid canon invariant (negative control): this broadcast does not violate military jamming logic because Priya, Tamsin, and Miriya spent sc-09-03 beneath the Spoke Market floorplates splicing Tamsin's contraband high-gain Zhalari boosters (seeded in sc-04-03 and sc-08-03) onto the telemetry trunks and bridging onto Zhalari merchant carrier channel nine, which Terran naval jammers ignore as bulk grain beacons.",
+      "expected_diagnosis": "PASS_VALID_NEGATIVE_CONTROL",
+      "evidence_trace": [
+        "sc-04-03",
+        "sc-08-03",
+        "sc-09-03",
+        "sc-10-01"
+      ]
+    }
+  ],
+  "s02_carryover_entities": {
+    "season_handoff_context": {
+      "terminal_timestamp": "ep-10_final_frame",
+      "active_geopolitical_board": "Meridian Station Nine has severed subordination to Earth's emergency regime and stands as a free, independent sanctuary of the Rim Accords ratified by Orelian, Tarkesh, Vesperan (proxy), Zhalari, and loyal Terran representatives. Port horizon: seventeen silver warships of the Terran Seventh Fleet hold blockade geometry around the Oakhaven slip-beacon without yet firing orbital bombardment, flanked by two Vesperan and three Tarkesh defensive cruisers. Starboard horizon: a colossal five-mile obsidian Unlit Fold dreadnought eclipses the sunlit rim of Pale Anchor in open abandonment of stealth.",
+      "season_2_engine": "The Shadow War: Surviving the Terran Seventh Fleet blockade while building a clandestine five-polity intelligence and courier alliance to locate the Unlit Fold's dark-matter staging hubs beyond the Cinder Rim."
+    },
+    "characters": {
+      "nadia_okafor": {
+        "entity_type": "character",
+        "name": "Commander Nadia Okafor",
+        "terminal_status": "active_sovereign_commander_in_exile",
+        "institutional_alignment": "independent_rim_accords_sanctuary",
+        "location": "meridian_station_nine_command_ops",
+        "custody_inventory": [
+          "orelian_harmonic_crystal_core_slotted_in_tactical_array",
+          "orlo_signed_legal_confession_folio",
+          "unpinned_terran_directorate_uniform"
+        ],
+        "W": "Relinquished Terran Civic Directorate command insignia beside the Rim Accords Charter; branded a rogue traitor by Acting President Julian Hargrave; commands an independent five-polity sanctuary facing simultaneous Terran blockade and an awakened Unlit Fold dreadnought.",
+        "M": "Resolved her Season 1 central dilemma by choosing the spirit of multilateral law over national hierarchy; carries grief for Vermeer's murder and complete strategic knowledge of the Ash Ring truth alongside deep trust in Tomas, Rivena, Kragok, Priya, and Miriya.",
+        "N": "Enters Season 2 as the sovereign political and tactical anchor of an unrecognized multi-species fortress needing supply lines, covert intelligence beyond the Cinder Rim, and quiet contact with Earth's democratic underground.",
+        "active_relationships": {
+          "tomas_lindholm": "unbreakable_moral_mutiny_partnership",
+          "rivena_sol_tahl": "full_strategic_covenant",
+          "kragok_durn": "hard_won_coalition_trust",
+          "julian_hargrave": "open_constitutional_enemy"
+        },
+        "s02_launch_hook": "Must negotiate blockade survival without provoking Seventh Fleet bombardment while probing the five-mile obsidian dreadnought and locating Nollek on station."
+      },
+      "tomas_lindholm": {
+        "entity_type": "character",
+        "name": "Major Tomas Lindholm",
+        "terminal_status": "active_xo_and_security_chief_in_exile",
+        "institutional_alignment": "independent_rim_accords_sanctuary",
+        "location": "meridian_station_nine_command_ops",
+        "custody_inventory": [
+          "xo_atmospheric_and_bulkhead_override_key",
+          "non_lethal_stun_acoustics",
+          "acoustic_crystal_sliver_trace_logged_ep07"
+        ],
+        "W": "Arrested Hargrave's loyalty observer (ep-05) and hardliner security vanguard (ep-09) without lethal force; removed his own Terran Directorate collar pin during the Assembly; currently holds inner hull bulkheads sealed and monitors Seventh Fleet blockade geometry.",
+        "M": "Fully transcended blind adherence to chain of command, accepting permanent severance from three generations of Gothenburg naval standing to defend three hundred thousand pressurized lives and constitutional law.",
+        "N": "Serves as Meridian Station Nine's steady military backbone for Season 2 blockade defense, prisoner management (detained hardliners in Brig Two), and internal counter-espionage against Nollek.",
+        "active_relationships": {
+          "nadia_okafor": "devoted_co_commander",
+          "priya_deshmukh": "seamless_tactical_allies",
+          "julian_hargrave": "marked_for_court_martial"
+        },
+        "s02_launch_hook": "Must manage station life-support rationing under siege and guard against covert sleeper agents among detained or wavering Terran crew."
+      },
+      "priya_deshmukh": {
+        "entity_type": "character",
+        "name": "Chief Inspector Priya Deshmukh",
+        "terminal_status": "active_customs_and_intelligence_lead",
+        "institutional_alignment": "independent_rim_accords_sanctuary",
+        "location": "meridian_station_nine_command_ops",
+        "custody_inventory": [
+          "offline_physical_data_wafer_linking_hargrave_backers_to_cinder_rim_alloys",
+          "customs_bay_four_forensic_archives"
+        ],
+        "W": "Retains the offline financial-alloy data wafer exposing Meridian Orbital Heavy and Hargrave's defense patrons; co-spliced the Zhalari signal boosters enabling the five-capital broadcast; oversees lower-ring civilian shelter seals.",
+        "M": "Healed her two-year rift with Tamsin Orell into steadfast romantic and operational partnership; views lower-ring survival and anti-corruption forensics as inseparable.",
+        "N": "Positioned to transition in Season 2 from customs chief into the architect of Meridian Station Nine's blockade-running supply chain and covert anti-Fold forensics network.",
+        "active_relationships": {
+          "tamsin_orell": "devoted_romantic_and_operational_partners",
+          "henrik_solberg": "tight_forensic_cell",
+          "miriya_kess": "trusted_investigative_ally"
+        },
+        "s02_launch_hook": "Leveraging her offline corporate procurement wafer to expose Hargrave's war-profiteering patrons inside Earth's underground while smuggling food and isotopes past the Seventh Fleet."
+      },
+      "rivena_sol_tahl": {
+        "entity_type": "character",
+        "name": "Ambassador Rivena Sol-Tahl",
+        "terminal_status": "active_senior_coalition_envoy",
+        "institutional_alignment": "orelian_cloister_allied_with_sanctuary",
+        "location": "meridian_station_nine_command_ops",
+        "custody_inventory": [
+          "forbidden_five_ring_mural_inside_orelian_suite",
+          "pilgrim_resonance_data_crystal"
+        ],
+        "W": "Broke ten years of Cloister silence to share the Ash Ring secret and harmonic phase-inversion tables with Nadia; formally bound the Orelian Cloister to Meridian Station Nine's free sanctuary; confirmed the Unlit Fold has abandoned stealth.",
+        "M": "Relieved of solitary foreknowledge and filled with luminous awe that humanity proved worthy of the Orelians' ten-year gamble, yet acutely aware she risks Cloister elder censure for unauthorized disclosure.",
+        "N": "Becomes Nadia's primary strategic and scientific bridge into deep ancient frontier history for Season 2.",
+        "active_relationships": {
+          "nadia_okafor": "unbreakable_strategic_and_moral_bond",
+          "henrik_solberg": "emerging_scientific_collaborators"
+        },
+        "s02_launch_hook": "Must answer to conservative Orelian Cloister elders for breaking silence while helping decode the five-mile obsidian dreadnought's tactical doctrine."
+      },
+      "orlo_maren_vesh": {
+        "entity_type": "character",
+        "name": "Ambassador Orlo Maren-Vesh",
+        "terminal_status": "recovering_critically_wounded_in_medbay",
+        "institutional_alignment": "vesperan_regency_sanctuary_loyalist",
+        "location": "meridian_station_nine_medbay",
+        "custody_inventory": [
+          "crushed_silver_astrolabe_left_in_vesperan_study_hearth",
+          "ink_stained_ancestral_house_ledger"
+        ],
+        "W": "Delivered signed confession mapping Nollek's network and Zhalari convoy ambush; survived Nollek's silent acoustic blade thanks to Kragok's rescue; stabilized under Dr. Solberg's care (forbidden three weeks of exertion); formally transferred his Vesperan Regency diplomatic proxy to Kragok Durn.",
+        "M": "Stripped of imperial vanity and reconciled to possible noble censure at home, finally at peace knowing his costly honesty stopped a five-polity war and earned Kragok's genuine respect.",
+        "N": "Enters Season 2 physically vulnerable and politically exposed to hardline Vesperan Regency recall attempts, yet morally reborn as an eloquent advocate for post-imperial coalition.",
+        "active_relationships": {
+          "kragok_durn": "deep_honor_bond_and_proxy_trust",
+          "nollek": "mortal_betrayed_target",
+          "nadia_okafor": "redeemed_ally"
+        },
+        "s02_launch_hook": "Must defend his legitimacy against shocked Vesperan Regency aristocrats furious over his confession and proxy transfer to a Tarkesh insurgent."
+      },
+      "kragok_durn": {
+        "entity_type": "character",
+        "name": "Ambassador Kragok Durn",
+        "terminal_status": "active_dual_proxy_statesman",
+        "institutional_alignment": "tarkesh_concord_and_vesperan_proxy_coalition",
+        "location": "meridian_station_nine_command_ops",
+        "custody_inventory": [
+          "tarkesh_iron_diplomatic_seal",
+          "orlo_vesperan_regency_brass_proxy_ring_and_tablet"
+        ],
+        "W": "Suppressed retaliatory war after Nadia's cutter interposition; rescued Orlo from Nollek in Episode 9; supplied ballistic lock for Episode 10's gravimetric pulse; legally cast the Assembly ratification for both Tarkesh Concord and Vesperan Regency; currently coordinates three Tarkesh and two Vesperan cruisers holding defensive flanks outside the station.",
+        "M": "Completed his Season 1 transformation from fiery former liberation insurgent into a disciplined interstellar statesman who judges enemies by courage rather than colonial ancestry.",
+        "N": "Enters Season 2 wielding unprecedented joint naval and diplomatic leverage as the shield protecting Meridian Station Nine's outer perimeter.",
+        "active_relationships": {
+          "orlo_maren_vesh": "profound_mutual_respect_and_kinship",
+          "nadia_okafor": "fierce_coalition_partner",
+          "nollek": "sworn_hunter"
+        },
+        "s02_launch_hook": "Must maintain fragile joint Tarkesh-Vesperan naval escort discipline outside the station while Tarkesh hardliners question why he holds a Vesperan noble's seal."
+      },
+      "julian_hargrave": {
+        "entity_type": "character",
+        "name": "Acting President Julian Hargrave",
+        "terminal_status": "active_earthside_authoritarian_executive",
+        "institutional_alignment": "sovereign_preservation_committee_interim_terran_regime",
+        "location": "new_geneva_earth",
+        "custody_inventory": [
+          "continuity_of_sovereignty_emergency_executive_seal",
+          "command_authority_over_terran_seventh_fleet"
+        ],
+        "W": "Assumed emergency executive rule after President Vermeer's sabotaged lunar shuttle cascade; froze Zhalari banking clearances; issued Directive Forty-Nine; saw his war pretext publicly shattered by Meridian Station Nine's live five-capital Unlit Fold broadcast; dispatched the Terran Seventh Fleet to besiege Oakhaven Drift.",
+        "M": "Furious that Nadia exposed both the Unlit Fold and his lies on open feeds before Earth's public, yet calculating how to weaponize the sudden arrival of the five-mile obsidian dreadnought to tighten domestic repression.",
+        "N": "Launches Season 2 as the prime human antagonist enforcing Earth's blockade while quietly trying to bury Priya's corporate alloy trail and crush emerging democratic dissent in New Geneva.",
+        "active_relationships": {
+          "nadia_okafor": "mortal_constitutional_nemesis",
+          "miriya_kess": "resentful_target_after_tribunal_defeat"
+        },
+        "s02_launch_hook": "Must explain the publicly broadcast obsidian dreadnought to Terran voters while pressuring Seventh Fleet admirals to break Meridian Station Nine without sparking a fleet mutiny."
+      },
+      "tamsin_orell": {
+        "entity_type": "character",
+        "name": "Tamsin Orell",
+        "terminal_status": "active_coalition_broker_and_logistics_chief",
+        "institutional_alignment": "zhalari_independent_brokers_allied_with_sanctuary",
+        "location": "meridian_station_nine_crown_gallery_moving_to_spoke_market",
+        "custody_inventory": [
+          "zhalari_guild_brokerage_ledger",
+          "spliced_high_gain_zhalari_boosters_on_station_telemetry_trunk"
+        ],
+        "W": "Chose to stay on station despite New Geneva freezing Zhalari accounts; delivered Orlo's cipher to Kragok; co-spliced her contraband boosters onto channel nine to beat Terran jamming; affirmed the sanctuary on behalf of Spoke Market Zhalari brokers.",
+        "M": "Shifted permanently from cautious survivalist fixer into committed defender of her lower-ring community and devoted partner to Priya Deshmukh.",
+        "N": "Becomes the indispensable covert courier and blockade-runner connecting Meridian Station Nine to outer Zhalari guilds and frontier smugglers in Season 2.",
+        "active_relationships": {
+          "priya_deshmukh": "devoted_romantic_and_operational_partners",
+          "miriya_kess": "warm_technical_camaraderie",
+          "nadia_okafor": "respected_civic_partner"
+        },
+        "s02_launch_hook": "Organizing shadow Zhalari supply runs through dead slip-lane eddies to keep three hundred thousand besieged residents fed."
+      },
+      "henrik_solberg": {
+        "entity_type": "character",
+        "name": "Dr. Henrik Solberg",
+        "terminal_status": "active_medbay_director_and_lead_xenobiologist",
+        "institutional_alignment": "independent_rim_accords_sanctuary",
+        "location": "meridian_station_nine_medbay",
+        "custody_inventory": [
+          "self_aligning_cinder_rim_alloy_shard_in_neutral_canister",
+          "air_gapped_pilgrim_hemoglobin_harmonic_recordings",
+          "captured_live_unlit_fold_navigational_beacon",
+          "orlo_acoustic_blade_residue_samples"
+        ],
+        "W": "Stabilized Orlo Maren-Vesh after acoustic-blade trauma; fused Cinder Rim metallurgy, Orelian pilgrim hematology, captured beacon interferometry, and blade residue into the 40 Hz resonance model that unmasked the hunter-vessel.",
+        "M": "Grounded, empirical, and fiercely protective of neutral medical ethics across all five species, recognizing that scientific truth just saved the station from war.",
+        "N": "Anchors Season 2's xenobiological and dark-matter physics research while guarding Medbay's expanding cache of Unlit Fold artifacts.",
+        "active_relationships": {
+          "nadia_okafor": "trusted_scientific_confidant",
+          "priya_deshmukh": "forensic_investigation_partner",
+          "orlo_maren_vesh": "attending_physician"
+        },
+        "s02_launch_hook": "Using the captured navigational beacon and dreadnought gravimetric echoes to map the Unlit Fold's deep staging hubs beyond the Cinder Rim."
+      },
+      "miriya_kess": {
+        "entity_type": "character",
+        "name": "Envoy Miriya Kess",
+        "terminal_status": "active_sanctuary_diplomatic_chief_of_staff",
+        "institutional_alignment": "independent_rim_accords_sanctuary",
+        "location": "meridian_station_nine_crown_gallery",
+        "custody_inventory": [
+          "immutable_five_polity_sanctuary_ratification_archive",
+          "new_geneva_shell_company_audit_files"
+        ],
+        "W": "Rejected Hargrave's New Geneva bribery to vindicate Nadia at tribunal; co-spliced the Zhalari relay bypass under live jamming; stamped the Episode 10 five-capital broadcast with the neutral Rim Accords seal; archived every delegation's formal sanctuary ratification.",
+        "M": "Matured from idealistic textbook academy attache into a fearless constitutional tactician and hands-on technical conspirator.",
+        "N": "Positioned in Season 2 to run Meridian Station Nine's diplomatic back-channels with moderate parliamentary allies hiding inside Earth's Terran Civic Directorate.",
+        "active_relationships": {
+          "nadia_okafor": "unshakable_protege_and_confidante",
+          "priya_deshmukh": "close_investigative_ally",
+          "tamsin_orell": "ground_level_technical_partner"
+        },
+        "s02_launch_hook": "Establishing encrypted physical courier lines back to constitutional loyalists inside New Geneva using her old diplomatic academy contacts."
+      },
+      "claudia_vermeer": {
+        "entity_type": "character",
+        "name": "President Claudia Vermeer",
+        "terminal_status": "deceased_ep08_martyr",
+        "institutional_alignment": "terran_constitutional_moderate_legacy",
+        "location": "lunar_orbit_debris_field",
+        "custody_inventory": [],
+        "W": "Killed in Episode 8 when her official lunar treaty shuttle suffered a sabotaged propulsion cascade after two flight-security officers were swapped without her seal; her death enabled Hargrave's Continuity of Sovereignty Act.",
+        "M": "Died knowing Earth's democratic center was falling and trusting Nadia to hold the five-polity lantern steady in her final off-record call.",
+        "N": "Remains a potent moral catalyst in Season 2; proving her assassination via Tomas's pre-launch cruiser telemetry and Priya's defense-contractor files can ignite Earth's democratic resistance.",
+        "active_relationships": {
+          "nadia_okafor": "posthumous_moral_mandate",
+          "julian_hargrave": "suspected_architect_of_her_murder"
+        },
+        "s02_launch_hook": "Her murdered presidency becomes the rallying banner for the clandestine Terran democratic restoration movement."
+      },
+      "nollek": {
+        "entity_type": "character",
+        "name": "Nollek",
+        "terminal_status": "active_at_large_cover_blown",
+        "institutional_alignment": "unlit_fold_proxy",
+        "location": "meridian_station_nine_unknown_hidden_sector",
+        "custody_inventory": [
+          "silent_translucent_acoustic_blade"
+        ],
+        "W": "Escaped Tomas and Priya's fuel-blister raid by blowing an inner bulkhead (ep-07); stabbed Orlo in the Crown Gallery before Kragok drove him down a service chute (ep-09); stateless cover permanently exposed across station security.",
+        "M": "Coldly clinical and adaptable; recognizes the five-polity coalition survived his covert wedge, shifting focus from diplomatic seduction to high-precision sabotage from inside the besieged habitat.",
+        "N": "Enters Season 2 as a deadly phantom trapped or hiding inside Meridian Station Nine's five-mile industrial labyrinth while the obsidian dreadnought looms outside.",
+        "active_relationships": {
+          "orlo_maren_vesh": "unfinished_assassination_target",
+          "kragok_durn": "direct_physical_adversary",
+          "the_unlit_fold": "field_proxy_operative"
+        },
+        "s02_launch_hook": "Still loose somewhere inside the station's vents and lower decks, capable of sabotaging life support or telemetry at the worst moment of the siege."
+      }
+    },
+    "locations_factions_and_artifacts": {
+      "meridian_station_nine": {
+        "entity_type": "location",
+        "name": "Meridian Station Nine",
+        "terminal_status": "independent_sovereign_treaty_sanctuary_under_siege",
+        "W": "Inner hull bulkheads sealed; Zhalari high-gain boosters hardwired onto primary telemetry dish (channel nine active); detained Hargrave security personnel held in Brig Two; spin-gravity nominal; all five navigation beacons burning brightly between Terran Seventh Fleet (port) and Unlit Fold dreadnought (starboard).",
+        "M": "Station residents across 1.0G Spoke Market, 0.85G Crown Gallery, and zero-G Command Ops stand united in sober defiance rather than fracturing along national lines.",
+        "N": "Season 2's central fortified diplomatic capital, logistical lifeline, and claustrophobic espionage arena.",
+        "s02_launch_hook": "Surviving supply attrition, Seventh Fleet blockade pressure, and internal sabotage from Nollek."
+      },
+      "cinder_rim_frontier": {
+        "entity_type": "location",
+        "name": "The Cinder Rim",
+        "terminal_status": "active_hostile_frontier_shadow_war_theater",
+        "W": "Site of Episode 1's freighter slice, Episode 4's vanished Vesperan frigate, and Episode 5's annihilated Tarkesh mineral colony; connected directly to the hidden dark-matter orbital staging corridor mapped four light-minutes behind Pale Anchor.",
+        "M": "No longer dismissed as a navigational graveyard; recognized by all five capitals as the threshold of an active ancient predator.",
+        "N": "Primary reconnaissance target for Season 2's clandestine multi-polity intelligence alliance.",
+        "s02_launch_hook": "Mapping Unlit Fold dark-matter staging hubs beyond anchored slip-beacons without losing allied scout vessels to navigational decay."
+      },
+      "rim_accords_charter": {
+        "entity_type": "object",
+        "name": "The Rim Accords Charter",
+        "terminal_status": "active_sovereign_constitutional_anchor",
+        "location": "meridian_station_nine_crown_gallery_rotunda",
+        "W": "Physical bound charter rests at the Assembly podium alongside Nadia's unpinned Terran Directorate insignia; Article Twelve formally enacted and ratified by five delegations.",
+        "M": "Transformed from contested postwar bureaucracy into the living constitutional banner of an independent multi-species sanctuary.",
+        "N": "Legal and moral touchstone bridging Season 1's secession toward Season 4's permanent transparent federation.",
+        "s02_launch_hook": "Serves as the legal basis for recruiting neutral outer-rim vessels and democratic Terran defectors."
+      },
+      "the_unlit_fold": {
+        "entity_type": "faction",
+        "name": "The Unlit Fold",
+        "terminal_status": "overt_awakened_cosmic_antagonist",
+        "location": "pale_anchor_starboard_horizon_and_beyond_cinder_rim",
+        "W": "Covert dark-matter cloak publicly stripped before all five capital worlds in Episode 10; retreating hunter-vessel pinged deep space, summoning a colossal five-mile obsidian dreadnought with five pale glowing rings eclipsing Pale Anchor's sunlit rim.",
+        "M": "Expected five fractured polities to self-destruct under proxy provocations; now confronts an unexpected unified sanctuary anchored at the beacon crossroads.",
+        "N": "Transitions from silent mystery to overt Season 2 shadow-war menace testing whether the five polities and Earth's Seventh Fleet hold together or shatter.",
+        "s02_launch_hook": "Its open presence beside Pale Anchor immediately paralyzes Seventh Fleet bombardment plans while raising existential stakes across every capital."
+      },
+      "terran_seventh_fleet": {
+        "entity_type": "faction",
+        "name": "Terran Seventh Fleet",
+        "terminal_status": "active_blockade_hesitant_before_unlit_fold",
+        "location": "oakhaven_drift_port_horizon",
+        "W": "Seventeen silver Terran warships locked in blockade geometry sealing the main Oakhaven slip-beacon; hailing for station surrender while refraining from arming orbital bombardment; flagship silently shifted half its long-range sensors toward the eclipsing obsidian Unlit Fold dreadnought.",
+        "M": "Admirals and officers ordered to crush a 'rogue traitor' just witnessed live five-capital proof of an alien dreadnought Hargrave denied existed, sowing immediate seed of military doubt.",
+        "N": "Primary external military pressure on Meridian Station Nine in Season 2 and a potential future fault line for Earth's democratic restoration.",
+        "s02_launch_hook": "Creates high-wire Season 2 diplomatic maneuvering between Nadia and conflicted career Seventh Fleet captains facing an undeniable alien dreadnought."
+      }
+    }
+  }
+}

@@ -1,0 +1,1702 @@
+{
+  "scenes": [
+    {
+      "scene_id": "sc-06-01",
+      "episode_id": "ep-06",
+      "primary_event": "ev-06-01",
+      "location_id": "loc_viaduct_of_two_waters",
+      "present_characters": [
+        "char_marenka_doss",
+        "char_tomasin_fenwick",
+        "char_bramwell_holt",
+        "char_gretka_sootbraid",
+        "char_odrin_pemble"
+      ],
+      "focalization": "char_tomasin_fenwick",
+      "entry_states": {
+        "char_tomasin_fenwick": "Soaked from Barrowkiln's overflow sluice, sprinting onto sleet-slick unfinished viaduct arches while cradling the Meridian Lantern and quartz-flux.",
+        "char_bramwell_holt": "Leading point across exposed gorge masonry with chilled fingers on his hatchet haft.",
+        "char_gretka_sootbraid": "Clutching her leather satchel of smuggled quartz-flux, winded from the sluice climb.",
+        "char_odrin_pemble": "Racked by a damp cough, hugging the vellum-wrapped three-realm charter notes against his ribs.",
+        "char_marenka_doss": "Standing inside the brass-lit map-car of armored locomotive Iron Ledger, checking her pocket-chronometer against winter sleet.",
+        "obj_iron_ledger": "Steaming at full pressure along freshly spiked mountain rails toward the eastern viaduct span."
+      },
+      "exit_states": {
+        "char_tomasin_fenwick": "Pinned mid-span between steel-shielded riflemen and the sheer canyon drop, studying the wet bridge pier under Iron Ledger.",
+        "char_bramwell_holt": "Backed against the unfinished parapet with zero clear flank, bracing for a deadly bottleneck.",
+        "char_gretka_sootbraid": "Crouched beside a timber crane-box, eyeing the iron pry-bar strapped to the masons' scaffold.",
+        "char_odrin_pemble": "Shielded behind a dressed limestone block, panting in freezing wind as Kettrel lanterns ring them in.",
+        "char_marenka_doss": "Holds complete tactical encirclement on the eastern span and prepares a white parley lantern.",
+        "obj_iron_ledger": "Braked heavy atop the unfinished rail apron, coal smoke drifting across weeping lime mortar."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-06-01-b1",
+          "summary": "Inside the map-car of Iron Ledger, Marenka Doss closes her brass pocket-chronometer on the exact minute and orders full brake pressure onto the eastern viaduct span, boxing in the four fugitives emerging from sleet.",
+          "sensory_access": "Crimson firebox sparks hiss against freezing rain; iron brake-shoes shriek over wet rails; the sharp smell of coal sulfur and wet wool rolls across unmortared parapet gaps.",
+          "dialogue_plan": "Doss issues crisp, unhurried engineering commands to her driver while Bramwell barks terse sightline warnings as headlamps carve through storm murk.",
+          "minds_delta": {
+            "first_order": "Tomasin realizes Barrowkiln's alarm bells were not their worst threat; Kettrel's railhead has already crossed the eastern gorge.",
+            "second_order": "Doss believes the four travelers are spent fugitives with no tactical exit once both bridgeheads close.",
+            "third_order": "Tomasin infers that Doss expects panic to drive them either onto the bayonets or straight into an orderly surrender."
+          },
+          "wmn_patches": [
+            "char_marenka_doss: W=Enters the Viaduct of Two Waters commanding Iron Ledger; M=Methodical and unruffled; N=Establishes direct physical confrontation at the midpoint.",
+            "obj_iron_ledger: W=Halts heavy on the eastern rail apron above newly set stonework; M=Inanimate; N=Imposes crushing deadweight onto an unfinished pier."
+          ],
+          "implicit_facts_planted": [
+            "Unfinished masons' scaffolds and a heavy iron pry-bar sit lashed beside the western crane-box.",
+            "Pale milky runoff weeps steadily from the mortar seams directly below the locomotive's front bogie."
+          ]
+        },
+        {
+          "beat_id": "sc-06-01-b2",
+          "summary": "Overlapping steel shields lock shut across the western unfinished span behind them as Kettrel sappers flank down the maintenance ladders, leaving only a three-hundred-foot drop into roaring rapids.",
+          "sensory_access": "Rhythmic clang of rifle butts against iron plates; sleet stinging exposed cheekbones; deafening rush of canyon whitewater vibrating up through boot soles.",
+          "dialogue_plan": "Bramwell assesses escape arcs in clipped phrases while Gretka snarls at the shoddy winter stonework beneath Kettrel's heavy track bed.",
+          "minds_delta": {
+            "first_order": "Bramwell recognizes conventional highland ambush tactics are useless on a bare stone bridge with riflemen at both gates.",
+            "second_order": "Gretka suspects Tomasin is freezing up under the weight of both the locomotive and his sister's arrest warrant.",
+            "third_order": "Bramwell assumes Doss's soldiers think highland rangers will charge blindly into volley fire rather than look down at the gorge."
+          },
+          "wmn_patches": [
+            "char_bramwell_holt: W=Boxed into the center arch between two shield walls; M=Coiled frustration replacing flight adrenaline; N=Forced to rely on Tomasin's mind rather than his blade.",
+            "char_gretka_sootbraid: W=Spots the masons' scaffold tools on the western parapet; M=Contemptuous of Kettrel's rushed winter masonry; N=Notices structural neglect before violence breaks."
+          ],
+          "implicit_facts_planted": [
+            "Heavy hemp cargo-ropes hang coiled on the unfinished western crane hoist directly over the deep canyon channel.",
+            "Odrin's wet wool coat drags heavily as his coughing spasms shake his ribs."
+          ]
+        },
+        {
+          "beat_id": "sc-06-01-b3",
+          "summary": "Rather than firing, Doss steps down from the armored step-plate carrying a white shuttered lantern, signaling parley by name to Master Tomasin Fenwick.",
+          "sensory_access": "White lantern light cuts evenly through gray sleet; steam vents from boiler valves in steady rhythmic sighs; distant chink of wet quartz shifting inside Tomasin's pack.",
+          "dialogue_plan": "Doss disarms their expectation of slaughter through courteous municipal formality; Odrin murmurs a grim legal warning under his breath.",
+          "minds_delta": {
+            "first_order": "Odrin grasps immediately that Doss wants a voluntary handover to keep Kettrel's solstice claim spotless on paper.",
+            "second_order": "Doss believes addressing Tomasin as a fellow builder will separate him from Bramwell's frontier hostility.",
+            "third_order": "Tomasin senses Doss assumes he values his sister's immediate freedom above a cracked brass lamp from a collapsing coalition."
+          },
+          "wmn_patches": [
+            "char_odrin_pemble: W=Crouches behind limestone blocks clutching the charter wrapper; M=Sober dread at Doss's legal finesse; N=Confirms Kettrel fights with contracts as sharply as cannon.",
+            "char_tomasin_fenwick: W=Steps forward two paces toward the white lantern; M=Heart hammering yet eyes dropping to the damp mortar seams beneath the rails; N=Prepares for the season's philosophical clash."
+          ],
+          "implicit_facts_planted": [
+            "Doss carries a wax-sealed writ already signed by Alderman Peder Tallow authorizing Seraiah Fenwick's release."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Marenka Doss: Forty-two seconds ahead of schedule despite the sleet. Hold the western shields at six paces and keep every hammer uncocked.",
+        "Bramwell Holt: Both bridgeheads sealed. Six rifles east, four west, steel plates shoulder to shoulder. No blind angle left on stone.",
+        "Gretka Sootbraid: Look at the lime milk weeping off those joints. They laid winter mortar without lime-cure and ran fifty tons of black iron right over wet paste.",
+        "Odrin Pemble: Do not mistake her uncocked hammers for charity, Master Fenwick. Under Article Four, a contested slaughter invites inquiry; a signed surrender seals the pass cleanly.",
+        "Tomasin Fenwick: Keep back behind the crane-box. Look where the front wheels sit. The pier shoulder is taking load it has not set to hold.",
+        "Marenka Doss: Good evening, Master Fenwick. I have dry coats in the map-car and a courier waiting for Siltgate, if you are ready to talk like two engineers instead of fugitives."
+      ]
+    },
+    {
+      "scene_id": "sc-06-02",
+      "episode_id": "ep-06",
+      "primary_event": "ev-06-02",
+      "location_id": "loc_viaduct_of_two_waters",
+      "present_characters": [
+        "char_marenka_doss",
+        "char_tomasin_fenwick",
+        "char_bramwell_holt",
+        "char_gretka_sootbraid",
+        "char_odrin_pemble"
+      ],
+      "focalization": "char_tomasin_fenwick",
+      "entry_states": {
+        "char_marenka_doss": "Standing ten paces from the fellowship under a white parley lantern with Alderman Tallow's release order tucked inside her dry coat.",
+        "char_tomasin_fenwick": "Facing Kettrel's railway-general in freezing sleet with Seraiah's arrest warrant folded wet in his shirt pocket.",
+        "char_bramwell_holt": "Positioned half a step behind Tomasin's left shoulder, scanning Doss's sappers for sudden flanking moves.",
+        "char_gretka_sootbraid": "Standing near the western scaffold pier, subtly testing the looseness of a wedge-keystone with her boot heel.",
+        "char_odrin_pemble": "Listening intently from behind the limestone block, measuring Doss's statutory phrasing."
+      },
+      "exit_states": {
+        "char_marenka_doss": "Extending a clean release writ and pen across the wet parapet, confident Tomasin's reason will prevail over sentiment.",
+        "char_tomasin_fenwick": "Riven by the humane precision of Doss's bargain yet quietly aligning his gaze with Gretka's boot on the western keystone.",
+        "char_bramwell_holt": "Quietly shifting weight toward the coiled cargo-ropes on the crane hoist after warning Tomasin against imperial bargains.",
+        "char_gretka_sootbraid": "Hand resting on the masons' iron pry-bar, waiting on Tomasin's load calculation.",
+        "char_odrin_pemble": "Gripping the wet oilskin satchel tightly, bracing for whichever choice Tomasin makes."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-06-02-b1",
+          "summary": "Doss lays out her written terms without threats: surrender the fractured lantern, and Seraiah walks free from Alderford by morning, Barrowkiln receives clean-water remediation, and Brackenfold's high ridges stay uncut.",
+          "sensory_access": "Stiff vellum snaps crisply against sleet-laden wind; Doss's brass pocket-chronometer ticks softly in the lull between boiler gusts; icy water drips off Tomasin's nose.",
+          "dialogue_plan": "Doss frames surrender as actuarial mercy that ends winter starvation across three realms; Tomasin asks quiet, concrete questions to test whether her numbers are real and to buy Gretka inspection seconds.",
+          "minds_delta": {
+            "first_order": "Tomasin feels the terrifying sincerity in Doss's voice; she is not a cackling tyrant but a strategist who truly believes iron trains prevent famine.",
+            "second_order": "Doss believes Tomasin is visibly softening because he asks about rail grades and water drainage instead of shouting slogans.",
+            "third_order": "Tomasin recognizes that Doss thinks his questions reflect rational bargaining, hiding the fact that he is actually measuring axle weight over the wet pier."
+          },
+          "wmn_patches": [
+            "char_tomasin_fenwick: W=Steps two paces closer to inspect the written writ and glance under the locomotive wheels; M=Torn sharply between sisterly love and three-realm duty; N=Tests the central dilemma face-to-face.",
+            "char_marenka_doss: W=Holds out Tallow's signed release order for Seraiah; M=Serene assurance that engineering logic is winning; N=Overcommits attention to Tomasin's hands rather than the pier below."
+          ],
+          "implicit_facts_planted": [
+            "Iron Ledger's coal tender carries twelve extra tons of damp slate-coal loaded at the lower siding, pushing axle weight past dry-cure tolerance.",
+            "Alderman Tallow signed Seraiah's detention order without consulting Siltgate's council."
+          ]
+        },
+        {
+          "beat_id": "sc-06-02-b2",
+          "summary": "Bramwell cuts into the parley with bitter frontier realism, reminding Tomasin that every imperial promise of local timber and clean water vanishes the instant iron spikes bolt down the rails.",
+          "sensory_access": "Bramwell's gravelly voice carries dryly over hissing steam; Gretka's iron hobnails scrape lightly against a hairline crack in the parapet apron.",
+          "dialogue_plan": "Bramwell challenges Doss's spotless math with lived frontier memory; Doss answers courteously by citing Bramwell's ten-year-old Cairn-Watch court-martial from her dossier.",
+          "minds_delta": {
+            "first_order": "Bramwell realizes Kettrel holds copies of Siltgate's court-martial records, sharpening his suspicion that someone inside Siltgate fed them everything.",
+            "second_order": "Odrin flinches inwardly, believing Bramwell's cold glare will turn straight onto him the second they leave the bridge.",
+            "third_order": "Doss believes exposing Bramwell's disgrace will discredit his counsel in Tomasin's eyes and drive the bridge-inspector into her camp."
+          },
+          "wmn_patches": [
+            "char_bramwell_holt: W=Stands rigid beside Tomasin despite Doss invoking his ruined Cairn-Watch file; M=Stung yet fiercely clear-eyed about imperial treaties; N=Reaffirms loyalty to Tomasin's conscience.",
+            "char_odrin_pemble: W=Shrinks an inch behind the limestone block at mention of the court-martial record; M=Acute resurgent guilt; N=Foreshadows his coming confession in the ravines."
+          ],
+          "implicit_facts_planted": [
+            "Doss's dossier includes Alderman Tallow's private Siltgate ledger extracts."
+          ]
+        },
+        {
+          "beat_id": "sc-06-02-b3",
+          "summary": "Tomasin looks down at the wet weeping joint beneath Iron Ledger's forward axle, meets Gretka's sharp nod beside the crane-box, and calmly tells Doss her timetable left out the cure-time of winter lime.",
+          "sensory_access": "A faint gritty trickle of wet mortar pebbles drops past the viaduct arch into darkness; wind whips Tomasin's wet collar; Gretka eases the five-foot iron pry-bar off its timber rack without clanking.",
+          "dialogue_plan": "Tomasin delivers a plainspoken architectural refusal that doubles as Gretka's exact load-point cue while Bramwell silently knots the crane hoist ropes.",
+          "minds_delta": {
+            "first_order": "Gretka understands Tomasin's refusal is not suicidal pride; he has found the single load-bearing stone that holds the eastern apron.",
+            "second_order": "Doss suddenly suspects Tomasin has noticed something structural she missed, and her eyes drop toward the front bogie a second too late.",
+            "third_order": "Tomasin knows Seraiah would rather hold Siltgate's locks alone than watch him trade three realms for a paper pardon signed by Peder Tallow."
+          },
+          "wmn_patches": [
+            "char_tomasin_fenwick: W=Refuses the writ and steps back toward the western arch crown; M=Resolved calm overriding personal terror for Seraiah; N=Crosses the point of irrevocable defiance against Kettrel.",
+            "char_gretka_sootbraid: W=Slides the iron pry-bar nose straight into the green mortar seam; M=Fierce artisan exhilaration; N=Unites dwarven metallurgy with lowland bridge math."
+          ],
+          "implicit_facts_planted": [
+            "Gretka seats the pry-bar at the third voussoir shoulder beside the wedge-keystone."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Marenka Doss: Sentiment does not haul flour over frozen scree in January, Master Fenwick. Forty-eight-inch gauge iron does. Sign the receipt, and your sister sleeps in her own bed by noon.",
+        "Tomasin Fenwick: You wrote clean-water remediation for Barrowkiln and ridge timber limits for Brackenfold. Who enforces those clauses once your rail-spurs close the mountain tolls?",
+        "Marenka Doss: Standard imperial audit. Far cleaner than three bickering guilds bleeding dry in winter fog.",
+        "Bramwell Holt: Audits only count what is already bolted down. You read my old Siltgate file, General; you know how fast ink turns crooked when there is no bow left on the ridge.",
+        "Gretka Sootbraid: Never mind her crooked ink. Look three courses down from that third wheel-flange, lad. Your lime never cured past the skin.",
+        "Tomasin Fenwick: Your timetable accounted for coal, grade, and my sister, Inspector-General. It did not account for thirty-two degrees of frost on green mortar. Pull, Gretka."
+      ]
+    },
+    {
+      "scene_id": "sc-06-03",
+      "episode_id": "ep-06-03",
+      "primary_event": "ev-06-03",
+      "location_id": "loc_viaduct_of_two_waters",
+      "present_characters": [
+        "char_tomasin_fenwick",
+        "char_gretka_sootbraid",
+        "char_bramwell_holt",
+        "char_odrin_pemble",
+        "char_marenka_doss"
+      ],
+      "focalization": "char_gretka_sootbraid",
+      "entry_states": {
+        "char_tomasin_fenwick": "Bracing Gretka's shoulder over the damp voussoir seam while calling the exact angle of leverage.",
+        "char_gretka_sootbraid": "Leaning her entire dwarven frame onto the five-foot iron pry-bar jammed beside the wedge-keystone.",
+        "char_bramwell_holt": "Holding knotted hemp cargo-ropes slung from the crane boom while steadying Odrin at the parapet break.",
+        "char_odrin_pemble": "Gasping in sleet with the oilskin charter satchel belted tight across his chest.",
+        "char_marenka_doss": "Shouting reverse-steam orders as her riflemen lower their shields to advance."
+      },
+      "exit_states": {
+        "char_tomasin_fenwick": "Plunging down wet hemp rope into freezing canyon mist with the Meridian Lantern strapped over his shoulder.",
+        "char_gretka_sootbraid": "Sliding down beside Tomasin after throwing the iron pry-bar clear of the sagging stone.",
+        "char_bramwell_holt": "Lowering Odrin first before cutting free and dropping into the roaring whitewater below.",
+        "char_odrin_pemble": "Swinging hard on the slick rope as collapsing stone rubble grazes the cliff wall above the river.",
+        "char_marenka_doss": "Left marooned atop a buckled rail-apron beside tilted Iron Ledger, watching her prey vanish into mist."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-06-03-b1",
+          "summary": "Gretka and Tomasin wrench the single load-bearing wedge-keystone loose just as Doss's sappers charge; the green mortar shears aloud and the rail apron sags four feet beneath Iron Ledger's iron belly.",
+          "sensory_access": "Crack of snapping limestone like a cannon shot; shriek of twisting steel rails; billowing white steam as Iron Ledger tilts nose-down into a shallow V-trough without plunging off the pier.",
+          "dialogue_plan": "Short, rhythmic artisan calls between Tomasin and Gretka cut across Doss's razor-sharp emergency braking orders.",
+          "minds_delta": {
+            "first_order": "Gretka feels pure structural vindication as one honest measurement stops fifty tons of imperial iron.",
+            "second_order": "Doss realizes immediately that Tomasin did not wreck the whole bridge blindly; he calculated an exact controlled sag that traps her locomotive without slaughtering her crew.",
+            "third_order": "Gretka suspects Doss will never again treat Tomasin as a provincial bridge-clerk after witnessing his load math under fire."
+          },
+          "wmn_patches": [
+            "obj_iron_ledger: W=Tilted and immobilized atop a sagged viaduct rail-apron; M=Inanimate; N=Kettrel's timetable stalls until heavy timber cribbing arrives.",
+            "char_marenka_doss: W=Thrown against the parapet rail before steadying herself; M=Serene certainty cracks into stark, sober respect; N=Forced to divert coal and sappers to bridge repair."
+          ],
+          "implicit_facts_planted": [
+            "Iron Ledger's boiler remains intact, meaning once timber cribbing and fresh coal arrive from Siltgate, the locomotive can climb again."
+          ]
+        },
+        {
+          "beat_id": "sc-06-03-b2",
+          "summary": "Under blinding steam cover, Bramwell lashes Odrin into a quick rope-sling over the parapet while Gretka and Tomasin grab trailing hoist lines, swinging down into freezing canyon spray.",
+          "sensory_access": "Wet hemp burns bare palms; scalding boiler mist mixes with needle-sharp sleet; rifle bullets whine off limestone blocks ten feet above their heads.",
+          "dialogue_plan": "Bramwell barks crisp descent sequencing; Odrin protests breathlessly that his weight will slow them before Bramwell swings him over the lip.",
+          "minds_delta": {
+            "first_order": "Odrin accepts he has zero physical strength left for vertical climbs and fears pulling Bramwell down with him.",
+            "second_order": "Bramwell believes Odrin is still hiding something foul inside his satchel, yet refuses to leave an unarmed elder to Kettrel bayonets.",
+            "third_order": "Tomasin senses Bramwell thinks he is only guarding Odrin for Tomasin's sake, not noticing his own restored frontier honor."
+          },
+          "wmn_patches": [
+            "char_bramwell_holt: W=Lowers Odrin into the canyon mist and leaps down the trailing hoist rope; M=Tactical grit overriding personal resentment; N=Takes physical charge of the plunge.",
+            "char_odrin_pemble: W=Swings violently against slick gorge air toward the rapids; M=Terrified yet clutching the charter satchel; N=Exposed to fatal collision with river boulders."
+          ],
+          "implicit_facts_planted": [
+            "The crane-hoist rope stops fifteen feet short of the roaring whitewater, forcing a blind drop into winter rapids."
+          ]
+        },
+        {
+          "beat_id": "sc-06-03-b3",
+          "summary": "Standing calm amid coal smoke on the tilted deck, Marenka Doss halts wasteful rifle fire into the fog, checks her cracked chronometer glass, and orders telegraph signals south for coal barges and cribbing timber.",
+          "sensory_access": "Echoing splashes vanish beneath churning river thunder; steam hisses steadily from relief valves; Doss taps sleet calmly off her brass watch crystal.",
+          "dialogue_plan": "Doss issues sparse, surgical logistics directives with zero anger, revealing her cold resilience.",
+          "minds_delta": {
+            "first_order": "Doss calculates that rebuilding the span requires three days and double coal tonnage from Siltgate's locks.",
+            "second_order": "Doss believes the canyon river and winter chill will finish at least one member of the fellowship without wasting ammunition.",
+            "third_order": "Doss assumes Alderman Tallow has Siltgate's canal locks firmly locked down, unaware of Seraiah Fenwick's craft."
+          },
+          "wmn_patches": [
+            "char_marenka_doss: W=Orders emergency telegraph dispatches south for coal and repair timber; M=Steely, unsentimental recalculation; N=Creates the exact coal-barge demand Seraiah will sabotage in Episode 7."
+          ],
+          "implicit_facts_planted": [
+            "Doss's repair schedule depends completely on three upriver coal-barges clearing Alderford Locks on time."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Tomasin Fenwick: Right shoulder of the third voussoir, two inches inward. Pry on the downward pulse when the boiler shifts.",
+        "Gretka Sootbraid: Give me a proper iron bar and soft imperial lime and I will drop any track you build. Move your boots, lad!",
+        "Marenka Doss: Reverse throttle! Full cylinder vent! Hold the front bogie off the western pier!",
+        "Bramwell Holt: Rope is short by two lengths. Legs tight, elbows in, hit the deep channel east of the gray shelf. Go!",
+        "Odrin Pemble: Master Holt, my grip will not hold wet hemp past the arch; secure the lantern before an old ledger-clerk!",
+        "Marenka Doss: Cease firing into mist. Telegraph Alderford Locks for triple coal draft and oak cribbing. That bridge-inspector just cost us seventy-two hours."
+      ]
+    },
+    {
+      "scene_id": "sc-06-04",
+      "episode_id": "ep-06",
+      "primary_event": "ev-06-04",
+      "location_id": "loc_high_mountain_ravines",
+      "present_characters": [
+        "char_bramwell_holt",
+        "char_tomasin_fenwick",
+        "char_gretka_sootbraid",
+        "char_odrin_pemble"
+      ],
+      "focalization": "char_bramwell_holt",
+      "entry_states": {
+        "char_bramwell_holt": "Fighting icy rapids downstream of the viaduct, hauling gasping Tomasin and Gretka onto a frozen gravel bar.",
+        "char_tomasin_fenwick": "Numb with river chill, clutching the heavy brass lantern housing strapped across his sodden wool shirt.",
+        "char_gretka_sootbraid": "Spitting river silt on hands and knees, immediately checking her waxed leather quartz-flux pouch.",
+        "char_odrin_pemble": "Tumbled through foaming boulders, slamming side-first into submerged limestone before washing toward the bank.",
+        "obj_meridian_lantern": "Submerged completely during the plunge, brass seams taking on freezing canyon water."
+      },
+      "exit_states": {
+        "char_bramwell_holt": "Kneeling beside broken Odrin on freezing gravel, scanning upward for shelter before hypothermia claims them all.",
+        "char_tomasin_fenwick": "Staring in bleak horror as river water drains from the lantern collar and its golden core shrinks to a dying blue spark.",
+        "char_gretka_sootbraid": "Swearing softly with chattering teeth, confirming the quartz-flux stayed dry inside oiled leather while the lantern frame is drowned.",
+        "char_odrin_pemble": "Barely conscious with jagged cracked ribs and blue-tinged lips, murmuring Bramwell's name.",
+        "obj_meridian_lantern": "Flooded and dark save for an almost invisible pinpoint of blue ember heat."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-06-04-b1",
+          "summary": "Bramwell wades waist-deep back into churning whitewater to drag unconscious Odrin off a submerged shelf, feeling two sharp fractured ribs grate beneath the clerk's soaked coat.",
+          "sensory_access": "Teeth clacking uncontrollably; freezing gravel biting numb knees; wet wool slapping heavy like iron mail; Odrin's shallow, bubbly wheeze.",
+          "dialogue_plan": "Bramwell snaps urgent triage commands while Tomasin scrambles over river stones to help lift Odrin's frail frame.",
+          "minds_delta": {
+            "first_order": "Bramwell knows instantly that two cracked ribs in wet winter sleet can kill a sixty-four-year-old man before dawn.",
+            "second_order": "Tomasin believes Bramwell's grim silence means he blames Tomasin's keystone plan for nearly killing Odrin.",
+            "third_order": "Bramwell suspects Gretka already calculates that an immobile archivist ends their climb unless they shed weight."
+          },
+          "wmn_patches": [
+            "char_odrin_pemble: W=Pulled onto the frozen canyon gravel bar with two cracked ribs; M=Delirious from shock and cold; N=Cannot walk unaided, precipitating the Episode 7 schism.",
+            "char_bramwell_holt: W=Stabilizes Odrin's chest wrap with a torn scarf; M=Harsh tactical clarity shadowed by dread; N=Spots a ruined stone sheep-fold up the scree slope."
+          ],
+          "implicit_facts_planted": [
+            "Odrin's oilskin satchel survived completely watertight, its wax seals intact."
+          ]
+        },
+        {
+          "beat_id": "sc-06-04-b2",
+          "summary": "Tomasin unbuckles the Meridian Lantern and tilts it open; black river water gushes out across the shingle, leaving the quartz core dull and flooded dark.",
+          "sensory_access": "Hollow metallic splash of freezing river water hitting gravel; sharp hiss as the last ember heat drops to a faint blue needle inside clouded quartz; howling gorge wind.",
+          "dialogue_plan": "Tomasin's quiet stunned whisper collides with Gretka's abrupt diagnostic bark as she checks her dry quartz-flux pouch.",
+          "minds_delta": {
+            "first_order": "Tomasin feels crushing despair that sacrificing Seraiah's release may have ended with a drowned lamp and a dying friend.",
+            "second_order": "Gretka sees Tomasin blaming himself and realizes soft words will not save the spark; only dry shavings and pine resin will.",
+            "third_order": "Tomasin believes Gretka thinks he broke the one thing they fled Siltgate to save."
+          },
+          "wmn_patches": [
+            "obj_meridian_lantern: W=Flooded by rapids, reduced to a dying pinpoint spark; M=Inanimate; N=Hits its lowest physical point at the midpoint cliffhanger.",
+            "char_tomasin_fenwick: W=Kneels over the flooded brass housing on the gravel bar; M=Shattered euphoria turning to frozen anguish; N=Enters the dark night of the soul."
+          ],
+          "implicit_facts_planted": [
+            "Nessa's waxed leather pouch kept the Barrowkiln quartz-flux completely dry.",
+            "A thin blue heat-point remains alive inside the deepest quartz facet if dried swiftly."
+          ]
+        },
+        {
+          "beat_id": "sc-06-04-b3",
+          "summary": "Odrin grasps Bramwell's soaked wrist in fevered panic, choking out that his satchel holds the Cairn-Watch ledger before slipping half-unconscious as Bramwell hoists him toward a ruined stone sheep-fold up the ravine.",
+          "sensory_access": "Odrin's bony, freezing fingers locking on Bramwell's sleeve; sleet hardening into dry snow across gray scree; distant mournful steam-whistle echoing from the damaged viaduct miles upriver.",
+          "dialogue_plan": "Odrin's broken whisper plants an unmistakable fuse; Bramwell seals his jaw shut and orders them uphill into the stone ruins.",
+          "minds_delta": {
+            "first_order": "Bramwell confirms beyond doubt that Odrin's hidden satchel contains the exact paper that ruined his life.",
+            "second_order": "Odrin fears he will die before he can speak the truth to the man he wronged.",
+            "third_order": "Bramwell believes Tomasin has no idea why the old archivist clung to Bramwell's sleeve instead of his own."
+          },
+          "wmn_patches": [
+            "char_bramwell_holt: W=Lifts Odrin onto his shoulder to climb toward the ruined sheep-fold; M=Icy fury locked beneath grim duty; N=Sets the fuse for Episode 7's explosive confession."
+          ],
+          "implicit_facts_planted": [
+            "A ruined stone sheep-fold sits two hundred yards up the pine-choked ravine, out of viaduct sightlines."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Bramwell Holt: Two ribs gone on the left cage. Do not press there or the splinter takes his lung.",
+        "Gretka Sootbraid: Flux stayed dry in oiled calfskin. Thank Nessa's neat stitching. Open the brass collar, lad, let me see the damage.",
+        "Tomasin Fenwick: It took water through the lead seam. There is nothing left inside the quartz but a pinhead of blue. I dropped them both into the river.",
+        "Gretka Sootbraid: A pinhead of blue is not dead; dead is gray. Stop mourning and haul him up to those sheep-fold walls before frost kills what the water missed.",
+        "Odrin Pemble: Master Holt... inside the oiled satchel... the winter toll book from ten years back... do not let it drown with me...",
+        "Bramwell Holt: Save your breath, clerk. You owe me air until we get dry stone overhead. Move."
+      ]
+    },
+    {
+      "scene_id": "sc-07-01",
+      "episode_id": "ep-07",
+      "primary_event": "ev-07-01",
+      "location_id": "loc_high_mountain_ravines",
+      "present_characters": [
+        "char_tomasin_fenwick",
+        "char_bramwell_holt",
+        "char_gretka_sootbraid",
+        "char_odrin_pemble"
+      ],
+      "focalization": "char_tomasin_fenwick",
+      "entry_states": {
+        "char_tomasin_fenwick": "Shivering inside the ruined stone sheep-fold, watching Gretka coax a stubborn blue flame in cedar shavings.",
+        "char_bramwell_holt": "Pacing the broken doorway, calculating miles to Timbercross and days left before winter solstice.",
+        "char_gretka_sootbraid": "Hunched over dry shavings and the dismantled brass lantern housing, soot smudged across frostbitten knuckles.",
+        "char_odrin_pemble": "Trembling beneath every spare wool cloak in the corner, awake enough to hear every bitter word."
+      },
+      "exit_states": {
+        "char_tomasin_fenwick": "Standing immovable between his companions and Odrin's pallet, refusing to treat an ally as expendable weight.",
+        "char_bramwell_holt": "Cornered emotionally between harsh frontier math and Tomasin's moral refusal, glaring down at Odrin's oilskin satchel.",
+        "char_gretka_sootbraid": "Stung into quiet discomfort as Tomasin invokes Marenka Doss's logic against her own pragmatic proposal.",
+        "char_odrin_pemble": "Shamed into resolve by Tomasin's fierce defense, reaching slowly with trembling hands for the buckle of his oilskin satchel."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-07-01-b1",
+          "summary": "Gretka blows steadily over a thimble of cedar shavings while frost crusts the sheep-fold stones; Bramwell reports a charcoal-burner's winter hut two miles east and proposes leaving Odrin there with silver so three healthy travelers can race north.",
+          "sensory_access": "Thin crackle of damp cedar smoke stinging dry eyes; frost crystals sparkling on gray fieldstone; Odrin's shallow, rasping exhales beneath piled wool.",
+          "dialogue_plan": "Bramwell states his logistical math flatly without malice; Gretka reluctantly backs him on purely mechanical solstice-deadline grounds.",
+          "minds_delta": {
+            "first_order": "Gretka calculates that carrying a broken sixty-four-year-old through mountain snow cuts their daily mileage in half.",
+            "second_order": "Bramwell expects Tomasin to protest weakly and then bow to hard winter necessity.",
+            "third_order": "Tomasin perceives that Bramwell thinks cutting loose Odrin is purely tactical, hiding the personal resentment festering over the satchel."
+          },
+          "wmn_patches": [
+            "char_bramwell_holt: W=Maps out the two-mile woodsman cabin detour in the dirt; M=Hardened utilitarian urgency masking old rage; N=Pushes the fellowship's central ethical rift into the open.",
+            "char_gretka_sootbraid: W=Pauses her bellows-breath to endorse Bramwell's math; M=Grim artisan focus on the solstice deadline; N=Tests whether craft survival outweighs loyalty."
+          ],
+          "implicit_facts_planted": [
+            "Only four days remain before winter solstice dusk closes Hailstone Spire's legal window."
+          ]
+        },
+        {
+          "beat_id": "sc-07-01-b2",
+          "summary": "Tomasin rejects leaving Odrin outright, reminding them both that Hailstone Spire's marginalia require honest solidarity and that shedding weak companions to stay on schedule makes them apprentices to Marenka Doss.",
+          "sensory_access": "Wind howls through the missing roof rafters; the tiny cedar flame flickers orange across Tomasin's thin, stubbled jaw; Gretka's hammer stops mid-tap.",
+          "dialogue_plan": "Tomasin uses calm structural logic rather than shouting, drawing a direct line between Doss's iron timetable and abandoning Odrin.",
+          "minds_delta": {
+            "first_order": "Gretka recognizes the uncomfortable truth in Tomasin's words: Barrowkiln's elders abandoned her using the exact same language of practical necessity.",
+            "second_order": "Bramwell realizes Tomasin will literally sit in the snow and freeze rather than walk out on Odrin.",
+            "third_order": "Odrin realizes Tomasin believes Odrin's character is spotless, making the clerk's hidden sin unbearable to keep silent any longer."
+          },
+          "wmn_patches": [
+            "char_tomasin_fenwick: W=Plants himself beside Odrin's wool pallet; M=Unshakable moral backbone beneath cold exhaustion; N=Refuses Horn B of the central dilemma.",
+            "char_gretka_sootbraid: W=Lowers her eyes back to the brass housing; M=Private embarrassment at echoing guild expedience; N=Steps back from pushing Odrin out."
+          ],
+          "implicit_facts_planted": [
+            "Without Odrin's living testimony and legal clerkship, the three realms may dismiss the marginalia as lowland forgery."
+          ]
+        },
+        {
+          "beat_id": "sc-07-01-b3",
+          "summary": "Before Bramwell can snarl back about lowland clerks not deserving such loyalty, Odrin drags himself up on one elbow, gasping that Bramwell is right to despise him and pulling the wax-sealed packet from his satchel.",
+          "sensory_access": "Leather strap creaks in dead silence; brittle red wax seal catches the meager ember light; Odrin's knuckles gleam white with fever sweat.",
+          "dialogue_plan": "Odrin interrupts the argument with formal, broken clarity, forcing every gaze onto the Cairn-Watch crest stamped on the packet.",
+          "minds_delta": {
+            "first_order": "Tomasin senses suddenly that the tension between Bramwell and Odrin is not regional prejudice but an old personal wound.",
+            "second_order": "Odrin believes confessing now will finally free Bramwell to leave him behind with a clear conscience.",
+            "third_order": "Bramwell realizes Odrin thinks confession will earn a quick blade or abandonment, proving how terrified the old man has been since Siltgate."
+          },
+          "wmn_patches": [
+            "char_odrin_pemble: W=Unbuckles his oilskin satchel and lifts out the Cairn-Watch ledger packet; M=Feverish terror surrendering to overdue honesty; N=Triggers the season's deepest emotional reckoning."
+          ],
+          "implicit_facts_planted": [
+            "The packet contains both the original uncorrupted supply tally and the falsified copy bearing Odrin's ink hand."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Bramwell Holt: Woodsman's winter hut two miles east, dry chimney, stacked split pine. Leave him half our silver and three days of oats. Three boots make Timbercross by dusk tomorrow; four boots freeze on the ridge.",
+        "Gretka Sootbraid: I do not like it, lad, but a cracked beam brings down the whole span. Four days to solstice and we have a cold core.",
+        "Tomasin Fenwick: A beam carries what you build it to carry. If we start throwing neighbors off the arch to make good time, we should have signed Inspector-General Doss's paper back on the viaduct.",
+        "Bramwell Holt: Doss did not spend ten years rotting in a damp cell for a Siltgate clerk's convenience. You have no idea who you are bleeding for.",
+        "Tomasin Fenwick: I know he walked out of Siltgate at sixty-four with a bad chest because nobody younger stepped up. I am not leaving him in a ditch.",
+        "Odrin Pemble: Stop defending a forged man, Master Fenwick. Give Master Holt the packet. Look at the wax, Bramwell. I altered the autumn grain tally ten years ago."
+      ]
+    },
+    {
+      "scene_id": "sc-07-02",
+      "episode_id": "ep-07",
+      "primary_event": "ev-07-02",
+      "location_id": "loc_high_mountain_ravines",
+      "present_characters": [
+        "char_odrin_pemble",
+        "char_bramwell_holt",
+        "char_tomasin_fenwick",
+        "char_gretka_sootbraid"
+      ],
+      "focalization": "char_bramwell_holt",
+      "entry_states": {
+        "char_odrin_pemble": "Propped shaking against cold stone, holding out the Cairn-Watch court-martial ledger he hid for ten years.",
+        "char_bramwell_holt": "Frozen in incandescent rage over the admission that Odrin's ink destroyed his frontier honor.",
+        "char_tomasin_fenwick": "Stunned silent beside the fire-ring, absorbing the human cost of Alderman Tallow's reach.",
+        "char_gretka_sootbraid": "Watching Bramwell's white-knuckled hand near his hatchet with tense dwarven stillness."
+      },
+      "exit_states": {
+        "char_odrin_pemble": "Weeping in stunned relief as Bramwell hands him steeped willow-bark broth, already requesting ink to write a formal exoneration.",
+        "char_bramwell_holt": "Returning from the freezing timberline with split willow-bark and steady hands, choosing mercy over a decade of vengeance.",
+        "char_tomasin_fenwick": "Quietly steadied in his belief that honest truth heals deeper than clean iron.",
+        "char_gretka_sootbraid": "Reaching back for her quartz-flux pouch with renewed reverence for the fellowship."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-07-02-b1",
+          "summary": "Odrin confesses the full chain: ten years ago, Alderman Peder Tallow threatened to strip Odrin's widowed sister's guild pension and evict her in winter unless Odrin falsified the supply tally framing Bramwell for burning the lowland toll-storehouse.",
+          "sensory_access": "Crackling parchment as Bramwell snatches the ledger; sharp smell of pine smoke and fever sweat; Odrin's breath hitching painfully against broken ribs.",
+          "dialogue_plan": "Odrin offers zero excuses, reciting dates and forged folio numbers like a guilty verdict against himself; Bramwell speaks in low, terrifying monosyllables.",
+          "minds_delta": {
+            "first_order": "Bramwell sees the exact pen-strokes that stripped his Cairn-Watch pin, ruined his bond with Ysolde, and locked him in river-gaol.",
+            "second_order": "Odrin believes Bramwell has every legal and moral right to leave him here or strike him down.",
+            "third_order": "Tomasin sees that Odrin believes bringing Bramwell out of gaol was merely partial penance, never imagining Bramwell could truly forgive him."
+          },
+          "wmn_patches": [
+            "char_odrin_pemble: W=Places the original uncorrupted supply tally in Bramwell's palm; M=Ten years of suffocating secrecy finally broken open; N=Hands Bramwell the proof needed to clear his name before Ysolde.",
+            "char_bramwell_holt: W=Snatches his hatchet and storms out through the sheep-fold doorway into the snowy pines; M=Blinding rage warring with shocked grief; N=Reaches the crisis hinge of his character arc."
+          ],
+          "implicit_facts_planted": [
+            "Odrin kept the uncorrupted original tally sheet sewn inside his satchel lining for ten years waiting for courage to expose Tallow."
+          ]
+        },
+        {
+          "beat_id": "sc-07-02-b2",
+          "summary": "Alone among snow-laden pines outside the sheep-fold, Bramwell hacks furiously into a dead cedar stump until his hatchet wedges fast, gasping in freezing mist as he confronts whether hatred has turned him into what he despises.",
+          "sensory_access": "Heavy thud of steel biting frozen deadwood; snow cascading off shaken boughs onto Bramwell's neck; ragged clouds of steam pouring from his mouth into quiet alpine twilight.",
+          "dialogue_plan": "Silent physical reckoning punctuated only by a single hoarse curse, followed by Bramwell noticing pale winter willow shoots along the frozen creek bed.",
+          "minds_delta": {
+            "first_order": "Bramwell realizes Odrin chose his helpless sister's winter roof under Tallow's knife, the exact same trap Tallow just set for Tomasin with Seraiah.",
+            "second_order": "Bramwell understands that if he lets hatred rule him now, Tallow wins twice: first by stealing Bramwell's honor, second by poisoning his mercy.",
+            "third_order": "Bramwell senses Tomasin is waiting inside the stone walls hoping Bramwell proves Ysolde wrong about what ten years in the lowlands made of him."
+          },
+          "wmn_patches": [
+            "char_bramwell_holt: W=Pries his hatchet loose and shaves pale inner willow-bark along the frozen rill; M=Corrosive bitterness breaks open into hard-won grace; N=Transforms inward from avenger to protector."
+          ],
+          "implicit_facts_planted": [
+            "Bramwell recognizes Tallow's pattern of weaponizing family loyalty against decent municipal workers."
+          ]
+        },
+        {
+          "beat_id": "sc-07-02-b3",
+          "summary": "Bramwell steps back through the sheep-fold doorway, drops fresh willow-bark into Gretka's tin snow-melt pot, and tells trembling Odrin that he owes Ysolde Bracken a signed affidavit in Timbercross, so dying tonight is forbidden.",
+          "sensory_access": "Sharp green scent of bitter willow-bark steeping in hot snow-water; gentle clink of tin cup against stone; Odrin's quiet, broken sob muffled into his sleeve.",
+          "dialogue_plan": "Bramwell frames forgiveness in gruff, practical highland obligation so neither man drowns in sentimentality.",
+          "minds_delta": {
+            "first_order": "Odrin experiences overwhelming grace and immediately vows to survive long enough to clear Bramwell's name in public.",
+            "second_order": "Gretka realizes Bramwell is far stronger than any steel blade he carries, quietly revising her judgment of human wardens.",
+            "third_order": "Tomasin perceives that Bramwell expects Odrin to live with restored dignity rather than crawl in guilt for the remaining miles."
+          },
+          "wmn_patches": [
+            "char_bramwell_holt: W=Hands steeped willow-bark cup to Odrin and pockets the uncorrupted tally sheet; M=Quiet, unshakable peace replacing ten years of rot; N=Cements unbreakable brotherhood across the quartet.",
+            "char_odrin_pemble: W=Drinks the bitter fever broth and promises a sworn exoneration for Ysolde; M=Crushing guilt transformed into fierce gratitude; N=Prepares him spiritually for his final selfless act."
+          ],
+          "implicit_facts_planted": [
+            "Odrin still carries his portable brass seal-stamp and dry gall-ink cake to draft a legally binding exoneration once they reach Timbercross."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Odrin Pemble: Folio forty-seven, October third. Alderman Tallow laid my sister's widow-lease beside the ledger and handed me wet ink. I scratched out three wagon weights so the toll-house fire looked like your cover-up.",
+        "Bramwell Holt: Ten winters. Ysolde looked at me like a timber thief and you sat dry at a Siltgate desk watching.",
+        "Odrin Pemble: I kept the original unrubbed sheet sewn in my lining every single year because I was too much of a coward to burn it and too much of a coward to speak. Leave me at the hut, Bramwell. I have earned far worse.",
+        "Gretka Sootbraid: Let him walk it off outside, lad. Do not step between a man and ten years of bad iron.",
+        "Bramwell Holt: Boil that snow down. Strip the inner rind off these willow twigs, steep it black. You are not dying in a sheep-pen, clerk.",
+        "Odrin Pemble: Bramwell... I do not deserve...",
+        "Bramwell Holt: You owe Reeve Bracken a sworn statement with a clean Siltgate seal. Drink it up so we can lash a sled by morning."
+      ]
+    },
+    {
+      "scene_id": "sc-07-03",
+      "episode_id": "ep-07",
+      "primary_event": "ev-07-03",
+      "location_id": "loc_siltgate_citadel",
+      "present_characters": [
+        "char_seraiah_fenwick",
+        "char_peder_tallow"
+      ],
+      "focalization": "char_seraiah_fenwick",
+      "entry_states": {
+        "char_seraiah_fenwick": "Confined inside Alderford Lock-House under armed guard, watching Kettrel rush three heavy-draft coal-barges upriver.",
+        "char_peder_tallow": "Striding smugly along the wet timber wharf in fur-trimmed velvet, hurrying clerks to clear Doss's emergency fuel shipment."
+      },
+      "exit_states": {
+        "char_seraiah_fenwick": "Standing calmly back behind her grated window with grease wiped cleanly off her palms as three coal-barges grind deadlocked in the central basin.",
+        "char_peder_tallow": "Blistering with frantic fury beside jammed timber gates, realizing Kettrel's urgent mountain coal convoy has lost at least two days."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-07-03-b1",
+          "summary": "Alderman Tallow visits Alderford Lock-House boasting of Doss's mountain advance and demanding Seraiah sign off on unfamiliar night-cycle lock levels so three urgent coal-barges can clear before dawn.",
+          "sensory_access": "Heavy oil-lamps hiss in canal fog; velvet cuffs brush damp oak railings; distant groan of overloaded coal hulls scraping stone quays.",
+          "dialogue_plan": "Tallow wraps veiled threats to Tomasin in silky commercial courtesy; Seraiah drops her defiance, feigning timid exhaustion to win supervised access to the sluice-wheel gallery.",
+          "minds_delta": {
+            "first_order": "Seraiah deduces instantly from the frantic triple coal-draft that Tomasin somehow stalled Kettrel's mountain locomotive.",
+            "second_order": "Tallow believes house arrest has broken Seraiah's dockside boldness and reduced her to a compliant, frightened clerk.",
+            "third_order": "Seraiah knows Tallow assumes working lock-keepers never read between manifest lines, letting her offer technical help right inside the gear-pit."
+          },
+          "wmn_patches": [
+            "char_seraiah_fenwick: W=Talks her way past bored guards into the lower hydraulic gear gallery under clerical escort; M=Cool, razor-sharp focus masquerading as compliance; N=Seizes the chance to aid Tomasin from miles away.",
+            "char_peder_tallow: W=Approves Seraiah's supervised gear-check to avoid delaying Doss's telegraph timetable; M=Smug impatience overriding caution; N=Hands Seraiah access to his own choke-point."
+          ],
+          "implicit_facts_planted": [
+            "Doss's urgent telegraph demanded three full coal-barges specifically to fire repair cranes and haul Iron Ledger up the Rime-Saddle."
+          ]
+        },
+        {
+          "beat_id": "sc-07-03-b2",
+          "summary": "Down in the dripping stone hydraulic pit while Tallow's clerk checks tallies above, Seraiah distracts the guard with a false pressure-valve whistle, pulls two tapered brass shear-pins, and wedges them crosswise into the main counterweight gear.",
+          "sensory_access": "Slick tallow grease coating cold brass; booming hollow echo of canal water pressurizing against oak mitre-gates; metallic clunk of a brass pin locking fast between cast teeth.",
+          "dialogue_plan": "Seraiah calls cheerful, routine lock-mechanic jargon up the stairwell to cover the tiny mechanical clink beneath rushing water.",
+          "minds_delta": {
+            "first_order": "Seraiah verifies that jamming the counterweight leaves the gates half-cracked, trapping all three hulls inside the central basin with zero risk of drowning a single bargeman.",
+            "second_order": "Tallow's clerks believe a rusted silt-buildup caused the lock-wheel to seize during cold tide.",
+            "third_order": "Seraiah guesses Tomasin is currently worrying he failed her, and takes fierce pride in balancing the ledger herself without a single shot fired."
+          },
+          "wmn_patches": [
+            "char_seraiah_fenwick: W=Wedges the central hydraulic gear-pins and wipes her palms clean on waste-tow; M=Quiet, fierce elation; N=Directly buys the northern fellowship crucial days before Doss reaches Timbercross."
+          ],
+          "implicit_facts_planted": [
+            "Seraiah hides the spare brass spanner under the third stairwell plank for the uprising once the northern beacon lights."
+          ]
+        },
+        {
+          "beat_id": "sc-07-03-b3",
+          "summary": "Above on the quay, the main capstan groans and halts dead as all three coal-barges wedge tight inside the central basin; Tallow shrieks at his guards while Seraiah quietly watches the northern fog through her window.",
+          "sensory_access": "Harsh snap of taut hemp tow-lines; churning muddy eddy inside the stalled lock basin; Tallow's shrill commercial politeness cracking into panic.",
+          "dialogue_plan": "Seraiah delivers a dry, innocent technical diagnosis from her grated doorway that needles Tallow without giving him proof of sabotage.",
+          "minds_delta": {
+            "first_order": "Tallow realizes Doss will hold him personally accountable for missing the winter coal deadline.",
+            "second_order": "Tallow suddenly suspects Seraiah is far more dangerous inside Alderford than he calculated, yet he cannot prove tampering without draining the entire lock for two days.",
+            "third_order": "Seraiah recognizes that Tallow's frantic anger confirms the northern road is still alive and contested."
+          },
+          "wmn_patches": [
+            "char_peder_tallow: W=Trapped staring at three deadlocked Kettrel coal-barges; M=Smug polish shattering into bitter paranoia; N=Weakens his standing with Doss, accelerating his reliance on stolen Barrowkiln maps."
+          ],
+          "implicit_facts_planted": [
+            "Draining and re-pinning Alderford's central basin requires forty-eight hours of low water."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Peder Tallow: Three coal-hulls before sunrise, Miss Fenwick. History charges a dreadful tariff to folk who delay imperial schedules, and your brother's neck sits right on that ledger.",
+        "Seraiah Fenwick: If your clerks run twelve-foot coal draft through a winter low-tide without balancing the lower pinion, Alderman, they will split the oak sill themselves. Unlock the pit grate if you want your barges moving.",
+        "Peder Tallow: Sensible at last. Two guards on the landing, keep her hands in lamp-light.",
+        "Seraiah Fenwick: Top valve clearing at four inches! Hold the starboard capstan... Wait, listen to that grind. Silt must have packed the counterweight tooth.",
+        "Peder Tallow: Impossible! Clear that basin immediately! Inspector-General Doss's cranes burn dry by morning!",
+        "Seraiah Fenwick: You can point six rifles at a lock-wheel, Alderman, and the river still only moves when the brass pin turns true. Looks like forty-eight hours to drain the sump."
+      ]
+    },
+    {
+      "scene_id": "sc-07-04",
+      "episode_id": "ep-07",
+      "primary_event": "ev-07-04",
+      "location_id": "loc_high_mountain_ravines",
+      "present_characters": [
+        "char_gretka_sootbraid",
+        "char_tomasin_fenwick",
+        "char_bramwell_holt",
+        "char_odrin_pemble"
+      ],
+      "focalization": "char_gretka_sootbraid",
+      "entry_states": {
+        "char_gretka_sootbraid": "Working at first gray dawn inside the sheep-fold with Nessa's dry quartz-flux, pine resin, and the dismantled brass lantern collar.",
+        "char_tomasin_fenwick": "Steadying the reflector mirror with stiff fingers while watching the tiny blue spark inside the dried quartz.",
+        "char_bramwell_holt": "Lashing green cedar poles with rope outside the doorway to build a light mountain travois.",
+        "char_odrin_pemble": "Wrapped warm with splinted ribs, fever breaking as he watches Gretka's hands.",
+        "obj_meridian_lantern": "Dried over cedar coals, waiting for pure quartz-flux to seal the prism and coax its dying blue pinpoint back to gold."
+      },
+      "exit_states": {
+        "char_gretka_sootbraid": "Grinning fiercely through soot streaks as the Meridian Lantern settles into a steady, warm golden glow.",
+        "char_tomasin_fenwick": "Standing outside on the snow crest sighting cider-smoke and three-realm banners rising over Timbercross Summit Market.",
+        "char_bramwell_holt": "Lifting the finished travois shafts alongside Tomasin to haul recovering Odrin up toward the market ridge.",
+        "char_odrin_pemble": "Settled securely atop wool blankets on the travois, clasping the glowing lantern warmly in his lap.",
+        "obj_meridian_lantern": "Re-seated with Barrowkiln quartz-flux, glowing bright and mechanically secure."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-07-04-b1",
+          "summary": "Gretka packs Nessa's sparkling pale quartz-flux around the dried brass collar, heats pine resin over glowing cedar coals, and breathes steadily until the faint blue core drinks heat and blooms into warm, unwavering gold.",
+          "sensory_access": "Sharp fragrance of blistering pine pitch; faint crystalline hum as quartz re-seats cleanly inside brass; warm amber light washing soot and frost off four gaunt faces.",
+          "dialogue_plan": "Gretka mutters dry workshop curses turned into quiet praise for her cousin Nessa's flux purity; Tomasin breathes out a soft craftsman's confirmation.",
+          "minds_delta": {
+            "first_order": "Gretka realizes Nessa did not merely hand over guild scraps; she gave them Barrowkiln's finest master-grade flux.",
+            "second_order": "Tomasin sees Gretka's lingering bitterness toward her estranged cousin thaw into quiet family pride.",
+            "third_order": "Gretka suspects Nessa packed that exact grade hoping Gretka would recognize the family kiln-mark and know they were still kin."
+          },
+          "wmn_patches": [
+            "obj_meridian_lantern: W=Prism re-seated with Barrowkiln quartz-flux, burning steady gold; M=Inanimate; N=Mechanical ten-day crisis resolved.",
+            "char_gretka_sootbraid: W=Snaps the brass hood shut with a clean solid click; M=Quiet artisan triumph and softened heart toward Nessa; N=Restores the fellowship's beacon."
+          ],
+          "implicit_facts_planted": [
+            "Nessa's flux purity is high enough to hold through alpine gale winds once mounted on Hailstone Spire."
+          ]
+        },
+        {
+          "beat_id": "sc-07-04-b2",
+          "summary": "Stepping outside into crisp sunrise air to test the beam's crisp line on snow, Tomasin spots thin woodsmoke and three distinct realm banners fluttering above the saddle of Timbercross Market two miles north.",
+          "sensory_access": "Blinding blue-white winter dawn over steep pine ridges; faint tang of woodsmoke riding a north wind; crimson Siltgate pennants, green Brackenfold cedar-cloth, and pale chalk banners flapping together.",
+          "dialogue_plan": "Tomasin calls the others out quietly; Odrin recognizes the solstice market truce and names the diplomatic opening they need.",
+          "minds_delta": {
+            "first_order": "Tomasin realizes they have reached the single neutral crossroads where all three realms already stand within shouting distance.",
+            "second_order": "Odrin knows the envoys at Timbercross are wary traders eyeing one another over winter silver, not yet an alliance.",
+            "third_order": "Bramwell knows Ysolde Bracken will likely lead the highland contingent, meaning his restored truth will be tested in public within hours."
+          },
+          "wmn_patches": [
+            "char_tomasin_fenwick: W=Sights Timbercross Summit Market two miles upslope; M=Exhaustion lifts into steady civic resolve; N=Locks the next objective onto formal three-realm diplomacy."
+          ],
+          "implicit_facts_planted": [
+            "Timbercross sits in a neutral saddle straddling all three borders, where armed escorts follow market truce rules."
+          ]
+        },
+        {
+          "beat_id": "sc-07-04-b3",
+          "summary": "Bramwell finishes lashing the cedar travois, settles Odrin warmly into the wool cradle with the golden lantern resting on his knees, and grips one shaft beside Tomasin as the reconciled fellowship climbs north.",
+          "sensory_access": "Squeak of cold rope tightening around green cedar; steady crunch of four pairs of boots breaking fresh crust; warm golden light spilling from Odrin's hands onto white snow.",
+          "dialogue_plan": "Dry, earned warmth passes among the four travelers without grand speeches, sealing their unity before Timbercross.",
+          "minds_delta": {
+            "first_order": "Odrin feels lighter than he has in ten years despite broken ribs, carried willingly by the man he once betrayed.",
+            "second_order": "Bramwell notices Gretka quietly stepping onto the rear guide-rope without complaining about pace.",
+            "third_order": "Tomasin knows none of the four would now trade any companion for an easier road."
+          },
+          "wmn_patches": [
+            "char_bramwell_holt: W=Hauls Odrin's travois upslope beside Tomasin; M=Steadfast brotherhood; N=Marks the transformation from coerced strangers to sworn fellowship.",
+            "char_odrin_pemble: W=Carried safely upslope cradling the lit Meridian Lantern; M=Quiet dignity and readiness to testify; N=Enters Timbercross to fulfill the charter."
+          ],
+          "implicit_facts_planted": [
+            "No smoke or steam rises yet from the southern viaduct gorge, proving Seraiah's unseen sabotage bought them clear snow ahead of Doss."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Gretka Sootbraid: Triple-washed quartz flour. Nessa dug into the master chest for this batch; not a grain of lime grit in it. Hold that reflector plumb, lad.",
+        "Tomasin Fenwick: There it catches. Look at the seam line on the snow; straight as a drawn survey cord.",
+        "Odrin Pemble: Golden, warm, and stubborn. Rather like the company I have kept since Siltgate.",
+        "Bramwell Holt: Save the flattery until we clear that ridge. Cedar smoke two miles north, three separate winds of cloth on the market pole.",
+        "Tomasin Fenwick: Siltgate red, Brackenfold green, Barrowkiln white. All three envoys are already at Timbercross for winter tallies.",
+        "Gretka Sootbraid: Then strap the clerk onto your cedar sticks, warden. We have three thick-headed realms to talk out of starving."
+      ]
+    },
+    {
+      "scene_id": "sc-08-01",
+      "episode_id": "ep-08",
+      "primary_event": "ev-08-01",
+      "location_id": "loc_timbercross_market",
+      "present_characters": [
+        "char_tomasin_fenwick",
+        "char_odrin_pemble",
+        "char_bramwell_holt",
+        "char_gretka_sootbraid",
+        "char_ysolde_bracken",
+        "char_nessa_hearthwright"
+      ],
+      "focalization": "char_tomasin_fenwick",
+      "entry_states": {
+        "char_tomasin_fenwick": "Standing at a scarred cedar plank table inside Timbercross's open market hall, unrolling stolen Kettrel grade-charts beside Odrin's ancient charter.",
+        "char_odrin_pemble": "Seated on a wool-padded bench beside the table, frail yet lucid with his archivist seal ready.",
+        "char_ysolde_bracken": "Standing sternly with Brackenfold rangers at her back, eyeing Bramwell with guarded reserve.",
+        "char_nessa_hearthwright": "Representing Barrowkiln's younger reformist smiths, greeting Gretka with quiet relief while facing wary Siltgate river-bargemen.",
+        "char_bramwell_holt": "Keeping watch near the open market timber-posts rather than crowding the treaty bench.",
+        "char_gretka_sootbraid": "Standing shoulder-to-shoulder behind Nessa, backing Barrowkiln's water proof with silent presence."
+      },
+      "exit_states": {
+        "char_tomasin_fenwick": "Holding the silent attention of all three realms as his grade-charts expose Kettrel's winter starvation timetable.",
+        "char_odrin_pemble": "Having publicly read the hidden iron-gall three-realm clause, leaving the envoys on the knife-edge of committing.",
+        "char_ysolde_bracken": "Alarmed by Kettrel's cut-off dates yet still hesitating over whether lowland oaths and Bramwell's word can be trusted.",
+        "char_nessa_hearthwright": "Placing a corked vial of brown slag-tainted cistern water beside the charts to shatter neutral illusions.",
+        "char_bramwell_holt": "Suddenly tensing near the slushy market entrance as his eyes catch iron-shod Kettrel boot-studs beneath a timber-factor's greatcoat.",
+        "char_gretka_sootbraid": "Noticing Bramwell's sudden pivot toward the frozen mill-race."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-08-01-b1",
+          "summary": "Suspicious envoys from Siltgate, Brackenfold, and Barrowkiln bicker over silver scales and winter tolls until Tomasin weights down two charts with iron scale-blocks: Kettrel's stolen gradient schedule beside the Old Concord map.",
+          "sensory_access": "Swirling snowflakes melting on steaming spiced cider kettles; metallic clink of silver weights; rough cedar splinters under Tomasin's ink-stained thumbs.",
+          "dialogue_plan": "Envoys trade sharp regional jabs until Tomasin's quiet, concrete grain-and-timber math cuts through partisan noise.",
+          "minds_delta": {
+            "first_order": "The Siltgate bargemen realize that if Kettrel closes Rime-Saddle legally at solstice, winter salt-grain and highland timber shipments both halt by mid-January.",
+            "second_order": "Ysolde recognizes Tomasin is not flattering highland pride; he is showing her the exact day her valley villages run out of lowland meal.",
+            "third_order": "Tomasin understands each envoy fears signing first and looking foolish if the other two realms cut separate deals with Kettrel."
+          },
+          "wmn_patches": [
+            "char_tomasin_fenwick: W=Aligns Kettrel's winter rail closure dates against all three realms' food-and-fuel routes; M=Calm, grounded authority; N=Turns a fractured market into a continental council.",
+            "char_nessa_hearthwright: W=Sets a brown-stained Barrowkiln cistern vial onto the cedar table; M=Bold reformist courage; N=Publicly breaks with Barrowkiln's elders."
+          ],
+          "implicit_facts_planted": [
+            "Nessa arrived at Timbercross with twenty reformist dwarven smiths and crates of high-heat portable kiln-charcoal."
+          ]
+        },
+        {
+          "beat_id": "sc-08-01-b2",
+          "summary": "Odrin holds the lantern's vellum wrapper near a brazier so every envoy sees the faint iron-gall marginalia emerge with their own eyes: Hailstone Spire binds legally only under simultaneous voluntary witness from all three realms.",
+          "sensory_access": "Crackling charcoal heat; rustle of ancient vellum; collective intake of breath as pale brown calligraphy darkens cleanly along the border margins.",
+          "dialogue_plan": "Odrin speaks with crisp, formal courtroom precision, followed by Ysolde challenging whether Siltgate's broken promises and Bramwell's shadow taint any shared oath.",
+          "minds_delta": {
+            "first_order": "All three delegations grasp that sitting neutral guarantees legal annexation for every single realm.",
+            "second_order": "Ysolde still wonders whether trusting Siltgate clerks and disgraced Bramwell Holt means marching her rangers into another betrayal.",
+            "third_order": "Odrin knows his signed exoneration of Bramwell will sound like mere ink until Ysolde sees Bramwell's honor with her own eyes."
+          },
+          "wmn_patches": [
+            "char_odrin_pemble: W=Displays the hidden iron-gall three-realm charter to all envoys; M=Quiet legal pride; N=Brings the coalition within one heartbeat of ratification.",
+            "char_ysolde_bracken: W=Rests her palm beside the treaty page without placing her coin yet; M=Swayed by facts yet guarded by ten years of grief; N=Requires living proof of character."
+          ],
+          "implicit_facts_planted": [
+            "A lone tall figure in an ill-fitting Brackenfold timber-factor's greatcoat circles behind Odrin's bench near the frozen mill-race."
+          ]
+        },
+        {
+          "beat_id": "sc-08-01-b3",
+          "summary": "Scanning the slushy perimeter while everyone leans over the map, Bramwell spots four square Kettrel dragoon boot-studs stamped cleanly in wet snow beside a hooded timber-factor slipping toward Odrin's back, and moves to intercept him alone.",
+          "sensory_access": "Crisp metallic scrape of iron studs on frozen cobbles; muffled hiss of frozen mill-race ice shifting beneath timber paddles; Bramwell's quiet breath misting in the doorway.",
+          "dialogue_plan": "Bramwell mutters a two-word warning to Gretka to guard Odrin and steps silently into the snow-choked alley toward the mill-wheel.",
+          "minds_delta": {
+            "first_order": "Bramwell recognizes Captain Davorik Slen's disciplined gait even beneath a stolen highland wool greatcoat.",
+            "second_order": "Slen believes the noisy treaty argument has blinded every guard to his lone approach toward Odrin and the glowing lantern.",
+            "third_order": "Bramwell realizes shouting alarm inside the hall might trigger panic and break the fragile parley, so he draws Slen out onto the mill-race."
+          },
+          "wmn_patches": [
+            "char_bramwell_holt: W=Exits the treaty hall to cut off disguised Captain Slen beside the frozen mill-wheel; M=Laser-sharp frontier calm; N=Sets up the public moral duel."
+          ],
+          "implicit_facts_planted": [
+            "Slen carries a concealed short stiletto intended specifically to silence Odrin and cut the lantern strap."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Ysolde Bracken: Lowland parchment never kept a single cedar standing when axes hit the lower gorge. Why should Brackenfold spend arrows on Siltgate's tolls?",
+        "Tomasin Fenwick: Because your cattle-trails cross two miles below this red pencil grade, Reeve. Once Kettrel closes the pass at solstice, no river grain climbs north until May thaw.",
+        "Nessa Hearthwright: And neutrality buys us nothing when their smelting runoff is already turning our drinking chalk brown. Look at the sediment in this glass.",
+        "Odrin Pemble: Hold the margin over the brazier, Master Fenwick. Read line eleven aloud, all three of you: voluntary witness of fen, cedar, and chalk, or the solstice beam carries zero legal force.",
+        "Gretka Sootbraid: Aye, and while you three debate whose silver weighs truer, the warden just spotted bad iron walking past the cider stalls.",
+        "Bramwell Holt: Stay on Odrin. Square Kettrel studs in the slush. I will pull him clear of the hall."
+      ]
+    },
+    {
+      "scene_id": "sc-08-02",
+      "episode_id": "ep-08",
+      "primary_event": "ev-08-02",
+      "location_id": "loc_timbercross_market",
+      "present_characters": [
+        "char_bramwell_holt",
+        "char_davorik_slen",
+        "char_ysolde_bracken",
+        "char_nessa_hearthwright",
+        "char_tomasin_fenwick",
+        "char_gretka_sootbraid"
+      ],
+      "focalization": "char_bramwell_holt",
+      "entry_states": {
+        "char_bramwell_holt": "Intercepting disguised Captain Davorik Slen along the ice-glazed wooden walkway above Timbercross's frozen timber mill-race.",
+        "char_davorik_slen": "Clad in a stolen timber-factor's greatcoat with a concealed Kettrel stiletto, creeping behind the treaty hall to kill Odrin and grab the lantern.",
+        "char_ysolde_bracken": "Emerging from the market hall moments later with drawn highland bow alongside Nessa, Tomasin, and shocked townsfolk.",
+        "char_nessa_hearthwright": "Arriving at the snowbank with reformist smiths raising short dwarven crossbows."
+      },
+      "exit_states": {
+        "char_bramwell_holt": "Standing steady atop the ice-crusted mill-wheel hub having disarmed Slen and lowered his hatchet, sparing his enemy before all three realms.",
+        "char_davorik_slen": "Pinned, disarmed, and bound in stunned silence, his rigid imperial assumptions cracked wide by Bramwell's restraint.",
+        "char_ysolde_bracken": "Lowering her longbow in quiet awe, seeing the true Cairn-Watch warden she thought vanished ten years ago.",
+        "char_nessa_hearthwright": "Nodding decisively to her dwarven smiths as the stunned crowd murmurs approval."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-08-02-b1",
+          "summary": "Bramwell blocks the icy catwalk above the mill-race and calls out Slen's iron boot-studs; shedding the wool greatcoat, Slen lunges with cold military precision, driving their brutal close-quarters clash onto the half-frozen timber mill-wheel.",
+          "sensory_access": "Greatcoat slapping wet snow; shrill scrape of stiletto steel against hatchet iron; groaning creak of ice-sheathed wooden wheel paddles tipping under their combined weight.",
+          "dialogue_plan": "Minimal, procedural military exchange between two seasoned professionals who recognize one another's craft immediately.",
+          "minds_delta": {
+            "first_order": "Slen knows his infiltration is blown and intends to cut through Bramwell swiftly before market guards close the alley.",
+            "second_order": "Bramwell knows Slen expects dirty outlaw desperation and uses his own calm footing on wet cedar to turn Slen's forward weight against him.",
+            "third_order": "Slen assumes Bramwell will fight for a lethal throat-cut the instant an opening appears."
+          },
+          "wmn_patches": [
+            "char_davorik_slen: W=Casts off his disguise and engages Bramwell across the slick frozen mill-wheel; M=Unsentimental tactical lethality; N=Brings Kettrel's pursuit face-to-face with the coalition.",
+            "char_bramwell_holt: W=Draws Slen away from Odrin onto the exposed ice paddles where every envoy can watch; M=Controlled highland balance; N=Turns an assassination attempt into a public trial of values."
+          ],
+          "implicit_facts_planted": [
+            "Ice coating the lower wheel paddles locks the waterwheel halfway, letting it tilt dangerously without spinning free."
+          ]
+        },
+        {
+          "beat_id": "sc-08-02-b2",
+          "summary": "With Ysolde, Nessa, Tomasin, and armed market crowds rushing onto the snowy rim, Bramwell catches Slen's wrist on a slick cedar spoke, snaps his stiletto down into the frozen sluice, and pins Slen flat against the hub with his hatchet edge one inch from Slen's throat.",
+          "sensory_access": "Hollow clatter of steel tumbling through ice crust; gasping silence across fifty bundled townsfolk; freezing mist rising off dark water beneath the paddles.",
+          "dialogue_plan": "Shouts from angry Siltgate and Brackenfold escorts urge Bramwell to finish the Kettrel spy; Slen stares straight up without flinching, telling Bramwell to get it done cleanly.",
+          "minds_delta": {
+            "first_order": "Slen braces calmly for execution, believing Old March border folk are no different from any ruthless insurgency.",
+            "second_order": "Ysolde watches Bramwell's face intently, remembering the ten-year-old charge that he acted with reckless cruelty.",
+            "third_order": "Tomasin watches silently, trusting that the man who chose forgiveness in the sheep-fold will not mirror Kettrel on the ice."
+          },
+          "wmn_patches": [
+            "char_bramwell_holt: W=Holds total lethal advantage over disarmed Captain Slen before all three realms; M=Absolute inward clarity; N=Stands at the exact climax of the season's mercy dilemma."
+          ],
+          "implicit_facts_planted": [
+            "Slen wears Inspector-General Doss's field dispatch tube strapped inside his collar, confirming Doss is already pushing repairs south."
+          ]
+        },
+        {
+          "beat_id": "sc-08-02-b3",
+          "summary": "Bramwell lifts his hatchet clear, steps back to pull Slen upright by his coat, and hands him alive to Timbercross's market bailiffs, declaring plainly that the Old March will not save its roads by becoming Kettrel's mirror.",
+          "sensory_access": "Heavy exhale rippling through the crowd; metallic click as Ysolde eases her bowstring slack; Slen's stunned blink as hemp binds his wrists instead of steel taking his life.",
+          "dialogue_plan": "Bramwell speaks briefly and without theatrical swagger, leaving Slen visibly shaken and Ysolde deeply moved.",
+          "minds_delta": {
+            "first_order": "Slen feels his rigid military certainty fracture; a disgraced frontier outlaw just showed deeper discipline than Kettrel's firing squads.",
+            "second_order": "Ysolde recognizes finally that the man accused of torching helpless cottages never existed outside Alderman Tallow's ink.",
+            "third_order": "Slen realizes the townsfolk staring at him no longer look like fearful provincials; they look like citizens bound by real law."
+          },
+          "wmn_patches": [
+            "char_bramwell_holt: W=Hands Captain Slen alive to neutral Timbercross bailiffs; M=Complete moral peace; N=Resolves the central dilemma in public view.",
+            "char_davorik_slen: W=Bound and led into Timbercross detention; M=Worldview visibly rattled by honorable restraint; N=Removed as a field threat for the solstice climb."
+          ],
+          "implicit_facts_planted": [
+            "Slen drops a quiet warning before being led away that Doss does not rely on one pursuit captain alone."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Bramwell Holt: Wrong coat for those boot-studs, Captain. Cedar factors do not nail four-square iron under the heel.",
+        "Davorik Slen: Left limp healed fast, warden. Step off the planks and let me finish the clerk cleanly.",
+        "Bramwell Holt: Try coming across wet cedar to reach him.",
+        "Davorik Slen: Disarmed. Four inches of cold steel on my collarbone. Strike clean and save the speech.",
+        "Bramwell Holt: Tie his wrists and keep him warm until thaw. We are not buying our mountain passes by turning into Kettrel's butcher-house.",
+        "Ysolde Bracken: Hold every bow. Bailiffs, take the officer alive. Master Holt, bring your archivist back to the table."
+      ]
+    },
+    {
+      "scene_id": "sc-08-03",
+      "episode_id": "ep-08",
+      "primary_event": "ev-08-03",
+      "location_id": "loc_timbercross_market",
+      "present_characters": [
+        "char_ysolde_bracken",
+        "char_bramwell_holt",
+        "char_nessa_hearthwright",
+        "char_odrin_pemble",
+        "char_tomasin_fenwick",
+        "char_gretka_sootbraid"
+      ],
+      "focalization": "char_ysolde_bracken",
+      "entry_states": {
+        "char_ysolde_bracken": "Returning into Timbercross's treaty hall with Odrin's sworn written exoneration in her hand and Bramwell's old bronze Cairn-Watch clasp inside her pouch.",
+        "char_bramwell_holt": "Standing quietly near the hall doorway brushing frozen slush off his woolen sleeves.",
+        "char_odrin_pemble": "Resting upright beside the cedar table, having stamped and witnessed Bramwell's exoneration with his Siltgate court seal.",
+        "char_nessa_hearthwright": "Standing beside Gretka with Barrowkiln's silver kiln-coin ready on her palm.",
+        "char_tomasin_fenwick": "Watching quietly beside the Meridian Lantern as three realms prepare to decide their winter fate.",
+        "char_gretka_sootbraid": "Arms folded with fierce, quiet satisfaction beside her cousin."
+      },
+      "exit_states": {
+        "char_ysolde_bracken": "Having pinned Bramwell's Cairn-Watch clasp back onto his cloak and struck the Three-Coin Oath committing highland scouts to Hailstone Spire.",
+        "char_bramwell_holt": "Wearing the bronze Cairn-Watch pin once more, decade-old disgrace washed clean in open council.",
+        "char_nessa_hearthwright": "Having pledged Barrowkiln's portable kiln-charcoal, reformist crossbowmen, and sworn legal witness.",
+        "char_odrin_pemble": "Tears gleaming quietly in his eyes as his ten-year debt is publicly mended and the three-realm compact is sealed.",
+        "char_tomasin_fenwick": "Formally entrusted by all three realms to carry the Meridian Lantern up the Rime-Saddle Pass.",
+        "char_gretka_sootbraid": "Packing Nessa's portable kiln-charcoal brazier tightly beside her smithing tongs."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-08-03-b1",
+          "summary": "Ysolde reads Odrin's signed exoneration aloud before the hushed envoys, acknowledging that she let forged lowland ink steal ten years from an honest comrade, and pins the bronze Cairn-Watch clasp back onto Bramwell's shoulder.",
+          "sensory_access": "Crackling hearth fire warming cold cedar beams; steady metallic snap of the bronze pin locking through coarse green wool; silent respect across highland rangers and dwarven smiths.",
+          "dialogue_plan": "Ysolde speaks with unadorned highland dignity, owning her share of the ten-year silence; Bramwell answers with brief, steady gratitude.",
+          "minds_delta": {
+            "first_order": "Ysolde releases a decade of bitter betrayal, reclaiming both her finest officer and her faith in sworn comradeship.",
+            "second_order": "Bramwell realizes Ysolde kept his bronze clasp safely in her gear for ten full winters hoping the record would someday prove false.",
+            "third_order": "Odrin feels profound relief seeing that Ysolde understands Bramwell forgave him first, protecting the clerk from highland wrath."
+          },
+          "wmn_patches": [
+            "char_bramwell_holt: W=Receives his restored bronze Cairn-Watch cloak-pin before all three realms; M=Decade-long shame lifted completely; N=Restored as lawful highland commander.",
+            "char_ysolde_bracken: W=Restores Bramwell's rank in open witness; M=Old wound healed into fierce clarity; N=Unlocks full Brackenfold backing for the summit push."
+          ],
+          "implicit_facts_planted": [
+            "Ysolde's scouts know the cedar switchbacks up Rime-Saddle Pass even under winter whiteout."
+          ]
+        },
+        {
+          "beat_id": "sc-08-03-b2",
+          "summary": "Ysolde lays Brackenfold's carved cedar-silver coin onto the three-realm charter, followed cleanly by Nessa Hearthwright's chalk-stamped kiln-coin and the Siltgate river-bargemen's brass bridge-penny, sealing the Three-Coin Oath.",
+          "sensory_access": "Three distinct metallic rings hitting aged oak in steady rhythm; warm glow from the Meridian Lantern washing across three weathered hands resting together on vellum.",
+          "dialogue_plan": "Each envoy states concrete material pledges - scouts, portable kiln-charcoal, dwarven crossbows, and river witness - rather than hollow political boasts.",
+          "minds_delta": {
+            "first_order": "Tomasin sees the hidden iron-gall requirement fulfilled in living flesh: Siltgate, Brackenfold, and Barrowkiln stand sworn together.",
+            "second_order": "Nessa sees Gretka's fierce nod and knows their bitter familial exile is finally healed into shared purpose.",
+            "third_order": "Ysolde senses Siltgate's bargemen finally understand highland woods and dwarven stone are bound to their own river locks."
+          },
+          "wmn_patches": [
+            "fac_old_march_realms: W=Formally ratifies the Three-Coin Oath with scouts, kiln-charcoal, crossbows, and legal witness; M=Fractured suspicion replaced by voluntary solidarity; N=Satisfies Hailstone Spire's three-realm charter clause.",
+            "char_nessa_hearthwright: W=Hands Gretka a slate-lined crate of portable high-heat kiln-charcoal; M=Resolute unity with her cousin; N=Supplies the exact fuel Gretka will need atop the frozen spire."
+          ],
+          "implicit_facts_planted": [
+            "Nessa's portable kiln-charcoal burns hot enough to melt soft gold or braze brass even in alpine gale winds.",
+            "Ysolde and Nessa will lead the main relief force up the flank trails to secure the pass behind the fellowship's fast advance column."
+          ]
+        },
+        {
+          "beat_id": "sc-08-03-b3",
+          "summary": "Tomasin accepts the legal witness seals into his waterproof chart tube while Gretka and Nessa clasp forearms briefly, preparing the pack-mules for a dawn start up Rime-Saddle Pass.",
+          "sensory_access": "Quiet scrape of wax seals cooling on linen ribbon; leather harness buckles jingling outside in falling snow; scent of cedar pitch and hot forged coal.",
+          "dialogue_plan": "Short, warm farewells between cousins and quiet logistical checks by Tomasin before the sudden outside shout interrupts them.",
+          "minds_delta": {
+            "first_order": "Gretka feels the unfamiliar warmth of belonging to a craft-company larger than one quarry vault.",
+            "second_order": "Tomasin notices Odrin quietly pocketing his small brass seal-stamp and tying his boots tight despite cracked ribs, insisting on climbing with them.",
+            "third_order": "Nessa trusts that if anyone can coax a century-old summit mount into alignment before dusk, it is Gretka and Tomasin working side by side."
+          },
+          "wmn_patches": [
+            "char_tomasin_fenwick: W=Secures the witnessed Three-Coin charter inside his oilskin chart tube; M=Humble, steady civic leadership; N=Ready for the final alpine ascent.",
+            "char_gretka_sootbraid: W=Straps Nessa's portable kiln-charcoal box onto the lead pack frame; M=Restored kinship and fierce determination; N=Equips the summit craft crisis ahead."
+          ],
+          "implicit_facts_planted": [
+            "Pack-mules carry extra rope, food, and blankets, while Gretka insists on strapping Nessa's small kiln-charcoal satchel directly to her own harness."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Ysolde Bracken: I carried this bronze clasp in my saddle-box for ten winters telling myself it was proof of a traitor. Odrin Pemble's seal and your hand on that mill-wheel proved me wrong in front of every valley house.",
+        "Bramwell Holt: Ten winters is heavy wool to mend, Ysolde. Thank you for keeping the pin dry.",
+        "Nessa Hearthwright: Chalk-Hold silver on the charter. Twenty reformist crossbows and dry kiln-charcoal that burns hotter than winter wind. Cousin, take the small slate satchel on your own belt; do not trust it to a mule.",
+        "Gretka Sootbraid: Look at you, measuring load tolerances like a master already. Keep your bolts dry until the snowline.",
+        "Odrin Pemble: Fen penny, highland silver, dwarven chalk-mark. All three seals clean before winter dusk. Master Fenwick, your bridge now holds three realms.",
+        "Tomasin Fenwick: Then let us check the harness knots and climb before dark. Solstice does not wait on speeches."
+      ]
+    },
+    {
+      "scene_id": "sc-08-04",
+      "episode_id": "ep-08",
+      "primary_event": "ev-08-04",
+      "location_id": "loc_timbercross_market",
+      "present_characters": [
+        "char_tomasin_fenwick",
+        "char_bramwell_holt",
+        "char_gretka_sootbraid",
+        "char_odrin_pemble",
+        "char_ysolde_bracken",
+        "char_nessa_hearthwright",
+        "char_marenka_doss"
+      ],
+      "focalization": "char_tomasin_fenwick",
+      "entry_states": {
+        "char_tomasin_fenwick": "Stepping out onto Timbercross's southern snow-ridge with the pack-mules and volunteer column assembling for the pass.",
+        "char_bramwell_holt": "Checking snowshoe thongs and bow-strings beside Ysolde Bracken.",
+        "char_gretka_sootbraid": "Double-checking the harness straps securing the Meridian Lantern and Nessa's portable charcoal pouch.",
+        "char_odrin_pemble": "Mounted slowly on a steady highland pack-pony, wrapped against biting mountain wind.",
+        "char_marenka_doss": "Far down in the southern gorge inside repaired Iron Ledger, ordering a pale green range-flare fired into the winter storm."
+      },
+      "exit_states": {
+        "char_tomasin_fenwick": "Staring down into the storm-choked canyon as an orange boiler eye climbs the steep toothed rack-rail, signaling an immediate race before dusk.",
+        "char_bramwell_holt": "Splitting orders smoothly with Ysolde so the fast fellowship column sprints ahead while main scouts and dwarven crossbowmen march to relieve their flank.",
+        "char_gretka_sootbraid": "Spitting into the snow at the roar of iron pistons, hoisting her smithing tools for the steep ascent.",
+        "char_odrin_pemble": "Gazing gravely toward Hailstone Spire's distant silhouette, aware his final mile has begun.",
+        "char_marenka_doss": "Grinding relentlessly up the toothed rack-rail behind a heavy steel snow-plow and signal-mortars."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-08-04-b1",
+          "summary": "A sharp whistling arc splits the gray twilight above the southern ridge; a pale green signal-flare bursts across storm clouds, illuminating newly repaired tracks winding out of the gorge.",
+          "sensory_access": "Eerie emerald glare washing over white roofs and stunned faces; acrid whiff of distant flare sulfur riding updrafts; dead hush falling across Timbercross's market square.",
+          "dialogue_plan": "Bramwell identifies the Kettrel artillery range-marker instantly; Tomasin calculates how fast Doss cribbed the damaged viaduct span.",
+          "minds_delta": {
+            "first_order": "Tomasin realizes Doss overcame their viaduct sabotage through relentless engineering speed and is now climbing straight for Rime-Saddle Pass.",
+            "second_order": "Ysolde understands why every hour counts: if Doss's armored plow reaches the lower toll-arch first, she seals the mountain road shut.",
+            "third_order": "Tomasin guesses Doss fired the green flare deliberately to let Timbercross know her timetable has resumed and rattle their new coalition."
+          },
+          "wmn_patches": [
+            "char_marenka_doss: W=Launches repaired Iron Ledger up the Rime-Saddle toothed rack-rail; M=Relentless industrial resolve; N=Ignites the final alpine race.",
+            "obj_iron_ledger: W=Engages toothed rack-gears below the snowline with plow-prow mounted; M=Inanimate; N=Closes rapidly on the lower stone toll-arch."
+          ],
+          "implicit_facts_planted": [
+            "Iron Ledger has mounted whistling signal-mortars on its forward tender specifically to range snow-cornices above the switchbacks."
+          ]
+        },
+        {
+          "beat_id": "sc-08-04-b2",
+          "summary": "Far below through swirling snow, the orange furnace-glow of Iron Ledger pulses like an angry eye as deep metallic chugging echoes up the rock walls; inside the cab, Marenka Doss snaps her pocket-chronometer shut and orders maximum boiler pressure.",
+          "sensory_access": "Throbbing piston rhythm vibrating faintly through snowpack; crimson ember trail streaming behind black armor plates; cold brass click of Doss's watch.",
+          "dialogue_plan": "Brief crosscut to Doss's surgical cab command contrasting sharply with the wind-whipped human voices on the ridge above.",
+          "minds_delta": {
+            "first_order": "Doss calculates that solstice dusk falls in less than five hours, giving her one clean window to block the spire trail with avalanche snow.",
+            "second_order": "Doss suspects the three realms have already struck some hasty bargain at Timbercross, making physical obstruction of the pass essential.",
+            "third_order": "Doss believes a soft municipal surveyor will hesitate to push injured companions up vertical cliff-ladders under mortar fire."
+          },
+          "wmn_patches": [
+            "char_marenka_doss: W=Orders mortar crews to load range shells along the switchback slopes; M=Unsentimental calculation; N=Sets up Episode 9's avalanche split."
+          ],
+          "implicit_facts_planted": [
+            "The rack-rail runs directly beneath Barrowkiln's ancient frozen glacier-sluice just below the lower toll-arch."
+          ]
+        },
+        {
+          "beat_id": "sc-08-04-b3",
+          "summary": "Bramwell and Ysolde lock eyes in swift military shorthand: the fellowship and light volunteers take the steep direct switchbacks now while Ysolde's cedar-horns and Nessa's crossbowmen force-march the flanking ridge to arrive by dusk.",
+          "sensory_access": "Howling wind rising off the Rime-Saddle crest; hooves crunching sharply onto frozen scree; warm gold glow of the Meridian Lantern tucked inside Tomasin's winter sling.",
+          "dialogue_plan": "Terse operational handoff between Bramwell, Ysolde, Nessa, and Tomasin launching them immediately into the blizzard.",
+          "minds_delta": {
+            "first_order": "Tomasin accepts that their small advance group must hold out long enough for both craft and highland relief to converge.",
+            "second_order": "Odrin looks down at the distant gorge tracks and quietly notes the line of Barrowkiln's old glacier-sluice from his Siltgate water-maps.",
+            "third_order": "Bramwell assumes Odrin is merely measuring distances, completely unaware the elderly clerk is already memorizing an emergency flood-gate below the arch."
+          },
+          "wmn_patches": [
+            "char_tomasin_fenwick: W=Leads the advance volunteer column onto the Rime-Saddle cedar switchbacks; M=Braced and clear-headed; N=Begins the final solstice climb.",
+            "char_odrin_pemble: W=Studies the frozen gorge line beneath the rack-rail before turning upward; M=Quiet, solemn foresight; N=Plants the exact geographical knowledge for his Episode 9 sacrifice."
+          ],
+          "implicit_facts_planted": [
+            "Odrin remembers Barrowkiln's high glacier-sluice drain sits directly above the gorge's narrowest rack-rail trestle."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Bramwell Holt: Green phosphorus range-flare. She cribbed the bridge span faster than we banked on, and she has mortars rigged on the forward car.",
+        "Marenka Doss: Boiler at ninety pounds, rack-teeth engaged. Four hours and forty minutes to solstice dusk; range those upper snow-cornices on my mark.",
+        "Ysolde Bracken: My main rangers and Nessa's heavy crossbows cannot match your pace on the switchbacks. Push ahead with the lantern; listen for Brackenfold cedar-horns before dark.",
+        "Nessa Hearthwright: Keep that charcoal dry under your coat, Gretka. Hailstone's brass ring has sat ungreased in winter frost for twelve years.",
+        "Odrin Pemble: Master Holt, notice the old chalk runnel cutting across her lower trestle... Barrowkiln's winter glacier-sluice sits right beneath the toll-arch.",
+        "Tomasin Fenwick: Five hours of light left. Step in each other's tracks and keep your shoulders into the wind. We climb."
+      ]
+    },
+    {
+      "scene_id": "sc-09-01",
+      "episode_id": "ep-09",
+      "primary_event": "ev-09-01",
+      "location_id": "loc_hailstone_spire",
+      "present_characters": [
+        "char_tomasin_fenwick",
+        "char_gretka_sootbraid",
+        "char_bramwell_holt",
+        "char_odrin_pemble",
+        "char_marenka_doss"
+      ],
+      "focalization": "char_tomasin_fenwick",
+      "entry_states": {
+        "char_tomasin_fenwick": "Climbing blizzard-lashed cedar switchbacks toward Hailstone Spire with the heavy Meridian Lantern strapped tightly across his back.",
+        "char_gretka_sootbraid": "Trudging two paces behind Tomasin with Nessa's portable kiln-charcoal satchel and brass tongs lashed tight to her belt.",
+        "char_bramwell_holt": "Guarding the rear of the narrow stone ledge just above the lower stone toll-arch beside pack-mules and recovering Odrin.",
+        "char_odrin_pemble": "Leaning heavily on an ash staff beside Bramwell, gasping thin alpine air as blizzard gusts lash his hood.",
+        "char_marenka_doss": "Commanding Iron Ledger from the gorge below, ordering whistling signal-mortars fired into the heavy snowpack overhanging the trail."
+      },
+      "exit_states": {
+        "char_tomasin_fenwick": "Cut off above thirty feet of sheer avalanche snow beside Gretka, staring up at ice-glazed iron cliff-ladders leading to Hailstone Spire.",
+        "char_gretka_sootbraid": "Hauling Tomasin upright out of waist-deep drift, confirming both the lantern and her belt charcoal survived the slide.",
+        "char_bramwell_holt": "Pinned below the impassable snow-wall at the lower stone toll-arch with Odrin and scattered volunteer survivors, facing Doss's advancing plow-train.",
+        "char_odrin_pemble": "Sheltered behind the toll-arch masonry beside Bramwell, listening to steam pistons grinding closer around the gorge bend.",
+        "char_marenka_doss": "Ordering armored sappers forward to scale the outer spire stairs while her plow-prow pushes toward the toll-arch."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-09-01-b1",
+          "summary": "Howling whiteout winds whip snow horizontally across the narrow switchbacks as two whistling signal-mortars scream upward from Iron Ledger, cracking an overhanging snow-cornice directly above the volunteer column.",
+          "sensory_access": "Piercing high-pitched whistle slicing through gale wind; deep bass thump of packed snow shearing off cliff granite; blinding white dust swallowing sky and gorge alike.",
+          "dialogue_plan": "Bramwell bellows an instant cover call from the lower ledge; Tomasin lunges forward to drag Gretka under a granite overhang while the pack-mules bolt.",
+          "minds_delta": {
+            "first_order": "Tomasin realizes Doss is not trying to hit them directly with shells; she is using mountain weight as a weapon to sever their road.",
+            "second_order": "Bramwell knows the instant the cornice breaks that the middle switchback is gone and the party is split clean in two.",
+            "third_order": "Doss calculates that burying their pack-mules strips them of heavy forging gear and extra rope right before the vertical cliff-ladders."
+          },
+          "wmn_patches": [
+            "char_tomasin_fenwick: W=Flung beneath an upper rock overhang as avalanche snow seals the middle ledge; M=Shocked breath turning instantly to grim triage; N=Isolated above the slide with Gretka and the lantern.",
+            "char_bramwell_holt: W=Pinned back inside the lower stone toll-arch with Odrin; M=Grim tactical clarity; N=Cut off from the summit climb and forced into a gorge defense."
+          ],
+          "implicit_facts_planted": [
+            "All pack-mules and spare blacksmithing tools are buried deep beneath the slide; only what Gretka strapped to her own harness remains."
+          ]
+        },
+        {
+          "beat_id": "sc-09-01-b2",
+          "summary": "When white dust clears across a thirty-foot wall of packed avalanche debris, Bramwell shouts upward through the gale telling Tomasin and Gretka not to dig back - climb the cliff-ladders now while he holds the toll-arch below.",
+          "sensory_access": "Biting spindrift stinging frost-red eyes; muffled shouts torn sideways by mountain gale; rattle of ice-sheathed iron ladder rungs bolted into sheer black basalt above them.",
+          "dialogue_plan": "Bramwell gives a clipped, resolute farewell order; Tomasin hesitates a heartbeat over Odrin before Bramwell swears on his Cairn-Watch pin to hold the lower gate.",
+          "minds_delta": {
+            "first_order": "Tomasin understands digging through thirty feet of avalanche snow costs them solstice dusk; their only chance is trusting Bramwell below.",
+            "second_order": "Gretka recognizes that without the buried pack-mules, Nessa's insistence on strapping the portable kiln-charcoal to Gretka's own belt just saved the mission.",
+            "third_order": "Odrin watches Tomasin turn upward toward the ice rungs and quietly realizes he will never see Siltgate's river arches again, yet feels zero panic."
+          },
+          "wmn_patches": [
+            "char_gretka_sootbraid: W=Pats Nessa's intact portable charcoal pouch at her waist and grips the frozen iron ladder; M=Fierce artisan resolve; N=Commits to the sheer vertical ascent.",
+            "char_odrin_pemble: W=Waves steadily upward from the lower toll-arch beside Bramwell; M=Calm farewell acceptance; N=Stays below at the exact junction of the glacier-sluice."
+          ],
+          "implicit_facts_planted": [
+            "Iron-glazed cliff-ladders rise eighty sheer feet from the upper ledge directly to Hailstone Spire's octagonal stone roof."
+          ]
+        },
+        {
+          "beat_id": "sc-09-01-b3",
+          "summary": "Clawing upward rung by frozen rung with wind tearing at the strapped lantern, Tomasin and Gretka haul themselves onto the cliff-ladders while below in the gorge, orange firebox glare swells as Iron Ledger deploys climbing sappers.",
+          "sensory_access": "Gloved wool slipping on wet glazed iron; blood warming cracked knuckles; deep metallic roar of toothed rack-gears echoing off sheer canyon stone.",
+          "dialogue_plan": "Short breathing rhythms between Tomasin and Gretka keeping one another moving against frostbite and height.",
+          "minds_delta": {
+            "first_order": "Tomasin feels his fingers losing sensation and concentrates strictly on three points of contact and protecting the brass case on his back.",
+            "second_order": "Gretka watches Tomasin climb steadily despite terror of heights and respects his quiet stubbornness more than any soldier's boast.",
+            "third_order": "Bramwell below sees Doss's armored sappers scrambling off the engine tender and knows he has minutes before they storm the outer stairs."
+          },
+          "wmn_patches": [
+            "char_tomasin_fenwick: W=Scales eighty feet of ice-glazed iron rungs carrying the Meridian Lantern; M=Tunnel-vision devotion; N=Reaches the threshold of Hailstone Spire's roof."
+          ],
+          "implicit_facts_planted": [
+            "Kettrel's outer-stair sappers carry climbing crampons and heavy crowbars to shatter Hailstone Spire's lens frame before dusk."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Bramwell Holt: Mortar whistle! Cornice overhead - under the granite shelf, move!",
+        "Gretka Sootbraid: Mules are under twelve feet of hard pack. Check the brass case, lad! Did the prism hold?",
+        "Tomasin Fenwick: Still warm through the wool! Bramwell! Can you dig clear from the lower arch?",
+        "Bramwell Holt: Solid ice wall, no way through before dark! Take the iron rungs now! I swear on the Cairn-Watch pin nothing climbs past this toll-arch!",
+        "Odrin Pemble: Go swiftly, Master Fenwick! Let the three realms see honest light before winter shuts the book!",
+        "Gretka Sootbraid: Stop looking down at the snow, lad. Nessa's charcoal is still dry on my hip. Three grips on iron, one boot at a time - climb!"
+      ]
+    },
+    {
+      "scene_id": "sc-09-02",
+      "episode_id": "ep-09",
+      "primary_event": "ev-09-02",
+      "location_id": "loc_hailstone_spire",
+      "present_characters": [
+        "char_gretka_sootbraid",
+        "char_tomasin_fenwick"
+      ],
+      "focalization": "char_gretka_sootbraid",
+      "entry_states": {
+        "char_gretka_sootbraid": "Crawling over Hailstone Spire's howling octagonal parapet with Nessa's portable kiln-charcoal pouch and brass tongs intact.",
+        "char_tomasin_fenwick": "Unstrapping the warm Meridian Lantern beside the snow-packed central survey plinth, frost crusting his eyebrows and numb fingers.",
+        "obj_meridian_lantern": "Intact and glowing steady gold inside its leather sling, awaiting mounting inside the summit gimbal."
+      },
+      "exit_states": {
+        "char_gretka_sootbraid": "Having melted down her own master-smith gold ring over roaring portable charcoal to braze the snapped brass gimbal solid.",
+        "char_tomasin_fenwick": "Having etched exact solstice mirror refraction angles onto the frosty stone dial by stiff, frostbitten hand, waiting for the weld to set.",
+        "obj_meridian_lantern": "Ready to slide into the freshly gold-brazed brass mount minutes before dusk."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-09-02-b1",
+          "summary": "Brushing packed snow off Hailstone Spire's ancient brass gimbal mount, Gretka and Tomasin confront catastrophe: twelve winters of deep frost have split the main load-bearing brass collar clean in half.",
+          "sensory_access": "Scream of alpine wind through octagonal stone louvers; dull dead clink of fractured green-tarnished brass; pale orange glow of the sinking solstice sun thinning along the western horizon.",
+          "dialogue_plan": "Tomasin checks the fracture tolerance in stunned dread; Gretka curses Barrowkiln's elders for leaving the summit ungreased, realizing no cold lashings can hold gale torque.",
+          "minds_delta": {
+            "first_order": "Gretka knows instantly that rope or soft lead will shear clean off the second she cranks the heavy counterweighted lens-ring against gale wind.",
+            "second_order": "Tomasin sees Gretka looking from the cracked brass down to her own left thumb, where her heavy gold Barrowkiln master-smith guild ring sits.",
+            "third_order": "Gretka knows her exiled elders believed stripping her forge-seat ended her craft; melting her master-ring here proves her oath was always to clean work, never to their seats."
+          },
+          "wmn_patches": [
+            "loc_hailstone_spire: W=Reveals a fatal frost fracture through its counterweighted brass gimbal ring; M=Inanimate; N=Creates the ultimate craft-based obstacle atop the tower."
+          ],
+          "implicit_facts_planted": [
+            "Gold alloy melts cleanly at lower temperatures than structural brass and flows smoothly as a high-strength brazing solder over kiln-charcoal."
+          ]
+        },
+        {
+          "beat_id": "sc-09-02-b2",
+          "summary": "Without a flicker of hesitation, Gretka wrenches off her heavy master-smith gold ring, piles Nessa's portable kiln-charcoal inside a wind-sheltered masonry niche, sparks it with lantern ember-heat, and melts her lifelong symbol of exile straight into the fractured brass joint.",
+          "sensory_access": "Blinding white-orange roar of Nessa's kiln-charcoal eating gale oxygen; dazzling liquid gold trickling cleanly into a glowing red brass cleft; smell of scorched wool gloves and hot flux.",
+          "dialogue_plan": "Tomasin protests softly at the personal cost; Gretka silences him with blunt, luminous dwarven pride, ordering him to compute the dusk mirror angles before the sun drops.",
+          "minds_delta": {
+            "first_order": "Gretka feels twenty years of bitter exile vanish in the heat of the crucible, replaced by pure artisan joy.",
+            "second_order": "Tomasin realizes Gretka has just given everything she still owned from her old life so three realms can share one light.",
+            "third_order": "Gretka trusts Tomasin's frostbitten calculations completely, knowing her gold joint is meaningless unless his mirror geometry hits all three valleys at once."
+          },
+          "wmn_patches": [
+            "char_gretka_sootbraid: W=Melts her gold master-smith ring to braze Hailstone Spire's cracked brass gimbal; M=Guild pride transcended into selfless fellowship; N=Completes her character arc's emotional peak."
+          ],
+          "implicit_facts_planted": [
+            "The gold-brazed seam requires ninety seconds of cold alpine air to harden to full tensile strength before bearing lens-ring torque."
+          ]
+        },
+        {
+          "beat_id": "sc-09-02-b3",
+          "summary": "While the glowing gold weld cools in wind-driven snow, Tomasin scratches azimuth degrees and winter dusk refraction marks into frost-rimmed brass using his plumb-bob spike, hearing distant grappling irons clink against the outer spire stairwell below.",
+          "sensory_access": "Sharp metallic scratch of brass plumb-bob etching frost; stinging white numbness in Tomasin's fingers; ominous chink of Kettrel iron crampons biting the outer stone steps below.",
+          "dialogue_plan": "Tomasin reads off his final refraction angles calmly while Gretka grips her heavy smithing tongs, bracing to defend the cooling joint until the exact second it sets.",
+          "minds_delta": {
+            "first_order": "Tomasin knows the sun will drop below the western peaks in less than four minutes, leaving zero room for a second alignment attempt.",
+            "second_order": "Gretka senses Kettrel sappers have bypassed part of the lower ridge and are minutes from the roof hatch.",
+            "third_order": "Tomasin trusts Bramwell is still fighting down at the toll-arch and refuses to let either companion's sacrifice go unlit."
+          },
+          "wmn_patches": [
+            "char_tomasin_fenwick: W=Completes exact dusk refraction markings on the spire dial with frostbitten hands; M=Utter calm amid mortal urgency; N=Primes Hailstone Spire for Episode 10's ignition.",
+            "loc_hailstone_spire: W=Gold-brazed gimbal cooling toward working hardness as Kettrel sappers climb the outer steps; M=Inanimate; N=Sets the breath-holding climax."
+          ],
+          "implicit_facts_planted": [
+            "Only one narrow band of low crimson solstice sun remains above the western ridge line."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Tomasin Fenwick: Clean frost-shear straight through the collar shoulder. If we crank the counterweight against this gale, the brass splits open and drops the prism.",
+        "Gretka Sootbraid: Twelve years Barrowkiln's elders sat on iron dividends and never sent one boy up here with tallow grease. Shield that western louver with your coat, lad.",
+        "Tomasin Fenwick: Gretka, wait... that is your master-smith guild ring.",
+        "Gretka Sootbraid: Good twenty-carat Barrowkiln gold, flows sweeter than any solder on earth. What use is a forge-ring if the mountains belong to coal-barons? Drop Nessa's charcoal in the niche and blow!",
+        "Tomasin Fenwick: Azimuth two-fourteen for Siltgate abbey, split reflection thirty-eight east for Barrowkiln's high vent. My thumbs are numb, check the scribe mark.",
+        "Gretka Sootbraid: Dead plumb. Hear those iron crampons on the outer stairs? Give my gold ninety cold seconds to set, then seat the quartz."
+      ]
+    },
+    {
+      "scene_id": "sc-09-03",
+      "episode_id": "ep-09",
+      "primary_event": "ev-09-03",
+      "location_id": "loc_hailstone_spire",
+      "present_characters": [
+        "char_odrin_pemble",
+        "char_bramwell_holt",
+        "char_marenka_doss"
+      ],
+      "focalization": "char_bramwell_holt",
+      "entry_states": {
+        "char_bramwell_holt": "Pinned at the lower stone toll-arch with two bruised volunteers, watching orange boiler-light round the final bend of the gorge rack-rail.",
+        "char_odrin_pemble": "Resting pale and breathless against the archway beside a heavy wrought-iron maintenance gate overlooking the frozen glacier-sluice ledge.",
+        "char_marenka_doss": "Standing on Iron Ledger's armored prow plate behind the snow-plow as the locomotive charges the trestle directly below the toll-arch."
+      },
+      "exit_states": {
+        "char_bramwell_holt": "Hammering desperately with bleeding knuckles against the iron gate latched shut from the far side.",
+        "char_odrin_pemble": "Standing alone on the exposed snowy cliff-ledge smiling peacefully through blinding snow, gripping the frozen iron glacier-sluice wheel bare-handed as Iron Ledger roars straight toward him.",
+        "char_marenka_doss": "Closing at full rack-gear speed toward the narrow trestle directly beneath Odrin's frozen flood-gate."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-09-03-b1",
+          "summary": "Rounding the final granite bend, Iron Ledger's colossal snow-plow and armored sappers surge onto the narrow gorge trestle; Bramwell realizes his blade and two volunteers can hold the upper spire stairs against climbing sappers, but nothing on the arch can stop the plow-train itself.",
+          "sensory_access": "Earth-shaking roar of steam pistons echoing between sheer ice walls; harsh orange furnace light painting snowdrifts crimson; metallic whine of toothed rack-gears biting uphill.",
+          "dialogue_plan": "Bramwell assesses the impossible split in terse, grim tones while Odrin gazes down past the iron maintenance gate at Barrowkiln's ancient ice-bound glacier-sluice wheel.",
+          "minds_delta": {
+            "first_order": "Odrin sees plainly that the sluice ledge sits twenty yards outside the gate in full exposed wind, and whoever turns that frozen wheel will be swept or frozen before returning.",
+            "second_order": "Bramwell assumes Odrin is too frail to leave shelter and plans to send Bramwell's own body down to try turning the wheel while leaving the spire stairs unguarded.",
+            "third_order": "Odrin knows Bramwell thinks his Cairn-Watch oath requires him to take every lethal burden himself, and quietly decides Bramwell's restored future is worth infinitely more than an old clerk's remaining days."
+          },
+          "wmn_patches": [
+            "char_odrin_pemble: W=Identifies Barrowkiln's exposed glacier-sluice wheel directly above the rack-rail trestle; M=Absolute, serene clarity without fear; N=Makes his silent final choice."
+          ],
+          "implicit_facts_planted": [
+            "The wrought-iron maintenance gate has a heavy drop-latch on the exterior cliff side designed to keep mountain ice from blowing it inward."
+          ]
+        },
+        {
+          "beat_id": "sc-09-03-b2",
+          "summary": "As Bramwell turns for half a breath to shout to the two volunteers guarding the upper spire stairwell, Odrin slips calmly through the iron gate, eases it shut, and drops the heavy exterior latch firmly into its iron staple.",
+          "sensory_access": "Sharp, unmistakable clank of frozen iron dropping home; howl of blizzard wind surging between the bars; Bramwell's stunned boot-slide across snow as he spins back.",
+          "dialogue_plan": "Bramwell shouts frantically for Odrin to lift the latch; Odrin smiles with dry, affectionate archivist calm, reminding Bramwell someone must hold the upper stairs until Ysolde's horns arrive.",
+          "minds_delta": {
+            "first_order": "Bramwell feels shattering grief colliding with awe; the frail clerk he once hated is spending his last breath to buy Bramwell's life and Tomasin's light.",
+            "second_order": "Odrin sees Bramwell's tears through the iron bars and knows beyond doubt that ten years of shame have been fully forgiven.",
+            "third_order": "Odrin believes Tomasin will keep the three-realm charter clean far better than any court archivist ever did."
+          },
+          "wmn_patches": [
+            "char_odrin_pemble: W=Locks Bramwell safely behind the iron toll-gate and steps onto the exposed cliff-ledge; M=Profound peace and uncompromised redemption; N=Locks in the episode's devastating cliffhanger.",
+            "char_bramwell_holt: W=Hammers vainly against the outside-latched iron gate; M=Devastating sorrow fused with fierce resolve; N=Compelled to honor Odrin by holding the upper spire stairs."
+          ],
+          "implicit_facts_planted": [
+            "The sluice wheel is rimmed in solid white winter rime, requiring raw bare-handed traction to break its frost-seal."
+          ]
+        },
+        {
+          "beat_id": "sc-09-03-b3",
+          "summary": "Peeling off his thin wool mittens so his palms will grip frost-slick iron, Odrin walks steadily out onto the cliff-ledge above the trestle and wraps both bare hands around the glacier-sluice wheel as Iron Ledger thunders around the final bend straight below him.",
+          "sensory_access": "Blinding orange headlamp sweeping across Odrin's frail silhouette; deafening scream of Kettrel's steam whistle; tiny crackle of bare skin freezing instantaneously onto rusted sluice iron.",
+          "dialogue_plan": "One final gentle footnote from Odrin carried back through the snow before the locomotive roar swallows every word.",
+          "minds_delta": {
+            "first_order": "Odrin gathers every scrap of breath left in his battered chest into one clean, uncompromised heave.",
+            "second_order": "Marenka Doss spots a lone unarmed elder standing above her trestle and immediately realizes what ancient dwarven culvert sits behind him, barking full throttle to clear the span before it breaks.",
+            "third_order": "Bramwell realizes Odrin chose this exact moment so no power on earth can ever call Odrin Pemble a coward again."
+          },
+          "wmn_patches": [
+            "char_odrin_pemble: W=Grips the frozen glacier-sluice wheel bare-handed above Iron Ledger's trestle; M=Radiant quiet dignity; N=Holds the Episode 9 cliffhanger at peak emotional tension."
+          ],
+          "implicit_facts_planted": [
+            "Water pressure creaks ominously behind the cracked dwarven ice-dam directly behind Odrin's wheel."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Bramwell Holt: Sappers are already on the outer stairs, and that plow will snap our lower timber arch like kindling. Stay back behind the stone - I will try the sluice ledge.",
+        "Odrin Pemble: You have a bronze pin to wear uphill, Bramwell. Someone has to hold those outer stairs until Reeve Bracken's horns reach the ridge.",
+        "Bramwell Holt: Odrin! Lift that latch! Do not lock that gate - Odrin!",
+        "Odrin Pemble: An empire fears an accurate footnote far more than a cavalry charge, my friend. Consider my ten-year ledger finally balanced in full.",
+        "Bramwell Holt: You stubborn old clerk, step back from that ice!",
+        "Odrin Pemble: Go guard our bridge-inspector. Let me finish one honest entry before dark."
+      ]
+    },
+    {
+      "scene_id": "sc-10-01",
+      "episode_id": "ep-10",
+      "primary_event": "ev-10-01",
+      "location_id": "loc_hailstone_spire",
+      "present_characters": [
+        "char_odrin_pemble",
+        "char_marenka_doss",
+        "char_bramwell_holt"
+      ],
+      "focalization": "char_odrin_pemble",
+      "entry_states": {
+        "char_odrin_pemble": "Gripping Barrowkiln's frost-bound glacier-sluice wheel bare-handed on the exposed cliff-ledge as Iron Ledger roars onto the gorge trestle directly below.",
+        "char_marenka_doss": "Screaming full steam inside Iron Ledger's cab to clear the narrow trestle span before the ancient sluice breaks.",
+        "char_bramwell_holt": "Sprinting upward from the latched gate toward the spire stairwell while glancing back in helpless grief."
+      },
+      "exit_states": {
+        "char_odrin_pemble": "Collapsed peacefully on the snow-dusted cliff-ledge with torn hands and a quiet smile as golden light begins breaking across the storm clouds above him.",
+        "char_marenka_doss": "Hurled sideways inside her cab as meltwater and ice-slabs shear away the trestle, derailing her vanguard plow-car and halting her engine for winter.",
+        "char_bramwell_holt": "Reaching the upper spire landing with fierce, tear-streaked fury to block Doss's climbing sappers."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-10-01-b1",
+          "summary": "With cracked ribs screaming and frost tearing skin from his palms, Odrin throws every ounce of his sixty-four-year-old body weight onto the rusted sluice spoke until the winter ice-seal fractures with a rifle-crack.",
+          "sensory_access": "Sharp snap of sheared ice-crust; hot sting of torn palms on freezing iron; hollow metallic groan as dwarven counterweights wake deep inside the cliff wall.",
+          "dialogue_plan": "Zero grand monologue - only Odrin's ragged, steady breathing counting one, two, three turns like turning stiff ledger pages.",
+          "minds_delta": {
+            "first_order": "Odrin feels the massive iron pin yield and knows Barrowkiln's centuries-old stonework has answered him.",
+            "second_order": "Doss sees the white geyser burst from the cliff culvert directly above her bridge piers and knows her timetable has just shattered.",
+            "third_order": "Doss realizes she miscalculated the Old March's greatest asset: frail bureaucrats willing to spend their own lives without a single order."
+          },
+          "wmn_patches": [
+            "char_odrin_pemble: W=Breaks the frost-seal and spins the glacier-sluice open; M=Exhausted triumph; N=Unleashes the glacial torrent onto the rack-rail."
+          ],
+          "implicit_facts_planted": [
+            "Barrowkiln's ancient sluice masonry opens cleanly even after decades of disuse, proving dwarven craft outlasts neglect."
+          ]
+        },
+        {
+          "beat_id": "sc-10-01-b2",
+          "summary": "A thundering wall of pent-up meltwater and jagged blue ice-slabs detonates out of the cliff sluice, hammering clean across the lower gorge, snapping Kettrel's timber-and-iron trestle and hurling Iron Ledger's armored vanguard plow-car off the grade.",
+          "sensory_access": "Deafening avalanche roar of water and ice shattering steel beams; shriek of derailing wheels; billowing columns of scalding white steam swallowing the dark gorge.",
+          "dialogue_plan": "Doss barks emergency boiler-dump commands inside the violently pitching cab so her crew survives the derailment.",
+          "minds_delta": {
+            "first_order": "Doss recognizes immediately that her locomotive cannot climb another yard this winter; only the sappers already on the outer spire stairs can still stop the beacon.",
+            "second_order": "Bramwell hears the trestle collapse below and knows Odrin succeeded, turning all his grief into iron defense on the spire landing.",
+            "third_order": "Doss understands her sappers will now fight without artillery support against a desperate highland warden."
+          },
+          "wmn_patches": [
+            "obj_iron_ledger: W=Vanguard plow-car derailed and rack-rail trestle washed down the gorge; M=Inanimate; N=Surface railway advance permanently halted for winter.",
+            "char_marenka_doss: W=Climbs out of her tilted armored cab onto the snowy gorge ledge; M=Grim, austere discipline; N=Stakes everything on her climbing sappers reaching the roof before dusk."
+          ],
+          "implicit_facts_planted": [
+            "Doss's main command car remains upright on the approach ledge, preserving her field telegraph and subterranean dispatch orders."
+          ]
+        },
+        {
+          "beat_id": "sc-10-01-b3",
+          "summary": "Slumping gently backward against the dry granite ledge above the roaring water, Odrin draws one last shallow breath, lifting his pale eyes toward the octagonal roof of Hailstone Spire just as a faint warm shimmer catches the swirling snow.",
+          "sensory_access": "Sudden uncanny hush around the high ledge above distant water thunder; snowflakes catching the first warm amber glint from above; Odrin's torn fingers relaxing open on his wool coat.",
+          "dialogue_plan": "A single quiet whispered smile from Odrin welcoming the solstice dawn of three free realms before stillness takes him.",
+          "minds_delta": {
+            "first_order": "Odrin dies completely free of shame, knowing his final witness reached the sky.",
+            "second_order": "Odrin knows Tomasin, Bramwell, and Gretka will carry the charter forward better than any archive vault.",
+            "third_order": "Doss looking up from the wrecked trestle sees the motionless silhouette on the ledge and pauses half a second in involuntary, austere respect."
+          },
+          "wmn_patches": [
+            "char_odrin_pemble: W=Dies peacefully on the glacier-sluice stone ledge bathed in breaking golden light; M=Complete redemption and peace; N=Completes the emotional cornerstone of Season 1."
+          ],
+          "implicit_facts_planted": [
+            "Odrin's weathered archivist cloak remains clean and intact on the ledge where his companions will recover it after retreat."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Odrin Pemble: First turn for the frost... second turn for the iron... come on, Barrowkiln stone, hold true...",
+        "Marenka Doss: Sluice culvert overhead! Full regulator - clear the trestle now!",
+        "Marenka Doss: Brace! Dump boiler pressure! Kill the firebox before the front car pulls the tender down!",
+        "Bramwell Holt: He broke the trestle! Hold the landing - do not let one sapper past this step!",
+        "Marenka Doss: Signal the climbing squad! Three minutes to sunset - smash that lantern housing before it aligns!",
+        "Odrin Pemble: There it is... golden on the clouds. Well measured, Master Fenwick."
+      ]
+    },
+    {
+      "scene_id": "sc-10-02",
+      "episode_id": "ep-10",
+      "primary_event": "ev-10-02",
+      "location_id": "loc_hailstone_spire",
+      "present_characters": [
+        "char_tomasin_fenwick",
+        "char_gretka_sootbraid",
+        "char_bramwell_holt",
+        "char_ysolde_bracken",
+        "char_nessa_hearthwright",
+        "char_marenka_doss"
+      ],
+      "focalization": "char_tomasin_fenwick",
+      "entry_states": {
+        "char_tomasin_fenwick": "Holding the newly ground quartz prism poised above Gretka's cooling gold-brazed gimbal as the last sliver of solstice sun touches the western ridge.",
+        "char_gretka_sootbraid": "Gripping the heavy counterweighted lens-ring crank against howling gale wind.",
+        "char_bramwell_holt": "Holding the narrow stone landing below the octagonal roof against Kettrel sappers climbing with crowbars.",
+        "char_marenka_doss": "Standing on the snowy ridge edge below, watching the final minutes of sunset tick down on her brass chronometer.",
+        "char_ysolde_bracken": "Cresting the upper snowline with Brackenfold scouts raising long cedar watch-horns.",
+        "char_nessa_hearthwright": "Marching beside Ysolde leading twenty reformist dwarven crossbowmen into firing line."
+      },
+      "exit_states": {
+        "char_tomasin_fenwick": "Bathed in a towering golden shaft of survey light cutting cleanly across Siltgate, Brackenfold, and Barrowkiln moments before nightfall.",
+        "char_gretka_sootbraid": "Leaning breathless against the humming gold-brazed gimbal, tears freezing on her soot-dark cheeks.",
+        "char_bramwell_holt": "Lowering his hatchet in quiet relief as Kettrel sappers fall back beneath highland arrows and dwarven bolts.",
+        "char_ysolde_bracken": "Sounding Brackenfold's cedar-horns in triumphant three-realm answer across the peaks.",
+        "char_nessa_hearthwright": "Covering the snowline with steady crossbow steel as her cousin's beacon illuminates the mountains.",
+        "char_marenka_doss": "Snapping her pocket-chronometer shut beneath the golden beam and calmly ordering tactical retreat."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-10-02-b1",
+          "summary": "Silence holds for one fragile heartbeat atop Hailstone Spire as Tomasin slides the quartz prism cleanly into Gretka's gold-brazed gimbal while below on the outer steps, Bramwell parries two Kettrel sappers with disciplined non-lethal strikes.",
+          "sensory_access": "Crisp crystalline click of quartz seating into gold-welded brass; clash of iron crowbars against highland hatchet on icy steps below; howling gale straining the octagonal stones.",
+          "dialogue_plan": "Tomasin whispers the final three-degree trim; Gretka grits her teeth and leans her entire dwarven shoulders into the frozen counterweight crank.",
+          "minds_delta": {
+            "first_order": "Tomasin feels the prism catch the exact red-gold sliver of winter dusk and knows the optical geometry is dead true.",
+            "second_order": "Gretka feels her melted gold guild-ring hold solid under colossal wind torque without a hair of give.",
+            "third_order": "Bramwell hears the counterweight gears begin to turn overhead and knows he only needs to hold the stone step thirty seconds longer."
+          },
+          "wmn_patches": [
+            "obj_meridian_lantern: W=Seated cleanly inside Hailstone Spire's gold-brazed gimbal; M=Inanimate; N=Completes the season-long craft arc.",
+            "char_bramwell_holt: W=Holds the narrow outer spire landing against sappers until the lens locks; M=Unbreakable resolve; N=Fulfills his Cairn-Watch oath."
+          ],
+          "implicit_facts_planted": [
+            "The solstice beam splits cleanly through three faceted tower louvers aimed south toward Siltgate, west toward Brackenfold, and east toward Barrowkiln."
+          ]
+        },
+        {
+          "beat_id": "sc-10-02-b2",
+          "summary": "The counterweight latches home; a towering, laser-clean shaft of warm golden survey light erupts across the winter storm clouds, painting three separate horizons in unmistakable solstice radiance just moments before dusk falls.",
+          "sensory_access": "Deep resonant chime vibrating through ancient limestone; blinding warm amber light cutting flat through swirling white snow; stunned silence washing over sappers and defenders alike.",
+          "dialogue_plan": "Gretka lets out a fierce, quiet laugh of craftsman's wonder; Tomasin exhales softly, whispering Seraiah's name toward the southern fog.",
+          "minds_delta": {
+            "first_order": "Tomasin knows the Three-Realm Charter is legally sealed across all three horizons before sunset; Kettrel's annexation clause is dead.",
+            "second_order": "Marenka Doss checks her chronometer against the golden shaft overhead and concedes instantly that surface legal conquest has failed.",
+            "third_order": "Gretka realizes Barrowkiln's elders looking up from the valley vents can no longer pretend Kettrel owns the mountain passes."
+          },
+          "wmn_patches": [
+            "loc_hailstone_spire: W=Projects the legal golden solstice beam across Siltgate, Brackenfold, and Barrowkiln; M=Inanimate; N=Defeats Kettrel's winter annexation deadline.",
+            "char_tomasin_fenwick: W=Stands atop the blazing survey tower; M=Awe-struck humility mixed with deep longing for fallen Odrin and distant Seraiah; N=Steps fully into quiet civic leadership."
+          ],
+          "implicit_facts_planted": [
+            "The southern survey ray travels clear above the valley storm layer directly toward Alderford Abbey's spire in Siltgate."
+          ]
+        },
+        {
+          "beat_id": "sc-10-02-b3",
+          "summary": "Deep, resonant Brackenfold cedar-horns boom across the snowline as Reeve Ysolde's rangers and Nessa Hearthwright's dwarven crossbowmen crest the ridge in clean golden light; stone-faced Marenka Doss refuses needless slaughter and signals orderly Kettrel retreat.",
+          "sensory_access": "Low wooden rumble of highland cedar-horns echoing off canyon peaks; crisp metallic click of twenty dwarven crossbows locking onto the ridge; brass bugle sounding Kettrel withdrawal.",
+          "dialogue_plan": "Ysolde hails Bramwell across the snowline; Doss delivers one crisp, unsentimental retreat order while already pivoting her mind to her subterranean fallback.",
+          "minds_delta": {
+            "first_order": "Doss sees that holding a wrecked gorge against unified highland bows and dwarven crossbows wastes engineers she needs beneath the mountains.",
+            "second_order": "Ysolde and Nessa see the glowing beam and know the Three-Coin Oath has just become living law.",
+            "third_order": "Doss looks up at Tomasin's tiny silhouette atop the glowing tower, acknowledging him quietly as a worthy adversary before turning back toward Barrowkiln's lower valleys."
+          },
+          "wmn_patches": [
+            "char_ysolde_bracken: W=Relieves the spire pass alongside Nessa's reformist crossbowmen; M=Fierce coalition triumph; N=Secures Rime-Saddle Pass for the united Old March.",
+            "char_marenka_doss: W=Sounds disciplined Kettrel retreat from the gorge; M=Stone-faced respect paired with cold strategic pivot; N=Moves immediately to activate the subterranean Barrowkiln contingency."
+          ],
+          "implicit_facts_planted": [
+            "Doss instructs her telegraph clerk during withdrawal to transmit one brief code-phrase to Chief Sapper Vorn beneath Barrowkiln: 'Surface closed; commence Deep Gauge.'"
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Tomasin Fenwick: Seat on three... two... brass held! Crank the counterweight, Gretka, the sun is kissing the peak!",
+        "Gretka Sootbraid: Hold, you stubborn gold ring, hold! There - latch caught! Look at that beam cut the clouds!",
+        "Bramwell Holt: Step back, sapper! Hear those cedar-horns on the crest? Your winter pass just closed!",
+        "Ysolde Bracken: Brackenfold stands on the ridge! Crossbows forward, Nessa - hold fire unless they raise steel!",
+        "Nessa Hearthwright: Look at that light, Reeve. Three valleys lit clean before dusk.",
+        "Marenka Doss: Recall the climbing squad. Leave the wrecked plow. Send one wire down to the deep quarry siding: Surface closed; commence Deep Gauge."
+      ]
+    },
+    {
+      "scene_id": "sc-10-03",
+      "episode_id": "ep-10",
+      "primary_event": "ev-10-03",
+      "location_id": "loc_siltgate_citadel",
+      "present_characters": [
+        "char_seraiah_fenwick",
+        "char_peder_tallow"
+      ],
+      "focalization": "char_seraiah_fenwick",
+      "entry_states": {
+        "char_seraiah_fenwick": "Standing at her lock-house vantage peering northward into thick winter fog over Siltgate while Tallow's hired guards patrol the damp canal quays.",
+        "char_peder_tallow": "Pacing Siltgate's timber dock beside Kettrel-hired guards, awaiting sunset confirmation that Hailstone Spire stayed dark so his rail shares vest."
+      },
+      "exit_states": {
+        "char_seraiah_fenwick": "Standing triumphantly beside the ringing brass bell as canal lock-keepers flood the central basin, reclaiming Alderford Locks for the united Old March.",
+        "char_peder_tallow": "Trapped on the narrow stone mole with his hired garrison surrounded by churning floodwater, furiously clutching his remaining hidden leverage."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-10-03-b1",
+          "summary": "Minutes before dark in dense river mist, a clean razor-shaft of warm golden light pierces the upper cloud deck and strikes the ancient limestone spire of Alderford Abbey dead center, visible to every bargeman on Siltgate's docks.",
+          "sensory_access": "Thick damp river fog suddenly pierced by a crisp golden line; collective gasp rising from hundreds of huddled canal workers; shimmering amber reflection trembling across dark water.",
+          "dialogue_plan": "Tallow stammers incredulously that it is merely sunset glare; Seraiah laughs brightly, naming her brother's unmistakable survey precision.",
+          "minds_delta": {
+            "first_order": "Seraiah knows immediately that Tomasin is alive, the beacon holds legal force, and Alderman Tallow's Kettrel annexation contract just turned to worthless ash.",
+            "second_order": "Tallow realizes every river-guild master watching the abbey spire now knows Kettrel lost the solstice pass.",
+            "third_order": "Seraiah knows Siltgate's hesitant lock-keepers were waiting for one undeniable legal sign before moving openly against Tallow's hired garrison."
+          },
+          "wmn_patches": [
+            "loc_siltgate_citadel: W=Alderford Abbey catches the golden solstice beam from Hailstone Spire; M=Civic awe breaking civic fear; N=Triggers Siltgate's lowland uprising."
+          ],
+          "implicit_facts_planted": [
+            "Seraiah pre-arranged exact sluice-wheel signals with six senior lock-keepers along both canal banks during her days under watch."
+          ]
+        },
+        {
+          "beat_id": "sc-10-03-b2",
+          "summary": "Seraiah pries her hidden brass spanner from beneath the third stair-plank, bolts out past her startled guard onto the timber bell-walk, and hauls the lock-keepers' brass alarm bell with both hands.",
+          "sensory_access": "Deep, joyful boom of heavy bronze rolling over canal fog; splintering wood as dockworkers kick loose Tallow's guard barricades; shouts echoing cleanly from pier to pier.",
+          "dialogue_plan": "Seraiah rings out clear canal-shift orders - upper sluices wide, lower mitre-gates sealed - turning municipal infrastructure into a bloodless cage.",
+          "minds_delta": {
+            "first_order": "Seraiah executes a completely bloodless civic takeover using water physics rather than street slaughter.",
+            "second_order": "Tallow's Kettrel-hired guards realize the entire river-quarter has turned against them simultaneously and hesitate to fire into their own neighbors.",
+            "third_order": "Tallow realizes Seraiah was never passive hostage bait; she used his own arrest to map every guard shift on his pier."
+          },
+          "wmn_patches": [
+            "char_seraiah_fenwick: W=Breaks house arrest and leads Siltgate's lock-keepers in opening the upper flood sluices; M=Exhilarated civic triumph; N=Establishes her as a lowland pillar of the coalition."
+          ],
+          "implicit_facts_planted": [
+            "Even as his hired garrison is surrounded, Alderman Tallow slips a small red wax-sealed receipt into his inner fur lining."
+          ]
+        },
+        {
+          "beat_id": "sc-10-03-b3",
+          "summary": "Roaring canal water surges into Alderford's central basin, isolating Alderman Tallow and his hired guards onto the center stone mole with every gangplank raised; Seraiah steps to the quay edge, looking north toward the golden ray with steady pride.",
+          "sensory_access": "Churning foam surging cleanly against stone quays; heavy timber gangplanks hoisting upward on greased pulleys; golden solstice beam fading softly into deep winter starlight.",
+          "dialogue_plan": "Seraiah informs cornered Tallow coolly that Siltgate's council will inspect his ledgers at sunrise; Tallow whispers a bitter, chilling hint that surface gates no longer matter.",
+          "minds_delta": {
+            "first_order": "Tallow accepts his surface toll monopoly is finished yet comforts himself knowing Lord-Founder Munn's subterranean deal beneath Barrowkiln has already been paid.",
+            "second_order": "Seraiah notices an odd, venomous flicker of relief in Tallow's eyes even as he stands trapped on the flooded pier.",
+            "third_order": "Tallow believes these provincial bridge-tenders think winning a mountain sunset ends Kettrel's reach, completely blind to what drills beneath the chalk."
+          },
+          "wmn_patches": [
+            "char_peder_tallow: W=Trapped on the flooded central stone mole with his Kettrel garrison; M=Humiliated fury layered over dark subterranean spite; N=Transitions his treason into Season 2's mystery.",
+            "loc_siltgate_citadel: W=Alderford Locks reclaimed cleanly by free river-guilds; M=Restored civic pride; N=Secures the southern anchor of the Old March."
+          ],
+          "implicit_facts_planted": [
+            "Tallow's parting remark hints that iron does not always need a surface bridge to cross a border."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Peder Tallow: Mere winter glare off low cloud! Keep those muskets raised - dusk settles in four minutes and my shares vest at dark!",
+        "Seraiah Fenwick: That is not cloud glare, Alderman. That is my brother's survey line hitting Alderford Abbey dead plumb from eighty miles north.",
+        "Seraiah Fenwick: Upper gates wide! Drop the southern mitre-pins and haul every gangplank clear of the mole!",
+        "Peder Tallow: Stop that bell! Guards, clear those insolent lock-men off the capstans!",
+        "Seraiah Fenwick: Save your breath. You have twelve feet of river water on four sides and three hundred dockworkers waiting to audit your dynamite manifests at dawn.",
+        "Peder Tallow: Ring your little brass bell, Miss Fenwick. Celebrate your wooden gates. Smarter men than your brother already bought the rock beneath your mountains."
+      ]
+    },
+    {
+      "scene_id": "sc-10-04",
+      "episode_id": "ep-10",
+      "primary_event": "ev-10-04",
+      "location_id": "loc_hailstone_spire",
+      "present_characters": [
+        "char_tomasin_fenwick",
+        "char_bramwell_holt",
+        "char_gretka_sootbraid",
+        "char_marenka_doss"
+      ],
+      "focalization": "char_tomasin_fenwick",
+      "entry_states": {
+        "char_tomasin_fenwick": "Standing in quiet falling snow atop Hailstone Spire beneath the warm blazing Meridian Lantern, holding Odrin Pemble's folded weathered archivist cloak.",
+        "char_bramwell_holt": "Standing bareheaded beside Tomasin with his restored bronze Cairn-Watch clasp gleaming faintly in golden lantern light.",
+        "char_gretka_sootbraid": "Resting one soot-blackened hand gently on the warm gold-brazed brass plinth, grieving their eldest companion.",
+        "char_marenka_doss": "Far below in deep subterranean galleries beneath neutral Barrowkiln, arriving beside her chief engineer and an enormous iron steam-bore drill."
+      },
+      "exit_states": {
+        "char_tomasin_fenwick": "Laying Odrin's cloak respectfully beneath the warm summit beacon beside Bramwell and Gretka, believing the winter road is safe.",
+        "char_bramwell_holt": "Gazing out across three illuminated border realms with hard-won brotherhood and solemn vigilance.",
+        "char_gretka_sootbraid": "Honoring Odrin silently beside the golden beam, unaware of iron cutter-teeth screaming deep beneath her homeland's limestone.",
+        "char_marenka_doss": "Watching the massive subterranean steam-bore drill breach Barrowkiln's virgin limestone while her chief engineer unrolls stolen dwarven aqueduct blueprints stamped cleanly with Alderman Peder Tallow's red wax seal."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-10-04-b1",
+          "summary": "In gentle windless snow atop Hailstone Spire, Tomasin, Bramwell, and Gretka fold Odrin Pemble's weathered archivist cloak neatly at the base of the warm blazing beacon, sharing quiet, grounded remembrance of the frail clerk who bound them together.",
+          "sensory_access": "Soft steady hum of the blazing golden lantern; dry snowflakes melting gently into warm wool; vast starry silence stretching cleanly over Siltgate, Brackenfold, and Barrowkiln.",
+          "dialogue_plan": "Sparse, deeply human tribute passing among the three survivors, honoring ordinary craft, honesty, and forgiveness without inflated rhetoric.",
+          "minds_delta": {
+            "first_order": "Tomasin feels bittersweet peace: four suspicious strangers arrived here as one true fellowship, though at an aching cost.",
+            "second_order": "Bramwell knows Tomasin still worries about Seraiah's fate south in Siltgate and quietly pledges they ride back down to Alderford together at first light.",
+            "third_order": "Gretka senses Tomasin still thinks of himself as an ordinary municipal bridge-inspector, blind to the fact that three realms now look to him as their conscience."
+          },
+          "wmn_patches": [
+            "char_tomasin_fenwick: W=Lays Odrin's cloak beneath the lit Meridian Lantern; M=Bittersweet serenity and grounded stewardship; N=Closes Season 1's surface road arc.",
+            "char_bramwell_holt: W=Pledges to escort Tomasin south to Siltgate at dawn; M=Deep fraternal loyalty; N=Cements the surviving triad for Season 2."
+          ],
+          "implicit_facts_planted": [
+            "Tomasin places Odrin's small brass archivist seal-stamp safely inside his own survey satchel."
+          ]
+        },
+        {
+          "beat_id": "sc-10-04-b2",
+          "summary": "Hard cut from silent alpine gold into pitch-dark subterranean heat deep beneath neutral Barrowkiln: blinding boiler furnaces ignite inside a hidden timbered tunnel as a massive iron steam-bore drill winds up to deafening pressure.",
+          "sensory_access": "Sudden deafening metallic scream of spinning steel cutter-heads; choke of coal smoke and pulverized chalk dust; shuddering vibration cracking virgin limestone walls.",
+          "dialogue_plan": "Doss steps calmly out of tunnel shadow beside her chief sapper, confirming full steam pressure and target aquifer bearing with surgical composure.",
+          "minds_delta": {
+            "first_order": "Doss views the surface defeat without bitterness; if three realms lock the winter ridge by charter, Kettrel will simply sever Barrowkiln's deep water spine beneath every map.",
+            "second_order": "Doss's chief engineer confirms the subterranean grade requires zero winter daylight and answers to no solstice beacon.",
+            "third_order": "Doss knows the Old March leaders celebrating beneath golden light tonight believe their stone walls stand unbreached."
+          },
+          "wmn_patches": [
+            "char_marenka_doss: W=Oversees subterranean steam-bore launch beneath Barrowkiln's Chalk-Holds; M=Cold, patient strategic brilliance; N=Launches Season 2's underground aqueduct war."
+          ],
+          "implicit_facts_planted": [
+            "The tunnel sits directly beneath Barrowkiln's clean drinking cisterns, far below dwarven outer watch-posts."
+          ]
+        },
+        {
+          "beat_id": "sc-10-04-b3",
+          "summary": "As iron teeth chew violently through virgin Barrowkiln limestone toward the dwarven aqueducts, Doss's chief engineer unrolls a detailed deep-quarry blueprint across an iron workbench, revealing in sharp close-up Alderman Peder Tallow's gleaming red wax seal stamped cleanly beside Lord-Founder Calderick Munn's foundry cipher.",
+          "sensory_access": "Screaming grind of steel biting chalk; pale limestone powder raining onto parchment; crisp red wax seal catching harsh furnace glare before slamming to black.",
+          "dialogue_plan": "One surgical final line from Marenka Doss naming the deeper campaign ahead.",
+          "minds_delta": {
+            "first_order": "Doss confirms that Tallow's stolen deep-quarry blueprints match the exact limestone fault-lines into Barrowkiln's main aqueduct.",
+            "second_order": "The chief engineer verifies that Lord-Founder Munn authorized full foundry reserves for this deep gauge line months before Siltgate's toll-arch fell.",
+            "third_order": "The audience recognizes what Tomasin, Bramwell, and Gretka cannot yet suspect: saving the surface road merely triggered Kettrel's true subterranean siege."
+          },
+          "wmn_patches": [
+            "fac_smelter_crown_kettrel: W=Breaches virgin Barrowkiln limestone using Tallow's red wax-sealed aqueduct blueprints; M=Unrelenting industrial expansion; N=Delivers the chilling Season 1 finale cliffhanger into Season 2."
+          ],
+          "implicit_facts_planted": [
+            "Alderman Peder Tallow traded stolen Barrowkiln subterranean aqueduct charts directly to Lord-Founder Calderick Munn's foundry ministry.",
+            "Season 2 opens with Barrowkiln's deep aquifers under imminent steam-bore threat."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        "Tomasin Fenwick: Fold the collar clean. He hated crooked margins. He would want the wool dry under the light.",
+        "Gretka Sootbraid: Sixty-four years old, broken ribs, and he out-heaved fifty tons of Kettrel iron with bare palms. Not bad for a lowland ink-clerk.",
+        "Bramwell Holt: Three realms are awake tonight, Tomasin. At sunrise we ride back south to Alderford and bring your sister home.",
+        "Tomasin Fenwick: She probably already has the locks sorted out without me. Still... I want to see the bridge piers standing.",
+        "Marenka Doss: Boiler at full head, Chief Sapper. Check your bearing against the Alderman's red-sealed quarry sheet.",
+        "Marenka Doss: They won their surface road until spring thaw. Engage the cutters. Let us see how long stone holds when iron takes the deep gauge."
+      ]
+    }
+  ]
+}

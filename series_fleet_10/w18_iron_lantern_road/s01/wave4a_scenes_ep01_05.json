@@ -1,0 +1,3110 @@
+{
+  "scenes": [
+    {
+      "scene_id": "sc-01-01",
+      "episode_id": "ep-01",
+      "primary_event": "ev-01-01",
+      "location_id": "loc_siltgate_citadel",
+      "present_characters": [
+        "char_tomasin_fenwick",
+        "char_odrin_pemble"
+      ],
+      "focalization": "char_tomasin_fenwick",
+      "entry_states": {
+        "char_tomasin_fenwick": "Suspended in a hemp bosun's chair beneath Siltgate's seven arches conducting routine dawn mortar inspection.",
+        "char_odrin_pemble": "Fleeing the treaty-barge yard with the stolen, fractured Meridian Lantern concealed under his wool cloak.",
+        "obj_meridian_lantern": "Cracked brass housing, weak ember flicker exposed to river fog."
+      },
+      "exit_states": {
+        "char_tomasin_fenwick": "Standing in the Bridgewrights' loft holding the fractured Meridian Lantern, shaken by proof of Kettrel's solstice annexation plot.",
+        "char_odrin_pemble": "Committed to open treason against Alderman Tallow, pressing Tomasin to move before toll-wardens seal the docks.",
+        "obj_meridian_lantern": "Unwrapped on Tomasin's drafting bench, collar hairline widening in damp river air."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-01-01-b1",
+          "summary": "Tomasin taps centuries-old pier mortar from his bosun's chair until a black Kettrel steam-barge slices through dawn fog and scrapes stone from the pier without slowing.",
+          "sensory_access": "Cold river mist soaking wool cuffs; rhythmic brass plumb-bob taps on damp limestone; sudden hiss of coal steam and screech of iron prow shearing wet ashlar.",
+          "dialogue_plan": "Tomasin calls a calm warning down to the barge pilot using precise bridge-clearance terms; the pilot ignores him completely, establishing imperial indifference to local craft.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Kettrel's steam-barges are no longer merely trading through Siltgate; they treat our masonry piers as disposable obstacles."
+            },
+            {
+              "order": 2,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes the Kettrel barge pilot knows the pier overhang is narrow and simply does not care about Siltgate bridge tolls or repairs."
+            },
+            {
+              "order": 3,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Siltgate's aldermen assume Kettrel will keep paying maintenance tariffs while Kettrel's engineers assume lowlanders are too timid to enforce pier law."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "loc_siltgate_citadel",
+              "axis": "W",
+              "patch": "Fresh iron gouge carved across the third river-arch pier."
+            },
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "M",
+              "patch": "Routine civic diligence sharpens into quiet alarm over Kettrel's river aggression."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Tomasin reads masonry load-bearing stress by touch and sound alone.",
+            "Kettrel iron hulls run heavier and deeper than Old March wooden barges."
+          ]
+        },
+        {
+          "beat_id": "sc-01-01-b2",
+          "summary": "Hauling himself into the Bridgewrights' loft to log the pier scar, Tomasin finds breathless archivist Odrin Pemble unwrapping the fractured Meridian Lantern on his drafting table.",
+          "sensory_access": "Smell of pine-tar, chalk dust, and wet ink; sharp rattle of Odrin's shallow breathing; pale amber pulse leaking through a jagged brass seam.",
+          "dialogue_plan": "Odrin speaks in hurried statutory precision while Tomasin instinctively inspects the quartz prism seating before absorbing the political treason.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_odrin_pemble",
+              "belief": "Only an honest municipal surveyor without political debts can be trusted to see the cracked housing for what it is."
+            },
+            {
+              "order": 2,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes frail Odrin is terrified of someone inside Siltgate's own Toll-Hall, not just Kettrel barge crews."
+            },
+            {
+              "order": 3,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes Alderman Tallow assumes Odrin's past obedience makes him too cowed to ever touch a treaty-barge."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "obj_meridian_lantern",
+              "axis": "W",
+              "patch": "Placed onto Tomasin's Bridgewrights' loft drafting table."
+            },
+            {
+              "entity": "char_odrin_pemble",
+              "axis": "N",
+              "patch": "Initiates active treason against Alderman Peder Tallow."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Odrin clutches a separate wax-sealed oilskin satchel against his ribs even while unwrapping the lantern.",
+            "The Meridian Lantern is wrapped in aged vellum covered in faint blank margins."
+          ]
+        },
+        {
+          "beat_id": "sc-01-01-b3",
+          "summary": "Odrin lays out the Old Concord winter-beacon clause: if Hailstone Spire stays dark at winter solstice dusk, Kettrel legally annexes the passes with Alderman Tallow's collusion.",
+          "sensory_access": "Rustle of dry charter vellum; distant iron bells tolling wharf curfew; heat from the flickering quartz prism warming Tomasin's cold knuckles.",
+          "dialogue_plan": "Tomasin pushes back with modest disbelief that a clerk and a bridge-inspector can outmaneuver an alderman; Odrin counters with dry gallows clarity about honest witnesses.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_tomasin_fenwick",
+              "belief": "If Tallow keeps the lantern hidden until solstice dusk, Siltgate loses its northern road without a single sword drawn."
+            },
+            {
+              "order": 2,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes Tomasin's civic conscience will override his reluctance once he sees the exact legal mechanics of annexation."
+            },
+            {
+              "order": 3,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Odrin thinks Tomasin is braver and steadier than a municipal mortar-tapper truly is."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "N",
+              "patch": "Thrust from bridge inspection into custodian of the solstice survey lantern."
+            },
+            {
+              "entity": "char_odrin_pemble",
+              "axis": "M",
+              "patch": "Desperate secrecy resolves into quiet commitment to see the road charter upheld."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Meridian light is calibrated survey optics tied to legal sovereignty, never spellcraft.",
+            "Alderman Tallow has been quietly clearing Kettrel shipping paperwork for months."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "Four inches off the cutwater! You shaved two hundred years of dressed stone off pier three, and you never even throttled your boiler!"
+        },
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "Save your chalk for the mortar log, Master Fenwick. Alderman Tallow already signed off the repair ledger as normal seasonal scour."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "Water does not carve iron-oxide grooves six feet above low tide, Keeper Pemble. What did you wrap in your coat?"
+        },
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "The solstice survey lamp for Hailstone Spire, lifted from a Kettrel treaty-barge ten minutes before they could drop it in the deep channel."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "The brass collar is split right along the thread seam. If damp gets inside that quartz bed, the ember dies before we cross the canal."
+        },
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "Clause Seven of the Old Concord, Master Fenwick: an unlit winter beacon surrenders the high passes as unclaimed waste. An empire fears an accurate footnote far more than a cavalry charge, provided someone lives to carry the glass north."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "I hang from hemp ropes checking hairline cracks. You need a magistrate, not a bridge-surveyor."
+        },
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "Every magistrate in Siltgate holds Kettrel scrip. You are the last man on these arches who still measures plumb."
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-01-02",
+      "episode_id": "ep-01",
+      "primary_event": "ev-01-02",
+      "location_id": "loc_siltgate_citadel",
+      "present_characters": [
+        "char_tomasin_fenwick",
+        "char_odrin_pemble",
+        "char_bramwell_holt"
+      ],
+      "focalization": "char_bramwell_holt",
+      "entry_states": {
+        "char_tomasin_fenwick": "Escorting wheezing Odrin out of the Bridgewrights' loft with the lantern slung in a canvas survey sack.",
+        "char_odrin_pemble": "Carrying an archaic magistrate release writ tucked inside his sleeve.",
+        "char_bramwell_holt": "Locked inside Siltgate's damp river-gaol awaiting debt transfer."
+      },
+      "exit_states": {
+        "char_bramwell_holt": "Free on the rubble-strewn toll-docks, stepping between Kettrel dragoons and beaten dockworkers, bound reluctantly as escort.",
+        "char_tomasin_fenwick": "Witnessing Siltgate's southern toll-arch reduced to rail-grade rubble and relying on Bramwell's street-level tactical instincts.",
+        "char_odrin_pemble": "Secured under Bramwell's grudging protection despite the warden's palpable disdain for Siltgate clerks."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-01-02-b1",
+          "summary": "Kettrel blasting charges detonate beneath Siltgate's southern toll-arch to level railway grade, showering the guild-quarter in limestone dust as Tomasin drags Odrin toward the river-gaol.",
+          "sensory_access": "Chest-rattling boom of black powder; sharp acrid sulfur; rain of pulverized mortar dust whitening wet cobbles and wool cloaks.",
+          "dialogue_plan": "Tomasin shouts load-bearing warnings as arch ribs buckle; Odrin insists they cannot pass the flooded fens without one specific prisoner from the river-cells.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Kettrel is done pretending to wait for municipal votes; they are carving their grade right through Siltgate's foundation."
+            },
+            {
+              "order": 2,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes neither he nor Tomasin will survive two miles beyond the gate without a hardened frontier warden."
+            },
+            {
+              "order": 3,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Kettrel rail-surveyors expect panicked citizens to lock their shutters rather than notice an old clerk slipping into the gaol."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "loc_siltgate_citadel",
+              "axis": "W",
+              "patch": "Southern toll-arch collapsed into graded rubble for Kettrel rail entry."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Kettrel surveyors placed blasting pins days earlier with municipal access.",
+            "Odrin prepared the release writ before ever climbing to Tomasin's loft."
+          ]
+        },
+        {
+          "beat_id": "sc-01-02-b2",
+          "summary": "Inside the damp river-gaol, Odrin slaps an archaic sealed court writ onto the turnkey's desk to free disgraced Cairn-Watch warden Bramwell Holt, who greets Odrin with glacial contempt.",
+          "sensory_access": "Stench of brackish bilge and rusted iron bars; dry crack of brittle red wax breaking; scrape of Bramwell's worn highland boots on slime-slick flagstones.",
+          "dialogue_plan": "Odrin speaks with stiff, guilty formality; Bramwell slices through bureaucratic phrasing with clipped highland suspicion, refusing to owe a Siltgate ledger-man a single mile.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_bramwell_holt",
+              "belief": "Any Siltgate archivist holding an old writ wants cheap meat to absorb arrows while he hides behind ink."
+            },
+            {
+              "order": 2,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes Bramwell hates every Siltgate clerk on sight and would strangle him if he knew who signed his court-martial ledger."
+            },
+            {
+              "order": 3,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes Odrin expects a desperate debtor to jump gratefully at freedom without asking what dirty errand comes attached."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_bramwell_holt",
+              "axis": "W",
+              "patch": "Released from Siltgate river-gaol into the chaotic wharf district."
+            },
+            {
+              "entity": "char_bramwell_holt",
+              "axis": "M",
+              "patch": "Coiled bitterness toward lowland bureaucrats confronts immediate street chaos."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Bramwell's wool cloak still bears the faded stitch-marks where his Cairn-Watch bronze pin was torn off.",
+            "Odrin avoids meeting Bramwell's eyes whenever the word 'ledger' is spoken."
+          ]
+        },
+        {
+          "beat_id": "sc-01-02-b3",
+          "summary": "Walking away down the rubble-choked quay, Bramwell halts when iron-shod Kettrel dragoons club unarmed canal dockworkers trying to haul injured masons off the rail grade; he wades in with a timber pike-shaft.",
+          "sensory_access": "Thud of iron batons on wet wool; cries of panicked barge-hands; crisp snap as Bramwell hooks a dragoon's knee with a boat-hook and pulls a wounded mason clear.",
+          "dialogue_plan": "Bramwell barks tight tactical sightlines to Tomasin and Odrin, taking charge of their exit route purely because leaving unarmed workers to dragoons violates his bedrock code.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_bramwell_holt",
+              "belief": "Lowland clerks are rotten, yet soldiers who beat unarmed haulers in the street deserve broken shins."
+            },
+            {
+              "order": 2,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Bramwell's cynical shell hides a fierce, reflexive loyalty to ordinary working people."
+            },
+            {
+              "order": 3,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes Tomasin expects him to play a ruthless hired blade, unaware he only stepped back because he cannot stomach bullies in uniform."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_bramwell_holt",
+              "axis": "M",
+              "patch": "Dormant frontier honor rekindles into protective action."
+            },
+            {
+              "entity": "char_bramwell_holt",
+              "axis": "N",
+              "patch": "Commits to escorting Tomasin and Odrin out of the locked-down docks."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Bramwell disables dragoons non-lethally with leverage and terrain rather than wild slaughter.",
+            "Kettrel dragoons wear distinctive iron-studded boot heels that ring sharply on cobbles."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "Magistrate's Road-Warrant, article fourteen. Unexpired, counter-sealed, and legally binding on the river turnkey. Release Warden Holt at once."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Not a warden. You ink-fingers stripped that word off my cloak ten winters ago. Keep your wax."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "They just blasted the southern toll-arch flat to lay iron rail. If you stay in this cellar, the flood-gate above us shifts two inches and drowns the lower tier."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Then I walk out the north quay alone. I am not bleeding on wet gravel for a Siltgate ledger-clerk."
+        },
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "Walk ten paces into the fog and see who is clearing the stone out there, Master Holt. Then tell me whose boots you prefer."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Stay behind the salt barrels, clerk! Drop your sack low, surveyor. Three steel-caps on the left pier, blind on the smoke side. Move on my shoulder!"
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "You came back for the dock-hand."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "I came back because you two run like wet sheep. Shut up and follow the low wall."
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-01-03",
+      "episode_id": "ep-01",
+      "primary_event": "ev-01-03",
+      "location_id": "loc_siltgate_citadel",
+      "present_characters": [
+        "char_gretka_sootbraid",
+        "char_tomasin_fenwick",
+        "char_bramwell_holt",
+        "char_odrin_pemble"
+      ],
+      "focalization": "char_gretka_sootbraid",
+      "entry_states": {
+        "char_gretka_sootbraid": "Furious at the dockside customs shed as Kettrel officers impound her guild brass fittings.",
+        "char_tomasin_fenwick": "Clutching the cracked Meridian Lantern while Bramwell guides them toward the flooded north slipway.",
+        "obj_meridian_lantern": "Hairline crack gaping in the brass collar as river mist seeps in."
+      },
+      "exit_states": {
+        "char_gretka_sootbraid": "Abandons her seized stock, seals the lantern collar with hot lead, and wades onto the fog-bound Sunken Causeway with three strangers.",
+        "obj_meridian_lantern": "Temporarily sealed with soft lead against marsh damp, holding its ember alive.",
+        "char_bramwell_holt": "Guiding three mismatched civilians onto the submerged causeway stones under cover of mist."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-01-03-b1",
+          "summary": "Kettrel customs agents lock iron chains over Gretka Sootbraid's crated brass sluice-fittings; boxed into a narrow chandlery alley as dragoons sweep the wharf, she collides with Bramwell, Tomasin, and Odrin.",
+          "sensory_access": "Metallic clang of seized brass rings; orange glow of a dockside pitch-brazier; hiss of cold spray slapping timber pilings.",
+          "dialogue_plan": "Gretka spits sharp workshop invective at Kettrel customs before spotting the glowing canvas sack in Tomasin's arms and immediately diagnosing a failing joint by ear.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Kettrel is seizing independent brass craft to force every river guild onto cheap foundry iron."
+            },
+            {
+              "order": 2,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes these three frantic humans are carrying a Barrowkiln-ground survey lens they have no idea how to keep from shattering."
+            },
+            {
+              "order": 3,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes this furious dwarven smith thinks lowlanders treat masterwork brass like cheap tin kettles."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_gretka_sootbraid",
+              "axis": "W",
+              "patch": "Cut off from her impounded crates alongside three wanted fugitives."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Gretka recognizes Barrowkiln lens-work immediately from the pitch of the cracked brass.",
+            "Gretka wears a heavy gold master-smith guild ring on her left thumb."
+          ]
+        },
+        {
+          "beat_id": "sc-01-03-b2",
+          "summary": "As Kettrel lanterns sweep the broken gate yards away, Gretka snatches a scrap-lead ladle from the chandler's brazier and pours a swift, precise emergency bead across the lantern's fractured collar.",
+          "sensory_access": "Sharp tang of melted lead fumes; sizzle of hot metal meeting damp brass; intense amber flare as the sealed chamber steadies its quartz ember.",
+          "dialogue_plan": "Gretka talks in blunt metallurgical commands while Bramwell watches the gate sightline; Tomasin holds the frame rock-steady despite blistering heat near his fingers.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Soft lead is disgraceful patchwork, yet it is the only thing keeping this ancient Barrowkiln prism from dying in river fog."
+            },
+            {
+              "order": 2,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes Tomasin has steadier hands under heat than most lowland apprentices, even if he looks terrified."
+            },
+            {
+              "order": 3,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes the dwarven smith thinks she is doing them a single dockside favor rather than realizing Kettrel will arrest her on sight the moment they leave."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "obj_meridian_lantern",
+              "axis": "W",
+              "patch": "Cracked brass collar temporarily sealed with hot lead."
+            },
+            {
+              "entity": "obj_meridian_lantern",
+              "axis": "N",
+              "patch": "Ember survives immersion fog, but soft lead begins a hidden ten-day structural failure clock."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Lead solder cannot withstand prolonged mountain freeze against brass expansion.",
+            "Tomasin absorbs physical discomfort quietly when protecting structural alignment."
+          ]
+        },
+        {
+          "beat_id": "sc-01-03-b3",
+          "summary": "Hearing dragoon whistles seal the landward streets, Gretka curses Kettrel's rail tariffs, grabs her tool-roll, and joins Tomasin, Bramwell, and Odrin wading knee-deep onto the submerged stones of the Sunken Causeway.",
+          "sensory_access": "Icy fen water flooding leather boots; muffled drum of horses overhead on the dry toll-wall; thick white river fog swallowing the four silhouettes.",
+          "dialogue_plan": "Sparse, grim pact born of necessity rather than affection; Gretka makes clear she comes for the brass and to spite Kettrel, not for lowland politics.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Staying on Siltgate docks means a Kettrel cell; walking north with three fools gives my craft a fighting chance."
+            },
+            {
+              "order": 2,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes Providence just handed them the sole brass-fitter capable of keeping the Meridian Lantern alive to Hailstone Spire."
+            },
+            {
+              "order": 3,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes Barrowkiln's elders assume exile broke her spirit, never imagining she would end up carrying an Old Concord beacon back toward their gates."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_gretka_sootbraid",
+              "axis": "W",
+              "patch": "Wades onto the fog-bound Sunken Causeway with Tomasin, Bramwell, and Odrin."
+            },
+            {
+              "entity": "char_gretka_sootbraid",
+              "axis": "N",
+              "patch": "Becomes the indispensable technical custodian of the lantern housing."
+            }
+          ],
+          "implicit_facts_planted": [
+            "The Sunken Causeway sits below ankle-to-knee water at winter tide, masking footprints from cavalry.",
+            "Gretka's tool-roll contains iron pry-bars and brass gauges that will prove decisive on the viaduct."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "You hear that rattle inside your canvas bag, lowlander? That is a Barrowkiln quartz seat grinding against split brass. One damp gust and you are hauling dead glass."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "The thread collar gave way before I got it. Can you bind the seam without shifting the lens plumb?"
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Hold it flat over the brazier lip and do not flinch when the lead spits. Soft solder is filthy work, barely fit for guttering, but it keeps the fog out tonight."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Thirty heartbeats, smith. Boot-studs just turned the fish-market arch. If we miss the low tide slipway, we swim."
+        },
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "Permit me to note, Master Sootbraid, that Kettrel customs has already logged your brass fittings under rebel seizure. Remaining here invites an inconvenient tribunal."
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Keep your tribunals, parchment-bones. Nobody impounds thirty years of honest bronze and sends me home barefoot. Give me the strap."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "The causeway stones drop six inches past the third marker. Step wide to the right."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Stop talking and keep your heels wet. Fog carries voices farther than steel."
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-01-04",
+      "episode_id": "ep-01",
+      "primary_event": "ev-01-04",
+      "location_id": "loc_siltgate_citadel",
+      "present_characters": [
+        "char_peder_tallow",
+        "char_seraiah_fenwick"
+      ],
+      "focalization": "char_peder_tallow",
+      "entry_states": {
+        "char_peder_tallow": "Presiding in velvet robes inside Siltgate's candlelit Toll-Hall as news of Odrin's theft arrives.",
+        "char_seraiah_fenwick": "Closing the evening sluice-valves at Alderford Locks below the Toll-Hall window, unaware her brother has fled."
+      },
+      "exit_states": {
+        "char_peder_tallow": "Hands Tomasin's personal guild map-folio to Inspector-General Marenka Doss's herald and orders silent surveillance on Seraiah Fenwick.",
+        "char_seraiah_fenwick": "Ringed quietly by Tallow's watchers at Alderford Locks, sensing the river-quarter tightening around her."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-01-04-b1",
+          "summary": "Inside Siltgate's paneled Toll-Hall, Alderman Peder Tallow calmly receives Inspector-General Marenka Doss's silent herald, dismissing Odrin's flight as a minor clerical depreciation.",
+          "sensory_access": "Soft scratch of a quill over railway-share contracts; scent of spiced wine and warm tallow wax; distant clank of canal winches through leaded glass.",
+          "dialogue_plan": "Tallow wraps treason in silky civic accounting, presenting Tomasin's confiscated guild map-folio in a velvet pouch as proof of his commercial reliability.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_peder_tallow",
+              "belief": "Giving Kettrel Fenwick's own bridge charts ensures Captain Slen catches the runaways within two days and keeps my railway dividend intact."
+            },
+            {
+              "order": 2,
+              "holder": "char_peder_tallow",
+              "belief": "Believes Odrin Pemble is too frail and guilty to survive winter fog, and believes Doss will respect an alderman who delivers clean intelligence."
+            },
+            {
+              "order": 3,
+              "holder": "char_peder_tallow",
+              "belief": "Believes Doss thinks he is merely a timid provincial middleman, unaware of the deeper Barrowkiln blueprints he still holds in reserve."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_peder_tallow",
+              "axis": "W",
+              "patch": "Transfers Tomasin Fenwick's complete Siltgate guild map-folio to Kettrel's envoy."
+            },
+            {
+              "entity": "char_peder_tallow",
+              "axis": "N",
+              "patch": "Commits irreversibly to Kettrel's northern pursuit logistics."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Tomasin's modern guild folio maps every official bridge and levee road, but omits forgotten pre-imperial drainage stones.",
+            "Tallow keeps a separate locked strongbox bearing red wax seals from Barrowkiln quarry surveys."
+          ]
+        },
+        {
+          "beat_id": "sc-01-04-b2",
+          "summary": "At the arched window overlooking Alderford Locks, Tallow points out Seraiah Fenwick cranking a timber sluice-wheel below, instructing his clerk to keep silent watchers on her around the clock without tipping her off yet.",
+          "sensory_access": "Rush of dark canal water spilling over oak gates; chill breeze curling through the tall window; glint of brass lantern-light on Seraiah's wet forearms.",
+          "dialogue_plan": "Tallow speaks of Seraiah as collateral insurance rather than a threat, displaying aristocratic blindness toward working lock-keepers.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_peder_tallow",
+              "belief": "A devoted older brother will never let his sister sit in custody for the sake of a cracked survey lamp."
+            },
+            {
+              "order": 2,
+              "holder": "char_peder_tallow",
+              "belief": "Believes Seraiah is merely a diligent canal mechanic who will freeze obediently once municipal guards stand outside her lock-house."
+            },
+            {
+              "order": 3,
+              "holder": "char_seraiah_fenwick",
+              "belief": "Sensing two unmarked men loitering by the upstream bollard, suspects Alderman Tallow thinks dock-folk never notice extra boots on their own timber."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_seraiah_fenwick",
+              "axis": "W",
+              "patch": "Placed under covert round-the-clock watch at Alderford Locks."
+            },
+            {
+              "entity": "char_seraiah_fenwick",
+              "axis": "M",
+              "patch": "Sharpens into quiet vigilance as she notices unfamiliar watchers along the towpath."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Seraiah knows every footstep, hull weight, and regular barge-hand along Alderford Locks.",
+            "Tallow intends to weaponize family devotion as soon as pursuit slows."
+          ]
+        },
+        {
+          "beat_id": "sc-01-04-b3",
+          "summary": "Down on the lock-catwalk, Seraiah spots Tomasin's empty bosun's chair swaying unattended under arch three, locks eyes briefly with a shadowed watcher on the embankment, and deliberately turns her winch with cool composure.",
+          "sensory_access": "Creak of empty hemp rope swinging in river fog; crisp metallic click of the lock pawl engaging; steady lap of black water against granite steps.",
+          "dialogue_plan": "A brief, dry exchange between Seraiah and an older lock-hand establishes her sharp dockside wit and refusal to panic under scrutiny.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_seraiah_fenwick",
+              "belief": "Tomasin never leaves a hemp sling hanging unattended past curfew unless something forced him off the arches in a hurry."
+            },
+            {
+              "order": 2,
+              "holder": "char_seraiah_fenwick",
+              "belief": "Believes Alderman Tallow's watchers expect her to run straight to the Bridgewrights' loft and betray where Tomasin went."
+            },
+            {
+              "order": 3,
+              "holder": "char_seraiah_fenwick",
+              "belief": "Believes Tomasin trusts her to keep her head clear and watch the river rather than walk blindly into Tallow's clerks."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_seraiah_fenwick",
+              "axis": "N",
+              "patch": "Marked as hostage bait while silently preparing to monitor Siltgate's canal traffic."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Alderford's brass hydraulic gear-pins sit directly beneath Seraiah's lock-house catwalk."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_peder_tallow",
+          "line": "History charges a dreadful tariff to men who insist on keeping wooden gates in an iron century. Convey my warm compliments to Inspector-General Doss."
+        },
+        {
+          "speaker": "char_peder_tallow",
+          "line": "Inside that velvet sleeve are every drainage survey and bridge elevation Master Fenwick drafted over ten painstaking years. Your Captain Slen will find his shortcuts printed in neat black ink."
+        },
+        {
+          "speaker": "char_peder_tallow",
+          "line": "Do not arrest the sister tonight. Let her turn her wheels under quiet observation. Leverage holds far better interest when it stays warm."
+        },
+        {
+          "speaker": "char_seraiah_fenwick",
+          "line": "Evening, Master Barge-Clerk. Funny how two gentlemen in dry wool coats suddenly love watching winter silt drain at nine o'clock."
+        },
+        {
+          "speaker": "char_seraiah_fenwick",
+          "line": "No, do not pull Tomasin's hemp sling down yet, Old Harl. Let it sway. If my brother left his plumb-bob hanging, he had better business upriver than supper."
+        },
+        {
+          "speaker": "char_seraiah_fenwick",
+          "line": "You can stand six watchers on my towpath, Alderman, and the river still only moves when I draw the brass pin."
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-02-01",
+      "episode_id": "ep-02",
+      "primary_event": "ev-02-01",
+      "location_id": "loc_sunken_causeway",
+      "present_characters": [
+        "char_davorik_slen",
+        "char_tomasin_fenwick",
+        "char_bramwell_holt",
+        "char_gretka_sootbraid",
+        "char_odrin_pemble"
+      ],
+      "focalization": "char_tomasin_fenwick",
+      "entry_states": {
+        "char_davorik_slen": "Riding out of Siltgate inside an iron-plated troop wagon with Tomasin's stolen charts and fresh rail-telegraph orders.",
+        "char_tomasin_fenwick": "Wading through freezing marsh fog with quarreling companions as Kettrel cavalry sweeps the charted high levee."
+      },
+      "exit_states": {
+        "char_tomasin_fenwick": "Leads the fellowship safely past Slen's vanguard via submerged pre-imperial drainage stones and a forgotten pilgrim pier.",
+        "char_bramwell_holt": "Forced to concede grudging practical respect for Tomasin's terrain craft.",
+        "char_davorik_slen": "Sweeps the modern causeway bridges empty, realizing his quarry stepped off the charted grid."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-02-01-b1",
+          "summary": "Inside a jolting iron-plated troop wagon, Captain Davorik Slen sharpens steel caltrops beside clicking telegraph keys, pins a charcoal sketch of the lantern-case over Tomasin's stolen charts, and dispatches dragoons onto the high levee.",
+          "sensory_access": "Rhythmic iron wheel-clatter on cobbles; sharp metallic rasp of whetstone on four-pointed steel; staccato brass ticks of the rail-telegraph.",
+          "dialogue_plan": "Slen issues clipped procedural orders using distances, crossing chokepoints, and boot-pace estimates, displaying zero malice and total precision.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_davorik_slen",
+              "belief": "With the surveyor's own map-folio on my board, every dry crossing between Siltgate and Reedmere is mathematically sealed."
+            },
+            {
+              "order": 2,
+              "holder": "char_davorik_slen",
+              "belief": "Believes disgraced warden Bramwell Holt will push the civilians hard along the firmest dry gravel road to outpace cavalry."
+            },
+            {
+              "order": 3,
+              "holder": "char_davorik_slen",
+              "belief": "Believes his dragoons expect him to show zero hesitation and treat this pursuit as a clean textbook containment exercise."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_davorik_slen",
+              "axis": "W",
+              "patch": "Seals the high levee road and modern Siltgate bridge approaches with mounted dragoons."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Slen carries steel caltrops and relies on modern Siltgate guild surveys.",
+            "Kettrel's rail-telegraph already extends north along the valley approach."
+          ]
+        },
+        {
+          "beat_id": "sc-02-01-b2",
+          "summary": "Knee-deep in marsh fog below the levee, Bramwell, Gretka, and Odrin bicker fiercely over speed and leadership until hoofbeats ring across the stone bridge ahead, proving Kettrel already knows their route.",
+          "sensory_access": "Sucking marsh mud pulling at waterlogged boots; harsh iron hoof-strikes echoing overhead through white fog; Gretka's brass tool-roll clinking softly.",
+          "dialogue_plan": "Bramwell snaps that Odrin's slow wheezing will get them captured; Gretka mocks lowland navigation; Tomasin cuts through by kneeling to feel water current around a mossy post.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_bramwell_holt",
+              "belief": "Someone in Siltgate sold our road map before dawn, and bickering in mud will hand us to mounted dragoons."
+            },
+            {
+              "order": 2,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Bramwell expects to fight or sprint through the ambush because he does not know how ancient marsh drainage bends silt."
+            },
+            {
+              "order": 3,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes the two human lowlanders suspect each other of incompetence while neither remembers who built the stone footings underneath the water."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "M",
+              "patch": "Realizes Tallow likely surrendered his modern guild charts to Kettrel."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Pre-imperial drainage stones sit eighteen inches beneath winter marshwater along forgotten straight sightlines."
+          ]
+        },
+        {
+          "beat_id": "sc-02-01-b3",
+          "summary": "Probing sunken pre-imperial drainage markers with a willow staff, Tomasin leads the silent quartet across a submerged pilgrim pier invisible on modern charts, slipping twenty yards beneath Slen's mounted vanguard.",
+          "sensory_access": "Cold black marshwater lapping waist-high cloaks; faint jingle of Kettrel curb-chains overhead; muffled tap of wood finding solid dressed stone beneath peat.",
+          "dialogue_plan": "Whispered, exact foot-placement calls from Tomasin replace bickering with tense cooperation; once across, Bramwell gives a single curt nod of earned respect.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_tomasin_fenwick",
+              "belief": "My own modern maps were turned against us, so only the older water-craft beneath the mud can keep us free."
+            },
+            {
+              "order": 2,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes Tomasin possesses quiet nerve and genuine field sight that neither sword nor frontier instinct could match here."
+            },
+            {
+              "order": 3,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Slen assumes a bridge-clerk follows only the routes ink-drawn on current guild charts."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "W",
+              "patch": "Advances the fellowship off modern grids across the forgotten pilgrim pier."
+            },
+            {
+              "entity": "char_bramwell_holt",
+              "axis": "M",
+              "patch": "Irritation toward Tomasin softens by a fraction into practical trust."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Odrin's left boot-heel wears unevenly from a slight limp, leaving a distinct mud mark."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_davorik_slen",
+          "line": "Pin the lantern sketch above arch nine. Four adults, one elderly clerk, twenty pounds of wet wool apiece. Ride the high levee at a steady trot and choke every stone span."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Horses on the high stone already. Somebody back in Siltgate handed them dry bearings. We cut east into the reeds or we hang."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "Wait. Look how the weed leans against the silt-bar. That is not soft bottom; that is a pre-imperial pilgrim footing cut straight to the north dike."
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Two feet of freezing marshwater over blind rock? If your guess is off by half an ell, my tool-roll sinks to the clay."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "Tallow has my guild folio, which only shows bridges built since the flood of eighty-four. He does not know the drainage stones we never re-charted. Step where my pole knocks stone."
+        },
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "Remarkable. The old surveyors laid level courses three centuries before Kettrel mined its first seam of coal."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Quiet, clerk. Riders passing twenty yards up-wind. Keep your shoulders under the reed-line and trust the surveyor's stick."
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-02-02",
+      "episode_id": "ep-02",
+      "primary_event": "ev-02-02",
+      "location_id": "loc_sunken_causeway",
+      "present_characters": [
+        "char_gretka_sootbraid",
+        "char_tomasin_fenwick",
+        "char_bramwell_holt",
+        "char_odrin_pemble"
+      ],
+      "focalization": "char_gretka_sootbraid",
+      "entry_states": {
+        "char_gretka_sootbraid": "Sheltering inside a half-drowned marsh watchtower with wet boots and growing concern over the lantern collar.",
+        "obj_meridian_lantern": "Temporarily sealed with hot lead from Siltgate, resting beside a dim peat fire."
+      },
+      "exit_states": {
+        "char_gretka_sootbraid": "Forces the fellowship to detour through Brackenfold toward neutral Barrowkiln for quartz-flux despite facing arrest under her exile warrant.",
+        "obj_meridian_lantern": "Reassembled with a hard ten-day mechanical expiration deadline before winter cold cracks the lead."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-02-02-b1",
+          "summary": "Inside the half-drowned stone watchtower, Gretka spreads clean oilcloth, unscrews the Meridian Lantern's outer shroud, and pries flakes of already-whitening lead solder off the brass lip.",
+          "sensory_access": "Damp peat smoke stinging eyes; drip of rainwater through cracked roof-slates; crisp scrape of Gretka's brass caliper measuring hairline spread.",
+          "dialogue_plan": "Gretka delivers unsentimental metallurgical verdict while Odrin protests that winter solstice leaves no room for detours.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_gretka_sootbraid",
+              "belief": "The marsh cold is already turning soft lead brittle; ten days from now the prism drops straight out of its brass cradle."
+            },
+            {
+              "order": 2,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Gretka is not exaggerating for leverage; her hands treat structural tolerances with the same honesty he brings to bridge stone."
+            },
+            {
+              "order": 3,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes Odrin assumes dwarven craft can be argued with like a municipal committee until it bends to his calendar."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "obj_meridian_lantern",
+              "axis": "N",
+              "patch": "Hard ten-day structural failure clock established on top of the solstice deadline."
+            }
+          ],
+          "implicit_facts_planted": [
+            "True quartz-flux can only be drawn from Barrowkiln's mineral vaults.",
+            "Barrowkiln's neutrality and guild politics complicate any highland approach."
+          ]
+        },
+        {
+          "beat_id": "sc-02-02-b2",
+          "summary": "Gretka names the sole source of pure quartz-flux: the neutral chalk quarries of Barrowkiln, forcing her to admit bitterly that the Guild Council banished her and posted an arrest writ on her return.",
+          "sensory_access": "Crackling wet peat shifting in the stone hearth; heavy quiet as wind moans across drowned reed-beds; glint of Gretka's gold guild ring as she clenches her fist.",
+          "dialogue_plan": "Bramwell probes sharply whether she is walking them into a dwarven prison; Gretka snaps back with fierce pride over why she opposed Kettrel iron contracts.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Returning to Barrowkiln means facing my banished name and my cousin Nessa, yet there is no other clean flux between here and the summit."
+            },
+            {
+              "order": 2,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes Gretka carries an exile's pride very similar to his own disgrace, making her pricklier yet far harder to bribe."
+            },
+            {
+              "order": 3,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes Nessa assumes Gretka will never set foot inside the Chalk Vaults again after the neutrality vote."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_gretka_sootbraid",
+              "axis": "M",
+              "patch": "Defensive anger shields quiet grief over returning to her estranged kin."
+            },
+            {
+              "entity": "char_gretka_sootbraid",
+              "axis": "W",
+              "patch": "Re-plots the fellowship's northern course through Brackenfold toward Barrowkiln."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Gretka was exiled specifically for denouncing Kettrel coal-smelted iron contracts as poison to Barrowkiln stone.",
+            "Reaching Barrowkiln requires crossing Brackenfold's guarded cedar passes first."
+          ]
+        },
+        {
+          "beat_id": "sc-02-02-b3",
+          "summary": "Tomasin traces the high ridge detour on a damp strip of vellum, aligning Barrowkiln's limestone drainage adits with Reedmere's ferry crossing as Bramwell warns that any peat fire leaves scent in morning fog.",
+          "sensory_access": "Soft scratch of charcoal on damp skin; hiss as Bramwell kicks wet mud over the outer embers; steady shiver from Odrin huddled against the wall.",
+          "dialogue_plan": "Tomasin mediates between Gretka's craft deadline and Bramwell's security dread, quietly binding the group's route to factual terrain.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_tomasin_fenwick",
+              "belief": "We cannot reach Hailstone Spire with a dead lens, so we cross Reedmere, face Brackenfold, and slip into Barrowkiln through old drainage cuts."
+            },
+            {
+              "order": 2,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes Tomasin is already stepping into the quiet leadership this fractured quartet desperately needs."
+            },
+            {
+              "order": 3,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes the others underestimate how fast Slen's riders read smoke and cold ash across flat marshland."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "N",
+              "patch": "Establishes the Reedmere to Brackenfold to Barrowkiln itinerary."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Even a low peat fire in wet stone creates dry-camp ash that track-hounds can scent by dawn."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Look at that white seam crusting the lip. Lead buys you ten cold days before the brass cracks wide; stop praying to vellum and fetch me proper kiln-flux."
+        },
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "Winter solstice dusk falls in eighteen days, Master Sootbraid. A detour into the Chalk-Holds adds four brutal climbs we cannot spare."
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Then carry a rattle of loose quartz up to Hailstone Spire and see if Kettrel's lawyers surrender to an unlit tin can."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Barrowkiln shut its gates to lowland trade two autumns back. Do the elders welcome you with bread, smith, or iron shackles?"
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Shackles, most likely. I told the Council their shiny Kettrel ingots were cold-short slag that would rot our cisterns. They kept the ingots and threw out the mason."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "Every quarry city has overflow drainage cuts below the main toll-gate. If you know the kiln-vault layout, I can read the limestone runoff to find an unguarded seam."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Bank that peat fire low before dawn. Smoke hangs flat in fen mist, and Slen's dragoons hunt by nose as much as eye."
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-02-03",
+      "episode_id": "ep-02",
+      "primary_event": "ev-02-03",
+      "location_id": "loc_sunken_causeway",
+      "present_characters": [
+        "char_odrin_pemble",
+        "char_bramwell_holt",
+        "char_tomasin_fenwick",
+        "char_gretka_sootbraid"
+      ],
+      "focalization": "char_bramwell_holt",
+      "entry_states": {
+        "char_odrin_pemble": "Racked by a damp marsh-cough while drying wet maps near the dying peat embers inside the watchtower.",
+        "char_bramwell_holt": "Taking second watch beside the narrow arrow-slit, wary of Siltgate clerks."
+      },
+      "exit_states": {
+        "char_bramwell_holt": "Has glimpsed his own stripped Cairn-Watch crest inside Odrin's hidden wax-sealed packet, igniting volatile distrust.",
+        "char_odrin_pemble": "Haunted by panicked guilt, knowing Bramwell spotted the hidden court-martial documents."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-02-03-b1",
+          "summary": "While Tomasin and Gretka snatch restless sleep against the damp wall, Odrin suppresses a wet, rattling marsh-cough and carefully warms damp charter corners near the low peat coals.",
+          "sensory_access": "Hollow wet wheeze muffled into a wool cuff; pale orange coal-light catching liver-spotted knuckles; soft rustle of oilskin ties loosening.",
+          "dialogue_plan": "Minimal words; Bramwell hands over a dry strip of wool with rough pragmatism, probing why a sixty-four-year-old clerk risked marsh fever.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_odrin_pemble",
+              "belief": "My lungs will not survive many nights of marsh damp, yet I cannot let these papers rot before I set the record right."
+            },
+            {
+              "order": 2,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes the old clerk is sicker than he admits and guards that oilskin pouch far tighter than the lantern itself."
+            },
+            {
+              "order": 3,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes Bramwell assumes his protective grip on the satchel is merely an archivist's neurotic hoarding of treaty ink."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_odrin_pemble",
+              "axis": "W",
+              "patch": "Physical stamina visibly degraded by persistent marsh-cough."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Odrin carries an oilskin packet separate from the lantern's vellum wrapper."
+          ]
+        },
+        {
+          "beat_id": "sc-02-03-b2",
+          "summary": "A sharp coughing spasm tips Odrin's oilskin satchel forward; a folded vellum sheet slips halfway out, flashing the green wax seal and crossed-cedar crest of the highland Cairn-Watch in the coal glow.",
+          "sensory_access": "Sharp intake of breath; sudden stillness broken only by marsh rain; glint of cracked green wax bearing the Cairn-Watch pine emblem.",
+          "dialogue_plan": "Odrin snatches the paper back too quickly; Bramwell freezes, dropping his voice to gravel as he names the exact regimental seal.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_bramwell_holt",
+              "belief": "This Siltgate archivist is carrying my own Cairn-Watch court-martial docket in his travel bag."
+            },
+            {
+              "order": 2,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes Bramwell saw the crest clearly and may cut him loose or kill him if he confesses before they clear the lowlands."
+            },
+            {
+              "order": 3,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes Odrin thinks a glib bureaucratic excuse can bury ten years of debt-gaol and disgrace."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_bramwell_holt",
+              "axis": "M",
+              "patch": "Old frontier betrayal flares into smoldering suspicion fixed directly on Odrin."
+            },
+            {
+              "entity": "char_odrin_pemble",
+              "axis": "M",
+              "patch": "Panicked guilt tightens around his chest as his buried secret nears exposure."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Odrin brought the original court-martial file specifically to clear Bramwell's name once they reach Brackenfold or safety, though he lacks the nerve to confess yet."
+          ]
+        },
+        {
+          "beat_id": "sc-02-03-b3",
+          "summary": "Bramwell steps close enough to smell wet tallow on Odrin's cloak, warning him flatly that once they cross dry highland ground every closed ledger opens; Odrin can only nod in trembling silence.",
+          "sensory_access": "Smell of woodsmoke, wet iron, and cold sweat; taut scrape of Bramwell's thumb along his knife hilt; distant curlew cry across the dark marsh.",
+          "dialogue_plan": "Odrin deflects with formal evasiveness; Bramwell cuts him off in terse highland threats, returning to the arrow-slit with his back rigid.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_bramwell_holt",
+              "belief": "I will get the surveyor and the smith out of these fens, and then I will tear the truth out of this clerk's pocket."
+            },
+            {
+              "order": 2,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes Bramwell's restraint right now rests solely on keeping Tomasin's mission alive."
+            },
+            {
+              "order": 3,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes Tomasin still thinks Odrin is an unblemished elder statesman rather than a man compromised by Tallow's blackmail."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_bramwell_holt",
+              "axis": "N",
+              "patch": "Internal enmity with Odrin becomes a ticking fracture inside the fellowship."
+            },
+            {
+              "entity": "char_odrin_pemble",
+              "axis": "N",
+              "patch": "Carries heightened terror that exposure will shatter the quartet."
+            }
+          ],
+          "implicit_facts_planted": [
+            "The court-martial file connects directly to Siltgate supply records."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Wrap that dry wool around your throat, clerk. A wheezing cough carries fifty paces in dead air."
+        },
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "My apologies, Master Holt. Damp silt does not agree with sixty-four winters of dry archive dust."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Stop. Do not fold that corner back in. I know green cedar wax when firelight hits it."
+        },
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "Merely old frontier transit records, Master Holt. Routine cross-border supply tallies required for Brackenfold passage."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "That is the crossed-cedar stamp of the Cairn-Watch Third Company. My company. Why is my disgrace riding in your oilskin bag?"
+        },
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "Because incomplete archives are a disease, Bramwell, and I intend to settle every debt in this satchel before winter takes my breath."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "You stay alive until we clear the river. The hour we hit dry cedar ground, you open that wax or I open it with my belt-knife."
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-02-04",
+      "episode_id": "ep-02",
+      "primary_event": "ev-02-04",
+      "location_id": "loc_sunken_causeway",
+      "present_characters": [
+        "char_davorik_slen",
+        "char_tomasin_fenwick",
+        "char_bramwell_holt",
+        "char_gretka_sootbraid",
+        "char_odrin_pemble"
+      ],
+      "focalization": "char_davorik_slen",
+      "entry_states": {
+        "char_davorik_slen": "Scouting the misty marsh rise at dawn after finding empty charted bridges.",
+        "char_tomasin_fenwick": "Leading the exhausted quartet off the watchtower knoll along the narrow stone causeway toward Reedmere."
+      },
+      "exit_states": {
+        "char_davorik_slen": "Identifies their still-warm peat ashes and unleashes iron-collared track-hounds down the causeway corridor.",
+        "char_tomasin_fenwick": "Driven into breathless flight under gathering rain straight toward Reedmere Flooded Lock."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-02-04-b1",
+          "summary": "Dismounting at the abandoned marsh watchtower at grey dawn, Captain Slen presses bare fingers into warm peat ash and measures four distinct boot impressions in the doorway silt.",
+          "sensory_access": "Faint warmth rising from grey peat dust; sharp chemical tang of spilled solder droplet on stone; rattle of iron hound-chains outside.",
+          "dialogue_plan": "Slen reads physical trace like a clean field report: weight, gait, dwarven boot-nails, and an elderly limp, pinpointing their exact heading.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_davorik_slen",
+              "belief": "Four travelers left here less than forty minutes ago, and one of them is a dwarven smith carrying brass-repair lead."
+            },
+            {
+              "order": 2,
+              "holder": "char_davorik_slen",
+              "belief": "Believes Bramwell Holt risked a night fire purely because the elderly archivist is breaking down in the cold."
+            },
+            {
+              "order": 3,
+              "holder": "char_davorik_slen",
+              "belief": "Believes the fugitives think mist and submerged pilings shook off mounted pursuit, unaware their damp wool and peat smoke are beacons for track-hounds."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_davorik_slen",
+              "axis": "W",
+              "patch": "Locks onto the exact departure vector from the watchtower toward Reedmere."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Slen notices the single dropped lead bead, deducing the lantern was hastily patched.",
+            "Track-hounds wear heavy iron collars designed to resist frontier blades."
+          ]
+        },
+        {
+          "beat_id": "sc-02-04-b2",
+          "summary": "Slen raises a short brass hunting horn and blows two flat notes across the fen; handlers unclip four gaunt, iron-collared track-hounds that bolt nose-down onto the narrow stone causeway.",
+          "sensory_access": "Raw brass blast tearing through morning mist; harsh baying echoing off flat marshwater; clank of iron collars and spray of cold mud.",
+          "dialogue_plan": "Zero theatrics from Slen; curt orders to keep mounted lancers parallel on the dry levee so the hounds funnel the quarry straight against the flooded river.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_davorik_slen",
+              "belief": "Reedmere Lock is swollen with rain; pin them against the water and the chase ends before noon."
+            },
+            {
+              "order": 2,
+              "holder": "char_davorik_slen",
+              "belief": "Believes Inspector-General Doss will expect the lantern intact and the archivist silenced without unnecessary cavalry casualties."
+            },
+            {
+              "order": 3,
+              "holder": "char_davorik_slen",
+              "belief": "Believes Holt expects a cavalry charge in open reeds rather than hounds driving him onto a single timber ferry bottleneck."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_davorik_slen",
+              "axis": "N",
+              "patch": "Traps the fellowship on the single causeway corridor leading to Reedmere."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Rain is beginning to fall hard, swelling Reedmere Lock into a violent current."
+          ]
+        },
+        {
+          "beat_id": "sc-02-04-b3",
+          "summary": "Half a mile ahead on the causeway, the brass horn freezes the four travelers mid-stride; hearing hounds bay through the fog behind them, Bramwell seizes Odrin's elbow and drives them into a pounding sprint as rain breaks.",
+          "sensory_access": "First cold rain-squall stinging cheeks; rising chorus of iron-collared hounds closing fast; frantic slap of four pairs of soaked boots on slick causeway cobbles.",
+          "dialogue_plan": "Bramwell barks tight running orders over Gretka's cursing and Odrin's gasping; Tomasin clutches the lantern close to his chest to protect the brittle lead seal.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_tomasin_fenwick",
+              "belief": "If we do not reach Reedmere's cable-ferry before those hounds close the causeway, we have nowhere left to run."
+            },
+            {
+              "order": 2,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes Slen is herding them deliberately toward the river barrier so riders can finish them on open mud."
+            },
+            {
+              "order": 3,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes Bramwell still suspects Odrin of hiding poison, yet watches the warden haul the wheezing clerk forward anyway."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "W",
+              "patch": "Driven at full sprint toward Reedmere Flooded Lock under torrential rain."
+            },
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "N",
+              "patch": "Forced into an immediate river-crossing chokepoint."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Despite furious suspicion over the Cairn-Watch crest, Bramwell refuses to let Odrin fall behind on the open stone."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_davorik_slen",
+          "line": "Ash still holds heat under the heel. Three boots dry-soled, one limp left-heel, plus dwarven iron studs. Forty minutes ahead at best."
+        },
+        {
+          "speaker": "char_davorik_slen",
+          "line": "Pinch of melted lead by the hearth. Their lamp casing is failing. Slip the hounds onto the causeway and ride the dry ridge to Reedmere Lock."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Brass horn. Two short blasts. That is hound-signal, not cavalry recall. Run!"
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Kettrel dogs with iron throats on a six-foot causeway! Give me half a minute and a heavy wrench!"
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Keep your eyes off the fog and onto the ankles; hounds hit low and riders follow dry gravel. Move!"
+        },
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "Leave my satchel, Master Holt, save the surveyor and the glass!"
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "Nobody drops anything! Reedmere timber winch is half a mile straight north. Hold my arm, Keeper Pemble!"
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-03-01",
+      "episode_id": "ep-03",
+      "primary_event": "ev-03-01",
+      "location_id": "loc_reedmere_flooded_lock",
+      "present_characters": [
+        "char_tomasin_fenwick",
+        "char_bramwell_holt",
+        "char_gretka_sootbraid",
+        "char_odrin_pemble",
+        "char_joram_penn"
+      ],
+      "focalization": "char_tomasin_fenwick",
+      "entry_states": {
+        "char_joram_penn": "Tightening his rusted winch-chain in torrential rain while displaced charcoal-burner families plead for crossing on the muddy southern bank.",
+        "char_tomasin_fenwick": "Bursting onto Reedmere's flooded timber pier with track-hounds minutes behind."
+      },
+      "exit_states": {
+        "char_tomasin_fenwick": "Plants his heels on the gangplank, forcing Joram Penn and his own reluctant companions to load every stranded refugee family aboard the cable-barge.",
+        "char_gretka_sootbraid": "Furious at the tactical delay yet privately shaken by Tomasin's unyielding decency as she helps haul wet bundles aboard."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-03-01-b1",
+          "summary": "Through sheets of rain at the roaring Reedmere Flooded Lock, cynical ferryman Joram Penn refuses stranded charcoal-burner families whose woods Kettrel rail-crews seized, agreeing to carry only the four paying strangers for triple silver.",
+          "sensory_access": "Thunder of brown floodwater slamming oak lock-gates; metallic clank of rusted winch-links; soaked wool bundles piled in churning river mud.",
+          "dialogue_plan": "Joram speaks in flat, river-weathered cynicism; Odrin counts out his last silver coins while Tomasin notices young mothers and elders shivering beside bare carts.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_joram_penn",
+              "belief": "Flood-crest current already strains my winch-cable; taking penniless refugees overloads the deck and invites Kettrel reprisals."
+            },
+            {
+              "order": 2,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Joram is not cruel by nature, merely hollowed out by past toll-wars into thinking survival requires shutting the gate."
+            },
+            {
+              "order": 3,
+              "holder": "char_joram_penn",
+              "belief": "Believes four well-armed fugitives in a hurry will happily pay triple silver and leave the mud-folk behind to save their own skins."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "W",
+              "patch": "Reaches the swollen timber pier at Reedmere Lock minutes ahead of Slen's pursuit."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Kettrel logging and rail crews are already clearing lowland charcoal timberlots without compensation.",
+            "The cable-ferry deck has structural buoyancy for twenty adults if loaded symmetrically."
+          ]
+        },
+        {
+          "beat_id": "sc-03-01-b2",
+          "summary": "As hound-baying sharpens through the southern reeds, Bramwell and Gretka shout to cast off immediately, but Tomasin blocks the gangplank latch and insists the charcoal-burners board first.",
+          "sensory_access": "Rain streaming down Tomasin's nose; harsh metallic rattle as Bramwell tries to shove the oak gangplank clear; sharp hiss of wind over churning brown froth.",
+          "dialogue_plan": "A fierce ethical collision: Bramwell argues pure survival math; Gretka invokes the ten-day lantern deadline; Tomasin answers cleanly in load-bearing terms that abandoning neighbors ruins the very Old March they are trying to save.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_tomasin_fenwick",
+              "belief": "If we feed unarmed river-folk to Kettrel riders to save ten minutes, Hailstone Spire means nothing even if we light it."
+            },
+            {
+              "order": 2,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes Tomasin's stubborn compassion is going to pin all of them against the river wall and get everyone slaughtered."
+            },
+            {
+              "order": 3,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes Tomasin knows he cannot outfight Bramwell, yet bets his life that the disgraced warden cannot bring himself to push helpless folk back into the mud."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "M",
+              "patch": "Modest surveyor's patience hardens into immovable moral conviction."
+            },
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "N",
+              "patch": "Establishes the fellowship's defining refusal to trade mercy for speed."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Tomasin checks the barge's waterline timber marks with his eye to prove the ferry will not sink under the extra weight."
+          ]
+        },
+        {
+          "beat_id": "sc-03-01-b3",
+          "summary": "Shamed and exasperated in equal measure, Gretka curses aloud and grabs a charcoal-burner's soaking pack-crate, throwing it aboard while Tomasin proves the deck buoyancy to Joram and pays the ferryman's extra silver with his own brass plumb-bob.",
+          "sensory_access": "Heavy thud of wet crates on oak planks; dull clink of Tomasin's worn brass surveyor's plumb-bob dropping into Joram's scarred palm; rush of muddy boots scrambling up the gangplank.",
+          "dialogue_plan": "Joram weighs the brass plumb-bob in stunned silence before unlocking his winch brake; Bramwell stares south at the shaking reed-tops, making a silent, deadly decision.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_gretka_sootbraid",
+              "belief": "This ink-stained idiot just traded his own trade-tool for strangers, and I cannot look myself in the eye if I stand here dry-handed."
+            },
+            {
+              "order": 2,
+              "holder": "char_joram_penn",
+              "belief": "Believes any bridgewright who parts with his brass plumb-bob for displaced burners means every word he speaks about civic duty."
+            },
+            {
+              "order": 3,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes Tomasin has no clue how close Slen's vanguard really is, and realizes only one man on this pier knows how to buy sixty seconds."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_gretka_sootbraid",
+              "axis": "M",
+              "patch": "Defensive cynicism cracks open under real human stakes."
+            },
+            {
+              "entity": "char_gretka_sootbraid",
+              "axis": "W",
+              "patch": "Helps load displaced lowland families onto Joram Penn's cable-barge."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Giving away his father's brass plumb-bob proves Tomasin's compassion costs him something tangible.",
+            "The grateful charcoal-burners know Brackenfold's back cedar trails."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_joram_penn",
+          "line": "Cable is singing like wet gut already. Triple silver gets your four dry boots across; the charcoal-folk wait for low water."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "Your oak knees sit fourteen inches above the load-mark, ferryman. Trim the bundles midship and she carries sixteen adults with four inches of freeboard to spare."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Step off the plank, Fenwick! Hounds are inside three hundred yards! We haul rope now or Kettrel skins all of us!"
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "Kettrel already burned their timber-lots. If we lock them on the pier with iron-shod dragoons, what exactly are we saving north of the river?"
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "We have nine days left on bad lead solder and you want to run a charity barge! Blast your stubborn lowland skull, hand me that child's basket!"
+        },
+        {
+          "speaker": "char_joram_penn",
+          "line": "I asked for silver, surveyor, not sermons."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "Take my brass plumb-bob. Hand-turned guild weight, worth four Siltgate crowns. Now pull the wedge and load every family on this bank."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Winch hard the second the last heel clears oak. Do not wait for me."
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-03-02",
+      "episode_id": "ep-03",
+      "primary_event": "ev-03-02",
+      "location_id": "loc_reedmere_flooded_lock",
+      "present_characters": [
+        "char_bramwell_holt",
+        "char_davorik_slen",
+        "char_tomasin_fenwick",
+        "char_gretka_sootbraid",
+        "char_odrin_pemble",
+        "char_joram_penn"
+      ],
+      "focalization": "char_bramwell_holt",
+      "entry_states": {
+        "char_bramwell_holt": "Standing alone on the rain-slick southern pier as the overloaded cable-barge begins winching into the swollen flood current.",
+        "char_davorik_slen": "Bursting from the reed-beds at the head of mounted dragoons and track-hounds."
+      },
+      "exit_states": {
+        "char_bramwell_holt": "Soaked and bruised aboard the northern-bound barge after a non-lethal pitch-and-chain ambush drops the pier ramp and blocks Slen's cavalry.",
+        "char_davorik_slen": "Halted behind roaring barge-pitch flames and shattered timber, noting Bramwell's disciplined restraint."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-03-02-b1",
+          "summary": "Slen's vanguard and track-hounds erupt from the flooded reeds just as Joram's heavy ferry drags ten feet off the southern timber pier; Bramwell steps forward into the mud rather than jumping aboard.",
+          "sensory_access": "Splashing hooves spraying brown rain-mud; snarling hounds lunging onto slick pier planks; metallic whine of the straining ferry cable.",
+          "dialogue_plan": "Tomasin shouts in alarm from the deck; Bramwell answers with calm, gravelly frontier economy as he rolls two staved barrels of sticky black barge-pitch across the pier neck.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_bramwell_holt",
+              "belief": "I do not need to butcher horses or men to stop a cavalry charge on wet timber; fire and gravity will do it cleaner."
+            },
+            {
+              "order": 2,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Bramwell just put his own life directly on the line to pay for the extra minutes Tomasin spent loading the refugees."
+            },
+            {
+              "order": 3,
+              "holder": "char_davorik_slen",
+              "belief": "Believes this lone disgraced warden intends a suicidal last stand and expects brutal outlaw ambushes."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_bramwell_holt",
+              "axis": "W",
+              "patch": "Holds the southern timber pier chokepoint single-handedly against Slen's vanguard."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Bramwell intentionally aims fire ahead of the horses' hooves to make them shy rather than burn them."
+          ]
+        },
+        {
+          "beat_id": "sc-03-02-b2",
+          "summary": "Striking flint into the pooling pine-pitch, Bramwell raises a roaring wall of orange flame and black smoke across the pier boards, then drives an iron crowbar into the lock's counterweight chain pin.",
+          "sensory_access": "Whoosh of thick tar igniting through rain; pungent pine-pitch smoke; frantic whinny of shying warhorses; deafening metallic slam as counterweight iron plunges.",
+          "dialogue_plan": "Slen barks disciplined formation orders to steady his mounts; Bramwell meets his gaze cleanly through the heat-shimmer without firing a lethal bolt.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_davorik_slen",
+              "belief": "Holt had a clean shot at my lead riders and chose a barrier fire and structural drop instead."
+            },
+            {
+              "order": 2,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes Slen is a disciplined soldier following orders, not a sadist, and refuses to become a frontier butcher again."
+            },
+            {
+              "order": 3,
+              "holder": "char_davorik_slen",
+              "belief": "Believes Holt wants him alive to watch the ramp collapse, unsettling Slen's assumption that Old March fugitives fight without honor."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_davorik_slen",
+              "axis": "W",
+              "patch": "Blocked on the southern embankment behind burning pitch and a collapsed pier ramp."
+            },
+            {
+              "entity": "char_davorik_slen",
+              "axis": "M",
+              "patch": "Tactical frustration complicated by reluctant notice of Bramwell's non-lethal discipline."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Bramwell's restraint here plants the moral seed for sparing Slen at Timbercross in Episode 8."
+          ]
+        },
+        {
+          "beat_id": "sc-03-02-b3",
+          "summary": "As the loading ramp shears downward into the floodwater, Bramwell dives cleanly off the breaking timber into the surging current, catching the barge's trailing hemp tow-rope as Tomasin and Gretka haul him coughing over the stern rail.",
+          "sensory_access": "Icy floodwater slamming over Bramwell's head; hemp rope burning wet palms; thud of heavy soaked boots tumbling onto crowded ferry planks.",
+          "dialogue_plan": "Tomasin and Bramwell trade sparse, breathless lines stripped of old resentment; even Odrin watches Bramwell with aching gratitude.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_bramwell_holt",
+              "belief": "For the first time in ten years, protecting helpless folk felt clean instead of hollow."
+            },
+            {
+              "order": 2,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Bramwell is no longer just a coerced escort; he has chosen to stand with them."
+            },
+            {
+              "order": 3,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes Bramwell's true honor makes Odrin's decade-old forged ledger crime even more unforgivable."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_bramwell_holt",
+              "axis": "M",
+              "patch": "Fractured conscience begins mending through disciplined, merciful valor."
+            },
+            {
+              "entity": "char_bramwell_holt",
+              "axis": "N",
+              "patch": "Forges genuine mutual trust with Tomasin Fenwick."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Joram Penn quietly hands Tomasin back his brass plumb-bob before the barge docks on the northern gravel."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_davorik_slen",
+          "line": "Halt the hounds! Dismount left flank and cut that winch-cable before they hit mid-channel!"
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Horses hate black pitch more than steel, Captain. Keep your mounts back if you value their knees."
+        },
+        {
+          "speaker": "char_davorik_slen",
+          "line": "Hold your line! Do not break mounts into the fire! Watch the counterweight pin!"
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "The ramp shear-bolt is going! Gretka, brace the stern tow-line, he is coming into the water!"
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Hold fast, highland mule! Grab the knot, not the slack, or you pull my shoulder out of socket!"
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Thirty yards of burning pier and a snapped counterweight. Buys us six hours while they rebuild a horse-crossing."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "You did not kill a single rider back there."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Dead dragoons bring twice as many dragoons. Besides, you seem picky about who we leave bleeding on piers."
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-03-03",
+      "episode_id": "ep-03",
+      "primary_event": "ev-03-03",
+      "location_id": "loc_siltgate_citadel",
+      "present_characters": [
+        "char_seraiah_fenwick",
+        "char_peder_tallow"
+      ],
+      "focalization": "char_seraiah_fenwick",
+      "entry_states": {
+        "char_seraiah_fenwick": "Operating the sluice-valves at Alderford Locks under quiet surveillance by Alderman Tallow's watchers.",
+        "char_peder_tallow": "Supervising upriver Kettrel freight clearances through his municipal toll-clerks."
+      },
+      "exit_states": {
+        "char_seraiah_fenwick": "Has exposed forged grain manifests hiding Kettrel dynamite barges and initiated a discreet lock-keeper warning network.",
+        "char_peder_tallow": "Grows sharply wary of Seraiah's dockside curiosity, preparing formal house arrest."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-03-03-b1",
+          "summary": "Measuring the waterline of three low-riding barges entering Alderford Lock, Seraiah notices their hulls sit two feet deeper than wheat sacks allow, yet Alderman Tallow's clerks stamp their bills of lading as 'winter barley.'",
+          "sensory_access": "Slick grease on iron lock-gears; sharp chemical scent of nitro-packed sawdust drifting from tarped crates; scratch of heavy clerk pens stamping fresh blue ink.",
+          "dialogue_plan": "Seraiah uses warm, breezy dockside banter to check the barge-master's trim while silently memorizing every stenciled hull registry number.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_seraiah_fenwick",
+              "belief": "Barley does not draw five feet of water in a thirty-foot hull or smell like blasting powder; Tallow is shipping Kettrel dynamite straight up our river."
+            },
+            {
+              "order": 2,
+              "holder": "char_seraiah_fenwick",
+              "belief": "Believes Tallow's ink-clerks never spent a week reading river drafts and think a paper stamp fools a lock-keeper."
+            },
+            {
+              "order": 3,
+              "holder": "char_seraiah_fenwick",
+              "belief": "Believes Alderman Tallow assumes quiet surveillance keeps her intimidated enough to ignore anomalies passing under her own gates."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_seraiah_fenwick",
+              "axis": "W",
+              "patch": "Documents Kettrel's covert upriver dynamite pipeline and hull numbers."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Kettrel needs Siltgate's canal locks to move heavy blasting charges and mountain coal upriver.",
+            "Seraiah knows the exact stress tolerances of Alderford's hydraulic lock-pins."
+          ]
+        },
+        {
+          "beat_id": "sc-03-03-b2",
+          "summary": "Alderman Tallow strolls across the lock bridge beneath a waxed silk umbrella, dropping veiled condolences over Tomasin's 'unfortunate guild absence' while gauging whether Seraiah noticed the manifests.",
+          "sensory_access": "Crisp tap of Tallow's silver-ferruled cane on wet oak; scent of lavender pomade cutting through canal mud; rain drumming against waxed silk.",
+          "dialogue_plan": "Silk-smooth verbal fencing: Tallow wraps threats in polite civic concern; Seraiah answers with bright dockside irony that reveals nothing while confirming she will not flee.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_peder_tallow",
+              "belief": "The girl's eyes dropped straight to the waterline markings; leaving her loose on the catwalks is no longer prudent."
+            },
+            {
+              "order": 2,
+              "holder": "char_seraiah_fenwick",
+              "belief": "Believes Tallow came down into the rain personally because Kettrel failed to catch Tomasin on the causeway."
+            },
+            {
+              "order": 3,
+              "holder": "char_peder_tallow",
+              "belief": "Believes Seraiah thinks clever dockside politeness hides her defiance, unaware I will post armed clerks on her porch before morning."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_peder_tallow",
+              "axis": "M",
+              "patch": "Mild irritation sharpens into decision to place Seraiah under formal house arrest."
+            },
+            {
+              "entity": "char_seraiah_fenwick",
+              "axis": "M",
+              "patch": "Bold relief that Tomasin is still free fuses with fierce civic determination."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Tallow's visit tips Seraiah off that she has hours, not days, before formal detention closes in."
+          ]
+        },
+        {
+          "beat_id": "sc-03-03-b3",
+          "summary": "The moment Tallow's umbrella vanishes up the stone steps, Seraiah slips down to the grease-pit beside two trusted canal-hands, reciting the dynamite hull numbers and teaching them a quiet bell-signal for when the winter fog clears.",
+          "sensory_access": "Low hum of water pressing against heavy timber gates; smear of tallow grease across calloused palms; muffled clink of the lock-keepers' brass signal bell overhead.",
+          "dialogue_plan": "Terse, urgent organizing from Seraiah; no grand speeches, purely practical timing, valve order, and keeping dockworkers safe from rifle fire.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_seraiah_fenwick",
+              "belief": "If Tallow locks me inside my own gatehouse, my crew still needs to know every barge carrying Kettrel powder or coal."
+            },
+            {
+              "order": 2,
+              "holder": "char_seraiah_fenwick",
+              "belief": "Believes loyal river-guilds will rise the moment they see proof that the northern realms still stand."
+            },
+            {
+              "order": 3,
+              "holder": "char_seraiah_fenwick",
+              "belief": "Believes Tallow thinks confining one woman freezes the whole canal, forgetting how many hands turn Alderford's wheels."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_seraiah_fenwick",
+              "axis": "N",
+              "patch": "Launches Siltgate's covert lowland lock-keeper resistance network."
+            }
+          ],
+          "implicit_facts_planted": [
+            "The brass lock-keepers' bell is established as the future signal to flood the central basin in Episode 10."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_seraiah_fenwick",
+          "line": "That is awfully heavy winter barley, Master Clerk. Draws five feet of bilge and smells like quarried sulfur."
+        },
+        {
+          "speaker": "char_peder_tallow",
+          "line": "Damp lowland grain weighs double after a squall, Mistress Fenwick. Surely a diligent lock-keeper has enough to mind without auditing toll-house ink."
+        },
+        {
+          "speaker": "char_seraiah_fenwick",
+          "line": "Water does not read your stamps, Alderman. If a barge scrapes my sill-beam because somebody lied about tonnage, the gate jams shut for a week."
+        },
+        {
+          "speaker": "char_peder_tallow",
+          "line": "How tiresome that your brother shares your fondness for inconvenient arithmetic. I do hope he returns before winter chill claims him."
+        },
+        {
+          "speaker": "char_seraiah_fenwick",
+          "line": "Tomasin carries dry socks and better maps than your clerks. He will manage."
+        },
+        {
+          "speaker": "char_peder_tallow",
+          "line": "Admirable optimism. Still, with canal unrest rising, I shall assign municipal guards to your lock-house porch tomorrow, purely for your domestic comfort."
+        },
+        {
+          "speaker": "char_seraiah_fenwick",
+          "line": "Listen close, Harl. Hulls fourteen, nineteen, and twenty-two are Kettrel blasting powder. Pass the numbers up to the north weir before sunset, and keep your eyes on the northern clouds."
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-03-04",
+      "episode_id": "ep-03",
+      "primary_event": "ev-03-04",
+      "location_id": "loc_brackenfold_cedar_road",
+      "present_characters": [
+        "char_tomasin_fenwick",
+        "char_bramwell_holt",
+        "char_gretka_sootbraid",
+        "char_odrin_pemble",
+        "char_ysolde_bracken"
+      ],
+      "focalization": "char_bramwell_holt",
+      "entry_states": {
+        "char_tomasin_fenwick": "Climbing mist-shrouded cedar foothills on directions from the rescued Reedmere charcoal-burners.",
+        "char_bramwell_holt": "Entering his former highland homeland for the first time in ten years."
+      },
+      "exit_states": {
+        "char_tomasin_fenwick": "Disarmed and surrounded by green-cloaked Brackenfold longbowmen marching them toward Reeve Ysolde's timber-hall.",
+        "char_bramwell_holt": "Recognized coldly by highland scouts as the disgraced traitor of the Cairn-Watch."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-03-04-b1",
+          "summary": "Leaving the grateful charcoal-burners safely along the northern gravel bank, the soaked quartet ascends into towering cedar mist where distant, rhythmic iron axes echo from the lower valley.",
+          "sensory_access": "Sharp fragrance of wet cedar needles; crunch of shale replacing marsh mud; faint, steady bite of iron axes felling old-growth timber far below.",
+          "dialogue_plan": "Tomasin notes the timber-felling rhythm is too regular for local woodcutters; Bramwell recognizes highland watch-ground instantly and warns them to keep hands open and visible.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_bramwell_holt",
+              "belief": "Brackenfold bowmen are already watching us from the cedar boughs; one twitch toward steel and we take ash shafts."
+            },
+            {
+              "order": 2,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Bramwell's shoulders just went rigid not from fear of ambush, but from stepping back onto soil that banished him."
+            },
+            {
+              "order": 3,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes Ysolde's scouts assume any lowlander climbing up during valley clear-cutting is a Kettrel spy or tax-broker."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "W",
+              "patch": "Transitions from lowland river-fens into Brackenfold's cedar foothills."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Kettrel logging crews have already begun cutting into Brackenfold's lower timber valleys."
+          ]
+        },
+        {
+          "beat_id": "sc-03-04-b2",
+          "summary": "Eight green-cloaked highland scouts step silently from behind moss-clad trunks with drawn yew longbows; their point scout freezes in shock upon recognizing Bramwell Holt's scarred face.",
+          "sensory_access": "Soft creak of drawn bow-staves; whisper of wet wool cloaks parting cedar ferns; heavy hush swallowing the trail.",
+          "dialogue_plan": "Bramwell lowers his hatchet slowly without pleading; Gretka snaps at a bowman not to point broadheads at the brass lantern sack.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_bramwell_holt",
+              "belief": "Ten years in the lowlands did not erase my face from a single highland watch-post."
+            },
+            {
+              "order": 2,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes highland rangers despise lowland clerks almost as fiercely as dwarven elders despise Kettrel."
+            },
+            {
+              "order": 3,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes Bramwell expects Ysolde to hang him before anyone reads a single line of his Siltgate charters."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_bramwell_holt",
+              "axis": "W",
+              "patch": "Detained at bowpoint by Brackenfold's highland watch."
+            },
+            {
+              "entity": "char_bramwell_holt",
+              "axis": "M",
+              "patch": "Braced tightly against old humiliation inside his homeland."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Brackenfold's scouts wear green wool cloaks fastened with bronze crossed-cedar pins matching the missing stitch-mark on Bramwell's shoulder."
+          ]
+        },
+        {
+          "beat_id": "sc-03-04-b3",
+          "summary": "High above the trail on a stone outcrop, Reeve Ysolde Bracken lowers her brass spyglass from the valley clear-cut scars, hears the scout's horn call announcing Holt's capture, and sets her jaw like flint.",
+          "sensory_access": "Brass spyglass tube clicking shut; raw horn-note rolling up through cedar mist; smell of cold resin and woodsmoke drifting from the timber-hall.",
+          "dialogue_plan": "Single austere command from Ysolde to bring all four prisoners to the hall with hands bound, revealing the deep wound Bramwell's return has reopened.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_ysolde_bracken",
+              "belief": "Axes bite my lower valley and on the very same morning Bramwell Holt walks back out of lowland fog with a Siltgate clerk."
+            },
+            {
+              "order": 2,
+              "holder": "char_ysolde_bracken",
+              "belief": "Believes Bramwell sold the Cairn-Watch once and may now be scouting highland passes for lowland brokers or Kettrel gold."
+            },
+            {
+              "order": 3,
+              "holder": "char_ysolde_bracken",
+              "belief": "Believes Bramwell expects old friendship to soften her duty to Brackenfold's mountain villages."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_ysolde_bracken",
+              "axis": "W",
+              "patch": "Orders the captured fellowship marched into Brackenfold's timber-hall."
+            },
+            {
+              "entity": "char_ysolde_bracken",
+              "axis": "M",
+              "patch": "Bitter vigilance hardens upon learning Bramwell Holt is among the prisoners."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Ysolde has been tracking Kettrel's creeping clear-cut lines daily, fearing an attack on her winter cattle-trails."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "Listen to those axes down in the gorge. Steady three-beat cadence, four crews working parallel. That is not village firewood; they are clearing rail-bed width."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Hands clear of your belts. Slowly. Eight yards up-slope, left cedar trunk and right boulder."
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Easy with that yew stave, tree-watcher! You twitch one arrow into this brass case and three realms go dark before snowpack!"
+        },
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "We carry sovereign charter documents under the Old Concord, good rangers. Kindly conduct us to Reeve Ysolde Bracken."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Save the charter speech, clerk. Tell Ysolde I walked up voluntarily, and keep your fingers off my cloak."
+        },
+        {
+          "speaker": "char_ysolde_bracken",
+          "line": "Lowland smoke in the gorge and Bramwell Holt on my cedar road. Bind their wrists and bring them to the hall before dusk."
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-04-01",
+      "episode_id": "ep-04",
+      "primary_event": "ev-04-01",
+      "location_id": "loc_brackenfold_cedar_road",
+      "present_characters": [
+        "char_ysolde_bracken",
+        "char_tomasin_fenwick",
+        "char_odrin_pemble",
+        "char_bramwell_holt",
+        "char_gretka_sootbraid"
+      ],
+      "focalization": "char_ysolde_bracken",
+      "entry_states": {
+        "char_ysolde_bracken": "Interrogating four bound lowland prisoners inside Brackenfold's cedar timber-hall while valley logging scars creep northward.",
+        "char_tomasin_fenwick": "Watching Odrin's ancient lowland charters fail to move skeptical highland timber-reeves."
+      },
+      "exit_states": {
+        "char_ysolde_bracken": "Sobered by Tomasin's memory-drawn elevation contour predicting Kettrel's exact rail-spur over her cattle-trails; grants conditional overnight shelter and one night's head start toward Barrowkiln.",
+        "char_tomasin_fenwick": "Wins fragile highland passage purely through honest terrain craft rather than political rank."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-04-01-b1",
+          "summary": "Inside the resin-scented cedar timber-hall, Odrin unrolls Siltgate's ancient Old Concord charters, only for Reeve Ysolde Bracken to toss the vellum back onto the table with wintry scorn for lowland promises.",
+          "sensory_access": "Crackling cedar logs in a stone hearth; heavy wool smell of twenty silent highland reeves; dry slap of parchment hitting rough-hewn timber.",
+          "dialogue_plan": "Odrin argues legal obligation with formal dignity; Ysolde counters with harsh forestry truth: Siltgate never sent a single axe-guard when winter raids or lowland tax-brokers bled her ridges.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_ysolde_bracken",
+              "belief": "Lowland ink only shows up in Brackenfold when Siltgate wants highland boys to bleed for river tolls."
+            },
+            {
+              "order": 2,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes Ysolde's anger is completely justified by decades of lowland neglect, leaving pure statute powerless here."
+            },
+            {
+              "order": 3,
+              "holder": "char_ysolde_bracken",
+              "belief": "Believes lowland archivists think mountain reeves are naive provincials dazzled by fancy red wax."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_ysolde_bracken",
+              "axis": "M",
+              "patch": "Rejects formal Siltgate diplomatic appeal outright."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Brackenfold's winter survival depends entirely on moving cattle down sheltered mid-altitude trails before deep snow."
+          ]
+        },
+        {
+          "beat_id": "sc-04-01-b2",
+          "summary": "Asking only for hearth-charcoal and a pine plank, Tomasin maps the lower valley's drainage slope from memory, drawing the precise four-percent maximum grade Kettrel's coal-fired locomotives require to climb.",
+          "sensory_access": "Gritty rasp of charred cedar stick across pale timber; murmurs rising among highland elders leaning in; faint amber glow from the bound lantern set beside the hearth.",
+          "dialogue_plan": "Tomasin drops every trace of politics and speaks straight engineering geometry: steam weight, curve radius, and why Kettrel's axes are bending east straight toward Brackenfold's Red-Creek cattle gap.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_ysolde_bracken",
+              "belief": "That contour matches the exact ridge where our scouts spotted iron survey stakes yesterday morning."
+            },
+            {
+              "order": 2,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Ysolde trusts verifiable terrain facts over rhetoric, and will listen once she sees Kettrel's rail grade threatening her own herds."
+            },
+            {
+              "order": 3,
+              "holder": "char_ysolde_bracken",
+              "belief": "Believes Kettrel engineers assume Brackenfold rangers cannot read railway gradients until the iron spikes are already driven across the cattle pass."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_ysolde_bracken",
+              "axis": "M",
+              "patch": "Hostile skepticism shifts into sharp, sober alarm over Kettrel's exact valley spur."
+            },
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "M",
+              "patch": "Quiet confidence deepens as craft honesty bridges regional distrust."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Kettrel rack-rails require specific stone grades and massive local cedar ties.",
+            "Tomasin's memory-mapping foreshadows his Timbercross grade-chart proof in Episode 8."
+          ]
+        },
+        {
+          "beat_id": "sc-04-01-b3",
+          "summary": "Confirming Tomasin's ridge prediction with a sharp glance at her senior scout, Ysolde slices Tomasin's and Gretka's wrist-cords, granting one night's shelter and guided morning passage toward the chalk pass while keeping Bramwell under close watch.",
+          "sensory_access": "Clean slice of highland belt-knife parting hemp cord; scrape of stools pushing back; cold gaze locking briefly between Ysolde and Bramwell across the fire.",
+          "dialogue_plan": "Ysolde stipulates clear, unsentimental terms: earn your rations in the smithy, take your cracked lamp to Barrowkiln by dawn, and do not mistake safe passage for a highland alliance.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_ysolde_bracken",
+              "belief": "Isolating the ridges may not hold off steam locomotives forever, yet I will not pledge Brackenfold's bows on one surveyor's charcoal lines alone."
+            },
+            {
+              "order": 2,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes Tomasin just saved their necks with a burnt stick better than ten silver-tongued ministers could have."
+            },
+            {
+              "order": 3,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes Ysolde freed the others first purely to show the hall that her grudge with him remains unsettled."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_ysolde_bracken",
+              "axis": "W",
+              "patch": "Grants conditional shelter and a dawn pass toward Barrowkiln."
+            },
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "N",
+              "patch": "Steps further into reluctant inter-realm diplomacy."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Gretka is assigned to mend a broken timber-wagon axle in Brackenfold's smithy to pay for road provisions."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_ysolde_bracken",
+          "line": "Lowland parchment never kept a single cedar standing when axes hit the lower gorge. Take your wax back to Siltgate, clerk."
+        },
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "Without Hailstone Spire lit at winter solstice, Reeve Bracken, the Old Concord declares these passes unclaimed waste open to lawful annexation."
+        },
+        {
+          "speaker": "char_ysolde_bracken",
+          "line": "Let Kettrel's lawyers try collecting timber-tax from twenty cedar-archers in snowpack."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "They will not fight your archers in deep timber, Reeve. Hand me a burnt hearth-stick and I will show you where their wheels have to go."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "A coal locomotive cannot climb steeper than four feet in a hundred without rack-teeth. That forces their spur east across Red-Creek saddle, right through your winter cattle-trail."
+        },
+        {
+          "speaker": "char_ysolde_bracken",
+          "line": "Hold your breath, Torin. Were the red survey pegs at Red-Creek yesterday?"
+        },
+        {
+          "speaker": "char_ysolde_bracken",
+          "line": "Cut the surveyor and the dwarf loose. Mend our broken supply axle for road-bread, and my scouts walk you to the chalk line at dusk. Not one mile farther."
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Fair wage for fair ironwork. Just keep your archers away from my hearth-bellows."
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-04-02",
+      "episode_id": "ep-04",
+      "primary_event": "ev-04-02",
+      "location_id": "loc_brackenfold_cedar_road",
+      "present_characters": [
+        "char_bramwell_holt",
+        "char_ysolde_bracken",
+        "char_odrin_pemble"
+      ],
+      "focalization": "char_bramwell_holt",
+      "entry_states": {
+        "char_bramwell_holt": "Seated alone beside Brackenfold's banked watch-hearth with wrists newly unbound while Odrin lingers nervously in the far gallery shadow.",
+        "char_ysolde_bracken": "Approaching her disgraced former Cairn-Watch lieutenant for the first time in ten years."
+      },
+      "exit_states": {
+        "char_bramwell_holt": "Leaves the hearth still stripped of his honor, fury toward Odrin's sealed satchel sharper than ever.",
+        "char_ysolde_bracken": "Torn between old comradeship and ten years of unrefuted records; refuses absolution without written proof."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-04-02-b1",
+          "summary": "As the hall empties, Ysolde sets a wooden mug of bitter pine-tea beside Bramwell and confronts him directly over the ten-year-old court-martial that accused him of torching a lowland toll-storehouse and left her Cairn-Watch critically short-handed.",
+          "sensory_access": "Sharp steam of boiled pine-needles; crackle of settling ash; glint of bronze crossed-cedar clasp at Ysolde's throat contrasting with the empty stitch-holes on Bramwell's wool cloak.",
+          "dialogue_plan": "Ysolde speaks with austere, wounded dignity rather than shouting; Bramwell absorbs every word flat-footed before stating the plain truth he swore ten years ago.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_ysolde_bracken",
+              "belief": "You vanished into Siltgate debt-gaol after leaving three winter passes short a lieutenant, and Siltgate's supply ledgers bore your signature."
+            },
+            {
+              "order": 2,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes Ysolde carried the weight of five brutal winters thinking her closest comrade traded honor for silver."
+            },
+            {
+              "order": 3,
+              "holder": "char_ysolde_bracken",
+              "belief": "Believes Bramwell expects her hatred to be permanent, unaware of how desperately she once hoped he was innocent."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_bramwell_holt",
+              "axis": "M",
+              "patch": "Old humiliation sharpens into deep grief over the decade Ysolde bore alone."
+            }
+          ],
+          "implicit_facts_planted": [
+            "The falsified Siltgate supply ledger is the exact document that condemned Bramwell."
+          ]
+        },
+        {
+          "beat_id": "sc-04-02-b2",
+          "summary": "Bramwell swears flatly that he refused an unlawful lowland order to torch smugglers' cottages with families inside, and that someone in Siltgate altered the supply book to pin the burned toll-storehouse on him.",
+          "sensory_access": "Low roar of mountain wind rattling cedar shutters; creak of Bramwell's knuckles gripping the warm timber cup; quiet cough echoing from Odrin out in the shadowed doorway.",
+          "dialogue_plan": "Bramwell wastes zero self-pity; his clipped cadence rings unmistakably true, yet Ysolde reminds him that a reeve responsible for twelve villages cannot gamble on unproved oaths.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_bramwell_holt",
+              "belief": "I will not beg for my bronze pin back, yet I will not lie and say I burned honest folk's roofs either."
+            },
+            {
+              "order": 2,
+              "holder": "char_ysolde_bracken",
+              "belief": "Believes Bramwell sounds exactly like the honorable officer she knew before the trial, yet fears being fooled twice."
+            },
+            {
+              "order": 3,
+              "holder": "char_odrin_pemble",
+              "belief": "Listening unseen in the doorway, believes speaking up right now in a hostile hall will shatter the fragile truce and kill their chance at Barrowkiln, condemning himself to another night of cowardice."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_ysolde_bracken",
+              "axis": "M",
+              "patch": "Rigid certainty cracks into painful doubt awaiting verifiable proof."
+            },
+            {
+              "entity": "char_odrin_pemble",
+              "axis": "M",
+              "patch": "Guilt deepens as he withholds confession one more time."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Bramwell's refusal to burn unarmed cottages mirrors his Reedmere protection of refugees and foreshadows his Timbercross mercy."
+          ]
+        },
+        {
+          "beat_id": "sc-04-02-b3",
+          "summary": "Ysolde leaves Bramwell at the hearth with a stern warning that only verified truth and visible conduct restore a Cairn-Watch name; Bramwell turns slowly toward the darkened doorway where Odrin slips back into shadow.",
+          "sensory_access": "Heavy oak door latching behind Ysolde; hollow echo of Odrin's uneven left boot-heel retreating down the hall; cold embers graying in the grate.",
+          "dialogue_plan": "Silent visual reckoning between warden and unseen clerk, tightening the coil that will detonate in Episode 7.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_bramwell_holt",
+              "belief": "Odrin heard every word of that accusation and stayed mute in the dark; whatever sits inside his green-wax packet is dirty."
+            },
+            {
+              "order": 2,
+              "holder": "char_ysolde_bracken",
+              "belief": "Believes watching how Bramwell guards these three unlikely travelers through winter will tell her more than a hundred speeches."
+            },
+            {
+              "order": 3,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes Odrin thinks silence buys peace on the road, unaware it is poisoning every mile we walk."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_bramwell_holt",
+              "axis": "N",
+              "patch": "Remains stripped of Cairn-Watch rank until documentary proof emerges."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Ysolde still keeps Bramwell's old bronze Cairn-Watch cloak-pin locked in her chest."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_ysolde_bracken",
+          "line": "Ten winters, Bramwell. Four passes short a senior ranger, and three villages buried through the frost of ninety-two while you sat in lowland debt-cells."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Drink your pine-tea, Ysolde. If you wanted me hanging from a cedar branch, you had eight bows drawn on the trail."
+        },
+        {
+          "speaker": "char_ysolde_bracken",
+          "line": "The Siltgate docket bore your company seal and three clerks' sworn tallies. Tell me why I should look at you without tasting ash from that toll-storehouse."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Because the lowland factor ordered me to torch four smuggler cottages at Red-Ford with winter children asleep inside. I threw my torch in the creek and walked back to camp. Three days later the storehouse burned and the ledger said I signed for pitch."
+        },
+        {
+          "speaker": "char_ysolde_bracken",
+          "line": "A clean story. Too clean for a decade of silence."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Nobody listens to a debtor from the bottom of a Siltgate bilge-cell. Ask the old clerk if you want to know how ink bends."
+        },
+        {
+          "speaker": "char_ysolde_bracken",
+          "line": "I govern twelve mountain hearths, Bramwell. Bring me ink that clears your name, or conduct that proves it, and we speak again. Until then, keep your cloak unpinned."
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-04-03",
+      "episode_id": "ep-04",
+      "primary_event": "ev-04-03",
+      "location_id": "loc_brackenfold_cedar_road",
+      "present_characters": [
+        "char_gretka_sootbraid",
+        "char_tomasin_fenwick",
+        "char_bramwell_holt",
+        "char_odrin_pemble",
+        "char_ysolde_bracken"
+      ],
+      "focalization": "char_gretka_sootbraid",
+      "entry_states": {
+        "char_gretka_sootbraid": "Working the bellows in Brackenfold's smithy to mend a snapped timber-wagon axle in trade for provisions.",
+        "char_tomasin_fenwick": "Packing winter bread and tallow at the chalk-pass trailhead, believing Seraiah is still safe working Alderford Locks."
+      },
+      "exit_states": {
+        "char_gretka_sootbraid": "Chooses fierce honesty over tactical manipulation, quietly handing Tomasin the printed Siltgate warrant announcing Seraiah's house arrest.",
+        "char_tomasin_fenwick": "Stares south over the fog-choked lowlands in quiet anguish, torn between family blood and northern duty before turning his boots toward Barrowkiln."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-04-03-b1",
+          "summary": "Hammering a clean scarf-weld onto Brackenfold's broken wagon axle, Gretka trades a spare horseshoe nail for dry salt from a passing lowland peddler and spots a freshly printed Siltgate arrest broadsheet wrapped around his pack-cheese.",
+          "sensory_access": "Rhythmic ring of sledge on cherry-red axle iron; sharp quench-hiss in cold trough water; faint smell of damp printer's ink on cheap rag paper.",
+          "dialogue_plan": "Gretka casually extracts the peddler's lowland news without tipping him off, her face turning stone-grim as she reads Seraiah Fenwick's name under Alderman Tallow's seal.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Alderman Tallow put Tomasin's sister under house arrest at Alderford Locks as public bait to pull the lantern straight back south."
+            },
+            {
+              "order": 2,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes showing this paper to Tomasin right before Barrowkiln could snap his resolve and ruin our last seven days of solder."
+            },
+            {
+              "order": 3,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes Bramwell and Odrin would tell her to burn the broadsheet in the forge-fire so the surveyor keeps walking north blind."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_gretka_sootbraid",
+              "axis": "W",
+              "patch": "Acquires Alderman Tallow's printed house-arrest warrant for Seraiah Fenwick."
+            },
+            {
+              "entity": "char_seraiah_fenwick",
+              "axis": "W",
+              "patch": "Formally placed under armed house arrest inside Alderford Lock-House."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Tallow publicly framed Seraiah's arrest as a summons demanding Tomasin surrender stolen municipal property.",
+            "Gretka's axle repair impresses Brackenfold's village smiths, building quiet highland goodwill."
+          ]
+        },
+        {
+          "beat_id": "sc-04-03-b2",
+          "summary": "Hovering the damp broadsheet above the dying forge coals, Gretka pauses: burning the truth to steer an ally feels no cleaner than Barrowkiln elders hiding bad iron contracts. She folds the paper neatly into her leather apron.",
+          "sensory_access": "Orange heat curling the corner of rag paper; crisp scent of scorching ink; steady thump of Gretka's thumb rubbing her gold guild ring.",
+          "dialogue_plan": "Silent character crucible; no speech, pure tactile choice demonstrating Gretka's core commitment to honest craft and honest fellowship.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_gretka_sootbraid",
+              "belief": "A joint built on lies shears under load; if Tomasin is going to climb into Barrowkiln beside me, he deserves the truth in his own hands."
+            },
+            {
+              "order": 2,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes Tomasin's quiet spine is stronger than soft lowlanders look, even when blood is put on the anvil."
+            },
+            {
+              "order": 3,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes Tomasin would never forgive her if he found out later that she kept his sister's peril hidden to protect a brass lamp."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_gretka_sootbraid",
+              "axis": "M",
+              "patch": "Grudging craft respect for Tomasin deepens into honest protective solidarity."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Honesty inside the fellowship directly contrasts with Odrin's continuing concealment of Bramwell's ledger."
+          ]
+        },
+        {
+          "beat_id": "sc-04-03-b3",
+          "summary": "At twilight along the chalk-pass boundary stone where Ysolde's scouts turn back, Gretka quietly presses the folded warrant into Tomasin's cold hand. Tomasin reads it once, stares long and silent back toward the fog-bound lowlands, then tightens the lantern strap across his chest.",
+          "sensory_access": "Biting twilight wind off pale chalk cliffs; dry rustle of rag broadsheet trembling between stiff fingers; distant smudge of lowland cloud-bank far below.",
+          "dialogue_plan": "Sparse, devastating restraint: Gretka says plainly she will not stop him if he turns south; Tomasin speaks of Seraiah's stubbornness with quiet love, choosing the northern pass even as dread settles over him.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Turning south hands Kettrel the passes and puts Seraiah inside an imperial cage anyway; lighting Hailstone Spire is the only way to break Tallow's grip."
+            },
+            {
+              "order": 2,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Seraiah would be furious if he threw away three realms to walk straight into Alderman Tallow's net."
+            },
+            {
+              "order": 3,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Alderman Tallow assumes family devotion makes a bridge-clerk predictable, unaware that Seraiah knows how to fight from inside her own lock-house."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "M",
+              "patch": "Fraternal anguish fuses with disciplined resolve not to surrender to blackmail."
+            },
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "N",
+              "patch": "Personal hostage stakes now shadow every step toward Barrowkiln and the Viaduct."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Tomasin folds Seraiah's warrant inside his map-case beside the Meridian Lantern, carrying both burdens north."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Axle scarf-weld is true to a hair's breadth, highland smith. Keep it greased with tallow and it outlasts the wagon bed."
+        },
+        {
+          "speaker": "char_ysolde_bracken",
+          "line": "Chalk-pass cairn sits half a mile past the last cedar. My scouts stop at the white stone. From there, Barrowkiln's hammers belong to you."
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Hold a moment, Fenwick. Bought salt off a valley peddler. This Siltgate sheet came wrapped round his lard. Almost threw it in the forge."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "House arrest at Alderford Locks. Signed Peder Tallow. Four days ago."
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "If you walk back south tonight, I will not curse your boots. Blood weighs heavier than brass."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "If I hand Tallow this lantern, he locks the passes by solstice and keeps Seraiah under Kettrel bayonets anyway. She runs three-ton canal gates by hand, Gretka; she is not waiting for me to fold."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Wind is shifting north off the chalk ridges. Which way, surveyor?"
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "North. Into Barrowkiln. Before our solder cracks."
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-05-01",
+      "episode_id": "ep-05",
+      "primary_event": "ev-05-01",
+      "location_id": "loc_barrowkiln_chalk_vaults",
+      "present_characters": [
+        "char_tomasin_fenwick",
+        "char_gretka_sootbraid",
+        "char_nessa_hearthwright",
+        "char_bramwell_holt",
+        "char_odrin_pemble"
+      ],
+      "focalization": "char_nessa_hearthwright",
+      "entry_states": {
+        "char_nessa_hearthwright": "Inspecting gleaming Kettrel iron ingots beside Barrowkiln elders while dark brown slag-water seeps quietly across a cracked lower cistern floor.",
+        "char_gretka_sootbraid": "Creeping illegally through limestone drainage adits guided by Tomasin into the quarry-city that banished her."
+      },
+      "exit_states": {
+        "char_nessa_hearthwright": "Confronted in her kiln-gallery by her exiled cousin and three wanted travelers; reveals the Guild Council signed an exclusive neutrality pact with Kettrel.",
+        "char_gretka_sootbraid": "Old familial hurt erupts against Nessa's cautious compliance, threatening their last chance at pure quartz-flux."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-05-01-b1",
+          "summary": "Inside lantern-lit limestone galleries echoing with steady hammer-beats, kiln-alchemist Nessa Hearthwright watches Barrowkiln's elders praise gleaming Kettrel foundry ingots while she quietly blots a thin streak of brown slag-seepage from a floor seam.",
+          "sensory_access": "Rhythmic clang of dwarven triphammers vibrating through limestone soles; dry chalk dust tickling nostrils; faint metallic bitterness rising from brown cistern seepage.",
+          "dialogue_plan": "Elders boast of cheap coal-smelted ore keeping young smiths fed under the neutrality pact; Nessa voices careful mineral reservations that the Council waves aside.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_nessa_hearthwright",
+              "belief": "The Council celebrates cheap imperial iron while refusing to test why our lower chalk filters smell faintly of sulfur."
+            },
+            {
+              "order": 2,
+              "holder": "char_nessa_hearthwright",
+              "belief": "Believes the Guild Council elders are blinded by short-term profit and fear of Kettrel tariffs."
+            },
+            {
+              "order": 3,
+              "holder": "char_nessa_hearthwright",
+              "belief": "Believes the Council assumes her quiet temperament guarantees lifelong silence, just as she stayed silent the night Gretka was exiled."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_nessa_hearthwright",
+              "axis": "M",
+              "patch": "Quiet unease over Kettrel ingots and dark cistern seepage nears tipping point."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Kettrel trade factors are physically present inside Barrowkiln's outer gate auditing neutrality compliance.",
+            "Brown slag runoff is already leaching down through limestone strata."
+          ]
+        },
+        {
+          "beat_id": "sc-05-01-b2",
+          "summary": "Slipping out of a chalk-crusted drainage adit mapped by Tomasin's runoff calculations, Gretka steps straight into Nessa's private kiln-gallery with Bramwell, Odrin, and Tomasin behind her.",
+          "sensory_access": "Cold grate swinging open with a muffled chalk scrape; sudden flare of kiln-lamp orange across Gretka's soot-streaked braid; sharp drop of Nessa's porcelain titration flask.",
+          "dialogue_plan": "Shocked, jagged reunion: Nessa immediately checks the corridor for guild wardens while Gretka drops the failing Meridian Lantern straight onto the mineral bench.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Nessa is still wearing the Council's silver assay apron while Kettrel factors walk our stone halls."
+            },
+            {
+              "order": 2,
+              "holder": "char_nessa_hearthwright",
+              "belief": "Believes Gretka walked back through a forbidden drain only to throw Nessa's silence back in her face."
+            },
+            {
+              "order": 3,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes Nessa thinks Gretka returned to demand an apology rather than four ounces of pure quartz-flux to save the northern road."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_gretka_sootbraid",
+              "axis": "W",
+              "patch": "Enters Barrowkiln's Chalk Vaults illegally via limestone drainage adits."
+            },
+            {
+              "entity": "char_nessa_hearthwright",
+              "axis": "W",
+              "patch": "Caught between guild law and her banished cousin's urgent mission."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Odrin slips quietly into the adjacent stone archive room to avoid crowding the kiln-bench while keeping watch."
+          ]
+        },
+        {
+          "beat_id": "sc-05-01-b3",
+          "summary": "Nessa reveals the grim barrier: two days ago Barrowkiln's Guild Council signed an exclusive neutrality pact with Kettrel's foundry ministers, locking the kiln-vault quartz-flux under dual seals and branding any aid to Siltgate fugitives high treason.",
+          "sensory_access": "Heavy rumble of quarry hoists above the vault ceiling; sharp clink of glass vials; tense rustle as Bramwell checks the iron gallery latch.",
+          "dialogue_plan": "Gretka erupts in bitter workshop scorn over 'neutrality' bought with Kettrel metal; Nessa fires back painfully that Gretka's stubborn shouting left Nessa alone to keep forty young kiln-apprentices from starving.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_nessa_hearthwright",
+              "belief": "Handing over restricted vault flux while Kettrel envoys stand at our main gate will bring guild wardens down on every reformist smith in the city."
+            },
+            {
+              "order": 2,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes her cousin traded clean stone and family blood for a comfortable seat beside cowardly elders."
+            },
+            {
+              "order": 3,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Gretka and Nessa are arguing over old family grief while missing the fresh brown mineral stain weeping right behind Nessa's boot."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_gretka_sootbraid",
+              "axis": "M",
+              "patch": "Old exile bitterness flares sharply against Nessa's cautious neutrality."
+            },
+            {
+              "entity": "char_nessa_hearthwright",
+              "axis": "N",
+              "patch": "Placed squarely at the hinge of Barrowkiln's political neutrality."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Barrowkiln contains a faction of younger reformist smiths uneasy about the Guild Council's treaty."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_nessa_hearthwright",
+          "line": "Gretka? By the deep seams, have you lost your last grain of sense? Kettrel trade factors are dining above the main stair!"
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Nice silver assay apron, cousin. Does Kettrel stamp its gauge-mark on the inside hem, or right across your ribs?"
+        },
+        {
+          "speaker": "char_nessa_hearthwright",
+          "line": "Lower your voice! You shouted at the Council and walked out free. Somebody had to stay inside these vaults and keep forty apprentices from losing their kiln-seats!"
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Look at the bench, Nessa. Old Concord quartz housing, split brass thread, holding on bad lowland lead. Four ounces of Grade-One quartz-flux and we vanish back up the drain."
+        },
+        {
+          "speaker": "char_nessa_hearthwright",
+          "line": "The Council sealed the neutrality pact on Tuesday. Taking restricted flux from the kiln-vault for Siltgate fugitives is guild treason."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Two minutes of family shouting carries up limestone vents. Decide if you are calling the wardens, alchemist."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "Excuse me, Mistress Hearthwright. Before you turn us out, how long has your lower drinking cistern been weeping brown salt through the chalk floor?"
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-05-02",
+      "episode_id": "ep-05",
+      "primary_event": "ev-05-02",
+      "location_id": "loc_barrowkiln_chalk_vaults",
+      "present_characters": [
+        "char_tomasin_fenwick",
+        "char_gretka_sootbraid",
+        "char_nessa_hearthwright",
+        "char_bramwell_holt"
+      ],
+      "focalization": "char_tomasin_fenwick",
+      "entry_states": {
+        "char_tomasin_fenwick": "Kneeling beside a damp limestone floor-crack leading down to Barrowkiln's lower cistern.",
+        "char_nessa_hearthwright": "Deadlocked in bitter standoff with Gretka over Barrowkiln's neutrality pact."
+      },
+      "exit_states": {
+        "char_nessa_hearthwright": "Horrified by indisputable litmus proof of Kettrel slag poisoning Barrowkiln's aquifer; risks guild treason to unlock the kiln-vault and hand Gretka pure quartz-flux.",
+        "char_gretka_sootbraid": "Secures the quartz-flux needed to save the lantern, thawing her breach with Nessa and deepening her craft-respect for Tomasin."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-05-02-b1",
+          "summary": "Stepping calmly between the quarreling cousins, Tomasin descends six stone steps to the lower drinking cistern, unfolds his Siltgate bridge-survey litmus strips, and dips one into the clear-looking water.",
+          "sensory_access": "Echoing drip of subterranean water; cool damp limestone rising off the cistern basin; acrid chemical whiff as pale paper turns ugly, unmistakable rust-violet.",
+          "dialogue_plan": "Tomasin explains the water-chemistry in plain, modest surveyor's terms: coal-smelting runoff from Kettrel's upper foundry spoil heaps is acidifying the porous chalk aquifer.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_nessa_hearthwright",
+              "belief": "That rust-violet shift is heavy sulfurous smelting slag inside our primary drinking aquifer; the elders lied about clean test draws."
+            },
+            {
+              "order": 2,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes this quiet lowland bridge-clerk just won an argument in thirty seconds that my shouting could not win in three years."
+            },
+            {
+              "order": 3,
+              "holder": "char_nessa_hearthwright",
+              "belief": "Believes Kettrel's foundry ministers know full well their upstream slag heaps are poisoning Barrowkiln's chalk and intend to sell us bottled rail-water once our wells fail."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_nessa_hearthwright",
+              "axis": "M",
+              "patch": "Moral horror shatters her cautious loyalty to Barrowkiln's neutrality pact."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Barrowkiln's deep subterranean aqueducts are vulnerable to industrial contamination and mining from outside.",
+            "Tomasin's bridge-mortar water-testing kit doubles as diagnostic hydrology."
+          ]
+        },
+        {
+          "beat_id": "sc-05-02-b2",
+          "summary": "Running her own rapid mineral titration to confirm Tomasin's strip, Nessa watches her glass vial cloud dead brown; shaking with quiet fury, she drops her neutrality excuse and lifts the heavy brass vault-key from beneath her apron.",
+          "sensory_access": "Sharp clink of glass pipettes; swirling brown precipitate clouding clear spring water; resonant scrape of a heavy notched brass key sliding off a leather cord.",
+          "dialogue_plan": "Nessa's voice hardens from careful hesitation into quiet, steel-edged resolve; Gretka meets her eyes and drops her scorn, resting a soot-stained hand briefly on her cousin's shoulder.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_nessa_hearthwright",
+              "belief": "Neutrality means nothing when Kettrel's smelting runoff is turning our drinking chalk into poison; silence now is slow suicide."
+            },
+            {
+              "order": 2,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes Nessa never lacked courage, only undeniable proof to break free of guild guilt."
+            },
+            {
+              "order": 3,
+              "holder": "char_nessa_hearthwright",
+              "belief": "Believes Gretka finally sees that staying inside Barrowkiln was not cowardice, and that together we can wake the younger smiths."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_nessa_hearthwright",
+              "axis": "M",
+              "patch": "Estrangement with Gretka thaws into shared principled defiance."
+            },
+            {
+              "entity": "char_gretka_sootbraid",
+              "axis": "M",
+              "patch": "Deep artisan respect for Tomasin joins tentative reconciliation with Nessa."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Nessa keeps a sealed vial of the poisoned cistern draw to show Barrowkiln's reformist smiths after the fellowship leaves."
+          ]
+        },
+        {
+          "beat_id": "sc-05-02-b3",
+          "summary": "Inside the cool, barred kiln-vault, Nessa scoops pure white crystalline quartz-flux and two bricks of high-heat portable kiln-charcoal into Gretka's oiled leather satchel, warning her how to seat the prism once clear of the quarry.",
+          "sensory_access": "Soft dry whisper of white mineral crystal pouring into oiled leather; click of brass vault tumblers; faint vibration of hammering echoing far down the hall.",
+          "dialogue_plan": "Crisp professional shorthand between two master dwarven craftsmen speaking the same language again; Gretka promises they will meet at Timbercross if the road holds.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_gretka_sootbraid",
+              "belief": "With Grade-One flux and kiln-charcoal in my pack, this lantern will hold all the way to Hailstone Spire."
+            },
+            {
+              "order": 2,
+              "holder": "char_nessa_hearthwright",
+              "belief": "Believes once she shows the poisoned titration vial to the apprentice-masters, Barrowkiln's neutrality pact will not survive the week."
+            },
+            {
+              "order": 3,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Gretka and Nessa just proved that honest craft truth breaks old grudges faster than any treaty threat."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_gretka_sootbraid",
+              "axis": "W",
+              "patch": "Secures Barrowkiln quartz-flux and portable kiln-charcoal inside her satchel."
+            },
+            {
+              "entity": "char_nessa_hearthwright",
+              "axis": "N",
+              "patch": "Commits covert guild treason, setting up Barrowkiln's reformist revolt."
+            }
+          ],
+          "implicit_facts_planted": [
+            "The portable kiln-charcoal Nessa packs here is the exact heat source Gretka will use to melt her master-smith gold ring atop Hailstone Spire in Episode 9."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "We use oak-gall litmus in Siltgate to test river-acid eating bridge lime. Dip one inch into your lower cistern and watch the seam edge."
+        },
+        {
+          "speaker": "char_nessa_hearthwright",
+          "line": "Rust-violet in four seconds. That is coal-wash sulfur. The elders told the assay board our upper chalk bed was filtering clean."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "Limestone filters mud, Mistress Hearthwright, not foundry runoff. Water remembers what you dump upstream long after the wagons roll away."
+        },
+        {
+          "speaker": "char_nessa_hearthwright",
+          "line": "Neutrality means nothing when their smelting runoff is already turning our drinking chalk brown. Step back from the vault grate."
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Easy, little cousin. You break that council seal and they take your kiln-seat too."
+        },
+        {
+          "speaker": "char_nessa_hearthwright",
+          "line": "Let them try explaining brown water to three hundred mason-apprentices. Take six ounces of dry quartz-flux, and take two bricks of pressed kiln-charcoal in case the pass freezes your fire."
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Good temper on you after all, Nessa. Keep a clean draw-vial for the guild floor. I owe you an apology when winter breaks."
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-05-03",
+      "episode_id": "ep-05",
+      "primary_event": "ev-05-03",
+      "location_id": "loc_barrowkiln_chalk_vaults",
+      "present_characters": [
+        "char_odrin_pemble",
+        "char_tomasin_fenwick",
+        "char_bramwell_holt",
+        "char_gretka_sootbraid"
+      ],
+      "focalization": "char_odrin_pemble",
+      "entry_states": {
+        "char_odrin_pemble": "Sheltering alone inside Barrowkiln's quiet stone archive with the Meridian Lantern's aged vellum wrapper.",
+        "obj_meridian_lantern": "Temporarily unseated on the archive reading desk beside a tallow candle."
+      },
+      "exit_states": {
+        "char_odrin_pemble": "Has warmed the vellum wrapper over candle-heat to expose invisible iron-gall marginalia proving Hailstone Spire legally requires a voluntary three-realm compact.",
+        "char_tomasin_fenwick": "Learns their courier run must now become a full diplomatic coalition uniting Siltgate, Brackenfold, and Barrowkiln."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-05-03-b1",
+          "summary": "Resting his aching chest in the hush of Barrowkiln's carved stone ledger-room, Odrin notices a faint metallic sheen along the blank borders of the Meridian Lantern's vellum sleeve and slowly holds the parchment an inch above a tallow candle flame.",
+          "sensory_access": "Quiet whisper of tallow flame; sweet warm scent of heated old calfskin; delicate brown iron-gall script blooming magically-free out of chemical oxidation along the margins.",
+          "dialogue_plan": "Odrin murmurs archival dates and ink formulas aloud to himself as the hidden clause appears word by word.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_odrin_pemble",
+              "belief": "The old founders hid the real enforcement codicil in heat-reactive iron-gall ink so no single monarch could forge or steal the beacon alone."
+            },
+            {
+              "order": 2,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes Alderman Tallow and Kettrel's lawyers know this hidden clause exists, counting on border distrust to keep the three realms apart even if someone lights the glass."
+            },
+            {
+              "order": 3,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes his companions still assume reaching the summit with a mended brass frame is enough to save the passes."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_odrin_pemble",
+              "axis": "W",
+              "patch": "Decodes the hidden iron-gall three-realm compact marginalia inside Barrowkiln's archive."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Heat-reactive iron-gall ink is grounded archival craft, consistent with the non-magical world rules."
+          ]
+        },
+        {
+          "beat_id": "sc-05-03-b2",
+          "summary": "When Tomasin, Gretka, and Bramwell hurry back from the kiln-vault carrying the quartz-flux, Odrin reads the newly darkened margin aloud: Hailstone Spire's solstice beam legally binds the Old Concord only when witnessed under an explicit voluntary compact backed by Siltgate, Brackenfold, and Barrowkiln.",
+          "sensory_access": "Crackling warm parchment spread flat on limestone; heavy silence swallowing the room; orange candle-glow dancing over stunned faces.",
+          "dialogue_plan": "Gretka groans in disbelief that three quarreling realms must sign together before winter dusk; Bramwell realizes ruthless solitary speed can no longer win; Tomasin immediately sees Timbercross Summit Market as the sole neutral ground where all three realms still meet.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Mechanical craft alone cannot defeat Kettrel's annexation clause; we must earn voluntary witness from Siltgate, Brackenfold, and Barrowkiln at Timbercross."
+            },
+            {
+              "order": 2,
+              "holder": "char_bramwell_holt",
+              "belief": "Believes Reeve Ysolde will never sign a three-realm oath with Siltgate clerks unless she sees hard truth."
+            },
+            {
+              "order": 3,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes Bramwell understands instantly that cutting loose refugees or ignoring old civic debts would have legally voided the spire's charter anyway."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "fac_old_march_realms",
+              "axis": "N",
+              "patch": "Legal survival now explicitly requires simultaneous voluntary solidarity across all three border realms."
+            },
+            {
+              "entity": "char_odrin_pemble",
+              "axis": "N",
+              "patch": "Elevates the expedition from desperate courier flight into an inter-realm coalition mission."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Timbercross Summit Market is established as the necessary diplomatic crossroads before the Rime-Saddle climb.",
+            "The central thematic crucible is now physically encoded into the world's law: ruthless shortcuts destroy the coalition required to win."
+          ]
+        },
+        {
+          "beat_id": "sc-05-03-b3",
+          "summary": "In his haste to pack the vellum beside the candle, Odrin drops a small wax-stamped Siltgate archivist badge near the outer archive threshold without realizing a passing quarry messenger already carried word of his old seal toward the main gate.",
+          "sensory_access": "Tiny dull clink of stamped wax rolling against chalk; sudden gust of draft rattling archive doors; distant metallic shift of heavy chains starting to move up the shaft.",
+          "dialogue_plan": "Tomasin steadies Odrin's trembling hand and gently helps tuck the vellum around the lantern; Bramwell's eyes snap toward the corridor as distant quarry hammering abruptly stops.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_bramwell_holt",
+              "belief": "When thirty dwarven hammers stop on the exact same beat, somebody just tripped an alarm."
+            },
+            {
+              "order": 2,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes Odrin's exhaustion is catching up fast, yet his mind just handed them the missing keystone of the whole journey."
+            },
+            {
+              "order": 3,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes Kettrel factors at the main gate know Odrin's Siltgate crest and are about to drop every iron bar in the mountain."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_odrin_pemble",
+              "axis": "M",
+              "patch": "Sober awe at the hidden clause collides with imminent quarry lockdown."
+            }
+          ],
+          "implicit_facts_planted": [
+            "The sudden silence of Barrowkiln's quarry hammers signals an imminent security seal."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "Hold your pack closed a moment, Master Fenwick. Oak-gall and vitriol ink dries colorless until warm tallow wakes the iron salt. Read the left margin."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "By sworn consent of River, Cedar, and Chalk, witnessed in common compact, lest the solstice ray fall void. It is not just a glass alignment."
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "You mean even if I braze this prism tight enough to survive an avalanche, Kettrel's lawyers still claim the mountain unless three bickering realms sign together?"
+        },
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "Precisely so. The founders knew a solitary desperate courier could never hold a pass against an empire. Only three free realms choosing one another can bind the Old Concord."
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "Timbercross Market sits straight below the Rime-Saddle. Envoys from Siltgate, Brackenfold, and Barrowkiln still trade grain there before snow closes the ridge."
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Quiet. Listen up the gallery shaft. Every triphammer in Barrowkiln just stopped dead."
+        }
+      ]
+    },
+    {
+      "scene_id": "sc-05-04",
+      "episode_id": "ep-05",
+      "primary_event": "ev-05-04",
+      "location_id": "loc_barrowkiln_chalk_vaults",
+      "present_characters": [
+        "char_nessa_hearthwright",
+        "char_gretka_sootbraid",
+        "char_tomasin_fenwick",
+        "char_bramwell_holt",
+        "char_odrin_pemble"
+      ],
+      "focalization": "char_gretka_sootbraid",
+      "entry_states": {
+        "char_gretka_sootbraid": "Sealing Nessa's quartz-flux and kiln-charcoal inside her leather satchel as quarry hammers go silent.",
+        "char_nessa_hearthwright": "Rushing back into the gallery as alarm bells erupt across the chalk vaults."
+      },
+      "exit_states": {
+        "char_nessa_hearthwright": "Remains behind in Barrowkiln sealing the icy overflow sluice to cover their flight, committed to rallying Barrowkiln's reformist smiths.",
+        "char_tomasin_fenwick": "Flushed out through the freezing sluice into driving winter sleet beside the unfinished Viaduct of Two Waters."
+      },
+      "beats": [
+        {
+          "beat_id": "sc-05-04-b1",
+          "summary": "Heavy brass temple bells begin clanging down every limestone hall as Nessa bursts back in: Kettrel trade envoys at the outer gate spotted Odrin's Siltgate archivist wax mark on a dropped transit tally, and guild wardens are dropping the iron portcullises.",
+          "sensory_access": "Deafening brass bell-peals rebounding off vaulted chalk; thunderous metallic groan of heavy counterweighted iron portcullises slamming into stone slots.",
+          "dialogue_plan": "Nessa speaks in sharp, fearless urgency; no trace of her earlier hesitation remains as she directs them away from the sealed drainage adit toward the steep overflow sluice.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_nessa_hearthwright",
+              "belief": "The main drainage adit is already barred; the winter overflow sluice is the only chute left open before the outer gates lock."
+            },
+            {
+              "order": 2,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes Nessa is choosing to stay behind deliberately so wardens do not track the open sluice gate until we clear the gorge."
+            },
+            {
+              "order": 3,
+              "holder": "char_nessa_hearthwright",
+              "belief": "Believes the Guild Council and Kettrel envoys assume the fugitives are trapped inside the galleries, forgetting an alchemist knows every water-chute under the kiln."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "loc_barrowkiln_chalk_vaults",
+              "axis": "W",
+              "patch": "Iron portcullises slam shut across main quarry galleries under Kettrel alert."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Kettrel envoys hold direct authority to trigger Barrowkiln's security lockdown under the neutrality pact."
+          ]
+        },
+        {
+          "beat_id": "sc-05-04-b2",
+          "summary": "Sprinting down slick chalk steps ahead of iron-shod quarry wardens, Bramwell jams a heavy iron pry-bar beneath a dropping side-grate long enough for wheezing Odrin and Tomasin to roll clear into the thunderous overflow sluice chamber.",
+          "sensory_access": "Screaming scrape of iron teeth biting Gretka's wedged pry-bar; cold spray blasting upward from the limestone spillway; boots slipping on wet chalk dust.",
+          "dialogue_plan": "Bramwell barks tight clearance counts; Gretka mourns her bent pry-bar for half a heartbeat before wrenching the sluice crank beside Nessa.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_bramwell_holt",
+              "belief": "That bar holds for five seconds at best; Odrin goes through first even if I have to throw him."
+            },
+            {
+              "order": 2,
+              "holder": "char_odrin_pemble",
+              "belief": "Believes Bramwell just risked being crushed under an iron portcullis for the very clerk he suspects of ruining his life."
+            },
+            {
+              "order": 3,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes Bramwell thinks nobody noticed him shielding Odrin with his own back."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_bramwell_holt",
+              "axis": "W",
+              "patch": "Breaches the closing side-grate to clear passage into the overflow sluice."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Gretka keeps a second iron pry-bar in her tool-roll, which she will use on the Viaduct keystone in Episode 6."
+          ]
+        },
+        {
+          "beat_id": "sc-05-04-b3",
+          "summary": "Cranking open the freezing limestone spillway, Nessa locks forearms once with Gretka, promises to bring Barrowkiln's reformist smiths to Timbercross Market, and drops the heavy sluice-gate shut behind them as the four travelers tumble out into howling winter sleet directly facing the unfinished stone spans of the Viaduct of Two Waters.",
+          "sensory_access": "Roar of icy spillway mist; sudden sting of horizontal mountain sleet slashing faces; towering, half-built masonry arches looming through grey cloud above a roaring canyon.",
+          "dialogue_plan": "Brief, fierce farewell between cousins sealing restored kinship, cut sharply by the distant metallic shriek of an approaching steam whistle down the eastern valley.",
+          "minds_delta": [
+            {
+              "order": 1,
+              "holder": "char_nessa_hearthwright",
+              "belief": "They have the quartz-flux and the hidden charter; now my war is inside Barrowkiln's guild-hall."
+            },
+            {
+              "order": 2,
+              "holder": "char_tomasin_fenwick",
+              "belief": "Believes the unfinished Viaduct of Two Waters is their only crossing before sleet freezes the gorge trails solid."
+            },
+            {
+              "order": 3,
+              "holder": "char_gretka_sootbraid",
+              "belief": "Believes Nessa expects Gretka to keep Tomasin and the lantern breathing until Barrowkiln's crossbows reach Timbercross."
+            }
+          ],
+          "wmn_patches": [
+            {
+              "entity": "char_nessa_hearthwright",
+              "axis": "W",
+              "patch": "Seals the overflow sluice behind the fellowship and remains inside Barrowkiln."
+            },
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "W",
+              "patch": "Emerges into freezing sleet at the western approach of the unfinished Viaduct of Two Waters."
+            },
+            {
+              "entity": "char_tomasin_fenwick",
+              "axis": "N",
+              "patch": "Steps straight into the high-altitude bottleneck ahead of Inspector-General Marenka Doss's armored locomotive."
+            }
+          ],
+          "implicit_facts_planted": [
+            "Freshly spiked Kettrel rails already gleam along the eastern approach of the unfinished viaduct.",
+            "The mortar on the western viaduct pier is still green from rushed winter construction."
+          ]
+        }
+      ],
+      "dialogue_specimen": [
+        {
+          "speaker": "char_nessa_hearthwright",
+          "line": "Kettrel envoys caught Keeper Pemble's Siltgate wax-stamp at the outer weigh-gate! Portcullises are dropping on all three tiers!"
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Our drainage adit is dead behind that iron! Where is the low spillway, Nessa?"
+        },
+        {
+          "speaker": "char_nessa_hearthwright",
+          "line": "Right tunnel, past the lime-pit! Run! If the outer gate latches first, they trap you in the main shaft!"
+        },
+        {
+          "speaker": "char_bramwell_holt",
+          "line": "Give me your pry-bar, smith! Roll under, clerk, now! Keep your head down!"
+        },
+        {
+          "speaker": "char_odrin_pemble",
+          "line": "Master Holt, the iron teeth are bending it, clear the slot!"
+        },
+        {
+          "speaker": "char_nessa_hearthwright",
+          "line": "Take the overflow ledge straight out to the Viaduct of Two Waters. I will show the brown water-vial to the young forge-masters and meet you at Timbercross!"
+        },
+        {
+          "speaker": "char_gretka_sootbraid",
+          "line": "Do not get yourself thrown in the deep shaft before I buy you a mug of clean ale, cousin!"
+        },
+        {
+          "speaker": "char_tomasin_fenwick",
+          "line": "Sleet is icing the stone arches already. Look east down the gorge: that is coal-smoke climbing the rail grade!"
+        }
+      ]
+    }
+  ]
+}

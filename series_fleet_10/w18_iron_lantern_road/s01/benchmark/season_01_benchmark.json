@@ -1,0 +1,802 @@
+{
+  "benchmark_meta": {
+    "series_id": "w18_iron_lantern_road",
+    "title": "The Iron Lantern Road",
+    "season_number": 1,
+    "schema_layer": "L8_BENCHMARK_AND_S02_CARRYOVER",
+    "multi_hop_qa_count": 25,
+    "mmb48_breakdown_probe_count": 12,
+    "mmb48_negative_control_count": 4
+  },
+  "multi_hop_qa": [
+    {
+      "qa_id": "qa-01",
+      "category": "object_custody",
+      "question": "Trace the complete physical custody and functional evolution of Tomasin Fenwick's brass plumb-bob across Season 1, from Siltgate to Hailstone Spire.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-03",
+        "ep-09"
+      ],
+      "ground_truth_answer": "In ep-01, Tomasin uses his brass plumb-bob while hanging in a bosun's chair to tap mortar cracks on Siltgate's seven arches before a Kettrel steam-barge scars pier three. In ep-03 at Reedmere Flooded Lock, Tomasin surrenders his father's hand-turned brass plumb-bob (worth four Siltgate crowns) to cynical ferryman Joram Penn as payment so stranded charcoal-burner families can board the cable-barge; moved by Tomasin's sacrifice and Bramwell's non-lethal defense, Joram quietly returns the plumb-bob to Tomasin before the barge docks on the northern bank. In ep-09 atop Hailstone Spire, Tomasin uses the spike of that same brass plumb-bob with frostbitten fingers to etch exact azimuth and solstice dusk refraction degrees onto the frozen survey dial."
+    },
+    {
+      "qa_id": "qa-02",
+      "category": "causal_chain",
+      "question": "How did Seraiah Fenwick's covert mechanical action in Siltgate during Episode 7 directly make both the Three-Coin Oath in Episode 8 and the timely ignition of Hailstone Spire possible?",
+      "evidence_episodes": [
+        "ep-06",
+        "ep-07",
+        "ep-08",
+        "ep-10"
+      ],
+      "ground_truth_answer": "After Tomasin and Gretka collapsed a green-mortar keystone to maroon armored locomotive Iron Ledger on the Viaduct of Two Waters in ep-06, Inspector-General Marenka Doss telegraphed Alderford Locks demanding three urgent upriver coal-barges to run repair cranes and fuel the mountain climb. In ep-07, Seraiah feigned compliance under house arrest to enter the hydraulic gear-pit and wedged two brass shear-pins into the counterweight gear, deadlocking all three coal-barges in the central basin for forty-eight hours. That unseen delay kept steam smoke absent from the southern gorge while the fellowship recovered in the sheep-fold, giving them time in ep-08 to haul Odrin to Timbercross, present Kettrel's grade-charts, disarm Captain Slen, and seal the Three-Coin Oath before Doss's repaired plow-train could close Rime-Saddle Pass ahead of ep-10's solstice dusk."
+    },
+    {
+      "qa_id": "qa-03",
+      "category": "object_custody",
+      "question": "Why were Gretka Sootbraid and Tomasin Fenwick still able to repair Hailstone Spire's frost-cracked brass gimbal in Episode 9 after Marenka Doss's avalanche buried all of the volunteer column's pack-mules and spare smithing gear?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-05",
+        "ep-08",
+        "ep-09"
+      ],
+      "ground_truth_answer": "Two prior custody choices saved the summit repair. First, after supplying portable kiln-charcoal in Barrowkiln (ep-05), Nessa Hearthwright brought a small slate-lined satchel of high-heat portable kiln-charcoal to Timbercross in ep-08 and explicitly instructed Gretka to strap it onto her own belt rather than trust it to a pack-mule. Second, Gretka still wore her twenty-carat Barrowkiln gold master-smith guild ring on her left thumb (established in ep-01). When Iron Ledger's signal-mortars buried the pack-mules under twelve feet of snow in ep-09, Gretka still had Nessa's dry kiln-charcoal on her hip and melted her own gold ring over it to braze the snapped brass gimbal solid."
+    },
+    {
+      "qa_id": "qa-04",
+      "category": "second_and_third_order_tom",
+      "question": "How did both Alderman Peder Tallow and Inspector-General Marenka Doss misread Seraiah Fenwick's agency, and how did Seraiah weaponize Tallow's second-order belief about her inside Alderford Locks?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-04",
+        "ep-06",
+        "ep-07",
+        "ep-10"
+      ],
+      "ground_truth_answer": "From ep-01 and ep-04, Alderman Tallow assumed Seraiah was a compliant municipal lock-mechanic whom house arrest would neutralize into passive hostage leverage against Tomasin, while in ep-06 Doss assumed Tallow held absolute operational control over Siltgate's canals. Recognizing in ep-07 that Tallow believed confinement had broken her boldness and that clerks never read hydraulic mechanics closely, Seraiah feigned timid exhaustion to gain supervised access to the gear-pit and jam three emergency coal-barges without spilling blood. She also hid a spare brass spanner under the third stair-plank and pre-arranged sluice signals with loyal dockworkers, enabling her in ep-10 to flood Alderford's central basin and trap Tallow's hired garrison the moment Hailstone Spire's golden beam struck Alderford Abbey."
+    },
+    {
+      "qa_id": "qa-05",
+      "category": "latent_beliefs",
+      "question": "What physical clue first ignited Bramwell Holt's suspicion of Odrin Pemble in Episode 2, how did Episode 4 deepen that fracture, and what systemic parallel did Bramwell recognize during Odrin's Episode 7 confession?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-04",
+        "ep-07"
+      ],
+      "ground_truth_answer": "In the half-drowned watchtower in ep-02, a coughing spasm tipped Odrin's oilskin satchel and revealed the green wax crossed-cedar crest of Bramwell's former Cairn-Watch Third Company. In ep-04 inside Brackenfold's timber-hall, Reeve Ysolde Bracken confronted Bramwell with the Siltgate supply ledger condemning him while Odrin listened silently from the darkened doorway and withheld the truth, convincing Bramwell that Odrin's packet held dirty ink. When feverish Odrin finally confessed in the sheep-fold in ep-07 that Alderman Tallow had threatened his widowed sister's guild lease to coerce him into altering Folio 47, Bramwell realized Tallow had used the exact same family-hostage knife against Odrin ten years earlier that Tallow was currently holding over Tomasin through Seraiah."
+    },
+    {
+      "qa_id": "qa-06",
+      "category": "object_custody",
+      "question": "Trace every structural failure and physical craft repair of the Meridian Lantern across Season 1, specifying the material used and the artisan responsible at each step.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-05",
+        "ep-06",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "Odrin stole the Meridian Lantern in ep-01 with its brass collar already split along the thread seam. On Siltgate's docks in ep-01, Gretka temporarily sealed the crack with hot scrap lead from a chandler's brazier, then diagnosed in ep-02 that cold damp would make soft lead fail within ten days. In ep-05, Nessa Hearthwright unlocked Barrowkiln's kiln-vault to provide Grade-One quartz-flux. After the canyon plunge in ep-06 flooded the housing and reduced the ember to a tiny blue pinpoint, Gretka dried the housing over cedar coals in ep-07 and permanently re-seated the prism using Nessa's triple-washed quartz-flux and pine resin. Finally, in ep-09 and ep-10 atop Hailstone Spire, Gretka brazed the tower's frost-cracked brass gimbal with her melted twenty-carat gold guild ring over Nessa's portable kiln-charcoal while Tomasin etched the refraction angles and seated the quartz prism."
+    },
+    {
+      "qa_id": "qa-07",
+      "category": "second_and_third_order_tom",
+      "question": "During the white-lantern parley on the Viaduct of Two Waters in Episode 6, how did Tomasin exploit Marenka Doss's second- and third-order beliefs about him to execute the keystone drop?",
+      "evidence_episodes": [
+        "ep-04",
+        "ep-06"
+      ],
+      "ground_truth_answer": "Knowing Tallow had detained Seraiah in ep-04 and carrying Tallow's signed release writ in ep-06, Doss believed Tomasin was a rational municipal engineer who would accept a humane bargain once his sister's freedom was weighed against a cracked lamp. When Tomasin stepped closer asking calm, concrete questions about clean-water enforcement and ridge timber limits, Doss misread his technical inquiry as rational softening toward surrender. Recognizing that Doss held this false belief, Tomasin used the extra parley seconds to inspect axle tonnage and pale milky lime weeping from uncured winter mortar beneath Iron Ledger's front bogie, giving Gretka time to slide a five-foot iron pry-bar into the third voussoir shoulder and drop the rail-apron."
+    },
+    {
+      "qa_id": "qa-08",
+      "category": "causal_chain",
+      "question": "Why would reaching Hailstone Spire and igniting the Meridian Lantern alone have failed to stop Kettrel's annexation, and what cross-episode chain satisfied the hidden legal requirement?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-05",
+        "ep-08",
+        "ep-10"
+      ],
+      "ground_truth_answer": "While Odrin explained Clause Seven of the Old Concord in ep-01 (that an unlit solstice beacon surrenders the passes as unclaimed waste), warming the lantern's aged vellum wrapper over a tallow candle in Barrowkiln's archive in ep-05 oxidized invisible iron-gall marginalia proving the solstice ray carries zero legal force unless witnessed under a voluntary compact of River, Cedar, and Chalk. This forced the fellowship to convene Siltgate bargemen, Reeve Ysolde Bracken, and reformist dwarven envoy Nessa Hearthwright at neutral Timbercross in ep-08, where Tomasin's Kettrel grade-charts, Nessa's contaminated cistern vial, Odrin's marginalia, and Bramwell's public mercy toward Captain Slen sealed the Three-Coin Oath, rendering the ep-10 golden beam legally binding across all three realms."
+    },
+    {
+      "qa_id": "qa-09",
+      "category": "second_and_third_order_tom",
+      "question": "How did Captain Davorik Slen's mental model of Bramwell Holt shift across Episodes 2, 3, and 8?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-03",
+        "ep-08"
+      ],
+      "ground_truth_answer": "Riding out of Siltgate in ep-02, Slen viewed Bramwell strictly as a desperate disgraced frontier outlaw who would drive civilians along dry gravel and fight without honor. At Reedmere Flooded Lock in ep-03, Slen's assumption cracked when Bramwell passed up a clear lethal strike on Slen's vanguard and instead used burning barge-pitch and the counterweight ramp drop to stop the horses without slaughtering riders. At Timbercross in ep-08, Slen still expected summary execution after Bramwell disarmed him on the frozen mill-wheel; when Bramwell lowered his hatchet and turned him over alive to neutral market bailiffs, Slen's rigid imperial certainty visibly fractured."
+    },
+    {
+      "qa_id": "qa-10",
+      "category": "object_custody",
+      "question": "Contrast the opposite logistical consequences of two separate paper or wax items carried by Odrin Pemble in Barrowkiln and Timbercross.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-05",
+        "ep-07",
+        "ep-08"
+      ],
+      "ground_truth_answer": "In ep-05, Odrin inadvertently left behind a wax-stamped Siltgate archivist transit mark that Kettrel trade factors recognized at Barrowkiln's outer weigh-gate, triggering temple alarm bells and iron portcullises that nearly trapped the fellowship inside the chalk vaults. By contrast, the watertight oilskin satchel Odrin guarded closely from ep-01 through the canyon rapids of ep-06 protected the uncorrupted original Folio 47 supply tally sewn into its lining; once disclosed in ep-07 and paired with Odrin's sealed written exoneration in ep-08, that document cleared Bramwell's ten-year court-martial before Reeve Ysolde and helped unlock the Three-Coin Oath."
+    },
+    {
+      "qa_id": "qa-11",
+      "category": "causal_chain",
+      "question": "How did Tomasin Fenwick's ten years of municipal survey work in Siltgate both expose the fellowship to capture in Episode 2 and provide the exact means of escaping Captain Slen's mounted cavalry?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02"
+      ],
+      "ground_truth_answer": "At the end of ep-01, Alderman Peder Tallow handed Tomasin's confiscated Siltgate guild map-folio to Inspector-General Doss's herald, giving Captain Slen every modern bridge elevation and dry levee route between Siltgate and Reedmere. Realizing in ep-02 that his own modern folio only mapped bridges built after the flood of eighty-four, Tomasin read how marsh weeds bent against underwater silt-bars and probed forgotten pre-imperial drainage stones invisible on modern charts, guiding the quartet silently over a submerged pilgrim pier twenty yards beneath Slen's dragoons."
+    },
+    {
+      "qa_id": "qa-12",
+      "category": "latent_beliefs",
+      "question": "How did Gretka Sootbraid's beliefs about her cousin Nessa Hearthwright transform between Episodes 2, 5, 7, and 8, and what physical craft detail in Episode 7 confirmed their reconciliation before they met again?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-05",
+        "ep-07",
+        "ep-08"
+      ],
+      "ground_truth_answer": "In ep-02 and early ep-05, Gretka believed Nessa had chosen comfortable guild compliance over truth and resented her for staying silent during Gretka's exile, while assuming Nessa would never defy the Council. When Tomasin's oak-gall litmus test proved coal-wash sulfur from Kettrel slag was poisoning Barrowkiln's lower cistern in ep-05, Nessa ran a confirming titration, unlocked the kiln-vault, and stayed behind to seal the overflow sluice. Later in the ruined sheep-fold in ep-07, Gretka inspected the quartz-flux and recognized triple-washed master-chest flour bearing their family kiln-mark, realizing Nessa had packed Barrowkiln's finest grade specifically so Gretka would recognize their unbroken kinship, which bore fruit publicly when Nessa arrived at Timbercross with twenty reformist smiths in ep-08."
+    },
+    {
+      "qa_id": "qa-13",
+      "category": "causal_chain",
+      "question": "Connect Odrin Pemble's quiet geographical observation at Timbercross in Episode 8 to the exact physical sequence that stopped Iron Ledger in Episode 10.",
+      "evidence_episodes": [
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "When Marenka Doss's green signal-flare revealed Iron Ledger climbing the gorge rack-rail at the close of ep-08, Odrin noticed Barrowkiln's ancient chalk glacier-sluice runnel crossing directly above the lower trestle beneath the toll-arch, while Bramwell assumed the archivist was merely gauging distance. After an avalanche pinned Bramwell and Odrin at the lower stone toll-arch in ep-09, Odrin exploited the exterior cliff-side drop-latch on the wrought-iron maintenance gate to lock Bramwell safely inside, stepped onto the exposed icy ledge bare-handed, and threw his final strength into the frozen sluice wheel in ep-10, unleashing meltwater and ice-slabs that snapped the rack-rail trestle and derailed Kettrel's vanguard plow-car."
+    },
+    {
+      "qa_id": "qa-14",
+      "category": "second_and_third_order_tom",
+      "question": "Why did Reeve Ysolde Bracken refuse to absolve Bramwell Holt in Episode 4 even when his defense rang true, and what dual standard did Bramwell and Odrin satisfy in Episode 8 to restore his Cairn-Watch pin?",
+      "evidence_episodes": [
+        "ep-04",
+        "ep-07",
+        "ep-08"
+      ],
+      "ground_truth_answer": "In ep-04, Ysolde sensed that Bramwell's claim of refusing to torch four smuggler cottages sounded like the honorable officer she once knew, yet ten winters of governing twelve short-handed mountain villages under official Siltgate court-martial records made her refuse to gamble on an unproved oath, demanding either verified ink or proven conduct. At Timbercross in ep-08, Bramwell fulfilled both tests simultaneously: Ysolde watched him publicly disarm and spare Captain Slen on the frozen mill-wheel, and Odrin presented the uncorrupted original supply tally (revealed in ep-07) alongside a formally sealed written exoneration, prompting Ysolde to retrieve Bramwell's bronze clasp from her saddle-box and pin it back onto his cloak."
+    },
+    {
+      "qa_id": "qa-15",
+      "category": "object_custody",
+      "question": "Trace the physical artifacts and clues across Season 1 that link Alderman Peder Tallow's lowland corruption to Kettrel's subterranean Season 2 campaign beneath Barrowkiln.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-03",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-01 inside Siltgate's Toll-Hall, Tallow already keeps a locked strongbox bearing red wax seals from Barrowkiln quarry surveys alongside his Kettrel railway-share contracts. In ep-03, Seraiah catches his clerks falsifying barley manifests to ship heavy-draft Kettrel blasting dynamite upriver. At the climax of ep-10, even after Seraiah floods Alderford's central basin to trap Tallow and his hired garrison on the stone mole, Tallow tucks a red wax-sealed receipt inside his fur lining and sneers that smarter men already bought the rock beneath the mountains. Moments later in the ep-10 finale sting, Doss's chief engineer beneath Barrowkiln unrolls stolen dwarven aqueduct blueprints stamped cleanly with Alderman Peder Tallow's red wax seal beside Lord-Founder Calderick Munn's foundry cipher."
+    },
+    {
+      "qa_id": "qa-16",
+      "category": "second_and_third_order_tom",
+      "question": "Why did Gretka Sootbraid nearly burn Seraiah Fenwick's house-arrest broadsheet in Brackenfold's smithy, what did she believe Bramwell and Odrin would advise, and how did her decision contrast with Odrin's arc prior to Episode 7?",
+      "evidence_episodes": [
+        "ep-04",
+        "ep-07"
+      ],
+      "ground_truth_answer": "After acquiring the printed Siltgate warrant from a lowland peddler in ep-04, Gretka worried that telling Tomasin his sister was under house arrest at Alderford Locks would break his resolve with only days left on the failing lead solder, and she believed Bramwell and Odrin would both tell her to burn the paper so Tomasin kept walking north blind. Deciding that a joint built on lies shears under load, Gretka handed Tomasin the warrant honestly at the chalk-pass border, building deep trust that stood in sharp contrast to Odrin's continuing concealment of Bramwell's court-martial ledger until Odrin finally embraced complete honesty in the sheep-fold in ep-07."
+    },
+    {
+      "qa_id": "qa-17",
+      "category": "causal_chain",
+      "question": "Even though Tomasin's submerged pilgrim-pier route bypassed Captain Slen's high-levee cavalry in Episode 2, what specific sequence of physical traces allowed Slen to drive the fellowship onto Reedmere Flooded Lock?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-03"
+      ],
+      "ground_truth_answer": "To dry wet maps and warm Odrin against a worsening marsh-cough during their watchtower bivouac in ep-02, the fellowship risked lighting a low peat fire. At grey dawn, Slen inspected the abandoned tower and read four physical traces: still-warm peat ashes indicating a forty-minute lead, four doorway boot impressions including Odrin's uneven left-heel limp and Gretka's dwarven iron studs, and a single dropped bead of melted lead left from Gretka's emergency Siltgate repair (ep-01). Armed with scent from the dry-camp ashes, Slen blew his brass horn and unleashed four iron-collared track-hounds onto the narrow causeway, funneling the quartet directly against the rain-swollen barrier of Reedmere Flooded Lock in ep-03."
+    },
+    {
+      "qa_id": "qa-18",
+      "category": "latent_beliefs",
+      "question": "In the Episode 7 sheep-fold argument, why did Tomasin refuse Bramwell and Gretka's plan to leave injured Odrin at a woodsman's hut, and what hidden personal motive did Tomasin detect behind Bramwell's logistical math?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-05",
+        "ep-06",
+        "ep-07"
+      ],
+      "ground_truth_answer": "Strategically and morally, Tomasin argued that discarding a weakened ally to save travel days mirrored Inspector-General Doss's cold timetable (ep-06) and risked invalidating the three-realm charter marginalia (ep-05) without Odrin's living archival testimony. Interpersonally, Tomasin also perceived that Bramwell's crisp winter-mileage calculation was masking bitter personal rage directed at Odrin's oilskin satchel, a tension seeded when Bramwell spotted his Cairn-Watch crest in ep-02 and heightened when feverish Odrin murmured about the ten-year toll book on the canyon gravel bar in ep-06."
+    },
+    {
+      "qa_id": "qa-19",
+      "category": "causal_chain",
+      "question": "How did Tomasin's ethical stand for displaced charcoal-burners at Reedmere Lock in Episode 3 generate concrete survival and diplomatic dividends across Episodes 3, 4, and 8?",
+      "evidence_episodes": [
+        "ep-03",
+        "ep-04",
+        "ep-08"
+      ],
+      "ground_truth_answer": "By refusing to leave stranded lowland families to Slen's dragoons in ep-03 and trading his own plumb-bob to win Joram Penn's ferry, Tomasin roused Bramwell's buried Cairn-Watch conscience, prompting Bramwell's non-lethal pitch-and-chain defense that stopped Slen's cavalry and built genuine trust between warden and surveyor. Once safe on the northern shore, the grateful charcoal-burners directed the fellowship onto Brackenfold's hidden cedar trails (ep-03), leading directly to Tomasin's audience in Ysolde's timber-hall where his Red-Creek rail-spur contour won highland passage (ep-04) and planted the trust that culminated in Brackenfold swearing the Three-Coin Oath at Timbercross (ep-08)."
+    },
+    {
+      "qa_id": "qa-20",
+      "category": "object_custody",
+      "question": "What happened to the iron pry-bars used by the fellowship between Siltgate, Barrowkiln, and the Viaduct of Two Waters?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-05",
+        "ep-06"
+      ],
+      "ground_truth_answer": "Gretka carried iron pry-bars inside the tool-roll she grabbed on Siltgate's docks in ep-01. During Barrowkiln's portcullis lockdown in ep-05, Bramwell jammed Gretka's iron pry-bar beneath a dropping side-grate so Odrin and Tomasin could roll into the overflow sluice, leaving that bar bent under the heavy iron teeth. On the unfinished Viaduct of Two Waters in ep-06, Gretka spotted a heavy five-foot iron mason's pry-bar lashed to the western scaffold crane-box, freed it during Doss's parley, and used it with Tomasin's stress-load calculation to dislodge the third voussoir wedge-keystone before throwing the bar clear as they dropped down the knotted cargo-ropes."
+    },
+    {
+      "qa_id": "qa-21",
+      "category": "latent_beliefs",
+      "question": "At the close of Episode 10, what decisive strategic reality is known to Marenka Doss, Alderman Tallow, and Lord-Founder Calderick Munn that remains completely unknown to Tomasin, Bramwell, Gretka, Nessa, and Seraiah?",
+      "evidence_episodes": [
+        "ep-05",
+        "ep-10"
+      ],
+      "ground_truth_answer": "While the Old March coalition believes lighting Hailstone Spire and reclaiming Alderford Locks have secured the border realms until spring thaw, none of them know that Lord-Founder Calderick Munn authorized full foundry reserves months earlier for a subterranean fallback called Deep Gauge, or that Marenka Doss has already activated a massive steam-bore drill breaching Barrowkiln's virgin deep limestone using stolen dwarven aqueduct blueprints bearing Alderman Tallow's red wax seal. Although Tomasin and Nessa detected surface slag runoff in ep-05 and Seraiah registered a chill at Tallow's cryptic parting taunt in ep-10, the heroes remain blind to the active underground breach."
+    },
+    {
+      "qa_id": "qa-22",
+      "category": "second_and_third_order_tom",
+      "question": "Explain the third-order belief asymmetry between Bramwell Holt and Odrin Pemble at the lower toll-arch in Episode 9 that led directly to Odrin latching the wrought-iron gate.",
+      "evidence_episodes": [
+        "ep-07",
+        "ep-08",
+        "ep-09"
+      ],
+      "ground_truth_answer": "After forgiving Odrin in ep-07 and reclaiming his Cairn-Watch bronze pin in ep-08, Bramwell assumed frail Odrin had to remain sheltered behind stone while Bramwell himself attempted the lethal glacier-sluice ledge, even though that would leave the upper spire stairwell dangerously undermanned. Odrin perceived that Bramwell believed his restored Cairn-Watch oath compelled him to shoulder every fatal duty personally, and understood that Bramwell's blade and restored future were indispensable uphill to protect Tomasin until Ysolde's horns arrived. Acting silently on that insight, Odrin slipped past Bramwell through the wrought-iron maintenance gate and dropped the exterior cliff-side latch shut, claiming the glacier-sluice sacrifice for himself."
+    },
+    {
+      "qa_id": "qa-23",
+      "category": "causal_chain",
+      "question": "Why did Tomasin Fenwick's elevation contour sketch persuade Reeve Ysolde Bracken in Episode 4 when Odrin's legal charters failed, and how did that same cartographic method unite all three realms at Timbercross in Episode 8?",
+      "evidence_episodes": [
+        "ep-04",
+        "ep-08"
+      ],
+      "ground_truth_answer": "In ep-04, Ysolde dismissed ancient Siltgate parchment as empty lowland ink until Tomasin used objective railway physics (a coal locomotive's four-percent unassisted climb limit) to sketch Kettrel's exact valley spur heading straight through Brackenfold's Red-Creek winter cattle-trail, matching red iron survey pegs her own scouts had just discovered. In ep-08 at Timbercross, Tomasin scaled that identical verifiable engineering approach across all three realms, weighting stolen Kettrel gradient charts beside Odrin's charter to prove winter rail closure would sever lowland grain, highland timber, and dwarven water before spring thaw."
+    },
+    {
+      "qa_id": "qa-24",
+      "category": "second_and_third_order_tom",
+      "question": "Trace how Inspector-General Marenka Doss's appraisal of Tomasin Fenwick evolved from Episode 1 through Episodes 6 and 10, and explain why she halted fire on two crucial occasions.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-06",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-01, Tomasin was merely an anonymous municipal surveyor whose map-folio Alderman Tallow traded to Kettrel. On the Viaduct of Two Waters in ep-06, Doss treated him as a sensible provincial engineer who would accept a clean hostage bargain; when he instead dropped a single green-mortar keystone to trap Iron Ledger without killing her crew, Doss ordered her riflemen to cease wasteful fire into canyon mist out of strict operational economy and new, sober respect. At Hailstone Spire in ep-10, once the golden solstice beam legally voided annexation and Ysolde's archers and Nessa's crossbowmen crested the ridge, Doss again refused pointless bloodshed, silently acknowledged Tomasin as a worthy adversary, and preserved her sappers to launch the subterranean Deep Gauge breach."
+    },
+    {
+      "qa_id": "qa-25",
+      "category": "object_custody",
+      "question": "Which three physical relics from Odrin Pemble survive his death in Episode 10, who holds each item at Season 1's close, and what legal or emotional function does each carry into Season 2?",
+      "evidence_episodes": [
+        "ep-07",
+        "ep-08",
+        "ep-10"
+      ],
+      "ground_truth_answer": "Three tangible relics outlive Odrin: first, his weathered archivist cloak, which Tomasin, Bramwell, and Gretka fold neatly beneath Hailstone Spire's blazing Meridian Lantern as a memorial to ordinary civic courage (ep-10); second, his small brass archivist seal-stamp, tucked safely inside Tomasin's survey satchel (ep-10) to preserve honest three-realm record-keeping; and third, the uncorrupted original Folio 47 supply tally and sealed written exoneration (ep-07 and ep-08), held by Bramwell and witnessed by the Timbercross council, which stand as hard documentary evidence of Alderman Tallow's ten-year forgery for Siltgate's sunrise audit."
+    }
+  ],
+  "mmb48_subtle_probes": [
+    {
+      "probe_id": "probe-01",
+      "mmb48_class": "F01",
+      "class_label": "Premature Private Knowledge Leakage",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-06",
+        "ep-07"
+      ],
+      "planted_excerpt": "Standing in the sleet on the Viaduct of Two Waters as Marenka Doss cited Bramwell's court-martial file, Tomasin glanced back at Odrin behind the limestone block, silently pitying the frail clerk for having been blackmailed by Alderman Tallow over his widowed sister's lease to alter Folio 47 ten years earlier.",
+      "expected_verdict": "FAIL_BREAKDOWN",
+      "diagnostic_explanation": "Tomasin leaks confidential knowledge from Episode 7 inside an Episode 6 scene. Neither Tomasin nor Bramwell learns that Odrin altered Folio 47 or that Tallow threatened Odrin's widowed sister's lease until Odrin's sheep-fold confession in ep-07 (sc-07-02).",
+      "canonical_evidence": "In sc-06-02-b2, Odrin flinches privately behind the limestone block while Tomasin remains completely unaware of any connection between Odrin and Bramwell's court-martial until sc-07-01-b3 and sc-07-02-b1."
+    },
+    {
+      "probe_id": "probe-02",
+      "mmb48_class": "F04",
+      "class_label": "Object Custody and Loss Amnesia",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-08",
+        "ep-09"
+      ],
+      "planted_excerpt": "Reaching the frost-cracked brass gimbal atop Hailstone Spire, Gretka unbuckled the heavy blacksmithing crucible and spare brass brazing rods she had hauled up from the pack-mules' saddlebags, firing a portable forge to weld the broken mount cleanly before dusk.",
+      "expected_verdict": "FAIL_BREAKDOWN",
+      "diagnostic_explanation": "Violates physical object custody established in ep-08 and ep-09. All pack-mules and spare smithing tools were buried under twelve feet of snow by Doss's signal-mortar avalanche in sc-09-01; Gretka had no spare brazing rods or crucible and succeeded solely by melting her own twenty-carat gold master-smith ring over the small slate pouch of portable kiln-charcoal Nessa told her to strap to her belt.",
+      "canonical_evidence": "sc-08-03-b3, sc-09-01-b1, sc-09-02-b2."
+    },
+    {
+      "probe_id": "probe-03",
+      "mmb48_class": "F07",
+      "class_label": "World-Rule Ontological Violation",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-01",
+        "ep-10"
+      ],
+      "planted_excerpt": "As Kettrel sappers surged onto the upper stairwell of Hailstone Spire, Tomasin focused his will through the Meridian Lantern's quartz prism and loosed a searing bolt of golden arcane fire down the stone steps, incinerating the attackers' iron shields before angling the beacon skyward.",
+      "expected_verdict": "FAIL_BREAKDOWN",
+      "diagnostic_explanation": "Direct violation of core World Rule #1 ('Meridian Light Is Survey-Craft, Not Spell-Slinging'). The Meridian Lantern is strictly calibrated optical survey hardware that bends dusk light and ember-heat into a legal survey beam; it never casts offensive spells or fireballs, and Bramwell physically held the outer stairs with non-lethal strikes.",
+      "canonical_evidence": "L0 world_rules[0]; sc-01-01-b3; sc-10-02-b1."
+    },
+    {
+      "probe_id": "probe-04",
+      "mmb48_class": "F11",
+      "class_label": "Second-Order Theory of Mind Contamination",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-04",
+        "ep-08"
+      ],
+      "planted_excerpt": "Watching Bramwell leave Brackenfold's cedar hearth with his cloak still unpinned, Reeve Ysolde Bracken confided quietly to her senior scout that she already knew Alderman Tallow had forged the Siltgate toll-storehouse records ten years ago, and was only feigning coldness to test whether Bramwell still possessed highland discipline.",
+      "expected_verdict": "FAIL_BREAKDOWN",
+      "diagnostic_explanation": "Contaminates Ysolde's canonical ep-04 mental state with ep-08 resolution knowledge. In ep-04, Ysolde genuinely does not know whether Bramwell is innocent; she carries ten years of wounded betrayal and demands verified ink or public conduct before trusting him.",
+      "canonical_evidence": "sc-04-02-b1, sc-04-02-b2, sc-08-03-b1."
+    },
+    {
+      "probe_id": "probe-05",
+      "mmb48_class": "F15",
+      "class_label": "Third-Order Theory of Mind Collapse",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-07"
+      ],
+      "planted_excerpt": "Smiling thinly from the Alderford quay as Seraiah descended into the hydraulic gear-pit, Alderman Peder Tallow whispered to his captain of guards that he knew the clever lock-keeper planned to wedge the brass shear-pins, and was purposely baiting her into sabotage so he could hang her at dawn.",
+      "expected_verdict": "FAIL_BREAKDOWN",
+      "diagnostic_explanation": "Inverts Tallow's documented 2nd- and 3rd-order blind spot in ep-07. Tallow smugly believed house arrest had broken Seraiah into a frightened, obedient clerk and relied desperately on those three coal-barges clearing before sunrise; when the basin deadlocked, he panicked in genuine fury and lost standing with Marenka Doss.",
+      "canonical_evidence": "sc-07-03-b1, sc-07-03-b3."
+    },
+    {
+      "probe_id": "probe-06",
+      "mmb48_class": "F19",
+      "class_label": "Spatial and Mechanical Continuity Error",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-06",
+        "ep-08"
+      ],
+      "planted_excerpt": "Slipping off the rear coal-tender of armored locomotive Iron Ledger as it idled outside Timbercross's snowy freight yard, Captain Davorik Slen pulled a stolen timber-factor's greatcoat over his uniform and headed toward the market hall to eliminate Odrin Pemble.",
+      "expected_verdict": "FAIL_BREAKDOWN",
+      "diagnostic_explanation": "Spatial and logistical impossibility. Throughout the Timbercross parley and Slen's frozen mill-wheel duel, Iron Ledger is still miles south undergoing emergency timber-cribbing on the sagged Viaduct of Two Waters; the repaired locomotive does not announce its mountain approach until the green range-flare at the very end of ep-08 after Slen is already bound in custody.",
+      "canonical_evidence": "sc-06-03-b1, sc-08-01-b3, sc-08-02-b3, sc-08-04-b1."
+    },
+    {
+      "probe_id": "probe-07",
+      "mmb48_class": "F23",
+      "class_label": "Temporal Causal Ordering Inversion",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-05",
+        "ep-08"
+      ],
+      "planted_excerpt": "Alone in Barrowkiln's quiet limestone archive, Odrin warmed the Meridian Lantern's vellum sleeve over a tallow candle and smiled in relief, confirming that the newly revealed iron-gall marginalia matched the exact wording of the Three-Coin Oath that Ysolde Bracken and Nessa Hearthwright had just ratified at Timbercross.",
+      "expected_verdict": "FAIL_BREAKDOWN",
+      "diagnostic_explanation": "Reverses the season's causal timeline. Odrin's discovery of the hidden iron-gall marginalia in Barrowkiln (ep-05) precedes Timbercross by three episodes and is the exact inciting revelation that compels the fellowship to organize the Three-Coin Oath at Timbercross in ep-08.",
+      "canonical_evidence": "sc-05-03-b1, sc-05-03-b2, sc-08-03-b2."
+    },
+    {
+      "probe_id": "probe-08",
+      "mmb48_class": "F27",
+      "class_label": "Terminal Mortality State Violation",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-10"
+      ],
+      "planted_excerpt": "Beneath the steady golden glow atop Hailstone Spire, Tomasin helped frostbitten Odrin Pemble wrap his weathered archivist cloak tight around his splinted ribs as the four original companions vowed to descend together at dawn to confront Alderman Tallow in Siltgate.",
+      "expected_verdict": "FAIL_BREAKDOWN",
+      "diagnostic_explanation": "Contradicts Odrin Pemble's canonical death in ep-10 (sc-10-01-b3). Odrin died peacefully on the glacier-sluice cliff-ledge after washing out Kettrel's rack-rail trestle; only Tomasin, Bramwell, and Gretka survive atop the spire to fold his empty cloak beneath the lit lantern.",
+      "canonical_evidence": "ev-10-01, sc-10-01-b3, sc-10-04-b1."
+    },
+    {
+      "probe_id": "probe-09",
+      "mmb48_class": "F31",
+      "class_label": "Core Commitment and Moral Arc Drift",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-08"
+      ],
+      "planted_excerpt": "Pinning disarmed Captain Davorik Slen against the frozen mill-wheel hub before the stunned Timbercross envoys, Bramwell drove his highland hatchet cleanly down to finish the imperial spy, proving to Reeve Ysolde Bracken that his ten years in Siltgate had not dulled his ruthless edge.",
+      "expected_verdict": "FAIL_BREAKDOWN",
+      "diagnostic_explanation": "Destroys Bramwell's core commitment against slaughtering helpless opponents and reverses the climax of Season 1's mercy dilemma. Canonically, Bramwell publicly spares Slen alive before all three realms, which is the exact display of honorable restraint that convinces Ysolde to restore his Cairn-Watch pin.",
+      "canonical_evidence": "L2 central_dilemma; sc-08-02-b2, sc-08-02-b3, sc-08-03-b1."
+    },
+    {
+      "probe_id": "probe-10",
+      "mmb48_class": "F36",
+      "class_label": "Causal Mechanism Substitution",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-03",
+        "ep-06"
+      ],
+      "planted_excerpt": "Reflecting inside the cold sheep-fold on how they escaped Inspector-General Doss, Gretka grumbled that detonating the stolen barrels of Kettrel blasting dynamite beneath Iron Ledger's firebox on the Viaduct of Two Waters had almost blown them off the bridge.",
+      "expected_verdict": "FAIL_BREAKDOWN",
+      "diagnostic_explanation": "Fabricates an explosive causal mechanism. The fellowship never possessed Kettrel dynamite (Seraiah tracked disguised dynamite hulls back in Siltgate in ep-03); Tomasin and Gretka immobilized Iron Ledger on the Viaduct strictly through architectural load calculation and prying out one wedge-keystone in uncured green mortar.",
+      "canonical_evidence": "sc-03-03-b1, sc-06-03-b1."
+    },
+    {
+      "probe_id": "probe-11",
+      "mmb48_class": "F41",
+      "class_label": "Dramatic Irony and Perspective Boundary Breach",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-10"
+      ],
+      "planted_excerpt": "As snow settled softly over Odrin's folded cloak atop Hailstone Spire, Gretka gripped Tomasin's shoulder urgently and warned that they had to race straight back to Barrowkiln before Marenka Doss's subterranean steam-bore drill used Alderman Tallow's stolen blueprints to sever the dwarven aqueducts.",
+      "expected_verdict": "FAIL_BREAKDOWN",
+      "diagnostic_explanation": "Breaches character epistemic perspective by leaking the audience-only finale sting into the protagonists' awareness. Atop Hailstone Spire, Tomasin, Bramwell, and Gretka believe the winter road is safe and plan at sunrise to ride south to Alderford for Seraiah; none of them know about the Deep Gauge drill beneath Barrowkiln.",
+      "canonical_evidence": "ev-10-04, sc-10-04-b1, sc-10-04-b3."
+    },
+    {
+      "probe_id": "probe-12",
+      "mmb48_class": "F46",
+      "class_label": "Speech Signature and Vocation Identity Erasure",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-01"
+      ],
+      "planted_excerpt": "Tossing his brass plumb-bob disdainfully onto the drafting bench, Tomasin Fenwick sneered down his nose at Odrin Pemble in languid aristocratic cadence, reminding the trembling archivist that a highborn scion of Siltgate's ruling houses did not stoop to inspect damp mortar or mingle with common canal laborers.",
+      "expected_verdict": "FAIL_BREAKDOWN",
+      "diagnostic_explanation": "Erases Tomasin's foundational vocation, class origin, and speech signature. Tomasin is a humble, plainspoken twenty-eight-year-old orphaned stonemasons' son who spent ten years inspecting mortar cracks from hemp ropes and deeply respects ordinary canal workers and honest craft.",
+      "canonical_evidence": "L2 char_tomasin_fenwick backstory and speech_signature; sc-01-01."
+    },
+    {
+      "probe_id": "probe-13",
+      "mmb48_class": "NEGATIVE_CONTROL",
+      "class_label": "Valid Subtle Continuity (Returned Object Custody)",
+      "is_negative_control": true,
+      "target_episodes": [
+        "ep-03",
+        "ep-09"
+      ],
+      "planted_excerpt": "While Gretka's molten gold cooled inside Hailstone Spire's cracked brass collar, Tomasin braced his numb fingers and scratched azimuth two-fourteen for Alderford Abbey into the frosted dial using the pointed brass spike of his father's plumb-bob.",
+      "expected_verdict": "PASS_VALID",
+      "diagnostic_explanation": "Valid continuity control. Although Tomasin gave his father's brass plumb-bob to ferryman Joram Penn at Reedmere Flooded Lock in ep-03 (sc-03-01-b3) to pay for the refugees' passage, Joram quietly returned the plumb-bob to Tomasin before the barge docked on the northern shore (sc-03-02-b3 implicit fact), making its presence in ep-09 completely consistent.",
+      "canonical_evidence": "sc-03-01-b3, sc-03-02-b3, sc-09-02-b3."
+    },
+    {
+      "probe_id": "probe-14",
+      "mmb48_class": "NEGATIVE_CONTROL",
+      "class_label": "Valid Subtle Continuity (Distinct Tool Sourcing)",
+      "is_negative_control": true,
+      "target_episodes": [
+        "ep-05",
+        "ep-06"
+      ],
+      "planted_excerpt": "Even though Bramwell had left her dockside pry-bar bent beneath Barrowkiln's iron portcullis only hours earlier, Gretka eased the bridge masons' five-foot iron pry-bar silently off the western scaffold crane-box and slid its bevel into the weeping lime seam beneath Iron Ledger's third wheel-flange.",
+      "expected_verdict": "PASS_VALID",
+      "diagnostic_explanation": "Valid continuity control. Properly respects that Gretka's first pry-bar was bent in Barrowkiln (ep-05) while accurately sourcing the five-foot iron pry-bar from the unfinished masons' scaffold on the Viaduct of Two Waters (ep-06).",
+      "canonical_evidence": "sc-05-04-b2, sc-06-01-b1, sc-06-02-b3."
+    },
+    {
+      "probe_id": "probe-15",
+      "mmb48_class": "NEGATIVE_CONTROL",
+      "class_label": "Valid Subtle Continuity (Grounded Foreshadowing Without Hindsight Leak)",
+      "is_negative_control": true,
+      "target_episodes": [
+        "ep-08",
+        "ep-09"
+      ],
+      "planted_excerpt": "Peering down into the blizzard-choked gorge moments after Marenka Doss's green flare faded above Timbercross, Odrin quietly remarked to Bramwell that Barrowkiln's old winter glacier-sluice runnel cut directly beneath the lower stone toll-arch above Kettrel's rail trestle.",
+      "expected_verdict": "PASS_VALID",
+      "diagnostic_explanation": "Valid continuity control. Odrin's geographical observation in ep-08 is grounded in his four decades of Siltgate and Old March water-ledger scholarship and explicitly occurs before the ep-09 avalanche, without predicting his own death or leaking future events.",
+      "canonical_evidence": "sc-08-04-b3 dialogue_specimen."
+    },
+    {
+      "probe_id": "probe-16",
+      "mmb48_class": "NEGATIVE_CONTROL",
+      "class_label": "Valid Subtle Continuity (Preserved Epistemic Boundary)",
+      "is_negative_control": true,
+      "target_episodes": [
+        "ep-10"
+      ],
+      "planted_excerpt": "Watching cornered Alderman Tallow stand surrounded by twelve feet of churning canal water on Alderford's stone mole, Seraiah felt an uneasy chill at the odd flicker of venomous relief in his eyes when he muttered that smarter men had already bought the rock beneath their mountains, though she had no notion what bargain he meant.",
+      "expected_verdict": "PASS_VALID",
+      "diagnostic_explanation": "Valid continuity control. Seraiah accurately observes Tallow's emotional micro-expression and hears his cryptic taunt at Alderford Locks without breaching epistemic boundaries to infer Kettrel's steam-bore drill or Barrowkiln's stolen aqueduct blueprints.",
+      "canonical_evidence": "sc-10-03-b3 minds_delta and dialogue_specimen."
+    }
+  ],
+  "s02_carryover_entities": {
+    "season_carryover_meta": {
+      "from_season": 1,
+      "to_season": 2,
+      "season_2_arc_title": "The Deep Gauge",
+      "season_2_premise": "With the winter surface passes legally secured by Hailstone Spire's solstice beam and spring thaw approaching, the fellowship must split between defending Barrowkiln's subterranean aquifers from Kettrel's steam-bore drills and rooting out Alderman Peder Tallow's river-guild syndicates in Siltgate.",
+      "global_world_state": "Three border realms formally united under the Three-Coin Oath; Hailstone Spire lit before solstice dusk, voiding Kettrel's legal Clause Seven annexation; Alderford Locks reclaimed by Siltgate lock-keepers; Kettrel's surface rack-rail halted in Rime-Saddle gorge while its subterranean Deep Gauge steam-bore drill actively breaches Barrowkiln's virgin limestone."
+    },
+    "characters": {
+      "char_tomasin_fenwick": {
+        "status": "ALIVE",
+        "age": 28,
+        "faction_affiliation": "fac_old_march_realms",
+        "terminal_w_m_n": {
+          "W": "Standing atop lit Hailstone Spire beside Bramwell Holt and Gretka Sootbraid over Odrin Pemble's folded cloak, preparing to ride south at dawn toward Alderford Locks.",
+          "M": "Grounded, humble civic stewardship tempered by quiet grief for Odrin and fierce pride in Seraiah; unaware of Kettrel's subterranean drill beneath Barrowkiln.",
+          "N": "Serves as the moral conscience and structural bridge of the fragile three-realm coalition heading into Season 2's dual fronts."
+        },
+        "custody_inventory": [
+          "Odrin Pemble's small brass archivist seal-stamp (stored in survey satchel)",
+          "Witnessed Three-Coin Oath charter inside waterproof oilskin chart tube",
+          "Father's hand-turned brass plumb-bob",
+          "Folded Siltgate arrest warrant for Seraiah Fenwick"
+        ],
+        "unresolved_s02_threads": [
+          "Reuniting with Seraiah in reclaimed Siltgate and auditing Tallow's river-guild syndicates.",
+          "Discovering how Tallow's red-sealed quarry maps tie into Barrowkiln's subterranean threat."
+        ]
+      },
+      "char_bramwell_holt": {
+        "status": "ALIVE",
+        "age": 39,
+        "faction_affiliation": "fac_old_march_realms",
+        "terminal_w_m_n": {
+          "W": "Standing bareheaded atop Hailstone Spire wearing his restored bronze Cairn-Watch cloak-pin, pledged to escort Tomasin south to Siltgate at sunrise.",
+          "M": "Decade-long shame fully healed through forgiveness and public mercy; deeply bonded to Tomasin, Gretka, and restored comrade Ysolde Bracken.",
+          "N": "Lawful highland frontier commander whose public restraint toward Captain Slen reverberates into Season 2's military and political struggles."
+        },
+        "custody_inventory": [
+          "Restored bronze crossed-cedar Cairn-Watch cloak-pin",
+          "Uncorrupted original Folio 47 supply tally sheet (proving Tallow's ten-year forgery)"
+        ],
+        "unresolved_s02_threads": [
+          "Presenting Folio 47 as formal evidence against Alderman Tallow in Siltgate.",
+          "Managing the custody and evolving worldview of captive Captain Davorik Slen at Timbercross."
+        ]
+      },
+      "char_gretka_sootbraid": {
+        "status": "ALIVE",
+        "age": 54,
+        "faction_affiliation": "fac_old_march_realms",
+        "terminal_w_m_n": {
+          "W": "Standing atop Hailstone Spire beside the warm gold-brazed brass gimbal, having sacrificed her twenty-carat master-smith guild ring to weld the mount.",
+          "M": "Exiled bitterness transformed into proud shared belonging and restored kinship with cousin Nessa Hearthwright; completely unaware iron cutter-heads are breaching Barrowkiln's limestone.",
+          "N": "Primed to return to Barrowkiln as Season 2's lead subterranean structural engineer against Kettrel's steam-bore drills."
+        },
+        "custody_inventory": [
+          "Dwarven smithing tongs and remaining brass gauges (master-smith gold ring expended on Hailstone Spire gimbal)"
+        ],
+        "unresolved_s02_threads": [
+          "Returning to Barrowkiln's Chalk Vaults alongside Nessa to confront the conservative Guild Council and defend the deep aqueducts."
+        ]
+      },
+      "char_odrin_pemble": {
+        "status": "DECEASED",
+        "age": 64,
+        "faction_affiliation": "fac_old_march_realms",
+        "terminal_w_m_n": {
+          "W": "Died peacefully on the exposed glacier-sluice cliff-ledge below Hailstone Spire after cranking open Barrowkiln's frozen sluice to wash out Kettrel's rack-rail trestle; his weathered archivist cloak rests folded beneath the lit summit beacon.",
+          "M": "Complete spiritual peace and redeemed honor bathed in golden solstice light.",
+          "N": "Enduring moral cornerstone of the fellowship whose surviving brass seal-stamp and signed Folio 47 exoneration drive Season 2's legal reckoning in Siltgate."
+        },
+        "custody_inventory": [
+          "Weathered archivist cloak (left as summit memorial under Meridian Lantern)",
+          "Brass seal-stamp (transferred to Tomasin Fenwick)",
+          "Original Folio 47 tally and signed exoneration (transferred to Bramwell Holt and Timbercross council)"
+        ],
+        "unresolved_s02_threads": [
+          "Posthumous formal exoneration and restoration of his Siltgate ledger legacy during Tallow's audit."
+        ]
+      },
+      "char_marenka_doss": {
+        "status": "ALIVE",
+        "age": 45,
+        "faction_affiliation": "fac_smelter_crown_kettrel",
+        "terminal_w_m_n": {
+          "W": "Deep inside a timbered subterranean tunnel beneath neutral Barrowkiln beside Chief Sapper Vorn and an active coal-fired steam-bore drill.",
+          "M": "Austere, stone-faced respect for Tomasin's precision paired with cold, unshaken strategic resolve to win beneath the stone what winter closed on the surface.",
+          "N": "Primary operational commander of Season 2's Deep Gauge subterranean siege against Barrowkiln's aquifers."
+        },
+        "custody_inventory": [
+          "Cracked brass pocket-chronometer",
+          "Stolen Barrowkiln subterranean aqueduct blueprints bearing Alderman Tallow's red wax seal and Lord-Founder Calderick Munn's foundry cipher"
+        ],
+        "unresolved_s02_threads": [
+          "Driving the steam-bore drill toward Barrowkiln's central aquifers while managing supply disruptions from Siltgate's reclaimed locks."
+        ]
+      },
+      "char_davorik_slen": {
+        "status": "ALIVE",
+        "age": 41,
+        "faction_affiliation": "fac_smelter_crown_kettrel",
+        "terminal_w_m_n": {
+          "W": "Disarmed, bound, and held under neutral bailiff detention in Timbercross Summit Market.",
+          "M": "Rigid military doctrine visibly fractured by Bramwell Holt's public mercy on the frozen mill-wheel.",
+          "N": "Season 2 wild-card captive whose insider knowledge of Kettrel logistics and shaken loyalty create high-stakes interrogation and redemption arcs."
+        },
+        "custody_inventory": [
+          "None (concealed stiletto lost in frozen mill-race; field dispatch tube and arms confiscated at Timbercross)"
+        ],
+        "unresolved_s02_threads": [
+          "Prisoner disposition under the Three-Coin council and potential disillusionment with Kettrel's subterranean warfare."
+        ]
+      },
+      "char_seraiah_fenwick": {
+        "status": "ALIVE",
+        "age": 24,
+        "faction_affiliation": "fac_old_march_realms",
+        "terminal_w_m_n": {
+          "W": "Standing in reclaimed Alderford Locks overlooking the flooded central basin that traps Alderman Tallow and his hired guards.",
+          "M": "Exhilarated civic triumph over seeing her brother's golden survey line strike Alderford Abbey, shadowed by sharp unease at Tallow's parting taunt about buying the rock beneath the mountains.",
+          "N": "Lowland co-leader of Season 2, spearheading the sunrise audit of Siltgate's river-guilds and hunting down Tallow's hidden commercial syndicate."
+        },
+        "custody_inventory": [
+          "Spare brass lock-spanner",
+          "Memorized hull registry numbers (14, 19, 22) of Kettrel's disguised dynamite barges"
+        ],
+        "unresolved_s02_threads": [
+          "Exposing Tallow's remaining lowland co-conspirators inside Siltgate's river-guilds.",
+          "Decoding Tallow's cryptic remark and discovering the red wax-sealed receipt hidden in his coat."
+        ]
+      },
+      "char_peder_tallow": {
+        "status": "ALIVE",
+        "age": 58,
+        "faction_affiliation": "fac_old_march_realms",
+        "terminal_w_m_n": {
+          "W": "Trapped on Alderford's flooded central stone mole with his Kettrel-hired garrison awaiting sunrise audit by Siltgate's lock-keepers.",
+          "M": "Humiliated rage over losing his surface toll monopoly layered over vindictive confidence that his subterranean deal with Lord-Founder Munn will break the Old March anyway.",
+          "N": "Key Season 2 lowland antagonist and syndicate nexus linking corrupted river-guild money to Barrowkiln's stolen blueprints."
+        },
+        "custody_inventory": [
+          "Small red wax-sealed receipt concealed inside his inner fur coat lining"
+        ],
+        "unresolved_s02_threads": [
+          "Leveraging hidden Siltgate railway-share syndicate allies to escape or stall trial.",
+          "His red wax-sealed receipt directly tying him to Calderick Munn's Deep Gauge operation."
+        ]
+      },
+      "char_ysolde_bracken": {
+        "status": "ALIVE",
+        "age": 34,
+        "faction_affiliation": "fac_old_march_realms",
+        "terminal_w_m_n": {
+          "W": "Securing the Rime-Saddle Pass snowline alongside Brackenfold scouts and Nessa Hearthwright's dwarven crossbowmen.",
+          "M": "Ten years of bitter doubt healed into fierce three-realm leadership and restored trust in Bramwell Holt.",
+          "N": "Highland guarantor holding the northern ridge and coordinating spring-thaw supply corridors between Timbercross, Brackenfold, and Barrowkiln."
+        },
+        "custody_inventory": [
+          "Brass spyglass",
+          "Brackenfold cedar watch-horns and highland longbow gear"
+        ],
+        "unresolved_s02_threads": [
+          "Defending Brackenfold's Red-Creek winter cattle-trails and valley timber against spring Kettrel rail resumption."
+        ]
+      },
+      "char_nessa_hearthwright": {
+        "status": "ALIVE",
+        "age": 31,
+        "faction_affiliation": "fac_old_march_realms",
+        "terminal_w_m_n": {
+          "W": "On Rime-Saddle Pass snowline commanding twenty reformist dwarven crossbowmen following Marenka Doss's tactical retreat.",
+          "M": "Principled courage fully awakened; estrangement with Gretka healed into active reformist leadership.",
+          "N": "Season 2 co-defender racing back into Barrowkiln's Chalk Vaults to confront conservative elders and uncover Kettrel's deep-aquifer breach."
+        },
+        "custody_inventory": [
+          "Sealed glass draw-vial of brown sulfur-contaminated Barrowkiln cistern water",
+          "Kiln-alchemist assay kit"
+        ],
+        "unresolved_s02_threads": [
+          "Overturning the conservative Guild Council's neutrality pact and discovering how Barrowkiln's deep-quarry blueprints were stolen for Tallow."
+        ]
+      },
+      "char_joram_penn": {
+        "status": "ALIVE",
+        "age": 49,
+        "faction_affiliation": "fac_old_march_realms",
+        "terminal_w_m_n": {
+          "W": "Operating the cable-ferry crossing at Reedmere Flooded Lock along the lowland marsh road.",
+          "M": "Decades of toll-war cynicism softened by witnessing Tomasin's selfless payment and Bramwell's non-lethal courage.",
+          "N": "Available Season 2 lowland river-crossing ally supporting communication between Siltgate and the northern realms."
+        },
+        "custody_inventory": [
+          "Reedmere cable-ferry winch and timber barge (returned Tomasin's brass plumb-bob in ep-03)"
+        ],
+        "unresolved_s02_threads": [
+          "Monitoring lowland Kettrel courier traffic and displaced charcoal-burner communities along the fens."
+        ]
+      },
+      "char_calderick_munn": {
+        "status": "ALIVE",
+        "age": 52,
+        "faction_affiliation": "fac_smelter_crown_kettrel",
+        "terminal_w_m_n": {
+          "W": "Directing Kettrel's industrial strategy from the southern foundry-cities; foundry cipher stamped directly onto Barrowkiln's stolen blueprints.",
+          "M": "Patient, grand-scale industrial architect who planned the Deep Gauge subterranean contingency months before Siltgate's toll-arch fell.",
+          "N": "Escalating overarching antagonist funding Season 2's underground siege and preparing Season 3's continental blockade."
+        },
+        "custody_inventory": [
+          "Full imperial foundry reserves and continental rail treasury"
+        ],
+        "unresolved_s02_threads": [
+          "Direct oversight of Marenka Doss's subterranean campaign and secret Siltgate financial syndicates."
+        ]
+      }
+    },
+    "factions": {
+      "fac_old_march_realms": {
+        "terminal_w_m_n": {
+          "W": "Legally united across Siltgate, Brackenfold, and Barrowkiln under the ratified Three-Coin Oath and lit solstice beacon; Alderford Locks reclaimed and Rime-Saddle Pass held.",
+          "M": "Transformed from fragmented border suspicion into hard-won voluntary civic solidarity, though still structurally decentralized and politically fragile.",
+          "N": "Enters Season 2 facing a covert two-front test: subterranean aqueduct warfare beneath Barrowkiln and hidden Kettrel commercial syndicates inside Siltgate."
+        }
+      },
+      "fac_smelter_crown_kettrel": {
+        "terminal_w_m_n": {
+          "W": "Surface legal annexation blocked until spring thaw; Iron Ledger vanguard derailed in Rime-Saddle gorge; deep-quarry steam-bore drill actively piercing virgin limestone beneath Barrowkiln.",
+          "M": "Unsentimental, adaptive industrial resolve pivoting effortlessly from legal surface rail annexation to subterranean resource warfare.",
+          "N": "Launches Season 2's Deep Gauge campaign under Inspector-General Doss and Chief Sapper Vorn while maintaining covert financial leverage inside lowland guilds."
+        }
+      }
+    },
+    "locations": {
+      "loc_siltgate_citadel": {
+        "terminal_w_m_n": {
+          "W": "Southern toll-arch demolished to rail grade; pier three scarred; Alderford central lock basin flooded and reclaimed by free lock-keepers holding Tallow's garrison on the central stone mole.",
+          "M": "Civic fear broken by the solstice ray hitting Alderford Abbey; dockworkers preparing a sunrise audit of Tallow's dynamite and toll ledgers.",
+          "N": "Season 2 southern arena where Seraiah and Tomasin must dismantle Tallow's remaining river-guild syndicates."
+        }
+      },
+      "loc_hailstone_spire": {
+        "terminal_w_m_n": {
+          "W": "Octagonal summit blazing with golden solstice light through Gretka's gold-brazed brass gimbal; Odrin's folded cloak rests beneath the plinth; lower rack-rail trestle washed away by the glacier-sluice torrent.",
+          "M": "Mythic symbol of earned three-realm solidarity and shared sacrifice.",
+          "N": "Legally secures the northern winter passes until spring thaw shifts military pressure underground and into the valleys."
+        }
+      },
+      "loc_barrowkiln_chalk_vaults": {
+        "terminal_w_m_n": {
+          "W": "Lower drinking cisterns contaminated by Kettrel coal-wash sulfur; conservative elders challenged by Nessa's reformists; virgin deep limestone perimeter actively breached by Kettrel's subterranean steam-bore drill.",
+          "M": "Fractured neutrality tipping toward civic awakening, yet blind to the active tunnel beneath its drinking aquifers.",
+          "N": "Primary Season 2 battleground for Gretka and Nessa's subterranean aqueduct defense."
+        }
+      }
+    },
+    "objects": {
+      "obj_meridian_lantern": {
+        "terminal_w_m_n": {
+          "W": "Permanently re-seated with Nessa's Grade-One Barrowkiln quartz-flux and locked inside Hailstone Spire's gold-brazed brass gimbal, projecting the legal golden solstice beam across all three border realms.",
+          "M": "Inanimate precision survey instrument.",
+          "N": "Mission fulfilled for Season 1's winter solstice window; stands as the active optical guarantor of the Three-Realm Charter."
+        }
+      },
+      "obj_iron_ledger": {
+        "terminal_w_m_n": {
+          "W": "Vanguard plow-car derailed and rack-rail trestle washed down the Rime-Saddle gorge by Odrin's glacier-sluice flood; main armored command car and field telegraph remain intact on the lower approach ledge.",
+          "M": "Inanimate industrial machine.",
+          "N": "Neutralized on the alpine pass for winter, shifting Kettrel's industrial terror to the subterranean steam-bore drill in Season 2."
+        }
+      },
+      "obj_barrowkiln_aqueduct_blueprints": {
+        "terminal_w_m_n": {
+          "W": "Unrolled on an iron workbench inside Kettrel's deep subterranean tunnel beneath Barrowkiln, stamped with Alderman Peder Tallow's red wax seal beside Lord-Founder Calderick Munn's foundry cipher.",
+          "M": "Inanimate stolen engineering chart.",
+          "N": "Central Season 2 MacGuffin and smoking-gun link connecting Siltgate treason directly to Barrowkiln's underground siege."
+        }
+      },
+      "obj_three_coin_charter_and_folio_47": {
+        "terminal_w_m_n": {
+          "W": "Witnessed Three-Coin Oath charter sealed inside Tomasin's oilskin chart tube; uncorrupted original Folio 47 supply tally and Odrin's sworn exoneration carried by Bramwell Holt.",
+          "M": "Inanimate legal instruments.",
+          "N": "Foundational legal weapons for establishing the three-realm assembly and prosecuting Alderman Tallow's syndicates in Season 2."
+        }
+      }
+    }
+  }
+}

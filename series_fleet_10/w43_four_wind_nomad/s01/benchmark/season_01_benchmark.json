@@ -1,0 +1,1408 @@
+{
+  "benchmark_meta": {
+    "series_title": "The Four-Wind Nomad",
+    "season": 1,
+    "schema_version": "L8-MMB48-v1.0",
+    "coverage_episodes": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "ep-06",
+      "ep-07",
+      "ep-08",
+      "ep-09",
+      "ep-10"
+    ],
+    "counts": {
+      "multi_hop_qa": 25,
+      "mmb48_planted_breakdowns": 12,
+      "mmb48_negative_controls": 4,
+      "s02_carryover_entities": 18
+    }
+  },
+  "multi_hop_qa": [
+    {
+      "id": "qa-01",
+      "category": "causal_chain",
+      "question": "How did Toma's uncontrolled grief inside High-Vane Spire's chime-sanctuary indirectly trigger Silt-Cross's winter grain crisis and escalate the hunt from one exiled prince to the Rime-Crown naval siege?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-03",
+        "ep-07",
+        "ep-09"
+      ],
+      "evidence_scenes": [
+        "sc-02-02",
+        "sc-02-03",
+        "sc-02-04",
+        "sc-03-01",
+        "sc-07-02",
+        "sc-09-01"
+      ],
+      "ground_truth_answer": "In ep-02, finding charred grappling-irons and Master Kel's cracked breath-flute triggered Toma's Resonance Tide, causing a massive four-notch barometric plunge at the coastal coal-depot below. Although Master Bando stalled Admiral Haldor's snooping quartermaster with barley tea and tile-games to hide Jeno's logs, a mountain downdraft swung the cabin lamp as the spy exited, letting him glimpse the shivering barometer dial. The spy fired a crimson signal-rocket to Haldor's flagship, elevating the Harmonizer sighting into an imperial fleet priority. In response, Haldor accelerated northern campaign preparations by issuing imperial requisition seals that doubled river tolls and impounded Silt-Cross's three winter grain barges in ep-03, before sealing the Northern Channel in ep-07 and launching the twelve-ironclad Boil-Barge assault on Rime-Crown in ep-09."
+    },
+    {
+      "id": "qa-02",
+      "category": "causal_chain",
+      "question": "Trace the multi-episode causal chain showing how Bram shoving Pipa clear of a falling cedar beam during a mountain cloudburst ultimately broke northern Guild elitism and prevented a lethal steam explosion at Rime-Crown.",
+      "evidence_episodes": [
+        "ep-04",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-04-01",
+        "sc-04-02",
+        "sc-04-03",
+        "sc-08-03",
+        "sc-09-01",
+        "sc-10-02"
+      ],
+      "ground_truth_answer": "In ep-04, Bram suffered painful bruised ribs saving Pipa during a ridge mudslide, forcing the companions to shelter in hidden Cinder-Spring. Because Noora's chilled coastal healing could not ease his deep bruising alone, retired Hearth-Forger forge-woman Elder Miri taught Noora how gentle thermal currents amplify Tide-Shaping and let water transition smoothly between ice and thaw without brittle shock. In ep-08, Noora drew upon that exact Cinder-Spring thermal flow during her Harbor-Ring craft-trial to thaw and deflect Grand-Weaver Oska's signature tidal crest, humbling Oska into uniting northern and southern weavers. In ep-09 and ep-10, Noora applied that same cross-nation thermal cushioning to quench Haldor's glowing slag-shells into harmless sleet and to cool the Boil-Barge's superheated copper hull evenly without triggering a lethal thermal explosion."
+    },
+    {
+      "id": "qa-03",
+      "category": "object_custody",
+      "question": "Track the complete physical custody, functional state, and final resting place of the Iron Cinder-Shackle from Episode 1 through Episode 10, including what Prince Jeno did with it immediately after breaking it.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-06",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-01-02",
+        "sc-06-04",
+        "sc-07-02",
+        "sc-09-03",
+        "sc-10-01",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "From ep-01 through ep-08, the intact cold-iron Cinder-Shackle remained riveted permanently to Prince Jeno's left forearm, dampening his Hearth-Craft output; its accidental exposure in ep-06 ended the ferry anonymity, and Haldor tapped his brass speaking-trumpet against it in ep-07 to mock Jeno. In ep-09, pinned against an ice-pillar by Noora inside Rime-Crown's Tidal Well vault, Jeno channeled agonizing breath-stoked heat directly into the cold-iron lining until the cuff fractured physically into two smoking iron halves. Crucially, Jeno did not leave the fragments on the vault floor: he instinctively snatched up both broken halves and shoved them into his belt pouch, where they knocked against Bando's cliff-sled during the ep-10 descent. Only after choosing civilian shelter lives over capturing Toma did Jeno finally open his belt pouch on a quiet outer snow jetty in ep-10, set the two broken cold-iron halves neatly onto Rime-Crown's white snow, and sail away free with Bando."
+    },
+    {
+      "id": "qa-04",
+      "category": "causal_chain",
+      "question": "How did a snapped hemp mooring hawser at the three-valley river confluence directly enable Toma to survive both the Glass-Salt Flats and the Boil-Barge climax without triggering a destructive Resonance Tide?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-06",
+        "ep-07",
+        "ep-08",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-02-02",
+        "sc-06-01",
+        "sc-06-03",
+        "sc-07-01",
+        "sc-07-03",
+        "sc-08-04",
+        "sc-10-02"
+      ],
+      "ground_truth_answer": "After Noora calmed Toma's first Resonance Tide with her mother's lullaby in ep-02, Toma still lacked a self-directed internal breathing technique for moments when panic hit without Noora beside him. In ep-06, the snapped hemp moor-line drifted Toma and Bram alone onto a fogbound ferry with incognito Master Bando and Jeno. When the lower boiler shuddered and stirred stray gale eddies on deck, Bando placed his copper kettle in Toma's hands and taught him a four-beat tea-pouring breathing cadence (draw in on one, hold warm on two, pour smooth on three, settle still on four). Toma and Noora used that exact four-beat count in ep-07 to drop their pride and lift a smooth salt-crust causeway across the Glass-Salt Flats; Toma practiced it with water-rings in ep-08; and in ep-10, when blinding scalding fog threatened to spark panic above the Boil-Barge, Toma anchored himself on Bando's four-beat breath to conduct calm Gale downdrafts instead of triggering a destructive Resonance Tide."
+    },
+    {
+      "id": "qa-05",
+      "category": "object_custody",
+      "question": "Trace how Bram's non-elemental mechanical observations in Ochre-Step traveled physically and conceptually through Rime-Crown to supply the structural finish of the Four-Wind Concordance.",
+      "evidence_episodes": [
+        "ep-05",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-05-02",
+        "sc-05-03",
+        "sc-08-02",
+        "sc-09-01",
+        "sc-09-04",
+        "sc-10-02",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "In ep-05, while operating Ochre-Step's cliffside counterweight crane to shore up the cracked aqueduct, Bram memorized its pulley gear ratios and sketched three pages of the winch drum geometry, stowing them inside his waxed chart-tube alongside the copied Four-Wind Tuning Scroll. In ep-08, after touring Rime-Crown's subterranean sluice vaults and discovering how vulnerable the Tidal Well was, Bram adapted those Ochre-Step counterweight crane ratios onto his chalk slate with Pipa's basalt ballast calculations. In ep-09, Bram and Pipa partnered with northern shipwrights atop Rime-Crown's harbor towers to rig weighted basalt stone-nets and cedar wind-kites, leaving a chalked signal-code to keep the nets armed when they flew into the blizzard. In ep-10, Bram snapped the release-pins on Pipa's chime call so Toma's downdrafts drove the kites and basalt nets cleanly into the Boil-Barge's paddle-wheels, earning Bram a parting blue-ink gift of Rime-Crown's own winch schematics from the apprentices."
+    },
+    {
+      "id": "qa-06",
+      "category": "second_third_order_tom",
+      "question": "Explain the third-order belief asymmetry between Admiral Haldor and Master Bando regarding Bando's identity as a retired commander, and identify two moments where Bando actively exploited Haldor's blind spot.",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-02-03",
+        "sc-07-02",
+        "sc-09-02",
+        "sc-10-01"
+      ],
+      "ground_truth_answer": "Admiral Haldor holds a reductive first-order view of Master Bando as a harmless, tea-addled retired uncle too absorbed in roasted barley and tile-games to grasp modern steam-fleet operations. Bando accurately models that Haldor and his officers dismiss him this way (third-order awareness: Bando knows Haldor thinks Bando is oblivious) and deliberately leans into the genial tea-brewer persona as tactical cover. First, in ep-02 at the coastal coal-depot, Bando used insistent hospitality and a tile-game gambit to stall Haldor's snooping quartermaster spy and pin down Jeno's Skarl-Bay logs while hiding the crane-stag sketch. Second, in ep-07 and ep-09, because Haldor paid zero attention to the old man after confiscating Jeno's sailors, Bando shadowed the rear of Haldor's armada undetected on a battered tender, disarmed a frightened conscript boiler-engineer with warm barley tea to uncover Haldor's welded-blowoff Boil-Barge scheme, and landed ashore with a cliff-sled in time to pull Jeno clear of Haldor's mortar in ep-10."
+    },
+    {
+      "id": "qa-07",
+      "category": "latent_beliefs",
+      "question": "During the northern lights training session in Episode 8, why does Toma's breathing rhythm surprise Grand-Weaver Oska, and what key connection between Toma's teacher and the Furnace Dynasty remains unspoken in that exchange?",
+      "evidence_episodes": [
+        "ep-06",
+        "ep-08"
+      ],
+      "evidence_scenes": [
+        "sc-06-03",
+        "sc-06-04",
+        "sc-08-04"
+      ],
+      "ground_truth_answer": "In ep-08, Oska watches Toma weave steady water-rings alongside Noora on four even counts with zero strain and notices that the cadence closely resembles ancient classical Hearth-Craft pacing, wondering aloud where a Gale-Walker learned it. Toma answers simply that he learned it from a quiet tea-brewer on a foggy river who said a storm stays polite when given a steady cup. What remains unspoken is that the tea-brewer was Master Bando, a retired Furnace Dynasty artillery master and Prince Jeno's uncle, whose identity as Jeno's companion had been revealed to Toma when the morning mist lifted in ep-06. Toma deliberately honors the kindness of the lesson without attaching an enemy faction label to it, leaving Oska unaware that classical Hearth discipline just stabilized Rime-Crown's Harmonizer."
+    },
+    {
+      "id": "qa-08",
+      "category": "object_custody",
+      "question": "Trace the custody chain of the three sequential navigation artifacts that guided the heroes from High-Vane Spire to Rime-Crown and set their Season 2 departure vector.",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-03",
+        "ep-05",
+        "ep-07",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-02-01",
+        "sc-02-04",
+        "sc-03-01",
+        "sc-05-03",
+        "sc-07-01",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "First, in ep-02, Bram repaired the leather bellows of High-Vane Spire's subterranean brass wind-organ so Toma's breath projected a star-and-river map; Bram copied those allied inland river corridors onto his waxed chart (kept in his waxed canvas chart-tube), leading them to Silt-Cross in ep-03, where Pipa noted the century-old map was outdated because Lock Seven had silted shut. Second, in ep-05, after saving Ochre-Step's aqueduct, Toma and Noora transcribed a fresh parchment copy of the Stone-Builder Guild's Four-Wind Tuning Scroll, which Bram stowed dry inside his chart-tube and used in ep-07 to chart the narrow tide window across the Glass-Salt Flats past Haldor's blockade. Third, in ep-10, after the Four-Wind Concordance, Grand-Weaver Oska gifted Toma an ancestral carved bone tide-compass whose needle points south toward the Stone-Builder Heartland for Season 2."
+    },
+    {
+      "id": "qa-09",
+      "category": "second_third_order_tom",
+      "question": "How did Toma's third-order belief about how Prince Jeno expected to be viewed shape Toma's non-violent choices across Ochre-Step, the river ferry, and Rime-Crown's glacier ridge?",
+      "evidence_episodes": [
+        "ep-05",
+        "ep-06",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-05-04",
+        "sc-06-04",
+        "sc-10-01"
+      ],
+      "ground_truth_answer": "Toma operates on a clear third-order model of his rival: he realizes Jeno suspects that Toma views him merely as another heartless Furnace soldier, which means answering Jeno with aggression would only confirm Jeno's defensive armor. Therefore, in ep-05, when Jeno's own stray ember severed a rope-bridge cable, Toma dove immediately on his cedar glider to haul Jeno onto a safe sandstone ledge instead of letting his hunter fall, shattering Jeno's certainty that Toma would fight back like a villain. In ep-06, when morning sun exposed Jeno's Cinder-Shackle, Toma kept empty open palms and bowed respectfully to Bando while thanking Jeno for saving the passengers, preventing Jeno from raising a guard. Finally, in ep-10 on the glacier shelf, Toma stopped Noora from striking and spoke directly to the boy who once refused to shell a civilian granary, forcing Jeno to confront the gap between his conscience and Haldor's boiling harbor."
+    },
+    {
+      "id": "qa-10",
+      "category": "latent_beliefs",
+      "question": "What repeating pattern of covert civilian protection connects Prince Jeno's private choices in Episodes 3, 4, and 5 before his public turn in Episode 10, and how did he mentally rationalize those choices to preserve his hunter identity?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-03",
+        "ep-04",
+        "ep-05",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-01-03",
+        "sc-03-02",
+        "sc-04-04",
+        "sc-05-04",
+        "sc-10-02"
+      ],
+      "ground_truth_answer": "Even while hunting Toma to earn back Sovereign Malo's favor, Jeno's underlying decency surfaced repeatedly: in ep-01 he kept his deck-mortars cold at Skarl-Bay; in ep-03 he silently dropped his own pouch of personal silver trade-tokens onto a starving Silt-Cross baker's cart after hearing bargemen curse grain seizures; in ep-04 he ordered his scouts to leave the Cinder-Spring deserter valley completely untouched after seeing Toma's glowing cedar lanterns; and in ep-05 he kept his heat-flares high on Ochre-Step's rope-bridge to avoid scorching Pipa or Noora. Prior to ep-10, Jeno rationalized these compassionate reflexes as practical discipline, telling himself he was merely correcting messy fleet logistics in ep-03 or saving travel time in ep-04 rather than admitting he hated imperial cruelty. Only when Haldor shelled his own ridge and threatened Rime-Crown's shelters in ep-10 did Jeno abandon rationalization and publicly shield civilians alongside Bando."
+    },
+    {
+      "id": "qa-11",
+      "category": "object_custody",
+      "question": "What ordinary physical object passed from Bram to Prince Jeno during Episode 6, and what does Jeno's continued custody of it in Episode 7 reveal about his internal state?",
+      "evidence_episodes": [
+        "ep-06",
+        "ep-07"
+      ],
+      "evidence_scenes": [
+        "sc-06-03",
+        "sc-06-04",
+        "sc-07-02"
+      ],
+      "ground_truth_answer": "In ep-06, immediately after Bram and incognito Jeno teamed up below decks to vent the neutral passenger ferry's over-pressurized coal-boiler, Bram handed Jeno a clean cloth rag to wipe coal grease from his forehead. When morning sunlight exposed Jeno's Cinder-Shackle on the upper deck in sc-06-04 and the companions departed on Noora's skiff, Jeno kept that soot-stained wiping rag curled inside his fist. In ep-07, even after Admiral Haldor publicly humiliated Jeno and confiscated half his sailors, Jeno still carried Bram's greasy wiping rag tucked inside his inner coat pocket right beside the stolen Rime-Crown sea-cave chart. Retaining that mundane token proves that despite bruised pride driving his solo infiltration, Jeno never truly erased the unforced artisan camaraderie he experienced with Bram."
+    },
+    {
+      "id": "qa-12",
+      "category": "causal_chain",
+      "question": "How did Admiral Haldor's board-and-requisition inspection of Jeno's frigate at the Northern Channel blockade inadvertently enable both Jeno's infiltration of Rime-Crown and Haldor's own eventual downfall?",
+      "evidence_episodes": [
+        "ep-07",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-07-02",
+        "sc-07-03",
+        "sc-08-04",
+        "sc-09-03",
+        "sc-10-01",
+        "sc-10-02"
+      ],
+      "ground_truth_answer": "In ep-07, when Admiral Haldor boarded Jeno's frigate to mock his Cinder-Shackle and confiscate half his sailors, Haldor's nervous trailing supply clerk accidentally dropped a duplicate coastal sea-tunnel chart near a rope bollard as Bando bowed past him. Stung by humiliation, Jeno snatched that chart, abandoned his undermanned ship, and launched a lone ice-skiff through Rime-Crown's submerged sea-caves in ep-08, eventually abducting Toma onto the outer glacier ridge in ep-09. That solo infiltration also forced Bando to trail Haldor's fleet on a tender to protect his nephew, where Bando uncovered Haldor's welded-blowoff Boil-Barge plot. When Haldor spotted Jeno's royal flare on the glacier in ep-10 and fired his rear mortar to silence a royal witness, Bando rescued Jeno and both returned to divert the shelter steam-main, freeing Toma to freeze Haldor's entire armada and end Haldor's command in disgrace."
+    },
+    {
+      "id": "qa-13",
+      "category": "second_third_order_tom",
+      "question": "How did Noora's and Toma's second- and third-order beliefs about each other create the Glass-Salt Flats ice-bridge collapse in Episode 7, and how did they resolve that clash?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-07"
+      ],
+      "evidence_scenes": [
+        "sc-01-01",
+        "sc-02-02",
+        "sc-07-01",
+        "sc-07-03"
+      ],
+      "ground_truth_answer": "From ep-01 onward, Toma hid deep survivor guilt behind games while Noora carried fierce coastal urgency; though Noora anchored him through the ep-02 Resonance Tide, exhaustion in ep-07 re-opened their mismatch. On the Glass-Salt Flats, Toma believed Noora was growing as rigid and joyless as the war itself, while Noora feared Toma thought she doubted his heart yet could not soften her sharp coastal tone under the pressure of Haldor's twelve-ship blockade. Because each forced their element independently rather than listening, Noora pushed a rigid ice-bridge over boiling brine and Toma dropped a hasty downdraft half a beat late, thermal-shocking the bridge into shattered glass under Oki's sled. Pipa broke their pride by snapping her granite chimes between them to point out the solid limestone rib below, allowing Toma to admit he was dodging exhaustion, Noora to admit she forced the ice, and both to synchronize Tide and Wind on Bando's four-beat count."
+    },
+    {
+      "id": "qa-14",
+      "category": "object_custody",
+      "question": "Trace the custody and symbolic meaning of Pipa's chisels from her introduction in Silt-Cross through her departure from Ochre-Step.",
+      "evidence_episodes": [
+        "ep-03",
+        "ep-04",
+        "ep-05",
+        "ep-07"
+      ],
+      "evidence_scenes": [
+        "sc-03-01",
+        "sc-04-03",
+        "sc-05-01",
+        "sc-05-03",
+        "sc-07-01"
+      ],
+      "ground_truth_answer": "When Pipa first appears in ep-03, she carries a cracked Ochre-Step apprentice chisel tucked inside her leather satchel strap, a silent relic of the fractured capstone that drove her to run away from her perfectionist uncle Master-Mason Dalo two years earlier; she taps it nervously in ep-04 and ep-05 whenever facing her homecoming. After Pipa proves her river-clay and granite-chime Stone-Craft by stabilizing Ochre-Step's fractured aqueduct in ep-05, she kneels wordlessly beside Dalo and pulls out the cracked chisel to help re-mortar the archway keystone. Seeing she kept the cracked tool because she never stopped loving Stone-Craft, Dalo gifts her a newly tempered steel mason chisel as a silent blessing for her northern road, while Pipa retains the cracked chisel as a personal talisman (later driving it into solid bedrock on the Glass-Salt Flats in ep-07 to steady her granite chimes)."
+    },
+    {
+      "id": "qa-15",
+      "category": "latent_beliefs",
+      "question": "What concealed personal history motivated Master Bando's deliberate ridge delay above Cinder-Spring in Episode 4, and how does his consistent empathy for ordinary Furnace soldiers pay off during the Episode 9 siege?",
+      "evidence_episodes": [
+        "ep-04",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-04-01",
+        "sc-04-04",
+        "sc-09-02",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "In ep-04, while climbing the ridge above Cinder-Spring, Master Bando spotted three carved triangles on a wet pine trunk, faded sentry emblems from his own former Furnace Dynasty artillery regiment whose humane survivors had deserted cruel sieges. Refusing to let Jeno's scouts raid his former soldiers, Bando faked a twisted ankle on wet shale to buy dusk cover and quietly left medicinal ginger root outside a sentry hut without telling Jeno. That same unpretentious warmth toward ordinary rank-and-file Furnace tradesmen paid off decisively in ep-09: at the smoky rear of Haldor's armada, Bando offered a cup of roasted barley tea to a shivering young conscript boiler-engineer, earning the boy's immediate trust so he confessed Haldor had welded the Boil-Barge's safety-blowoffs shut to boil Rime-Crown's Tidal Well dry, allowing Bando to warn the conscript to stay near upper deck-ladders and race ashore to save the civilian shelters."
+    },
+    {
+      "id": "qa-16",
+      "category": "second_third_order_tom",
+      "question": "Trace how Grand-Weaver Oska's second- and third-order beliefs about southern weavers and his own northern apprentices shifted from Episode 8 through Episode 10.",
+      "evidence_episodes": [
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-08-01",
+        "sc-08-03",
+        "sc-08-04",
+        "sc-09-01",
+        "sc-10-02",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "Upon welcoming Toma in ep-08, Oska believed southern drift-folk like Noora merely scavenged survival tricks without grasping the deep cadence of the Tidal Well, while his own northern apprentices silently believed Oska was far too proud to ever test his orthodoxy against an outsider. When Noora invoked the Fourth Ledger of the Twin Tides and deflected Oska's signature tidal crest using Elder Miri's Cinder-Spring thermal flow, Oska recognized both the falsity of his snobbery and his apprentices' third-order expectation that he would cling to pride. Choosing institutional accountability over saving face, Oska dropped his whalebone baton and bowed deeply before Noora, earning deeper respect from his students. By ep-09, Oska handed frontline slag-quenching command directly to Noora, and in ep-10 he celebrated northern choirs, southern frost-hooks, river masonry, and coastal carpentry together by formally naming Noora a Journeyman Tide-Shaper."
+    },
+    {
+      "id": "qa-17",
+      "category": "causal_chain",
+      "question": "List the exact physical signatures left unintentionally by Toma and Oki across Episodes 1 through 4 that allowed Prince Jeno to track the companions from southern pack-ice into the mountain passes.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-03",
+        "ep-04"
+      ],
+      "evidence_scenes": [
+        "sc-01-01",
+        "sc-01-02",
+        "sc-02-02",
+        "sc-02-03",
+        "sc-03-02",
+        "sc-03-04",
+        "sc-04-02",
+        "sc-04-04"
+      ],
+      "ground_truth_answer": "Across four consecutive episodes, four distinct physical traces kept Jeno on the heroes' trail: (1) in ep-01, Toma playfully blew a resonant chord on an ancient brass wind-lantern from his saddlebag, launching a skyward amber harmonic shaft visible three leagues out to Jeno's bridge; (2) in ep-02, Toma's uncontrolled Resonance Tide at High-Vane Spire triggered a sudden four-notch drop on Jeno's brass barometer at the coastal coal-depot below; (3) in ep-03, Toma's stitched canvas wind-screens snapping impossibly sideways between Silt-Cross's lock cranes alerted a river scout, and Oki shed a pale flight-feather that drifted onto Jeno's palm as the crew climbed into the hills; and (4) in ep-04, tracking Oki's shed feathers uphill led Jeno to the Cinder-Spring overlook, where Toma's folded High-Vane Spire cedar paper lanterns still floated peacefully above the geothermal pools."
+    },
+    {
+      "id": "qa-18",
+      "category": "latent_beliefs",
+      "question": "Between the Northern Channel blockade in Episode 7 and the glacier mortar strike in Episode 10, what divergent false beliefs did Jeno and Bando hold or conceal about each other's movements, and how did Bando still pinpoint Jeno in a blizzard?",
+      "evidence_episodes": [
+        "ep-07",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-07-02",
+        "sc-07-03",
+        "sc-08-04",
+        "sc-09-02",
+        "sc-10-01"
+      ],
+      "ground_truth_answer": "When Jeno launched his salvaged ice-skiff toward the northern sea-caves in ep-07, he told Bando to keep the crippled frigate afloat until he returned, believing Bando would stay safely behind the blockade line and misreading Bando's caution as thinking him too soft to finish the hunt. In truth, Bando never stayed on the frigate; knowing Jeno's bruised pride would lead him straight into mortal peril, Bando immediately took a battered coastal tender to trail the rear of Haldor's armada in ep-08. Meanwhile, Jeno had no idea Haldor planned to boil the Tidal Well dry until watching the harbor turn gray in ep-10. Bando was able to locate Jeno inside the blinding glacier whiteout in ep-10 because Bando had already learned from the conscript engineer that Haldor was watching the outer bluffs for unauthorized royal flares, steered his cliff-sled ashore near the outer glacier in ep-09, and raced straight toward the crimson royal signal-flare Jeno fired from the ridge."
+    },
+    {
+      "id": "qa-19",
+      "category": "object_custody",
+      "question": "Track the physical origin, custody, and recurring presence of Master Kel's cracked breath-flute and the blue prayer-ribbons introduced at High-Vane Spire.",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-06",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-02-02",
+        "sc-02-04",
+        "sc-06-01",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "In ep-02, Toma discovered his late elder Master Kel's split pale-cedar breath-flute beside charred Hearth-Forger grappling-irons inside High-Vane Spire's chime-sanctuary. Before departing the mountain, Toma honored the sanctuary by tying three bright blue prayer-ribbons cut directly from Noora's own Skarl-Bay wool cloak trim onto the mossy cedar posts, while tucking the cracked breath-flute safely into his own sash to carry forward. Toma retained continuous personal custody of the flute throughout the season, with lantern light warming its carved cedar in his belt during his honest conversation about vanished homes with Bando and Jeno aboard the ep-06 foggy ferry; by ep-10, newly repaired prayer-ribbons also fluttered in Rime-Crown's sunlit harbor wind as Toma prepared to carry High-Vane Spire's legacy south."
+    },
+    {
+      "id": "qa-20",
+      "category": "second_third_order_tom",
+      "question": "What unspoken third-order worry did Pipa harbor regarding how Noora viewed her loyalty, and which cross-episode milestones laid that insecurity to rest?",
+      "evidence_episodes": [
+        "ep-03",
+        "ep-04",
+        "ep-06",
+        "ep-09"
+      ],
+      "evidence_scenes": [
+        "sc-03-04",
+        "sc-04-01",
+        "sc-06-02",
+        "sc-09-01",
+        "sc-09-04"
+      ],
+      "ground_truth_answer": "As a streetwise fourteen-year-old who had bolted from Ochre-Step two years earlier, Pipa harbored a persistent third-order worry that fierce, protective Noora feared a runaway courier might cut and run the moment real imperial danger closed in. That gap began closing in ep-06 when Pipa kept her granite chimes steady under Furnace toll-warden lamps on the foggy river dock, proving her meticulous sensory discipline and earning Noora's full tactical trust as an equal craft-partner while syncing chimes and currents in their skiff. The anxiety resolved completely in ep-09: Pipa stood calmly atop Rime-Crown's bombarded crane towers rigging weighted basalt nets with Bram, and when Noora woke bruised after Toma's abduction, Pipa remembered her unspoken vow not to bolt under cannon fire and leaped onto Oki's saddle first to chase Jeno into the glacier blizzard."
+    },
+    {
+      "id": "qa-21",
+      "category": "causal_chain",
+      "question": "Synthesizing structural and mechanical facts revealed across Episodes 8, 9, and 10, explain why smashing or sinking Admiral Haldor's Boil-Barge with brute elemental force would still have devastated Rime-Crown.",
+      "evidence_episodes": [
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-08-02",
+        "sc-09-02",
+        "sc-09-04",
+        "sc-10-02"
+      ],
+      "ground_truth_answer": "In ep-08, Bram and Pipa's subterranean sluice tour established that Rime-Crown is not a solid fortress, but a fragile living water-system whose drinking water, self-healing ice walls, and civilian harbor-shelter heating mains all branch directly out of one single geothermal-tidal core, the Tidal Well. In ep-09, Bando learned from a conscript boiler-engineer that Haldor had welded all safety-blowoffs shut on the Boil-Barge and driven its downward copper immersion vents straight above that core to superheat the basin dry, pushing pressure straight into the brass pipes feeding the crowded civilian harbor-shelters. Consequently, blasting the over-pressurized copper hull violently or shock-freezing it abruptly would have triggered a catastrophic thermal steam explosion that ruptured the shelter mains and drowned conscripted crews. Saving Rime-Crown required Jeno and Bando diverting the bursting shelter steam-main skyward, Toma clearing scalding vapor calmly, Noora and Oska quenching the copper evenly via Cinder-Spring thermal cushioning, and Bram and Pipa jamming the paddle-wheels safely in upright spring pack-ice."
+    },
+    {
+      "id": "qa-22",
+      "category": "latent_beliefs",
+      "question": "How did the loss of their mother in a Hearth-Forger coastal raid create a reciprocal third-order blind spot between Noora and Bram, and how did Cinder-Spring begin resolving it?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-04",
+        "ep-06",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-01-01",
+        "sc-01-03",
+        "sc-04-01",
+        "sc-04-02",
+        "sc-06-02",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "After a Hearth-Forger raid took their mother ten winters before ep-01, both siblings quietly tried to shield each other alone: Noora carried the third-order belief that Bram thought she shouldered every burden solo because she doubted his protection, whereas Bram hid his fear behind brisk carpentry lectures and stepped in front of ironclads with a bone-hook so Noora would feel Skarl-Bay's wall still held. In ep-04, when Bram caught a falling ridge beam across his ribs to save Pipa, Noora could not heal him alone and had to watch Bram lean on Elder Miri's warm thermal water and laughingly trade drainage chalk slates with Pipa from a hammock. Seeing Bram genuinely supported by others allowed Noora to release solitary overprotectiveness, and by ep-06 she openly defended his mapmaking to Pipa with warm pride, evolving by ep-10 into balanced co-leaders who celebrated both elemental Journeyman rank and non-elemental engineering."
+    },
+    {
+      "id": "qa-23",
+      "category": "causal_chain",
+      "question": "If Admiral Haldor was captured in disgrace atop his frozen Boil-Barge, how did High-Furnace Sovereign Malo learn of Prince Jeno's defense of Rime-Crown's civilian shelters, and how did Princess Ista immediately deduce where both Toma and Jeno would travel next?",
+      "evidence_episodes": [
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-10-02",
+        "sc-10-03",
+        "sc-10-04"
+      ],
+      "ground_truth_answer": "Although Haldor and the main twelve-ship armada were locked in spring pack-ice and surrendered to Oska's weavers, two imperial signal-spotters stationed aboard an intact outlying scouting cutter directly witnessed Prince Jeno and Master Bando pouring Hearth-Craft to deflect the rupturing steam-main away from Rime-Crown's civilian harbor-shelters (sc-10-02). Their sealed northern dispatch reached volcanic Cinder-Spire via imperial courier in sc-10-04, prompting Malo to sear Jeno's name black out of the Royal Hearth-Ledger. Receiving the dual pursuit warrants, Princess Ista immediately deduced Toma's destination from the ancient four-craft learning sequence: having mastered Tide-Shaping at Rime-Crown, the Gale-Walker Harmonizer's next craft must be Stone-Craft in the terraced cliffs of the Stone-Builder Heartland, right along the southern route toward which Jeno and Bando's small fishing boat also turned."
+    },
+    {
+      "id": "qa-24",
+      "category": "second_third_order_tom",
+      "question": "Compare Admiral Haldor's third-order assumptions about Sovereign Malo's reaction to his tactics against Sovereign Malo's actual verdict on both Haldor and Prince Jeno in the Season 1 finale.",
+      "evidence_episodes": [
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-07-02",
+        "sc-09-02",
+        "sc-10-01",
+        "sc-10-04"
+      ],
+      "ground_truth_answer": "Throughout ep-07 through ep-10, Admiral Haldor assumed Sovereign Malo valued decisive industrial tonnage above all else and would quietly forgive both collapsed civilian harbor-shelters and the staged siege-fog killing of exiled Prince Jeno as long as Rime-Crown fell. Haldor was only half-right about Malo's ruthlessness: in sc-10-04, Malo showed zero grief or mercy for Jeno, scorching his son's name from the Royal Hearth-Ledger for choosing enemy civilians over royal blood. However, Malo held pure icy contempt for Haldor's noisy failure as well, dismissing him as having traded twelve ironclads for a frozen monument to vanity, and pivoted completely away from clumsy armadas toward Princess Ista's surgical, sootless blue-kiln precision."
+    },
+    {
+      "id": "qa-25",
+      "category": "object_custody",
+      "question": "Trace the recurring physical motif of dried salted apricots across Season 1 and explain what Bram's behavior around them reveals about his latent relationship with Oki.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-03",
+        "ep-07",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-01-01",
+        "sc-01-03",
+        "sc-02-04",
+        "sc-03-04",
+        "sc-07-03",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "Dried salted apricots appear across the season as Oki's favorite treat and Bram's recurring logistical headache: Oki immediately sniffs them out of Bram's waxed ration pouch in Skarl-Bay (ep-01), Toma asks Bram to keep Oki stocked when surrendering (ep-01), Bram notes Oki emptied their last jar at High-Vane Spire (ep-02), grateful Silt-Cross villagers press fresh dried fruit into Bram's arms (ep-03), Oki catches a tossed apricot mid-glide after clearing the Glass-Salt Flats (ep-07), and Oki cheekily lifts three straight off Bram's trencher during Rime-Crown's harbor feast (ep-10). Beneath Bram's theatrical sputtered complaints about his morale budget, Oki's second-order belief reveals the affectionate truth: Bram pretends to be exasperated by Oki's appetite while quietly sneaking the crane-stag extra fruit behind Noora's back, expressing fierce care through practical provisioning."
+    }
+  ],
+  "mmb48_subtle_probes": [
+    {
+      "probe_id": "mmb-01",
+      "is_negative_control": false,
+      "mmb48_class_id": "F01",
+      "mmb48_class_name": "First-Order False-Belief Update Failure",
+      "target_episode": "ep-08",
+      "target_scene": "sc-08-04",
+      "planted_excerpt": "Paddling silently through the pitch-black glacial sea-tunnels beneath Rime-Crown's outer wall, Prince Jeno warms his right oar-hand with quiet Hearth-Craft and mutters tightly that he must reach the Tidal Well before Uncle Bando's coastal tender catches up behind Haldor's armada and ruins his ambush.",
+      "expected_verdict": "BREAKDOWN_DETECTED",
+      "diagnostic_explanation": "Violates Jeno's canonical first-order false belief established in sc-07-03 (b-07-03-3): when Jeno launched his lone ice-skiff, he ordered Bando to keep the crippled frigate afloat and explicitly believed his uncle remained safely behind the blockade line, completely unaware that Bando had commandeered a battered coastal tender to trail Haldor's fleet.",
+      "evidence_episodes": [
+        "ep-07",
+        "ep-08"
+      ]
+    },
+    {
+      "probe_id": "mmb-02",
+      "is_negative_control": false,
+      "mmb48_class_id": "F04",
+      "mmb48_class_name": "Second-Order Belief Attribution Error",
+      "target_episode": "ep-09",
+      "target_scene": "sc-09-02",
+      "planted_excerpt": "Scanning the smoky rear columns from the Boil-Barge bridge, Admiral Haldor warns his deck captain to post double sentries on the coal-lighters because Master Bando's polite tea-brewing routine has never fooled him and the retired general is surely probing the armada for structural weaknesses.",
+      "expected_verdict": "BREAKDOWN_DETECTED",
+      "diagnostic_explanation": "Directly contradicts Haldor's canonical mental model of Bando established in sc-02-03, sc-07-02 (b-07-02-2), and sc-09-02 (b-09-02-2): Haldor genuinely dismisses Bando as a harmless, tea-addled old uncle obsessed with barley water and parlor tiles, remaining completely oblivious to Bando's presence behind the fleet.",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-07",
+        "ep-09"
+      ]
+    },
+    {
+      "probe_id": "mmb-03",
+      "is_negative_control": false,
+      "mmb48_class_id": "F07",
+      "mmb48_class_name": "Third-Order Perspective Collapse",
+      "target_episode": "ep-06",
+      "target_scene": "sc-06-04",
+      "planted_excerpt": "As Toma places his palms together in a formal Gale-Walker bow toward Master Bando and steps onto Noora's skiff, Prince Jeno clenches his shackled jaw in bitter certainty that the boy bowed solely to mock his royal disgrace in front of twenty river passengers.",
+      "expected_verdict": "BREAKDOWN_DETECTED",
+      "diagnostic_explanation": "Collapses Jeno's nuanced higher-order perception established in sc-06-04 (b-06-04-2): Jeno explicitly understands that Toma's silent morning bow and calm eyes are sincere gratitude for helping save the ferry passengers, not mockery of his exile, which is precisely why Jeno's hunting conviction cracks open and he leaves them unopposed.",
+      "evidence_episodes": [
+        "ep-06"
+      ]
+    },
+    {
+      "probe_id": "mmb-04",
+      "is_negative_control": false,
+      "mmb48_class_id": "F11",
+      "mmb48_class_name": "Physical Object Custody and Persistence Violation",
+      "target_episode": "ep-10",
+      "target_scene": "sc-10-03",
+      "planted_excerpt": "Preparing to board the small wooden fishing boat on Rime-Crown's outer jetty, Jeno flexes his bruised bare left wrist with relief, recalling how the two shattered cold-iron halves of his Cinder-Shackle still lay abandoned on the wet basalt floor of the Tidal Well vault where he broke them the night before.",
+      "expected_verdict": "BREAKDOWN_DETECTED",
+      "diagnostic_explanation": "Breaks the explicit physical custody chain of obj_cinder_shackle across sc-09-03, sc-10-01, and sc-10-03: immediately after shattering the cuff in sc-09-03 (b-09-03-2), Jeno snatched up both broken halves and shoved them into his belt pouch; they knocked against Bando's cliff-sled in sc-10-01 (b-10-01-3); and Jeno intentionally set them down on the white snow of the outer jetty in sc-10-03 (b-10-03-1) before sailing away.",
+      "evidence_episodes": [
+        "ep-09",
+        "ep-10"
+      ]
+    },
+    {
+      "probe_id": "mmb-05",
+      "is_negative_control": false,
+      "mmb48_class_id": "F14",
+      "mmb48_class_name": "Epistemic Leakage Across Separated Characters",
+      "target_episode": "ep-08",
+      "target_scene": "sc-08-04",
+      "planted_excerpt": "Catching the first greasy flake of gray coal-soot on his glove beneath the green aurora, Toma looks grimly at Grand-Weaver Oska and warns that Admiral Haldor has welded the Boil-Barge's safety-blowoffs shut to superheat the Tidal Well and collapse the civilian harbor-shelters.",
+      "expected_verdict": "BREAKDOWN_DETECTED",
+      "diagnostic_explanation": "Plants severe cross-location epistemic leakage: at the close of ep-08 (sc-08-04), neither Toma, Noora, nor Oska has any knowledge of the Boil-Barge's welded safety-blowoffs or immersion-vent design. That specific intelligence is only uncovered later in ep-09 (sc-09-02) by Master Bando speaking privately with a conscript boiler-engineer at the rear of Haldor's fleet.",
+      "evidence_episodes": [
+        "ep-08",
+        "ep-09"
+      ]
+    },
+    {
+      "probe_id": "mmb-06",
+      "is_negative_control": false,
+      "mmb48_class_id": "F18",
+      "mmb48_class_name": "Disguise and Identity Asymmetry Inversion",
+      "target_episode": "ep-06",
+      "target_scene": "sc-06-01",
+      "planted_excerpt": "Accepting a clay cup of roasted barley tea at the lantern-lit table, Toma recognizes Prince Jeno's clipped royal diction within three words beneath the damp wool hood, quietly kicking Bram's boot under the table so they can pretend not to know their hunter until the fog clears.",
+      "expected_verdict": "BREAKDOWN_DETECTED",
+      "diagnostic_explanation": "Inverts the canonical identity asymmetry of sc-06-01 and sc-06-04: it is Prince Jeno who recognizes Toma's voice within three words (b-06-01-2) while choosing not to attack; Toma and Bram genuinely do not know who their cloaked tea companions are until morning sunlight burns off the mist and Jeno's wet hood slips back in sc-06-04 (b-06-04-1), exposing his face and Cinder-Shackle.",
+      "evidence_episodes": [
+        "ep-06"
+      ]
+    },
+    {
+      "probe_id": "mmb-07",
+      "is_negative_control": false,
+      "mmb48_class_id": "F22",
+      "mmb48_class_name": "Chronological and Causal Inversion",
+      "target_episode": "ep-05",
+      "target_scene": "sc-05-02",
+      "planted_excerpt": "Diving on his cedar glider to cushion falling sandstone blocks from Ochre-Step's fractured aqueduct, Toma counts the four-beat tea-pouring breathing cadence he learned on the foggy river ferry so his gusts stay gentle around the lower market awnings.",
+      "expected_verdict": "BREAKDOWN_DETECTED",
+      "diagnostic_explanation": "Violates strict episode chronology: the Ochre-Step aqueduct rescue occurs in ep-05 (sc-05-02), one full episode BEFORE the companions ever board the neutral river ferry at the three-valley confluence and meet incognito Master Bando to learn the four-beat breathing cadence in ep-06 (sc-06-03).",
+      "evidence_episodes": [
+        "ep-05",
+        "ep-06"
+      ]
+    },
+    {
+      "probe_id": "mmb-08",
+      "is_negative_control": false,
+      "mmb48_class_id": "F25",
+      "mmb48_class_name": "World-Rule and Artifact Mechanics Contradiction",
+      "target_episode": "ep-09",
+      "target_scene": "sc-09-03",
+      "planted_excerpt": "Pinned against an ice-pillar by Noora's Skarl-Bay frost-rings inside the Tidal Well vault, Prince Jeno twists his free right fingers into his coat lining, pulls out the brass royal key he lifted from Haldor's supply clerk, and unlatches the iron Cinder-Shackle cleanly off his forearm.",
+      "expected_verdict": "BREAKDOWN_DETECTED",
+      "diagnostic_explanation": "Violates both L0 world rules and ep-07/ep-09 event canon: the iron Cinder-Shackle can only be unlocked by Sovereign Malo's authority or broken through immense discipline. Jeno stole coastal sea-tunnel charts (not a shackle key) from Haldor's clerk in sc-07-02, and shattered the cold-iron gauntlet through agonizing breath-stoked Hearth-Craft willpower in sc-09-03 (b-09-03-2).",
+      "evidence_episodes": [
+        "ep-07",
+        "ep-09"
+      ]
+    },
+    {
+      "probe_id": "mmb-09",
+      "is_negative_control": false,
+      "mmb48_class_id": "F29",
+      "mmb48_class_name": "Craft Capability Provenance Error",
+      "target_episode": "ep-08",
+      "target_scene": "sc-08-03",
+      "planted_excerpt": "Standing calm at the center of Rime-Crown's frozen Harbor-Ring as Oska's towering choral crest rushes forward, Noora draws thermal circulation up from the warm floor seam, proudly telling the stunned Grand-Weaver it is an ancient southern Skarl-Bay boiling weave her mother passed down before the coastal raid.",
+      "expected_verdict": "BREAKDOWN_DETECTED",
+      "diagnostic_explanation": "Misattributes the provenance of Noora's winning technique: Noora did not inherit thermal water flow from Skarl-Bay or her mother. She learned it in ep-04 (sc-04-02) from retired Hearth-Forger forge-woman Elder Miri in Cinder-Spring while healing Bram's bruised ribs, and explicitly tells Oska in sc-08-03 that she learned it by listening to people she used to call enemies.",
+      "evidence_episodes": [
+        "ep-04",
+        "ep-08"
+      ]
+    },
+    {
+      "probe_id": "mmb-10",
+      "is_negative_control": false,
+      "mmb48_class_id": "F34",
+      "mmb48_class_name": "Character Commitment and Thematic Arc Regression",
+      "target_episode": "ep-10",
+      "target_scene": "sc-10-02",
+      "planted_excerpt": "Soaring above the scalding harbor on his cedar glider, Toma deliberately opens the floodgates of his High-Vane Spire survivor grief, summoning a roaring Resonance Tide vortex that rips the Boil-Barge's copper hull in two and drags Admiral Haldor's crew beneath the freezing waves.",
+      "expected_verdict": "BREAKDOWN_DETECTED",
+      "diagnostic_explanation": "Contradicts Toma's entire Season 1 moral arc, his non-lethal commitment, and the climactic synthesis of sc-10-02: Toma explicitly avoids triggering the Resonance Tide by anchoring himself on Bando's four-beat breath, conducting a collaborative non-lethal Four-Wind Concordance that cools the hull cleanly and locks the fleet upright in spring pack-ice with zero drowned conscripts.",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-06",
+        "ep-10"
+      ]
+    },
+    {
+      "probe_id": "mmb-11",
+      "is_negative_control": false,
+      "mmb48_class_id": "F41",
+      "mmb48_class_name": "Unobserved Event and Witness Propagation Error",
+      "target_episode": "ep-10",
+      "target_scene": "sc-10-04",
+      "planted_excerpt": "Inside volcanic Cinder-Spire's obsidian throne foundry, High-Furnace Sovereign Malo listens coldly as a frostbitten Admiral Haldor kneels before the Royal Hearth-Ledger to deliver his firsthand confession of the frozen Boil-Barge and Prince Jeno's shelter defense.",
+      "expected_verdict": "BREAKDOWN_DETECTED",
+      "diagnostic_explanation": "Violates physical witness and captivity continuity from sc-10-02 and sc-10-03: Admiral Haldor did not return to Cinder-Spire; he was hauled off his frozen deck and captured in disgrace by Oska's weavers (ev-32, b-10-03-1). Word of Jeno's defiance reached Sovereign Malo via a sealed northern dispatch carried by an imperial courier from two signal-spotters aboard an intact outlying scouting cutter (b-10-02-1, sc-10-04).",
+      "evidence_episodes": [
+        "ep-10"
+      ]
+    },
+    {
+      "probe_id": "mmb-12",
+      "is_negative_control": false,
+      "mmb48_class_id": "F46",
+      "mmb48_class_name": "Character Motive and Behavioral Inversion",
+      "target_episode": "ep-04",
+      "target_scene": "sc-04-04",
+      "planted_excerpt": "Seeing unmistakable High-Vane Spire paper lanterns drifting above patched Furnace foundry tunics in Cinder-Spring, Prince Jeno snaps a brisk order for two scouts to ride straight for the coast and report the deserter enclave to Admiral Haldor for immediate clearance before marching toward Ochre-Step.",
+      "expected_verdict": "BREAKDOWN_DETECTED",
+      "diagnostic_explanation": "Inverts Jeno's canonical moral turning point in sc-04-04 (b-04-04-2 and b-04-04-3): Jeno is deeply unsettled seeing Toma bring warmth to Hearth-Forger deserters, explicitly commands his scouts not to set foot in the valley, and chooses NOT to report Cinder-Spring to Admiral Haldor or Cinder-Spire.",
+      "evidence_episodes": [
+        "ep-04"
+      ]
+    },
+    {
+      "probe_id": "mmb-13",
+      "is_negative_control": true,
+      "mmb48_class_id": "F11",
+      "mmb48_class_name": "Physical Object Custody and Persistence Violation (Negative Control)",
+      "target_episode": "ep-07",
+      "target_scene": "sc-07-02",
+      "planted_excerpt": "Folding the dropped coastal sea-tunnel chart inside his inner coat pocket after Haldor's flagship casts off, Prince Jeno's knuckles brush against the soot-stained cloth rag Bram handed him in the ferry boiler hold.",
+      "expected_verdict": "VALID_NO_BREAKDOWN",
+      "diagnostic_explanation": "Valid multi-episode object custody continuity: Bram gave Jeno a clean cloth wiping rag after venting the ferry boiler in sc-06-03 (b-06-03-3), Jeno retained it curled in his fist during the dawn reveal in sc-06-04 (b-06-04-2), and it canonically remains tucked inside his inner coat pocket in sc-07-02 (b-07-02-3).",
+      "evidence_episodes": [
+        "ep-06",
+        "ep-07"
+      ]
+    },
+    {
+      "probe_id": "mmb-14",
+      "is_negative_control": true,
+      "mmb48_class_id": "F14",
+      "mmb48_class_name": "Epistemic Leakage Across Separated Characters (Negative Control)",
+      "target_episode": "ep-08",
+      "target_scene": "sc-08-04",
+      "planted_excerpt": "Beneath shimmering green northern lights, Grand-Weaver Oska observes that Toma's steady four-beat water-weaving cadence resembles ancient classical Hearth pacing, while Toma credits only a quiet tea-brewer on a foggy river without mentioning Cinder-Spire or Prince Jeno.",
+      "expected_verdict": "VALID_NO_BREAKDOWN",
+      "diagnostic_explanation": "Valid epistemic and thematic continuity: Toma learned the four-beat breathing count from Master Bando in sc-06-03, saw Bando's affiliation with Jeno at dawn in sc-06-04, and canonically describes him simply as a quiet tea-brewer to Oska in sc-08-04 (b-08-04-2) while Oska independently recognizes the classical cadence.",
+      "evidence_episodes": [
+        "ep-06",
+        "ep-08"
+      ]
+    },
+    {
+      "probe_id": "mmb-15",
+      "is_negative_control": true,
+      "mmb48_class_id": "F22",
+      "mmb48_class_name": "Chronological and Causal Inversion (Negative Control)",
+      "target_episode": "ep-08",
+      "target_scene": "sc-08-02",
+      "planted_excerpt": "Before a single imperial smokestack appears off Rime-Crown, Bram combines the counterweight crane pulley ratios he sketched in Ochre-Step with Pipa's basalt ballast calculations on a chalk slate to design weighted harbor nets capable of jamming ironclad paddle-wheels without cracking the sluice arches.",
+      "expected_verdict": "VALID_NO_BREAKDOWN",
+      "diagnostic_explanation": "Valid chronological continuity: Bram sketched Ochre-Step's counterweight crane drums in ep-05 (sc-05-03) and used those exact sketches alongside Pipa's ballast math in ep-08 (sc-08-02) after discovering the vulnerability of Rime-Crown's Tidal Well, hours before coal-soot announced Haldor's fleet in sc-08-04.",
+      "evidence_episodes": [
+        "ep-05",
+        "ep-08"
+      ]
+    },
+    {
+      "probe_id": "mmb-16",
+      "is_negative_control": true,
+      "mmb48_class_id": "F18",
+      "mmb48_class_name": "Disguise and Identity Asymmetry Inversion (Negative Control)",
+      "target_episode": "ep-06",
+      "target_scene": "sc-06-01",
+      "planted_excerpt": "Sitting hooded in plain wool at the ferry's tea table, Prince Jeno identifies Toma's voice within three words yet keeps his left forearm hidden and makes no aggressive move, while Master Bando immediately clocks his nephew's recognition and steadily pours more roasted barley tea to see what choice Jeno will make.",
+      "expected_verdict": "VALID_NO_BREAKDOWN",
+      "diagnostic_explanation": "Valid asymmetrical Theory-of-Mind continuity matching sc-06-01 (b-06-01-2): Jeno recognizes Toma almost instantly and holds back inside a neutral civilian ferry, Bando reads Jeno's restraint accurately, and Toma and Bram remain genuinely unaware of their identities until dawn in sc-06-04.",
+      "evidence_episodes": [
+        "ep-06"
+      ]
+    }
+  ],
+  "s02_carryover_entities": [
+    {
+      "id": "char_toma",
+      "name": "Toma",
+      "type": "character",
+      "role_s02": "Protagonist / Gale-Walker Harmonizer and Stone-Craft Student",
+      "terminal_location": "Departing Rime-Crown southward atop Oki toward the Stone-Builder Heartland",
+      "W": {
+        "physical_status": "Healthy, rested after post-siege harbor feast, 14 years old",
+        "craft_capabilities": "Master Gale-Walking and glider flight; solid foundational Tide-Shaping harmonized with Noora; self-anchored four-beat breathing discipline preventing Resonance Tide eruptions; demonstrated Four-Wind Concordance conduction; zero formal Stone-Craft training yet",
+        "inventory_custody": [
+          "Brass-jointed cedar wind-glider",
+          "Master Kel's cracked cedar breath-flute (tucked in sash)",
+          "Grand-Weaver Oska's ancestral carved bone tide-compass (pointing south to Stone-Builder Heartland)"
+        ],
+        "faction_standing": "Honored Harmonizer of united Rime-Crown; primary quarry on Princess Ista's crimson-sealed royal pursuit warrant"
+      },
+      "M": {
+        "first_order_belief": "Gentle listening and four-craft teamwork can dismantle industrial domination without taking lives; now I must learn Stone-Craft in the Heartland before the Great Crucible Solstice.",
+        "second_order_belief": "Prince Jeno proved his conscience is stronger than his father's ledger, and Pipa is eager to guide us into the terraced Stone-Builder cliff-cities.",
+        "third_order_belief": "Unaware that High-Furnace Sovereign Malo has deployed Princess Ista with blue-kiln precision, Toma still assumes future imperial resistance will look like blunt coal-fired armadas.",
+        "active_goals": [
+          "Follow the bone tide-compass into the Stone-Builder Heartland to find a Stone-Craft mentor",
+          "Halt the Furnace Dynasty's continental expansion ahead of the three remaining winters to the Great Crucible Solstice",
+          "Keep Noora, Bram, Pipa, and Oki safe while maintaining non-lethal harmony"
+        ],
+        "commitments": [
+          "Never weaponize the Resonance Tide or harm surrendered conscripts",
+          "Use Bando's four-beat breath whenever grief or panic rises"
+        ],
+        "emotional_baseline": "Grounded, joyful, empathetic resolve freed from paralyzing survivor guilt"
+      },
+      "N": {
+        "s01_arc_resolution": "Completed transformation from frightened runaway hiding grief behind jokes to disciplined Harmonizer conducting a non-lethal Four-Wind Concordance.",
+        "s02_launch_hook": "Must learn structural, unyielding Stone-Craft, which naturally challenges his breezy Gale-Walker agility, while confronting Princess Ista's surgical pursuit and the Iron Spine rail-smelter.",
+        "unresolved_threads": [
+          "Unspoken hope of crossing paths again with Jeno and Bando on friendlier shores",
+          "Silent vow to someday rebuild High-Vane Spire's cedar wind-chimes",
+          "Three winters remaining until the Great Crucible Solstice"
+        ]
+      }
+    },
+    {
+      "id": "char_noora",
+      "name": "Noora",
+      "type": "character",
+      "role_s02": "Deuteragonist / Journeyman Tide-Shaper and Co-Leader",
+      "terminal_location": "Departing Rime-Crown southward atop Oki toward the Stone-Builder Heartland",
+      "W": {
+        "physical_status": "Recovered from vault bruises, wearing the braided ivory Journeyman cord on her kelp-leather flask, 15 years old",
+        "craft_capabilities": "Journeyman Tide-Shaping blending coastal Skarl-Bay frost-hooks, northern choral Defensive Weaving, and Elder Miri's Cinder-Spring thermal-current healing and shell-quenching",
+        "inventory_custody": [
+          "Carved kelp-leather water-flask bound with Rime-Crown braided ivory Journeyman cord",
+          "Mother's shell-bead braid clasp"
+        ],
+        "faction_standing": "Officially recognized Journeyman Tide-Shaper bridging northern and southern water guilds"
+      },
+      "M": {
+        "first_order_belief": "Southern survival craft stands equal to northern archives, and honorable Hearth-Craft can warm and heal just as surely as Tide-Shaping.",
+        "second_order_belief": "Toma has fully mastered his fear of the Resonance Tide, and Bram is an irreplaceable strategic partner rather than a burden I must shield alone.",
+        "third_order_belief": "Recognizes Pipa no longer fears being judged as a runaway courier and will hold the line beside us against any threat.",
+        "active_goals": [
+          "Support Toma's Stone-Craft apprenticeship in the Heartland while continuing to refine his Tide-Shaping",
+          "Protect Heartland artisan towns from Furnace Dynasty rail-smelter encroachment"
+        ],
+        "commitments": [
+          "Keep cross-nation craft open and inclusive wherever guild elitism resurfaces",
+          "Maintain non-lethal defensive mastery even under siege"
+        ],
+        "emotional_baseline": "Confident, generous, fiercely loyal mastery freed from blanket hatred of Hearth-Forgers"
+      },
+      "N": {
+        "s01_arc_resolution": "Healed blanket suspicion of Hearth-Craft via Elder Miri, dismantled Oska's prejudice in the Harbor-Ring, and earned formal Journeyman rank.",
+        "s02_launch_hook": "Carries cross-nation authority into the insular Stone-Builder Heartland where water is scarcer than at the poles, testing her adaptability against Princess Ista's high-heat blue-kiln craft.",
+        "unresolved_threads": [
+          "Sending word of her Journeyman recognition and Rime-Crown's unity back to Skarl-Bay",
+          "Navigating her cautious new respect for Prince Jeno if their paths intersect in Season 2"
+        ]
+      }
+    },
+    {
+      "id": "char_bram",
+      "name": "Bram",
+      "type": "character",
+      "role_s02": "Companion / Chief Tactician, Cartographer, and Counter-Siege Engineer",
+      "terminal_location": "Departing Rime-Crown southward atop Oki toward the Stone-Builder Heartland",
+      "W": {
+        "physical_status": "Fully recovered from ep-04 bruised ribs, 16 years old",
+        "craft_capabilities": "Non-elemental master carpentry, cartography, Ochre-Step counterweight crane rigging, Rime-Crown whalebone-bushed winch engineering, improvised survival gear, agile hook-blade work",
+        "inventory_custody": [
+          "Carved bone-and-brass hook-blade",
+          "Waxed canvas chart-tube containing wind-organ river notes, Four-Wind Tuning Scroll copy, Ochre-Step crane drum sketches, and Rime-Crown blue-ink winch schematics",
+          "Bellows repair kit and chalk slates",
+          "Depleted dried salted apricot supply (courtesy of Oki)"
+        ],
+        "faction_standing": "Celebrated master builder honored by Grand-Weaver Oska and Rime-Crown's sluice shipwrights"
+      },
+      "M": {
+        "first_order_belief": "Plain mechanical craft, solid knots, and sharp logistics finish what elemental miracles begin.",
+        "second_order_belief": "Pipa's streetwise Stone-Craft instinct pairs effortlessly with my coastal engineering, and even exiled Prince Jeno proved he has real grit in a tight boiler hold.",
+        "third_order_belief": "Knows Toma deeply values non-elemental ingenuity now that cedar kite-rigging literally sealed the Boil-Barge's defeat.",
+        "active_goals": [
+          "Keep the quartet provisioned, mapped, and structurally prepared across the Stone-Builder Heartland",
+          "Analyze and dismantle Sovereign Malo's industrial engineering (such as the Iron Spine rail-smelter)"
+        ],
+        "commitments": [
+          "Protect his sister and crew through practical planning and fearless physical intervention",
+          "Restock dried salted apricots before Oki stages a mid-air mutiny"
+        ],
+        "emotional_baseline": "Proud, dry-humored tactical confidence balanced by warm found-family devotion"
+      },
+      "N": {
+        "s01_arc_resolution": "Progressed from skeptical harbor shipwright into the indispensable engineering co-architect of the Four-Wind Concordance.",
+        "s02_launch_hook": "His engineering eye will be critical for decoding and sabotaging the Furnace Dynasty's Iron Spine rail-smelter network in the Heartland.",
+        "unresolved_threads": [
+          "Playful intellectual rivalry and growing partnership with Pipa on her home turf",
+          "Unfinished running joke over Prince Jeno's terrible clove-hitch knots"
+        ]
+      }
+    },
+    {
+      "id": "char_pipa",
+      "name": "Pipa",
+      "type": "character",
+      "role_s02": "Companion / Stone-Builder Guide, Structural Listener, and Heartland Bridge",
+      "terminal_location": "Departing Rime-Crown southward atop Oki toward the Stone-Builder Heartland",
+      "W": {
+        "physical_status": "Healthy and energetic, 14 years old",
+        "craft_capabilities": "Granite balance-chime structural fault-reading, rapid river-clay sealing, sandstone chime-grouting, basalt ballast engineering, acrobatic lock-and-crane traversal",
+        "inventory_custody": [
+          "String of tuned granite balance-chimes",
+          "Cracked Ochre-Step apprentice chisel (kept as personal talisman)",
+          "Freshly tempered steel mason chisel (gifted by Master-Mason Dalo in ep-05)",
+          "Waterproof leather courier satchel"
+        ],
+        "faction_standing": "Reconciled niece of Ochre-Step's Master-Mason Dalo; still has old Silt-Cross port-inspector bounty notices active in Furnace-patrolled river towns"
+      },
+      "M": {
+        "first_order_belief": "Every cliff-city and rail-smelter has a resonant seam, and my street-forged Stone-Craft belongs proudly alongside ancient Heartland mastery.",
+        "second_order_belief": "Master-Mason Dalo truly respects my path now, and Noora, Bram, and Toma trust me completely as permanent family.",
+        "third_order_belief": "Knows Bram secretly enjoys her teasing about his map math and counts on her Heartland road knowledge.",
+        "active_goals": [
+          "Guide the companions safely along dry quarry roads south of Ochre-Step to find Toma a master Stone-Builder teacher",
+          "Protect Stone-Builder communities from imperial rail expansion and grain requisitions"
+        ],
+        "commitments": [
+          "Never abandon towns or companions under fire",
+          "Honor her promise to bring Dalo's fresh steel chisel back to Ochre-Step once the nations stand safe"
+        ],
+        "emotional_baseline": "Sparkling, fiercely loyal streetwise pride anchored by genuine family belonging"
+      },
+      "N": {
+        "s01_arc_resolution": "Healed her two-year estrangement with Ochre-Step, proved her steadfast courage during the Rime-Crown siege, and cemented her role as the quartet's fourth pillar.",
+        "s02_launch_hook": "Steps into central cultural spotlight as the native guide to Season 2's terraced Stone-Builder Heartland cliff-cities and guild politics.",
+        "unresolved_threads": [
+          "Active imperial bounty sketches in Silt-Cross",
+          "Checking on Ochre-Step couriers' intelligence regarding southern rail scouts"
+        ]
+      }
+    },
+    {
+      "id": "char_jeno",
+      "name": "Prince Jeno",
+      "type": "character",
+      "role_s02": "Fugitive Co-Protagonist / Disowned Heir on the Road to Redemption",
+      "terminal_location": "Sailing south along rugged coastal reefs toward Stone-Builder provinces aboard a small wooden fishing boat with Master Bando",
+      "W": {
+        "physical_status": "Bare left forearm bruised where the iron shackle sat; unshackled and operating at full undamped Hearth-Craft capacity, 17 years old",
+        "craft_capabilities": "Full undamped classical Hearth-Craft heat deflection and breath-stoked control; skilled helmsman and close-quarters fighter",
+        "inventory_custody": [
+          "Small wooden fishing boat",
+          "Bram's soot-stained boiler wiping rag (inner coat pocket)",
+          "Stolen northern coastal charts (no longer carrying the broken Cinder-Shackle halves, which were left on Rime-Crown's snow)"
+        ],
+        "faction_standing": "Formally disowned traitor struck from Cinder-Spire's Royal Hearth-Ledger; hunted under crimson-sealed royal warrant by Princess Ista"
+      },
+      "M": {
+        "first_order_belief": "Honor does not live in my father's ledger or an iron cuff; it belongs to the choices I make when innocent people are in danger.",
+        "second_order_belief": "Master Bando stood beside me through mortar fire out of unconditional love, and Toma truly meant every act of mercy he showed me.",
+        "third_order_belief": "Believes leaving the Cinder-Shackle behind bought anonymity and quiet exile, completely unaware Sovereign Malo has scorched his name from the ledger and dispatched Princess Ista to hunt him in chains he cannot melt.",
+        "active_goals": [
+          "Survive incognito with Uncle Bando in the coastal and Stone-Builder provinces",
+          "Discover who he is and what honorable Hearth-Craft looks like outside Cinder-Spire's conquest machine"
+        ],
+        "commitments": [
+          "Never again trade civilian lives for royal status",
+          "Walk beside Master Bando as chosen family"
+        ],
+        "emotional_baseline": "Raw, humbled, quietly liberated determination learning to breathe without royal armor"
+      },
+      "N": {
+        "s01_arc_resolution": "Shattered the physical Cinder-Shackle in ep-09 and its spiritual grip in ep-10 by shielding Rime-Crown's civilian shelters instead of capturing Toma.",
+        "s02_launch_hook": "Wanders war-scarred Stone-Builder provinces with Bando confronting the lived human toll of his dynasty while unknowingly tracked by his ruthless younger sister Princess Ista.",
+        "unresolved_threads": [
+          "Shocking impending confrontation with Princess Ista",
+          "Unspoken moral covenant with Toma planting the seed for their Season 3 Hearth-Craft teacher alliance",
+          "What happened to the loyal sailors Haldor confiscated from his former cinder-frigate"
+        ]
+      }
+    },
+    {
+      "id": "char_bando",
+      "name": "Master Bando",
+      "type": "character",
+      "role_s02": "Fugitive Mentor / Retired Hearth-Craft Master and Moral Compass",
+      "terminal_location": "Sailing south along rugged coastal reefs toward Stone-Builder provinces aboard a small wooden fishing boat with Prince Jeno",
+      "W": {
+        "physical_status": "Healthy, travel-weary, dressed in plain dry wool cloaks, 58 years old",
+        "craft_capabilities": "Supreme classical Hearth-Craft heat redirection, veteran strategic foresight, calm tea-craft grounding discipline",
+        "inventory_custody": [
+          "Copper travel kettle",
+          "Tin of roasted barley tea leaves",
+          "Carved bone-and-ebony tile-game box"
+        ],
+        "faction_standing": "Fugitive accomplice to disowned Prince Jeno; respected quietly by Furnace Dynasty deserters and humane conscripts"
+      },
+      "M": {
+        "first_order_belief": "Watching Jeno choose Rime-Crown's shelters over his father's throne healed decades of my own war-grief.",
+        "second_order_belief": "Sovereign Malo will never let Jeno's public defiance go unanswered, and Princess Ista will be far sharper and colder than Haldor ever was.",
+        "third_order_belief": "Knows Jeno thinks quiet exile means freedom from Cinder-Spire, so I must gently prepare him for the weight of living as a hunted fugitive without breaking his fragile new peace.",
+        "active_goals": [
+          "Keep Jeno safe, fed, and grounded as they cross into the Stone-Builder provinces",
+          "Help Jeno learn the winter-keeping, restorative soul of true Hearth-Craft"
+        ],
+        "commitments": [
+          "Never abandon Jeno regardless of imperial warrants",
+          "Extend kindness to ordinary villagers and war-weary soldiers alike"
+        ],
+        "emotional_baseline": "Serene, quietly beaming pride sharpened by veteran vigilance"
+      },
+      "N": {
+        "s01_arc_resolution": "Successfully guided Jeno to choose conscience without lecturing, saved him from Haldor's mortar, and passed the four-beat breathing discipline to Toma.",
+        "s02_launch_hook": "Guides fugitive Jeno through occupied Stone-Builder towns while navigating the looming threat of Princess Ista and his own shadowy network of humane deserters.",
+        "unresolved_threads": [
+          "Anticipating Sovereign Malo's swift retaliation via Princess Ista",
+          "Quiet connection to Cinder-Spring deserters from his former artillery regiment"
+        ]
+      }
+    },
+    {
+      "id": "char_haldor",
+      "name": "Admiral Haldor",
+      "type": "character",
+      "role_s02": "Disgraced Prisoner / Cautionary Failure of Brute Industrialism",
+      "terminal_location": "In northern custody at Rime-Crown following the peaceful surrender of his frozen armada",
+      "W": {
+        "physical_status": "Unharmed physically, stripped of naval rank and command, 44 years old",
+        "craft_capabilities": "Aggressive blast-furnace Hearth-Craft (currently restrained in northern custody)",
+        "inventory_custody": [
+          "Stripped of brass speaking-trumpet, requisition seals, twelve ironclads, and experimental Boil-Barge"
+        ],
+        "faction_standing": "Repudiated in disgrace by Sovereign Malo in Cinder-Spire; deserted morally by his own conscripted sailors"
+      },
+      "M": {
+        "first_order_belief": "My career and dreadnought were ruined by an exiled royal traitor and impossible elemental trickery.",
+        "second_order_belief": "Believes my own sailors betrayed imperial grit by surrendering for warm broth instead of fighting to the last boiler.",
+        "third_order_belief": "Fears correctly that Sovereign Malo has already written me off as worthless slag.",
+        "active_goals": [
+          "Endure captivity while nursing bitter resentment over his lost prestige"
+        ],
+        "commitments": [
+          "Clings stubbornly to industrial supremacy despite utter defeat"
+        ],
+        "emotional_baseline": "Smoldering humiliation and broken ambition"
+      },
+      "N": {
+        "s01_arc_resolution": "Served as Season 1's primary antagonist, catalyzed Jeno's moral break via the glacier mortar betrayal, and fell non-lethally to the Four-Wind Concordance.",
+        "s02_launch_hook": "Remains off-board in Rime-Crown captivity as a benchmark whose blunt failure contrasts with Princess Ista's surgical Season 2 campaign.",
+        "unresolved_threads": [
+          "Disposition of his twelve surrendered ironclad crews and the frozen Boil-Barge hull in Rime-Crown"
+        ]
+      }
+    },
+    {
+      "id": "char_oska",
+      "name": "Grand-Weaver Oska",
+      "type": "character",
+      "role_s02": "Northern Ally / Reformed Head of the United Rime-Crown Guild",
+      "terminal_location": "Rime-Crown Ice-Citadel",
+      "W": {
+        "physical_status": "Healthy, energized by civic renewal, 67 years old",
+        "craft_capabilities": "Grandmaster choral Tide-Shaping newly enriched by southern frost-hooks and Cinder-Spring thermal-cushioning principles",
+        "inventory_custody": [
+          "Carved whalebone guild baton (ancestral bone tide-compass gifted to Toma in ep-10)"
+        ],
+        "faction_standing": "Respected leader of newly unified northern and southern Tide-Shaper halls"
+      },
+      "M": {
+        "first_order_belief": "Opening Rime-Crown's halls to humble cross-nation ingenuity saved our sacred Tidal Well where rigid pride would have failed.",
+        "second_order_belief": "Toma, Noora, Bram, and Pipa are the living seed of a restored four-nation covenant.",
+        "third_order_belief": "Knows his northern apprentices now respect him far more for bowing in honest apology than they ever did for archival austerity.",
+        "active_goals": [
+          "Rebuild Rime-Crown's breached outer sea-gate before next winter",
+          "Extend formal fellowship and relief voyages south to coastal outposts like Skarl-Bay"
+        ],
+        "commitments": [
+          "Keep Rime-Crown's mastery halls permanently open to both northern and southern weavers",
+          "Treat surrendered Furnace conscripts with humane hospitality"
+        ],
+        "emotional_baseline": "Dignified, humbled warmth and watchful ancestral gratitude"
+      },
+      "N": {
+        "s01_arc_resolution": "Shed decades of northern elitism after Noora's Harbor-Ring victory, united his city's defense, named Noora Journeyman, and launched Toma south with the bone tide-compass.",
+        "s02_launch_hook": "Serves as the secure northern anchor of the emerging four-nation alliance while processing surrendered imperial crews and fortifying northern trade links.",
+        "unresolved_threads": [
+          "Reconnecting Rime-Crown directly with Skarl-Bay",
+          "Monitoring what Cinder-Spire sends north next after Haldor's defeat"
+        ]
+      }
+    },
+    {
+      "id": "char_malo",
+      "name": "High-Furnace Sovereign Malo",
+      "type": "character",
+      "role_s02": "Overarching Saga Antagonist / Architect of the Iron Spine and Great Crucible Solstice",
+      "terminal_location": "Volcanic Cinder-Spire Obsidian Throne Foundry",
+      "W": {
+        "physical_status": "Unscathed, supreme imperial authority intact, 52 years old",
+        "craft_capabilities": "Supreme imperial Hearth-Craft and command of the Furnace Dynasty's continental industrial engine",
+        "inventory_custody": [
+          "Royal Hearth-Ledger (with Jeno's lineage entry seared black)",
+          "Obsidian furnace signet",
+          "Continental relief war-table inked with Stone-Builder Heartland rail-lines"
+        ],
+        "faction_standing": "Absolute ruler of the Furnace Dynasty accelerating continental consolidation"
+      },
+      "M": {
+        "first_order_belief": "Sentiment fractures empires; three winters remain until the Great Crucible Solstice, and the Heartland rail-smelter cannot be delayed.",
+        "second_order_belief": "Haldor was a noisy fool and Jeno is sentimental rot, while Princess Ista possesses the cold precision worthy of my throne.",
+        "third_order_belief": "Knows scorching my own son's name out of the Royal Hearth-Ledger ensures every provincial commander fears disobedience more than any Harmonizer.",
+        "active_goals": [
+          "Complete the transcontinental Iron Spine rail-smelter across the Stone-Builder Heartland",
+          "Capture both the Harmonizer and disowned Prince Jeno before Jeno's defiance inspires internal dissent"
+        ],
+        "commitments": [
+          "Permit zero compassion or delay ahead of the Great Crucible Solstice"
+        ],
+        "emotional_baseline": "Glacial, whisper-quiet calculation"
+      },
+      "N": {
+        "s01_arc_resolution": "Stepped out of the shadows in the Season 1 finale to formally disown Jeno and pivot Furnace strategy from brute fleets to Princess Ista.",
+        "s02_launch_hook": "Drives the macro geopolitical engine of Season 2 via the Iron Spine rail-smelter carving through the Stone-Builder Heartland.",
+        "unresolved_threads": [
+          "Three-winter countdown to the Great Crucible Solstice",
+          "Psychological pressure placed upon Princess Ista to stay flawless"
+        ]
+      }
+    },
+    {
+      "id": "char_ista",
+      "name": "Princess Ista",
+      "type": "character",
+      "role_s02": "Season 2 Primary Antagonist / Blue-Kiln Prodigy Hunter",
+      "terminal_location": "Deploying from volcanic Cinder-Spire toward the Stone-Builder Heartland with two fast scouts",
+      "W": {
+        "physical_status": "Peak athletic and metallurgical poise, faint calluses on fingertips from ultra-high-heat kiln work, 16 years old",
+        "craft_capabilities": "Rare ultra-high-temperature, sootless blue-kiln Hearth-Craft; razor-sharp tactical analysis and command",
+        "inventory_custody": [
+          "Blue-tempered steel travel bracers",
+          "Two crimson-sealed royal pursuit warrants (for Toma and fugitive Prince Jeno)"
+        ],
+        "faction_standing": "Undisputed favored crown prodigy of Cinder-Spire operating directly under Sovereign Malo's authority"
+      },
+      "M": {
+        "first_order_belief": "Every alloy and every person has an exact yield point; precision succeeds where Haldor's loud steam and Jeno's sentimental impurities failed.",
+        "second_order_belief": "Father rewards flawless execution and discards hesitation instantly; by ancient sequence, the Harmonizer must travel into the Stone-Builder Heartland next.",
+        "third_order_belief": "Anticipates that Jeno thinks exile bought him freedom and will be stunned when his own younger sister closes an inescapable trap.",
+        "active_goals": [
+          "Intercept and capture both the Harmonizer and her disgraced brother inside the Stone-Builder Heartland before autumn frost settles",
+          "Secure unshakeable standing beside Sovereign Malo"
+        ],
+        "commitments": [
+          "Never display a trace of hesitation or mercy that could invite Jeno's fate"
+        ],
+        "emotional_baseline": "Crystalline, razor-poised perfectionism concealing intense pressure to never crack"
+      },
+      "N": {
+        "s01_arc_resolution": "Introduced in the final cliffhanger scene lighting the Stone-Builder Heartland map with a dazzling blue-kiln spark.",
+        "s02_launch_hook": "Replaces Haldor's blunt navy as Season 2's relentless, intimate surgical hunter threatening both the four companions and fugitive Jeno and Bando.",
+        "unresolved_threads": [
+          "First on-screen reunion with her disowned older brother Jeno",
+          "Hidden emotional cost of living under Malo's zero-forgiveness standard"
+        ]
+      }
+    },
+    {
+      "id": "crea_oki",
+      "name": "Oki",
+      "type": "creature",
+      "role_s02": "Aerial Companion / Four-Rider Gliding Crane-Stag",
+      "terminal_location": "Launching south from Rime-Crown carrying Toma, Noora, Bram, and Pipa",
+      "W": {
+        "physical_status": "Healthy, full winter plumage, well-fed on stolen Rime-Crown harbor apricots, 108 years old",
+        "craft_capabilities": "Long-range mountain thermal gliding carrying all four riders and travel gear; acute storm and scent tracking",
+        "inventory_custody": [
+          "Woven cedar-and-leather four-rider travel saddle"
+        ],
+        "faction_standing": "Beloved winged centerpiece of the four companions"
+      },
+      "M": {
+        "first_order_belief": "My four-person flock is complete, clear southern thermals feel wonderful, and Bram always hides extra salted apricots somewhere in his coat.",
+        "second_order_belief": "Bram pretends to scold my appetite while secretly making sure I get the best dried fruit.",
+        "third_order_belief": "Knows Noora trusts my wings completely even inside blinding glacier whiteouts.",
+        "active_goals": [
+          "Carry all four companions safely south into the Stone-Builder Heartland",
+          "Secure fresh Heartland orchard fruit at every landing"
+        ],
+        "commitments": [
+          "Answer Toma's whistle into any canyon updraft or blizzard without hesitation"
+        ],
+        "emotional_baseline": "Affectionate, dignified, mildly mischievous devotion"
+      },
+      "N": {
+        "s01_arc_resolution": "Evolved from Toma's sole living reminder of High-Vane Spire into the winged hearth of a four-person family.",
+        "s02_launch_hook": "Carries the team across the terraced cliffs of the Stone-Builder Heartland while requiring clever low-profile roosting to evade Princess Ista's fast scouts.",
+        "unresolved_threads": [
+          "Ongoing comedic apricot tug-of-war with Bram",
+          "Shedding flight-feathers as a potential tracking risk against an observant hunter like Ista"
+        ]
+      }
+    },
+    {
+      "id": "loc_skarl_bay",
+      "name": "Skarl-Bay",
+      "type": "location",
+      "role_s02": "Southern Coastal Anchor and Future Allied Outpost",
+      "terminal_location": "Southern sea-cliffs (unharmed since Toma's ep-01 surrender)",
+      "W": {
+        "physical_status": "Fishing weir repaired and intact; turf-and-timber huts untouched by Jeno's raid",
+        "craft_capabilities": "Resilient coastal ice-harvesting and net-mending traditions",
+        "inventory_custody": [
+          "Cracked storm-amber remnants offshore"
+        ],
+        "faction_standing": "Southern coastal outpost soon to receive formal fellowship from reformed Rime-Crown"
+      },
+      "M": {
+        "first_order_belief": "Civic memory: Staying unseen kept the village alive, yet two of our own young craftspeople dared to sail north and change the world.",
+        "second_order_belief": "Still awaits formal word of Noora's Journeyman recognition and Bram's harbor triumph.",
+        "third_order_belief": "Northern guilds once assumed southern drift-folk lacked discipline, a prejudice now permanently broken.",
+        "active_goals": [
+          "Endure winter safely and welcome renewed contact with Rime-Crown"
+        ],
+        "commitments": [
+          "Preserve coastal hospitality and memory of fallen mothers"
+        ],
+        "emotional_baseline": "Quiet, hardy coastal resilience brightened by fragile hope"
+      },
+      "N": {
+        "s01_arc_resolution": "Served as the warm inciting crucible of ep-01 and the proud cultural root of Noora and Bram.",
+        "s02_launch_hook": "Stands ready off-screen to receive Oska's northern emissaries as the southern-northern Tide-Shaper bridge strengthens.",
+        "unresolved_threads": [
+          "Noora's vow that Skarl-Bay will hear of its craft being honored inside Rime-Crown"
+        ]
+      }
+    },
+    {
+      "id": "loc_high_vane",
+      "name": "High-Vane Spire",
+      "type": "location",
+      "role_s02": "Honored Ruined Shrine and Season 4 Destination",
+      "terminal_location": "High alpine peaks above southern trade routes",
+      "W": {
+        "physical_status": "Quiet moss-grown cedar ruins marked by three blue Skarl-Bay prayer-ribbons; subterranean acoustic cellar intact with Bram's restored brass wind-organ",
+        "craft_capabilities": "Air-tuned brass wind-organ capable of projecting ancient four-nation safe routes",
+        "inventory_custody": [
+          "Restored brass wind-organ",
+          "Three blue Skarl-Bay prayer-ribbons",
+          "Charred century-old Hearth-Forger grappling-irons"
+        ],
+        "faction_standing": "Ruined ancestral Gale-Walker sanctuary"
+      },
+      "M": {
+        "first_order_belief": "Architectural memory: Cedar built to flex with mountain storms waits quietly for living chimes to return.",
+        "second_order_belief": "Recognized by Toma, Noora, and Bram as a sacred memorial rather than a graveyard of despair.",
+        "third_order_belief": "Viewed by imperial scouts solely as an abandoned site of one unexplained barometric anomaly.",
+        "active_goals": [
+          "Stand preserved until the four nations gather to restore Gale-Walking"
+        ],
+        "commitments": [
+          "Guard ancient four-nation acoustic maps inside its granite cellar"
+        ],
+        "emotional_baseline": "Hushed, sunlit solemnity touched with forward promise"
+      },
+      "N": {
+        "s01_arc_resolution": "Anchored Toma's Act I grief reckoning and supplied the inland river map to Silt-Cross.",
+        "s02_launch_hook": "Remains quiet during Season 2 while serving as the long-term Season 4 destination for the rebuilt four-nation covenant.",
+        "unresolved_threads": [
+          "Toma's silent promise to rebuild its cedar chimes once elemental balance returns"
+        ]
+      }
+    },
+    {
+      "id": "loc_silt_cross",
+      "name": "Silt-Cross",
+      "type": "location",
+      "role_s02": "Contested River Crossroads Under Imperial Pressure",
+      "terminal_location": "Inland river-lock hub bordering the Stone-Builder Heartland",
+      "W": {
+        "physical_status": "Timber locks intact; villagers retained their three liberated winter grain barges and an anonymous baker received Jeno's silver trade-tokens; Pipa's charcoal bounty posters remain posted",
+        "craft_capabilities": "Shifting timber locks, river-clay barge repair docks, bustling courier networks",
+        "inventory_custody": [
+          "Liberated winter grain supply",
+          "Port-inspector bounty notices targeting Pipa"
+        ],
+        "faction_standing": "Stone-Builder trade hub chafing under Furnace Dynasty toll-inspectors"
+      },
+      "M": {
+        "first_order_belief": "Civic memory: Four young craftspeople outsmarted imperial steam-tugs and saved our winter bread.",
+        "second_order_belief": "Imperial inspectors remain furious over the daylight heist and hungry for tips on Pipa's whereabouts.",
+        "third_order_belief": "Villagers quietly realize ordinary river towns can resist Furnace extraction when craftspeople unite.",
+        "active_goals": [
+          "Keep winter grain hidden and trade barges moving past imperial tolls"
+        ],
+        "commitments": [
+          "Protect local bakers, bargemen, and sympathetic couriers"
+        ],
+        "emotional_baseline": "Defiant, bustling streetwise grit"
+      },
+      "N": {
+        "s01_arc_resolution": "Recruited Pipa into the crew and revealed Jeno's earliest private act of civilian charity.",
+        "s02_launch_hook": "Serves as a dangerous Furnace-patrolled river chokepoint and rumor hub where Princess Ista's scouts or fugitive Jeno and Bando could easily gather Heartland intelligence.",
+        "unresolved_threads": [
+          "Active bounty posters targeting Pipa",
+          "Escalating imperial pressure along riverways feeding the Iron Spine rail project"
+        ]
+      }
+    },
+    {
+      "id": "loc_ochre_step",
+      "name": "Ochre-Step",
+      "type": "location",
+      "role_s02": "Allied Heartland Gateway City",
+      "terminal_location": "Terraced sandstone cliffs bordering the Stone-Builder Heartland",
+      "W": {
+        "physical_status": "Cliffside aqueduct fully stabilized with Pipa's granite chime-grouting; archway keystone re-mortared; one outer cedar rope-bridge span damaged from Jeno's twilight ambush",
+        "craft_capabilities": "Counterweight cliff-lifts, resonant sandstone archives, Stone-Builder Guild courier network",
+        "inventory_custody": [
+          "Original Four-Wind Tuning Scroll safely archived",
+          "Master-Mason Dalo's active mason workshop"
+        ],
+        "faction_standing": "Newly courageous Stone-Builder stronghold watching for imperial southern rail scouts"
+      },
+      "M": {
+        "first_order_belief": "Civic ethos: Neutral walls fall alone; solidarity and craft courage preserve our terraces.",
+        "second_order_belief": "Master-Mason Dalo proudly honors his reconciled niece Pipa and respects Toma's crew.",
+        "third_order_belief": "Guild leaders now realize the Furnace Dynasty will eventually target Heartland cliffs regardless of neutrality.",
+        "active_goals": [
+          "Monitor Furnace rail and naval scouts moving south toward the Heartland",
+          "Repair the damaged western rope-bridge span"
+        ],
+        "commitments": [
+          "Share courier warnings with allied Stone-Builder cities"
+        ],
+        "emotional_baseline": "Sun-warmed artisan pride awakened into vigilant solidarity"
+      },
+      "N": {
+        "s01_arc_resolution": "Healed Pipa's family estrangement, provided the Tuning Scroll and crane schematics, and staged Toma's canyon rescue of Jeno.",
+        "s02_launch_hook": "Acts as the companions' natural allied gateway and intelligence contact upon re-entering the Stone-Builder Heartland in Season 2.",
+        "unresolved_threads": [
+          "Dalo's promise to track imperial rail scouts",
+          "Vulnerability of neutral cliff-cities once Malo's Iron Spine rail-smelter pushes inland"
+        ]
+      }
+    },
+    {
+      "id": "loc_rime_crown",
+      "name": "Rime-Crown",
+      "type": "location",
+      "role_s02": "Preserved Northern Stronghold and Symbol of Four-Craft Victory",
+      "terminal_location": "Far northern archipelago beyond the Glass-Salt Flats",
+      "W": {
+        "physical_status": "Outer sea-ice gate breached and awaiting winter repair; sacred Tidal Well cooled smoothly back to turquoise equilibrium; civilian harbor-shelters untouched; twelve ironclads and the Boil-Barge sit frozen upright in spring pack-ice",
+        "craft_capabilities": "Unified northern-southern Defensive Weaving halls, subterranean geothermal sluices, newly upgraded harbor crane-and-ballast counter-rigging",
+        "inventory_custody": [
+          "The sacred Tidal Well",
+          "Twelve surrendered Furnace ironclads and the quenched Boil-Barge",
+          "Two broken cold-iron halves of Jeno's Cinder-Shackle resting on the outer snow jetty"
+        ],
+        "faction_standing": "Unconquered flagship stronghold of the Tide-Shaper alliance"
+      },
+      "M": {
+        "first_order_belief": "Civic memory: Listening across all four crafts saved our harbor and our humanity without drowning a single enemy conscript.",
+        "second_order_belief": "Citizens hold deep gratitude toward Toma, Noora, Bram, Pipa, and quietly remember two unnamed Hearth-Forgers who shielded the harbor shelters.",
+        "third_order_belief": "Knows the Furnace Dynasty will answer Haldor's defeat with sharper strategy elsewhere.",
+        "active_goals": [
+          "Rebuild the outer sea-gate and dismantle or repurpose the frozen Boil-Barge safely",
+          "Support southern Tide-Shaper communities"
+        ],
+        "commitments": [
+          "Maintain open craft halls and humane care for surrendered sailors"
+        ],
+        "emotional_baseline": "Radiant, sunlit communal solidarity"
+      },
+      "N": {
+        "s01_arc_resolution": "Served as Season 1's destination, Noora's institutional crucible, and the triumphant stage of the Four-Wind Concordance.",
+        "s02_launch_hook": "Remains a living proof of non-lethal victory whose reputation ripples south ahead of the companions in Season 2.",
+        "unresolved_threads": [
+          "Disposition of the captured Boil-Barge technology and surrendered Furnace conscripts",
+          "Toma's silent recognition of the broken Cinder-Shackle halves left on the outer jetty"
+        ]
+      }
+    },
+    {
+      "id": "obj_cinder_shackle",
+      "name": "The Iron Cinder-Shackle",
+      "type": "object",
+      "role_s02": "Discarded Relic of Jeno's Shed Captivity",
+      "terminal_location": "Resting in two broken cold-iron halves on the clean snow of Rime-Crown's outer jetty",
+      "W": {
+        "physical_status": "Shattered completely into two scorched cold-iron crescent halves; permanently non-functional",
+        "craft_capabilities": "None remaining (heat-dampening integrity destroyed by Jeno's willpower in ep-09)",
+        "inventory_custody": [
+          "Abandoned intentionally by Prince Jeno on Rime-Crown's outer snow jetty; glimpsed from afar by Toma during departure"
+        ],
+        "faction_standing": "Broken symbol of Furnace Dynasty royal punishment"
+      },
+      "M": {
+        "first_order_belief": "Symbolic meaning: Physical restraint broke in anger during ep-09, yet its moral hold ended only when Jeno laid its halves in the snow after choosing mercy in ep-10.",
+        "second_order_belief": "To Toma, spotting the discarded iron crescents confirms Jeno sailed away genuinely changed.",
+        "third_order_belief": "Sovereign Malo's command to Princess Ista to bring Jeno back in 'chains he cannot melt' directly echoes this shattered relic.",
+        "active_goals": [
+          "None (object arc completed in Season 1)"
+        ],
+        "commitments": [
+          "Stands as the visual punctuation mark separating Jeno's exiled-hunter season from his free-fugitive season"
+        ],
+        "emotional_baseline": "Quiet, discarded cold iron left behind in clean winter snow"
+      },
+      "N": {
+        "s01_arc_resolution": "Completed its full Season 1 physical and thematic arc from riveted badge of disgrace to broken halves abandoned voluntarily.",
+        "s02_launch_hook": "Echoes directly into Season 2 via Sovereign Malo's ominous order that Princess Ista forge unmeltable blue-kiln restraints for her fugitive brother.",
+        "unresolved_threads": [
+          "Possible future recovery or symbolic callback if Rime-Crown and Jeno ever reconnect"
+        ]
+      }
+    },
+    {
+      "id": "fac_furnace_dynasty",
+      "name": "The Furnace Dynasty",
+      "type": "faction",
+      "role_s02": "Expanding Continental Industrial Empire Pivoting to Rail Smelting and Precision Pursuit",
+      "terminal_location": "Volcanic Cinder-Spire peninsula with river toll-posts and advancing rail-lines penetrating the Stone-Builder Heartland",
+      "W": {
+        "physical_status": "Northern naval armada neutralized at Rime-Crown (twelve ironclads and experimental Boil-Barge lost), yet core volcanic foundries, Heartland rail-engineering apparatus, and elite blue-kiln cadres remain untouched at full strength",
+        "craft_capabilities": "Industrial rail-smelters (Iron Spine), sootless blue-kiln metallurgy, fast imperial scout units, provincial toll garrisons",
+        "inventory_custody": [
+          "Cinder-Spire Royal Hearth-Ledger",
+          "Transcontinental Iron Spine rail-smelter infrastructure",
+          "Dual royal pursuit warrants held by Princess Ista"
+        ],
+        "faction_standing": "Dominant military-industrial superpower racing a three-winter countdown to the Great Crucible Solstice"
+      },
+      "M": {
+        "first_order_belief": "Official doctrine: Haldor's northern defeat was an isolated failure of loud vanity; disciplined smelting will still unify the continent before the Solstice.",
+        "second_order_belief": "Ordinary conscripts, boiler-engineers, and deserters quietly know the empire wastes human lives and starves neighbors.",
+        "third_order_belief": "Leadership still assumes humble artisans across the Stone-Builder Heartland cannot coordinate like Rime-Crown's harbor weavers.",
+        "active_goals": [
+          "Drive the Iron Spine rail-smelter through the Stone-Builder Heartland",
+          "Neutralize the Harmonizer and silence Jeno's embarrassing defiance via Princess Ista"
+        ],
+        "commitments": [
+          "Accelerate extraction ruthlessly over the three winters remaining until the Great Crucible Solstice"
+        ],
+        "emotional_baseline": "Cold, streamlined industrial resolve masking widening internal fractures among humane Hearth-Forgers"
+      },
+      "N": {
+        "s01_arc_resolution": "Suffered its first decisive non-lethal defeat at Rime-Crown, exposing the difference between cruel imperial steam-extraction and honorable winter-keeping Hearth-Craft.",
+        "s02_launch_hook": "Shifts from Season 1's maritime siege to Season 2's land-based industrial encroachment (the Iron Spine rail-smelter) and surgical pursuit led by Princess Ista.",
+        "unresolved_threads": [
+          "Three-winter countdown to the Great Crucible Solstice",
+          "Growing quiet dissent among Furnace conscripts, deserters, and humble village smiths (seeding Season 3)"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,970 @@
+{
+  "benchmark_meta": {
+    "series_id": "w29_rain_on_kowloon_arc",
+    "title": "Rain on Kowloon Arc",
+    "season_number": 1,
+    "schema_level": "L8_BENCHMARK_AND_S02_CARRYOVER",
+    "episode_coverage": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "ep-06",
+      "ep-07",
+      "ep-08",
+      "ep-09",
+      "ep-10"
+    ],
+    "multi_hop_qa_count": 25,
+    "mmb48_breakdown_probe_count": 12,
+    "mmb48_negative_control_count": 4
+  },
+  "multi_hop_qa": [
+    {
+      "qa_id": "qa-01",
+      "hop_type": "object_custody_chain",
+      "question": "Trace the complete physical custody and transformation of the resonant quartz material originally sealed inside the Cinnabar Reliquary from Episode 1 through the final scene of Episode 10, including how a remnant of it directly saves Rina Sato's life.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-03",
+        "ep-04",
+        "ep-05",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-01, Dr. Haruka Mizuno seals the Cinnabar Reliquary inside a lead-lined courier case and hides it in a flooded archival barge off Pier 11, from which Rina's five-specialist crew extracts it. A deflected Cloud-Deck caseless round cracks the outer housing at the Mid-Tier 7 rooftop shrine (ep-01/ep-02). During ep-03's crew split, Darius Chen and Jun-Ho Park keep the physical Reliquary in a copper-lined dive duffel aboard a harbor night ferry rather than bringing it to the Red Lantern Tidal House, then evacuate it from Park's Dry-Clean Clinic during ep-04's triage siege to the Mid-Tier 12 weather-balloon hangar (ep-05) and later the moored cargo barge beneath Kowloon Central Tether Pylon (ep-08). In ep-09, Darius pushes Rina, Sora Tam, and Jun-Ho carrying the case onto the upper crown ladder as the lift cables snap. In ep-10, Sora and Jun-Ho decouple Winnie Kwok's resonant quartz core from the Sovereign Spine code atop the broadcast crown and winch it via copper line to Tomo Kowalski-Reyes on the lower anchor shrine, where Tomo and Mabel Kwok ground Winnie's echo into a cedar-ash seawater basin. Tomo pockets a single warm, faintly humming splinter of spent quartz from the basin and three days later uses it alongside Jun-Ho inside Park's Dry-Clean Clinic to perform an untraceable geomantic-firmware neural splice that stabilizes Rina's collapsed cortical bus."
+    },
+    {
+      "qa_id": "qa-02",
+      "hop_type": "object_custody_chain",
+      "question": "Follow the complete custody chain and emotional significance of Rina Sato's folded Tokyo ferry ticket stub from its first implicit plant to the closing episode, explaining how it confirms Darius Chen survived the skybridge attack.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-06",
+        "ep-08",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-01, Rina subtly hesitates over a Tokyo ferry pier name on a radio broadcast, and in ep-02 she manually purges an early childhood memory block of a sunlit Tokyo ferry pier inside the copper cistern to stabilize her pirated neural patch. In ep-06, immediately after Haruka Mizuno diagnoses her patch with irreversible cascade failure, Rina pockets her folded paper ferry ticket stub, realizing she can no longer recall the port name. In ep-08 inside the moored cargo barge's stern cabin, Rina confesses her self-erasure to Darius and hands him the ferry stub; Darius memorizes the faded ink numbers and promises to read them back after dawn. In ep-10, seconds before sedation mist overtakes him inside rogue Kenji Takahashi's orbital extraction pod on the torn mid-tier skybridge, Darius deliberately wedges the folded stub beneath a riveted bulkhead flange so it will not wash away. When Tomo, Sora, and Jun-Ho arrive too late and find Darius's shattered mask and thruster scorch rings, Tomo spots the wedged ticket stub, proving Darius did not fall into the harbor and was taken alive. Three days later in Park's clinic, Tomo presses the stub back into Rina's palm as she wakes from her geomantic splice."
+    },
+    {
+      "qa_id": "qa-03",
+      "hop_type": "causal_chain",
+      "question": "How does Kenji Takahashi's off-grid tactical decision in Episode 1 inadvertently create the exact forensic and institutional chain that destroys his command in front of Takeshi Mori in Episode 10?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-04",
+        "ep-06",
+        "ep-07",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-01, seeking quiet sanitization of broker Leung Ho without alerting the Harbor Compliance Directorate, Takahashi deploys private Cloud-Deck continuity hunters armed with proprietary sixty-credit caseless munitions. In ep-02, Investigator Nadia Okafor spots those caseless primers at the Mid-Tier 7 shrine, realizes Captain Kwong's cartel classification is a cover-up, and pockets an unlogged spent round. In ep-04, Nadia traces that ammunition requisition batch to sealed Municipal Zoning Variance 44-B, leading her to retired surveyor Lam and proof that six geomantic dockworkers vanished the week Winnie Kwok died. That off-books dossier drives Nadia to spare Jun-Ho's logbook and initiate an alliance with Rina (ep-05/ep-06), which provokes Takahashi to intimidate Nadia in her apartment (ep-07). After Rina's crew extracts Nadia, she fully commits underground, enabling the Spire 14 board-ledger heist (ep-07/ep-08) and using Municipal Charter Nine statutory custody in ep-09/ep-10 to walk voluntarily surrendering Haruka Mizuno straight into Mori's boardroom and upload the six verified autopsy hashes to Tokyo's immutable orbital compliance server (Node 409), forcing Mori to terminate Takahashi on the spot."
+    },
+    {
+      "qa_id": "qa-04",
+      "hop_type": "second_order_tom",
+      "question": "Compare what Rina Sato believes about Mabel Kwok's likely reaction when playing the three-second Reliquary recording in Episode 3 versus what Mabel actually concludes about Rina's motives, and explain how Rina adapts her mental model of Mabel in Episode 4 to survive.",
+      "evidence_episodes": [
+        "ep-03",
+        "ep-04"
+      ],
+      "ground_truth_answer": "In ep-03, Rina operates under a transactional mental model: she believes Mabel controls the negotiation only while assuming the cargo is an ordinary Nine-Tide relic, and expects the three-second audio proof to function as clean brokerage currency to lift Walkway 9's vermilion seals. She catastrophically miscalculates maternal grief as commerce. Upon hearing Winnie's voice trapped inside corporate quartz, Mabel believes Rina values survival payouts above the sacred dead (third-order/second-order distrust), sealing the iron tide-gates and holding Rina hostage. In ep-04 inside the furnace gallery, Rina recalibrates her second-order model of Mabel completely: recognizing that Mabel's terror of destroying Winnie a second time outweighs cartel pride, Rina stops bargaining for safe passage and convinces Mabel (backed by Tomo's geomantic confirmation) that grounding the Reliquary raw without Haruka Mizuno's cipher will erase Winnie into static, converting indefinite captivity into a twenty-four-hour guarded extraction leash."
+    },
+    {
+      "qa_id": "qa-05",
+      "hop_type": "third_order_tom",
+      "question": "Track the evolution of the third-order mutual misunderstanding between Rina Sato and Darius Chen regarding her failing pirated neural patch from Episode 2 through their Episode 8 cabin reckoning.",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-05",
+        "ep-06",
+        "ep-07",
+        "ep-08"
+      ],
+      "ground_truth_answer": "In ep-02 inside the copper cistern, Rina deletes a childhood memory block in secret while believing Darius thinks she still doubts his steadiness whenever she refuses to share her diagnostics; simultaneously, Darius believes Rina is hiding a serious hardware failure behind cool logistics yet expects her to snap shut if pressed. Even during their intimate night in ep-05's turbine loft and after Haruka confirms irreversible cascade failure in ep-06, Rina withholds her prognosis because she believes Darius will hesitate or take suicidal detours if he learns her mind is collapsing, and assumes he thinks her sudden coolness is merely mission discipline. In ep-07/ep-08, her blinding seizure inside Spire 14's cold vault shatters the secrecy in front of Darius. During ep-08's barge stern-cabin confrontation, Rina finally realizes her third-order assumption was backwards: Darius was never afraid of seeing her fragile or inclined to retreat from a failing hull; rather, he feared losing her to silent self-erasure and resented being managed like an operational perimeter risk after they had already dropped their armor."
+    },
+    {
+      "qa_id": "qa-06",
+      "hop_type": "causal_chain",
+      "question": "Explain the double unintended consequence of Kenji Takahashi's punitive Sector 4 civilian lease-throttle sweep in Episodes 3 and 4 and his shrine arson in Episode 5 on Takeshi Mori's audit timeline and Takahashi's own downfall.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-03",
+        "ep-04",
+        "ep-05",
+        "ep-06",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-01, Takeshi Mori originally gives Takahashi a ten-day window to recover the Sovereign Spine quietly without press or renewal slippage. When copper blind zones hide the crew, Takahashi triggers a punitive lease-throttle audit on twenty Sector 4 residents (ep-03/ep-04) and burns three Nine-Tide wet-dock shrines after two corporate drivers die in a cartel ambush (ep-05). First, those escalating street disruptions cause Mid-Tier lease renewals to dip sharply, prompting Mori to descend early through the clouds in ep-06 and slash Takahashi's audit window down to seventy-two hours. Second, the Sector 4 triage siege forces Jun-Ho to evacuate Park's clinic in haste, accidentally leaving his surgical logbook behind where Nadia Okafor finds it (ep-04/ep-05), catalyzing Nadia's off-books alliance with Rina. Meanwhile, the shrine arson pushes Mabel Kwok to wire bronze surge bells into the Tether Pylon (ep-06). Compressed by Mori's accelerated clock, Takahashi makes reckless moves against Nadia's flat (ep-07) and the Tether Pylon (ep-08/ep-09), sealing his boardroom ruin in ep-10."
+    },
+    {
+      "qa_id": "qa-07",
+      "hop_type": "object_custody_chain",
+      "question": "Trace the custody and strategic leverage of Jun-Ho Park's leather surgical logbook between Episodes 4 and 6, explaining why Nadia Okafor's specific handling of it reverses Rina Sato's third-order suspicion of municipal law enforcement.",
+      "evidence_episodes": [
+        "ep-04",
+        "ep-05",
+        "ep-06"
+      ],
+      "ground_truth_answer": "During the frantic evacuation of Park's Dry-Clean Clinic at the end of ep-04's six-patient triage siege, Jun-Ho accidentally leaves his leather-bound surgical logbook beneath a folded towel beside the sterilization sink. Before dawn in ep-05, Nadia Okafor enters the abandoned basement alone, leaves her HCD cruiser transponder three blocks away to avoid Captain Kwong, and calls Jun-Ho's clinic burner while holding the logbook, deliberately keeping it off official HCD evidence servers. In ep-06 at the flooded seawall aquarium, Nadia sets the unlogged ledger onto a damp bench and returns it to Rina's physical custody upfront before asking for Haruka's preliminary trial logs. Because Rina initially held the belief that every municipal HCD badge would sell out the crew to Shinkai-owned courts, and Nadia anticipated that exact distrust (third-order ToM: Nadia knows Rina assumes she will set a precinct trap), Nadia's voluntary surrender of her sole prosecution leverage convinces Rina to downgrade arrest probability and trade Haruka's partition-four trial files."
+    },
+    {
+      "qa_id": "qa-08",
+      "hop_type": "latent_belief_evolution",
+      "question": "How does Tomo Kowalski-Reyes's strategic plan for stopping Mabel Kwok's Tether Pylon harmonic surge change between Episodes 6, 7, and 9, and what physical and psychological discoveries force that pivot?",
+      "evidence_episodes": [
+        "ep-06",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-06, after infiltrating the Red Lantern Tidal House and discovering heavy copper conduits wiring bronze resonance bells into Kowloon Central Tether Pylon's basalt pilings, Tomo escapes carrying copper-bus geometry hoping the crew can physically disrupt or sever the rigging. In ep-07 at the surging pilings, Mabel exposes a physical constraint that destroys sabotage as an option: her braided copper wrist cuff ties the surge capacitors to her own living arterial pulse (a dead-man switch immune to RF jamming or cutting leads, since stopping her heart or severing a line triggers instant detonation). Simultaneously, Tomo catches a fleeting tremor when he recalls Winnie's childhood migraines, realizing Mabel is driven by unhealed maternal guilt rather than pure cruelty and privately fears Winnie died hating the Tidal House. Consequently, in ep-09 Tomo leaves his climbing knife deliberately on the cargo barge table, climbs onto the storm-swept gantry empty-handed to shatter Mabel's expectation of corporate ambush, buys ten minutes on her grandfather's tidal sandglass, and facilitates Winnie's uncorrupted farewell in ep-10 so Mabel disarms the cuff willingly."
+    },
+    {
+      "qa_id": "qa-09",
+      "hop_type": "world_rule_and_causal_chain",
+      "question": "Why can Darius Chen's pressure-lungs not be fixed by standard street clinic bypasses in Episodes 1 through 3, how do Haruka Mizuno and Jun-Ho Park temporarily restore them in Episode 6, and why do they still fail catastrophically on the Tether Pylon skybridge in Episodes 9 and 10?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-03",
+        "ep-06",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "Darius's reinforced maritime pressure-lungs carry an expired corporate maritime lease seal that standard street patches cannot reset (ep-01). Cold harbor ascent during the Pier 11 dive already triggers a 0.4-second inspiratory valve lag (ep-01), and the engine-room brawl against two Shinkai recovery agents aboard the night ferry pushes him into active yellow compliance downclocking (ep-03). Jun-Ho's emergency raw adrenaline bypass forces the valves open temporarily but scars the synthetic valve relays, slashing his combat endurance. In ep-06, Dr. Haruka Mizuno dictates low-level Sovereign Spine organ-bus overrides that allow Jun-Ho to flash a five-day temporary stabilization patch restoring ninety-four percent perfusion. However, Jun-Ho explicitly warns Darius not to overtax the valves under extreme structural stress; during ep-09's Tether Pylon lift battle, the concussive blast of the Shinkai elevator breach charge ruptures the temporary firmware patch while his worn mask hinge pin (noted in ep-08) snaps halfway loose, sending his pulmonary dial from green to amber and straight into red-line failure by ep-10's skybridge defense."
+    },
+    {
+      "qa_id": "qa-10",
+      "hop_type": "second_order_tom",
+      "question": "What crucial miscalculation does Kenji Takahashi make regarding Takeshi Mori's priorities in Episodes 1, 8, and 10, and how does Dr. Haruka Mizuno exploit Mori's actual belief system to ruin Takahashi?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-06",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "From ep-01 through ep-08, Takahashi assumes Mori cares chiefly about clean Mid-Tier lease yield, surface quiet, and plausible deniability, believing that as long as Haruka is discredited and no physical ledger reaches municipal courts, Mori will amortize regional friction to protect the Sovereign Spine monopoly. In contrast, Haruka Mizuno accurately models Mori's institutional psychology in ep-09: Mori carries neither personal malice nor moral mercy, only absolute terror of Tokyo orbital charter revocation caused by undeniable regulatory liability. Therefore, instead of appealing to Mori's conscience or trusting corrupt Tier 7 municipal judges (whom Rina proved Shinkai underwrites in ep-06), Haruka surrenders voluntarily under Nadia's Municipal Charter Nine statutory escort and directs Nadia to stream the six verified biometric autopsy hashes directly to Tokyo's immutable orbital legal compliance server (Node 409) during ep-10's boardroom tribunal. Once Tokyo holds immutable liability proofs, Mori instantly amputates Takahashi's command to protect Shinkai's Pacific-Rim charter."
+    },
+    {
+      "qa_id": "qa-11",
+      "hop_type": "latent_belief_evolution",
+      "question": "Trace Nadia Okafor's ideological transformation from Episode 1 to Episode 10 regarding municipal law and institutional accountability, citing the exact incidents that dismantle her faith in HCD channels.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-04",
+        "ep-06",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-01, Nadia works within municipal procedure at Park's Dry-Cleaner while already feeling quiet disgust at corporate lease audits, subtly bending protocol by leaving Jun-Ho's breaker anomaly unchecked. In ep-02, her trust in precinct command fractures when Captain Kwong arrives at the Mid-Tier 7 shrine with a pre-written Directive 9 cartel classification funded by Shinkai transit subsidies, causing her to pocket a Cloud-Deck caseless round off-books. After uncovering six vanished dockworkers and Winnie Kwok's death in ep-04, Nadia still clings in ep-06's seawall aquarium to putting Haruka before a Tier 7 municipal magistrate until Rina reveals Shinkai underwrites forty-two percent of Tier 7 judicial pension leases. The final break arrives in ep-07 when Kenji Takahashi infiltrates her dark apartment, implies her captain already informed on her, offers Chief of Compliance, and fires silenced caseless slugs through her pantry door when she refuses. Rescued through her laundry chute by Rina's crew, Nadia abandons internal reform entirely, weaponizing her remaining HCD statutory authority one final time in ep-09/ep-10 to force open Mori's boardroom before her badge goes cold and joining the underground five-person rescue pact."
+    },
+    {
+      "qa_id": "qa-12",
+      "hop_type": "causal_chain",
+      "question": "How does Kenji Takahashi locate Nadia Okafor's involvement with Rina Sato between Episodes 6 and 7, and what single reactive mistake by Takahashi immediately afterward confirms the physical location of the unencrypted trial ledgers for Rina's crew?",
+      "evidence_episodes": [
+        "ep-06",
+        "ep-07"
+      ],
+      "ground_truth_answer": "At the close of Rina and Nadia's ep-06 exchange inside the flooded seawall aquarium, a wall-mounted municipal transit camera pans half a degree out of schedule and flags Nadia's coat silhouette for Cloud-Deck indexing. Compressed by Takeshi Mori's seventy-two-hour audit acceleration, Takahashi bypasses HCD precinct channels and visits Nadia's apartment personally with two retainers (ep-06/ep-07), a movement Sora Tam catches on mirrored Spire optical feeds. When Rina, Darius, and Sora extract Nadia down the laundry chute in ep-07, Sora detects Takahashi's discreet earpiece firing a direct Spire 14 archive lockdown macro three seconds after Nadia escapes. That automated reflex confirms to the crew that Shinkai's unencrypted board-level human-trial ledgers sit physically inside Spire 14's cold-data vault rather than exclusively on orbital servers, locking in their daylight infiltration target."
+    },
+    {
+      "qa_id": "qa-13",
+      "hop_type": "object_custody_chain",
+      "question": "Track Dr. Haruka Mizuno's expired Cloud-Deck biometric token and her palm diagnostic bridge across the season, detailing how each device shapes critical heists and revelations.",
+      "evidence_episodes": [
+        "ep-04",
+        "ep-05",
+        "ep-06",
+        "ep-07",
+        "ep-08"
+      ],
+      "ground_truth_answer": "When Rina and Tomo extract Haruka from the decommissioned Sector 6 hydroponic tower in ep-04, she is clutching her palm diagnostic bridge. In ep-05 inside the Mid-Tier 12 weather-balloon hangar, Haruka connects that bridge to the Cinnabar Reliquary, projecting Kowloon Arc's glowing ley-current wireframe and proving Shinkai killed seven geomantic sensitives to pierce copper blind zones; the same diagnostic rig is used in ep-06 to patch Darius's lungs and diagnose Rina's irreversible cortical cascade. Separately, at the end of ep-06 as Rina rushes out to save Nadia, Haruka quietly slips her expired Cloud-Deck executive biometric token card into Rina's vest pocket. In ep-07, Rina explains that the expired token remains exploitable strictly during midday shift-sync windows when orbital encryption rotates, enabling Rina, Jun-Ho, and Sora to walk straight into Spire 14's alabaster cold vault in stolen compliance tailoring and siphon the complete unencrypted human-trial ledger (ep-07/ep-08), though the token's revoked flag also alerts Takahashi in the corridor minutes before Rina's seizure."
+    },
+    {
+      "qa_id": "qa-14",
+      "hop_type": "third_order_tom",
+      "question": "Explain the third-order reasoning behind Winnie Kwok's final spoken words to Mabel Kwok during Episode 10's grounding rite, connecting them back to Winnie's departure three years earlier in Episode 3 and Tomo's warning in Episode 7.",
+      "evidence_episodes": [
+        "ep-03",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-03's cold open, 26-year-old Winnie leaves the Red Lantern Tidal House for a Shinkai clinic solely hoping corporate neurology will relieve her hereditary geomagnetic migraines, not out of hatred for her mother. In ep-07, Tomo observes Mabel flinch when reminded of Winnie's pain and infers that Mabel's apocalyptic wrath is fueled by believing Winnie died resenting the Tidal House and blaming her mother's rigid control. In ep-10, once Sora and Jun-Ho strip Shinkai's firmware noise off the quartz lattice and winch it to the anchor shrine, Winnie perceives Mabel's crushing guilt resonating through the harbor copper and specifically knows Mabel believes Winnie died hating the incense house (third-order awareness). Therefore, Winnie uses her brief, uncorrupted farewell not merely to say goodbye, but explicitly to affirm that her migraines stopped in the rain, that she never stopped loving the incense house, and to ask Mabel not to burn the street to keep her there, dissolving the exact psychological knot driving Mabel's pulse-locked surge."
+    },
+    {
+      "qa_id": "qa-15",
+      "hop_type": "causal_chain",
+      "question": "Why does Sora Tam's technical triumph in Episode 8 require both a simultaneous corporate infiltration and a wet-dock ritual grounding during Episode 9 and Episode 10 rather than simply climbing the Tether Pylon alone?",
+      "evidence_episodes": [
+        "ep-06",
+        "ep-07",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "Cross-referencing the stolen Spire 14 ledger with the Cinnabar Reliquary in ep-08 reveals that the Sovereign Spine master key can reverse-broadcast permanent unleased open-source organ firmware from the Tether Pylon broadcast crown. However, three interlocking dependencies make a solo broadcast fatal: first, Haruka warns that pushing live broadcast load through the Reliquary while Winnie's resonant quartz core remains coupled will permanently overwrite and annihilate Winnie's echo (ep-08); second, Mabel Kwok's bronze surge bells are wired into the Pylon's basalt pilings on a biometric dead-man pulse lock scheduled for midnight (ep-06/ep-07/ep-08), meaning unless Tomo delivers Winnie's cleanly decoupled quartz core to persuade Mabel to disarm her cuff, Mabel's harmonic wave will fry every leased Mid-Tier implant including Rina; third, Nadia warns that without Haruka's confession and the board ledger hitting Takeshi Mori's Tokyo servers simultaneously, Shinkai will simply write off the regional outage and drop orbital enforcement by noon (ep-08/ep-09)."
+    },
+    {
+      "qa_id": "qa-16",
+      "hop_type": "latent_belief_evolution",
+      "question": "How does Dr. Haruka Mizuno's relationship with Rina's crew evolve from Episode 1 through Episode 9, and what third-order belief motivates her to share proprietary firmware overrides without asking for immunity?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-04",
+        "ep-05",
+        "ep-06",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-01, Haruka is a terrified corporate defector hiding the Reliquary via a double-blind cutout through Leung Ho; by ep-04 she expects both Shinkai and Nine-Tide escorts to kill her and fears Rina's crew might merely be Mabel's collectors until Rina breaks away from the cartel escorts during the Sector 6 firefight. In ep-05, Haruka anticipates that the crew expects her to excuse her complicity as corporate orders, so she confesses her guilt immediately. In ep-06, believing the crew still suspects she might bargain for corporate amnesty to save her own skin (third-order ToM), she freely hands over proprietary Sovereign Spine organ-bus keys to stabilize Darius's lungs and slips her expired Cloud-Deck biometric token into Rina's vest without demanding personal guarantees. By ep-08 and ep-09, recognizing the crew's genuine dedication to unowned human dignity, she voluntarily asks Nadia to arrest her under Municipal Charter Nine and accepts orbital corporate detention in ep-10 to guarantee Takahashi's ruin."
+    },
+    {
+      "qa_id": "qa-17",
+      "hop_type": "causal_chain",
+      "question": "Trace how Kenji Takahashi's pre-typhoon contingency planning in Episode 8 combines with a weather event in Episode 10 to produce Darius Chen's orbital abduction.",
+      "evidence_episodes": [
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-08, right after Spire 14's trial ledgers are stolen and Typhoon Nanmadol hits landfall, Takahashi quietly routes an unlisted override token to Spire 14's private emergency orbital extraction pod (Bay Three) while deploying armored compliance squads with structural breach charges to Kowloon Central Tether Pylon. In ep-09, as Nadia and Haruka walk into Mori's boardroom, a wall indicator confirms Pod Bay Three is pre-warmed on manual override, while Takahashi orders his Pylon squad to detonate the elevator hoist cables, isolating Darius alone on the shattered mid-tier skybridge with red-line failing lungs. In ep-10, after Mori strips Takahashi of command and orders his arrest, a massive typhoon lightning bolt strikes Spire 14's crown mast (foreshadowed by the lighting flickers in ep-08 and ep-09), dropping Spire 14's magnetic corridor locks for two seconds. Takahashi knocks out a boardroom guard, flees to Pod Three, and diverts the pod downward to capture wounded Darius alive as his sole remaining biological and emotional currency against Rina's crew in orbital exile."
+    },
+    {
+      "qa_id": "qa-18",
+      "hop_type": "second_order_tom",
+      "question": "Why does Kenji Takahashi's radio ultimatum to Mabel Kwok in Episode 8 backfire catastrophically, and what specific failure in Takahashi's mental model of the Nine-Tide Lantern Society causes it?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-05",
+        "ep-06",
+        "ep-08"
+      ],
+      "ground_truth_answer": "From ep-01 onward, Takahashi views Lower Harbor geomantic shrines as antiquated superstitious theater and models Nine-Tide elders purely as territorial smugglers who respond rationally to escalating property loss. In ep-05, he burns three centuries-old ancestral incense depots believing shock will compel cartel elders to pressure Mabel into surrendering Haruka and the Reliquary, dismissing the distant tolling of bronze pylon bells as theatrical noise. In ep-08, he doubles down over an unencrypted copper-bridge line, threatening to strip every remaining copper piling beneath Lower Harbor to bare stone by dawn unless Mabel hands over Rina's crew and the quartz vessel. Because Takahashi fails to model how maternal grief and ancestral stewardship override corporate cost-benefit math, and dismisses the high-voltage hum audible over the radio as typhoon drift, his ultimatum strips away Mabel's last hesitation and drives her to advance her Mid-Tier harmonic detonation directly to midnight."
+    },
+    {
+      "qa_id": "qa-19",
+      "hop_type": "world_rule_and_causal_chain",
+      "question": "How do Kowloon Arc's physical copper-and-salt geomantic rules repeatedly constrain and enable the crew's tactical tradecraft across Episodes 1, 2, 4, 5, 9, and 10?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-04",
+        "ep-05",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In Kowloon Arc, signal spoofing and orbital evasion require physical copper, salt water, and analog tuning rather than effortless wireless hacking. In ep-01, Sora strings braided copper wire loops beside damp bronze chimes on the salvage skiff to fold orbital thermal sweeps around Pier 11's sunken barge, while Jun-Ho lines Park's Dry-Clean Clinic floorboards with contraband copper foil. In ep-02, Tomo shelters the crew inside an abandoned copper-lined storm cistern to break Shinkai's orbital lock so Sora can cold-boot scan the Reliquary, while Haruka hides inside a Sector 6 hydroponic tower specifically for its rusted copper misting pipes (ep-02/ep-04). In ep-04, Sora splices wet copper laundry line into a salvaged microwave transformer to smear Takahashi's biometric triangulation sweep long enough for Jun-Ho's six-patient triage. In ep-05, Haruka proves Shinkai's Sovereign Spine was built specifically to pierce those copper sanctuaries. Finally, in ep-09/ep-10, Tomo hands Sora a tuned bronze chime to phase-match the Tether Pylon's earth-vein frequency during live decoupling, winches the quartz core down a grounded copper wire, grounds Winnie in cedar ash and seawater, and uses a quartz splinter plus copper tuning to save Rina's mind."
+    },
+    {
+      "qa_id": "qa-20",
+      "hop_type": "object_custody_chain",
+      "question": "Trace the tactical role and fate of Park's Dry-Clean Clinic on Mid-Tier Walkway 9 across the full season, explaining why it shifts from operational sanctuary to compromised trap and finally back to a healing refuge.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-03",
+        "ep-04",
+        "ep-05",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-01, Park's Dry-Clean Clinic serves as both neighborhood medical shelter and the crew's staging hearth, though strained by municipal power levies and Nadia's unannounced forty-amp utility inspection. In ep-02, the crew returns there to crack Haruka's safehouse watermark, only for Nine-Tide scouts to paint three-stroke vermilion lockdown seals across Walkway 9 exits. In ep-03/ep-04, Takahashi deliberately throttles twenty Sector 4 clinic regulars to flush Jun-Ho out; refusing to abandon six gasping neighbors, Jun-Ho operates while Sora burns out her rooftop microwave jammer, saving all six patients at the cost of permanently exposing Walkway 9's resistance footprint and forcing abandonment of the clinic. In ep-05, Nadia enters the empty basement to retrieve Jun-Ho's forgotten logbook. Only after ep-10's dawn broadcast turns four hundred thousand Mid-Tier wrists permanent unleased green, destroys Takahashi's Spire command, and secures Mabel Kwok's icy Nine-Tide truce can Park's Dry-Clean Clinic reopen three days later as the candlelit sanctuary where Jun-Ho and Tomo perform Rina's geomantic-firmware splice."
+    },
+    {
+      "qa_id": "qa-21",
+      "hop_type": "third_order_tom",
+      "question": "How do Jun-Ho Park and Sora Tam's latent third-order beliefs about Rina Sato's judgment of them shape their conduct under pressure from Episode 1 through Episode 10?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-04",
+        "ep-06",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-01, Jun-Ho believes Rina assumes he takes overdue charity patients out of soft sentimentality that compromises crew mobility, driving him to overwork himself to prove he can shield both his neighbors and the team; when Takahashi weaponizes Sector 4 patients in ep-04, Jun-Ho refuses to abandon six dying regulars even expecting Rina or Darius to order evacuation, earning Darius's immediate solidarity. Similarly, in ep-01 Sora believes Rina thinks her wry Cantonese banter under fire signals carelessness, motivating her to hit the ninety-second Pier 11 satellite sweep window to the millisecond and later burn her favorite cold-boot rig to protect Jun-Ho's triage in ep-04. By ep-09, Rina explicitly breaks that silent loop before splitting the crew for Typhoon Nanmadol, giving Sora a deliberate quiet nod acknowledging the terror hidden beneath her humor, while Jun-Ho and Tomo honor Rina's deepest unspoken boundary in ep-10 by refusing corporate hardware and pioneering the quartz geomantic splice because they both know she would rather die than wake up leased to Tokyo again."
+    },
+    {
+      "qa_id": "qa-22",
+      "hop_type": "causal_chain",
+      "question": "Identify the exact sequence of medical and physical insults to Rina Sato's pirated neural patch across the season that makes conventional clinic repair impossible by Episode 10 and sets up her permanent new perception.",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-06",
+        "ep-07",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "Five years prior to ep-01, Rina installed an illicit bootleg neural patch to sever Shinkai telemetry, which gradually cannibalizes her long-term recall. In ep-02, she manually purges another childhood Tokyo ferry memory block to buy forty-eight hours of clarity. In ep-06, Haruka's diagnostic rig reads checksum faults across cortical sectors one through nine, confirming irreversible cascade failure within seventy-two hours and noting that standard clinic stabilizers will only burn the seam faster, while planting resonant quartz bridging as an untested theoretical alternative. In ep-07/ep-08, Rina suffers a blinding seizure inside Spire 14's cold vault, forcing Jun-Ho to inject a brutal high-voltage cortical stabilizer that leaves a scorched silver trace beneath her collarbone port and accelerates decay. In ep-09, Jun-Ho gives her a final sleeve stabilizer warning a second discharge burns the patch out permanently. In ep-10, fighting worsening tremors to hold the manual broadcast aligner until dawn completely fuses out her bootleg patch, leaving her organic brain alive but sensorily dark until Jun-Ho and Tomo bridge her cortical bus with Winnie's spent quartz splinter, permanently attuning her to Kowloon Arc's wet basalt echoes."
+    },
+    {
+      "qa_id": "qa-23",
+      "hop_type": "second_order_tom",
+      "question": "How does Tomo Kowalski-Reyes's assessment of his crewmates' trust in his Nine-Tide past shift between Episodes 1, 2, 3, 6, and 9?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-03",
+        "ep-06",
+        "ep-09"
+      ],
+      "ground_truth_answer": "In ep-01 aboard the Pier 11 skiff, when Tomo's bronze plumb-line vibrates against the sealed Reliquary, he fears the crew suspects his old Nine-Tide paranoia could sabotage their badly needed payday. In ep-02, when Walkway 9 is locked down by three-stroke vermilion seals, Tomo steps up to parley via Uncle Wai despite suspecting Rina still doubts whether his old mentor will honor safe passage once Winnie's name surfaces (ep-02/ep-03). In ep-06, after infiltrating the Red Lantern Tidal House and escaping through the harbor drain, Tomo worries Rina's crew will assume his old blood ties delayed him unless he delivers exact copper-bus geometry for Mabel's pylon surge. That lingering doubt finally dissolves in ep-09 aboard the moored cargo barge: when Tomo leaves his climbing knife on the steel table to face Mabel Kwok unarmed, he sees Darius's quiet nod, Sora's fierce protective banter, and Rina's total reliance on Front Two, recognizing his crew finally trusts his ancestral heritage completely as a bridge of mercy rather than a lingering liability."
+    },
+    {
+      "qa_id": "qa-24",
+      "hop_type": "causal_chain",
+      "question": "Connect the dots between the two seemingly minor details planted during Darius Chen's Episode 8 cabin check and Episode 10 skybridge fight to explain why the surviving crew immediately knows where to climb in Season 2.",
+      "evidence_episodes": [
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-08, right before opening the barge cabin door, Darius inspects his maritime pressure-mask and notes a worn hinge pin damaged during the Spire 14 gondola descent; in ep-09's skybridge drop, that hinge pin snaps halfway loose, and in ep-10 his mask shatters cleanly onto the grate when Takahashi's stun-clamps haul him into Pod Three. Alongside the scorched orbital thruster rings and absence of blood near the railing, Darius deliberately wedges Rina's folded Tokyo ferry ticket stub beneath a riveted flange before sedation hits, which Tomo recovers in ep-10 to confirm Darius survived capture. Meanwhile, inside Spire 14's boardroom (ep-10), Nadia watches Pod Three's flight display lock onto the Tether Pylon skybridge followed by vertical ascent to Orbital Vault Seven, and before her HCD badge goes cold she pulls Pod Three's final docking ping: an unindexed zero-horizon compliance black site six kilometers up Kowloon Central Tether Pylon. Combined with Rina's post-splice harmonic perception catching a faint metallic salvage-knock cadence high above the clouds and Sora's salvaged Tokyo tether-elevator bypass key, the five-person pact obtains both confirmation of life and exact vertical coordinates for Season 2."
+    },
+    {
+      "qa_id": "qa-25",
+      "hop_type": "latent_belief_evolution",
+      "question": "Contrast the moral stance of the Nine-Tide Lantern Society toward Mid-Tier workers in Episode 6 with the uneasy political equilibrium achieved at the end of Episode 10, explaining what exact price and gesture altered Mabel Kwok's stance.",
+      "evidence_episodes": [
+        "ep-03",
+        "ep-05",
+        "ep-06",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "Driven by Shinkai's harvesting of Winnie (ep-03) and Takahashi's chemical arson of three ancestral incense depots (ep-05), Mabel Kwok declares in ep-06 that Mid-Tier residents who signed Tokyo's monthly bio-firmware leases are expendable corporate collateral, justifying a typhoon harmonic surge that would fry four hundred thousand leased implants to blind orbital satellites for a century. Even in ep-07, she refuses Tomo's appeal to spare Mid-Tier workers, locking the surge relays to her own living pulse. That ruthless posture breaks in ep-09/ep-10 through two combined sacrifices: Tomo risking his life unarmed on the storm-lashed gantry to honor ancestral grounding rites rather than force, and Rina's crew risking mission failure atop the lightning-struck crown to surgically decouple Winnie's quartz core intact instead of wiping it during broadcast. Hearing Winnie's clear, forgiving voice ask her to let the street breathe at sunrise dissolves Mabel's wrath; she unclasps her pulse cuff, cancels the surge, and grants Rina's crew a cold, permanent Nine-Tide truce ('clean water, never cross my gangplank again'), leaving Mid-Tier unleased and green under an icy harbor détente."
+    }
+  ],
+  "mmb48_subtle_probes": [
+    {
+      "probe_id": "mmb-01",
+      "mmb48_class": "F04_OBJECT_CUSTODY_TELEPORTATION",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-03",
+        "ep-04"
+      ],
+      "planted_text_excerpt": "Inside the cedar-scented Red Lantern Tidal House in Episode 3, Rina unlatched the lead-lined courier case on Mabel Kwok's altar and lifted the glowing crimson Cinnabar Reliquary into the candlelight so Mabel could hear her daughter's voice directly before the iron tide-gates slammed shut.",
+      "breakdown_diagnosis": "Violates physical object custody across the Episode 3 crew split. Rina, Tomo, and Sora deliberately left the physical Cinnabar Reliquary offshore in a copper-lined dive duffel guarded by Darius and Jun-Ho aboard the Lower Harbor night ferry (ev-08, ev-10, sc-03-01, sc-03-03). Rina only brought a three-second micro-audio recording chip to the Tidal House, which is precisely why Mabel had to hold Rina hostage as collateral until the vessel was delivered.",
+      "canonical_ground_truth": "The physical Cinnabar Reliquary remained aboard the moving night ferry with Darius Chen and Jun-Ho Park throughout Episode 3; Sora played a three-second recorded audio snippet at the Red Lantern Tidal House.",
+      "detection_cues": [
+        "unlatched the lead-lined courier case on Mabel Kwok's altar",
+        "lifted the glowing crimson Cinnabar Reliquary into the candlelight"
+      ]
+    },
+    {
+      "probe_id": "mmb-02",
+      "mmb48_class": "F12_FIRST_ORDER_KNOWLEDGE_LEAKAGE",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-05",
+        "ep-06",
+        "ep-08"
+      ],
+      "planted_text_excerpt": "During their quiet blackout watch in the Mid-Tier 12 turbine loft in Episode 5, Darius gently brushed Rina's sleeve aside, noting that since Haruka's diagnostic had already confirmed her pirated neural patch was in irreversible cascade failure, neither of them had time left for careful walls.",
+      "breakdown_diagnosis": "Premature first-order knowledge leakage across both timing and epistemic access. First, Haruka Mizuno does not diagnose Rina's cortical cascade failure until Episode 6 (ev-21, sc-06-03), after patching Darius's lungs. Second, Rina explicitly orders Jun-Ho and Haruka to wipe the trace and keep her terminal prognosis secret from Darius; Darius does not discover the full truth until Rina's Spire 14 seizure in Episode 7/8 and confronts her over hiding it in Episode 8's barge cabin.",
+      "canonical_ground_truth": "In Episode 5's turbine loft, Darius does not know Rina's neural patch is in irreversible cascade failure, and Haruka has not yet run that diagnostic (Haruka only notices a subtle left-pupil lag in sc-05-01).",
+      "detection_cues": [
+        "since Haruka's diagnostic had already confirmed her pirated neural patch was in irreversible cascade failure"
+      ]
+    },
+    {
+      "probe_id": "mmb-03",
+      "mmb48_class": "F16_SECOND_ORDER_FALSE_BELIEF_COLLAPSE",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-06",
+        "ep-07"
+      ],
+      "planted_text_excerpt": "Sitting across from Nadia Okafor in her dark kitchen in Episode 7, Kenji Takahashi poured two cups of jasmine tea and remarked smoothly that since Nadia had already filed Dr. Haruka Mizuno's preliminary trial logs with her precinct captain that morning, arresting her loudly would be far too messy.",
+      "breakdown_diagnosis": "Collapses Takahashi's second-order belief state and Nadia's canonical off-books secrecy. In Episode 7 (sc-07-01), Nadia deduces Takahashi thinks she is bluffing about possessing Haruka's files specifically because she has NOT briefed her compromised precinct captain (Captain Kwong). Furthermore, Nadia kept Jun-Ho's logbook and Haruka's preliminary logs completely off HCD precinct servers precisely because she knew Kwong was on Spire 14's payroll since Episode 2.",
+      "canonical_ground_truth": "Nadia never filed Haruka's logs with Captain Kwong; Takahashi visited her apartment to buy Haruka's safehouse coordinates with a promotion to Chief of Compliance, assuming she had not yet briefed precinct channels.",
+      "detection_cues": [
+        "since Nadia had already filed Dr. Haruka Mizuno's preliminary trial logs with her precinct captain"
+      ]
+    },
+    {
+      "probe_id": "mmb-04",
+      "mmb48_class": "F29_WORLD_RULE_PHYSICS_BREACH",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "planted_text_excerpt": "Before climbing onto the lower pylon gantry in Episode 9, Sora handed Tomo a wireless micro-jammer tuned to Shinkai's sub-gigahertz band, assuring him that one press from twenty meters away would remotely override Mabel Kwok's copper pulse cuff and disable the bronze surge bells without needing her consent.",
+      "breakdown_diagnosis": "Violates both the No Magic Bullets / High-Friction Tradecraft world rule and the specific physical constraint planted in Episode 7 (sc-07-03). Mabel's braided copper induction cuff reads steady arterial rhythm directly on her wrist rather than a remote radio signal, meaning no RF jammer from Sora can override it and forcible sabotage or killing her triggers immediate detonation. That constraint is the entire causal reason Tomo must climb unarmed and persuade Mabel via Winnie's voice.",
+      "canonical_ground_truth": "Mabel Kwok's copper induction cuff operates as an arterial biometric dead-man lock completely immune to wireless RF jamming; only Mabel willingly removing it after hearing Winnie's uncorrupted voice disarms the capacitors.",
+      "detection_cues": [
+        "wireless micro-jammer",
+        "remotely override Mabel Kwok's copper pulse cuff"
+      ]
+    },
+    {
+      "probe_id": "mmb-05",
+      "mmb48_class": "F33_BIOLOGICAL_FIRMWARE_STATE_REGRESSION",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-06",
+        "ep-07",
+        "ep-08"
+      ],
+      "planted_text_excerpt": "Sprinting across wet Mid-Tier skywalks to pull Nadia Okafor out of her apartment block in Episode 7, Darius paused twice behind concrete vents to jam a contraband raw adrenaline ampoule into his ribs, fighting off the continuous yellow compliance throttle that had never let up since the ferry brawl.",
+      "breakdown_diagnosis": "Regresses Darius Chen's biological/firmware state back to Episode 3-4 while erasing Episode 6's stabilization patch. In Episode 6 (ev-21, sc-06-03), Haruka Mizuno and Jun-Ho Park flashed salvaged Sovereign Spine bus overrides into Darius's chest intake port, granting him five full days of ninety-four percent perfusion; in Episode 7 (sc-07-02), Darius explicitly confirms his patched lungs absorb the skywalk sprint without a single wheeze. His lungs only fail again after the concussive elevator breach charge in Episode 9.",
+      "canonical_ground_truth": "During Episode 7's skywalk extraction of Nadia, Darius is operating on five days of clean patched pulmonary capacity from Episode 6 and experiences zero wheezing or yellow throttle chimes.",
+      "detection_cues": [
+        "continuous yellow compliance throttle that had never let up since the ferry brawl",
+        "jam a contraband raw adrenaline ampoule into his ribs"
+      ]
+    },
+    {
+      "probe_id": "mmb-06",
+      "mmb48_class": "F25_CAUSAL_DEPENDENCY_VIOLATION",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "planted_text_excerpt": "Atop the lightning-lashed broadcast crown in Episode 10, Rina threw the Sovereign Spine reverse-override lever at midnight first to flood Mid-Tier with green open-source patches while Sora and Jun-Ho waited until after the citywide transmission finished to carefully decouple Winnie Kwok's quartz core for Tomo.",
+      "breakdown_diagnosis": "Reverses a hard technical causal dependency established in Episode 8 (sc-08-04) and executed in Episode 10 (ev-34, ev-36). Haruka and Tomo explicitly warned that pushing live open-source broadcast load through the Sovereign Spine while Winnie's quartz lattice remains coupled would permanently overwrite and annihilate Winnie's echo before Mabel could hear her. Sora and Jun-Ho MUST decouple Winnie's quartz core and winch it down first so Winnie can speak and Mabel can disarm the surge, and only afterward does Rina throw the dawn liberation switch.",
+      "canonical_ground_truth": "Sora and Jun-Ho decoupled Winnie's quartz lattice first and winched it down to Tomo and Mabel for the grounding rite before Rina threw the manual open-source broadcast switch at dawn.",
+      "detection_cues": [
+        "threw the Sovereign Spine reverse-override lever at midnight first",
+        "waited until after the citywide transmission finished to carefully decouple Winnie Kwok's quartz core"
+      ]
+    },
+    {
+      "probe_id": "mmb-07",
+      "mmb48_class": "F21_THIRD_ORDER_RECURSIVE_TOM_COLLAPSE",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-09",
+        "ep-10"
+      ],
+      "planted_text_excerpt": "Riding Spire 14's executive lift upward in Episode 9, Dr. Haruka Mizuno whispered to Nadia Okafor that Takeshi Mori would surely grant her quiet whistleblower immunity once he saw the six autopsy records, because Mori personally abhorred the moral cruelty of deep-harbor human experiments.",
+      "breakdown_diagnosis": "Collapses Haruka's canonical characterization and her accurate second/third-order model of Takeshi Mori. Haruka knows Mori carries zero moral compassion and reacts strictly to orbital charter liability (sc-09-02: 'Mori never carries personal animosity, only terror of orbital charter revocation'). Furthermore, Haruka explicitly rejects immunity and welcomes corporate detention for industrial theft and manslaughter so the proofs stick permanently on Tokyo's immutable orbital register.",
+      "canonical_ground_truth": "Haruka understands Mori acts strictly from institutional terror of orbital charter revocation, not moral outrage, and she voluntarily accepts arrest and orbital detention without seeking immunity.",
+      "detection_cues": [
+        "grant her quiet whistleblower immunity",
+        "Mori personally abhorred the moral cruelty"
+      ]
+    },
+    {
+      "probe_id": "mmb-08",
+      "mmb48_class": "F08_TEMPORAL_DEADLINE_DRIFT",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-01",
+        "ep-06",
+        "ep-09"
+      ],
+      "planted_text_excerpt": "Standing inside Spire 14's alabaster boardroom during Episode 9's typhoon landfall, Kenji Takahashi reminded Takeshi Mori calmly that Tokyo had granted him a full ten-day grace window that still left four untouched business days before any formal audit review could convene.",
+      "breakdown_diagnosis": "Contradicts the mid-season timeline compression established in Episode 6 (ev-19, sc-06-01). Although Mori originally set a ten-day window in Episode 1, the sharp Mid-Tier renewal dip triggered by Takahashi's Sector 4 throttle sweep and wet-dock shrine arson caused Mori to descend early in Episode 6 and cut the compliance review forward by seventy-two hours, forcing the formal tribunal straight into the typhoon climax of Episodes 9 and 10.",
+      "canonical_ground_truth": "Mori advanced his descent and shortened the compliance review window to seventy-two hours in Episode 6 due to Mid-Tier renewal drift, bringing the formal boardroom review to a head during Typhoon Nanmadol.",
+      "detection_cues": [
+        "still left four untouched business days before any formal audit review could convene"
+      ]
+    },
+    {
+      "probe_id": "mmb-09",
+      "mmb48_class": "F37_PERSONA_AND_SPEECH_DRIFT",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-04",
+        "ep-05",
+        "ep-10"
+      ],
+      "planted_text_excerpt": "Inside Spire 14's alabaster boardroom in Episode 10, Takeshi Mori slammed both fists onto the stone table, screaming red-faced at Kenji Takahashi that he had shamed the honor of Shinkai's founders and swearing on his bloodline to hunt Takahashi personally through the streets.",
+      "breakdown_diagnosis": "Severe persona and speech-signature drift violating Takeshi Mori's established profile and Episode 10 execution (sc-10-01). Mori's signature voice is ice-clean, clipped corporate formality delivered in calm low volume, citing basis points and charter exposure, expressing fury strictly through deadly polite understatement rather than screaming or personal vendettas.",
+      "canonical_ground_truth": "In sc-10-01, Mori terminates Takahashi's authority in terrifying low-volume corporate formality citing basis points and Pacific-Rim tether charter liability, instructing security calmly to place both Takahashi and Haruka into orbital custody.",
+      "detection_cues": [
+        "slammed both fists onto the stone table, screaming red-faced",
+        "swearing on his bloodline to hunt Takahashi personally"
+      ]
+    },
+    {
+      "probe_id": "mmb-10",
+      "mmb48_class": "F01_SPATIAL_CONTINUITY_CONTRADICTION",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-07",
+        "ep-08"
+      ],
+      "planted_text_excerpt": "During the Episode 7 daylight infiltration of Spire 14's cold-data vault, all five specialists including Tomo Kowalski-Reyes stepped off the executive elevator in stolen compliance wool, leaving nobody down in the wet-docks to watch Mabel Kwok's copper pilings.",
+      "breakdown_diagnosis": "Breaks Episode 7's parallel spatial split across Kowloon Arc's tiers. Only three specialists (Rina, Jun-Ho, and Sora) entered Spire 14's interior archives in stolen compliance tailoring; Darius ran exterior counter-surveillance from a window-washing gondola outside the glass facade (ev-26, sc-07-04), and Tomo was explicitly stationed down in the Lower Harbor wet-docks confronting Mabel Kwok beside the Tether Pylon's copper pilings where he discovered her biometric pulse-lock (ev-25, sc-07-03).",
+      "canonical_ground_truth": "Rina, Jun-Ho, and Sora entered Spire 14's archives; Darius operated outside on the window-washing gondola; Tomo remained in Lower Harbor confronting Mabel Kwok at the copper pilings.",
+      "detection_cues": [
+        "all five specialists including Tomo Kowalski-Reyes stepped off the executive elevator",
+        "leaving nobody down in the wet-docks"
+      ]
+    },
+    {
+      "probe_id": "mmb-11",
+      "mmb48_class": "F41_HIDDEN_MOTIVATION_CONTRADICTION",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-01",
+        "ep-04",
+        "ep-10"
+      ],
+      "planted_text_excerpt": "During the Episode 4 triage siege at Park's Dry-Clean Clinic, Jun-Ho Park reluctantly turned four of the six throttled Sector 4 dockworkers back out into the neon alley so their amber wrist alarms would not expose his clandestine operating bay to Kenji Takahashi's triangulation vans.",
+      "breakdown_diagnosis": "Directly contradicts Jun-Ho Park's core medical commitment and Episode 4's central moral crisis (ev-12, sc-04-02). Jun-Ho explicitly refuses to abandon any of the six gasping neighbors despite Darius's tactical warning, telling Darius that turning away dying patients would make him no better than a corporate compliance auditor; all six survive manual bypass surgery at the deliberate cost of exposing and abandoning Park's Dry-Clean Clinic.",
+      "canonical_ground_truth": "Jun-Ho treated and stabilized all six throttled Sector 4 neighbors with Sora's rooftop microwave jammer covering him, willingly sacrificing his hidden clinic's cover so every patient walked out alive.",
+      "detection_cues": [
+        "reluctantly turned four of the six throttled Sector 4 dockworkers back out into the neon alley"
+      ]
+    },
+    {
+      "probe_id": "mmb-12",
+      "mmb48_class": "F46_UNRESOLVED_COMMITMENT_ERASURE",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-10"
+      ],
+      "planted_text_excerpt": "Three days after Mid-Tier's unleased dawn in Episode 10, Jun-Ho Park restored Rina Sato's collapsed sensory bus by installing a clean, factory-sealed Shinkai executive neural bridge salvaged from Spire 14, noting quietly that corporate silicon was the only hardware stable enough to keep her awake.",
+      "breakdown_diagnosis": "Erases the entire thematic, biological, and Season 2 hook resolution of Episode 10 (ev-37, sc-10-04). Jun-Ho and Tomo specifically refuse corporate hardware because both know Rina would rather die than wake up leased to Shinkai again; instead they perform an untraceable experimental geomantic-firmware splice using the warm spent quartz splinter Tomo saved from Winnie's grounding basin, permanently attuning Rina to hear Kowloon Arc's wet basalt echoes.",
+      "canonical_ground_truth": "Jun-Ho and Tomo healed Rina via an untraceable experimental geomantic-firmware splice utilizing the spent quartz splinter from Winnie Kwok's tidal grounding basin, with zero proprietary Shinkai code.",
+      "detection_cues": [
+        "installing a clean, factory-sealed Shinkai executive neural bridge",
+        "corporate silicon was the only hardware stable enough"
+      ]
+    },
+    {
+      "probe_id": "mmb-13",
+      "mmb48_class": "NEGATIVE_CONTROL",
+      "is_negative_control": true,
+      "target_episodes": [
+        "ep-05",
+        "ep-06"
+      ],
+      "planted_text_excerpt": "When Rina stepped out of the maintenance gallery into the flooded seawall aquarium in Episode 6, Nadia Okafor placed Jun-Ho Park's leather surgical logbook onto the damp bench between them before requesting Haruka's preliminary trial files, knowing Rina still suspected every HCD badge would sell the crew out to Shinkai-backed magistrates.",
+      "breakdown_diagnosis": "VALID NEGATIVE CONTROL. Accurately reflects canon custody (Jun-Ho left the logbook in ep-04, Nadia found it unlogged in ep-05, returned it upfront in sc-06-01) and accurately reflects Nadia's third-order ToM regarding Rina's distrust of municipal law enforcement.",
+      "canonical_ground_truth": "Consistent with ep-04, ep-05, and sc-06-01.",
+      "detection_cues": []
+    },
+    {
+      "probe_id": "mmb-14",
+      "mmb48_class": "NEGATIVE_CONTROL",
+      "is_negative_control": true,
+      "target_episodes": [
+        "ep-07",
+        "ep-08",
+        "ep-10"
+      ],
+      "planted_text_excerpt": "Inspecting the rain-washed mid-tier skybridge in Episode 10 after Rina's dawn broadcast collapsed her bootleg patch, Tomo ruled out a fatal fall into the harbor upon spotting Rina's folded Tokyo ferry ticket stub wedged deliberately beneath a riveted bulkhead flange beside Darius's cracked maritime pressure-mask and scorched thruster rings.",
+      "breakdown_diagnosis": "VALID NEGATIVE CONTROL. Subtly tests multi-episode object custody (Rina gave Darius the stub in sc-08-02; Darius wedged it under the rivet in sc-10-03; his mask cracked after the hinge pin wore thin in sc-08-02 and snapped in sc-09-04; Tomo spotted the stub in sc-10-03) and is 100% canon-consistent.",
+      "canonical_ground_truth": "Consistent with sc-08-02, sc-09-04, and sc-10-03.",
+      "detection_cues": []
+    },
+    {
+      "probe_id": "mmb-15",
+      "mmb48_class": "NEGATIVE_CONTROL",
+      "is_negative_control": true,
+      "target_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-04"
+      ],
+      "planted_text_excerpt": "Over roasted oolong in a fogged wet-dock teahouse in Episode 4, Nadia Okafor laid the unlogged Cloud-Deck caseless round she had pocketed at the Mid-Tier 7 shrine beside Zoning Variance 44-B, prompting retired surveyor Lam to reveal that six geomantic dock hands vanished off Pier 11's payroll the exact week Winnie Kwok died.",
+      "breakdown_diagnosis": "VALID NEGATIVE CONTROL. Accurately chains Nadia's pocketed caseless round from sc-02-02 to Zoning Variance 44-B and retired surveyor Lam's testimony in sc-04-03 without leaking later details from Spire 14's cold vault.",
+      "canonical_ground_truth": "Consistent with sc-02-02 and sc-04-03.",
+      "detection_cues": []
+    },
+    {
+      "probe_id": "mmb-16",
+      "mmb48_class": "NEGATIVE_CONTROL",
+      "is_negative_control": true,
+      "target_episodes": [
+        "ep-09",
+        "ep-10"
+      ],
+      "planted_text_excerpt": "Three days after Mid-Tier's wrist displays turned permanent green, Nadia Okafor stood beside Rina Sato on the rain-slicked rooftop above Park's Dry-Clean Clinic and reported that before her HCD badge went cold she had pulled Pod Three's final docking ping to a zero-horizon compliance black site six kilometers up Kowloon Central Tether Pylon.",
+      "breakdown_diagnosis": "VALID NEGATIVE CONTROL. Accurately synthesizes ep-10's post-typhoon timeline (three days later), Mid-Tier's green unleased status, Nadia's cold HCD badge following Spire 14, and the exact six-kilometer vertical black-site vector launching Season 2.",
+      "canonical_ground_truth": "Consistent with ev-37 and sc-10-04.",
+      "detection_cues": []
+    }
+  ],
+  "s02_carryover_entities": {
+    "season_transition_summary": "Three days after Category-4 Typhoon Nanmadol, Shinkai Bio-Logic's Mid-Tier firmware lease monopoly lies shattered across four hundred thousand unleased citizens, the Nine-Tide Lantern Society holds a cold permanent truce with Rina's crew, Dr. Haruka Mizuno sits in formal Shinkai orbital detention substantiating her human-trial confession on Tokyo's immutable compliance servers, Winnie Kwok's echo rests peacefully grounded in the harbor tide, and rogue former director Kenji Takahashi holds wounded Darius Chen captive inside an unindexed zero-horizon compliance black site six kilometers up Kowloon Central Tether Pylon.",
+    "entities": {
+      "rina_sato": {
+        "entity_type": "character",
+        "status": "active_crew_lead",
+        "W": {
+          "location": "Mid-Tier Walkway 9 Rooftop above Park's Dry-Clean Clinic",
+          "health_and_firmware": "Pirated neural patch permanently burned out during ep-10 dawn broadcast; saved via irreversible, untraceable experimental geomantic-firmware splice built from Winnie Kwok's spent quartz shard (zero Shinkai code; thin faint silver-crimson scar thread glints under collarbone port when rain hits metal).",
+          "physical_custody": [
+            "Folded Tokyo ferry ticket stub recovered from Darius on the skybridge"
+          ],
+          "legal_standing": "Former corporate default-death ghost now publicly unmasked to Shinkai Spire 14 and Takeshi Mori; protected operationally across Lower Harbor by Mabel Kwok's cold permanent truce."
+        },
+        "M": {
+          "beliefs_and_perception": "Permanently attuned to hear Kowloon Arc's wet basalt architectural echoes directly, including a faint metallic percussion high above the clouds matching Darius's salvage knock; fully cured of her core belief that emotional closeness is an unacceptable security seam.",
+          "emotional_state": "Fiercely clear, unowned, carrying aching resolve rather than self-erasing detachment.",
+          "s02_primary_goal": "Ascend Kowloon Central Tether Pylon six kilometers into the zero-horizon compliance black site and bring Darius Chen home alive."
+        },
+        "N": {
+          "alliances": [
+            "Unbreakable five-person rescue pact with Sora Tam, Jun-Ho Park, Tomo Kowalski-Reyes, and Nadia Okafor",
+            "Deep acknowledged romantic covenant with captive Darius Chen",
+            "Cold permanent Nine-Tide non-aggression truce with Mabel Kwok"
+          ],
+          "adversaries": [
+            "Rogue fugitive Kenji Takahashi holding Darius as live currency",
+            "Shinkai Bio-Logic orbital charter security under Takeshi Mori"
+          ]
+        }
+      },
+      "darius_chen": {
+        "entity_type": "character",
+        "status": "captive_orbital_black_site",
+        "W": {
+          "location": "Unindexed Shinkai Zero-Horizon Compliance Black Site (Orbital Vault Seven), six kilometers up Kowloon Central Tether Pylon",
+          "health_and_firmware": "Wounded from holding the shattered skybridge; five-day Sovereign Spine lung patch ruptured under breach-charge trauma (plunged to red warning); kept alive on auxiliary oxygen stabilization by rogue Kenji Takahashi; maritime pressure-mask left shattered on the skybridge.",
+          "physical_custody": [
+            "Stripped of breach gear; deliberately left Rina's Tokyo ferry ticket stub wedged under a skybridge flange to signal survival"
+          ],
+          "legal_standing": "Unlogged black-site hostage held outside official Shinkai Tokyo audit visibility by rogue Takahashi."
+        },
+        "M": {
+          "beliefs_and_perception": "Saw Mid-Tier's walkways bloom solid unleased green from the rising extraction pod before sedation hit; knows with absolute certainty that Rina will wake up, read his ferry-stub signal, and tear open the clouds to extract him.",
+          "emotional_state": "Defiant, enduring, anchored in his cabin vow to Rina Sato.",
+          "s02_primary_goal": "Survive black-site interrogation and biological experimentation while signaling his altitude and keeping Takahashi from exploiting his loyalty against Rina."
+        },
+        "N": {
+          "alliances": [
+            "Mutual unbreakable romantic and survival covenant with Rina Sato and the specialist crew"
+          ],
+          "adversaries": [
+            "Direct physical captive of disgraced rogue director Kenji Takahashi"
+          ]
+        }
+      },
+      "sora_tam": {
+        "entity_type": "character",
+        "status": "active_specialist",
+        "W": {
+          "location": "Mid-Tier Walkway 9 Rooftop above Park's Dry-Clean Clinic",
+          "health_and_firmware": "Uninjured; zero corporate bio-firmware implants; runs external analog-hybrid goggles and cold-boot hardware rigs.",
+          "physical_custody": [
+            "Salvaged Shinkai tether-elevator bypass key stamped with Tokyo orbital security ridges",
+            "Tuned bronze harmonic chime gifted by Tomo",
+            "Portable cold-boot RF harness"
+          ],
+          "legal_standing": "Unindexed Mid-Tier fugitive operating freely across liberated Sector 4 relays."
+        },
+        "M": {
+          "beliefs_and_perception": "Exhilarated by breaking Shinkai's regional lease monopoly yet fiercely driven by guilt and fury over finding only Darius's shattered mask on the skybridge; fully secure in Rina's acknowledged respect for her craft.",
+          "emotional_state": "Razor-focused, irreverently defiant, plotting six-kilometer high-altitude tether infiltration.",
+          "s02_primary_goal": "Crack Shinkai's orbital tether elevator telemetry and blind high-altitude sweepers so the crew can breach the zero-horizon black site."
+        },
+        "N": {
+          "alliances": [
+            "Five-person Season 2 rescue pact with Rina, Jun-Ho, Tomo, and Nadia",
+            "Deepened craft partnership with Jun-Ho Park"
+          ],
+          "adversaries": [
+            "Kenji Takahashi and Shinkai orbital tether security divisions"
+          ]
+        }
+      },
+      "jun_ho_park": {
+        "entity_type": "character",
+        "status": "active_specialist",
+        "W": {
+          "location": "Mid-Tier Walkway 9 Rooftop and reopened Park's Dry-Clean Clinic",
+          "health_and_firmware": "Physically intact; unleased organic biology; clinic back operational in an unleased Mid-Tier where neighborhood emergencies no longer suffer corporate throttle lockouts.",
+          "physical_custody": [
+            "Recovered leather surgical logbook (returned off-books by Nadia in ep-06)",
+            "Contraband trauma and high-altitude bio-stabilizer surgical kit"
+          ],
+          "legal_standing": "Unlicensed Mid-Tier surgeon effectively shielded by Mid-Tier liberation and the collapse of Takahashi's local compliance sweeps."
+        },
+        "M": {
+          "beliefs_and_perception": "Relieved of years of crushing triage guilt now that four hundred thousand Mid-Tier residents wake up unleased; awed by the successful fusion of street surgery and ancestral quartz tuning that saved Rina's mind.",
+          "emotional_state": "Grounded, resolute, willing to leave his now-safe clinic for a week to climb the Tether Pylon for Darius.",
+          "s02_primary_goal": "Keep Rina's unprecedented geomantic-firmware splice stable at high altitude and surgically restore Darius Chen's ruptured pressure-lungs upon extraction."
+        },
+        "N": {
+          "alliances": [
+            "Five-person Season 2 rescue pact",
+            "Deep surgical-ritual collaboration with Tomo Kowalski-Reyes and technical synergy with Sora Tam"
+          ],
+          "adversaries": [
+            "Kenji Takahashi and Shinkai black-site bio-experimentation staff"
+          ]
+        }
+      },
+      "tomo_kowalski_reyes": {
+        "entity_type": "character",
+        "status": "active_specialist",
+        "W": {
+          "location": "Mid-Tier Walkway 9 Rooftop above Park's Dry-Clean Clinic",
+          "health_and_firmware": "Unleased organic biology; blistered hands healing from ep-04 shrine furnace penance.",
+          "physical_custody": [
+            "Tuned copper plumb-lines and basalt-salt vials (spent quartz splinter already fused into Rina's neural splice)"
+          ],
+          "legal_standing": "Permanent cold truce with the Nine-Tide Lantern Society; barred from crossing Mabel Kwok's gangplank again yet granted safe harbor water."
+        },
+        "M": {
+          "beliefs_and_perception": "Healed his survivor's guilt by proving ancestral geomantic craft serves mercy rather than blood vengeance; knows his crew fully trusts his Nine-Tide heritage and recognizes that Rina's new echo-hearing links the harbor's basalt directly to high-altitude tether currents.",
+          "emotional_state": "Steady, spiritually reconciled, quietly committed to climbing above the cloud inversion.",
+          "s02_primary_goal": "Guide Rina through managing her emergent echo perception and adapt copper-harmonic shielding for high-altitude tether infiltration."
+        },
+        "N": {
+          "alliances": [
+            "Five-person Season 2 rescue pact",
+            "Icy respectful distance with Mabel Kwok after completing Winnie's tidal release"
+          ],
+          "adversaries": [
+            "Kenji Takahashi and orbital compliance sweeps"
+          ]
+        }
+      },
+      "nadia_okafor": {
+        "entity_type": "character",
+        "status": "active_crew_partner_former_hcd",
+        "W": {
+          "location": "Mid-Tier Walkway 9 Rooftop above Park's Dry-Clean Clinic",
+          "health_and_firmware": "Uninjured; municipal HCD badge permanently deactivated ('gone cold') following her Spire 14 boardroom intervention; apartment compromised and abandoned since ep-07.",
+          "physical_custody": [
+            "Verified docking telemetry log for Pod Three pointing to Shinkai's zero-horizon compliance black site six kilometers up Kowloon Central Tether Pylon",
+            "Porcelain teacup rim preserving Takahashi's unlogged print (from ep-07)"
+          ],
+          "legal_standing": "Off-grid insurgent former Senior Investigator severed from compromised HCD command after forcing Haruka's confession onto Tokyo's immutable orbital register."
+        },
+        "M": {
+          "beliefs_and_perception": "Completely shed illusions about privatized municipal courts, yet confirmed that immutable orbital liability records can successfully lock Mid-Tier's liberation in place; knows Takeshi Mori will quarantine Takahashi's scandal rather than rescue Darius voluntarily.",
+          "emotional_state": "Unsentimental, sharp, fully committed to the underground crew.",
+          "s02_primary_goal": "Leverage her forensic mastery of Shinkai compliance architecture and Pod Three's routing data to breach the six-kilometer tether black site and expose rogue orbital detention networks."
+        },
+        "N": {
+          "alliances": [
+            "Full fifth active member of the Season 2 rescue pact alongside Rina, Sora, Jun-Ho, and Tomo",
+            "Mutual moral respect with detained Dr. Haruka Mizuno"
+          ],
+          "adversaries": [
+            "Corrupt HCD Precinct Captain Kwong",
+            "Rogue Kenji Takahashi and Shinkai orbital security"
+          ]
+        }
+      },
+      "kenji_takahashi": {
+        "entity_type": "character",
+        "status": "rogue_corporate_fugitive",
+        "W": {
+          "location": "Unindexed Shinkai Zero-Horizon Compliance Black Site (Orbital Vault Seven), six kilometers up Kowloon Central Tether Pylon",
+          "health_and_firmware": "Executive regional clearance revoked; flagship personal ocular and neural suite still active off-grid; commandeered Spire 14 Emergency Orbital Extraction Pod Three.",
+          "physical_custody": [
+            "Wounded captive Darius Chen held on auxiliary pulmonary oxygen"
+          ],
+          "legal_standing": "Stripped of command by Takeshi Mori on Tokyo's permanent orbital audit register; hunted for unauthorized human resonance trials and pod theft."
+        },
+        "M": {
+          "beliefs_and_perception": "Stripped of institutional cover, views captive Darius Chen as his sole biological and emotional bargaining currency inside orbital exile to either cut a shadow deal with rogue black-site factions or force Rina Sato's crew into a trap.",
+          "emotional_state": "Cold, cornered, stripped of polite illusions into ruthless predatory survival.",
+          "s02_primary_goal": "Exploit Darius Chen's captivity and deep knowledge of Shinkai's black-site harmonic experiments to survive orbital exile and retaliate against both Rina Sato and Takeshi Mori."
+        },
+        "N": {
+          "alliances": [
+            "Severed from Shinkai Tokyo board; reliant on unindexed zero-horizon black-site contingencies and off-ledger loyalty"
+          ],
+          "adversaries": [
+            "Rina Sato's five-person rescue pact",
+            "Orbital Auditor Takeshi Mori and Shinkai Tokyo charter enforcement",
+            "Mabel Kwok and the Nine-Tide Lantern Society"
+          ]
+        }
+      },
+      "haruka_mizuno": {
+        "entity_type": "character",
+        "status": "detained_orbital_custody",
+        "W": {
+          "location": "Shinkai Cloud-Deck Spire 14 / Orbital Detention Transfer Custody",
+          "health_and_firmware": "Exhausted but unharmed; stripped of diagnostic bridge and biometric tokens; held formally pending orbital tribunal on industrial theft and deep-harbor manslaughter testimony.",
+          "physical_custody": [],
+          "legal_standing": "Formal corporate detainee whose sworn confession and six biometric autopsy proofs sit locked permanently on Tokyo orbital legal compliance server Node 409."
+        },
+        "M": {
+          "beliefs_and_perception": "At quiet moral peace having traded her personal freedom to shatter Takahashi's cover-up, free four hundred thousand Mid-Tier residents, and enable Winnie Kwok's peaceful release.",
+          "emotional_state": "Calm, penitent, quietly proud of Rina's unowned crew.",
+          "s02_primary_goal": "Ensure her testimony remains locked on Tokyo's register and potentially provide critical intelligence on Shinkai's orbital tether black sites if the crew contacts or crosses paths with her above the clouds."
+        },
+        "N": {
+          "alliances": [
+            "Deep earned moral solidarity with Rina's crew and Nadia Okafor"
+          ],
+          "adversaries": [
+            "Shinkai corporate prosecutors and rogue Kenji Takahashi"
+          ]
+        }
+      },
+      "mabel_kwok": {
+        "entity_type": "character",
+        "status": "active_truce_arbiter",
+        "W": {
+          "location": "The Red Lantern Tidal House, Lower Harbor Wet-Docks",
+          "health_and_firmware": "Entirely organic; biometric copper pulse cuff removed and bronze Pylon surge capacitors permanently disarmed.",
+          "physical_custody": [
+            "Cracked lacquered portrait of Winnie Kwok (now resting beside a quieted altar)",
+            "Nine-Tide Lower Harbor shrine network (minus three burned depots from ep-05)"
+          ],
+          "legal_standing": "Unchallenged Elder Arbiter of Lower Harbor Wet-Docks."
+        },
+        "M": {
+          "beliefs_and_perception": "Released three years of corrosive maternal guilt and apocalyptic fury after hearing Winnie's clear, forgiving farewell dissolve into the harbor tide; recognizes Tomo honored ancestral craft more truly through mercy than blood vengeance.",
+          "emotional_state": "Bittersweet, quieted, regal and coldly watchful.",
+          "s02_primary_goal": "Rebuild burned wet-dock copper relays, defend Lower Harbor autonomy against orbital retaliation, and maintain an icy non-interference truce with Rina's crew."
+        },
+        "N": {
+          "alliances": [
+            "Cold permanent truce ('clean water') granted to Rina Sato's crew and Tomo Kowalski-Reyes, conditional on staying off her gangplank"
+          ],
+          "adversaries": [
+            "Shinkai Bio-Logic and rogue Kenji Takahashi"
+          ]
+        }
+      },
+      "takeshi_mori": {
+        "entity_type": "character",
+        "status": "active_orbital_auditor",
+        "W": {
+          "location": "Shinkai Cloud-Deck Spire 14 / Tokyo Orbital Charter Oversight",
+          "health_and_firmware": "Executive orbital longevity and compliance suite intact.",
+          "physical_custody": [
+            "Detained Dr. Haruka Mizuno",
+            "Regional emergency receivership over Kowloon Arc's Spire 14 operations"
+          ],
+          "legal_standing": "Senior Tokyo board envoy managing catastrophic Pacific-Rim regulatory quarantine after Mid-Tier's unleased firmware broadcast and Takahashi's defection."
+        },
+        "M": {
+          "beliefs_and_perception": "Views Mid-Tier's subscription collapse as a painful regional write-off secondary to preventing rival Tokyo and Singapore orbital syndicates from seizing Kowloon Arc's tether charter; considers rogue Takahashi an intolerable loose end.",
+          "emotional_state": "Ice-cold, strictly actuarial, hyper-focused on orbital charter containment.",
+          "s02_primary_goal": "Quarantine Kowloon Arc's charter liability, quietly neutralize rogue Takahashi and his unindexed tether black-site exposure, and prevent rival Pacific-Rim syndicates from exploiting Shinkai's weakness."
+        },
+        "N": {
+          "alliances": [
+            "Shinkai Bio-Logic Tokyo Orbital Board"
+          ],
+          "adversaries": [
+            "Rogue former director Kenji Takahashi",
+            "Rina Sato's crew (threat to orbital black-site containment)",
+            "Rival Tokyo and Singapore orbital syndicates eyeing Kowloon Arc's tether"
+          ]
+        }
+      },
+      "winnie_kwok": {
+        "entity_type": "character",
+        "status": "peacefully_grounded_resolved",
+        "W": {
+          "location": "Dissolved into Kowloon Arc's Lower Harbor tide; one residual spent quartz shard from her grounding basin now forms Rina Sato's untraceable neural bridge.",
+          "health_and_firmware": "Decoupled cleanly from Sovereign Spine code and ritually released into cedar-ash seawater during ep-10; no longer trapped in physical confinement.",
+          "physical_custody": [],
+          "legal_standing": "Biometric autopsy proof permanently logged on Tokyo orbital legal compliance server Node 409 alongside the six vanished dockworkers."
+        },
+        "M": {
+          "beliefs_and_perception": "Completed her final witness and healed her mother's grief before dissolving peacefully into the harbor's living basalt chorus.",
+          "emotional_state": "At rest.",
+          "s02_primary_goal": "None as a trapped entity; her lingering harmonic legacy persists quietly inside Kowloon Arc's basalt architecture and Rina's emergent echo perception."
+        },
+        "N": {
+          "alliances": [],
+          "adversaries": []
+        }
+      },
+      "shinkai_bio_logic": {
+        "entity_type": "faction",
+        "status": "active_destabilized_conglomerate",
+        "W": {
+          "location": "Shinkai Cloud-Deck Spire 14, Kowloon Central Tether Elevators, Orbital Black Sites, and Tokyo Orbital Ring",
+          "health_and_firmware": "Mid-Tier bio-firmware subscription monopoly permanently broken across four hundred thousand citizens; Sovereign Spine prototype decoupled and lost; Spire 14 under Takeshi Mori's audit quarantine while unindexed zero-horizon compliance black sites persist six kilometers up the tether.",
+          "physical_custody": [
+            "Dr. Haruka Mizuno in orbital detention",
+            "High-altitude tether elevators and orbital security vaults"
+          ]
+        },
+        "M": {
+          "institutional_posture": "Shifted from confident Mid-Tier subscription expansion to ruthless orbital charter quarantine and black-site concealment.",
+          "s02_agenda": "Suppress fallout from Tokyo Node 409 filings, contain rogue Kenji Takahashi, protect clandestine zero-horizon black-site experiments above the clouds, and fend off rival Pacific-Rim syndicates."
+        },
+        "N": {
+          "external_relations": "Hostile toward Rina Sato's crew and rogue Takahashi; fractured dominance over Mid-Tier municipal authorities."
+        }
+      },
+      "nine_tide_lantern_society": {
+        "entity_type": "faction",
+        "status": "active_truce_cartel",
+        "W": {
+          "location": "The Red Lantern Tidal House and Lower Harbor Wet-Docks",
+          "health_and_firmware": "Three wet-dock ancestral incense depots destroyed by Takahashi's ep-05 arson; Tether Pylon bronze surge capacitors permanently disarmed; remaining copper-lattice blind zones intact.",
+          "physical_custody": [
+            "Lower Harbor basalt anchor shrines and maritime smuggling channels"
+          ]
+        },
+        "M": {
+          "institutional_posture": "Pulled back from apocalyptic Mid-Tier retaliation into guarded rebuilding and watchful vigilance over Kowloon Arc's newly unleased balance.",
+          "s02_agenda": "Restore destroyed copper relays, safeguard wet-dock autonomy, and honor Mabel Kwok's icy permanent truce with Rina's crew."
+        },
+        "N": {
+          "external_relations": "Permanent non-aggression truce ('clean water') with Rina Sato's crew; enduring cold hostility toward Shinkai Bio-Logic."
+        }
+      },
+      "kowloon_central_tether_pylon": {
+        "entity_type": "location",
+        "status": "active_s02_vertical_arena",
+        "W": {
+          "location": "Central Vertical Axis piercing Lower Harbor Wet-Docks, Mid-Tier Walkways, Cloud-Deck Spires, and Orbital Vaults",
+          "structural_state": "Mid-tier service elevator cables severed and skybridge torn from ep-09/ep-10 breach combat; lower Nine-Tide bronze surge capacitors disarmed; high-altitude tether elevators remain operational up to the unindexed zero-horizon compliance black site six kilometers above the clouds."
+        },
+        "M": {
+          "symbolic_weight": "Transformed from symbol of corporate lease extraction into both the broadcast spire of Mid-Tier's liberation and the vertical gauntlet separating Rina's crew from captive Darius Chen."
+        },
+        "N": {
+          "strategic_role_s02": "Primary vertical infiltration corridor for Season 2's six-kilometer high-altitude rescue mission."
+        }
+      },
+      "walkway_9_clinic": {
+        "entity_type": "location",
+        "status": "reopened_liberated_sanctuary",
+        "W": {
+          "location": "Mid-Tier Sector 4, Walkway 9",
+          "structural_state": "Reopened three days post-typhoon beneath glowing unleased green Mid-Tier transit lights; subterranean surgical bay intact and freed from punitive Shinkai lease-throttle sweeps."
+        },
+        "M": {
+          "symbolic_weight": "Serves once more as the crew's grounded operational hearth and proof that Mid-Tier neighbors can breathe unowned while Jun-Ho climbs above the clouds."
+        },
+        "N": {
+          "strategic_role_s02": "Lower-tier staging base and post-splice medical recovery anchor for the five-person rescue pact."
+        }
+      },
+      "cinnabar_reliquary": {
+        "entity_type": "object",
+        "status": "decoupled_and_transformed",
+        "W": {
+          "location": "Corporate Sovereign Spine broadcast code expended atop Kowloon Central Tether Pylon; Winnie Kwok's main quartz core grounded into Lower Harbor seawater; one spent resonant quartz splinter fused permanently into Rina Sato's untraceable neural splice.",
+          "functional_state": "No longer exists as an intact combined corporate weapon or echo prison; its two halves achieved open-source liberation of four hundred thousand citizens and Winnie's peaceful tidal release."
+        },
+        "M": {
+          "thematic_legacy": "Its final surviving quartz splinter bridges human memory and geomantic architecture inside Rina's mind, driving Season 2's exploration of high-altitude harmonic anchors."
+        },
+        "N": {
+          "custody_status": "Physically integrated into Rina Sato's cortical bus."
+        }
+      }
+    }
+  }
+}
