@@ -57,15 +57,18 @@ TRADEMARK_DENYLIST = [
     r"\bCthulhu\b", r"\bNyarlathotep\b", r"\bMiskatonic\b", r"\bInnsmouth\b", r"\bR'lyeh\b",
     r"\bCylon\b", r"\bGalactica\b", r"\bKlingon\b", r"\bVulcan\b", r"\bStarfleet\b", r"\bBabylon 5\b",
     r"\bMystic Falls\b", r"\bMikaelson\b", r"\bSalvatore\b", r"\bDelos\b", r"\bWestworld\b",
-    r"\bBrakebills\b", r"\bFillory\b", r"\bNevermore\b", r"\bHawkins\b", r"\bUpside Down\b",
+    r"\bBrakebills\b", r"\bFillory\b", r"\bNevermore\b", r"\bHawkins\b",
     r"\bAirbender\b", r"\bFire Nation\b", r"\bBa Sing Se\b", r"\bGravity Falls\b", r"\bBill Cipher\b",
     r"\bShadowrun\b", r"\bArasaka\b", r"\bMilitech\b", r"\bBeholder\b", r"\bMind Flayer\b",
 ]
 _TRADEMARK_RE = re.compile("|".join(TRADEMARK_DENYLIST), re.IGNORECASE)
+_CASE_SENSITIVE_TRADEMARKS = re.compile(r"\bThe Upside Down\b")
 
 
 def check_ip_clean(text: str) -> List[str]:
-    return sorted({m.group(0) for m in _TRADEMARK_RE.finditer(text or "")})
+    hits = {m.group(0) for m in _TRADEMARK_RE.finditer(text or "")}
+    hits.update(m.group(0) for m in _CASE_SENSITIVE_TRADEMARKS.finditer(text or ""))
+    return sorted(hits)
 
 
 def extract_non_thought_text(resp_obj: Dict[str, Any]) -> str:
@@ -206,25 +209,25 @@ def repair_single_sync(
     item: Dict[str, Any],
     error_reason: str,
 ) -> str:
-    """Surgical single-item repair via sync generateContent if one batch item fails validation."""
+    """Surgical single-item repair via 1-item Gemini Batch (-50%, zero HTTP read timeout)."""
     guard.assert_can_afford(1.0, f"repair_{item['key']}")
     repair_user = (
         f"{item['user']}\n\n"
         f"IMPORTANT REPAIR INSTRUCTION: Your previous output failed automated validation with: {error_reason}. "
         f"Return a 100% clean, complete, valid response fixing that issue completely."
     )
-    payload = {
-        "systemInstruction": {"parts": [{"text": item["system"]}]},
-        "contents": [{"role": "user", "parts": [{"text": repair_user}]}],
-        "generationConfig": {
-            "temperature": 0.7,
-            "maxOutputTokens": 65536,
-            "responseMimeType": item.get("mime", "application/json"),
-        },
+    repair_item = {
+        "key": item["key"],
+        "system": item["system"],
+        "user": repair_user,
+        "temperature": 0.65,
+        "mime": item.get("mime", "application/json"),
     }
-    res = api_request(api_key, "POST", f"models/{model}:generateContent", payload)
-    guard.record_usage(f"repair_{item['key']}", [res.get("usageMetadata", {})], override_mode="sync")
-    return extract_non_thought_text(res)
+    res_map, usage_list = run_wave_requests(
+        api_key, model, "batch", f"repair_{item['key']}_{int(time.time())}", [repair_item], poll_interval_sec=15
+    )
+    guard.record_usage(f"repair_{item['key']}", usage_list, override_mode="batch")
+    return res_map[item["key"]]
 
 
 def run_wave_requests(
