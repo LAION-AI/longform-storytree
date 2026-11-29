@@ -195,27 +195,23 @@ To guarantee **zero copyright or trademark risk** across all 50 worlds when scal
      - Local Python orchestrator (`orchestrator/batch_fleet.py`) downloads the 50 results, runs deterministic `validate_beat()` / `engine.validate` + `G35_IP_CLEAN`, auto-queues any failing world for surgical repair, folds `world_state.json` (optionally persisted in **Neon Postgres** or local SQLite/JSONL), and submits **Wave `k+1`**!
      - For **~260 beats (~800k total tokens incl. notes, ~145k–160k visible tokens)** per world at 4 beats/wave: **only ~65 Batch Waves** generate **ALL 50 WORLDS simultaneously**!
 
-### B) Exact Verified Gemini API Cost Comparison (50 Worlds × ~800,000 Total Tokens Each = 40M Total Tokens)
-*Assumes ~260 beats/world (~800k total tokens incl. thinking/state notes; ~145k–160k visible screenplay tokens), +10% validation retry margin → **~0.88M output tokens & ~5.7M folded input tokens per world** (70% cached prefix, always `≤ 200k` tier).*
+### B) Exact Verified Gemini 4 Neon & Hydrogen API Cost Comparison (50 Worlds × ~800,000 Total Tokens Each = 40M Total Tokens)
+*Assumes ~260 beats/world (~800k total tokens incl. thinking/state notes; ~145k–160k visible screenplay tokens), +10% validation retry margin → **~0.88M output tokens & ~5.72M folded input tokens per world** (70% cached prefix).*
+- **`gemini-4-neon`** (1M context): **$3.00/M Input** · **$0.15/M Cached Input (-95%)** · **$15.00/M Output** · **Batch API -50%**
+- **`gemini-4-hydrogen`** (1M context): **$1.50/M Input** · **$0.075/M Cached Input (-95%)** · **$7.50/M Output** · **Batch API -50%**
 
-| Strategy (Gemini API for LAION) | Cost / 1 World (800k tot) | **Cost / 50 Worlds (40M tot)** | Quality & Latency Profile |
-|---|---:|---:|---|
-| **Naive Full-History (Gemini 3/3.1 Pro, no fold/cache/batch)** | ~$440.00 | **~$22,000** | Prohibitive (`>200k` tier penalty + quadratic input) |
-| **Folded O(1) — Gemini 3/3.1 Pro (Sync + 70% Prompt Cache, no Batch)** | **$14.70** | **$735** | Fast real-time (~6–8h parallel across 50 workers), peak prose |
-| **Folded O(1) — Gemini 3/3.1 Pro + Batch API (-50%, conservative)** | **$10.90** | **$545** | Overnight / weekend waves, flagship HBO prose & reasoning |
-| **Folded O(1) — Gemini 3/3.1 Pro + Batch API + 70% Prompt Cache** | **$7.35** | **$368** | **Best pure-Pro efficiency** (~$7.35 per 800k-token world!) |
-| **★ HYBRID TIERED ROUTING (Recommended!):** **Pro** for Roots/Seeds/Arc-Turns/Finales (25%) + **Flash** for inner beats & Player moves (75%) + **Batch API + Prompt Cache** | **$2.85–$3.60** | **$143–$180** | **Best quality-per-dollar for LAION:** Pro-grade structure/hooks + Flash-speed execution |
-| **Folded O(1) — Pure Gemini Flash + Batch API + 70% Prompt Cache** | **$1.42** | **$71** | Ultra-cheap bulk scaling (good for prototyping & synthetic QA) |
-| **Folded O(1) — Pure Gemini Flash (Sync + 70% Prompt Cache, no Batch)** | **$2.82** | **$141** | Fast synchronous bulk scaling with zero batch-queue wait |
+| Strategy (Gemini 4 API) | Cost / 1 World (800k tot) | **Cost / 50 Worlds (40M tot)** | **Cost / 100 Worlds (80M tot)** |
+|---|---:|---:|---:|
+| **Naive Full-History (`gemini-4-neon`, 0→800k, no fold/cache/batch)** | **$356.40** | **$17,820** | **$35,640** |
+| **Naive Visible-Only (`gemini-4-neon`, 0→155k, no fold/cache/batch)** | **$146.10** | **$7,305** | **$14,610** |
+| **Folded O(1) — `gemini-4-neon` Sync (no cache)** | **$30.36** | **$1,518** | **$3,036** |
+| **Folded O(1) — `gemini-4-neon` Sync + 70% Prompt Cache** | **$18.95** | **$947** | **$1,895** |
+| **Folded O(1) — `gemini-4-neon` + Batch API (-50%, conservative no cache stack)** | **$15.18** | **$759** | **$1,518** |
+| **★ Folded O(1) — `gemini-4-neon` + Batch API (-50%) + 70% Prompt Cache** | **$9.47** | **$474** | **$947** |
+| **Hybrid (30% `gemini-4-neon` + 70% `gemini-4-hydrogen`) + Batch + 70% Cache** | **$6.16** | **$308** | **$616** |
+| **Pure `gemini-4-hydrogen` + Batch API (-50%) + 70% Prompt Cache** | **$4.74** | **$237** | **$474** |
 
-*(Note: If targeting **800,000 VISIBLE screenplay tokens per world** [~1,450 beats / ~4.5M total tokens incl. notes per world = **225M total tokens across 50 worlds**], multiply the folded rows above cleanly by **~5.5×** → **~$790–$990 total** for all 50 worlds with **Hybrid Pro+Flash + Batch + Prompt Cache**, or **~$390 total** on pure **Flash + Batch + Cache**, vs. **~$2,020** on pure **Pro + Batch + Cache**!)*
+*(Note: If targeting **800,000 VISIBLE screenplay tokens per world** [~1,450 beats / ~4.5M total tokens incl. notes per world], multiply the folded rows cleanly by **~5.5×** → **~$52/world** on `gemini-4-neon` Folded + Batch + Cache, or **~$34/world** on Hybrid Neon+Hydrogen.)*
 
-### C) Execution Roadmap to Turn This Plan Into Running Code (4 Concrete Steps)
-1. **Commit Machine-Readable 50-World Seed Catalog (`orchestrator/fifty_world_catalog.json`)** + expand `rpg_pipeline/player_personas.py` with all 12 personas (`P01–P12`).
-2. **Add `G35_IP_CLEAN` + `G36_AGE_FIREWALL`** to `engine/validate.py` and `rpg_pipeline/validators.py` with unit tests.
-3. **Implement `orchestrator/gemini_batch_fleet.py`**:
-   - Supports `--mode batch` (Gemini Batch API Lockstep Waves, `-50%`) AND `--mode sync` (asyncio parallel workers with explicit Context Caching `-90%`)
-   - Supports `--routing hybrid` (Gemini Pro for L0/L1/Midpoints/Finales + Gemini Flash for inner beats/Player moves)
-   - Supports checkpointing to local JSONL/SQLite **or Neon Serverless Postgres** (`DATABASE_URL`) for resumable multi-day fleet runs
-   - Automatically exports every completed world into `docs/data/rpg_rollouts/` + `benchmark_qa.jsonl` + MMB-48 corruption forks!
-4. **Pilot Canary Run (`5 worlds × 1 Season` on Gemini Hybrid Batch, ~$3–$4 total)** → audit zero errors, zero IP leaks, voice distinctiveness → **launch full 50-world Lockstep Fleet**.
+### C) Ready-to-Run CLI (`orchestrator/gemini_batch_fleet.py`)
+Pre-configured for **`gemini-4-neon`** (with optional `--fast-model gemini-4-hydrogen`, `--mode batch|sync`, Context Caching prefix layout, `G35_IP_CLEAN` + `G36_AGE_FIREWALL` guards, and `--dry-run` verification). Export `GEMINI_API_KEY` and run directly!
