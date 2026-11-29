@@ -19,29 +19,33 @@ sys.path.insert(0, str(REPO_ROOT))
 
 from engine import benchmark  # noqa: E402
 
-FLEET_DIR = REPO_ROOT / "series_fleet_10"
-CATALOG_JSON = REPO_ROOT / "orchestrator" / "ten_series_catalog.json"
+FLEET_DIRS = [REPO_ROOT / "series_fleet_10", REPO_ROOT / "series_fleet_wave2"]
+CATALOG_JSONS = [
+    REPO_ROOT / "orchestrator" / "ten_series_catalog.json",
+    REPO_ROOT / "orchestrator" / "wave2_twelve_series_catalog.json",
+]
 DOCS_DATA = REPO_ROOT / "docs" / "data"
 
 SLUG_RE = re.compile(r"^(?:INT\.|EXT\.|INT/EXT\.|I/E\.)", re.MULTILINE)
 
 
 def clean_em_dashes_in_fleet() -> int:
-    """Replace any stray em-dashes in series_fleet_10 files with spaced hyphens cleanly."""
+    """Replace any stray em-dashes in series fleet files with spaced hyphens cleanly."""
     replaced = 0
-    for f in sorted(FLEET_DIR.rglob("*")):
-        if not f.is_file() or f.suffix not in (".fountain", ".json", ".md", ".txt"):
+    for fdir in FLEET_DIRS:
+        if not fdir.exists():
             continue
-        txt = f.read_text(encoding="utf-8", errors="ignore")
-        cnt = txt.count("—")
-        if cnt:
-            # Preserve valid JSON escaping by simply replacing '—' with ' - ' (or '-' if already spaced)
-            new_txt = re.sub(r"\s*—\s*", " - ", txt)
-            if f.suffix == ".json":
-                # Verify JSON stays valid
-                json.loads(new_txt)
-            f.write_text(new_txt, encoding="utf-8")
-            replaced += cnt
+        for f in sorted(fdir.rglob("*")):
+            if not f.is_file() or f.suffix not in (".fountain", ".json", ".md", ".txt"):
+                continue
+            txt = f.read_text(encoding="utf-8", errors="ignore")
+            cnt = txt.count("—")
+            if cnt:
+                new_txt = re.sub(r"\s*—\s*", " - ", txt)
+                if f.suffix == ".json":
+                    json.loads(new_txt)
+                f.write_text(new_txt, encoding="utf-8")
+                replaced += cnt
     return replaced
 
 
@@ -469,12 +473,18 @@ def build_folded_states(norm_entities: dict[str, Any], norm_events: dict[str, An
 
 def main() -> None:
     replaced = clean_em_dashes_in_fleet()
-    print(f"Cleaned {replaced} stray em-dashes across series_fleet_10/")
+    print(f"Cleaned {replaced} stray em-dashes across series fleets")
 
-    specs_list = json.loads(CATALOG_JSON.read_text(encoding="utf-8"))
-    if isinstance(specs_list, dict):
-        specs_list = specs_list.get("series") or specs_list.get("worlds") or []
-    spec_by_id = {s["series_id"]: s for s in specs_list if isinstance(s, dict) and "series_id" in s}
+    spec_by_id: dict[str, dict[str, Any]] = {}
+    for cj in CATALOG_JSONS:
+        if not cj.exists():
+            continue
+        specs_list = json.loads(cj.read_text(encoding="utf-8"))
+        if isinstance(specs_list, dict):
+            specs_list = specs_list.get("series") or specs_list.get("worlds") or []
+        for s in specs_list:
+            if isinstance(s, dict) and "series_id" in s:
+                spec_by_id[s["series_id"]] = s
 
     cat_path = DOCS_DATA / "catalog.json"
     catalog = json.loads(cat_path.read_text(encoding="utf-8"))
@@ -483,7 +493,12 @@ def main() -> None:
     new_entries: list[dict[str, Any]] = []
     tot_words = tot_qa = tot_mmb = 0
 
-    for sdir in sorted(p for p in FLEET_DIR.iterdir() if p.is_dir() and p.name.startswith("w")):
+    series_dirs = []
+    for fdir in FLEET_DIRS:
+        if fdir.exists():
+            series_dirs.extend(sorted(p for p in fdir.iterdir() if p.is_dir() and p.name.startswith("w") and (p / "series_root.json").exists()))
+
+    for sdir in series_dirs:
         slug = sdir.name
         spec = spec_by_id.get(slug, {})
         sr = json.loads((sdir / "series_root.json").read_text(encoding="utf-8"))
@@ -533,9 +548,10 @@ def main() -> None:
         world_bible_md = build_world_bible_md(spec, sr, sn, bench, carryover)
 
         # Ensure series_root & season_root have Explorer-friendly keys
+        age_r = spec.get("age_rating") or spec.get("rating") or sr.get("rating", "")
         sr_out = dict(sr)
         sr_out.setdefault("series_id", slug)
-        sr_out.setdefault("genre_primary", f"{spec.get('cluster', '')} ({spec.get('age_rating', '')}) - {spec.get('genre_lens', sr.get('genre_primary', ''))}")
+        sr_out.setdefault("genre_primary", f"{spec.get('cluster', 'flagship_series')} ({age_r}) - {spec.get('genre_lens', sr.get('genre_primary', ''))}")
         sn_out = dict(sn)
         sn_out.setdefault("season_id", "s01")
         sn_out.setdefault("title", f"Season 1 ({len(ep_ids)} Episodes)")
@@ -552,7 +568,7 @@ def main() -> None:
             "season_title": sn_out.get("title", "Season 1"),
             "medium": sr_out.get("medium", "screenplay_hbo"),
             "genre_primary": sr_out.get("genre_primary", ""),
-            "age_rating": spec.get("age_rating", ""),
+            "age_rating": age_r,
             "episodes": len(ep_ids),
             "validation_errors": 0,
             "validation_warnings": 0,

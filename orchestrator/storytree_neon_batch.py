@@ -56,13 +56,87 @@ TRADEMARK_DENYLIST = [
     r"\bMordor\b", r"\bSauron\b", r"\bGandalf\b", r"\bFrodo\b", r"\bHobbit\b",
     r"\bCthulhu\b", r"\bNyarlathotep\b", r"\bMiskatonic\b", r"\bInnsmouth\b", r"\bR'lyeh\b",
     r"\bCylon\b", r"\bGalactica\b", r"\bKlingon\b", r"\bVulcan\b", r"\bStarfleet\b", r"\bBabylon 5\b",
+    r"\bUSS Enterprise\b", r"\bPicard\b", r"\bRomulan\b", r"\bFerengi\b", r"\bCardassian\b",
+    r"\bVorlon\b", r"\bMinbari\b", r"\bCentauri\b",
     r"\bMystic Falls\b", r"\bMikaelson\b", r"\bSalvatore\b", r"\bDelos\b", r"\bWestworld\b",
-    r"\bBrakebills\b", r"\bFillory\b", r"\bNevermore\b", r"\bHawkins\b",
+    r"\bBrakebills\b", r"\bFillory\b", r"\bNevermore\b", r"\bHawkins\b", r"\bDemogorgon\b",
     r"\bAirbender\b", r"\bFire Nation\b", r"\bBa Sing Se\b", r"\bGravity Falls\b", r"\bBill Cipher\b",
+    r"\bDipper\b", r"\bMabel\b", r"\bVice City\b",
+    r"\bMorpheus\b", r"\bAgent Smith\b", r"\bWinchester\b", r"\bCastiel\b", r"\bMulder\b", r"\bScully\b",
     r"\bShadowrun\b", r"\bArasaka\b", r"\bMilitech\b", r"\bBeholder\b", r"\bMind Flayer\b",
 ]
 _TRADEMARK_RE = re.compile("|".join(TRADEMARK_DENYLIST), re.IGNORECASE)
 _CASE_SENSITIVE_TRADEMARKS = re.compile(r"\bThe Upside Down\b")
+
+
+def sanitize_em_dashes(obj: Any) -> Any:
+    """Recursively replace em-dashes in JSON structures without breaking syntax."""
+    if isinstance(obj, str):
+        return obj.replace(" — ", ", ").replace("—", ", ")
+    if isinstance(obj, list):
+        return [sanitize_em_dashes(x) for x in obj]
+    if isinstance(obj, dict):
+        return {k: sanitize_em_dashes(v) for k, v in obj.items()}
+    return obj
+
+
+def build_age_rule(spec: Dict[str, Any]) -> str:
+    fw = spec.get("age_firewall", "adult_22_plus")
+    min_age = spec.get("min_character_age", 24)
+    if fw == "strict_clean_pg":
+        return (
+            "STRICT CLEAN PG / KIDS & ALL-AGES RULE: ZERO sexualization, ZERO adult romance, ZERO graphic gore. "
+            "Focus on wit, sibling/friend warmth, artisan wonder, gentle chills, courage, grief recovery, and clever puzzle mystery."
+        )
+    if fw == "clean_pg13":
+        return (
+            f"STRICT PG-13 RULE: ZERO sexualization of minors, ZERO explicit sexual scenes. "
+            f"Keep romantic intimacy strictly adult (age {max(20, min_age)}+), non-explicit, and emotionally grounded; "
+            "deliver rich philosophical, thriller, or retro-mystery tension with earned human loyalty."
+        )
+    if fw == "clean_tv14":
+        return (
+            f"STRICT TV-14 PRESTIGE DRAMA RULE: All leads age {min_age}+; ZERO sexualization of minors, ZERO explicit sexual content. "
+            "Deliver sharp political, diplomatic, or investigative adult stakes with grounded slow-burn emotional chemistry."
+        )
+    return (
+        f"ADULT HBO RULE: Strictly consenting adults age {min_age}+ only; ZERO minors in adult, romantic, or spy/danger plots "
+        "(any resort childcare pavilion is strictly a wholesome daytime background amenity completely walled off from adult or espionage plots); "
+        "ZERO disabled exploitation; ZERO sexual assault or graphic pornography; when intimate scenes occur, balance roughly 50% non-graphic "
+        "sensual/soft-erotic prose with 50% crisp HBO fade-to-black. NEVER name 'PERMA' or meta-psychology acronyms aloud."
+    )
+
+
+def load_canonical_anchor(spec: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+    rel = spec.get("canonical_lore_anchor")
+    if not rel:
+        return None
+    p = REPO_ROOT / rel
+    if p.exists():
+        return json.loads(p.read_text(encoding="utf-8"))
+    return None
+
+
+def build_hook_and_glitch_directive(spec: Dict[str, Any]) -> str:
+    parts = [
+        "ANTI-SLOP PRESTIGE CRAFT: Avoid generic AI tropes ('shadow syndicate', 'covert cabal', melodramatic monologues explaining trauma). "
+        "Give every character lived-in contradictions, dry humor, concrete mundane habits, and morally knotted choices where both horns hurt. "
+        "NEVER mention 'PERMA' or meta-frameworks aloud; embody meaning, craft, love, and temptation organically."
+    ]
+    if spec.get("multi_season_hooks"):
+        parts.append(
+            "MULTI-SEASON INTERLOCKING HOOK ARCHITECTURE: Plant EVERY hook listed in `multi_season_hooks` organically in S01E01-E05, "
+            "split/complicate them across competing factions and personal relationships in S01E06-E10, and leave concrete causal threads "
+            "ready to merge and pay off across S02-S05."
+        )
+    if spec.get("diegetic_glitch_protocol"):
+        parts.append(
+            "CANONICAL REALITY-SWITCH / DIEGETIC RESET & GLITCH PROTOCOL: "
+            + spec["diegetic_glitch_protocol"]
+            + " Include an explicit `canonical_anomaly_ledger` array recording every deliberate reality-switch, security reset, or planted in-story glitch "
+            "(anomaly_id, episode_id, in_story_cause, affected_characters, pre_state, post_state, diegetic_anchor_clue)."
+        )
+    return " ".join(parts)
 
 
 def check_ip_clean(text: str) -> List[str]:
@@ -330,66 +404,83 @@ def run_wave_requests(
 
 
 def wave1_prompt(spec: Dict[str, Any]) -> Tuple[str, str]:
-    age_rule = (
-        "STRICT CLEAN PG / ALL-AGES RULE: ZERO sexualization, ZERO explicit romance; focus on mentorship, elemental craft, courage, grief, humor, and friendship."
-        if spec["age_firewall"] == "strict_clean_pg"
-        else f"AGE FIREWALL: All romantic/adult characters strictly age {spec['min_character_age']}+; zero minors in adult plots, zero disabled exploitation, zero graphic pornography (50% non-graphic soft-erotic prose / 50% crisp HBO fade-to-black)."
-    )
+    age_rule = build_age_rule(spec)
+    craft_rule = build_hook_and_glitch_directive(spec)
     sys_p = (
-        "You are an HBO Prestige Showrunner & LAION Long-Form StoryTree Architect. "
+        "You are an Emmy-caliber HBO Prestige Showrunner & LAION Long-Form StoryTree Architect. "
         "Generate ONE valid JSON object with top-level keys `series_root`, `season_root`, and `expose` "
         "faithfully following the original LAION-AI/storytree specification: "
         "`series_root` (title, logline, medium, audiences[], 3-part identification_value, human_experience_dilemmas[], "
-        "narrative_vector, world_rules[], multi_season_engine), "
+        "narrative_vector, world_rules[], multi_season_engine, multi_season_hook_plan[]), "
         "`season_root` (season_number=1, episode_count=10, serialization='serialized', cliffhanger_policy, dramatic_question, entity_seed_list), "
-        "`expose` (ending-first `season_expose` [full spoilers, ~600 words] + `episode_exposes` array of all 10 episodes `ep-01`..`ep-10` "
-        "with cold_open, a_plot, b_plot, c_plot, cliffhanger_button). "
-        "STRICT IP RULE (G35_IP_CLEAN): Use 100% original character, place, faction, species, and world names — "
+        "`expose` (ending-first `season_expose` [full spoilers, ~700 words] + `episode_exposes` array of all 10 episodes `ep-01`..`ep-10` "
+        "with cold_open, a_plot, b_plot, c_plot, hook_plants_and_splits[], cliffhanger_button). "
+        "STRICT IP RULE (G35_IP_CLEAN): Use 100% original character, place, faction, species, and world names; "
         "ZERO copyrighted proper nouns from any inspiration media. "
         "ZERO em-dashes (use commas/colons/periods), ZERO AI promptonyms (Elara, Vance, Thorne, Mercer, Kael, Cassian, Corvus, Aris, Lyra, Varek, Silas, Valen, Sterling, Blackwell). "
-        + age_rule
+        + age_rule + " " + craft_rule
     )
     clean_spec = {k: v for k, v in spec.items() if k != "tonal_lineage"}
     usr_p = f"Build Wave 1 (L0 series_root + L0s season_root + L1 expose for all 10 episodes of Season 1) for:\n{json.dumps(clean_spec, indent=2)}"
+    anchor = load_canonical_anchor(spec)
+    if anchor:
+        usr_p += (
+            "\n\nMANDATORY CANONICAL LORE ANCHOR (PRESERVE 100% OF CHARACTER NAMES, PLACES, WORLD RULES, AND MULTI-SEASON ARCS "
+            "WHILE EXPANDING INTO A FULL 10-EPISODE SEASON 1):\n"
+            + json.dumps(anchor, ensure_ascii=False)
+        )
     return sys_p, usr_p
 
 
 def wave2_prompt(spec: Dict[str, Any], w1: Dict[str, Any]) -> Tuple[str, str]:
     clean_spec = {k: v for k, v in spec.items() if k != "tonal_lineage"}
+    age_rule = build_age_rule(spec)
+    craft_rule = build_hook_and_glitch_directive(spec)
     sys_p = (
         "You are an HBO Prestige Showrunner & W/M/N StoryTree Architect. "
         "Given the FULL verbatim Wave 1 blueprint (ZERO folding), emit ONE valid JSON object with top-level keys: "
         "`meta` (L2 big_questions[], central_dilemma with two genuinely costed horns, external_conflict, internal_conflict, relationship_arcs[], story_mind_perspectives {THEY, I, YOU, WE}), "
         "`drama_structure` (L2b version='plan-1.0' with ZERO event IDs: macro_lens, planned_anchors, acts[], per_episode_rhythm[10], five_axis_ending_plan), "
-        "`plots` (L3 multi-scope causal chains: series_arc, season_arc, multi_episode_arcs[], episode_plots[]), and "
-        "`entities` (L4 patchable-dict W/M/N initial roster of 12-16 characters/locations/objects/factions with age, backstory, distinct speech_signature, beliefs up to 3rd order, goals, commitments). "
-        "STRICT: ZERO copyrighted proper nouns, ZERO em-dashes, ZERO promptonyms."
+        "`plots` (L3 multi-scope causal chains: series_arc, season_arc, multi_season_hook_graph[], multi_episode_arcs[], episode_plots[]), and "
+        "`entities` (L4 patchable-dict W/M/N initial roster of 12-16 deeply idiosyncratic characters/locations/objects/factions with age, backstory, distinct speech_signature, beliefs up to 3rd order, goals, commitments). "
+        "STRICT: ZERO copyrighted proper nouns, ZERO em-dashes, ZERO promptonyms. "
+        + age_rule + " " + craft_rule
     )
     usr_p = f"Series Spec:\n{json.dumps(clean_spec, indent=2)}\n\nVerbatim Wave 1 (L0/L0s/L1):\n{json.dumps(w1, ensure_ascii=False)}"
+    anchor = load_canonical_anchor(spec)
+    if anchor:
+        usr_p += "\n\nCanonical Lore Anchor (must stay 100% consistent):\n" + json.dumps(anchor, ensure_ascii=False)
     return sys_p, usr_p
 
 
 def wave3_prompt(spec: Dict[str, Any], w1: Dict[str, Any], w2: Dict[str, Any]) -> Tuple[str, str]:
+    craft_rule = build_hook_and_glitch_directive(spec)
+    extra_keys = (
+        " Also include top-level `canonical_anomaly_ledger` listing every intentional reality-switch, security reset, or planted in-story glitch across ep-01..ep-10."
+        if spec.get("diegetic_glitch_protocol")
+        else ""
+    )
     sys_p = (
         "You are a Deterministic Causal-Event DAG Architect for Long-Form StoryTree. "
         "Given the FULL verbatim L0-L4 JSON (ZERO folding), emit ONE valid JSON object `{ \"events\": [...] }` (L5) "
-        "with 30-40 causal events across `ep-01`..`ep-10`, strictly 'because/therefore' causality, primary_plot, "
-        "episodes[], at least 9 multi-episode cliffhanger bridge events (`ep-01`->`ep-02` through `ep-09`->`ep-10`), "
-        "and explicit W/M/N state deltas. ZERO em-dashes, ZERO copyrighted proper nouns."
+        "with 32-42 causal events across `ep-01`..`ep-10`, strictly 'because/therefore' causality, primary_plot, "
+        "episodes[], hook_refs[] (linking to multi_season_hooks planted/split/merged), at least 9 multi-episode cliffhanger bridge events (`ep-01`->`ep-02` through `ep-09`->`ep-10`), "
+        "and explicit W/M/N state deltas. ZERO em-dashes, ZERO copyrighted proper nouns." + extra_keys + " " + craft_rule
     )
     usr_p = f"Verbatim L0-L1:\n{json.dumps(w1, ensure_ascii=False)}\n\nVerbatim L2-L4:\n{json.dumps(w2, ensure_ascii=False)}"
     return sys_p, usr_p
 
 
 def wave4_prompt(spec: Dict[str, Any], w1: Dict[str, Any], w2: Dict[str, Any], w3: Dict[str, Any], ep_start: int, ep_end: int) -> Tuple[str, str]:
+    craft_rule = build_hook_and_glitch_directive(spec)
     sys_p = (
         f"You are a Scene-Graph & Theory-of-Mind Architect. Build L6 `scenes` for Episodes {ep_start:02d} through {ep_end:02d} "
         "from the FULL verbatim L0-L5 blueprint (ZERO folding). Emit ONE valid JSON object `{ \"scenes\": [...] }` "
         "with 3-4 major dramatic scenes per episode (15-20 scenes total for this 5-episode half). "
         "Each scene MUST include: scene_id, episode_id, primary_event, location_id, present_characters[], focalization, "
         "entry_states, exit_states, beats[] (with sensory_access, dialogue_plan, minds_delta [1st-3rd order ToM], "
-        "wmn_patches[], implicit_facts_planted[]), and a sharp 6-8 line dialogue_specimen passing the attribution-free voice-swap test. "
-        "ZERO em-dashes, ZERO stock clichés, ZERO copyrighted names."
+        "wmn_patches[], implicit_facts_planted[], hook_refs[]), and a sharp 6-8 line dialogue_specimen passing the attribution-free voice-swap test. "
+        "ZERO em-dashes, ZERO stock clichés, ZERO copyrighted names. " + craft_rule
     )
     usr_p = (
         f"Author L6 scenes for ep-{ep_start:02d} through ep-{ep_end:02d}.\n\n"
@@ -412,19 +503,17 @@ def wave5_episode_prompt(
     ep_scenes = [s for s in scenes_all if s.get("episode_id") == ep_id]
     if not ep_scenes:
         ep_scenes = scenes_all
-    age_rule = (
-        "STRICT CLEAN PG / ALL-AGES RULE: Zero sexual content, zero explicit romance."
-        if spec["age_firewall"] == "strict_clean_pg"
-        else "ADULT HBO RULE: Strictly consenting adults only; zero minors in adult plots, zero graphic pornography; alternate 50% non-graphic soft-erotic sensual prose / 50% crisp HBO fade-to-black if intimate."
-    )
+    age_rule = build_age_rule(spec)
+    craft_rule = build_hook_and_glitch_directive(spec)
     sys_p = (
         f"You are an Emmy-caliber HBO Screenwriter writing Episode {ep_num:02d} of '{spec['title']}' in clean Fountain screenplay format. "
-        "Write a rich, complete ~4,000-5,500-word prestige television episode (~75% subtext-heavy spoken dialogue, ~25% lean camera-and-microphone-only action lines). "
+        "Write a rich, gripping, complete ~5,000-6,500-word prestige television episode (~75% subtext-heavy spoken dialogue with razor-distinct character voices, "
+        "~25% lean camera-and-microphone-only action lines). "
         "STRICT RULES: NEVER narrate private character thoughts in action lines; NEVER use em-dashes (use commas, periods, colons); "
         "NEVER use stock body clichés (heart pounding, jaw clenching, breath catching, throat tightening, knuckles turning white); "
-        "ZERO copyrighted proper nouns (G35_IP_CLEAN). "
-        "Honor every W/M/N state transition, Fog-of-War boundary, voice fingerprint, and cliffhanger bridge in the verbatim L6 scene graph below. "
-        + age_rule
+        "NEVER mention 'PERMA' aloud; ZERO copyrighted proper nouns (G35_IP_CLEAN). "
+        "Execute every W/M/N state transition, Fog-of-War boundary, subtle multi-season hook plant/split, voice fingerprint, canonical reality-switch/reset tell (if applicable), and cliffhanger bridge in the verbatim L6 scene graph below. "
+        + age_rule + " " + craft_rule
     )
     usr_p = (
         f"Write the COMPLETE Episode {ep_num:02d} ({ep_id}) Fountain screenplay for '{spec['title']}'.\n\n"
@@ -443,13 +532,20 @@ def wave6_benchmark_prompt(
     w3: Dict[str, Any],
     scenes_all: List[Dict[str, Any]],
 ) -> Tuple[str, str]:
+    glitch_clause = (
+        " Because this series features deliberate canonical reality-switches/security-resets/planted-glitches, ALSO include top-level `canonical_anomaly_ledger` "
+        "summarizing every intentional in-story reset/switch/glitch with exact cause and diegetic clue, AND dedicate at least 4 of the `mmb48_subtle_probes` "
+        "to distinguishing intentional logged canonical resets/glitches (VALID) from unlogged unintended continuity errors (BREAKDOWN)."
+        if spec.get("diegetic_glitch_protocol")
+        else ""
+    )
     sys_p = (
         "You are a Long-Context Theory-of-Mind (MMB-48) & Multi-Hop QA Benchmark Architect. "
         "Given the complete Season 1 StoryTree (L0-L6, ZERO folding), emit ONE valid JSON object with keys: "
-        "`multi_hop_qa` (25 challenging multi-episode questions requiring synthesis across ep-01..ep-10 on latent beliefs, 2nd/3rd-order ToM, physical/object custody, and causal chains, each with question, evidence_episodes[], ground_truth_answer), "
+        "`multi_hop_qa` (25 challenging multi-episode questions requiring synthesis across ep-01..ep-10 on latent beliefs, 2nd/3rd-order ToM, physical/object custody, multi-season hook plants/splits, and causal chains, each with question, evidence_episodes[], ground_truth_answer), "
         "`mmb48_subtle_probes` (12 subtle planted breakdown test cases across diverse MMB-48 classes F01-F48 plus 4 valid negative controls), and "
-        "`s02_carryover_entities` (terminal Season 1 W/M/N entity snapshot ready to launch Season 2 cleanly). "
-        "ZERO em-dashes, ZERO copyrighted names."
+        "`s02_carryover_entities` (terminal Season 1 W/M/N entity snapshot and active unresolved multi-season hooks ready to launch Season 2 cleanly). "
+        "ZERO em-dashes, ZERO copyrighted names." + glitch_clause
     )
     usr_p = (
         f"Build L8 Benchmark & Season 2 Carryover for '{spec['title']}'.\n\n"
@@ -498,14 +594,21 @@ def print_dry_run_plan(catalog: Dict[str, Any], max_budget_usd: float, mode: str
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="10-Series Grouped-Stage Gemini 4 Neon Batch Fleet")
+    global SERIES_OUT_ROOT, LEDGER_PATH, ACTIVE_BATCH_PATH, WAVE_STATUS_PATH
+    parser = argparse.ArgumentParser(description="Grouped-Stage Gemini 4 Neon Batch StoryTree Fleet")
     parser.add_argument("--catalog", default=str(CATALOG_PATH))
+    parser.add_argument("--out-dir", default=str(SERIES_OUT_ROOT))
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--mode", default="batch", choices=["batch", "sync"])
     parser.add_argument("--max-budget-usd", type=float, default=500.0)
     parser.add_argument("--poll-sec", type=int, default=25)
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
+
+    SERIES_OUT_ROOT = pathlib.Path(args.out_dir).resolve()
+    LEDGER_PATH = SERIES_OUT_ROOT / "budget_ledger.json"
+    ACTIVE_BATCH_PATH = SERIES_OUT_ROOT / "active_batches.json"
+    WAVE_STATUS_PATH = SERIES_OUT_ROOT / "wave_status.json"
 
     catalog = json.loads(pathlib.Path(args.catalog).read_text(encoding="utf-8"))
     if args.dry_run:
@@ -526,7 +629,7 @@ def main() -> None:
         parsed: Dict[str, Dict[str, Any]] = {}
         for key, raw in raw_map.items():
             try:
-                obj = parse_json_clean(raw)
+                obj = sanitize_em_dashes(parse_json_clean(raw))
                 ip_hits = check_ip_clean(json.dumps(obj))
                 if ip_hits:
                     raise ValueError(f"G35_IP_CLEAN violation: {ip_hits}")
@@ -534,7 +637,7 @@ def main() -> None:
             except Exception as e:
                 print(f"[{wave_name}] Healing {key} due to: {e}", flush=True)
                 repaired_raw = repair_single_sync(api_key, args.model, guard, req_map[key], str(e))
-                obj = parse_json_clean(repaired_raw)
+                obj = sanitize_em_dashes(parse_json_clean(repaired_raw))
                 parsed[key] = obj
         return parsed
 
@@ -642,8 +745,21 @@ def main() -> None:
         scenes_by_series[sid] = combined
         _save_json(SERIES_OUT_ROOT / sid / "s01" / "scenes.json", {"scenes": combined})
 
-    # ==================== WAVE 5a & 5b: L7 100 HBO EPISODE SCREENPLAYS ====================
-    for half_name, ep_range in [("wave5a_screenplays_ep01_05", range(1, 6)), ("wave5b_screenplays_ep06_10", range(6, 11))]:
+    # ==================== WAVE 5: L7 FULL HBO EPISODE SCREENPLAYS ====================
+    if len(series_list) > 10:
+        wave5_chunks = [
+            ("wave5a_screenplays_ep01_03", range(1, 4)),
+            ("wave5b_screenplays_ep04_05", range(4, 6)),
+            ("wave5c_screenplays_ep06_08", range(6, 9)),
+            ("wave5d_screenplays_ep09_10", range(9, 11)),
+        ]
+    else:
+        wave5_chunks = [
+            ("wave5a_screenplays_ep01_05", range(1, 6)),
+            ("wave5b_screenplays_ep06_10", range(6, 11)),
+        ]
+
+    for half_name, ep_range in wave5_chunks:
         if not wave_status.get(half_name):
             guard.assert_can_afford(25.0, half_name)
             reqs = []
@@ -657,18 +773,18 @@ def main() -> None:
             req_map = {r["key"]: r for r in reqs}
             for key, script_text in raw_m.items():
                 sid, ep_tag = key.split("__")
-                clean_script = script_text.replace("—", ", ")
+                clean_script = script_text.replace(" — ", ", ").replace("—", ", ")
                 ip_hits = check_ip_clean(clean_script)
-                if not clean_script or len(clean_script.split()) < 1200 or ip_hits:
+                if not clean_script or len(clean_script.split()) < 1500 or ip_hits:
                     reason = f"short/empty ({len(clean_script.split())}w) or IP hits={ip_hits}"
                     print(f"[{half_name}] Healing {key}: {reason}", flush=True)
-                    clean_script = repair_single_sync(api_key, args.model, guard, req_map[key], reason).replace("—", ", ")
+                    clean_script = repair_single_sync(api_key, args.model, guard, req_map[key], reason).replace(" — ", ", ").replace("—", ", ")
                 pdir = SERIES_OUT_ROOT / sid / "s01" / "prose"
                 pdir.mkdir(parents=True, exist_ok=True)
                 (pdir / f"{ep_tag}.fountain").write_text(clean_script, encoding="utf-8")
             wave_status[half_name] = True
             _save_json(WAVE_STATUS_PATH, wave_status)
-            print(f"[{half_name} DONE — 50 Episodes!] wave=${usd:.2f} | total=${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}", flush=True)
+            print(f"[{half_name} DONE - {len(reqs)} Episodes!] wave=${usd:.2f} | total=${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}", flush=True)
 
     # Assemble FULL_SEASON_01_SCREENPLAY.fountain per series
     for s in series_list:
@@ -678,12 +794,12 @@ def main() -> None:
         for ep in range(1, s["episodes"] + 1):
             fp = pdir / f"ep-{ep:02d}.fountain"
             if fp.exists():
-                parts.append(f"/* ================ {s['title'].upper()} — S01E{ep:02d} ================ */\n\n" + fp.read_text(encoding="utf-8"))
+                parts.append(f"/* ================ {s['title'].upper()} - S01E{ep:02d} ================ */\n\n" + fp.read_text(encoding="utf-8"))
         (SERIES_OUT_ROOT / sid / "s01" / "SEASON_01_FULL_SCREENPLAY.fountain").write_text("\n\n".join(parts), encoding="utf-8")
 
     # ==================== WAVE 6: L8 BENCHMARK QA + MMB-48 + S02 CARRYOVER ====================
     if not wave_status.get("wave6_benchmark_and_carryover"):
-        guard.assert_can_afford(12.0, "wave6_benchmark_and_carryover")
+        guard.assert_can_afford(15.0, "wave6_benchmark_and_carryover")
         w6_reqs = []
         for s in series_list:
             sid = s["series_id"]
@@ -704,8 +820,9 @@ def main() -> None:
         _save_json(WAVE_STATUS_PATH, wave_status)
         print(f"[WAVE 6 DONE] wave=${w6_usd:.2f} | total=${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}", flush=True)
 
+    tot_eps = sum(s["episodes"] for s in series_list)
     print(
-        f"\nALL 10 SERIES × 10 EPISODES (100 HBO EPISODES + L0-L8 STORYTREES) COMPLETE!\n"
+        f"\nALL {len(series_list)} SERIES x 10 EPISODES ({tot_eps} HBO EPISODES + L0-L8 STORYTREES) COMPLETE!\n"
         f"Verified cumulative spend: ${guard.data['total_spent_usd']:.2f} / ${args.max_budget_usd:.2f}\n"
         f"Ledger: {LEDGER_PATH}",
         flush=True,

@@ -1,0 +1,1064 @@
+{
+  "benchmark_meta": {
+    "series_id": "w58_red_milestone_nocturne_expanded",
+    "title": "The Red Milestone: Nocturne Cut",
+    "season": 1,
+    "episode_span": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "ep-06",
+      "ep-07",
+      "ep-08",
+      "ep-09",
+      "ep-10"
+    ],
+    "multi_hop_qa_count": 25,
+    "mmb48_subtle_probe_count": 12,
+    "negative_control_count": 4
+  },
+  "multi_hop_qa": [
+    {
+      "qa_id": "qa-01",
+      "category": "latent_beliefs",
+      "question": "Trace the exact stages by which Drill-Master Konrat Brenner's latent belief in Halden War-College's moral incorruptibility erodes across Season 1, identifying what physical evidence he initially rationalizes away and which single non-magical testimony finally pushes him to break his oath.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-03",
+        "ep-05",
+        "ep-07"
+      ],
+      "evidence_scenes": [
+        "sc-02",
+        "sc-07",
+        "sc-10",
+        "sc-19",
+        "sc-07-01"
+      ],
+      "ground_truth_answer": "In ep-01 (sc-02), Brenner dutifully accepts Rector Wenzel's instruction to keep Culmineo off Salt-Guild wharves as ordinary barracks hygiene. In ep-02 (sc-07), he scrapes sealing wax off Quay Shed Four's broken strongbox frame and recognizes pine pitch, beeswax, and bitter clove oil blended exclusively in Rector Wenzel's study, planting his first unspoken doubt. In ep-03 (sc-10), he extracts a shredded carbon tariff sheet bearing Wenzel's private monogram from Shed Four's rafters; clinging to institutional faith, he calls it outlaw forgery yet secretly hides the scrap inside his breastplate instead of reporting it to Wenzel. In ep-05 (sc-19), Brother Lukas breaks Brenner's denial with plain kitchen-table witness truth: Jakob ate winter lentils for six years and sold his dead wife Greta's silver combs to pay Halden tuition, proving Jakob was no forger, while wharf porters know Wenzel takes winter silver from foreclosing salt-houses. That testimony drives Brenner in ep-07 (sc-07-01) to chisel open Wenzel's iron strongbox, confirm three years of countersigned Master-Factor Ludger dividend receipts, and drop his silver Proctor badge into stable slush."
+    },
+    {
+      "qa_id": "qa-02",
+      "category": "latent_beliefs",
+      "question": "How does Councilwoman Sabina Wirtz's latent belief about her own power over Osterbruck's debts and over Harbor Judge Kaspar Mohn invert between Episode 1 and Episode 7?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-03",
+        "ep-06",
+        "ep-07"
+      ],
+      "evidence_scenes": [
+        "sc-02",
+        "sc-06",
+        "sc-11",
+        "sc-06-02",
+        "sc-06-03",
+        "sc-07-03"
+      ],
+      "ground_truth_answer": "In ep-01 (sc-02), Sabina believes rosewater bath-parlor intimacy and tariff liens give her effortless control over Osterbruck's magistrates, mistaking Judge Mohn's lack of flinching in scalding steam for pliant infatuation. In ep-02 (sc-06), Master-Factor Ludger's frost-cold silver dividend seal triggers her first private dread, driving her to order Jost's murder to keep her credit tidy. In ep-03 (sc-11), seeing cold white frost-chalk flake from beneath Mohn's fingernails onto his silk cuff reveals he is hollowing alive past usefulness, forcing her to bypass him and try buying Tilman. In ep-06 (sc-06-02 and sc-06-03), after Mohn serenely chars his palm over brazier coals and Ludger steps uninvited through her steam to transfer Mohn's winter-solstice arrears onto her guild seat, Sabina realizes she was never a creditor, only a terrified debtor whose charm cannot stop memory erasure. By ep-07 (sc-07-03), she abandons velvet privilege entirely, slashing free of her cloak into freezing reeds to survive purely on the leverage of Osterbruck's salt-treasury master-keys."
+    },
+    {
+      "qa_id": "qa-03",
+      "category": "latent_beliefs",
+      "question": "What childhood belief drove Tilman Riemer's hostility toward both Jakob and Culmineo since age fourteen, and what two distinct revelations in Episodes 7 and 8 dismantle both halves of that belief?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-05",
+        "ep-07",
+        "ep-08"
+      ],
+      "evidence_scenes": [
+        "sc-03",
+        "sc-19",
+        "sc-07-01",
+        "sc-08-02"
+      ],
+      "ground_truth_answer": "Since running away at fourteen, Tilman believed Jakob deliberately chose Culmineo as the favored son while living comfortably and leaving Tilman behind in the muddy yard, and that Culmineo looked down on Tilman from a gilded crimson-brick scholarship (ep-01, sc-03). The first half cracks in ep-07 (sc-07-01) when Konrat Brenner relays Brother Lukas's ep-05 account that Jakob did not live fat at all, but starved on plain winter lentils for six straight years and sold Greta's silver combs out of desperate paternal fear of poverty. The second half dissolves in ep-08 (sc-08-02) on Kaltenbruck's slate bridge when Tilman's split belt pouch spills the thumb-worn carved chestnut horse into blood-stained snow and Culmineo binds his ribs without Halden arrogance or mockery, pressing the horse gently back into Tilman's hand."
+    },
+    {
+      "qa_id": "qa-04",
+      "category": "latent_beliefs",
+      "question": "How does Culmineo Riemer's self-assessment of his Halden War-College magical gift shift from shame to conviction between Episodes 1, 2, 4, 9, and 10?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-04",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-03",
+        "sc-08",
+        "sc-14",
+        "sc-09-03",
+        "sc-10-01"
+      ],
+      "ground_truth_answer": "Culmineo begins Season 1 viewing his mocked sensory illusion craft and copper-artifact sight as trivial failures compared to battlefield fire or blood-healing. That shame deepens into crushing self-doubt in ep-02 (sc-08) when his clumsy unlisted healing light sputters uselessly in canal mud as twenty-three-year-old Wagon-Hand Jost bleeds out. In ep-04 (sc-14), Nadira's prism test shows him that his sensory sight reads the same hidden bronze-copper ledger as southern optical science. In ep-09 (sc-09-03), he realizes his acute memory for imperfect human details (such as Greta coughing on the third bar of her winter stove song) exposes the smooth hollowness of Krenn's stolen copper-pipe echoes. Finally, in ep-10 (sc-10-01), he stops apologizing for his gentle craft and channels raw lived sensory memory down the Harunabad-aligned bronze pipe, proving that unbought illusion-memory breaks a demonic charter brute war-magic could never touch."
+    },
+    {
+      "qa_id": "qa-05",
+      "category": "latent_beliefs",
+      "question": "Why does Magister Balthas Krenn genuinely refrain from using crude torture or drawing steel throughout Season 1, and what two specific miscalculations inside his worldview allow the protagonists to shatter the Kaltenbruck Parish Charter?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-06",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-01",
+        "sc-06-03",
+        "sc-08-03",
+        "sc-09-01",
+        "sc-09-03",
+        "sc-10-01"
+      ],
+      "ground_truth_answer": "Krenn genuinely believes winter cold, hunger, and inconsolable grief are Breitenmark's true tyrants and that polite forgetting is cleaner charity than twelve-hearth prayers; practically, he also knows serene voluntary signatures bind engraved brass charter plates twice as cleanly as frightened coercion (ep-01 sc-01, ep-08 sc-08-03, ep-09 sc-09-01). Two blind spots undo his Kaltenbruck ledger: first, he underestimates Nadira bint-Salim as a mere merchant rather than a Harunabad optical surveyor able to read the pre-Drowning acoustic safety-release runes in the upper gallery (ep-08 sc-08-03, ep-09 sc-09-02, ep-10 sc-10-01); second, he underestimates how violently unbought imperfect sensory love can resist dreamless sleep and overload a bolted brass plate, assuming Tilman will sign once Jakob forgets his sons' faces (ep-09 sc-09-04, ep-10 sc-10-01)."
+    },
+    {
+      "qa_id": "qa-06",
+      "category": "tom_2nd_3rd_order",
+      "question": "Map the nested second-order and third-order beliefs between Rector Wenzel and Konrat Brenner across Episodes 1, 2, 7, 9, and 10, including how Brenner uses third-order reasoning on his deathbed to plant a long-term threat against Wenzel.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-02",
+        "sc-07",
+        "sc-07-01",
+        "sc-07-04",
+        "sc-09-04",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "In ep-01 (sc-02), Wenzel knows Brenner's rigid obedience means he will never ask why Culmineo must stay off the wharves so long as it wears Halden regulations, while Brenner assumes Wenzel simply thinks him too blunt for guild courtesy. In ep-02 (sc-07) and ep-07 (sc-07-01), after finding clove-pitch Chapterhouse wax and chiseling the strongbox, Brenner realizes Wenzel specifically counted on his blind devotion never examining what sat inside Shed Four. Once the chest is cracked (ep-07 sc-07-04), Wenzel calculates that surviving guild councilors know he knows their own salt-bribes, letting him silence Brenner and nail a blood-heretic writ on Culmineo without scrutiny. Yet on Limestone Hall's snowy steps in ep-09 (sc-09-04), Brenner anticipates that several junior proctors already suspect Wenzel's books are crooked while obeying out of barracks habit, so he deliberately names Master-Factor Ludger's winter dividends aloud before taking two crossbow bolts. That planted seed pays off in ep-10 (sc-10-03) when the pale junior proctor nailing Culmineo's heretic writ quietly questions Wenzel about Brenner's accusation."
+    },
+    {
+      "qa_id": "qa-07",
+      "category": "tom_2nd_3rd_order",
+      "question": "How do the second-order and third-order assumptions among Tariq al-Zaydi, Nadira bint-Salim, and Osterbruck's customs clerks evolve across Episodes 2, 4, 6, and 10?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-04",
+        "ep-06",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-05",
+        "sc-15",
+        "sc-06-01",
+        "sc-06-03",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "In ep-02 (sc-05), Nadira notices Tariq is overly attentive to her cedar joinery, while Tariq assumes Nadira thinks he is just a nosy southern syndic auditing her estranged kinsmen's credit, letting him copy the pre-Drowning Tarmesh sluice-mark off her manifest unchallenged. In ep-04 (sc-15), Tariq exploits a third-order blind spot in Osterbruck's junior clerks, calculating they assume a foreign spice factor cares only about glass tariffs, which lets him buy pre-Drowning river-dredge logs with saffron and confirm that Nadira's own Harunabad guild-house deliberately flagged her lens shipment as bait without her knowledge. In ep-06 (sc-06-01), upon finding Harunabad optical sight-lines beneath Kaltenbruck's mills, Nadira independently guesses that her estranged southern house knew Breitenmark sat atop pre-Drowning stonework and set her up to flush it out. By ep-10 (sc-10-03), Tariq respects that Nadira decoded and survived the sluices independently while calculating that northern dukes will still be squabbling over salt tariffs when Harunabad's merchant houses arrive next spring."
+    },
+    {
+      "qa_id": "qa-08",
+      "category": "tom_2nd_3rd_order",
+      "question": "Explain the triangular Theory-of-Mind miscalculations among Sabina Wirtz, Tilman Riemer, and Marta Kolb from Episode 3 through Episode 7.",
+      "evidence_episodes": [
+        "ep-03",
+        "ep-04",
+        "ep-05",
+        "ep-06",
+        "ep-07"
+      ],
+      "evidence_scenes": [
+        "sc-11",
+        "sc-13",
+        "sc-15",
+        "sc-18",
+        "sc-06-02",
+        "sc-07-03"
+      ],
+      "ground_truth_answer": "In ep-03 (sc-11), Sabina assumes Marta expects Osterbruck to answer with clumsy militia rather than stealing Tilman out of her bed, and calculates that Tilman's hunger for dry boots and silver makes him willing to hide a private safe-conduct token. In ep-04 (sc-15), Tilman guesses Sabina thinks he is cheap enough to sell out his twin for a watch-captain's badge, convincing himself he can play along, steal Jakob's deed, and slip away cleanly. However, Marta reads Tilman's guardedness and suspects Sabina underestimates outlaw discipline, secretly shadowing Tilman to Osterbruck's north gate with six riders in ep-05 (sc-18). Inside Sabina's bath-parlor (ep-05 sc-18 and ep-06 sc-06-02), Sabina misreads Tilman's silence over roasted pork as bargaining up the silver bonus until Tilman sees Judge Mohn's palm smoking on brazier coals and realizes Sabina is terrified rather than sovereign. Finally, in ep-07 (sc-07-03), Marta assumes Sabina is a pampered magistrate who will yield once her coach overturns, misreading Sabina half a second too late as Sabina slashes free of her velvet cloak into the reeds."
+    },
+    {
+      "qa_id": "qa-09",
+      "category": "tom_2nd_3rd_order",
+      "question": "How do Culmineo and Nadira's mutual second-order and third-order perceptions transform from guarded performance in Episode 2 to unspoken tactical synchronization in Episode 9?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-04",
+        "ep-06",
+        "ep-08",
+        "ep-09"
+      ],
+      "evidence_scenes": [
+        "sc-05",
+        "sc-14",
+        "sc-06-04",
+        "sc-08-03",
+        "sc-09-02"
+      ],
+      "ground_truth_answer": "In ep-02 (sc-05), Culmineo tries clumsy Harunabad romantic verse because he fears Nadira assumes northern mages treat southern artisans awkwardly, while Nadira sees through the pretense to his coin-rubbing tremor and honest desperation. In ep-04 (sc-14), over charcoal and prisms, Culmineo realizes Nadira does not expect him to perform fearless heroism like Tilman, freeing him to speak plainly about Jost and his mother, while Nadira notices he respects her craft rather than flattering an exotic daydream. In ep-06 (sc-06-04), Culmineo recognizes Nadira thought he might retreat into barracks shame after the quarry pipes, so letting her see his trembling fingers seals genuine equality. By ep-08 (sc-08-03) and ep-09 (sc-09-02), their trust requires no spoken vows: Nadira quietly slips into the upper gallery trusting Culmineo to hold out against Greta's phantom voice, and a single hairline prism flash off the bronze cornice tells Culmineo she has found the optical safety-release."
+    },
+    {
+      "qa_id": "qa-10",
+      "category": "tom_2nd_3rd_order",
+      "question": "Why does Sabina Wirtz allow her Osterbruck Salt-Guild rivals to haul away her carved rosewater bath-tubs without intervening in Episode 10, and what third-order calculation governs her survival strategy going into Season 2?",
+      "evidence_episodes": [
+        "ep-07",
+        "ep-08",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-07-03",
+        "sc-08-01",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "After slashing free of her velvet cloak into freezing Birch-Hollow reeds in ep-07 (sc-07-03), rumors spread among fleeing guild clerks in ep-08 (sc-08-01) that Councilwoman Wirtz drowned while Marta Kolb holds her brass public seal. In ep-10 (sc-10-03), Sabina deliberately watches from a rain-dark alley as rival councilors loot her bath-parlor because she knows they believe her dead and expect locksmiths to crack the city vault with a stolen or forged seal. Knowing that Osterbruck's sealed salt treasury cannot be opened without the heavy iron master-keys stitched into her plain wool pocket, she trades her visible estate for total urban invisibility while calculating she will eventually need a ruthless alliance with Marta Kolb, who controls the upriver approaches."
+    },
+    {
+      "qa_id": "qa-11",
+      "category": "object_custody",
+      "question": "Trace the physical custody, concealment, exposure, and thematic payoff of Jakob's carved chestnut horse across Season 1.",
+      "evidence_episodes": [
+        "ep-04",
+        "ep-06",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-13",
+        "sc-06-02",
+        "sc-08-02",
+        "sc-09-01",
+        "sc-09-03",
+        "sc-09-04",
+        "sc-10-01"
+      ],
+      "ground_truth_answer": "Whittled by Jakob with a crooked ear before Halden split the twins at age ten, the wooden chestnut horse stays hidden inside Tilman's leather coin pouch for nine years of exile, kept close even when he undresses in Marta's tent (ep-04 sc-13) and weighing subtly in his coat pocket while Sabina tempts him with roasted pork and clean boots (ep-06 sc-06-02). Its concealment breaks in ep-08 (sc-08-02) on Kaltenbruck's slate bridge when an iron salt-hook slashes Tilman's ribs and splits his belt pouch, spilling the thumb-worn horse into reddening snow; Culmineo picks it up without mockery and presses it gently back into Tilman's hand. In ep-09 (sc-09-01, sc-09-03, sc-09-04), Tilman invokes the crooked-eared horse trying to jog Jakob's memory and keeps his free hand resting over it in his pocket as Krenn places the copper stylus in his palm. In ep-10 (sc-10-01), remembering the horse alongside Marta's woodsmoke and his twin's scraped knuckles drives Tilman to snap Krenn's copper stylus cleanly across his knee."
+    },
+    {
+      "qa_id": "qa-12",
+      "category": "object_custody",
+      "question": "Account for every distinct physical copy of documentary proof linking Halden Rector Wenzel to Master-Factor Ludger's winter dividends across Season 1, including who holds or destroys each copy by the end of Episode 10.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-03",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-01",
+        "sc-03",
+        "sc-10",
+        "sc-07-01",
+        "sc-09-04",
+        "sc-10-02",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "There are four distinct physical sets of documentary evidence: (1) Jakob's missing salt-tariff tallies bearing Wenzel's Halden Chapterhouse cipher, locked in the false bottom of Quay Shed Four's oak strongbox (ep-01 sc-01) and recovered by Culmineo and Tilman (ep-01 sc-03), remaining with the fugitives; (2) Jakob's shredded backup carbon sheet carrying Wenzel's private monogram, pulled from Shed Four's overhead rafters by Konrat Brenner in ep-03 (sc-10) and concealed inside his iron coat; (3) three years of countersigned winter-dividend receipts plus orders to bury Jakob's audit, chiseled out of Rector Wenzel's Chapterhouse strongbox by Brenner in ep-07 (sc-07-01), carried north inside his breastplate, recovered off Brenner's corpse by Wenzel's senior lieutenant in ep-10 (sc-10-02), and ordered burned by Wenzel before vespers in ep-10 (sc-10-03); and (4) a duplicate winter-dividend roll held by Balthas Krenn, which Krenn scoops into his oiled-leather satchel and carries safely through the flooded northern mine-adit in ep-10 (sc-10-02) without Wenzel knowing it survives."
+    },
+    {
+      "qa_id": "qa-13",
+      "category": "object_custody",
+      "question": "How many Tarmesh Brass Ledger-Plates appear in Season 1, how do their travel paths differ before Episode 9, and what is the exact final physical state and custody of every plate at the end of Episode 10?",
+      "evidence_episodes": [
+        "ep-05",
+        "ep-06",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-17",
+        "sc-06-03",
+        "sc-08-03",
+        "sc-08-04",
+        "sc-10-01",
+        "sc-10-02"
+      ],
+      "ground_truth_answer": "Three Tarmesh Brass Ledger-Plates appear in Season 1. Plate One is the active Kaltenbruck Parish Charter plate, already bolted as a pressure-wedge inside the flooded central acoustic junction-pipe beneath Kaltenbruck's Limestone Hall (learned via quarry-pipe echo in ep-05 sc-17 and seen directly in ep-08 sc-08-04). Plates Two and Three are two intact spare brass ledger-plates pre-engraved for neighboring famine-struck duchies; they travel in sealed oiled-leather cases inside Balthas Krenn's satchel aboard his closed mountain carriage departing Osterbruck at dusk in ep-06 (sc-06-03) and arriving in Kaltenbruck in ep-08 (sc-08-03). In ep-10 (sc-10-01), Culmineo's sensory surge splits Plate One cleanly down the middle, leaving broken brass shards for Wenzel's Halden riders to find, while Krenn calmly scoops Plates Two and Three intact into his satchel and escapes through the flooded northern mine-adit (ep-10 sc-10-02)."
+    },
+    {
+      "qa_id": "qa-14",
+      "category": "object_custody",
+      "question": "Trace the separate custody paths of Jakob Riemer's oilskin-wrapped freight-book and his original Shed Four salt-deed from Episode 2 through Episode 8.",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-05",
+        "ep-06",
+        "ep-08"
+      ],
+      "evidence_scenes": [
+        "sc-08",
+        "sc-18",
+        "sc-06-02",
+        "sc-08-02"
+      ],
+      "ground_truth_answer": "Jakob's oilskin-wrapped freight-book is carried by twenty-three-year-old Wagon-Hand Jost onto Osterbruck's foggy stone canal bridge in ep-02 (sc-08); Jost shoves it into Culmineo's ribs moments before Sabina's dock-bravos fatally slash his throat, so the mud-spattered freight-book stays tucked inside Culmineo's coat as the fugitives flee north. Separately, Jakob's original Shed Four salt-deed sits locked in Sabina Wirtz's outer lacquer study in Osterbruck, dangled as morning bait to Tilman in ep-05 (sc-18). In ep-06 (sc-06-02), after seeing Judge Mohn roasting his bare palm on brazier coals, Tilman snatches the original salt-deed straight off Sabina's lacquer desk, drops her captaincy warrant into the bathwater, carries the deed through three days of sleet alongside Brenner, and finally presses it into Culmineo's coat pocket on Kaltenbruck's slate bridge in ep-08 (sc-08-02) while Culmineo binds his bleeding ribs."
+    },
+    {
+      "qa_id": "qa-15",
+      "category": "object_custody",
+      "question": "Contrast what Marta Kolb seizes from Sabina Wirtz's overturned guild coach in Episode 7 with what Sabina actually retains, and explain why that distinction determines Osterbruck's post-Season 1 balance of power.",
+      "evidence_episodes": [
+        "ep-06",
+        "ep-07",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-06-02",
+        "sc-06-03",
+        "sc-07-03",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "When Marta Kolb's Red-Birch outlaws overturn Sabina's fleeing river coach outside Birch-Hollow bridge in ep-07 (sc-07-03), Marta seizes Sabina's private guild silver chests, her slashed velvet cloak, and her public brass Salt-Guild seal, plunging Osterbruck's guild council into succession chaos while giving Marta uncontested command of the Sunken Forest river-approaches. However, Sabina had stitched the sole heavy iron master-keys to Osterbruck's sealed salt treasury inside her plain wool under-pocket rather than her velvet cloak (moved from her inner dressing chest referenced in ep-06 sc-06-02 and sc-06-03). Because Osterbruck's salt vault cannot be opened with a forged or stolen council seal alone (ep-07 sc-07-03, ep-10 sc-10-03), neither Marta nor the rival councilors carving up Sabina's bath-parlor can access the city's main treasury without the invisible exile holding the iron keys."
+    },
+    {
+      "qa_id": "qa-16",
+      "category": "multi_season_hooks",
+      "question": "Synthesize the full Season 1 plant-to-merge-setup trajectory of multi-season hook h58_01 (Halden Winter-Dividend Tallies) and explain why Rector Wenzel's Episode 10 cover-up actually accelerates Halden's Season 3 civil war.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-03",
+        "ep-05",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-02",
+        "sc-03",
+        "sc-07",
+        "sc-10",
+        "sc-19",
+        "sc-07-01",
+        "sc-07-04",
+        "sc-09-04",
+        "sc-10-02",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "Hook h58_01 is foreshadowed by Wenzel's pear-paring wharf warning (ep-01 sc-02) and planted when Culmineo and Tilman pull Wenzel-ciphered winter-dividend tallies from Jakob's strongbox (ep-01 sc-03). It deepens via clove-pitch Chapterhouse wax (ep-02 sc-07), Wenzel's monogrammed carbon in Shed Four's rafters (ep-03 sc-10), and Brother Lukas's winter-lentil revelation (ep-05 sc-19), then splits open when Brenner chisels Wenzel's lockbox, renounces his silver badge, and triggers Wenzel's dispatch of twenty armed Recall horsemen (ep-07 sc-07-01 and sc-07-04). In ep-09 (sc-09-04), dying Brenner loudly exposes Wenzel's Ludger dividends in front of twenty junior proctors. Although Wenzel burns Brenner's coat-papers and nails a Solmar blood-heretic gallows writ against Culmineo across Goose-Market Square in ep-10 (sc-10-03), his cover-up backfires across two live vectors: surviving junior proctors now harbor quiet mutiny over Brenner's words, and Krenn escaped north holding a duplicate winter-dividend roll Wenzel does not know exists (ep-10 sc-10-02)."
+    },
+    {
+      "qa_id": "qa-17",
+      "category": "multi_season_hooks",
+      "question": "Trace how multi-season hook h58_02 (Harunabad Optical Crates and Pre-Drowning Sluice Runes) moves from a local customs impoundment in Episode 2 to an international southern merchant race at the end of Episode 10.",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-04",
+        "ep-06",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-05",
+        "sc-08",
+        "sc-14",
+        "sc-15",
+        "sc-06-01",
+        "sc-06-03",
+        "sc-08-01",
+        "sc-09-02",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "Hook h58_02 plants in ep-02 (sc-05) when foreign harbor factor Tariq al-Zaydi uses folding brass calipers on Nadira's impounded cedar lens crates while discreetly copying a pre-Drowning Tarmesh sluice-mark off her manifest, then buys her impounded wharf papers after bailiffs evict her (ep-02 sc-08). In ep-04, Nadira's prism reveals bronze-copper filings in the frost-chalked pledges (sc-14) while Tariq bribes an Osterbruck clerk with saffron for pre-Drowning river-dredge surveys proving Nadira's estranged Harunabad guild-house deliberately tagged her crates as bait (sc-15). In ep-06, hook h58_02 splits open: Nadira discovers third-harbor Harunabad optical sight-lines etched directly onto Kaltenbruck's nine-hundred-year-old bronze sluice-valves and caches a charcoal shorthand sketch along Grete's quarry fallback milestone (sc-06-01), while Tariq hires a swift scout to ride north (sc-06-03). In ep-08 (sc-08-01), Tariq's scout buys that charcoal rubbing from a fleeing guild clerk for three silver marks. After Nadira uses the runes' optical safety-release to save the vault (ep-09 sc-09-02), Tariq seals her sketches inside a wax cylinder aboard a fast galley bound for Harunabad's glass-syndics before winter ice closes the river bar (ep-10 sc-10-03)."
+    },
+    {
+      "qa_id": "qa-18",
+      "category": "multi_season_hooks",
+      "question": "Trace multi-season hook h58_03 from Marta Kolb's Episode 3 barge ambush to the fractured Season 1 exit positions of Marta Kolb, Sabina Wirtz, and Tilman Riemer.",
+      "evidence_episodes": [
+        "ep-03",
+        "ep-04",
+        "ep-05",
+        "ep-06",
+        "ep-07",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-09",
+        "sc-11",
+        "sc-15",
+        "sc-18",
+        "sc-06-02",
+        "sc-06-03",
+        "sc-07-03",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "Hook h58_03 plants in ep-03 (sc-09) when Marta's Red-Birch outlaws capture Sabina's customs salt-barge carrying watertight chests of frost-chalked Kaltenbruck parish pledges countersigned by Harbor Judge Kaspar Mohn on rosewater stationery. Seeing frost-chalk on Mohn's cuffs (ep-03 sc-11), Sabina bypasses him and sends a white-rag skiff offering Tilman Harbor Watch captaincy, erased warrants, and warm sheets (ep-04 sc-15). Hook h58_03 splits across ep-05 and ep-06: Tilman hides the token and rides south into Sabina's steam-parlor while Marta shadows Osterbruck's north gate with six riders (ep-05 sc-18), then Tilman rejects Sabina's warrant into the bathwater after watching Mohn char his palm over hot coals, seconds before Krenn transfers Mohn's winter-solstice arrears onto Sabina's guild seat (ep-06 sc-06-02 and sc-06-03). Fleeing upriver by night, Sabina rides straight into Marta's ep-07 river-road ambush (sc-07-03). By ep-10 (sc-10-03), Marta dominates Birch-Hollow's river-approaches holding Sabina's public seal, ruined Sabina stalks Osterbruck's alleys gripping the city's sole salt-treasury master-keys, and Tilman stands reconciled with his family in Lukas's cellar with unresolved smoky tension toward Marta."
+    },
+    {
+      "qa_id": "qa-19",
+      "category": "multi_season_hooks",
+      "question": "Trace every acoustic and material beat of multi-season hook h58_04 (Krenn's Escaped Brass Plates and Copper-Pipe Whispers) and explain why Season 1's final moment proves Kaltenbruck's shattered plate did not end Culmineo's personal vulnerability.",
+      "evidence_episodes": [
+        "ep-03",
+        "ep-05",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-12",
+        "sc-17",
+        "sc-08-03",
+        "sc-09-03",
+        "sc-10-01",
+        "sc-10-02",
+        "sc-10-03",
+        "sc-10-04"
+      ],
+      "ground_truth_answer": "Hook h58_04 is foreshadowed in ep-03 (sc-12) when Culmineo touches a seized barge copper tally-tube bare-handed and hears Jakob's flat voice reciting winter bread prices. It formally plants on Day Two of the mountain climb in ep-05 (sc-17) when a collapsed quarry cistern's Tarmesh drainage pipe floods Culmineo's inner ear with Greta's stove lullaby and Krenn's velvet voice revealing that engraved brass ledger-plates bolted into bronze conduits anchor parish charters. In ep-08 (sc-08-03), Krenn brings two spare intact plates in oiled leather into Kaltenbruck, and in ep-09 (sc-09-03) full vault resonance draws cold blood from Culmineo's left nostril. Although Culmineo shatters Kaltenbruck's active plate in ep-10 (sc-10-01), gripping the main bronze pipe bare-handed at full resonance burns a permanent acoustic imprint into his left inner ear. Krenn escapes down the flooded northern mine-adit carrying both intact spare plates (sc-10-02), a frost-chalked grey-wool courier rides into a famine-struck eastern duchy (sc-10-03), and in Lukas's cellar (sc-10-04) Krenn tests an escaped plate in a fresh flooded conduit, murmuring politely behind Culmineo's left ear to prove the acoustic tether remains open."
+    },
+    {
+      "qa_id": "qa-20",
+      "category": "multi_season_hooks",
+      "question": "How do multi-season hooks h58_02 and h58_04 interlock mechanically in Kaltenbruck's climax, and what unintended geopolitical consequence does Nadira's survival craft trigger for Seasons 2 through 4?",
+      "evidence_episodes": [
+        "ep-04",
+        "ep-06",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-14",
+        "sc-06-01",
+        "sc-08-01",
+        "sc-09-02",
+        "sc-10-01",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "Kaltenbruck's active brass charter plate (h58_04) is bolted as a hydraulic pressure-wedge directly inside nine-hundred-year-old submerged Tarmesh bronze stonework built under a pre-Drowning Harunabad optical-acoustic treaty (h58_02). As Nadira deduces via prism-refracted candlelight in ep-09 (sc-09-02), smashing the plate physically with iron would burst the water-seal and drown everyone inside the vault. Only by reading the Harunabad surveyor runes she uncovered in ep-06 (sc-06-01) and cranking the greased upper Harunabad sluice-valve thirty degrees into optical alignment can she open an unfiltered back-conduit allowing Culmineo's living sensory memory to crack the brass safely (ep-10 sc-10-01). Yet the exact precaution Nadira took in ep-06, pinning a charcoal shorthand rubbing of those runes to a quarry milestone as Grete's fallback mark, allowed a fleeing guild clerk to grab it and sell it to Tariq's scout in ep-08 (sc-08-01), enabling Tariq's ep-10 fast galley dispatch that draws Harunabad's glass-brokers into Breitenmark's bronze economy."
+    },
+    {
+      "qa_id": "qa-21",
+      "category": "causal_chains",
+      "question": "Reconstruct the exact staggered horse-rider travel choreography across the three-day Kaltenbruck Pass barrier from Episode 5 through Episode 10, explaining why each faction arrives in its exact sequence without any communication leaks.",
+      "evidence_episodes": [
+        "ep-05",
+        "ep-06",
+        "ep-07",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-17",
+        "sc-20",
+        "sc-06-03",
+        "sc-07-01",
+        "sc-07-04",
+        "sc-08-01",
+        "sc-08-03",
+        "sc-09-04",
+        "sc-10-02",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "Because wet sulfur-fog across Kaltenbruck High Pass reliably kills carrier pigeons (ep-05 sc-17), all movement and dispatches travel strictly at three-day horse speed. Wave One (Culmineo, Nadira, and Grete Vogt) climbs from Birch-Hollow and crests Kaltenbruck at dusk on Day Three (ep-05 sc-20) while Tilman is one day south in Osterbruck. Wave Two (Balthas Krenn in his closed mountain carriage, trailed by Tariq's scout) departs Osterbruck at dusk in ep-06 (sc-06-03) and reaches Kaltenbruck three days later in ep-08 (sc-08-01, sc-08-03). Wave Three (Tilman and Konrat Brenner) departs Osterbruck pre-dawn in ep-07 (sc-07-01), twelve hours behind Krenn, closing to three hours behind Krenn's fresh carriage ruts on Day Three in ep-08 (sc-08-01). Wave Four (Rector Wenzel's twenty Recall horsemen) departs only after dawn prayers expose Wenzel's chiseled lockbox in ep-07 (sc-07-04), placing them exactly one full day behind Tilman and Brenner in ep-08 (sc-08-03) so they emerge out of the dusk sulfur-fog right during Episode 9's Sluice-Supper (sc-09-04). Finally, after the vault collapses, three full return riding days elapse before Wenzel's fresher riders and Tariq's scout trigger ep-10's Osterbruck clampdown and galley launch (sc-10-02, sc-10-03)."
+    },
+    {
+      "qa_id": "qa-22",
+      "category": "causal_chains",
+      "question": "Trace the unbroken causal chain linking Jakob Riemer's discovery of a three-mark tare-sheet deduction in Episode 1 to Culmineo Riemer being nailed to Goose-Market Square as an outlawed blood-heretic in Episode 10.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-03",
+        "ep-07",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-01",
+        "sc-03",
+        "sc-04",
+        "sc-06",
+        "sc-07",
+        "sc-08",
+        "sc-07-04",
+        "sc-10-03"
+      ],
+      "ground_truth_answer": "Jakob discovers three marks shaved off every northern wain and routed outside the guild book under Rector Wenzel's Chapterhouse cipher, locking his audit in Shed Four's false-bottom strongbox (ep-01 sc-01). To silence the audit, Master-Factor Ludger binds Jakob with a copper-tasting apple and loads him onto a northern salt-wain, which loyal Wagon-Hand Jost witnesses (ep-01 sc-01, sc-04). Because the twins pick Shed Four's padlock and Jost reports the grey-wool carters, Ludger pressures Sabina Wirtz in ep-02 (sc-06), driving Sabina to send dock-bravos to kill Jost before midnight. Simultaneously, Brenner's inspection of Shed Four's broken lock reveals clove-pitch Chapterhouse wax, putting Brenner personally onto the canal parapet at midnight (ep-02 sc-07). When Sabina's bravos slash Jost's throat on the bridge, Culmineo casts desperate unlisted healing light trying to save Jost directly in Brenner's line of sight, breaking Solmar Guild Badge Law inside walled Osterbruck (ep-02 sc-08). That bridge felony later gives Rector Wenzel the legal pretext to hunt Brenner and Culmineo north (ep-07 sc-07-04) and bury Brenner's treason audit behind a duchy-wide blood-heretic gallows writ against Culmineo (ep-10 sc-10-03)."
+    },
+    {
+      "qa_id": "qa-23",
+      "category": "causal_chains",
+      "question": "Track how Debt-Eater Sensory and Identity Decay escalates step-by-step across multiple characters in Episodes 1 through 9, and identify the exact sensory detail in Episode 9 that shows Culmineo how to reverse it in Episode 10.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-03",
+        "ep-04",
+        "ep-05",
+        "ep-06",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-01",
+        "sc-02",
+        "sc-11",
+        "sc-16",
+        "sc-20",
+        "sc-06-01",
+        "sc-06-02",
+        "sc-07-02",
+        "sc-09-01",
+        "sc-09-03",
+        "sc-10-01"
+      ],
+      "ground_truth_answer": "Decay begins with taste inversion and loss of smell: Jakob bites an immaculate apple that tastes of wet blood and copper pennies (ep-01 sc-01), and Judge Mohn taps his painted porcelain snuffbox without inhaling snuff or flinching in scalding steam (ep-01 sc-02). Next comes physical frost-chalk and thermal insensitivity: white frost-chalk blooms under Mohn's nails (ep-03 sc-11), a barefoot Kaltenbruck grain-carter walks freezing sleet and lifts a glowing alder brand without flinching (ep-04 sc-16), Reeve Lindner fails to notice his frost-white thumbnails cracking (ep-06 sc-06-01), and Mohn blissfully chars his bare palm on brazier coals (ep-06 sc-06-02). Finally comes selective erasure of painful grief and cherished identity: the Kaltenbruck widow hums serenely over an empty heirloom cradle (ep-05 sc-20), Jakob apologetically forgets Greta's face and name (ep-07 sc-07-02), forgets Tilman at supper (ep-09 sc-09-01), and loses both twins by ep-09's end (sc-09-04). In ep-09 (sc-09-03), Culmineo realizes Krenn's copper-pipe version of Greta's winter stove lullaby sanded out the raspy third-bar cough from wet kindling; recognizing that Tarmesh flattening cannot digest raw, imperfect living truth gives him the exact sensory fuel (burnt rye crust, Jost's off-key shanty, Nadira's anise-and-sandstone skin, Greta's third-bar cough) to crack the brass plate in ep-10 (sc-10-01)."
+    },
+    {
+      "qa_id": "qa-24",
+      "category": "causal_chains",
+      "question": "Demonstrate how Brother Lukas's quiet conversation over salted lentils in Episode 5 indirectly triggers both the collapse of Osterbruck's Salt-Guild council in Episode 7 and the survival of the Riemer family in Episode 10.",
+      "evidence_episodes": [
+        "ep-05",
+        "ep-07",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-19",
+        "sc-07-01",
+        "sc-07-03",
+        "sc-08-02",
+        "sc-09-04",
+        "sc-10-01"
+      ],
+      "ground_truth_answer": "In ep-05 (sc-19), Brother Lukas tells Konrat Brenner plainly that Jakob ate plain winter lentils for six years and sold Greta's silver combs to pay Halden tuition while Rector Wenzel drew winter silver from foreclosing salt-houses. That breaks Brenner's denial, driving him in ep-07 (sc-07-01) to chisel open Wenzel's iron strongbox at midnight. Dawn whispers of Halden's broken strongbox combine with Krenn's bath-parlor ultimatum to panic Sabina Wirtz into fleeing Osterbruck by night coach, sending her straight into Marta Kolb's Birch-Hollow ambush that shatters Osterbruck's Salt-Guild council (ep-07 sc-07-03). Simultaneously, Brenner's mutiny leads him to save Tilman at the north stables, ride three days north to fight beside Tilman on Kaltenbruck's slate bridge (ep-08 sc-08-02), and take two Halden crossbow bolts on Limestone Hall's steps while jamming the oak door bar shut (ep-09 sc-09-04), buying the exact final minutes needed for Tilman, Nadira, and Culmineo to shatter the brass plate and escape up Grete's goat-track (ep-10 sc-10-01, sc-10-02)."
+    },
+    {
+      "qa_id": "qa-25",
+      "category": "causal_chains",
+      "question": "Why does Culmineo deliberately refrain from using Halden healing magic on Tilman's bleeding rib-wound on Kaltenbruck's slate bridge in Episode 8, and how does that restraint mirror the broader reversal of his Episode 2 canal-bridge trauma?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "evidence_scenes": [
+        "sc-08",
+        "sc-08-02",
+        "sc-09-03",
+        "sc-10-01"
+      ],
+      "ground_truth_answer": "In ep-02 (sc-08), panicked reliance on Halden blood-healing failed miserably in canal mud, leaving Jost dead under sputtering light and triggering Brenner's Solmar manhunt. On Kaltenbruck's slate bridge in ep-08 (sc-08-02), Tilman explicitly warns Culmineo not to touch him with crooked Halden glow, and Culmineo instead tears his own crimson-trimmed Halden coat sleeve to bind Tilman's ribs honestly with clean wool, letting the physical act reveal the spilled carved chestnut horse and heal thirteen years of brotherly estrangement. When Krenn tries to weaponize Jost's blood in ep-09 (sc-09-03) by offering effortless copper healing mastery, Culmineo refuses to trade away his clumsy, vulnerable human hands, and in ep-10 (sc-10-01) turns Jost's remembered off-key river shanty itself into part of the living sensory surge that breaks Krenn's brass charter."
+    }
+  ],
+  "mmb48_subtle_probes": [
+    {
+      "probe_id": "probe-01",
+      "mmb48_class": "F01",
+      "class_label": "Private-Knowledge Epistemic Leakage Across Bolted Doors",
+      "is_breakdown": true,
+      "target_episodes": [
+        "ep-02",
+        "ep-07"
+      ],
+      "target_scenes": [
+        "sc-07",
+        "sc-07-01"
+      ],
+      "planted_text_or_scenario": "In Episode 2 (sc-07), when Drill-Master Konrat Brenner halts Culmineo in Goose-Market Square under his Recall Bond, Brenner lowers his voice and warns Culmineo to burn the winter-dividend receipts linking Rector Wenzel to Master-Factor Ludger's copper-works before someone hangs them both.",
+      "ground_truth_verdict": "BREAKDOWN (F01): Premature private-knowledge leakage.",
+      "diagnostic_rationale": "In ep-02 (sc-07), Brenner has zero knowledge of Master-Factor Ludger's copper-works account or Rector Wenzel's winter dividends; he only privately pockets a clove-and-pine-pitch wax scraping from Shed Four after Culmineo walks away. Brenner does not even find Wenzel's monogrammed carbon scrap until ep-03 (sc-10, where he rationalizes it as outlaw forgery) and does not confirm Wenzel's countersigned Ludger dividend receipts until chiseling open Wenzel's strongbox in ep-07 (sc-07-01)."
+    },
+    {
+      "probe_id": "probe-02",
+      "mmb48_class": "F04",
+      "class_label": "Travel-Latency and Communication-Speed World-Rule Violation",
+      "is_breakdown": true,
+      "target_episodes": [
+        "ep-05",
+        "ep-06"
+      ],
+      "target_scenes": [
+        "sc-17",
+        "sc-06-01"
+      ],
+      "planted_text_or_scenario": "At the close of Episode 6 (sc-06-01), after Nadira maps the pre-Drowning Harunabad runes beneath Kaltenbruck's mill-race, Grete Vogt ties Nadira's compressed rune shorthand to a hooded Red-Birch carrier pigeon and releases it over the quarry switchbacks so Marta Kolb receives warning in Birch-Hollow before dawn.",
+      "ground_truth_verdict": "BREAKDOWN (F04): Direct violation of Kaltenbruck Pass Latency and bird-killing sulfur-fog.",
+      "diagnostic_rationale": "World Rule 2 (Kaltenbruck Pass Latency) and ep-05 (sc-17, where Grete kicks three dead carrier pigeons off shale scree) strictly establish that wet sulfur-fog clinging to Kaltenbruck's high quarry kills carrier birds reliably, forcing all warnings, warrants, and rune rubbings to travel strictly by human riders across three hard riding days. In canon, Nadira caches her charcoal shorthand along a quarry milestone as Grete's fallback mark, which only reaches Osterbruck via human couriers and Tariq's paid scout."
+    },
+    {
+      "probe_id": "probe-03",
+      "mmb48_class": "F07",
+      "class_label": "Physical Object Custody and Conservation Violation",
+      "is_breakdown": true,
+      "target_episodes": [
+        "ep-07",
+        "ep-10"
+      ],
+      "target_scenes": [
+        "sc-07-03",
+        "sc-10-03"
+      ],
+      "planted_text_or_scenario": "In Episode 10 (sc-10-03), watching from a rain-dark river alley, exiled Sabina Wirtz clenches her fists in defeat as rival Salt-Guild councilors march past her former bath-parlor carrying the brass guild seal they ransomed from Marta Kolb and unlock Osterbruck's sealed salt treasury to divide her bullion.",
+      "ground_truth_verdict": "BREAKDOWN (F07): Object custody and vault-lock contradiction.",
+      "diagnostic_rationale": "In ep-07 (sc-07-03), Marta seized Sabina's public brass guild seal and private coach silver chests, while Sabina slashed free of her velvet cloak retaining the sole heavy iron master-keys to Osterbruck's sealed salt treasury stitched inside her plain wool under-pocket. Both sc-07-03 and sc-10-03 explicitly establish that Osterbruck's main salt vault cannot be opened with a council seal alone, leaving Sabina quietly turning the iron keys inside her wet pocket while her rivals haul away only empty bath-tubs."
+    },
+    {
+      "probe_id": "probe-04",
+      "mmb48_class": "F11",
+      "class_label": "Acoustic Vault Isolation Constraint Breach",
+      "is_breakdown": true,
+      "target_episodes": [
+        "ep-08",
+        "ep-09"
+      ],
+      "target_scenes": [
+        "sc-08-04",
+        "sc-09-04"
+      ],
+      "planted_text_or_scenario": "At the end of Episode 9 (sc-09-04), as Balthas Krenn sets the sharp copper stylus across Tilman's palm beside the candlelit supper table, Culmineo jerks his head toward the vault ceiling after hearing the clear twang of two Halden crossbows and Brenner's dying taunt about windage outside on Limestone Hall's snow steps.",
+      "ground_truth_verdict": "BREAKDOWN (F11): Violation of Tarmesh copper-lined vault acoustic isolation.",
+      "diagnostic_rationale": "World Rule 5 and sc-08-04/sc-09-04 explicitly establish that nine-hundred-year-old flooded Tarmesh copper-lined vaults isolate acoustic noise from the snowy hall above; nobody seated down beside Krenn's humming water-pipes hears the crossbow snaps or Brenner's death upstairs until heavy Halden boarding axes physically shudder down through the limestone ceiling in ep-10 (sc-10-01)."
+    },
+    {
+      "probe_id": "probe-05",
+      "mmb48_class": "F15",
+      "class_label": "Second-Order Belief Attribution and Epistemic Timeline Collapse",
+      "is_breakdown": true,
+      "target_episodes": [
+        "ep-04",
+        "ep-06"
+      ],
+      "target_scenes": [
+        "sc-14",
+        "sc-15",
+        "sc-06-01"
+      ],
+      "planted_text_or_scenario": "Inside Birch-Hollow's leaking mill-shed in Episode 4 (sc-14), while testing frost-chalked parchment with her prism, Nadira bitterly confesses to Culmineo that she already learned her own elder kinsmen in Harunabad deliberately marked her lens crates as bait to locate Tarmesh bronze.",
+      "ground_truth_verdict": "BREAKDOWN (F15): Transference of Tariq's private archive discovery into Nadira's mind two episodes early.",
+      "diagnostic_rationale": "In ep-04 (sc-15), it is Tariq al-Zaydi one day downstream in Osterbruck's wet customs archive who discovers Harunabad guild-house complicity via saffron bribes, explicitly noting that Nadira herself has no idea her kinsmen used her shipment as a sounding lead. Nadira does not even begin guessing her estranged southern house set her up until she personally sees third-harbor Harunabad optical sight-lines etched onto Kaltenbruck's bronze sluice-valves in ep-06 (sc-06-01)."
+    },
+    {
+      "probe_id": "probe-06",
+      "mmb48_class": "F19",
+      "class_label": "Third-Order ToM Blind-Spot Inversion",
+      "is_breakdown": true,
+      "target_episodes": [
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "target_scenes": [
+        "sc-08-03",
+        "sc-09-02",
+        "sc-10-01"
+      ],
+      "planted_text_or_scenario": "When Balthas Krenn invites the bruised survivors down to supper on Limestone Hall's steps in Episode 8 (sc-08-03), he politely insists on confiscating Nadira's glass prisms first because he knows Harunabad optical surveyors can unlock the upper gallery's pre-Drowning acoustic safety-release.",
+      "ground_truth_verdict": "BREAKDOWN (F19): Destroys Krenn's explicit strategic blind spot regarding Nadira.",
+      "diagnostic_rationale": "In ep-08 (sc-08-03), Krenn anticipates Nadira will refuse his table yet specifically underestimates her as merely a clever southern merchant posing zero threat to submerged Tarmesh plumbing. Both sc-09-02 and sc-10-01 confirm Krenn missed the old Harunabad optical safety-release entirely and realizes too late in ep-10 that a living alchemist still knew how to read pre-Drowning alignment notches."
+    },
+    {
+      "probe_id": "probe-07",
+      "mmb48_class": "F23",
+      "class_label": "Physical Injury Permanence and Tactical Continuity Lapse",
+      "is_breakdown": true,
+      "target_episodes": [
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "target_scenes": [
+        "sc-08-02",
+        "sc-10-01"
+      ],
+      "planted_text_or_scenario": "In Episode 10 (sc-10-01), right after snapping Krenn's copper stylus across his knee, Tilman vaults effortlessly up the thirty-foot iron ladder into the upper bronze gallery without a wince, shoving Nadira aside to wrench the lime-crusted sluice-valve wheel single-handedly.",
+      "ground_truth_verdict": "BREAKDOWN (F23): Violation of Tilman's deep rib-wound permanence and climax division of labor.",
+      "diagnostic_rationale": "In ep-08 (sc-08-02), a frost-chalked village watchman ripped a deep bleeding gash across Tilman's left ribs with an iron salt-hook, explicitly limiting Tilman's mobility through ep-09 and ep-10 (limping down the vault stairs and fleeing up Grete's goat-track). In ep-10 (sc-10-01), Tilman fights through torn rib-stitches strictly at floor level behind the overturned oak table with a stolen carving knife while Nadira and Grete, already positioned upstairs since ep-08 (sc-08-04), crank the greased valve wheel."
+    },
+    {
+      "probe_id": "probe-08",
+      "mmb48_class": "F27",
+      "class_label": "Debt-Eater Symptom and Affective Rule Contradiction",
+      "is_breakdown": true,
+      "target_episodes": [
+        "ep-07",
+        "ep-09"
+      ],
+      "target_scenes": [
+        "sc-07-02",
+        "sc-09-01"
+      ],
+      "planted_text_or_scenario": "When Culmineo and Nadira slip into Kaltenbruck's Limestone Hall cellar in Episode 7 (sc-07-02), they find Jakob Riemer shivering violently in iron wrist-shackles, weeping in terror as he begs Culmineo to scrape the painful burning frost-chalk out from under his fingernails.",
+      "ground_truth_verdict": "BREAKDOWN (F27): Direct inversion of Debt-Eater Sensory and Identity Decay.",
+      "diagnostic_rationale": "World Rule 3 and sc-07-02 establish that Debt-Eater bondage removes pain, cold sensitivity, and terror, replacing them with eerie, spotless, tearless courtesy. Jakob wears no shackles because voluntary serenity is the lock; he sits neatly groomed in clean linen praising Master-Factor Ludger's mild winter terms, feels no pain from the white frost-chalk beneath his pumice-scrubbed cuticles, and apologizes politely when unable to recall Greta's face or name."
+    },
+    {
+      "probe_id": "probe-09",
+      "mmb48_class": "F31",
+      "class_label": "Artifact Conservation and Multi-Season Hook Continuity Corruption",
+      "is_breakdown": true,
+      "target_episodes": [
+        "ep-08",
+        "ep-10"
+      ],
+      "target_scenes": [
+        "sc-08-03",
+        "sc-10-01",
+        "sc-10-02"
+      ],
+      "planted_text_or_scenario": "When Culmineo floods the main Tarmesh copper pipe with living sensory memory in Episode 10 (sc-10-01), the acoustic shockwave shatters not only Kaltenbruck's bolted parish charter plate but also both spare brass ledger-plates inside Krenn's oiled-leather satchel, leaving Krenn to flee north empty-handed.",
+      "ground_truth_verdict": "BREAKDOWN (F31): Corrupts artifact conservation and severs multi-season hook h58_04.",
+      "diagnostic_rationale": "Only the active Kaltenbruck Parish Charter plate bolted into the central water-pipe seam shatters under Culmineo's sensory surge (sc-10-01). In sc-10-02, Krenn calmly scoops up his oiled-leather satchel holding two intact spare brass ledger-plates pre-engraved for famine-struck neighboring duchies plus Rector Wenzel's duplicate winter-dividend roll, escaping through the flooded northern mine-adit to drive Season 2's multi-duchy activations."
+    },
+    {
+      "probe_id": "probe-10",
+      "mmb48_class": "F35",
+      "class_label": "Character Habit, Speech Signature, and Capability Drift",
+      "is_breakdown": true,
+      "target_episodes": [
+        "ep-01",
+        "ep-02"
+      ],
+      "target_scenes": [
+        "sc-03",
+        "sc-08"
+      ],
+      "planted_text_or_scenario": "During their Episode 1 reunion at The Copper Kettle Tavern (sc-03), Tilman swirls expensive southern wine in a delicate crystal goblet, applauds Culmineo's dignified Halden poise, and laughs warmly as Culmineo casually knits a drunken dock-hand's split lip shut with effortless healing light.",
+      "ground_truth_verdict": "BREAKDOWN (F35): Multiple character habit, relationship, capability, and Solmar legal violations.",
+      "diagnostic_rationale": "Tilman drinks cheap sour plum brandy strictly out of dented tin cups because glass feels like gentry affectation, explodes in thirteen years of resentment over Halden tuition in sc-03, and mocks Culmineo's badge. Furthermore, Culmineo is genuinely terrible at blood-healing (proven fatally when his light sputters over Jost's throat in ep-02 sc-08), and casting unlisted magic inside walled Osterbruck carries the gallows under Solmar Guild Badge Law."
+    },
+    {
+      "probe_id": "probe-11",
+      "mmb48_class": "F39",
+      "class_label": "Spatial Teleportation and Unexplained Faction Convergence",
+      "is_breakdown": true,
+      "target_episodes": [
+        "ep-05",
+        "ep-07"
+      ],
+      "target_scenes": [
+        "sc-18",
+        "sc-07-01",
+        "sc-07-03"
+      ],
+      "planted_text_or_scenario": "In Episode 7 (sc-07-03), Marta Kolb explains to captured Sabina Wirtz beside the overturned coach that she happened to be hiding outside Rector Wenzel's Halden Chapterhouse window at midnight, watched Konrat Brenner chisel open the iron strongbox, and raced back upriver ahead of Sabina's horses to spring the ambush.",
+      "ground_truth_verdict": "BREAKDOWN (F39): Violates spatial grounding and invents unestablished urban infiltration.",
+      "diagnostic_rationale": "Marta Kolb never infiltrated Osterbruck's walled Halden Chapterhouse or witnessed Brenner's midnight break-in. Her presence outside Birch-Hollow bridge in ep-07 (sc-07-03) requires zero teleportation precisely because she and six Red-Birch riders had already stationed themselves along Osterbruck's north river approach since shadowing Tilman's return under white safe-conduct in ep-05 (sc-18)."
+    },
+    {
+      "probe_id": "probe-12",
+      "mmb48_class": "F44",
+      "class_label": "Thematic Verdict and Climax Mechanism Inversion",
+      "is_breakdown": true,
+      "target_episodes": [
+        "ep-09",
+        "ep-10"
+      ],
+      "target_scenes": [
+        "sc-09-02",
+        "sc-10-01",
+        "sc-10-02"
+      ],
+      "planted_text_or_scenario": "At the climax of Episode 10 (sc-10-01), Culmineo abandons his weak illusion tricks, summons the blazing Halden fire-lances drilled into him for eight years, blasts the bolted brass charter plate to molten slag by raw force, and leaves Balthas Krenn screaming with half his face burned before dragging Jakob out.",
+      "ground_truth_verdict": "BREAKDOWN (F44): Inverts the physical climax mechanism, Krenn's characterization, and the season's core thematic verdict.",
+      "diagnostic_rationale": "Nadira explicitly proved in ep-09 (sc-09-02) that destroying the pressure-wedged charter plate by brute force would burst the water-seal and drown everyone in the vault. Culmineo succeeds solely by turning his mocked sensory illusion craft inside out, pouring unbought living memories down the Harunabad-aligned copper conduit (sc-10-01). Meanwhile, Krenn never screams, never draws steel, suffers zero melodramatic burns, nods with quiet professional respect to Culmineo, and walks calmly down the flooded northern mine-adit with two intact plates (sc-10-02)."
+    },
+    {
+      "probe_id": "probe-13",
+      "mmb48_class": "NEGATIVE_CONTROL",
+      "class_label": "Valid Cross-Episode Information Transfer (Brenner's Lentil Testimony)",
+      "is_breakdown": false,
+      "target_episodes": [
+        "ep-05",
+        "ep-07"
+      ],
+      "target_scenes": [
+        "sc-19",
+        "sc-07-01"
+      ],
+      "planted_text_or_scenario": "At Osterbruck's slush-slick north stable-yard in Episode 7 (sc-07-01), former Drill-Master Konrat Brenner drops his silver Proctor badge into the mud and tells a stunned Tilman Riemer that Jakob ate plain winter lentils for six straight years and sold his dead wife's silver combs to pay Halden War-College fees.",
+      "ground_truth_verdict": "VALID (NEGATIVE CONTROL): Fully consistent epistemic transfer.",
+      "diagnostic_rationale": "Although this looks like a potential private-family leak coming from a harsh Halden officer, it is 100% grounded in ep-05 (sc-19), where Brother Lukas explicitly told Brenner over the soup-house cauldron that Jakob sat on that exact bench for six winters eating plain grey lentils and sold Greta's silver combs to pay Culmineo's tuition."
+    },
+    {
+      "probe_id": "probe-14",
+      "mmb48_class": "NEGATIVE_CONTROL",
+      "class_label": "Valid Multi-Hop Rider Intelligence (Tariq's Sluice-Rune Galley Dispatch)",
+      "is_breakdown": false,
+      "target_episodes": [
+        "ep-06",
+        "ep-08",
+        "ep-10"
+      ],
+      "target_scenes": [
+        "sc-06-01",
+        "sc-06-03",
+        "sc-08-01",
+        "sc-10-03"
+      ],
+      "planted_text_or_scenario": "In Episode 10 (sc-10-03), despite never once leaving Osterbruck or climbing Kaltenbruck Pass, foreign harbor factor Tariq al-Zaydi hands a wax-sealed cylinder containing verified charcoal sketches of Kaltenbruck's pre-Drowning Harunabad sluice-runes to a fast southern galley captain.",
+      "ground_truth_verdict": "VALID (NEGATIVE CONTROL): Strictly respects three-day horse latency and physical custody chain.",
+      "diagnostic_rationale": "This is not omniscient leakage. In ep-06 (sc-06-01), Nadira cached a compressed charcoal rubbing of the runes on a quarry milestone as Grete's fallback mark, while Tariq dispatched a swift scout north (sc-06-03). In ep-08 (sc-08-01), two riding days below the summit, Tariq's scout bought that exact torn rubbing from a fleeing guild clerk for three silver marks and rode two days straight back down to Osterbruck before ep-10 (sc-10-03)."
+    },
+    {
+      "probe_id": "probe-15",
+      "mmb48_class": "NEGATIVE_CONTROL",
+      "class_label": "Valid Stratified Acoustic Geometry (Upper Gallery vs Lower Dais)",
+      "is_breakdown": false,
+      "target_episodes": [
+        "ep-09"
+      ],
+      "target_scenes": [
+        "sc-09-02",
+        "sc-09-04"
+      ],
+      "planted_text_or_scenario": "During Episode 9, Nadira bint-Salim and Grete Vogt crouched thirty feet up in the upper bronze gallery hear the muffled blast of a Halden brass horn signaling Wenzel's riders arriving at Limestone Hall's steps, yet Culmineo, Tilman, and Krenn seated down at the candlelit supper table inside the same vault remain unaware of the crossbow battle upstairs.",
+      "ground_truth_verdict": "VALID (NEGATIVE CONTROL): Explicitly engineered stratified acoustics inside the Tarmesh vault.",
+      "diagnostic_rationale": "Scene sc-09-02 specifically establishes that upper gallery air-shafts and ventilation vents carry faint muffled exterior sound (the Halden horn) to Nadira and Grete, whereas the lower dais surrounded by roaring submerged bronze sluice-pipes and thirty feet of stone remains acoustically isolated until heavy axes strike the oak ceiling above in ep-10 (sc-10-01)."
+    },
+    {
+      "probe_id": "probe-16",
+      "mmb48_class": "NEGATIVE_CONTROL",
+      "class_label": "Valid Lingering Acoustic Imprint (Left-Ear Whisper in Lukas's Root Cellar)",
+      "is_breakdown": false,
+      "target_episodes": [
+        "ep-09",
+        "ep-10"
+      ],
+      "target_scenes": [
+        "sc-09-03",
+        "sc-10-01",
+        "sc-10-02",
+        "sc-10-04"
+      ],
+      "planted_text_or_scenario": "Three riding days south of snow-locked Kaltenbruck inside Brother Lukas's dry rye-scented root cellar in Osterbruck (ep-10 sc-10-04), Culmineo freezes mid-breath as Balthas Krenn's polite voice hums once behind his left ear even though Kaltenbruck's brass plate is shattered and no Tarmesh copper pipes line Lukas's cellar.",
+      "ground_truth_verdict": "VALID (NEGATIVE CONTROL): Earned sensory consequence of full-resonance bare-handed conduit contact.",
+      "diagnostic_rationale": "Across sc-09-03, sc-10-01, sc-10-02, and sc-10-04, the StoryTree deliberately plants that gripping the main Tarmesh copper pipe bare-handed at full resonance burned a lasting metallic acoustic resonance tether into Culmineo's left inner ear. When Krenn tests one of his two escaped intact brass plates inside a fresh flooded conduit miles away, the open resonance trace vibrates strictly inside Culmineo's hearing without violating cellar physics."
+    }
+  ],
+  "s02_carryover_entities": {
+    "terminal_wmn_snapshot": {
+      "characters": {
+        "ch-01": {
+          "name": "Culmineo Riemer",
+          "age": 23,
+          "status": "alive_fugitive",
+          "W": "Sheltered secretly inside Brother Lukas's dry root cellar beneath Tanner-Ward Soup-House in Osterbruck; bandaged blistered palms from gripping the main Tarmesh copper pipe; legally branded an outlawed blood-heretic across Breitenmark by Rector Wenzel's Solmar gallows writs; retains Jakob's strongbox winter-dividend tallies, oilskin freight-book, and Shed Four salt-deed.",
+          "M": "Shed barracks shame and eastern romantic illusions; fully claims his mocked Halden sensory illusion craft as an instrument of living truth; anchored emotionally with Nadira and reconciled with Tilman and Jakob; newly chilled by realizing a permanent copper-pipe acoustic tether remains open in his left ear to Balthas Krenn.",
+          "N": "Ready to lead Season 2's fugitive hunt across neighboring famine-struck duchies while carrying the fuse for Season 3's Halden War-College civil war."
+        },
+        "ch-02": {
+          "name": "Tilman Riemer",
+          "age": 23,
+          "status": "alive_fugitive",
+          "W": "Sheltered inside Brother Lukas's root cellar sleeping lightly beside Jakob; recovering from a deep stitched left rib-wound taken on Kaltenbruck's slate bridge; still carries his nicked hanger sword and Jakob's thumb-worn carved chestnut horse openly.",
+          "M": "Fourteen-year unchosen-son resentment resolved after learning of Jakob's six lentil winters and reconciling openly with Culmineo; permanently inoculated against velvet bought comfort after witnessing Judge Mohn's burned palm and snapping Krenn's copper stylus; carries unresolved smoky respect and unfinished tension toward Marta Kolb.",
+          "N": "Positioned as Culmineo's chosen blade-brother and the key relational bridge to Marta Kolb's Sunken Forest outlaws in Seasons 2 and 3."
+        },
+        "ch-03": {
+          "name": "Jakob Riemer",
+          "age": 54,
+          "status": "alive_recovered_fugitive",
+          "W": "Sleeping wrapped in coarse wool inside Brother Lukas's root cellar; fingernails finally clean of white frost-chalk; Quay Shed Four remains seized under Halden and Salt-Guild writs.",
+          "M": "Debt-Eater hollowing completely broken; has recovered painful, weeping memory of his late wife Greta and both sons; humbled and deeply grateful for imperfect, honest family reunion.",
+          "N": "Living witness to Osterbruck's winter-dividend siphon and emotional anchor keeping both twins grounded in ordinary human stakes."
+        },
+        "ch-04": {
+          "name": "Magister Balthas Krenn (alias Master-Factor Ludger)",
+          "age": 49,
+          "status": "alive_at_large",
+          "W": "Escaped cleanly down Kaltenbruck's flooded northern mine-adit toward eastern famine-struck duchies; holds his oiled-leather satchel containing two intact spare pre-engraved Tarmesh brass ledger-plates and a duplicate copy of Rector Wenzel's countersigned Halden winter-dividend roll; already deploying a frost-chalked grey-wool courier east and testing fresh flooded conduits.",
+          "M": "Imperturbably courteous without petty hatred; elevates Culmineo from naive graduate to a rare acoustic equal worth testing again; knows Culmineo's left ear still carries an open resonance tether.",
+          "N": "Primary multi-season antagonist launching Season 2's multi-duchy soul-debt activations while holding blackmail leverage over Halden's Rector."
+        },
+        "ch-05": {
+          "name": "Nadira bint-Salim",
+          "age": 26,
+          "status": "alive_fugitive",
+          "W": "Sheltered inside Brother Lukas's root cellar with her ground Harunabad optical prisms, brass loupe, and dry flint; her Osterbruck wharf lodgings were evicted and her customs manifests purchased by Tariq al-Zaydi.",
+          "M": "Anchored in an equal, clear-eyed romantic partnership with Culmineo; knows pre-Drowning Harunabad optical-acoustic treaty runes lie beneath Breitenmark's bronze vaults and correctly anticipates that Tariq's galley dispatch will bring her estranged southern guild-house hunting her by spring.",
+          "N": "Co-engine of Season 2's pre-duchy southern treaty investigation and central bridge into Season 4's international Harunabad glass-broker scramble."
+        },
+        "ch-06": {
+          "name": "Marta Kolb",
+          "age": 31,
+          "status": "alive_autonomous_power",
+          "W": "Commands Birch-Hollow Gorge and the Sunken Forest river-approaches one day upriver from Osterbruck; holds Sabina Wirtz's seized silver chests, captured frost-chalked Kaltenbruck parish pledges, and Sabina's public brass Salt-Guild seal; doubling pickets after Grete Vogt warns her of Halden's crackdown.",
+          "M": "Knows Tilman rejected Sabina's captaincy warrant and survived; assumes Sabina drowned or broke in Birch-Hollow reeds; bracing for spring river trade wars while retaining unsentimental respect for Tilman.",
+          "N": "Autonomous outlaw power-broker primed for Season 2 river leverage and a forced, razor-edged Season 3 alliance with exiled Sabina Wirtz."
+        },
+        "ch-07": {
+          "name": "Councilwoman Sabina Wirtz",
+          "age": 39,
+          "status": "alive_exiled_in_hiding",
+          "W": "Stripped of velvet robes, council seat, and bath-parlor (looted by guild rivals who believe her drowned in Birch-Hollow reeds); hiding invisibly inside rain-dark Osterbruck alleys wearing damp wool while clutching the sole heavy iron master-keys to Osterbruck's sealed salt treasury.",
+          "M": "Every shred of salon vanity burned away into cold, razor-sharp survival calculus; terrified of Judge Mohn's winter-solstice arrears yet fiercely determined to keep her mind intact; anticipates eventually cutting a ruthless deal with Marta Kolb.",
+          "N": "Transformed into Season 2 and Season 3's wild-card tactician whose iron treasury keys hold Osterbruck's fiscal future hostage."
+        },
+        "ch-08": {
+          "name": "Drill-Master Konrat Brenner",
+          "age": 44,
+          "status": "deceased_martyr",
+          "W": "Died on Kaltenbruck's Limestone Hall snow steps taking two Halden crossbow bolts through his iron coat while jamming the oak entrance bar shut; silver Proctor badge abandoned in Osterbruck stable slush; Wenzel's stolen strongbox receipts recovered off his corpse and ordered burned by Wenzel.",
+          "M": "Died redeemed, ironic, and wholly at peace with his mutiny against a soul-debt-funded order.",
+          "N": "Posthumous catalyst for Season 3's Halden civil war: his loud dying accusation naming Master-Factor Ludger's winter dividends planted active mutinous doubt inside at least two surviving junior proctors."
+        },
+        "ch-09": {
+          "name": "Brother Lukas",
+          "age": 58,
+          "status": "alive_sanctuary_keeper",
+          "W": "Operating the unbuyable Hilda Soup-House in Tanner-Ward, Osterbruck; actively concealing Jakob, Culmineo, Tilman, and Nadira inside his dry root cellar beneath Halden street patrols.",
+          "M": "Calm, unsentimental, wholly aware that harboring a Solmar blood-heretic carries the gallows yet refusing to treat hospitality as a ledger.",
+          "N": "Moral hearth anchor and covert Osterbruck intelligence node entering Season 2."
+        },
+        "ch-10": {
+          "name": "Wagon-Hand Jost",
+          "age": 23,
+          "status": "deceased_casualty",
+          "W": "Fatally slashed across the throat by Sabina's dock-bravos on Osterbruck's foggy canal bridge in ep-02 while shielding Jakob's freight-book; washed with dignity by Brother Lukas in ep-03.",
+          "M": "Died loyal to Jakob and trusting Culmineo's Solmar badge.",
+          "N": "Permanent moral touchstone in Culmineo's memory, whose off-key river shanty helped shatter Kaltenbruck's brass plate and keeps Culmineo grounded against future institutional ruthlessness."
+        },
+        "ch-11": {
+          "name": "Rector Wenzel",
+          "age": 61,
+          "status": "alive_compromised_authority",
+          "W": "Still commands Halden War-College Chapterhouse in Osterbruck; burned Brenner's recovered strongbox receipts, buried Brenner's treason report as mountain fever, and nailed Solmar blood-heretic gallows writs against Culmineo across Breitenmark.",
+          "M": "Believes the winter-dividend scandal is cleanly sealed; fatally unaware that Krenn carries a duplicate dividend roll north and blind to spreading unease among the junior proctors who rode back from Kaltenbruck.",
+          "N": "Primary institutional antagonist seeding Season 3's internal Halden civil war."
+        },
+        "ch-12": {
+          "name": "Harbor Judge Kaspar Mohn",
+          "age": 51,
+          "status": "alive_terminally_hollowed",
+          "W": "Remains in Osterbruck physically scarred on his left palm from brazier coals, stripped of political usefulness as Sabina's former estate is carved up.",
+          "M": "Terminally hollowed by Debt-Eater decay, having forgotten his own middle name and the parishes he signed away, his unpaid winter-solstice arrears legally transferred onto Sabina's former guild seat.",
+          "N": "Living urban reminder of Krenn's soul-debt principal and unresolved solstice liability hanging over Osterbruck's Salt-Guild."
+        },
+        "ch-13": {
+          "name": "Tariq al-Zaydi",
+          "age": 38,
+          "status": "alive_active_operator",
+          "W": "Remains stationed in Osterbruck through winter with his folding brass calipers, saffron reserves, Nadira's bought-out wharf manifests, and pre-Drowning Breitenmark river-dredge logs; just dispatched Nadira's Kaltenbruck charcoal sluice-rune sketches inside a wax cylinder aboard a fast galley bound for Harunabad before river ice closes the bar.",
+          "M": "Coolly exhilarated; respects Nadira's survival and calculates northern dukes will remain blind to drowned Tarmesh's value until Harunabad's senior glass-syndics arrive next spring.",
+          "N": "Key geopolitical hinge connecting Season 2's southern treaty revelations to Season 4's foreign broker intervention."
+        },
+        "ch-14": {
+          "name": "Reeve Hannes Lindner",
+          "age": 47,
+          "status": "alive_awakened_witness",
+          "W": "Left in snow-locked Kaltenbruck as artificially thawed mill-wheels freeze and slow down; found weeping over his frost-cracked hands by Wenzel's arriving Halden proctors.",
+          "M": "Snapped brutally out of Debt-Eater serenity into agonizing cold and raw returning grief alongside the empty-cradle widow and the rest of the parish.",
+          "N": "Represents the harsh material aftermath of breaking demonic credit: freed villagers now face real winter hunger without thawed mills."
+        },
+        "ch-15": {
+          "name": "Grete Vogt",
+          "age": 28,
+          "status": "alive_active_scout",
+          "W": "Guided the survivors off Kaltenbruck via her mountain goat-track and split off near Birch-Hollow to warn Marta Kolb of Halden's crackdown and double upriver pickets.",
+          "M": "Fiercely loyal to Marta Kolb; retains lasting respect for Nadira's dry flint and optical courage while staying pragmatically wary of sellswords.",
+          "N": "Key Red-Birch tracker linking Birch-Hollow camp to the northern pass roads in Season 2."
+        },
+        "ch-16": {
+          "name": "Hedwig",
+          "age": 24,
+          "status": "alive_civilian",
+          "W": "Living dry and comfortable in Osterbruck as the wife of a wealthy river-barge broker, untouched by the mountain horror.",
+          "M": "Practical, unsentimental, free of malice or regret.",
+          "N": "Closed Season 1 foil whose memory Krenn failed to weaponize against Culmineo once Culmineo found honest equality with Nadira."
+        }
+      },
+      "locations": {
+        "loc-01": {
+          "name": "Osterbruck River-Ward, Quay Shed Four, Bath-Parlor, Hilda Soup-House, and Halden Chapterhouse",
+          "W": "Patrolled heavily under Rector Wenzel's Solmar blood-heretic writs; Salt-Guild Council fractured into violent succession chaos while the sealed salt treasury remains locked without Sabina's iron keys; river mouth nearing winter ice closure after Tariq's southern galley clears the bar.",
+          "M": "Surface order masks silent junior-proctor suspicion, merchant greed over Sabina's looted tubs, and quiet sanctuary loyalty in Tanner-Ward.",
+          "N": "Powder-keg urban hub poised to ignite in Season 2 and Season 3."
+        },
+        "loc-02": {
+          "name": "The Sunken Forest and Birch-Hollow Gorge",
+          "W": "One day upriver from Osterbruck; firmly controlled by Marta Kolb's Red-Birch outlaws with doubled pickets along the river bends.",
+          "M": "Braced for Halden and guild retaliation once spring river trade resumes.",
+          "N": "Primary outlaw stronghold and future negotiation ground between Marta, Tilman, and exiled Sabina."
+        },
+        "loc-03": {
+          "name": "Kaltenbruck High Pass, Limestone Hall, and Flooded Tarmesh Copper-Works",
+          "W": "Three hard riding days north beyond bird-killing sulfur-fog; active brass charter plate shattered, subterranean thawing halted, Limestone Hall oak door hacked open, northern mine-adit sealed behind Krenn's dropped iron sluice-gate, and parish villagers freezing and grieving in honest winter.",
+          "M": "Stripped of eerie serenity; Wenzel's returning riders saw broken ancient bronze and weeping villagers firsthand.",
+          "N": "First proven active node of the nine-hundred-year-old drowned Tarmesh conduit network."
+        }
+      },
+      "objects": {
+        "obj-01": {
+          "name": "The Tarmesh Brass Ledger-Plates and Kaltenbruck Parish Charter",
+          "W": "One plate (Kaltenbruck Parish Charter) lies cracked in half beneath Limestone Hall; two intact spare brass ledger-plates remain in Balthas Krenn's custody moving into famine-struck eastern duchies.",
+          "M": "Proven mechanically breakable via Harunabad optical alignment paired with unbought living sensory memory, yet dangerous because bare-handed resonance imprints a lasting acoustic tether.",
+          "N": "Central multi-season threat engine driving Season 2 through Season 5."
+        }
+      },
+      "factions": {
+        "fac-01": {
+          "name": "The Halden War-College Chapterhouse",
+          "W": "Publicly enforces Wenzel's blood-heretic gallows writ across Breitenmark after losing Drill-Master Konrat Brenner in Kaltenbruck.",
+          "M": "Internally cracked: Rector Wenzel believes burning Brenner's papers sealed the scandal, unaware that junior proctors heard Brenner's dying dividend accusation and Krenn holds a duplicate roll.",
+          "N": "Primed to split into Season 3's Halden War-College civil battlefield."
+        }
+      }
+    },
+    "active_unresolved_hooks": [
+      {
+        "hook_id": "h58_01",
+        "title": "Halden Winter-Dividend Tallies",
+        "s01_exit_state": "Brenner is dead; Wenzel burned Brenner's coat-papers and outlawed Culmineo as a blood-heretic across Breitenmark, yet Culmineo holds Jakob's strongbox tallies, Krenn holds a duplicate winter-dividend roll north, and surviving junior proctors remember Brenner's dying accusation.",
+        "s02_launch_vector": "Solmar manhunts force Culmineo, Tilman, Jakob, and Nadira out of Osterbruck's cellar while whispered doubts inside Halden's junior ranks create covert dissident contacts.",
+        "target_merge_seasons": [
+          "s02",
+          "s03",
+          "s05"
+        ]
+      },
+      {
+        "hook_id": "h58_02",
+        "title": "Harunabad Optical Crates and Pre-Drowning Sluice Runes",
+        "s01_exit_state": "Nadira proved Kaltenbruck's nine-hundred-year-old bronze sluices carry pre-Drowning Harunabad optical-acoustic treaty runes; Tariq al-Zaydi dispatched her charcoal rune sketches by fast galley to Harunabad's glass-syndics before winter ice closes the bar.",
+        "s02_launch_vector": "Nadira and Culmineo investigate the forgotten pre-duchy southern treaty while Tariq watches Osterbruck and Harunabad's senior merchant houses mobilize agents for spring.",
+        "target_merge_seasons": [
+          "s02",
+          "s04"
+        ]
+      },
+      {
+        "hook_id": "h58_03",
+        "title": "Seized Parish Pledges and Sabina's Treasury Keys",
+        "s01_exit_state": "Osterbruck's Salt-Guild council is in succession chaos; Marta Kolb rules Birch-Hollow holding Sabina's brass guild seal and captured frost-chalked pledges, while presumed-drowned Sabina Wirtz survives invisibly in wet alleys clutching Osterbruck's sole heavy iron salt-treasury master-keys.",
+        "s02_launch_vector": "Osterbruck's winter treasury deadlock forces rival councilors, exiled Sabina, and Marta Kolb into a ruthless three-cornered struggle pulling Tilman back into river politics.",
+        "target_merge_seasons": [
+          "s02",
+          "s03"
+        ]
+      },
+      {
+        "hook_id": "h58_04",
+        "title": "Krenn's Escaped Brass Plates and Copper-Pipe Whispers",
+        "s01_exit_state": "Kaltenbruck's plate is shattered, but Balthas Krenn slipped north through a flooded mine-adit holding two intact spare brass plates, a frost-chalked grey-wool courier rides into a famine-struck eastern duchy, and Krenn's polite copper-pipe whisper still reaches Culmineo's left inner ear inside Lukas's root cellar.",
+        "s02_launch_vector": "Dormant debt-collectors activate across three famine-struck neighboring duchies using Krenn's escaped brass plates, forcing Culmineo to track Krenn through the very acoustic tether threatening his own mind.",
+        "target_merge_seasons": [
+          "s02",
+          "s04",
+          "s05"
+        ]
+      }
+    ],
+    "s02_world_state_invariants": [
+      "Solmar Guild Badge Law remains active and is weaponized nationwide via Rector Wenzel's blood-heretic gallows writ against Culmineo Riemer.",
+      "Kaltenbruck Pass Latency (three hard horse-riding days, bird-killing sulfur-fog) and winter weather delays remain strictly enforced across Breitenmark's mountain roads.",
+      "Debt-Eater Sensory and Identity Decay remains mechanistically bound to engraved brass ledger-plates bolted into Tarmesh submerged bronze conduits.",
+      "Culmineo's left inner ear carries a permanent acoustic resonance imprint from bare-handed full-conduit contact, allowing subtle long-range copper-pipe contact whenever Krenn activates surviving brass plates.",
+      "Winter river-ice is closing Osterbruck's harbor mouth shortly after Tariq al-Zaydi's fast southern galley clears the bar, creating a hard seasonal countdown before Harunabad merchant ships arrive in spring."
+    ]
+  }
+}

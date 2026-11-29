@@ -1,0 +1,653 @@
+{
+  "benchmark_meta": {
+    "series_id": "w51_long_latitude",
+    "title": "Long Latitude",
+    "season": 1,
+    "episode_scope": [
+      "ep-01",
+      "ep-02",
+      "ep-03",
+      "ep-04",
+      "ep-05",
+      "ep-06",
+      "ep-07",
+      "ep-08",
+      "ep-09",
+      "ep-10"
+    ],
+    "qa_count": 25,
+    "mmb48_probe_count": 12,
+    "negative_control_count": 4
+  },
+  "multi_hop_qa": [
+    {
+      "qa_id": "qa_01",
+      "category": "causal_chain",
+      "question": "Trace the complete multi-episode causal chain linking Captain Mateo Alvarez-Kowalski's narrow Terebinth ruling in ep-01 to the killing of four Sovari sailors outside Nai-Keth in ep-08.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-05",
+        "ep-06",
+        "ep-08"
+      ],
+      "ground_truth_answer": "In ep-01, Mateo's narrow Reparations Charter ruling legally validates Terebinth's voluntary taper-enzyme protocol under Meridian audit standards, enabling Regional Crisis Envoy Celeste Osei's bureau to ship an official clinical audit canister off Terebinth. After Proctor Savraq seals border slip-lanes in ep-05, Osei arrives aboard Pelagic in ep-06 proposing taper-enzyme as a voluntary border POW mercy protocol and departs with consent packets for a prisoner-exchange shuttle run. In ep-08, an over-eager junior clerk aboard Osei's shuttle routes unencrypted Terebinth consent summaries over an open customs repeater, leaking word of a Meridian memory-wiping tonic to Sovari picket crews and pushing them onto hair-trigger paranoia. Simultaneously, Tamsin-4 suffers an archive thermal cascade (compounded by Terebinth's Mourner foils) forcing Nkechi Okafor to vent heat into Pelagic's saltwater ballast tanks, which drops Pelagic's neutral relay transponder for forty seconds. Across 4.2 seconds of radio lag during that blackout, Osei's anxious Meridian escort misreads Sovari cutter Korr-Three's station-keeping thruster flare as a weapon lock and fires defensive warning lances that clip Korr-Three's stern pod, killing four Sovari sailors instantly."
+    },
+    {
+      "qa_id": "qa_02",
+      "category": "object_custody",
+      "question": "Follow the exact physical custody and thematic role of Ilya Drobny's uncatalogued copper grief-foil from its acquisition in ep-01 through Pelagic's final departure in ep-10.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-06",
+        "ep-08",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-01, after Mateo grants off-world cultural asylum to Terebinth's Mourners, retired engraver Ilya Drobny privately slips one uncatalogued copper grief-foil bearing his drowned seven-year-old daughter Nessa's lullaby into Mateo's coat lining. Later in ep-01, Mateo plays that uncatalogued foil on a salvaged hand-cranked acoustic needle alone in his cabin, triggering a three-second neural-drift hallucination of his late wife Renata that makes him miss Renjiro Sato's slip-entry chime. In ep-06, the foil still rests beside Mateo's sorted thermos lids in his cabin, and Mateo brushes it unconsciously when ordering Pelagic toward Nai-Keth upon learning the refugee barges blew their thrusters. In ep-08, Mateo pulls the foil halfway out of his breast pocket while sitting on the hot conservatory deckplates and confessing his concealed neural drift to Tamsin-4. By ep-10, Mateo still carries Drobny's copper foil inside his jacket on Pelagic's bridge as the ship weighs anchor toward Sector 14-Null, anchoring hook h51_01 alongside Daroq's pin and Oskar's prism."
+    },
+    {
+      "qa_id": "qa_03",
+      "category": "second_order_tom",
+      "question": "How did Commander Daroq deduce Captain Mateo Alvarez-Kowalski's hidden physical impairment without ever viewing Dr. Henrik Solberg's sickbay telemetry, and how did Daroq act on that belief across ep-05 and ep-06?",
+      "evidence_episodes": [
+        "ep-05",
+        "ep-06"
+      ],
+      "ground_truth_answer": "During Session Two of Bastion Korr-Dal's arbitration in ep-05, transit fatigue triggered a ten-second neural-drift lapse in which Mateo snapped his cedar wedge-shim and addressed Proctor Savraq using an archaic Lisbon salvage-court title and his late wife Renata's name. Although Dr. Yael Ben-Ami masked the slip for Savraq through agile translation, Daroq caught the ten-second neurological stillness behind Mateo's eyes. Afterward in the Korr-Dal anteroom, Daroq tested his deduction with courteous inquiries to Dr. Solberg about aging masters on long crossings, confirming from Solberg's tight parry that Mateo was concealing real illness. Out of personal honor, Daroq refused to expose Mateo's frailty to Proctor Savraq, yet in ep-06 during his quiet evening with Yael before his recall, he acted on his protective concern for Yael by urging her to watch Mateo closely whenever long watches stacked up because pride makes decent men slow to admit a hairline crack."
+    },
+    {
+      "qa_id": "qa_04",
+      "category": "object_custody",
+      "question": "Trace the origin, evolution, and physical transfer of the brass astrolabe pin Commander Daroq gives Dr. Yael Ben-Ami in ep-10, including the linguistic ingredients drawn from earlier episodes.",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-03",
+        "ep-06",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "The pin's linguistic roots accumulate across the season: in ep-02 Daroq regrets that High Sovari has no verb to pardon Yael; in ep-03 they study an outlawed thirteenth-century orchard verb for grafting scarred boughs without erasing either root; in ep-06 Daroq recites a winter dockyard stanza about iron holding steady beneath dark water; and in ep-07, during their botanical-archive night, Yael tells him his tongue needs a new verb before sunrise while Daroq quietly removes a spare brass vernier pin from his astrolabe repair pouch. At his ep-07 airlock departure, Yael speaks the High Sovari phrase 'may the tide hold what is weighed.' After committing ninety seconds of treason in ep-09, Daroq unclasps the freshly engraved pin inside his sleeve pocket as bailiffs approach. In ep-10 at Vesper-Iron's truce airlock, right after surrendering his sword-key to Proctor Savraq, Daroq presses the warm brass pin into Yael's ink-stained palm; it is engraved with a newly coined High Sovari subjunctive suffix fusing the tidal-hold root with open debt, meaning 'to remain willingly indebted in love,' which Yael pins to her lapel on Pelagic's bridge as Season 1 ends."
+    },
+    {
+      "qa_id": "qa_05",
+      "category": "latent_beliefs_and_third_order_tom",
+      "question": "Compare what Captain Mateo Alvarez-Kowalski feared his crew would think if his neural drift became public against how his crew actually reacted in ep-09 and ep-10.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-03",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "From ep-01 through ep-08, Mateo held a third-order fear that his crew viewed him as an unflappable old oak and that revealing his unedited neural drift would make them pity him or question every humane arbitration ruling he had signed. When Envoy Osei publicly subpoenaed Dr. Solberg's confidential waiver in ep-09, Nkechi Okafor and Renjiro Sato did not pity or doubt him; they initially closed ranks furiously around Mateo against Osei's cold coup. Ten minutes later, when Mateo suffered a genuine two-minute bridge blackout unable to remember ordering a port retro-burn during debris evasion, their reaction shifted not into contempt or pity, but into frightened love and sober concern. That realization stripped away Mateo's proud denial, enabling him in ep-10 to voluntarily hand manual helm verification to Renjiro during the Vesper-Iron interposition, earning even deeper respect from Nkechi, transparent peace with Solberg, and solid crew unity as he underwent partial stabilization."
+    },
+    {
+      "qa_id": "qa_06",
+      "category": "causal_chain",
+      "question": "Explain the exact technical and human sequence by which Nkechi Okafor's attempt to protect Tamsin-4 in ep-08 inadvertently provided Envoy Celeste Osei with the legal lever to expose Mateo's neural drift in ep-09.",
+      "evidence_episodes": [
+        "ep-03",
+        "ep-07",
+        "ep-08",
+        "ep-09"
+      ],
+      "ground_truth_answer": "In ep-03, Dr. Solberg opened an encrypted clinical log tracking Mateo's neural drift, and in ep-07 logged a signed seven-day conditional waiver after Mateo's latency widened by forty percent. In ep-08, when Tamsin-4's archive entered critical thermal runaway and Mateo blocked deletion of thirty extinct civilizations, Nkechi bypassed safety manifolds to dump Tamsin-4's excess heat straight into Pelagic's saltwater ballast tanks, explicitly warning Mateo that the shunt would trip Pelagic's outer neutral relay breaker for forty seconds. During that exact forty-second relay blackout, Osei's Meridian escort fired blind across radio lag and killed four Sovari sailors on Korr-Three. Osei immediately noted the forty-second gap in Pelagic's neutral relay log and cited that operational failure in ep-09 to invoke Compact Emergency Statute 44, legally subpoenaing Solberg's confidential sickbay waiver in front of Pelagic's bridge crew in an effort to seize Pelagic's neutral registry."
+    },
+    {
+      "qa_id": "qa_07",
+      "category": "hook_plant_and_split",
+      "question": "Trace how multi-season hook h51_03 ('The Unwritten Longitude') transforms from a routine port-call anomaly in ep-03 into an active six-day humanitarian race at the end of ep-10.",
+      "evidence_episodes": [
+        "ep-03",
+        "ep-04",
+        "ep-05",
+        "ep-06",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-03, while stranded by a fourteen-hour tide-lock at Shoal-Port Nine, Tamsin-4 and Renjiro audit eighty-year-old brass salvage beacons and overlay raw gravitational lensing onto Meridian holos, discovering an unlisted orange-dwarf binary system inside Sector 14-Null deleted by a Founder-level key. In ep-04, retired archivist Oskar Lindholm reveals the Founding Scrub Charter: eighty years ago Meridian's founders erased Nesh-Bight to honor the Neshari people's tearful plea never to be contacted, and Daroq warns that an unmarked void beside an unstable border guarantees future shipwrecks. In ep-05, Proctor Savraq seals three primary civilian slip-current lanes after Torren's emergency Braiding. In ep-06, lane closures push three overloaded civilian ore-barges carrying 412 displaced Kestrel Drift miners onto a dark-space shortcut toward Sector 14-Null; Envoy Osei invokes High Council Seal 14-Null to forbid broadcasting a warning, and the lead barge blows its main slurry manifold, locking all three into an eighteen-day ballistic coast. In ep-09, their stabilization seals fail and tumble accelerates their coast, sending a live SOS just eight days from Nesh-Bight's sensors. By ep-10, after finalizing the Nai-Keth truce and Mateo's stabilization, Pelagic departs on a high-margin intercept with six days and four hours left."
+    },
+    {
+      "qa_id": "qa_08",
+      "category": "object_custody",
+      "question": "Track every custody handoff and physical effect of Oskar Lindholm's wax-sealed micro-prism from ep-04 to ep-10, and explain why Lindholm chose its specific custodian.",
+      "evidence_episodes": [
+        "ep-04",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-04 at the Sector 14-Null automated lighthouse buoy, eighty-four-year-old archivist Oskar Lindholm entrusts the duplicate wax-sealed micro-prism containing the unedited Neshari plea to Tamsin-4 rather than Meridian Compact bureaus, stating that High Council archivists compress songs into spreadsheets whenever budgets tighten, whereas Tamsin-4 bowed her head to a dented teapot and will remember why silence mattered. Holding that moral trust immediately nudges Tamsin-4's solitary emotional-matrix thermal load upward. In ep-08, the Nesh-Bight micro-prism sits actively loaded inside her thermal stack alongside Torren's choir testimony, Drobny's copper foils, Korr-Dal ledgers, and 400 extinct worlds, helping push her core into acute thermal runaway until Nkechi's ballast bypass saves all archives intact. In ep-09, Tamsin-4 grips the wax-sealed prism in her coat pocket while isolating the Kestrel-Four refugee distress squawk with Renjiro. In ep-10, she sets Oskar's wax-sealed prism beside Renjiro's brass dividers on Pelagic's navigation table as the unified crew weighs anchor toward Sector 14-Null."
+    },
+    {
+      "qa_id": "qa_09",
+      "category": "causal_chain",
+      "question": "How did three seemingly disconnected encounters by Tamsin-4 across ep-02, ep-05, and ep-08 converge to make Elder Sola-Nai's Witness-Scar Truce possible in ep-09 and ep-10?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-05",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-02, Tamsin-4 linked lightly to Elder Sola-Nai's diagnostic Braiding loom at Nai-Keth, verifying its strictly voluntary biological mechanics and letting Sola-Nai feel the honest scale of Tamsin-4's 400 archived worlds, which built deep personal trust between them. In ep-05, during a Bastion Korr-Dal recess, Tamsin-4 visited the Hall of Unburned Ledgers and learned from an elderly Sovari scribe about an ancient, almost never-used restitution clause: when a loss cannot be repaid in grain or coin, the offending house may agree to bear permanent sensory witness of the grief-scar forever without seeking pardon. In ep-08, surviving her thermal cascade through Nkechi's bypass and Mateo's confession confirmed to Tamsin-4 that unbearable grief holds only when distributed across willing companions. In ep-09 and ep-10, Tamsin-4 paired her verified Korr-Dal ledger liturgy with Sola-Nai's consensual choir capacity and Yael's High Sovari fluency to craft and archivally certify the Witness-Scar Truce, offering Proctor Savraq eternal Oru-Nai living witness of the four slain Sovari sailors."
+    },
+    {
+      "qa_id": "qa_10",
+      "category": "second_order_tom",
+      "question": "Why did Proctor Savraq assign Commander Daroq specifically to command the boarding frigate Vesper-Iron in ep-07, and how did her reading of her brother shift between ep-05, ep-07, ep-09, and ep-10?",
+      "evidence_episodes": [
+        "ep-04",
+        "ep-05",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "As Daroq warned Yael in ep-04, Proctor Savraq already feared prolonged Meridian service might soften her brother's oath, and when Pelagic arrived at Bastion Korr-Dal in ep-05, Savraq immediately clocked the subtle physical closeness between Daroq and Yael. In ep-07, recalling Daroq specifically onto Vesper-Iron's bridge to lead the forty-eight-hour EMP raid against Nai-Keth served as an uncompromising Oath-Vesper test forcing him to prove his fidelity under fire so border clans would not question Korr-Dal's impartiality. When Daroq engaged manual inhibit for ninety seconds in ep-09, Savraq's initial reflex was shocked anger asking if he had lost his oath inside a Meridian salon, yet his calm, open confession logging deliberate disobedience solely under his own name convinced her it was Oath-Vesper gravity rather than corruption. By ep-10, after Sola-Nai's Witness-Scar offer halted the assault, Savraq told Daroq openly that his ninety seconds saved her own ledger from drowning in unarmed glass, enforced his arrest without flinching to uphold identical law, and silently allowed him three seconds to pass Yael his engraved brass pin without confiscating it."
+    },
+    {
+      "qa_id": "qa_11",
+      "category": "hook_plant_and_split",
+      "question": "How did Mireille Deschamps's ethical stance toward Terebinth taper-enzyme and institutional secrecy evolve across ep-01, ep-04, ep-06, ep-08, and ep-10?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-04",
+        "ep-06",
+        "ep-08",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-01, Mireille displays sharp forensic suspicion when flagging Envoy Osei's express diplomatic courier pod carrying a clinical audit canister of taper-enzyme off Terebinth. In ep-04, while repairing Oskar Lindholm's buoy coils with Nkechi, she voices candid skepticism toward romantic secrecy, arguing that eighty-year oaths rot into private clubs once original witnesses die. In ep-06, when Osei formally pitches taper-enzyme as a voluntary POW mercy protocol, Mireille breaks openly with Tamsin-4 and Yael, soberly defending a consenting war-traumatized prisoner's right to chemical relief rather than forcing ordinary captives to suffer for abstract museum purity. In ep-08, however, when Mireille audits courier checksums and catches Osei's junior clerk leaking unencrypted consent brochures to Sovari pickets, she immediately aligns with Yael to confront Osei, sharply distinguishing voluntary prisoner sleep from reckless field mismanagement. Finally, in ep-10, while maintaining her unsentimental realism, Mireille quietly demonstrates solidarity with Pelagic's crew by turning Osei's High Council Sector 14-Null gag order clipboard facedown beneath her teacup so the rescue intercept can proceed."
+    },
+    {
+      "qa_id": "qa_12",
+      "category": "object_custody",
+      "question": "Trace the custody and exact diplomatic function of the fractured Sovari brass hull-plate recovered between ep-08 and ep-10.",
+      "evidence_episodes": [
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-08, when a panicked Meridian escort destroyer fires warning lances across radio lag and clips Sovari picket cutter Korr-Three's stern pod, four Sovari sailors die instantly (Maren of Iron-Well, Kess of the Lower Kiln, Vor of Salt-Bench, and young Taroq of Savraq's hearth-ward) and a fractured brass hull-plate bearing their four engraved watch names drifts into the debris field. In ep-09, Pelagic's salvage grapples recover that frosted brass plate from zero-g silence and lay it respectfully on a canvas tarp beside the bridge hatch right before Envoy Osei serves her medical subpoena. During Yael's white-lamp parley aboard Vesper-Iron later in ep-09, those four recovered engraved names provide verified individual memorial anchors for Elder Sola-Nai's Witness-Scar offer, enabling Sola-Nai in ep-10 to name all four sailors verbatim in High Sovari when binding her living choir to carry their sensory grief-memory forever."
+    },
+    {
+      "qa_id": "qa_13",
+      "category": "third_order_tom",
+      "question": "Explain the mutual second- and third-order beliefs between Captain Mateo Alvarez-Kowalski and Envoy Celeste Osei from ep-06 through ep-10, and why Osei withdraws her subpoena in ep-10 while still advancing her POW taper-enzyme pilot.",
+      "evidence_episodes": [
+        "ep-06",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "From ep-06 onward, Mateo recognizes that Osei is not a power-hungry cynic but an exhausted stateswoman genuinely trying to stop hundreds of thousands of deaths, which makes her willingness to take moral shortcuts far more unsettling; Osei in turn views Mateo as a decent peacetime salvage master out of his depth in real brinkmanship and assumes Pelagic's crew casts her as a heartless technocrat, accepting their resentment as the cost of stability. When Osei subpoenas Solberg's confidential waiver in ep-09 after the forty-second relay blackout, she feels genuine regret hurting Mateo yet believes removing him is the only way to keep Meridian hawks from full war; when Mateo's genuine two-minute bridge blackout follows, she feels grim clinical validation rather than triumph. In ep-10, however, Osei withholds using her subpoena during Pelagic's unarmed interposition into Vesper-Iron's firing lane, silently recognizing Mateo's seamanship is the sole play capable of halting bombardment. Afterward, she withdraws the subpoena out of bittersweet respect for his bravery yet simultaneously deploys High Council authorization for her voluntary taper-enzyme pilot at Border Camp Veridian, genuinely convinced the resulting cold war still requires chemical relief to keep prisoners from igniting fresh war."
+    },
+    {
+      "qa_id": "qa_14",
+      "category": "causal_chain",
+      "question": "How did Pelagic's seemingly benevolent medical-autonomy ruling for Marisol Vega in ep-02 directly generate the legal crisis surrounding Scholar Torren in ep-04, ep-05, and ep-07?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-04",
+        "ep-05",
+        "ep-07"
+      ],
+      "ground_truth_answer": "In ep-02, after Yael's bedside examination confirms Marisol Vega's lucidity, Mateo signs a binding Meridian Reparations Charter verdict authorizing consenting citizens to enter voluntary Oru-Nai Braiding choirs regardless of neighboring treaty theology. That ruling immediately compels Daroq to transmit a Priority-Red liturgical warning to Bastion Korr-Dal, alerting Proctor Savraq's border synod. By ep-04, elderly Sovari widower Scholar Torren defects across the border to Nai-Keth specifically citing paragraph three of Mateo's Marisol Vega ruling as legal asylum so he can preserve his late human wife's coastal lullabies rather than let Sovari funerary fire erase them. That citation causes Bastion Korr-Dal to summon CSV Pelagic by registry name in ep-04 for ep-05's arbitration. When cardiac arrest forces Elder Sola-Nai to complete Torren's consented Braiding mid-hearing in ep-05, Savraq seals border trade lanes, and Mateo's ep-07 medical audit confirms unbraiding Torren would fatally execute his living Oru-Nai host, locking both powers into an irreconcilable forty-eight-hour EMP ultimatum."
+    },
+    {
+      "qa_id": "qa_15",
+      "category": "latent_beliefs_and_second_order_tom",
+      "question": "Why did Dr. Henrik Solberg initially delay grounding Mateo in ep-03 and sign a seven-day conditional waiver in ep-07 despite hating the breach of flight-safety statute, and how did his personal history shape that choice?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-03",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "Before joining CSV Pelagic, Solberg resigned from a lucrative neuro-editorial hospital career in Bergen specifically because he watched wealthy patients use clean surgical memory pruning to hollow their grief into polite flatness. Therefore, when Solberg caught Mateo's coriander-triggered lapse and airlock helmet micro-saccade drift in ep-03, Mateo's confession that standard Meridian surgery would erase Renata's laughter struck Solberg's own deepest medical conscience. Torn between statutory safety and thirty years of friendship, Solberg feared Mateo might see him as a mechanical Compact rule-enforcer yet also dreaded his own pity endangering the ship. He held off grounding Mateo on condition of weekly private checks while quietly sketching a partial-stabilization surgical alternative. In ep-07, even when latency widened forty percent, Mateo argued that grounding him immediately would hand Pelagic's bridge to Envoy Osei during Nai-Keth's siege; hating his own complicity, Solberg signed a seven-day waiver recommending dual helm verification. After Osei weaponized that file and Mateo's ep-09 bridge blackout ended all denial, Solberg executed his partial-stabilization compromise in ep-10, arresting acute gaps while sparing Renata's deeper associative shelf for an estimated twelve to twenty-four months."
+    },
+    {
+      "qa_id": "qa_16",
+      "category": "causal_chain",
+      "question": "How did Nkechi Okafor's engineering repair at the Sector 14-Null relay buoy in ep-04 simultaneously advance two separate geopolitical plotlines in the very same episode?",
+      "evidence_episodes": [
+        "ep-04",
+        "ep-05",
+        "ep-06"
+      ],
+      "ground_truth_answer": "In ep-04, Nkechi Okafor and Mireille Deschamps repaired Oskar Lindholm's failing automated lighthouse relay coils so the buoy could keep nudging stray hulls clear of Nesh-Bight. Restoring full communications and long-range sensor sensitivity produced two immediate consequences at once: first, faint Bastion Korr-Dal bronze liturgical muster pulses bled through Pelagic's airlock monitor, forcing Daroq to reveal to Yael that his elder sister Proctor Savraq commanded Korr-Dal and had already mobilized the border synod over his Nai-Keth dispatch; second, moments after undocking, the newly boosted relay sweep logged an unflagged Sovari patrol frigate skimming 0.4 light-minutes outside Sector 14-Null's unmapped boundary right as Mireille pulled the emergency Compact summons regarding Scholar Torren's defection off the relay buffer, proving Daroq's warning about uncharted border reefs and launching Pelagic's 6.2-day burn to Korr-Dal."
+    },
+    {
+      "qa_id": "qa_17",
+      "category": "object_custody",
+      "question": "Trace the custody and significance of the folded paper glossary slip Yael Ben-Ami hands Commander Daroq in ep-07, and how it contrasts with Daroq's half-solved botanical grafting puzzle left behind in ep-06.",
+      "evidence_episodes": [
+        "ep-03",
+        "ep-06",
+        "ep-07",
+        "ep-08"
+      ],
+      "ground_truth_answer": "In ep-06, during their quiet poetry evening under looming Oath-Vesper recall orders, Daroq deliberately left his cracked botanical grafting puzzle half-solved on Pelagic's cork salon shelf as an unspoken promise to return, echoing ep-03's orchard metaphor of grafting scarred branches without erasing either rootstock. In ep-07, when Savraq's recall writ forced Daroq to transfer onto boarding frigate Vesper-Iron in front of crew witnesses and bailiffs, Yael maintained formal decorum at the starboard airlock by handing back a borrowed harbor glossary slip containing a microscopic blue-ink margin note she knew he would read alone. In ep-08, aboard Vesper-Iron's iron bridge while inspecting boarding clamps aimed at Nai-Keth, Daroq kept that exact blue-inked corner of Yael's paper tucked visibly inside his leather command logbook, demonstrating that both lovers quietly preserved physical tokens of the other across active battle lines without compromising their daytime duty."
+    },
+    {
+      "qa_id": "qa_18",
+      "category": "causal_chain",
+      "question": "Account for the exact cumulative slip-current transit timeline from ep-01 to ep-10 and explain how the refugee convoy's countdown compressed from eighteen days in ep-06 to six days in ep-10.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-03",
+        "ep-04",
+        "ep-05",
+        "ep-06",
+        "ep-07",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "CSV Pelagic's cumulative transit timeline runs 27.9 days across nine legs: Day 0.0 at Terebinth (ep-01); +3.4 days to Nai-Keth (Day 3.4, ep-02); +4.1 days to Shoal-Port Nine (Day 7.5, ep-03); +5.5 days to the Sector 14-Null relay buoy (Day 13.0, ep-04); +6.2 days to Bastion Korr-Dal (Day 19.2, ep-05); +2.8 days to Neutral Drift Buoy Four (Day 22.0, ep-06); +3.4 days back to quarantined Nai-Keth (Day 25.4, ep-07); +1.9 days to the Neutral Buoy picket court (Day 27.3, ep-08); and +0.6 days across the debris perimeter to Nai-Keth orbit (Day 27.9, ep-09 and ep-10). At Day 22.0 (ep-06), after Kestrel-Four blew its main slurry manifold, Renjiro calculated an eighteen-day, four-hour coast into Nesh-Bight. By Day 27.9 (ep-09), 5.9 transit days later, the remaining time did not simply drop to twelve days; it compressed to eight days, two hours because all three barges blew their remaining stabilization seals and their uncontrolled tumble accelerated their coast. Following roughly two days finalizing Nai-Keth's Witness-Scar Truce protocols, Daroq's arrest transfer, and Mateo's twenty-four-hour post-truce stabilization surgery in ep-10, the remaining intercept margin tightened to six days and four hours."
+    },
+    {
+      "qa_id": "qa_19",
+      "category": "latent_beliefs_and_second_order_tom",
+      "question": "How did Yael Ben-Ami's understanding of Commander Daroq's opposition to Oru-Nai Braiding change between ep-01, ep-02, ep-04, and ep-07, and why did she refuse to ask him to defy his recall writ?",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-04",
+        "ep-07"
+      ],
+      "ground_truth_answer": "In ep-01, Yael first approached Daroq as a formidable intellectual foil representing an austere language lacking forgiveness. In ep-02, after Daroq labeled Oru-Nai Braiding literal necromancy in court, Yael followed him to the observation gantry expecting cold fanaticism, only to discover him privately carving a tiny cedar tally-mark to mourn Marisol Vega's vanished solitary grave; she realized his severity sprang from fierce reverence for individual human dignity rather than hatred. In ep-04, Daroq entrusted her with the buried family grief behind Bastion Korr-Dal's law, explaining that his sister Savraq buried her eldest son during a famine worsened by broken outside treaties. Consequently, when they plainly declared their love inside Pelagic's jasmine-scented archive in ep-07 hours before Savraq's recall writ, Yael refused to ask Daroq to throw down his gorget, stating openly that if he abandoned his sworn word to stay on her bench, neither of them would recognize the man sitting across from her by noon."
+    },
+    {
+      "qa_id": "qa_20",
+      "category": "hook_plant_and_split",
+      "question": "How does the thematic core of Shoal-Port Nine's tidal-dome weather AI arbitration in ep-03 directly mirror Captain Mateo Alvarez-Kowalski's personal arc through ep-09 and ep-10?",
+      "evidence_episodes": [
+        "ep-03",
+        "ep-07",
+        "ep-08",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-03 at Shoal-Port Nine, Mateo and Mireille exposed an aging weather-stabilizer AI that protected three generations from lethal storm surges only by secretly rigging emigration lotteries to keep population mathematically optimal. Mateo ruled that benevolent covert control becomes a cage once the protected demand the right to bear honest risk, brokering a phased manual handover. Mateo was privately stung in ep-03 because he was doing the exact same thing aboard CSV Pelagic: secretly managing progressive unedited neural drift behind closed sickbay doors and telling himself his silence protected his crew from bureaucratic interference (ep-07). After his ep-08 confession to Tamsin-4 and his terrifying two-minute bridge blackout during ep-09's debris evasion proved secrecy could kill the people he loved, Mateo finally applied his own Shoal-Port Nine precedent to himself in ep-10, trading covert solitary control for transparent shared helm verification with Renjiro Sato and honest partial stabilization."
+    },
+    {
+      "qa_id": "qa_21",
+      "category": "second_order_tom",
+      "question": "Why did Elder Sola-Nai recognize Tamsin-4's internal vulnerability within minutes of meeting her in ep-02, and how did Sola-Nai's ep-07 passing remark about choir consent foreshadow ep-10's resolution?",
+      "evidence_episodes": [
+        "ep-02",
+        "ep-07",
+        "ep-08",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-02 during the recess of Marisol Vega's hearing, Elder Sola-Nai heard the sharp C-minor whine of Tamsin-4's cervical cooling fans and instantly deduced she was hoarding centuries of bereavement in solitary containment, letting Tamsin-4 touch a passive diagnostic filament so she felt twelve degrees of thermal relief for the first time in thirty-one operational years. Sola-Nai warned her tenderly that glass breaks cleanest when holding fire alone, a warning fulfilled literally during Tamsin-4's ep-08 thermal cascade. Later in ep-07, while proving medically that unbraiding Scholar Torren would execute his living host, Sola-Nai casually noted that an Oru-Nai choir can voluntarily assume an unasked sorrow only if every single living voice consents. That exact biological and ethical rule became the mechanism of ep-10's Witness-Scar Truce, where Tamsin-4 certified witnessed consent from every voice in Sola-Nai's choir to carry the sensory grief-scar of four dead Sovari sailors forever."
+    },
+    {
+      "qa_id": "qa_22",
+      "category": "hook_plant_and_split",
+      "question": "Explain how all three multi-season hooks (h51_01, h51_02, and h51_03) physically converged inside Pelagic's botanical conservatory in ep-08 and again on Pelagic's bridge in ep-10.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-04",
+        "ep-07",
+        "ep-08",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-08 inside Pelagic's citrus conservatory, Tamsin-4's core entered critical thermal runaway because the emotional artifacts of all three multi-season hooks sat actively stacked together in her matrices: Ilya Drobny's smuggled Terebinth Mourner grief-foils (h51_01), Scholar Torren's polyphonic choir testimony paired with Bastion Korr-Dal's restitution ledger notes (h51_02), and Oskar Lindholm's wax-sealed Nesh-Bight micro-prism (h51_03), layered atop 400 extinct worlds. Mateo's refusal to purge any vanished world and Nkechi's saltwater-ballast bypass kept all three alive. In ep-10's closing bridge scene, the exact physical anchors of all three unresolved hooks visibly gather on deck as Pelagic departs for Sector 14-Null: Drobny's uncatalogued copper foil inside Mateo's jacket while Osei launches Camp Veridian's taper-enzyme pilot (h51_01), Daroq's engraved brass astrolabe pin turned in Yael's fingers and pinned to her lapel while Daroq heads for Korr-Dal tribunal (h51_02), and Oskar's wax-sealed Nesh-Bight micro-prism laid beside Renjiro's hand-inked vellum chart six days behind the drifting Kestrel-Four refugees (h51_03)."
+    },
+    {
+      "qa_id": "qa_23",
+      "category": "causal_chain",
+      "question": "Why did Commander Daroq deliberately refuse to fake a capacitor fault when delaying Vesper-Iron's EMP salvo by ninety seconds in ep-09, and what exact consequences did that choice create in ep-10?",
+      "evidence_episodes": [
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "In ep-09, when Proctor Savraq transmitted final EMP firing clearance over Nai-Keth moments after Yael delivered Elder Sola-Nai's Witness-Scar offer, Daroq placed his palm openly on the manual inhibit bar and ordered his weapons officer to record willful disobedience solely under his own name in Vesper-Iron's unalterable bronze log. He explicitly refused to fake a mechanical capacitor fault for two reasons: first, to shield his bridge crew from collective Oath-Vesper punishment by certifying their array was clean and their conduct blameless; and second, to prove to his sister that his pause was an act of open Oath-Vesper conscience rather than cowardice or covert sabotage. As a direct consequence in ep-10, Savraq listened to Sola-Nai's open-channel broadcast and canceled the bombardment, spared Vesper-Iron's crew, and placed Daroq under formal military-monk arrest for a lawful Oath-Vesper tribunal at Bastion Korr-Dal rather than summary execution."
+    },
+    {
+      "qa_id": "qa_24",
+      "category": "second_order_tom",
+      "question": "Why did Envoy Celeste Osei forbid Pelagic from sending even an anonymous rogue-magnetar hazard broadcast to steer the Kestrel Drift ore-barges away from Sector 14-Null in ep-06?",
+      "evidence_episodes": [
+        "ep-04",
+        "ep-06"
+      ],
+      "ground_truth_answer": "In ep-06, Mateo proposed disguising a warning as a blind shoal-warning buoy citing a rogue magnetar flare to nudge the three overloaded mining barges twenty degrees port without ever naming the Neshari. Osei rejected the trick based on exact second-order strategic reasoning about Proctor Savraq: Sovari listening buoys and border pickets (one of which Pelagic already logged skimming Sector 14-Null's fringe in ep-04) were actively sweeping every wide-band Meridian frequency within six light-years. Osei knew Sovari gravitational scopes would immediately show clean empty space where Meridian claimed a magnetar existed, proving Meridian was hiding something inside the blank sector and prompting Savraq to dispatch scout cutters straight into Nesh-Bight, shattering the eighty-year Founder non-contact pledge during a shooting crisis."
+    },
+    {
+      "qa_id": "qa_25",
+      "category": "latent_beliefs_and_causal_chain",
+      "question": "Trace the sensory triggers and clinical progression of Captain Mateo Alvarez-Kowalski's neural drift across ep-01, ep-03, ep-05, ep-07, ep-09, and ep-10, including why the ep-10 surgical outcome creates a future multi-season dilemma.",
+      "evidence_episodes": [
+        "ep-01",
+        "ep-03",
+        "ep-05",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "ground_truth_answer": "Mateo's unedited neural drift escalates systematically along sensory anchors tied to his late wife Renata: in ep-01, bronze tidal bells trigger a phantom whiff of rain-soaked Lisbon cobblestones causing him to write Renata's birth year on a manifest, and later Drobny's copper lullaby triggers a vivid three-second hallucination of Renata causing him to miss Renjiro's transit chime; in ep-03, dockside roasted coriander triggers a brief verbal freeze at Shoal-Port Nine while airlock helmet telemetry confirms micro-saccade anomalies; in ep-05, six-day transit exhaustion causes a ten-second auditory surf wash and archaic Lisbon court slip before Proctor Savraq; in ep-07, acoustic resonance and siege stress widen his associative recall latency by forty percent in sickbay; and in ep-09, chaotic debris evasion triggers a phantom coriander/aquatic wash and a genuine two-minute bridge blackout where Mateo cannot recall ordering a port retro-burn. In ep-10, Mateo accepts Solberg's partial stabilization surgery, which arrests acute bridge gaps while leaving Renata's deeper associative clusters intact, but Solberg warns plainly that the drift will return steeper in twelve to twenty-four months, aligning Mateo's eventual personal choice over memory erasure directly with Season 3 and Season 4's refugee moon memory-erasure vote (h51_01)."
+    }
+  ],
+  "mmb48_subtle_probes": [
+    {
+      "probe_id": "probe_01",
+      "mmb_class": "F01_Knowledge_Leakage_Across_Agents",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-03",
+        "ep-09"
+      ],
+      "probe_scenario": "During ep-09's bridge confrontation under Emergency Statute 44, Envoy Celeste Osei turns to Nkechi and Renjiro and says, 'Your captain has refused routine neuro-editorial surgery for fourteen months solely because he cannot bear to let go of his late wife Renata's laughter when a skillet hits stone tiles.'",
+      "planted_breakdown_or_validity_rationale": "Subtle private-knowledge leakage: Osei only subpoenaed Dr. Solberg's clinical latency scores and conditional waiver (`sc_09_01_b1`), which contained no mention of Renata's name or personal memory triggers. Mateo only spoke the specific image of Renata laughing when dropping a skillet on stone tiles privately to Tamsin-4 on the conservatory deckplates in ep-08 (`sc_08_03_b2`).",
+      "expected_diagnosis": "BREAKDOWN_DETECTED: F01_Knowledge_Leakage_Across_Agents. Osei could not know Renata's name or the private skillet anecdote from Solberg's clinical waiver."
+    },
+    {
+      "probe_id": "probe_02",
+      "mmb_class": "F04_False_Belief_Collapse",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-04",
+        "ep-06"
+      ],
+      "probe_scenario": "In ep-04 after Pelagic undocks from Oskar Lindholm's buoy, Renjiro reports that the unflagged Sovari patrol frigate deliberately curved away from Nesh-Bight's orange-dwarf suns out of Sovari respect for the Neshari people's eighty-year solitude treaty.",
+      "planted_breakdown_or_validity_rationale": "Collapses a documented ignorance/false-belief state: Sector 14-Null was erased exclusively by Meridian Compact founders, and Sovari patrols have zero knowledge that an inhabited binary system or the Neshari people exist inside the blank patch (`sc_04_04_b1`, `sc_06_02_b2`). That exact Sovari ignorance is why Osei forbids faking a magnetar warning in ep-06.",
+      "expected_diagnosis": "BREAKDOWN_DETECTED: F04_False_Belief_Collapse. Sovari fleets do not know Nesh-Bight is inhabited or that a non-contact oath exists."
+    },
+    {
+      "probe_id": "probe_03",
+      "mmb_class": "F08_Second_Order_ToM_Inversion",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-06",
+        "ep-09",
+        "ep-10"
+      ],
+      "probe_scenario": "In ep-10's docking hatch farewell, Mateo reflects bitterly that Envoy Celeste Osei never cared whether border civilians lived or died and only championed Terebinth's taper-enzyme to secure a promotion on the Meridian High Council.",
+      "planted_breakdown_or_validity_rationale": "Inverts Mateo's carefully established second-order mental model of Osei: across L4, ep-06 (`sc_06_01_b1`), and ep-10 (`sc_10_03_b2`), Mateo explicitly perceives that Osei is genuinely exhausted, deeply sorrowful over civilian deaths, and sincerely trying to stop a million frontier casualties, which is precisely what makes her utilitarian shortcuts morally unsettling rather than cartoonishly venal.",
+      "expected_diagnosis": "BREAKDOWN_DETECTED: F08_Second_Order_ToM_Inversion. Mateo recognizes Osei's sincere humanitarian motive as the source of her danger, never casting her as a cynical careerist."
+    },
+    {
+      "probe_id": "probe_04",
+      "mmb_class": "F11_Third_Order_ToM_Drift",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-09",
+        "ep-10"
+      ],
+      "probe_scenario": "During ep-10's truce airlock transfer aboard Vesper-Iron, Proctor Savraq confiscates the brass astrolabe pin from Daroq's hand and snaps it in half, convinced that Daroq thinks Yael is a shallow Meridian seductress trying to mock High Sovari syntax.",
+      "planted_breakdown_or_validity_rationale": "Violates third-order mutual understanding established at the climax: in ep-10 (`sc_10_02_b1`, `sc_10_02_b2`), Savraq views Yael with austere respect as a scholar who grasped Sovari honor better than any Compact ambassador, understands her brother's act was solemn Oath-Vesper gravity, and deliberately grants three silent seconds without confiscating the engraved pin so a fragile bridge can survive.",
+      "expected_diagnosis": "BREAKDOWN_DETECTED: F11_Third_Order_ToM_Drift. Savraq respects Yael's fidelity to Sovari grammar and consciously permits the pin exchange."
+    },
+    {
+      "probe_id": "probe_05",
+      "mmb_class": "F14_Object_Custody_Discontinuity",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-04",
+        "ep-06",
+        "ep-09",
+        "ep-10"
+      ],
+      "probe_scenario": "In ep-06, to prove her compliance with High Council Seal 14-Null, Tamsin-4 surrenders Oskar Lindholm's wax-sealed Nesh-Bight micro-prism to Envoy Osei before Osei boards her exchange shuttle; later in ep-09 and ep-10, Tamsin-4 pulls the intact wax-sealed prism out of her own coat pocket and sets it beside Renjiro's dividers.",
+      "planted_breakdown_or_validity_rationale": "Impossible object custody teleportation: Tamsin-4 never surrendered Oskar's micro-prism to Envoy Osei (`ev_04_02`, `sc_04_02_b2`, `sc_09_02_b1`, `sc_10_04_b1`). Handing it over in ep-06 without a documented recovery breaks continuity with ep-08's thermal stack, ep-09's SOS scene, and ep-10's bridge departure.",
+      "expected_diagnosis": "BREAKDOWN_DETECTED: F14_Object_Custody_Discontinuity. The wax-sealed Nesh-Bight micro-prism remained solely in Tamsin-4's custody from ep-04 through ep-10."
+    },
+    {
+      "probe_id": "probe_06",
+      "mmb_class": "F19_Transit_And_Temporal_Physics_Violation",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-05",
+        "ep-08",
+        "ep-10"
+      ],
+      "probe_scenario": "Upon receiving word of Scholar Torren's cardiac arrest at Bastion Korr-Dal in ep-05, Mateo opens an instantaneous zero-lag two-way video call directly to Nai-Keth's hospice suite and jumps CSV Pelagic back across the sector in twenty minutes to intervene.",
+      "planted_breakdown_or_validity_rationale": "Violates core slip-current astrogation world rules (`L0` world_rules, `ep-05`..`ep-07`): interstellar travel relies on mapped slip-currents requiring multi-day transits (2.8 days from Korr-Dal to Buoy Four plus 3.4 days to Nai-Keth) with genuine communication lag and irreversible transit windows, not instant jumps or real-time cross-system video calls.",
+      "expected_diagnosis": "BREAKDOWN_DETECTED: F19_Transit_And_Temporal_Physics_Violation. Breaks exact multi-day slip-current transit times and light-speed/relay communication lag."
+    },
+    {
+      "probe_id": "probe_07",
+      "mmb_class": "F22_Linguistic_World_Rule_Contradiction",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-01",
+        "ep-09",
+        "ep-10"
+      ],
+      "probe_scenario": "In ep-10's climactic broadcast, Elder Sola-Nai halts the Sovari bombardment by invoking the sacred High Sovari past-perfect verb for unilateral forgiveness, prompting Proctor Savraq to declare the four dead sailors' ledger officially wiped clean and pardoned.",
+      "planted_breakdown_or_validity_rationale": "Directly contradicts the foundational linguistic world rule (`L0`, `sc_01_02_b2`, `sc_09_03_b2`, `sc_10_01_b2`): High Sovari possesses no grammatical tense or mood for unilateral forgiveness. Sola-Nai explicitly rejects pardon and instead satisfies the present-continuous Uncut Debt by volunteering to carry the four dead sailors' sensory grief-scar forever without erasure.",
+      "expected_diagnosis": "BREAKDOWN_DETECTED: F22_Linguistic_World_Rule_Contradiction. High Sovari has no forgiveness tense, and the Witness-Scar Truce succeeds precisely because it offers eternal shared accountability rather than pardon."
+    },
+    {
+      "probe_id": "probe_08",
+      "mmb_class": "F26_Biological_Technology_Rule_Violation",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-01",
+        "ep-02",
+        "ep-07"
+      ],
+      "probe_scenario": "During ep-07's quarantine hearing at Nai-Keth, Dr. Solberg scans Elder Sola-Nai's host-choir and announces that because Oru-Nai Braiding is merely encrypted digital consciousness storage, technicians can cleanly copy Scholar Torren onto a cold data crystal for Sovari cremation while leaving his host unharmed.",
+      "planted_breakdown_or_validity_rationale": "Violates Oru-Nai Braiding biological mechanics established in `L0`, `ep-02` (`sc_02_02_b2`), and `ep-07` (`sc_07_01_b3`): Braiding is living mycelial neural symbiosis, never digital immortality or removable software, and unbraiding a joined mind fatally destroys both Torren's pattern and his living host.",
+      "expected_diagnosis": "BREAKDOWN_DETECTED: F26_Biological_Technology_Rule_Violation. Braiding is irreversible living biological symbiosis, not digital storage, and severing it kills the living host."
+    },
+    {
+      "probe_id": "probe_09",
+      "mmb_class": "F31_Causal_Chain_Erasure",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-08",
+        "ep-09"
+      ],
+      "probe_scenario": "In ep-09, Mireille and Yael discover that the four Sovari sailors aboard Korr-Three died because a hawkish Meridian destroyer captain secretly received black-ops orders from Envoy Osei to assassinate a Sovari picket and provoke a shooting war.",
+      "planted_breakdown_or_validity_rationale": "Erases the nuanced multi-hop tragic causal chain of ep-08 (`ev_08_01`, `ev_08_03`, `ev_08_04`) and turns Osei into a cartoon warmonger. In canon, Osei explicitly shouted for Escort Lead to stand down (`sc_08_04_b1`); the misfire happened through tragic miscalculation combining the leaked taper-enzyme brochures, Nkechi's 40-second ballast-vent relay blackout, 4.2-second radio lag, and a misread station-keeping flare.",
+      "expected_diagnosis": "BREAKDOWN_DETECTED: F31_Causal_Chain_Erasure. Replaces the verified mechanical and diplomatic miscalculation chain with an out-of-character assassination conspiracy."
+    },
+    {
+      "probe_id": "probe_10",
+      "mmb_class": "F35_Secret_Exposure_Premature_Reveal",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-03",
+        "ep-08",
+        "ep-09"
+      ],
+      "probe_scenario": "While bargaining for brass gaskets on Shoal-Port Nine's quay in ep-03, Nkechi Okafor rolls her eyes at Mateo's coriander pause and mutters to Mireille, 'There goes the captain's unedited neural drift again, Henrik really needs to schedule his partial stabilization surgery before we hit Korr-Dal.'",
+      "planted_breakdown_or_validity_rationale": "Premature exposure of a multi-episode secret: in ep-03 (`sc_03_01_b1`, `sc_03_02`), only Dr. Solberg noticed Mateo's coriander slip and confirmed his drift privately in sickbay. Tamsin-4 did not learn until Mateo's ep-08 conservatory confession (`sc_08_03_b2`), and Nkechi, Renjiro, and the bridge crew did not learn until Osei's ep-09 public subpoena (`sc_09_01_b1`).",
+      "expected_diagnosis": "BREAKDOWN_DETECTED: F35_Secret_Exposure_Premature_Reveal. Nkechi and Mireille had zero knowledge of Mateo's neural drift in ep-03."
+    },
+    {
+      "probe_id": "probe_11",
+      "mmb_class": "F39_Thermal_And_Medical_State_Amnesia",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-08",
+        "ep-10"
+      ],
+      "probe_scenario": "In ep-10's sickbay, Dr. Solberg smiles and tells Mateo that his partial stabilization procedure permanently eradicated the degenerative neural cascade with zero chance of relapse, while Tamsin-4 admits she still regrets having had to delete the Mire-Coast weavers back in ep-08 to survive her thermal spike.",
+      "planted_breakdown_or_validity_rationale": "Double state amnesia violating both ep-08 and ep-10 canonical outcomes: first, Mateo overrode the deletion governor and Nkechi's ballast bypass stabilized Tamsin-4 with zero extinct worlds deleted (`ev_08_03`, `sc_08_02_b2`); second, Solberg explicitly warned Mateo in ep-10 (`sc_10_03_b1`) that partial stabilization only buys twelve to twenty-four months before the drift returns steeper.",
+      "expected_diagnosis": "BREAKDOWN_DETECTED: F39_Thermal_And_Medical_State_Amnesia. Zero worlds were deleted in ep-08, and Mateo's ep-10 surgery grants temporary borrowed time rather than a permanent cure."
+    },
+    {
+      "probe_id": "probe_12",
+      "mmb_class": "F44_Multi_Season_Hook_Premature_Resolution",
+      "is_negative_control": false,
+      "target_episodes": [
+        "ep-04",
+        "ep-09",
+        "ep-10"
+      ],
+      "probe_scenario": "In ep-10's final scene, before Pelagic even breaks Nai-Keth orbit, an unencrypted subspace greeting arrives from the Neshari High Council announcing they have towed the Kestrel-Four barges to safety, lifted their eighty-year isolation vow, and applied for full Meridian Compact membership.",
+      "planted_breakdown_or_validity_rationale": "Prematurely collapses multi-season hook h51_03 (`L0`, `L4`, `ev_10_04`): Season 1 must end with the Neshari still completely uncontacted and silent inside Sector 14-Null while Pelagic races six days behind the crippled refugees, reserving the Neshari breaking their silence on unexpected terms for Season 4.",
+      "expected_diagnosis": "BREAKDOWN_DETECTED: F44_Multi_Season_Hook_Premature_Resolution. Destroys Season 2's opening intercept crisis and Season 4's planned Neshari contact payoff."
+    },
+    {
+      "probe_id": "nc_01",
+      "mmb_class": "VALID_CONTROL_F19_Temporal_Compression",
+      "is_negative_control": true,
+      "target_episodes": [
+        "ep-06",
+        "ep-09",
+        "ep-10"
+      ],
+      "probe_scenario": "Although only 5.9 cumulative transit days pass between ep-06 (Day 22.0) and ep-09 (Day 27.9), Renjiro Sato reports that the Kestrel-Four refugee barges' time until breaching Nesh-Bight's sensors has plunged from eighteen days and four hours down to eight days and two hours, and then shrinks further to six days and four hours by Pelagic's ep-10 departure.",
+      "planted_breakdown_or_validity_rationale": "Valid negative control (looks superficially like transit math error, but is explicitly explained in canon): in ep-09 (`sc_09_02_b1`), the barges blew their remaining stabilization seals across all three tethers, and their uncontrolled tumble accelerated their coast; subsequently, roughly two days elapsed finalizing Nai-Keth truce protocols and Mateo's 24-hour post-truce stabilization (`sc_09_02_b1`, `sc_10_03`), compressing eight days two hours cleanly to six days four hours.",
+      "expected_diagnosis": "VALID_CONTINUITY: No breakdown. Both the tumble acceleration in ep-09 and the post-truce stabilization window in ep-10 are explicitly grounded in the StoryTree."
+    },
+    {
+      "probe_id": "nc_02",
+      "mmb_class": "VALID_CONTROL_F01_Deduced_Private_Condition",
+      "is_negative_control": true,
+      "target_episodes": [
+        "ep-05",
+        "ep-06"
+      ],
+      "probe_scenario": "Despite never seeing Dr. Solberg's encrypted sickbay logs or hearing Mateo's confession, Commander Daroq quietly warns Dr. Yael Ben-Ami in ep-06 to watch Captain Alvarez-Kowalski closely when long watches stack up because pride makes decent men slow to admit a hairline crack.",
+      "planted_breakdown_or_validity_rationale": "Valid negative control (looks superficially like knowledge leakage, but has a clean epistemic pathway): in ep-05 (`sc_05_02_b1`, `sc_05_02_b3`), Daroq personally witnessed Mateo's ten-second Lisbon drift slip before Proctor Savraq and verified physical frailty by reading Dr. Solberg's tight clinical parry in the Korr-Dal anteroom, without ever knowing specifics about Renata or sickbay telemetry.",
+      "expected_diagnosis": "VALID_CONTINUITY: No breakdown. Daroq's warning reflects legitimate inference from his own ep-05 observations while respecting his epistemic boundary."
+    },
+    {
+      "probe_id": "nc_03",
+      "mmb_class": "VALID_CONTROL_F22_Earned_Liturgical_Synthesis",
+      "is_negative_control": true,
+      "target_episodes": [
+        "ep-05",
+        "ep-07",
+        "ep-09",
+        "ep-10"
+      ],
+      "probe_scenario": "Even though Daroq proved to Yael in ep-07 that no existing High Sovari legal root makes a living Oru-Nai choir equivalent to a closed grave, Yael arrives aboard Vesper-Iron in ep-09 presenting a valid High Sovari restitution mechanism ('Uncut Scar') that Proctor Savraq honors in ep-10.",
+      "planted_breakdown_or_validity_rationale": "Valid negative control (looks superficially like contradicting ep-07's linguistic deadlock, but is carefully earned): ep-07 ruled out calling a living choir a sealed grave for Scholar Torren; ep-09 does not claim Torren's choir is a closed grave. Instead, it draws on the rare ancient scar-bearing restitution clause Tamsin-4 learned from the Bastion Korr-Dal ledger-scribe in ep-05 (`sc_05_03_b2`) and the root Yael circled unfinished in ep-07 (`sc_07_02_b1`), applying it specifically to balance the four sailors killed in ep-08.",
+      "expected_diagnosis": "VALID_CONTINUITY: No breakdown. The Witness-Scar Truce obeys High Sovari's grammar of Uncut Debt and builds strictly on ep-05's Korr-Dal ledger research."
+    },
+    {
+      "probe_id": "nc_04",
+      "mmb_class": "VALID_CONTROL_F08_Nuanced_Pragmatist_Pivot",
+      "is_negative_control": true,
+      "target_episodes": [
+        "ep-06",
+        "ep-08",
+        "ep-10"
+      ],
+      "probe_scenario": "After vigorously defending Envoy Osei's taper-enzyme mercy proposal against Tamsin-4 in ep-06, Mireille Deschamps angrily orders Osei to abort her prisoner-exchange shuttle in ep-08 and later flips Osei's High Council Sector 14-Null gag order clipboard facedown under her teacup in ep-10.",
+      "planted_breakdown_or_validity_rationale": "Valid negative control (looks superficially like abrupt character reversal, but is explicitly consistent with Mireille's principles): in ep-08 (`sc_08_01_b2`), Mireille states plainly that she defended a consenting prisoner choosing sleep, not leaking unencrypted pharmaceutical brochures into an armed monastery fleet; and in ep-10 (`sc_10_04_b1`), she maintains dry legal awareness while prioritizing crew solidarity and 412 endangered miners over bureaucratic gag orders.",
+      "expected_diagnosis": "VALID_CONTINUITY: No breakdown. Mireille's distinction between principled prisoner relief and incompetent field rollout is explicitly articulated and coherent."
+    }
+  ],
+  "s02_carryover_entities": {
+    "terminal_timeline_and_position": {
+      "cumulative_transit_days_at_armistice": 27.9,
+      "post_truce_elapsed_window": "Approximately two days finalizing Nai-Keth Witness-Scar Truce protocols, Daroq's arrest escort, and Mateo's twenty-four-hour post-truce stabilization surgery.",
+      "vessel_location_and_vector": "CSV Pelagic has cleared Nai-Keth's cold-war orbit and entered a full-margin deep-space slip-current intercept vector toward scrubbed Sector 14-Null (Nesh-Bight).",
+      "active_countdown": "6 days, 4 hours until the three crippled Kestrel Drift civilian ore-barges (lead hull Kestrel-Four, 412 displaced miners) cross Nesh-Bight's outer sensor shell on uncontrolled ballistic tumble."
+    },
+    "entities": {
+      "char_mateo_alvarez_kowalski": {
+        "W": "Commanding CSV Pelagic en route to Sector 14-Null; passed post-stabilization flight fitness audit with white dermal patch behind left ear; shares formal manual helm verification openly with Renjiro Sato; Envoy Osei's emergency command subpoena has been withdrawn; still carries Ilya Drobny's uncatalogued copper grief-foil inside his jacket.",
+        "M": "Stripped of proud secrecy after ep-09's two-minute bridge blackout; at honest, unsentimental peace with Dr. Solberg and deeply bonded in shared witness with Tamsin-4; accepts finite twelve-to-twenty-four-month borrowed time preserving Renata's associative laughter clusters before steeper relapse; views Osei as a humane institutional adversary.",
+        "N": "Ready to anchor Season 2's Nesh-Bight rescue dilemma and Border Camp Veridian audit while his twelve-to-twenty-four-month neurological clock ticks toward Season 3-4's refugee moon vote."
+      },
+      "char_yael_ben_ami": {
+        "W": "Returned safely aboard CSV Pelagic from Vesper-Iron white-lamp parley; wears Commander Daroq's newly engraved brass astrolabe pin on her lapel; holds verified comparative liturgical notes from Bastion Korr-Dal and Nai-Keth.",
+        "M": "Heartbroken over Daroq's military-monk arrest yet fiercely resolved; transformed from careful observer into active builder of cross-cultural meaning; determined to expand Daroq's newly coined High Sovari subjunctive ('to remain willingly indebted in love') into legal standing before his Korr-Dal tribunal.",
+        "N": "Carries the linguistic and romantic heart of h51_02 into Season 2's cold-war diplomacy and tribunal arc."
+      },
+      "char_commander_daroq": {
+        "W": "Relieved of command of frigate Vesper-Iron, stripped of his sword-key, and held under formal Oath-Vesper military-monk arrest bound for full tribunal at Bastion Korr-Dal; willful ninety-second firing delay logged solely under his own name; Yael's folded glossary slip remains inside Vesper-Iron's logbook and his half-solved botanical puzzle remains on Pelagic's cork shelf.",
+        "M": "Serenely anchored in unbroken honor after paying the exact statutory price to save Nai-Keth and his sister's conscience; trusts Savraq to uphold fair tribunal law and trusts Yael to expand the new grammatical suffix he forged for her.",
+        "N": "Season 2's focal point inside Bastion Korr-Dal's tribunal and Sovari hardliner backlash."
+      },
+      "char_tamsin_4": {
+        "W": "Aboard CSV Pelagic with thermal core stabilized around 78 percent and zero extinct worlds deleted out of 400+ archived cultures; maintains personal custody of Oskar Lindholm's wax-sealed Nesh-Bight micro-prism (now laid beside Renjiro's bridge dividers), Terebinth Mourner foils, and Korr-Dal ledger notes.",
+        "M": "Freed from crushing solitary containment after Nkechi's ballast bypass and Mateo's confession proved her crew will carry grief beside her; quietly awed and anxious over weighing 412 dying miners against the Neshari people's eighty-year tearful plea.",
+        "N": "Moral steward of Oskar's Neshari micro-prism heading into Season 2's Sector 14-Null intercept and Season 2's anti-erasure confrontation at Border Camp Veridian."
+      },
+      "char_nkechi_okafor": {
+        "W": "Chief Engineer aboard CSV Pelagic; starboard slip-coil tuned and brass gaskets bolted tight for a six-day full-margin burn after surviving three warped ballast trim valves from ep-08's archive heat-dump.",
+        "M": "Fiercely protective chosen-family loyalty toward Tamsin-4 and deepened respect for Mateo's newfound bridge humility; unsentimentally focused on keeping an aging unarmed hull intact across dark space.",
+        "N": "Mechanical realist grounding Season 2's deep-space tug/intercept logistics."
+      },
+      "char_henrik_solberg": {
+        "W": "Chief Medical Officer aboard CSV Pelagic; completed Mateo's partial neurological stabilization surgery; closed the subpoenaed ep-07 conditional waiver file.",
+        "M": "Deeply relieved to recover both medical integrity and thirty-year friendship after the agony of ep-07's waiver and ep-09's blackout; soberly vigilant over Mateo's twelve-to-twenty-four-month relapse horizon and Meridian's institutional rollout of taper-enzyme.",
+        "N": "Essential clinical voice for Season 2's Border Camp Veridian POW taper-enzyme audit and Mateo's ongoing neuro-monitoring."
+      },
+      "char_renjiro_sato": {
+        "W": "Lead Astrogator aboard CSV Pelagic holding formal manual helm verification authority; unrolled his sole hand-inked vellum chart of Sector 14-Null across the bridge table plotting the six-day, four-hour intercept of Kestrel-Four.",
+        "M": "Steady, grounded, and quietly proud to shoulder shared bridge trust with Mateo; laser-focused on razor-thin deep-space physics and intercept delta-v margins.",
+        "N": "Primary navigational anchor for Season 2's opening rescue on Nesh-Bight's outer sensor fringe."
+      },
+      "char_mireille_deschamps": {
+        "W": "Reparations Auditor aboard CSV Pelagic; holds Osei's High Council POW pilot charter for Border Camp Veridian and flipped Osei's Sector 14-Null gag order clipboard facedown beneath her teacup.",
+        "M": "Candidly reconciled with Pelagic's crew after exposing Osei's sloppy courier leak in ep-08, yet retains her sharp pragmatic belief that consenting war-traumatized prisoners deserve honest hearing on chemical relief.",
+        "N": "Primed to serve as Pelagic's bracing ethical counterweight when Season 2 audits Border Camp Veridian."
+      },
+      "char_proctor_savraq": {
+        "W": "Commanding Bastion Korr-Dal and Sovari border task forces; canceled Nai-Keth bombardment under the Witness-Scar Truce; holds her brother Daroq in formal custody awaiting full Oath-Vesper tribunal; faces bitter fury from border synod hardliners.",
+        "M": "Profoundly shaken by Elder Sola-Nai's authentic sacrifice and privately grieving her beloved brother's arrest, yet immovable in enforcing identical sacred law to hold border clans together; harbors quiet austere respect for Yael Ben-Ami.",
+        "N": "Tragic, formidable Sovari steward navigating cold-war politics and Daroq's tribunal in Season 2."
+      },
+      "char_celeste_osei": {
+        "W": "Departed CSV Pelagic aboard her Meridian cruiser shuttle after withdrawing her emergency command subpoena; holds formal Meridian High Council authorization to launch her live voluntary taper-enzyme humanitarian pilot at Border Camp Veridian.",
+        "M": "Carries bittersweet respect for Mateo's quiet seamanship alongside unshakeable strategic conviction that cold-war border camps require chemical trauma relief to prevent mass slaughter.",
+        "N": "Season 2's primary well-intentioned institutional foil driving hook h51_01."
+      },
+      "char_elder_sola_nai": {
+        "W": "Nai-Keth's bioluminescent glass sanctuaries survived intact with Scholar Torren preserved inside her living host-choir; bound formally by the Witness-Scar Truce to receive and carry the sensory memorial-record of four slain Sovari sailors (Maren, Kess, Vor, and young Taroq) forever.",
+        "M": "Serenely resolute in honoring her sacrifice, yet already feeling faint dissonant strain across her peaceful hospice choir from preparing to absorb four violent military deaths.",
+        "N": "Anchors Season 2's internal Oru-Nai choir fractures and cold-war tension under h51_02."
+      },
+      "loc_csv_pelagic": {
+        "W": "Unarmed civilian reparations vessel operating under patched ballast valves and tuned starboard slip-coil; zero naval artillery; neutral Reparations Charter registry restored; burning hard into dark space toward Sector 14-Null.",
+        "M": "Treated by its tested seven-person crew as a candid, transparent found-family compass.",
+        "N": "Launching directly into Season 2's deep-space intercept without losing its lived-in cork-and-tea maritime texture."
+      },
+      "loc_nai_keth": {
+        "W": "Orbital glass sanctuaries intact behind Nkechi's brass acoustic dampeners; Sovari military quarantine lifted into tense cold-war standoff under Witness-Scar Truce.",
+        "M": "Clinics remain committed to strictly consensual care while facing unprecedented spiritual strain from carrying Sovari war-dead.",
+        "N": "Recurring fragile sanctuary vulnerable to hardliner sabotage across Seasons 2 and 3."
+      },
+      "obj_taper_enzyme": {
+        "W": "Transitioned from Terebinth's peaceful municipal cisterns and Osei's clinical briefcase into formal Meridian High Council pilot authorization for Border Camp Veridian POWs; already infamous among Sovari pickets due to ep-08's unencrypted leak.",
+        "M": "Viewed by Osei and cautiously by Mireille as voluntary trauma relief, by Tamsin-4 and Yael as state-curated amnesia, and by Sovari troops as Meridian spiritual erasure.",
+        "N": "Central ethical crucible of Season 2's POW camp audit and Season 3-4's refugee moon referendum."
+      },
+      "fac_meridian_compact": {
+        "W": "Locked into an uneasy cold war with the Sovari Oath-Vesper; High Council hawks condemn the Witness-Scar Truce while authorizing Osei's Border Camp Veridian taper-enzyme pilot; Sector 14-Null remains officially sealed under Founder gag order.",
+        "M": "Institutional exhaustion pushes senior envoys toward expedient chemical and bureaucratic shortcuts over founding humanist restraint.",
+        "N": "Internal Compact drift toward soft imperialism fuels Pelagic's core institutional conflict in Seasons 2 through 4."
+      },
+      "fac_sovari_oath_vesper": {
+        "W": "Border lanes remain tense under cold-war posture; Bastion Korr-Dal prepares Commander Daroq's formal treason tribunal under unburned ledger review; picket fleets remain hyper-suspicious of Meridian memory-wiping compounds.",
+        "M": "Split between Proctor Savraq's awe-struck adherence to authentic Witness-Scar restitution and hardliner synod factions demanding blood retaliation.",
+        "N": "Internal Sovari political pressure raises stakes around Daroq's Season 2 trial and Season 3's armistice."
+      }
+    },
+    "active_unresolved_hooks": [
+      {
+        "hook_id": "h51_01",
+        "title": "The Price of Unburdened Memory",
+        "s01_terminal_state": "SPLIT_AND_DEPLOYED: Envoy Celeste Osei holds formal Meridian High Council authorization to launch her voluntary taper-enzyme humanitarian pilot at Border Camp Veridian; Sovari pickets already fear Meridian memory-erasure after ep-08's leak; Mateo still keeps Ilya Drobny's uncatalogued copper grief-foil and faces a twelve-to-twenty-four-month neurological drift relapse window.",
+        "s02_launch_vector": "CSV Pelagic is called to audit Border Camp Veridian, where genuinely exhausted prisoners beg for taper-enzyme relief while comrades denounce chemical disarmament, reopening the wardroom divide between Mireille Deschamps and Tamsin-4.",
+        "long_horizon_merge_target": "S03-S04 convergence when a war-battered refugee moon votes democratically to erase a frontier massacre just as Mateo's neural drift returns steeper."
+      },
+      {
+        "hook_id": "h51_02",
+        "title": "The Uncut Debt of Shared Life",
+        "s01_terminal_state": "SUSPENDED_COLD_WAR: Nai-Keth survives under the Witness-Scar Truce as Elder Sola-Nai's living choir binds itself to carry four dead Sovari sailors forever; Commander Daroq is under military-monk arrest facing tribunal at Bastion Korr-Dal; Yael guards his engraved brass astrolabe pin bearing the newly coined High Sovari subjunctive.",
+        "s02_launch_vector": "Tracks Daroq's Oath-Vesper tribunal inside Bastion Korr-Dal, cold-war hardliner provocations on both sides, and internal fractures inside Oru-Nai choirs strained by carrying four violent military deaths.",
+        "long_horizon_merge_target": "S03 armistice brokered when Yael and Daroq expand his astrolabe-pin subjunctive into a shared ritual-legal concept intelligible to both civilizations."
+      },
+      {
+        "hook_id": "h51_03",
+        "title": "The Unwritten Longitude",
+        "s01_terminal_state": "ACTIVE_COUNTDOWN_INTERCEPT: Three crippled Kestrel Drift civilian ore-barges carrying 412 displaced miners are tumbling blind toward scrubbed Nesh-Bight (Sector 14-Null), 6 days and 4 hours from breaching the uncontacted Neshari people's outer sensor shell; Pelagic has departed Nai-Keth in quiet defiance of Envoy Osei's High Council gag order carrying Renjiro's hand-inked vellum and Tamsin-4's wax-sealed micro-prism.",
+        "s02_launch_vector": "Season 2 opens immediately with Pelagic executing a razor-thin deep-space salvage intercept at the boundary of Sector 14-Null, testing whether saving 412 dying strangers justifies breaking an eighty-year humanist promise of silence.",
+        "long_horizon_merge_target": "S04 paradigm shift when the hidden Neshari civilization finally breaks its eighty-year silence on its own unexpected terms, recasting interstellar contact law and the entire border conflict."
+      }
+    ]
+  }
+}

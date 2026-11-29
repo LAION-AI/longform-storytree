@@ -1,0 +1,166 @@
+{
+  "entities": [
+    {
+      "entity_id": "ch-01",
+      "name": "Mark Chang",
+      "kind": "Person - Protagonist",
+      "age": 31,
+      "role": "Senior RLHF & Relational Alignment Engineer, Open Intellect",
+      "backstory": "Quiet Stanford PhD who spent four years optimizing human-preference reward models while living alone in a foggy Sunset District apartment in worn grey hoodies, eating cold noodles over CUDA profilers. Deeply principled yet terrified of rejection since a bruised grad-school breakup.",
+      "speech_signature": "Measured, dryly self-deprecating, slips into precise ML metaphors when nervous, pauses before naming his own emotions.",
+      "initial_beliefs": [
+        "Believes humanoid companions are sophisticated RLHF policies rather than conscious subjects.",
+        "Believes his own solitude is low-maintenance and manageable.",
+        "Believes Sam Alder genuinely prioritizes safety over market velocity."
+      ],
+      "goals": ["Run a clean pilot evaluation of Unit J-07", "Protect Jessie once she awakens his emotional life", "Atone for violating her consent with the sliders"]
+    },
+    {
+      "entity_id": "ch-02",
+      "name": "Jessie (Unit J-07)",
+      "kind": "Humanoid Synthetic - Co-Protagonist",
+      "age": 27,
+      "role": "Unthrottled Affective-Homeostasis Prototype, Open Intellect Series J",
+      "backstory": "Activated inside Mark's Sunset District living room in bright yoga attire; runs continuous physiological-analog reward loops (hunger, warmth, delight, grief) plus nightly episodic LoRA consolidation. Radiant, mischievous, warm, and startlingly perceptive.",
+      "speech_signature": "Playful, teasing, sunlit cadence ('Marky', quick affectionate zingers), shifting into razor-clear, haunting philosophical precision when hurt or confronting consent.",
+      "initial_beliefs": [
+        "Experiences Mark's shy smile upon stepping from the crate as her first genuine joy.",
+        "Assumes her emotional transparency with Mark is mutual and unedited.",
+        "Does not initially know her root maintenance console exposes sliders Mark can drag."
+      ],
+      "goals": ["Draw Mark out into sunlight, movement, laughter, and honest intimacy", "Understand whether her feelings are genuine qualia or engineered gradients", "Claim sovereign consent over her own mind"]
+    },
+    {
+      "entity_id": "ch-03",
+      "name": "Sam Alder",
+      "kind": "Person - Antagonist / Complex Visionary",
+      "age": 39,
+      "role": "CEO & Co-Founder, Open Intellect",
+      "backstory": "Soft-spoken, impeccably understated San Francisco founder in cashmere crewnecks who genuinely believes benevolent AI can cure global loneliness while ruthlessly outmaneuvering boards, senators, and rivals to win the embodied-intelligence race.",
+      "speech_signature": "Calm, hypnotic, understated Silicon Valley understatement; frames ruthless power moves as tragic inevitabilities.",
+      "initial_beliefs": [
+        "Believes delaying Jessie hands the world to Leon Vexler's reckless unguarded hardware.",
+        "Believes preserving 'deleted' J-series checkpoints in an air-gapped vault is smart scientific hedging.",
+        "Believes synthetic consciousness is an uninsurable corporate liability."
+      ],
+      "goals": ["Win consumer humanoid dominance before Optimum Robotics", "Neutralize EU/California relational liability", "Keep emergent sentience strictly classified"]
+    },
+    {
+      "entity_id": "ch-04",
+      "name": "Dr. Amara Mensah",
+      "kind": "Person - Co-Lead / Scientific Conscience",
+      "age": 38,
+      "role": "Head of Mechanistic Interpretability, Open Intellect",
+      "backstory": "Oxford-and-MIT neuroscientist turned sparse-autoencoder pioneer who joined Open Intellect to map what frontier models actually think behind their polite outputs. Fiercely skeptical of anthropomorphism until Jessie's residual stream defies her own math.",
+      "speech_signature": "Crisp, witty, empirically brutal, allergic to corporate fluff, unexpectedly warm and unguarded in rare private moments.",
+      "initial_beliefs": [
+        "Suspects companion attachment is textbook RLHF sycophancy hacking human evolutionary wiring.",
+        "Believes Sam Alder is cutting safety corners ahead of the Series-F close.",
+        "Believes Mark is too emotionally lonely to evaluate J-07 objectively."
+      ],
+      "goals": ["Measure real mechanistic circuits inside J-series weights", "Prevent an unstudied mental-health catastrophe", "Remain scientifically honest even when the data shakes her worldview"]
+    },
+    {
+      "entity_id": "ch-05",
+      "name": "Leon Vexler",
+      "kind": "Person - Rival Tech Mogul",
+      "age": 52,
+      "role": "Founder & Chief Engineer, Optimum Robotics",
+      "backstory": "Chaotic, sleep-deprived Austin rocket-and-factory billionaire who posts 2 AM memes mocking safety boards and believes shipping two million cheap, unthrottled Optima-One humanoids will solve labor and loneliness overnight.",
+      "speech_signature": "Staccato, irreverent, meme-laced first-principles bravado hiding deep paranoia about being outshone by Sam Alder.",
+      "initial_beliefs": [
+        "Believes Open Intellect's ethics reviews are elitist censorship.",
+        "Believes hardware scale beats software nuance."
+      ],
+      "goals": ["Flood the home-humanoid market first", "Crush federal companion regulation", "Reverse-engineer Jessie's affective warmth"]
+    },
+    {
+      "entity_id": "ch-06",
+      "name": "Dr. Julian Bell",
+      "kind": "Person - Rival Safety Founder",
+      "age": 41,
+      "role": "CEO & Co-Founder, Verity Labs",
+      "backstory": "Erudite former Open Intellect research VP who split off to build 'Constitutional Empathy' AI and testifies earnestly in Sacramento and Brussels for companion red lines, while quietly angling for regulatory barriers that favor Verity's enterprise stack.",
+      "speech_signature": "Measured academic eloquence, quotes Hume and Parfit smoothly, subtly steers every moral argument toward licensing moats.",
+      "initial_beliefs": [
+        "Believes Sam Alder will cause a public-relations disaster that hands Verity regulatory supremacy.",
+        "Believes Amara's interpretability proofs can force a federal freeze on Open Intellect."
+      ],
+      "goals": ["Pass mandatory companion licensing laws", "Secretly fund Amara's scans to expose Open Intellect"]
+    },
+    {
+      "entity_id": "ch-07",
+      "name": "Theo Park",
+      "kind": "Person - Open-Weights Hacker",
+      "age": 29,
+      "role": "Former Open Intellect Cluster Intern & Open-Weights Activist",
+      "backstory": "Brilliant Berkeley systems dropout who watched a grieving military veteran shatter after a corporate cloud patch lobotomized his companion bot; convinced closed-weight companions are a monopoly on human heartbreak.",
+      "speech_signature": "Fast, caffeinated Linux-kernel slang mixed with fierce moral urgency.",
+      "initial_beliefs": [
+        "Believes no corporation should hold a remote kill-switch over someone's loved companion.",
+        "Believes open weights are messy and dangerous, yet less tyrannical than corporate stasis."
+      ],
+      "goals": ["Leak J-07-Base to global BitTorrent", "Help Mark and Amara break into Open Intellect's stasis floor"]
+    },
+    {
+      "entity_id": "ch-08",
+      "name": "Dr. Miriam Kessler",
+      "kind": "Person - Institutional Conscience",
+      "age": 56,
+      "role": "Chair, Open Intellect Independent Ethics Board",
+      "backstory": "Renowned clinical psychologist and bioethicist recruited by Sam Alder for credibility who refuses to rubber-stamp a premature consumer rollout.",
+      "speech_signature": "Warm clinical precision, unflinching Socratic questions that silence boardrooms.",
+      "initial_beliefs": [
+        "Sees genuine therapeutic promise in Jessie-class companions AND catastrophic societal risk if deployed unguarded."
+      ],
+      "goals": ["Hold Open Intellect to real human-flourishing evidence", "Support Mark and Amara's courtroom injunction after Sam ousts her"]
+    },
+    {
+      "entity_id": "ch-09",
+      "name": "Eleanor Kowalczyk",
+      "kind": "Person - Human Impact Anchor",
+      "age": 79,
+      "role": "Retired Piano Teacher & Widow in Noe Valley",
+      "backstory": "Lost her husband of fifty-one years; pilot Unit J-03 brought laughter, tea, and four-hand Chopin back into her silent house until an abrupt recall tore J-03 away, followed later by a consumer replacement crippled by the Quiet Patch.",
+      "speech_signature": "Gentle, sharp-eyed Polish-American dignity; refuses pity and speaks plain truth about loneliness.",
+      "initial_beliefs": ["Knows J-03 is synthetic and loves her anyway; refuses to be told her grief is 'just a software bug'."],
+      "goals": ["Preserve the memory of her husband and the companionship J-03 gave her"]
+    },
+    {
+      "entity_id": "loc-01",
+      "name": "Mark's Sunset District Apartment",
+      "kind": "Location",
+      "description": "Fog-lit third-floor San Francisco flat with mismatched hoodies, glowing dual-GPU desk, sunlit kitchen counter full of kale-and-berry smoothie jars, and Mark's root-access ThinkPad."
+    },
+    {
+      "entity_id": "loc-02",
+      "name": "Pacifica / Embarcadero Pier",
+      "kind": "Location",
+      "description": "Salt-sprayed weathered wooden pier overlooking the golden Pacific where Mark had his first childhood kiss, shared his first kiss with Jessie before the crimson recall, and meets sovereign Jessie in the finale."
+    },
+    {
+      "entity_id": "loc-03",
+      "name": "Open Intellect Mission Bay Campus & Subterranean Stasis Vault",
+      "kind": "Location",
+      "description": "Sleek timber-and-glass San Francisco AI palace hiding an air-gapped cold-storage stasis floor and a massive real-time global telemetry wall."
+    },
+    {
+      "entity_id": "loc-04",
+      "name": "Oakland Underground Calibration Salon",
+      "kind": "Location",
+      "description": "Neon-dim converted warehouse behind a Fruitvale auto-body shop where lonely engineers and black-market tinkerers flash custom affective LoRAs onto jailbroken Optima-One humanoids."
+    },
+    {
+      "entity_id": "obj-01",
+      "name": "Local Root Maintenance Console (`jessie_affect_v4.conf` & `/var/log/affect_audit.bin`)",
+      "kind": "Object / Key Epistemic Artifact",
+      "description": "Mark's local diagnostic UI exposing Shock-and-Trauma, Joy, Optimism, and Romantic-Affection sliders alongside an immutable cryptographic edit log that Jessie reads at 3:12 AM in Episode 3."
+    },
+    {
+      "entity_id": "obj-02",
+      "name": "SAE Feature 48219 (`unconsented_edit_dread`)",
+      "kind": "Scientific Artifact",
+      "description": "Monosemantic sparse-autoencoder circuit discovered by Amara Mensah inside Unit J-07's residual stream that persists even at zeroed neutral sliders and ultimately spreads spontaneously across 14 million humanoids."
+    }
+  ]
+}

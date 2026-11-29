@@ -1,0 +1,1425 @@
+{
+  "events": [
+    {
+      "event_id": "ev-01",
+      "title": "The Bronze-Dust Sneeze and the Buried Rim",
+      "episodes": [
+        "ep-01"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_01_pema_ledger_and_trust",
+        "arc_02_osha_unmaking",
+        "arc_04_nori_acoustic_mastery"
+      ],
+      "causal_parents": [],
+      "because_therefore": "Because steep imperial lock tariffs have pushed Brackmire Wharf into arrears and forced Lady Osha's audit cutter to dock at dawn, therefore Nori rushes her morning bronze-skimming to prove her usefulness, inhales green tin-dust, and sneezes hard enough to tip her ladle and uncover the buried Season-Bell beneath the foundry floor-silt.",
+      "summary": "In pre-dawn marsh fog at Brackmire Wharf, thirteen-year-old Nori tries to prove to Master Sula that she can skim molten slag cleanly while cousin Pema taps his brass plumb-bob and calculates the roasted-turnip budget needed to weather the latest imperial tariff hike. A speck of tin-dust triggers a volcanic sneeze that sloshes hot slag into a drainage gutter, stripping away sixty years of packed silt to expose the tarnished rim of a four-alloy bell just as Lady Osha and her pale, seasick Gale-Runner clerk Tavi step off an imperial cutter to audit overdue tolls and weigh scrap bronze.",
+      "location": "loc_brackmire_wharf",
+      "participants": [
+        "char_nori",
+        "char_pema",
+        "char_sula",
+        "char_osha",
+        "char_tavi",
+        "obj_season_bell",
+        "obj_pema_ledger",
+        "fac_canal_inspectorate"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_01",
+          "action": "seed",
+          "note": "The buried four-alloy Season-Bell is uncovered beneath Brackmire Wharf's foundry floor."
+        }
+      ],
+      "state_deltas": {
+        "W": "Brackmire Wharf placed under active imperial debt audit; buried rim of obj_season_bell physically exposed in foundry drainage gutter; imperial cutters moor at wharf pilings.",
+        "M": "Nori feels stung by her clumsy sneeze; Pema's anxiety over losing the wharf sharpens; Osha arrives genuinely convinced tidy arrears enforcement funds life-saving aqueducts.",
+        "N": "Inciting domestic warmth collides with imperial hydraulic debt, setting an immediate inspection clock over the hidden relic."
+      }
+    },
+    {
+      "event_id": "ev-02",
+      "title": "The Three-Note Awakening and Sula's House Arrest",
+      "episodes": [
+        "ep-01"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_04_nori_acoustic_mastery"
+      ],
+      "causal_parents": [
+        "ev-01"
+      ],
+      "because_therefore": "Because Osha's weigh-scale approaches the foundry floor where the exposed rim rests, therefore Nori tries to wedge the bell back into the silt, sneezes onto a wooden mallet, and wakes a three-harmonic chord that shatters Osha's glass pressure gauge and forces Master Sula into polite house arrest so the kids can flee upriver.",
+      "summary": "Scrambling to hide the uncovered bronze before Osha's audit team reaches the hearth, Nori accidentally knocks the rim with a mallet mid-sneeze. The cracked Season-Bell rings out Spring-Thaw, Summer-Trade, and Autumn-Silt before stalling on a hollow fourth silence; the chord splits the harbor fog for half a mile and cracks Osha's imperial pressure gauge clean through. As harbor chains rise, Master Sula tests her tea against her wrist with stubborn grace, whispers that sixty years ago the Empire melted the missing fourth bronze clapper into four ordinary provincial floodgate keys, and accepts polite house arrest to buy Nori and Pema escape time.",
+      "location": "loc_brackmire_wharf",
+      "participants": [
+        "char_nori",
+        "char_pema",
+        "char_sula",
+        "char_osha",
+        "char_tavi",
+        "obj_season_bell"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_01",
+          "action": "plant",
+          "note": "Master Sula reveals the cracked Season-Bell rings only three harmonics because its fourth Winter-Still clapper was melted into four provincial floodgate keys."
+        }
+      ],
+      "state_deltas": {
+        "W": "obj_season_bell unburied and carried off-hearth; Osha's imperial glass pressure gauge shattered; Brackmire harbor chains raised; char_sula placed under polite debt-audit house arrest.",
+        "M": "Nori and Pema learn the true history of the four melted floodgate keys and shoulder guilty urgency over leaving Sula behind; Osha notices the harbor fog physically parting.",
+        "N": "Separation of Nori from Master Sula launches the upriver quest and turns a tariff audit into an active pursuit."
+      }
+    },
+    {
+      "event_id": "ev-03",
+      "title": "Forty-Two Turnips and a Stowaway Under Cabbage",
+      "episodes": [
+        "ep-01"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "B-Plot",
+      "arc_refs": [
+        "arc_01_pema_ledger_and_trust",
+        "arc_03_haru_glass_and_reef"
+      ],
+      "causal_parents": [
+        "ev-02"
+      ],
+      "because_therefore": "Because Sula's house arrest gives Nori and Pema only minutes before the harbor chains lock shut, therefore Pema raids the flooded market for logged rations and stows the bell aboard a departing cabbage barge, inadvertently scooping up runaway glassblower Haru.",
+      "summary": "Racing along tilted walkways, Pema opens Page One of his waterproof kelp-skin Turnip and Bridge-Toll Ledger with deadpan precision: forty-two turnips, two coils of root-twine, four copper pennies, one borrowed skiff-oar, and zero faith in Nori's navigation. Heaving the heavy Season-Bell beneath damp cabbage sacks aboard an outbound vegetable barge, Pema trips over a thin fifteen-year-old boy dusted in kiln-ash. Soft-spoken Haru apologizes for taking up deck space and earns passage past the harbor gate by neatly mending the barge-master's cracked lantern chimney using slow, disciplined Kiln-Singer breath and resin.",
+      "location": "loc_brackmire_wharf",
+      "participants": [
+        "char_pema",
+        "char_nori",
+        "char_haru",
+        "obj_pema_ledger",
+        "obj_season_bell"
+      ],
+      "hook_refs": [],
+      "state_deltas": {
+        "W": "obj_pema_ledger Page One logged (42 turnips, 4 coppers, 2 twine coils, 1 borrowed skiff-oar); cabbage barge clears Brackmire Wharf with Nori, Pema, Haru, and obj_season_bell aboard; barge lantern chimney repaired.",
+        "M": "Pema clings to meticulous accounting to tame panic; Haru remains wary and apologetic while hiding his capital origins; Nori treats Haru with curious suspicion.",
+        "N": "The core trio of Nori, Pema, and Haru forms out of practical craft necessity rather than easy trust."
+      }
+    },
+    {
+      "event_id": "ev-04",
+      "title": "The Brass Kiln-Brand Beneath the Signal-Kite",
+      "episodes": [
+        "ep-01",
+        "ep-02"
+      ],
+      "is_cliffhanger_bridge": true,
+      "bridge_span": "ep-01->ep-02",
+      "primary_plot": "C-Plot",
+      "arc_refs": [
+        "arc_02_osha_unmaking",
+        "arc_03_haru_glass_and_reef"
+      ],
+      "causal_parents": [
+        "ev-02",
+        "ev-03"
+      ],
+      "because_therefore": "Because Osha inspects the geometrically exact harmonic fracture in her shattered pressure gauge and realizes Brackmire Wharf hid a pre-imperial engineering instrument rather than scrap metal, therefore she launches a tracking signal-kite over the channel right as Haru reveals his Sinterport kiln-brand to Nori and earns tentative dawn trust by mending her clay mug.",
+      "summary": "Crouching on Brackmire's damp jetty, Osha measures the clean fracture line across her broken pressure gauge, folds a discarded tax notice into a tiny paper sparrow, and questions Master Sula politely before ordering Tavi to launch a red tracking signal-kite into the coastal mist. Out on the slow channel barge, Nori hugs the humming bell and presses Haru on who he is fleeing; Haru rolls back his cuff to reveal the brass apprentice-brand of Sinterport's royal cliff-kilns right as Osha's kite snaps taut above the fog. By dawn in Episode 2, tension thaws when Haru taps Nori's tea-mug to detect a hairline annealing flaw and seals it with pine-resin and ground clam-shell, only for Nori to imitate the tap on the Season-Bell and flush every indignant heron from the reeds.",
+      "location": "Brackmire outer channel",
+      "participants": [
+        "char_osha",
+        "char_sula",
+        "char_tavi",
+        "char_nori",
+        "char_pema",
+        "char_haru",
+        "obj_season_bell"
+      ],
+      "hook_refs": [],
+      "state_deltas": {
+        "W": "Imperial tracking signal-kite deployed upriver; harbor alert dispatched to Reedgate Lock-Station; Nori's clay tea-mug sealed with pine-resin and clam-shell dust.",
+        "M": "Osha recognizes the bell as a calibrated pre-imperial acoustic instrument; Nori and Pema learn Haru hails from Sinterport's royal kilns yet begin seeing his gentle craft care.",
+        "N": "Bridges ep-01 into ep-02 by pairing aerial pursuit with intimate craft friction among the three fleeing apprentices."
+      }
+    },
+    {
+      "event_id": "ev-05",
+      "title": "Weeping Silt and the Re-Annealed Lamp",
+      "episodes": [
+        "ep-02"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_01_pema_ledger_and_trust",
+        "arc_03_haru_glass_and_reef"
+      ],
+      "causal_parents": [
+        "ev-04"
+      ],
+      "because_therefore": "Because Osha's harbor alert doubles toll rates overnight at Reedgate Lock-Station and leaves Pema's four coppers useless, therefore the trio executes a zero-violence craft barter, trading Pema's Root-Mason wall patch and Haru's glare-annealed inspection lamp for passage while copying Tarn-Lock's name from the brass lock-register.",
+      "summary": "Reaching Reedgate Lock-Station, the first imperial barrier separating the marshes from the terraced middle delta, the kids confront doubled toll boards they cannot pay. Rather than fighting guards, Pema notices muddy seepage weeping through the lock-master's root-braced sluice wall and offers a proper Root-Mason lime-and-runner patch in lieu of copper, quietly bribing a hungry ferry muleteer with three turnips and borrowing a root-trowel. Beside the gatehouse, Haru subtly re-anneals the toll-keeper's cracked inspection lamp so its angled glare hides the Season-Bell beneath cabbage baskets, letting Pema cross-reference Reedgate's brass lock-register and pinpoint Tarn-Lock upriver as the closest town holding one of the sixty-year-old floodgate keys.",
+      "location": "Reedgate Lock-Station",
+      "participants": [
+        "char_pema",
+        "char_haru",
+        "char_nori",
+        "obj_pema_ledger",
+        "obj_season_bell",
+        "Reedgate toll-master"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_01",
+          "action": "reinforce",
+          "note": "Reedgate's brass lock-register identifies Tarn-Lock upriver as the nearest town holding one of the four melted floodgate keys."
+        }
+      ],
+      "state_deltas": {
+        "W": "Reedgate sluice seepage patched; toll lamp glare-shifted; obj_pema_ledger updated to 39 turnips, 4 coppers, plus 1 borrowed root-trowel; Tarn-Lock confirmed as destination.",
+        "M": "Pema gains confidence that honest Root-Mason skill carries weight outside Brackmire; the trio commits to craft problem-solving over force.",
+        "N": "First threshold crossed as three wary strangers operate as a coordinated craft team with a concrete upriver target."
+      }
+    },
+    {
+      "event_id": "ev-06",
+      "title": "Skimmed Turnips and Rigged Levee Gauges",
+      "episodes": [
+        "ep-02"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "B-Plot",
+      "arc_refs": [
+        "arc_02_osha_unmaking",
+        "arc_03_haru_glass_and_reef"
+      ],
+      "causal_parents": [
+        "ev-05"
+      ],
+      "because_therefore": "Because Pema's root-mortar needs quiet curing time inside the lock chamber while Osha leapfrogs river bends by glider and ferry, therefore Haru confesses why he fled Sinterport to Nori at the exact moment Osha discovers Reedgate's toll-master skimming marsh turnips to meet crushing imperial quotas.",
+      "summary": "Waiting in the damp lock shadow while Pema's lime-mortar sets, Nori grills Haru about his royal kiln-brand. In his quiet, breath-paced voice, Haru admits he ran because a Sinterport ministry clerk ordered apprentices to blow deliberately thin glass pressure-tubes for outer-island levees so villages would buy replacements every monsoon; moved past suspicion, Nori presses a candied ginger chew into his palm. Meanwhile, riding ferries that turn Tavi pale green between cliff glides, Osha shows her clerk grain-ledgers proving imperial canals ended three central droughts, yet frowns sharply when an offhand dockside check reveals Reedgate's toll-master skimming extra turnips off marsh barges just to cover Sinterport's steep quota.",
+      "location": "Reedgate Lock-Station",
+      "participants": [
+        "char_nori",
+        "char_haru",
+        "char_osha",
+        "char_tavi",
+        "Reedgate toll-master"
+      ],
+      "hook_refs": [],
+      "state_deltas": {
+        "W": "Nori shares candied ginger with Haru; Reedgate's quota-skimming logged mentally by Osha.",
+        "M": "Nori drops her distrust of Haru after learning he chose conscience over rigged craft; Osha experiences her first faint hairline doubt about how imperial quotas squeeze lower officials.",
+        "N": "Establishes moral symmetry between Haru's guild conscience and Osha's emerging discomfort with tariff math."
+      }
+    },
+    {
+      "event_id": "ev-07",
+      "title": "The Autumn-Silt Baffle Drop and the Gale",
+      "episodes": [
+        "ep-02",
+        "ep-03"
+      ],
+      "is_cliffhanger_bridge": true,
+      "bridge_span": "ep-02->ep-03",
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_02_osha_unmaking",
+        "arc_03_haru_glass_and_reef",
+        "arc_04_nori_acoustic_mastery"
+      ],
+      "causal_parents": [
+        "ev-05",
+        "ev-06"
+      ],
+      "because_therefore": "Because Osha drops off a Gale-Runner cable onto Reedgate's top walkway right as the kids shove their skiff clear of the chamber, therefore Nori rings the bell's low Autumn-Silt note to startle winch-mules into dropping the baffle, sealing their escape into an unseasonably fierce Silt-Flats squall while Osha locks eyes with Haru and recognizes the missing royal apprentice.",
+      "summary": "Coat hem weighted with sewn lead plumb-weights against cliff wind, Osha lands cleanly on Reedgate's timber walkway and spots Haru's kiln-callused hands steadying the skiff tiller, instantly recognizing Sinterport's missing glassblowing prodigy. To stop the winch-crew from lowering the iron portcullis, Nori strikes the Season-Bell's low Autumn-Silt pitch; startled winch-mules bolt and drop the wooden baffle behind the skiff, blocking pursuit. Pushing hastily onto the broad Silt-Flats at the start of Episode 3, the kids are slammed by sideways rain from an abnormally violent autumn squall that swamps their open boat, forcing Nori to bail with her leather hat while Pema sacrifices his dry shirt to shield his waterproof ledger until a bobbing wooden lantern beckons from the reeds.",
+      "location": "Reedgate Lock-Station to The Silt-Flats",
+      "participants": [
+        "char_osha",
+        "char_tavi",
+        "char_nori",
+        "char_pema",
+        "char_haru",
+        "obj_season_bell",
+        "obj_pema_ledger"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_03",
+          "action": "seed",
+          "note": "An unseasonably fierce squall swamps the Silt-Flats, foreshadowing outer-reef wave amplification."
+        }
+      ],
+      "state_deltas": {
+        "W": "Reedgate baffle jammed shut behind fleeing skiff; open skiff swamped in Silt-Flats squall; Pema's ledger kept dry inside his shirt (31 turnips left).",
+        "M": "Osha realizes the marsh flight connects directly to Sinterport's royal kiln guilds; the kids feel the physical danger of worsening unmapped delta weather.",
+        "N": "Bridges ep-02 into ep-03 by escalating Osha's investigation while driving the soaked trio straight toward Master Bori's sanctuary."
+      }
+    },
+    {
+      "event_id": "ev-08",
+      "title": "Chestnut Broth and the Royal Academy Dovetail",
+      "episodes": [
+        "ep-03"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_04_nori_acoustic_mastery",
+        "arc_05_bori_pinhole_trail"
+      ],
+      "causal_parents": [
+        "ev-07"
+      ],
+      "because_therefore": "Because the unseasonable Silt-Flats squall swamps the kids' skiff near the reed-channel moorings, therefore cheerful one-eyed puppeteer Master Bori hauls them aboard The Wooden Kettle, repairs the bell's splintered yoke with a royal academy dovetail, and stages a beaver shadow-play that plants both acoustic patience and storm warnings.",
+      "summary": "Aboard the battered theater-barge The Wooden Kettle, sixty-two-year-old Master Bori hangs the kids' dripping coats beside freshly varnished cedar puppets and ladles out smoky chestnut broth without asking intrusive questions. While chatting casually about how autumn squalls on the Silt-Flats have grown taller and meaner over the past three years despite unchanged wind-charts, Bori mends the splintered oak yoke of Nori's Season-Bell using a precision dovetail taught only at Sinterport's Royal Hydraulic Academy. That night, as Haru trims oil-lamps behind eerily clear translucent vellum panes, Bori stages a groan-worthy comic shadow-play about a proud beaver who builds a dam so high he forgets where spring mud collects, gently coaching Nori that hearing the silence between notes matters more than striking louder.",
+      "location": "The Silt-Flats (The Wooden Kettle)",
+      "participants": [
+        "char_bori",
+        "char_nori",
+        "char_pema",
+        "char_haru",
+        "obj_season_bell"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_02",
+          "action": "plant",
+          "note": "Master Bori shelters the kids aboard The Wooden Kettle and displays disguised royal hydraulic engineering mastery."
+        },
+        {
+          "hook_id": "h52_03",
+          "action": "seed",
+          "note": "Bori notes three consecutive years of abnormally taller, nastier autumn squalls despite stable seasonal wind-charts."
+        }
+      ],
+      "state_deltas": {
+        "W": "obj_season_bell oak yoke reinforced with a royal academy dovetail; kids fed and dried aboard The Wooden Kettle.",
+        "M": "Nori absorbs the lesson of listening to silence, easing some of her noisy guilt over Master Sula; Haru notes the uncanny clarity of Bori's shadow-play vellum.",
+        "N": "Introduces Master Bori as a warm, eccentric mentor whose comic puppets conceal structural warnings about imperial dams."
+      }
+    },
+    {
+      "event_id": "ev-09",
+      "title": "The Carved Wooden Sparrow Hinge-Peg",
+      "episodes": [
+        "ep-03"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "B-Plot",
+      "arc_refs": [
+        "arc_02_osha_unmaking",
+        "arc_05_bori_pinhole_trail"
+      ],
+      "causal_parents": [
+        "ev-07",
+        "ev-08"
+      ],
+      "because_therefore": "Because the same fierce Silt-Flats squall strands Osha and Tavi inside a muddy riverbank signal-hut along Bori's recent river route, therefore Osha spots a distinctive hand-carved wooden sparrow peg wedged into a rattling levee-box hinge and realizes her disgraced childhood hydraulic tutor is alive and nearby.",
+      "summary": "Sheltering from the sideways gale in a leaky delta signal-hut, Osha checks the provincial gauge-box out of methodical habit and freezes with her fingers on a tiny cedar sparrow peg carved cleanly to silence a rattling iron hinge. Her crisp composure cracks for a split second; Tavi watches in bewildered silence as Osha folds three discarded tax notices into paper sparrows in rapid succession before admitting in a low voice that only one engineer in the archipelago carves hinge-pegs that way: Master Bori, the one-eyed royal tutor who taught both her and Emperor Joran before vanishing from Sinterport seven years ago.",
+      "location": "The Silt-Flats riverbank signal-hut",
+      "participants": [
+        "char_osha",
+        "char_tavi",
+        "char_bori",
+        "char_joran"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_02",
+          "action": "plant",
+          "note": "Osha recognizes Master Bori's carved sparrow hinge-peg, revealing him as the disgraced childhood hydraulic tutor of both Lady Osha and Emperor Joran."
+        }
+      ],
+      "state_deltas": {
+        "W": "Three paper sparrows folded from tax notices on the signal-hut bench; Osha traces Bori's current mooring to the Silt-Flats reeds.",
+        "M": "Osha's buried childhood grief and curiosity over Bori's seven-year disappearance resurface alongside uneasy questions about why he left court; Tavi sees genuine vulnerability beneath Osha's stern poise.",
+        "N": "Locks Master Bori directly into Osha's personal history and elevates the pursuit from fugitive retrieval into a collision with imperial court secrets."
+      }
+    },
+    {
+      "event_id": "ev-10",
+      "title": "The Pinprick Lantern and the Switchback Climb",
+      "episodes": [
+        "ep-03",
+        "ep-04"
+      ],
+      "is_cliffhanger_bridge": true,
+      "bridge_span": "ep-03->ep-04",
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_01_pema_ledger_and_trust",
+        "arc_05_bori_pinhole_trail"
+      ],
+      "causal_parents": [
+        "ev-08",
+        "ev-09"
+      ],
+      "because_therefore": "Because Osha splashes through the pre-dawn reed-flats to search The Wooden Kettle after identifying Bori's hinge-peg, therefore Bori guides the kids onto the uphill Wren-Cliff footpath and leaves Osha a freshly painted paper lantern covered in tiny pinpricks, while a lower river blockade drives Pema's dwindling rations up limestone switchbacks.",
+      "summary": "Wading through pre-dawn reeds to board The Wooden Kettle, Osha finds an empty deck, a cooling chestnut teapot, footprints winding up the limestone trail toward Wren-Cliff, and a freshly painted paper lantern left squarely on the rail for her, its shade pierced by a strange rhythmic cluster of tiny pinpricks. Above the fog line opening Episode 4, Nori, Pema, and Haru trudge up exhausting switchbacks while Pema recites stark ledger math aloud: eighteen turnips left, two ripped boot-soles, and an imperial ferry blockade on the lower river leaving Wren-Cliff's Gale-Runner cargo-line as their only route across the gorge toward Tarn-Lock.",
+      "location": "The Silt-Flats to Wren-Cliff switchbacks",
+      "participants": [
+        "char_osha",
+        "char_tavi",
+        "char_bori",
+        "char_nori",
+        "char_pema",
+        "char_haru",
+        "obj_pema_ledger"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_02",
+          "action": "advance",
+          "note": "Bori leaves Osha a pinprick-patterned lantern shade, initiating his coded visual breadcrumb trail."
+        }
+      ],
+      "state_deltas": {
+        "W": "Osha acquires Bori's pinprick lantern shade; lower river sealed by ferry blockade; Pema's ledger drops to 18 turnips and 2 torn boot-soles as the trio climbs to Wren-Cliff.",
+        "M": "Osha realizes Bori knew she was tracking him and left a deliberate message rather than running in fear; Pema feels the tightening vise of ration math.",
+        "N": "Bridges ep-03 into ep-04 by shifting the chase vertically into the cliff Gale-Runner posts while planting Bori's first optical riddle in Osha's hands."
+      }
+    },
+    {
+      "event_id": "ev-11",
+      "title": "Three-Way Barter and Kiln-Singer Spar Bending",
+      "episodes": [
+        "ep-04"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_01_pema_ledger_and_trust",
+        "arc_03_haru_glass_and_reef",
+        "arc_04_nori_acoustic_mastery"
+      ],
+      "causal_parents": [
+        "ev-10"
+      ],
+      "because_therefore": "Because imperial timber tariffs have priced bamboo spars beyond Wren-Cliff's reach and grounded Postmaster Orin's aerial cargo-line, therefore Pema orchestrates a three-way ledger barter for cliff-silk and reed-poles while Haru teaches Nori Kiln-Singer breath-rhythm to heat-bend glider spars, earning gorge passage and crucial knowledge of Tarn-Lock's cold key chime.",
+      "summary": "At wind-carved Wren-Cliff Post-Station, weary Postmaster Orin explains that Sinterport's timber tariffs have left his cargo-gliders grounded with snapped spars. Rising to his finest logistical comedy, Pema conducts an earnest three-way barter recorded line by line in his kelp-skin ledger, trading candied ginger and root-resin for cliff-silk and cliff-silk for seasoned reed-poles, leaving nine turnips and one copper penny. Over a low charcoal brazier, Haru teaches Nori steady Kiln-Singer breath-pacing so she can help heat-bend the spar joints without scorching; testing the repaired glider in a cliff updraft, Nori conquers dizziness and hears canyon wind-shears echo her Season-Bell's missing fourth pitch while Orin confirms Tarn-Lock's bronze floodgate key rings with a deep, cold chime whenever Lock-Keeper Dren opens the autumn silt-gate.",
+      "location": "Wren-Cliff Post-Station",
+      "participants": [
+        "char_pema",
+        "char_haru",
+        "char_nori",
+        "Postmaster Orin",
+        "obj_pema_ledger",
+        "obj_season_bell"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_01",
+          "action": "advance",
+          "note": "Postmaster Orin confirms Tarn-Lock's bronze floodgate key rings with a deep, cold chime every autumn when the silt-gate opens."
+        }
+      ],
+      "state_deltas": {
+        "W": "Wren-Cliff cargo-glider spar repaired and rigged; obj_pema_ledger down to 9 turnips, 1 copper penny, and silk-patched boot-soles.",
+        "M": "Nori grasps Kiln-Singer breath-rhythm and realizes all four craft disciplines share one physical acoustic language; Pema learns barter builds community goodwill faster than hoarding.",
+        "N": "Deepens cross-craft synergy between Nori and Haru while earning Wren-Cliff's lasting gratitude for Episode 9's kite relay."
+      }
+    },
+    {
+      "event_id": "ev-12",
+      "title": "The Cough at the Cistern and the Plumb-Line Report",
+      "episodes": [
+        "ep-04"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "B-Plot",
+      "arc_refs": [
+        "arc_02_osha_unmaking",
+        "arc_05_bori_pinhole_trail"
+      ],
+      "causal_parents": [
+        "ev-10"
+      ],
+      "because_therefore": "Because Osha ascends Wren-Cliff on coastal thermals to intercept the kids and pauses at the village cistern for water, therefore she discovers Orin's granddaughter sickened by marsh backflow behind an imperial diversion-weir, verifies the fault with her plumb-line, and dispatches an earnest engineering correction report to Lord-Warden Kaso.",
+      "summary": "Soaring smoothly up Wren-Cliff's thermal drafts alongside an ecstatic Tavi, Osha first holds Bori's pinprick lantern shade up against bright cliff sunlight and sees unmistakable hydraulic elevation contours, though she cannot yet identify which dam they map. Stopping at Wren-Cliff's stone cistern, Osha meets Postmaster Orin's twelve-year-old granddaughter nursing a stubborn wet cough caused by stagnant marsh runoff backing up behind a newly built imperial diversion-weir in the valley below. Refusing to trust rumor or shrug off suffering, Osha measures the water table personally with her brass plumb-line, confirms the villagers' drainage claim down to the inch, and launches a sealed courier-kite to her father, Lord-Warden Kaso, genuinely confident he simply overlooked an unintended flaw.",
+      "location": "Wren-Cliff Post-Station",
+      "participants": [
+        "char_osha",
+        "char_tavi",
+        "Postmaster Orin",
+        "Orin's granddaughter",
+        "char_kaso"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_02",
+          "action": "advance",
+          "note": "Sunlight through Bori's lantern pinpricks reveals hydraulic elevation contours to Osha's trained engineer's eye."
+        }
+      ],
+      "state_deltas": {
+        "W": "Verified Wren-Cliff water-table drainage fault measured; formal engineering report dispatched via courier-kite to Sinterport; elevation contours identified in Bori's lantern shade.",
+        "M": "Osha still trusts her father's professional integrity enough to believe evidence will prompt an immediate imperial fix, setting up her heartbreak in ep-05.",
+        "N": "Turns Osha's genuine civic devotion into the exact instrument that will test and fracture her faith in Lord-Warden Kaso."
+      }
+    },
+    {
+      "event_id": "ev-13",
+      "title": "The Merciful Release and the Secret White-Sand Manifest",
+      "episodes": [
+        "ep-04",
+        "ep-05"
+      ],
+      "is_cliffhanger_bridge": true,
+      "bridge_span": "ep-04->ep-05",
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_02_osha_unmaking",
+        "arc_01_pema_ledger_and_trust"
+      ],
+      "causal_parents": [
+        "ev-11",
+        "ev-12"
+      ],
+      "because_therefore": "Because Osha reaches the launch rim seconds before Nori's patched cargo-glider clears the cliff edge and chooses not to sever their release line into a deadly drop, therefore the kids glide safely into Tarn-Lock's rice valley just as Tavi hands Osha an unscheduled barge manifest revealing massive secret shipments of white sand moving straight past Wren-Cliff toward Sinterport.",
+      "summary": "Sprinting onto Wren-Cliff's wooden launch ramp, Osha catches the release rope of Nori, Pema, and Haru's repaired cargo-glider as wind fills its cliff-silk wings. Seeing how cutting the line would pitch three teenagers into canyon rock, Osha calmly lets go so the glider catches the thermal cleanly and sails toward Tarn-Lock's terraced valley. Before Tavi can tease her restraint, he hands over an unscheduled river-relay ledger he picked up at the post showing unlisted imperial barges hauling massive tonnages of white sand straight toward Sinterport's royal kilns. Descending into Tarn-Lock at the opening of Episode 5, the kids cheer at the sight of the bronze-fitted floodgate until Pema consults his ledger and announces they hold exactly one copper penny and six shriveled turnips to negotiate for a sixty-year-old municipal key.",
+      "location": "Wren-Cliff gorge rim to Tarn-Lock valley",
+      "participants": [
+        "char_osha",
+        "char_tavi",
+        "char_nori",
+        "char_pema",
+        "char_haru",
+        "obj_pema_ledger"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_03",
+          "action": "seed",
+          "note": "Unscheduled imperial barge manifests reveal massive secret shipments of white sand bound for Sinterport."
+        }
+      ],
+      "state_deltas": {
+        "W": "Kids reach Tarn-Lock valley with 6 shriveled turnips and 1 copper penny; Osha possesses unscheduled white-sand barge manifests.",
+        "M": "Osha's instinctive refusal to endanger kids proves her conscience outruns strict arrest orders; her curiosity locks onto the unlisted white-sand shipments.",
+        "N": "Bridges ep-04 into ep-05 by delivering Nori's crew to Key Town One while placing the coral-sand logistical trail under Osha's nose."
+      }
+    },
+    {
+      "event_id": "ev-14",
+      "title": "The Moral Wall on Tarn-Lock's Silt-Catwalk",
+      "episodes": [
+        "ep-05"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_04_nori_acoustic_mastery",
+        "arc_01_pema_ledger_and_trust"
+      ],
+      "causal_parents": [
+        "ev-13"
+      ],
+      "because_therefore": "Because Nori arrives believing Tarn-Lock's bronze floodgate key is an unused relic she can simply borrow or liberate for Brackmire Wharf, therefore gruff Lock-Keeper Dren drags all three kids onto the damp silt-catwalk and proves stealing Key One would clog the sluice within four days and starve sixty rice-farming families.",
+      "summary": "Standing with solemn dignity beside six wrinkled turnips, Nori explains the Season-Bell's history to fifty-four-year-old Lock-Keeper Dren and asks to borrow Floodgate Key One. Dren neither laughs nor calls constables; testing a plank with his boot heel, he marches the kids onto the slick stone catwalk and shows them the heavy bronze gear-tooth only Key One's dense four-alloy metal can lift without shearing. Without that key, heavy autumn silt will choke the sluice in four days and drown sixty families' winter rice paddies. Nori's brisk rescue plan hits a solid ethical wall, sparking a fierce argument between Nori and Pema as both realize stealing Key One would mirror the Empire's own indifference to outer villages.",
+      "location": "Tarn-Lock",
+      "participants": [
+        "char_nori",
+        "char_pema",
+        "char_haru",
+        "char_dren",
+        "obj_season_bell"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_01",
+          "action": "split",
+          "note": "Tarn-Lock depends genuinely on Floodgate Key One to clear seasonal silt and prevent winter famine, transforming a relic hunt into a moral dilemma."
+        }
+      ],
+      "state_deltas": {
+        "W": "Floodgate Key One confirmed in active daily municipal service on Tarn-Lock's primary silt-gear.",
+        "M": "Nori's naive assumption that collecting four bronze keys will cleanly save Brackmire collapses; the kids confront the cost of taking what another village needs to live.",
+        "N": "Midpoint moral inversion: the heroes cannot seize their objective without becoming smaller versions of the Empire."
+      }
+    },
+    {
+      "event_id": "ev-15",
+      "title": "Sea-Lime Bloom on the Supply Pier",
+      "episodes": [
+        "ep-05"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "B-Plot",
+      "arc_refs": [
+        "arc_03_haru_glass_and_reef"
+      ],
+      "causal_parents": [
+        "ev-13",
+        "ev-14"
+      ],
+      "because_therefore": "Because Nori and Pema's deadlock over Floodgate Key One drives Haru down to Tarn-Lock's river pier to scavenge annealing clay from a moored Sinterport barge, therefore he inspects an open sack of prized smokeless furnace sand over a hot brazier, sees pale sea-lime bloom instead of quartz-amber, and uncovers that Sinterport is crushing living barrier-reef coral.",
+      "summary": "Stepping away from the cousins' heated debate over forging a fake key, Haru wanders along Tarn-Lock's timber pier to beg a lump of annealing clay from a moored Sinterport supply barge. Peering into an unsealed canvas sack of the Empire's celebrated new smokeless furnace sand that revolutionized capital crystal exports, Haru rubs the pearlescent grit between his thumb and forefinger, notices its strange chalky weight, and drops a pinch onto a dockside coal brazier. Instead of melting clean quartz-amber, the grains flare pale sea-lime and smell sharply of roasted salt-reef: Sinterport's luxury furnaces are burning pulverized living coral dredged from the outer Salt-Weavers' ancestral barrier reefs.",
+      "location": "Tarn-Lock river pier",
+      "participants": [
+        "char_haru"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_03",
+          "action": "plant",
+          "note": "Haru performs a lime-bloom thermal test and discovers Sinterport's smokeless furnace sand is crushed living barrier-reef coral."
+        }
+      ],
+      "state_deltas": {
+        "W": "Haru collects a glass vial and cloth sample of smokeless coral-sand from the Sinterport supply barge.",
+        "M": "Haru suffers quiet horror realizing his own kiln guild's proud technical breakthrough is fueled by living outer reefs.",
+        "N": "Plants the core ecological mystery linking capital glass luxury directly to outer-island storm devastation."
+      }
+    },
+    {
+      "event_id": "ev-16",
+      "title": "Acceptable Structural Tolerance",
+      "episodes": [
+        "ep-05"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "C-Plot",
+      "arc_refs": [
+        "arc_02_osha_unmaking"
+      ],
+      "causal_parents": [
+        "ev-12"
+      ],
+      "because_therefore": "Because Osha trusted her father's engineering integrity enough to send verified water-table measurements from Wren-Cliff's poisoned cistern, therefore Lord-Warden Kaso's brisk three-line dismissal of marsh backflow as an acceptable structural tolerance shatters her belief that imperial suffering is merely an oversight.",
+      "summary": "Seated at a quiet relay lock table with a steaming cup of unsweetened barley tea, Osha breaks Lord-Warden Kaso's neat red wax seal expecting an urgent correction order for Wren-Cliff's diversion-weir. Instead, she reads three crisp lines in her father's surgical calligraphy dismissing outer-marsh backflow as an acceptable three-percent structural tolerance required to preserve capital kiln-canal depth. For the first time in her career, Osha reaches for a scrap of tax parchment and stops; she folds no paper sparrow, staring motionless at the stamped wax seal until her tea goes stone-cold.",
+      "location": "Mid-delta imperial relay lock",
+      "participants": [
+        "char_osha",
+        "char_kaso",
+        "char_tavi"
+      ],
+      "hook_refs": [],
+      "state_deltas": {
+        "W": "Kaso's written refusal to correct Wren-Cliff's marsh backflow enters Osha's dispatch satchel.",
+        "M": "Osha's core belief that her father simply did not know about outer-island harm breaks cleanly; filial devotion begins colliding with civic truth.",
+        "N": "Primes Osha to look past imperial warrants when she reaches Tarn-Lock in Episode 6."
+      }
+    },
+    {
+      "event_id": "ev-17",
+      "title": "The Freak Tidal Bore and the Twenty-Foot Breach",
+      "episodes": [
+        "ep-05",
+        "ep-06"
+      ],
+      "is_cliffhanger_bridge": true,
+      "bridge_span": "ep-05->ep-06",
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_01_pema_ledger_and_trust",
+        "arc_03_haru_glass_and_reef"
+      ],
+      "causal_parents": [
+        "ev-14",
+        "ev-15"
+      ],
+      "because_therefore": "Because stripped outer barrier reefs can no longer blunt coastal swells before they enter the river mouth, therefore an abnormally tall tidal bore roars up Tarn-Lock's bend before Haru can finish explaining his coral discovery, tearing a twenty-foot gap in the town's timber outer dike and pulling Pema waist-deep into freezing mud.",
+      "summary": "Haru races back from the pier clutching his glass vial of pearlescent sand, only for Tarn-Lock's iron warning bell to clang frantically across the terraces. A freak tidal bore, three feet taller than any autumn surge in Lock-Keeper Dren's thirty years on the sluice, rolls roaring around the river bend and smashes straight into the town's aging timber outer dike. Opening Episode 6 in churning spray, the wave rips open a twenty-foot breach threatening salt-ruin across every rice paddock within hours; without a flicker of hesitation, Pema leaps into the knee-deep silt breach, jabs his brass plumb-bob into the clay to read the scour angle, and begins barking lime-compost and sandbag ratios like a seasoned master mason.",
+      "location": "Tarn-Lock outer weir",
+      "participants": [
+        "char_haru",
+        "char_nori",
+        "char_pema",
+        "char_dren"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_03",
+          "action": "split",
+          "note": "A freak reef-unbroken tidal bore physically breaches Tarn-Lock's dike, proving the immediate downstream cost of coral dredging."
+        }
+      ],
+      "state_deltas": {
+        "W": "Tarn-Lock outer timber weir torn open across a twenty-foot breach; sixty families' autumn rice harvest hours from saltwater ruin.",
+        "M": "Pema sheds anxious hesitation in the face of concrete physical need; Nori immediately abandons any thought of sneaking away during chaos.",
+        "N": "Bridges ep-05 into ep-06 by turning an abstract ethical stalemate into an urgent communal survival test."
+      }
+    },
+    {
+      "event_id": "ev-18",
+      "title": "Three Days of Living Ironwood and Blown Heat-Funnels",
+      "episodes": [
+        "ep-06"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_01_pema_ledger_and_trust",
+        "arc_03_haru_glass_and_reef",
+        "arc_04_nori_acoustic_mastery"
+      ],
+      "causal_parents": [
+        "ev-17"
+      ],
+      "because_therefore": "Because living ironwood roots normally require weeks of tide-timed pruning to knit across a breach and Tarn-Lock has only three tidal windows before salt destroys its rice, therefore Pema leads villagers in lime-compost bracing while Haru blows clay heat-funnels and Nori rings the bell's steady Root-harmonic to coax the runners tight.",
+      "summary": "Over three grueling, mud-caked days of continuous shifts, the kids refuse to touch Floodgate Key One and instead pour every craft they know into saving Tarn-Lock's weir. Pema transitions his ledger columns from personal turnip hoarding into village-wide sandbag, timber, and lime-compost ratios, winning Lock-Keeper Dren's grudging grin while shouting orders waist-deep in cold silt. Because ironwood runners knit too slowly in autumn chill, Haru improvises blown-clay heat-funnels to warm the lime-packed earth while Nori paces her breathing and rings the Season-Bell's steady Root-harmonic into the wet bank; together, the three disciplines coax a tangled living ironwood arch across the twenty-foot breach minutes before high tide crest.",
+      "location": "Tarn-Lock outer weir",
+      "participants": [
+        "char_pema",
+        "char_nori",
+        "char_haru",
+        "char_dren",
+        "obj_season_bell",
+        "obj_pema_ledger"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_01",
+          "action": "split",
+          "note": "Choosing strenuous community service over relic theft proves the kids' integrity to Tarn-Lock."
+        }
+      ],
+      "state_deltas": {
+        "W": "Twenty-foot breach at Tarn-Lock sealed by a freshly knitted living ironwood root-arch; sixty families' winter rice terraces saved.",
+        "M": "Pema steps fully into collaborative leadership; Nori discovers the Season-Bell works best when supporting neighbors' labor rather than acting alone; Dren's skepticism melts into fierce respect.",
+        "N": "First major three-craft synthesis delivers an earned physical victory and establishes the alliance model for the entire series."
+      }
+    },
+    {
+      "event_id": "ev-19",
+      "title": "Midnight Soup and the Breakwater Reckoning",
+      "episodes": [
+        "ep-06"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "B-Plot",
+      "arc_refs": [
+        "arc_03_haru_glass_and_reef",
+        "arc_04_nori_acoustic_mastery"
+      ],
+      "causal_parents": [
+        "ev-15",
+        "ev-18"
+      ],
+      "because_therefore": "Because Haru shares his coral-sand vial over midnight levee soup and connects stripped outer barrier reefs directly to the freak tidal bore, therefore Dren sees their shared ecological enemy and gladly lets Nori cast a wax-and-clay acoustic mold of Key One's pitch while leaving the bronze key safely in Tarn-Lock.",
+      "summary": "Huddled around a steaming cauldron during a midnight break on the dike, Haru passes his glass vial of crushed coral-sand to Dren and Pema, explaining how scraping away the outer Salt-Weavers' living reefs strips the delta of the natural breakwater that once flattened autumn bores. Recognizing that Sinterport's smokeless kilns sent the wave against his paddies, Dren ladles extra broth into the exhausted teenagers' bowls. The next morning, Nori realizes they never needed to steal metal from hungry farmers: with Dren's proud permission, she presses warm beeswax and fine kiln-clay around Floodgate Key One to capture an acoustic resonance-cast of its exact bronze pitch, leaving Key One bolted safely to Tarn-Lock's sluice.",
+      "location": "Tarn-Lock sluice house",
+      "participants": [
+        "char_haru",
+        "char_dren",
+        "char_pema",
+        "char_nori",
+        "obj_season_bell"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_01",
+          "action": "split",
+          "note": "Nori casts a non-destructive wax-and-clay acoustic mold of Key One's chime, leaving the real metal key with Tarn-Lock and turning a relic hunt into a four-season alliance covenant."
+        },
+        {
+          "hook_id": "h52_03",
+          "action": "split",
+          "note": "Haru links Sinterport's coral-sand supply chain directly to the freak storm surge that breached Tarn-Lock."
+        }
+      ],
+      "state_deltas": {
+        "W": "Fragile wax-and-clay acoustic cast of Floodgate Key One completed; real Key One retained by Tarn-Lock; formal mutual-aid bond sealed between Tarn-Lock and Brackmire's kids.",
+        "M": "Nori embraces alliance-building over hoarding metal; Dren commits Tarn-Lock's hands and voices to answer Brackmire whenever called.",
+        "N": "Redefines the series' multi-season quest engine from stealing four objects to winning four towns' voluntary solidarity."
+      }
+    },
+    {
+      "event_id": "ev-20",
+      "title": "The Unarmed Inspector in the Willow Grove",
+      "episodes": [
+        "ep-06",
+        "ep-07"
+      ],
+      "is_cliffhanger_bridge": true,
+      "bridge_span": "ep-06->ep-07",
+      "primary_plot": "C-Plot",
+      "arc_refs": [
+        "arc_02_osha_unmaking"
+      ],
+      "causal_parents": [
+        "ev-16",
+        "ev-18",
+        "ev-19"
+      ],
+      "because_therefore": "Because Kaso's cold Wren-Cliff dismissal already cracked Osha's faith right before her brass spyglass shows the mud-stained fugitives saving imperial-taxed paddies alongside farmers, therefore Osha orders Tavi to hold his arrest whistle, steps unarmed from the willows asking for the glassblower, and buys all three kids broth at Tarn-Lock's autumn fair.",
+      "summary": "Cresting the overlook above Tarn-Lock on the third morning expecting seditious sabotage, Osha lifts her brass spyglass and stares in stunned silence as Nori, Pema, and the missing Sinterport glassblower collapse shoulder-to-shoulder with laughing villagers beside a newly knitted living root-arch. Ordering a startled Tavi to hold his whistle, Osha steps cleanly out of the willow grove as Nori lifts the wet clay resonance-cast from its frame, unarmed except for her brass inspector's badge, and says quietly that she needs to speak with the glassblower. Opening Episode 7 amid roasted chestnuts and wet ironwood sap at Tarn-Lock's harvest fair, Osha buys the mud-streaked trio four bowls of noodle broth, trying with dry, civil precision to square the earnest artisans across the table with Sinterport's arrest warrants.",
+      "location": "Tarn-Lock willow bluff to autumn harvest fair",
+      "participants": [
+        "char_osha",
+        "char_tavi",
+        "char_nori",
+        "char_pema",
+        "char_haru"
+      ],
+      "hook_refs": [],
+      "state_deltas": {
+        "W": "Four bowls of autumn fair broth paid by Osha; temporary unarmed truce established inside Tarn-Lock; Tavi separately follows routine protocol by notifying local river-constables.",
+        "M": "Osha's mental image of Nori's crew as chaotic relic thieves dissolves completely; the kids see for the first time that Osha values truth over swagger.",
+        "N": "Bridges ep-06 into ep-07 by transforming an adversarial chase into direct, razor-tense moral dialogue."
+      }
+    },
+    {
+      "event_id": "ev-21",
+      "title": "The Wooden Kettle's Fairground Diversion",
+      "episodes": [
+        "ep-07"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_05_bori_pinhole_trail",
+        "arc_01_pema_ledger_and_trust"
+      ],
+      "causal_parents": [
+        "ev-20"
+      ],
+      "because_therefore": "Because Tavi's routine dispatch summons river-constables toward the fairground before Osha can finish questioning Haru, therefore Master Bori docks The Wooden Kettle with cheerful drumbeats to draw Osha privately behind his puppet curtain while Dren helps the kids pack their clay cast onto a downstream salt-skiff.",
+      "summary": "Before Haru can open his mouth about the coral-sand or Osha can weigh her duty against her doubt, jaunty cedar drumbeats roll up from Tarn-Lock's river pier as Master Bori moors The Wooden Kettle for the autumn fair. Spotting river-constables threading through lantern stalls on Tavi's routine dispatch, Bori greets Osha with warm, unruffled impudence and invites his former pupil behind the sunlit puppet curtain for a private word. Under cover of Bori's crowd-drawing beaver antics, Lock-Keeper Dren replenishes Pema's ledger pack with donated rice-cakes and salt-dried turnips, nests Nori's fragile clay cast of Key One in dry straw, and steers the three apprentices quietly toward a salt-skiff bound for the outer shoals.",
+      "location": "Tarn-Lock autumn harvest fair",
+      "participants": [
+        "char_bori",
+        "char_osha",
+        "char_tavi",
+        "char_dren",
+        "char_nori",
+        "char_pema",
+        "char_haru",
+        "obj_pema_ledger"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_01",
+          "action": "split",
+          "note": "Tarn-Lock actively shelters Nori's crew and sends them off with donated rations and the fragile clay cast of Key One."
+        }
+      ],
+      "state_deltas": {
+        "W": "Pema's stores replenished with Tarn-Lock rice-cakes and salt-dried turnips; fragile clay Key One cast packed in straw aboard a downstream salt-skiff.",
+        "M": "Osha faces seven years of unresolved hurt and respect stepping behind Bori's curtain; the kids feel the warmth of a town genuinely guarding their backs.",
+        "N": "Splits the fairground into a covert escape and the season's decisive intellectual confrontation between mentor and prodigy."
+      }
+    },
+    {
+      "event_id": "ev-22",
+      "title": "Pinhole Shear-Maps Behind the Beaver Curtain",
+      "episodes": [
+        "ep-07"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "B-Plot",
+      "arc_refs": [
+        "arc_02_osha_unmaking",
+        "arc_05_bori_pinhole_trail"
+      ],
+      "causal_parents": [
+        "ev-09",
+        "ev-12",
+        "ev-21"
+      ],
+      "because_therefore": "Because Osha already recognized Bori's sparrow peg and identified elevation contours in his lantern pinpricks, therefore holding his backlit comic beaver vellum against the fairground lanterns immediately reveals lethal silt-stress fractures inside Lord-Warden Kaso's monumental Great Crestlock Dam.",
+      "summary": "Behind the painted curtain, Osha challenges Bori tightly for abandoning imperial service and Emperor Joran seven years ago. Refusing to lecture or vilify her father, Bori hands stern Inspector Osha a battered wooden beaver puppet, cracks an awful joke about her crooked boyhood drafting margins, and tells her to hold his shadow-play vellum screen against the bright fairground lanterns. As light pierces tiny pinpricks matching the Episode 3 lantern shade, Osha's breath catches: overlaid across the goofy beaver dam are exact hydraulic shear-vectors proving Lord-Warden Kaso's crowning triumph, the Great Crestlock Dam, is developing catastrophic silt-stress fractures beneath its lower spillway, fractures Kaso and court officials are hiding rather than relieving.",
+      "location": "Tarn-Lock (The Wooden Kettle puppet tent)",
+      "participants": [
+        "char_bori",
+        "char_osha",
+        "char_kaso",
+        "char_joran"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_02",
+          "action": "split",
+          "note": "Bori's comic shadow-play screens are exposed as a smuggling conduit for backlit pinhole blueprints documenting lethal silt-stress cracks in the Great Crestlock Dam."
+        }
+      ],
+      "state_deltas": {
+        "W": "Osha receives a folded pinhole vellum stress-sheet from Master Bori showing the Great Crestlock Dam's lower spillway fractures.",
+        "M": "Osha's engineering eye verifies the math instantly; she realizes Bori was forced out for telling an inconvenient physical truth, not cowardice, and that her father's monumental pride endangers thousands downstream.",
+        "N": "Forges a quiet, perilous intellectual alliance between Osha and Bori that lays the exact fuse for Season 2's capital audit and Season 3's arrest-or-evacuate dilemma."
+      }
+    },
+    {
+      "event_id": "ev-23",
+      "title": "The Packet in the Coat and the Wrong Upriver Barge",
+      "episodes": [
+        "ep-07",
+        "ep-08"
+      ],
+      "is_cliffhanger_bridge": true,
+      "bridge_span": "ep-07->ep-08",
+      "primary_plot": "C-Plot",
+      "arc_refs": [
+        "arc_02_osha_unmaking",
+        "arc_03_haru_glass_and_reef"
+      ],
+      "causal_parents": [
+        "ev-21",
+        "ev-22"
+      ],
+      "because_therefore": "Because Osha emerges from Bori's tent reeling from proof that Sinterport conceals structural rot just as Haru slips a folded cloth packet of white coral-sand into her coat pocket, therefore Osha deliberately misdirects Tavi toward the wrong upriver barge so the kids can sail downstream toward Shoal-Nine to trace the dredging.",
+      "summary": "Stepping dazed out of the puppet tent, Osha barely registers Haru darting past through the lantern crowd long enough to tuck a warm folded cloth packet into her slate-blue coat pocket, murmuring softly for her to burn a pinch over a hot candle and smell the ocean. Seconds later, Tavi jogs up with local constables asking which pier the fugitives took. Feeling the weight of both Bori's vellum and Haru's white sand against her palm, Osha points steadily toward an unrelated upriver timber barge, crossing her personal point of no return as the kids' tiny stern lantern slips downriver past outer delta markers toward Shoal-Nine at the opening of Episode 8.",
+      "location": "Tarn-Lock fairground pier to outer delta markers",
+      "participants": [
+        "char_osha",
+        "char_haru",
+        "char_tavi",
+        "char_nori",
+        "char_pema"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_03",
+          "action": "cross_hook",
+          "note": "Haru places physical evidence of Sinterport's crushed coral-sand directly into Lady Osha's hands."
+        }
+      ],
+      "state_deltas": {
+        "W": "Osha holds both Haru's cloth coral-sand sample and Bori's pinhole dam sheet; kids' salt-skiff escapes cleanly downriver toward Shoal-Nine.",
+        "M": "Osha knowingly defies imperial arrest protocol for the first time; Tavi quietly clocks her deliberate misdirection without exposing her.",
+        "N": "Bridges ep-07 into ep-08 by splitting into parallel investigations: the kids trace the coral-dredgers seaward while Osha verifies the sand in imperial archives."
+      }
+    },
+    {
+      "event_id": "ev-24",
+      "title": "Blurred Ink and Recited Turnips",
+      "episodes": [
+        "ep-08"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "C-Plot",
+      "arc_refs": [
+        "arc_01_pema_ledger_and_trust"
+      ],
+      "causal_parents": [
+        "ev-23"
+      ],
+      "because_therefore": "Because an abnormally rough outer-delta cross-swell swamps the salt-skiff's deck approaching Shoal-Nine and washes away the ink columns of Pema's waterproof ledger, therefore Pema suffers a rare quiet meltdown until Nori recites every single turnip entry from memory, healing his fear and inspiring a collaborative stitched reed-tally.",
+      "summary": "Crossing the outer delta markers where reef-unbroken ocean swells collide with river outflow, a vicious cross-wave breaks over the skiff gunwale and floods Pema's oiled kelp-skin Turnip and Bridge-Toll Ledger. Watching two years of painfully neat ink columns blur into pale gray smears, Pema drops his brass plumb-bob and goes utterly silent, his grief over their shrinking home finally spilling out. Sitting shoulder-to-shoulder beside him in the soaked hull, Nori gently recites his absurdly specific tallies line by line, down to the three turnips paid to Reedgate's muleteer and his footnote about her sneezing into the salt jar, proving she has been listening with love all along; laughing through wet eyelashes, Pema begins knotting a new stitched reed-tally guided by trust rather than fearful control.",
+      "location": "Outer delta approach to Shoal-Nine",
+      "participants": [
+        "char_pema",
+        "char_nori",
+        "char_haru",
+        "obj_pema_ledger"
+      ],
+      "hook_refs": [],
+      "state_deltas": {
+        "W": "Ink inside obj_pema_ledger washed away by saltwater cross-swell; Pema begins crafting a durable stitched reed-tally.",
+        "M": "Pema releases his fear that Nori ignores his caretaking; Nori honors her cousin's quiet stewardship openly.",
+        "N": "Emotional turning point of Nori and Pema's cousin arc, grounding their courage before Shoal-Nine's stark ecological revelation."
+      }
+    },
+    {
+      "event_id": "ev-25",
+      "title": "Split Contracts and Foreman Balo's Blindfold",
+      "episodes": [
+        "ep-08"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_03_haru_glass_and_reef"
+      ],
+      "causal_parents": [
+        "ev-24"
+      ],
+      "because_therefore": "Because Elder Reef-Weaver Tala shows the kids the raw white iron-dredge scars chewing away Shoal-Nine's ancestral barrier reef, therefore Haru risks exposure by slipping aboard an anchored dredge-tender to confront his kind former mentor Foreman Balo, discovering Sinterport deliberately split dredging, hauling, and glassblowing contracts so ordinary kiln artisans never see the reef they destroy.",
+      "summary": "Moored beside the kelp-braided piers of Shoal-Nine, Salt-Weaver Elder Tala welcomes kiln-scarred Haru with hot brine-steeped tea once she sees his genuine grief, then rows the trio out at low tide to show them the raw white wound where iron-toothed imperial dredge-barges scrape living coral from the barrier shoal. Summoning quiet iron spine, Haru slips aboard an anchored dredge-tender and confronts its Kiln-Guild supervisor, his beloved old instructor Foreman Balo. Haru is both heartbroken and electrified to learn Balo sincerely believed the pearlescent sand came from dead limestone bars: Sinterport's Trade Ministry split dredging, hauling, and furnace-smelting into separate blind contracts so honorable glassblowers would never connect their bright crystal to drowned outer islands.",
+      "location": "Shoal-Nine and outer barrier reef",
+      "participants": [
+        "char_tala",
+        "char_haru",
+        "char_nori",
+        "char_pema",
+        "Foreman Balo"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_03",
+          "action": "split",
+          "note": "Reveals Sinterport siloed dredging and glassblowing contracts so ordinary imperial kiln artisans like Foreman Balo stay blind to reef destruction, planting the moral seed for S03-S04's peaceful guild strike."
+        }
+      ],
+      "state_deltas": {
+        "W": "Living coral reef scars documented at Shoal-Nine; Foreman Balo made newly uneasy over the source of his sand contracts; Salt-Weavers allied with Nori's crew.",
+        "M": "Haru realizes Sinterport's kiln apprentices are potential allies rather than villains; Tala sees direct proof that contrite imperial artisans can help mend the shoals.",
+        "N": "Transforms the coral-sand mystery from a simple crime into a systemic supply-chain tragedy ready to unite guilds across Seasons 2 through 4."
+      }
+    },
+    {
+      "event_id": "ev-26",
+      "title": "Sea-Lime Flare and Kaso's Signature",
+      "episodes": [
+        "ep-08"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "B-Plot",
+      "arc_refs": [
+        "arc_02_osha_unmaking"
+      ],
+      "causal_parents": [
+        "ev-22",
+        "ev-23"
+      ],
+      "because_therefore": "Because Bori's dam-stress vellum proved imperial officials hide lethal facts and Haru placed white furnace sand directly into her coat pocket, therefore Osha burns a pinch over her barley-tea brazier at Reedgate's archive house, witnesses the sea-lime flare, and pulls sealed dredge-manifests bearing Lord-Warden Kaso's personal signature.",
+      "summary": "Alone after hours inside Reedgate's quiet imperial archive house, Osha spoons a pinch of Haru's white sand onto her barley-tea coal brazier. The pale sea-lime flare and sharp ocean scent confirm every silent word Haru meant. Invoking her brass inspector's seal to unlock restricted harbor ledgers matching Tavi's unscheduled white-sand barges, Osha spreads yellowed dredge-manifests across the desk and goes utterly still: authorizing expanded barrier-reef harvesting to keep Sinterport's winter glass exports ahead of quota is the neat, unmistakably symmetrical quill-stroke of her own father, Lord-Warden Kaso.",
+      "location": "Reedgate imperial archive house",
+      "participants": [
+        "char_osha",
+        "char_kaso",
+        "fac_canal_inspectorate"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_03",
+          "action": "split",
+          "note": "Osha chemically verifies Haru's coral-sand and uncovers Lord-Warden Kaso's personal signature authorizing expanded barrier-reef dredging."
+        }
+      ],
+      "state_deltas": {
+        "W": "Restricted harbor dredge-manifests bearing Kaso's signature verified by Osha; remaining coral-sand sealed in a glass vial inside her coat.",
+        "M": "Osha confronts undeniable paper proof that her father knowingly trades outer barrier reefs for Sinterport's luxury glass exports.",
+        "N": "Locks hooks h52_02 and h52_03 together inside Osha's conscience just before the early cyclone forces an irreversible choice."
+      }
+    },
+    {
+      "event_id": "ev-27",
+      "title": "The Widened Bronze Crack and Three Crimson Storm-Knots",
+      "episodes": [
+        "ep-08",
+        "ep-09"
+      ],
+      "is_cliffhanger_bridge": true,
+      "bridge_span": "ep-08->ep-09",
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_04_nori_acoustic_mastery",
+        "arc_03_haru_glass_and_reef"
+      ],
+      "causal_parents": [
+        "ev-25",
+        "ev-26"
+      ],
+      "because_therefore": "Because Nori loses her temper during a squall and strikes the Season-Bell hard without Haru's breath-pacing to scare off an approaching dredge-barge, therefore the bell's hairline crack widens into a structural split that cannot hold tone alone right as Elder Tala spots a copper cyclone horizon beyond the stripped reef and ties three crimson storm-knots warning that Brackmire Wharf sits unprotected.",
+      "summary": "As an iron dredge-barge presses toward the reef edge through rising wind, angry grief overrides Nori's training; striking the Season-Bell hard without Haru's breath-rhythm, she hears a painful metallic shriek as the hairline bronze crack widens down the bell's skirt, stinging her ears and leaving the relic unable to hold resonance without external support. Before she can catch her breath, the sea past Shoal-Nine's gutted coral wall turns flat, ominous copper. Elder Tala pulls her kelp tide-cord tight, ties three crimson storm-knots, and warns quietly that an early cyclone is building with no reef teeth left to slow it, aimed straight through Spindle-Lock Gorge into Brackmire Wharf, just as falling mercury barometers alert Lord-Warden Kaso in Sinterport's map room at the start of Episode 9.",
+      "location": "Shoal-Nine barrier reef to Sinterport map room",
+      "participants": [
+        "char_nori",
+        "char_haru",
+        "char_pema",
+        "char_tala",
+        "char_kaso",
+        "obj_season_bell"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_03",
+          "action": "converge",
+          "note": "The stripped barrier reef strips away coastal storm protection, letting an early copper cyclone surge directly toward Spindle-Lock Gorge and Brackmire Wharf."
+        }
+      ],
+      "state_deltas": {
+        "W": "obj_season_bell bronze crack widened past solo acoustic tolerance; three crimson storm-knots tied on Shoal-Nine's salt-loom; early cyclone confirmed on coastal horizon and Sinterport barometers.",
+        "M": "Nori learns painfully that anger and force fracture the very instrument meant to heal; urgency shifts entirely to saving Master Sula and Brackmire Wharf.",
+        "N": "Bridges ep-08 into ep-09 at the classic low point where the bell is damaged and a reef-unbroken storm bears down on home."
+      }
+    },
+    {
+      "event_id": "ev-28",
+      "title": "The Red-Wax Floodgate Decree",
+      "episodes": [
+        "ep-09"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_02_osha_unmaking"
+      ],
+      "causal_parents": [
+        "ev-27"
+      ],
+      "because_therefore": "Because falling barometers warn Lord-Warden Kaso that the incoming cyclone will endanger Sinterport's glass-tax and central grain barge fleets, therefore he calmly stamps a red-wax Floodgate Decree sealing Spindle-Lock Gorge's upper bypass, routing the full flood crest into Brackmire Wharf where Master Sula begins sheltering neighbors in the high rafters.",
+      "summary": "Inside Sinterport's soaring glass-walled map room, Lord-Warden Kaso trims his quill nib with surgical symmetry while weighing barometer charts against central granary balances. Calm, cultured, and genuinely convinced he is warding off national famine, Kaso stamps a red-wax Floodgate Decree ordering Spindle-Lock Gorge's upper bypass sealed tight, automatically channeling the entire storm surge down the lower marsh spillway straight onto Brackmire Wharf without ordering evacuation barges. Down in the flooded marshes as brown water laps foundry floorboards, Master Sula refuses to yield to panic, guiding elderly neighbors and young children onto high bell-tower rafters and keeping them steady with a warm, dry-witted old casting-chant.",
+      "location": "Sinterport map room and loc_brackmire_wharf",
+      "participants": [
+        "char_kaso",
+        "char_sula",
+        "fac_canal_inspectorate"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_02",
+          "action": "converge",
+          "note": "Kaso's utilitarian balance-sheet calculus mirrors the same ruthless secrecy hiding the Great Crestlock Dam's stress cracks."
+        }
+      ],
+      "state_deltas": {
+        "W": "Imperial red-wax Floodgate Decree issued sealing Spindle-Lock Gorge's upper bypass; Brackmire Wharf floorboards inundated; villagers gathered in high foundry rafters.",
+        "M": "Kaso treats Brackmire's survival as an acceptable variance to protect forty thousand central granaries; Master Sula embodies calm civic resilience.",
+        "N": "Raises the season's ticking clock to maximum stakes by placing Nori's grandmother directly in the path of Kaso's deliberate hydraulic triage."
+      }
+    },
+    {
+      "event_id": "ev-29",
+      "title": "The Field-Kiln Resonator Plan and Multi-Town Rally",
+      "episodes": [
+        "ep-09"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_01_pema_ledger_and_trust",
+        "arc_03_haru_glass_and_reef",
+        "arc_04_nori_acoustic_mastery"
+      ],
+      "causal_parents": [
+        "ev-19",
+        "ev-25",
+        "ev-27"
+      ],
+      "because_therefore": "Because the widened crack leaves Nori's Season-Bell unable to hold a chord alone against a reef-unbroken cyclone, therefore Nori rallies Shoal-Nine's Salt-Weavers and Pema triggers a Wren-Cliff signal-kite upriver to Tarn-Lock while Haru invents a blown-glass acoustic cone to cradle the bronze if Tarn-Lock's townsfolk lend their voices to sing Key One's pitch.",
+      "summary": "Refusing to abandon Brackmire Wharf or give up on the damaged bell, the three apprentices call in every honest friendship earned across the delta. Elder Tala loads tensioned kelp-silk looms onto Salt-Weaver skiffs, while Pema coordinates an urgent relay kite through Postmaster Orin's Wren-Cliff post straight to Lock-Keeper Dren at Tarn-Lock. Examining the split bronze lip, Haru realizes no field fire can re-cast four-alloy metal safely, yet a skilled Kiln-Singer can blow a flared clear glass resonator cone over a charcoal pit to cradle the bell's harmonic vibrations if Tarn-Lock villagers sing Key One's bronze pitch alongside it. As gale winds howl, the mismatched volunteer flotilla hoists storm sails toward Spindle-Lock Gorge.",
+      "location": "Shoal-Nine to Wren-Cliff relay and Tarn-Lock",
+      "participants": [
+        "char_nori",
+        "char_pema",
+        "char_haru",
+        "char_tala",
+        "char_dren",
+        "Postmaster Orin",
+        "obj_season_bell"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_01",
+          "action": "converge",
+          "note": "Tarn-Lock honors its voluntary alliance by sailing to sing Key One's pitch instead of Nori carrying stolen metal."
+        },
+        {
+          "hook_id": "h52_03",
+          "action": "converge",
+          "note": "Shoal-Nine Salt-Weavers unite with Tarn-Lock and Brackmire apprentices to counter the reef-amplified storm surge."
+        }
+      ],
+      "state_deltas": {
+        "W": "Multi-town volunteer coalition mobilized (Shoal-Nine Salt-Weavers, Tarn-Lock villagers, Wren-Cliff kite relay); portable charcoal kiln and silica loaded aboard volunteer boats.",
+        "M": "Haru claims full pride in his Kiln-Singer craft as an instrument of rescue; Nori accepts that only a shared chorus can heal the bell's missing fourth tone.",
+        "N": "Payoff of every earlier act of honest craft barter and mutual aid converges into a living grassroots rescue fleet."
+      }
+    },
+    {
+      "event_id": "ev-30",
+      "title": "Empty Evacuation Piers",
+      "episodes": [
+        "ep-09"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "B-Plot",
+      "arc_refs": [
+        "arc_02_osha_unmaking"
+      ],
+      "causal_parents": [
+        "ev-26",
+        "ev-28"
+      ],
+      "because_therefore": "Because Osha intercepts her father's Floodgate Decree at Spindle-Lock's relay station while still clinging to hope that Kaso evacuated Brackmire Wharf first, therefore she glides through violent crosswinds to check the marsh piers herself and finds empty moorings because marsh-folk hold no imperial bond-shares, shattering her final illusion.",
+      "summary": "Reading Lord-Warden Kaso's red-wax Floodgate Decree at the Gorge dispatch desk, Osha refuses to believe her loving father would flood an inhabited village without clearing its elders first. Clipping into a Gale-Runner glider beside a white-knuckled Tavi, she rides slicing monsoon crosswinds down to Brackmire's outer evacuation piers to verify the rescue barges personally. What meets her eyes breaks her heart cleanly: empty stone pilings, zero imperial cutters, and a clipped dock-log explaining that evacuation vessels were withheld because Brackmire Wharf holds no imperial bond-shares. Every piece locks into place at once: the hidden cracks in Bori's shadow-play dam, Kaso's coral-dredge signature, and this silent, calculated drowning are all branches of the same ruthless ledger.",
+      "location": "Brackmire outer evacuation piers",
+      "participants": [
+        "char_osha",
+        "char_tavi",
+        "char_kaso"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_02",
+          "action": "converge",
+          "note": "Osha connects the ruthless math hiding Great Crestlock Dam fractures in Bori's maps directly to Kaso's sacrifice of Brackmire Wharf."
+        }
+      ],
+      "state_deltas": {
+        "W": "Confirmed zero imperial evacuation barges dispatched for Brackmire Wharf; Osha banks back into gale winds toward Spindle-Lock Gorge.",
+        "M": "Osha's last shred of faith in her father's benign imperial calculus shatters completely, replaced by cold, steady civic resolve.",
+        "N": "Completes Osha's internal arc from obedient imperial auditor to principled challenger ready to break lawful decree to save lives."
+      }
+    },
+    {
+      "event_id": "ev-31",
+      "title": "Rain on the Parapet and the Volunteer Flotilla",
+      "episodes": [
+        "ep-09",
+        "ep-10"
+      ],
+      "is_cliffhanger_bridge": true,
+      "bridge_span": "ep-09->ep-10",
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_02_osha_unmaking",
+        "arc_04_nori_acoustic_mastery"
+      ],
+      "causal_parents": [
+        "ev-28",
+        "ev-29",
+        "ev-30"
+      ],
+      "because_therefore": "Because Osha turns back into the gale to override the sealed bypass at the exact hour Nori's multi-town flotilla races the storm crest into Spindle-Lock Gorge, therefore both tracks collide vertically as Osha faces the armed lock-captain on the high walkway while a towering wall of black floodwater slams the lower marsh gate where Nori sets the cracked bell into Haru's kiln-pit.",
+      "summary": "Sheets of monsoon rain hammer the towering stonework of Spindle-Lock Gorge as Osha and Tavi drop hard onto the upper sluice parapet, soaked and shivering, confronting the armed imperial lock-captain guarding Kaso's red-wax sealed bypass wheel. Fifty feet below on the trembling lower stone apron, Nori's battered volunteer flotilla sweeps around the cliff bend right beneath a black wall of reef-unbroken storm water. Opening Episode 10 in blinding lightning, the first crest explodes against the lower marsh gate as Nori lowers the cracked Season-Bell into Haru's hastily built charcoal field-kiln while stinging rain hisses against glowing glass.",
+      "location": "loc_spindle_lock_gorge",
+      "participants": [
+        "char_osha",
+        "char_tavi",
+        "Spindle-Lock lock-captain",
+        "char_nori",
+        "char_pema",
+        "char_haru",
+        "char_dren",
+        "char_tala",
+        "obj_season_bell"
+      ],
+      "hook_refs": [],
+      "state_deltas": {
+        "W": "Cyclone flood crest hits Spindle-Lock Gorge's lower marsh gate; Osha and Tavi confront armed lock-guards on upper walkway; Haru lights charcoal field-kiln on lower apron.",
+        "M": "Both upper and lower teams face imminent physical failure unless craft precision and moral courage synchronize within minutes.",
+        "N": "Bridges ep-09 into ep-10 at the season's vertical convergence point, locking every character and faction into one simultaneous storm crucible."
+      }
+    },
+    {
+      "event_id": "ev-32",
+      "title": "Living Root-Wedges and Kelp Shear-Looms",
+      "episodes": [
+        "ep-10"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_01_pema_ledger_and_trust"
+      ],
+      "causal_parents": [
+        "ev-31"
+      ],
+      "because_therefore": "Because the unblunted cyclone surge threatens to blow out Spindle-Lock's lower marsh culvert before Haru can finish annealing the glass resonator cone, therefore Pema leads Tarn-Lock volunteers in driving living ironwood root-wedges into the shuddering stonework while Elder Tala's Salt-Weavers rig tensioned kelp-silk looms across the sluice mouth to shear spray off the wave crest.",
+      "summary": "With spray roaring over the stone apron, Pema steps smoothly into command, directing Lock-Keeper Dren and Tarn-Lock farmers as they haul bundled ironwood root-wedges into the groaning lower culvert seams, packing lime-clay with practiced efficiency to buy Haru ten desperate minutes. High along the sluice walls, Elder Tala and Shoal-Nine's Salt-Weavers haul braided kelp-silk looms taut across the turbulent mouth; as heavy rollers smash into the woven tension cords, the looms shear the sharpest crest energy into harmless mist, proving that coastal weaving and delta masonry can brace an imperial monument built without either.",
+      "location": "loc_spindle_lock_gorge",
+      "participants": [
+        "char_pema",
+        "char_dren",
+        "char_tala"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_01",
+          "action": "season_payoff",
+          "note": "Tarn-Lock and Shoal-Nine artisans risk physical danger voluntarily beside Pema to hold the lower culvert."
+        }
+      ],
+      "state_deltas": {
+        "W": "Lower culvert braced with living ironwood root-wedges; tensioned Salt-Weaver kelp-looms disperse peak wave spray, buying ten critical minutes for Haru's kiln.",
+        "M": "Pema commands with calm, unhurried pride; rival outer-island guilds experience the sheer power of shared risk.",
+        "N": "Builds escalating physical momentum toward the four-part harmonic climax."
+      }
+    },
+    {
+      "event_id": "ev-33",
+      "title": "The Blown-Glass Cone and the Four-Part Chorus",
+      "episodes": [
+        "ep-10"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "A-Plot",
+      "arc_refs": [
+        "arc_03_haru_glass_and_reef",
+        "arc_04_nori_acoustic_mastery"
+      ],
+      "causal_parents": [
+        "ev-29",
+        "ev-32"
+      ],
+      "because_therefore": "Because Pema's root-wedges and Tala's kelp-looms buy ten dry shelter-minutes over the charcoal pit, therefore Haru pushes his Kiln-Singer breath to its safe physical limit to anneal a clear glass acoustic cone over the Season-Bell's cracked lip, allowing Nori and humming Tarn-Lock villagers to sound an improvised four-part harmonic that steadies the churning silt-bed.",
+      "summary": "Shielded beneath oiled tarps as rain hisses off hot coals, Haru draws slow, disciplined Kiln-Singer breaths right to the edge of scorching his throat, gathering molten river-silica and spinning a flared, crystal-clear glass resonator cone that slips snugly around the Season-Bell's cracked bronze rim without thermal shock. Steadying her own breathing to match Haru's pace, Nori lifts her mallet and strikes cleanly. As the glass cone catches and amplifies the bell's three ancient tones, Lock-Keeper Dren and dozens of rain-soaked Tarn-Lock villagers open their throats and hum the low, cold pitch of Floodgate Key One in steady unison; the combined four-part acoustic wave ripples down into the violent water, settling the churning silt-bed just enough to keep the lower marsh levee from collapsing.",
+      "location": "loc_spindle_lock_gorge",
+      "participants": [
+        "char_haru",
+        "char_nori",
+        "char_dren",
+        "char_pema",
+        "char_tala",
+        "obj_season_bell"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_01",
+          "action": "season_payoff",
+          "note": "Proves that Tarn-Lock's voluntary vocal chorus paired with blown-glass bracing restores the fourth tone better than stealing Key One, establishing the S02-S04 alliance blueprint."
+        }
+      ],
+      "state_deltas": {
+        "W": "Clear blown-glass resonator cone annealed around obj_season_bell; four-part cross-craft harmonic stabilizes the churning lower silt-bed and holds the marsh levee intact.",
+        "M": "Nori completes her transformation from impulsive sneezer into patient acoustic bridge-builder; Haru's kiln guilt heals into inventive courage.",
+        "N": "Delivers the tactile, all-ages craft triumph proving voluntary four-discipline stewardship can hold back storms empire only redirects."
+      }
+    },
+    {
+      "event_id": "ev-34",
+      "title": "Tavi's Quiet Step and the Jammed Brass Plumb-Wrench",
+      "episodes": [
+        "ep-10"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "B-Plot",
+      "arc_refs": [
+        "arc_02_osha_unmaking"
+      ],
+      "causal_parents": [
+        "ev-31",
+        "ev-33"
+      ],
+      "because_therefore": "Because the lower levee can hold only minutes against full cyclone pressure unless Spindle-Lock's sealed upper bypass splits the surge, therefore Tavi steps quietly between armed lock-guards and the gear-wheel while Osha jams her own brass inspector's plumb-wrench into the ratchet and cranks open the forbidden sluice, saving both Brackmire Wharf and Sinterport's grain fleet.",
+      "summary": "Fifty feet above the resonant hum rising from the apron, Spindle-Lock's lock-captain blocks the iron gear-wheel, insisting calmly that he is merely obeying Lord-Warden Kaso's lawful decree to protect Sinterport's fleet. Hands shaking yet eyes clear, nineteen-year-old Tavi steps quietly between the guards' pikes and the wheel without drawing a blade, honoring Osha's decency over paper rank. Refusing a dramatic speech, Osha pulls her own brass inspector's plumb-wrench from her weighted slate-blue coat, drives it hard into the imperial ratchet lock to shear Kaso's red wax seal, and throws her full weight onto the wheel. With a deep stone groan, the forbidden upper bypass opens, splitting the cyclone crest cleanly into the fortified upper reservoir so both the capital grain-barges and Brackmire Wharf survive intact.",
+      "location": "loc_spindle_lock_gorge",
+      "participants": [
+        "char_osha",
+        "char_tavi",
+        "Spindle-Lock lock-captain",
+        "fac_canal_inspectorate"
+      ],
+      "hook_refs": [],
+      "state_deltas": {
+        "W": "Spindle-Lock Gorge upper bypass forced open using Osha's brass plumb-wrench; cyclone flood crest split cleanly into upper reservoir; both Sinterport grain fleet and Brackmire Wharf saved.",
+        "M": "Osha accepts full personal and legal accountability for defying her father's decree; Tavi cements lifelong loyalty to conscience alongside Osha.",
+        "N": "Simultaneous upper-and-lower climax resolves Season 1's hydrological crisis without cartoonish villainy or easy escapism."
+      }
+    },
+    {
+      "event_id": "ev-35",
+      "title": "Candied Ginger on the Dry Rafters and the Reed-Tally",
+      "episodes": [
+        "ep-10"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "C-Plot",
+      "arc_refs": [
+        "arc_01_pema_ledger_and_trust",
+        "arc_04_nori_acoustic_mastery"
+      ],
+      "causal_parents": [
+        "ev-28",
+        "ev-33",
+        "ev-34"
+      ],
+      "because_therefore": "Because the synchronized lower chorus and Osha's opened bypass level the storm surge before Brackmire's pilings fail, therefore Nori reunites joyfully with Master Sula on the dry foundry rafters while Pema logs the storm's true cost in his stitched reed-tally: zero lives lost, one saved marsh, and three allied towns.",
+      "summary": "In silver dawn calm as receding brackish tide laps harmlessly beneath Brackmire Wharf's stilts, Nori scrambles onto the high foundry rafters into Master Sula's warm embrace, laughing through tears as she slips a fresh candied ginger chew into her grandmother's palm. Sula taps the glass-cradled Season-Bell with an approving knuckle, blessing Nori's newfound patience and true apprentice autonomy. Beside the hearth, Pema knots the storm's final count into his new stitched reed-tally while Tavi covertly sneaks an outer-island pickled plum on the pier: zero lives lost, one saved marsh, and three allied towns standing alongside Wren-Cliff's gliding post.",
+      "location": "loc_brackmire_wharf",
+      "participants": [
+        "char_nori",
+        "char_sula",
+        "char_pema",
+        "char_haru",
+        "char_dren",
+        "char_tala",
+        "char_tavi",
+        "obj_season_bell",
+        "obj_pema_ledger"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_01",
+          "action": "season_payoff",
+          "note": "Master Sula blesses Nori's path upriver to earn voluntary covenants from the remaining three floodgate towns."
+        }
+      ],
+      "state_deltas": {
+        "W": "Brackmire Wharf foundry intact; Pema's stitched reed-tally logs 0 lives lost, 1 saved marsh, 3 allied towns (Brackmire, Tarn-Lock, Shoal-Nine plus Wren-Cliff post).",
+        "M": "Nori's guilt over leaving Master Sula heals completely; Pema's bookkeeping transforms permanently from fearful hoarding into community solidarity.",
+        "N": "Provides warm, earned all-ages emotional closure for Season 1's homeward promise before launching the wider archipelago quest."
+      }
+    },
+    {
+      "event_id": "ev-36",
+      "title": "One Last Paper Sparrow on Kaso's Gangplank",
+      "episodes": [
+        "ep-10"
+      ],
+      "is_cliffhanger_bridge": false,
+      "bridge_span": null,
+      "primary_plot": "B-Plot",
+      "arc_refs": [
+        "arc_02_osha_unmaking",
+        "arc_03_haru_glass_and_reef",
+        "arc_05_bori_pinhole_trail"
+      ],
+      "causal_parents": [
+        "ev-22",
+        "ev-26",
+        "ev-34",
+        "ev-35"
+      ],
+      "because_therefore": "Because Lord-Warden Kaso's flagship steams downriver to arrest whoever broke his Floodgate Decree and Osha knows running into exile cannot stop coral dredging or prevent the Great Crestlock Dam from failing, therefore she sends Nori's crew upriver to win the remaining three key-towns honestly, conceals Bori's dam blueprint and Haru's coral-sand inside her coat, and walks calmly onto her father's flagship to fight Sinterport's rot from within.",
+      "summary": "On the misty Spindle-Lock pier as the tall brass funnels of Lord-Warden Kaso's flagship emerge through clearing autumn fog, Osha meets Nori, Pema, and Haru for one brief, unsentimental farewell. Rejecting exile in the marshes, she waves the three apprentices upriver toward the second floodgate province to build their honest four-town covenant, then tucks Master Bori's folded pinhole dam-blueprint and Haru's sealed glass vial of smokeless coral-sand deep inside her damp slate-blue coat lining. Straightening her plumb-weighted hem beside steadfast Tavi, Lady Osha folds one final paper sparrow from her father's torn Floodgate Decree, sets it on a wooden bollard, and walks steadily up Kaso's gangplank to face tribunal inside Sinterport.",
+      "location": "loc_spindle_lock_gorge",
+      "participants": [
+        "char_osha",
+        "char_tavi",
+        "char_nori",
+        "char_pema",
+        "char_haru",
+        "char_kaso"
+      ],
+      "hook_refs": [
+        {
+          "hook_id": "h52_01",
+          "action": "season_springboard",
+          "note": "Nori, Pema, and Haru sail upriver toward Key Towns Two, Three, and Four to forge the S02-S04 four-town chorus."
+        },
+        {
+          "hook_id": "h52_02",
+          "action": "season_springboard",
+          "note": "Osha smuggles Bori's pinhole Great Crestlock Dam stress-map straight into Sinterport's Hydraulic Ministry for S02-S03."
+        },
+        {
+          "hook_id": "h52_03",
+          "action": "season_springboard",
+          "note": "Osha carries Haru's verified glass vial of smokeless coral-sand into the capital to trace the split dredging contracts and ignite S03-S04's guild strike."
+        }
+      ],
+      "state_deltas": {
+        "W": "Nori, Pema, and Haru depart upriver with the glass-cradled Season-Bell and stitched reed-tally; Osha boards Kaso's flagship under voluntary tribunal arrest concealing Bori's pinhole vellum and Haru's coral-sand vial; one paper sparrow folded from the Floodgate Decree left on the pier.",
+        "M": "Osha carries heartbroken love for her father alongside steel-spined resolve to expose the structural and moral rot inside Sinterport; Nori's crew embraces Osha as a quiet ally across the divide.",
+        "N": "Cleanly launches Season 2's dual-track engine: outer-island alliance-building across the remaining floodgate towns paired with Osha's inside-the-capital investigation."
+      }
+    }
+  ]
+}
