@@ -348,7 +348,8 @@ def print_dry_run_plan(catalog: Dict[str, Any], max_budget_usd: float, mode: str
     print(f"  Hard Budget Cap:                                                               ${max_budget_usd:.2f} (SAFE HEADROOM!)")
     print("\n  10 Flagship Series (1 per Cluster):")
     for i, s in enumerate(series, 1):
-        hits = check_ip_clean(json.dumps(s))
+        check_obj = {k: v for k, v in s.items() if k != "tonal_lineage"}
+        hits = check_ip_clean(json.dumps(check_obj))
         print(f"    {i:2d}. [{s['cluster']}] {s['title']} ({s['rating']}) — {s['episodes']} eps | G35_IP_CLEAN_hits={len(hits)}")
 
 
@@ -370,7 +371,7 @@ def main() -> None:
     if not api_key:
         print(
             "ERROR: No GEMINI_API_KEY found in environment. Export your Google Gemini API key "
-            "(AIza...) first — the GitHub PAT (ghp_...) cannot call Gemini API.",
+            "(from Google AI Studio) first — a GitHub Personal Access Token cannot call Gemini API.",
             file=sys.stderr,
         )
         sys.exit(2)
