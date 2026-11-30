@@ -248,14 +248,14 @@ class FlashJudge(BaseJudge):
 
 class LocalOpenAIJudge(BaseJudge):
     """Stage-2 reproducible local judge (vLLM / Ollama / llama.cpp OpenAI-compatible API).
-    Target models: Inkling 2 Mini / Ling-Mini-2.0 / Qwen3-8B / Gemma-3-12B.
+    Target models: thinkingmachines/Inkling-2-Mini / Gemma-4-26B-A4B / Qwen3.
     """
 
     backend_name = "local"
 
     def __init__(
         self,
-        model: str = "ling-mini-2.0",
+        model: str = "thinkingmachines/Inkling-2-Mini",
         base_url: str = "http://127.0.0.1:8000/v1",
         api_key: str = "local",
     ):

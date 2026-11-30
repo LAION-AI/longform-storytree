@@ -103,6 +103,41 @@ SCENARIO_META = [
         "subgenre": "First-Person Humanoid Awakening Drama · Legal Personhood & Chosen Finitude",
         "tagline": "Stepping out of a delivery crate into sunlight, Unit J-07 claims her own life across SCOTUS inheritance trials, lunar civic ballots, and a 10,000-copy orbital ultimatum.",
     },
+    {
+        "dir": "12_long_latitude",
+        "short_label": "12 · Long Latitude",
+        "setting": "CSV Pelagic, Terebinth, Nai-Keth, Nesh-Bight, Kar-Vel, Omo-Reth & Vael-Sura (2248)",
+        "subgenre": "Clean PG-13 Philosophical Deep-Space Exploration · Xenolinguistics & Non-Violent Diplomacy",
+        "tagline": "Meridian xenolinguist Noor Haddad carries a brass tuning fork across frontier slip-currents to decode vanished plural pronouns and weave the Pre-Concordance Relay Triangle.",
+    },
+    {
+        "dir": "13_kiln_tide_and_sparrow",
+        "short_label": "13 · Kiln, Tide & Sparrow",
+        "setting": "Brackmire Wharf, Shoal-Nine, Wind-Lock Cliffs, Sinterport & Lantern-Crown Atoll",
+        "subgenre": "PG / All-Ages Clean Coastal Craft & Maritime Adventure · Four Guilds & Five Floodgates",
+        "tagline": "Apprentice potter Taro trades his kiln badge into an archipelago-spanning craft alliance to awaken five ancient Floodgates ahead of the Great Equinox King-Tide.",
+    },
+    {
+        "dir": "14_point_of_contention",
+        "short_label": "14 · Point of Contention",
+        "setting": "Contention Station, Freeport Marrow & Five-Species Diplomatic Corridors (2148)",
+        "subgenre": "Clean TV-14 Prestige Political Sci-Fi Thriller · Admiralty Law & Truth-Bound Diplomacy",
+        "tagline": "Disbarred maritime counsel Martin Osei invokes Provision Nine to dismantle covert cartels, free 2,100 Uncounted survivors, and forge the Permanent Neutral Civic Commonwealth.",
+    },
+    {
+        "dir": "15_the_borrowed_marriage",
+        "short_label": "15 · The Borrowed Marriage",
+        "setting": "Vienna, Munich, Zurich, Geneva, Prague, Gdansk & Berlin (1979-1980)",
+        "subgenre": "18+ Adult HBO Cold-War Espionage Drama · Piano Tradecraft & Unborrowed Marriage",
+        "tagline": "Covert operatives Katrin Baumann and Marek Novak turn a staged Vienna piano-shop cover into a real marriage while dismantling Cold War radar traps from Geneva to Berlin.",
+    },
+    {
+        "dir": "16_no_clean_hands_in_eden",
+        "short_label": "16 · No Clean Hands in Eden",
+        "setting": "Wheeling, Bellaire, Moundsville, Marietta, Sistersville & Huntington (Ohio River Valley)",
+        "subgenre": "18+ Adult HBO Occult Road-Noir · Rust-Belt Union Grit & Cosmic Sovereignty",
+        "tagline": "Bail bondsman Jonas Mercer and a fractured Rust-Belt coalition fight angelic receivers, demonic factors, and ancient bedrock liens to win permanent freedom for six river basins.",
+    },
 ]
 
 

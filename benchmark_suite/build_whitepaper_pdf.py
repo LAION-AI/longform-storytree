@@ -457,7 +457,7 @@ def build_html(tax: dict[str, Any], fleet: dict[str, Any]) -> str:
     </div>
   </div>
 
-  <p style="margin-top:5pt; margin-bottom:0;"><strong>How Scores Are Calculated (Simple 0 / 1 / 2 System):</strong> An independent Judge model grades every QA answer and every matched breakdown finding on a strict 3-point scale: <strong>2 points</strong> = <em>nails it completely</em> (right location + right cause + all key details), <strong>1 point</strong> = <em>partially right</em> (core idea present, key details missing), <strong>0 points</strong> = <em>wrong, missed, or false alarm</em>. Every AI model receives <strong>two separate headline percentages (0&ndash;100%)</strong>: (1) <strong>QA Accuracy Score</strong> on the intact story, and (2) <strong>MMB Detection F1 Score</strong> (balancing how many real breakdowns it found vs. how many false alarms it raised) reported separately for Single-Pass and Agentic modes. Prototyping uses a lightweight <strong>Flash</strong> judge; the public benchmark ships with a frozen, reproducible <strong>local open-weights judge</strong> (e.g., <em>Inkling 2 Mini / Ling-Mini-2.0 / Qwen3</em>) so anyone can reproduce exact scores offline at zero API cost.</p>
+  <p style="margin-top:5pt; margin-bottom:0;"><strong>How Scores Are Calculated (Simple 0 / 1 / 2 System):</strong> An independent Judge model grades every QA answer and every matched breakdown finding on a strict 3-point scale: <strong>2 points</strong> = <em>nails it completely</em> (right location + right cause + all key details), <strong>1 point</strong> = <em>partially right</em> (core idea present, key details missing), <strong>0 points</strong> = <em>wrong, missed, or false alarm</em>. Every AI model receives <strong>two separate headline percentages (0&ndash;100%)</strong>: (1) <strong>QA Accuracy Score</strong> on the intact story, and (2) <strong>MMB Detection F1 Score</strong> (balancing how many real breakdowns it found vs. how many false alarms it raised) reported separately for Single-Pass and Agentic modes. Prototyping uses a lightweight <strong>Flash</strong> judge; the public benchmark ships with a frozen, reproducible <strong>local open-weights judge</strong> (<em>thinkingmachines/Inkling-2-Mini</em>, 26.4B Looped MoE, 3.4B active, 1M context) so anyone can reproduce exact scores offline at zero API cost.</p>
 </div>
 
 <!-- ==================== PAGE 2: WHY EACH TASK & CATEGORY MATTERS ==================== -->
@@ -872,7 +872,7 @@ def build_html(tax: dict[str, Any], fleet: dict[str, Any]) -> str:
     </tr>
     <tr>
       <td><strong>Stage 2:<br/>Public Local Release</strong></td>
-      <td class="mono">--judge-backend local<br/>--judge-base-url http://127.0.0.1:8000/v1<br/>Inkling 2 Mini / Ling-Mini-2.0 / Qwen3 / Gemma-3</td>
+      <td class="mono">--judge-backend local<br/>--judge-base-url http://127.0.0.1:8000/v1<br/>thinkingmachines/Inkling-2-Mini (26.4B Looped MoE, 3.4B active)</td>
       <td>OpenAI-compatible local inference server (<span class="mono">vLLM</span> / <span class="mono">Ollama</span> / <span class="mono">llama.cpp</span>, <span class="mono">temperature=0.0</span>, <span class="mono">seed=42</span>) with frozen open weights&mdash;zero API drift, zero per-run API cost. Because the harness feeds the judge <em>only</em> localized premise/evidence spans + ground truth + student response (not the whole 200k-token story), a compact local judge grades accurately inside a short context window. Verified on a 200-item human/senior gold panel requiring quadratic-weighted Cohen&rsquo;s <strong>&kappa; &ge; 0.80</strong>.</td>
     </tr>
   </tbody>
@@ -885,7 +885,7 @@ PYTHONPATH=. python3 -m benchmark_suite.eval_harness score-qa \
 
 PYTHONPATH=. python3 -m benchmark_suite.eval_harness score-mmb \
   --manifest benchmarks/w63_loss_function/track_b_mmb48/private_gold/mmb48_3x48_manifest.json --predictions runs/model_x_mmb.json \
-  --judge-backend local --judge-model ling-mini-2.0 --judge-base-url http://127.0.0.1:8000/v1 --out runs/w63_mmb_scores.json</pre>
+  --judge-backend local --judge-model thinkingmachines/Inkling-2-Mini --judge-base-url http://127.0.0.1:8000/v1 --out runs/w63_mmb_scores.json</pre>
 
 <!-- ==================== SECTION 8: COMPLETE 37-WORLD INVENTORY ==================== -->
 <div class="page-break"></div>
