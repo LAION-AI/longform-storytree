@@ -1,0 +1,373 @@
+{
+  "scenario_id": "kiln_tide_and_sparrow",
+  "source_series_id": "w52_kiln_tide_and_sparrow",
+  "title": "Kiln, Tide, and Sparrow: The Traded Badge",
+  "rating": "PG / All-Ages Clean Adventure",
+  "age_firewall": "strict_clean_pg",
+  "player_profile": {
+    "gender": "male",
+    "age": 14,
+    "taste_profile": "100% STRICT CLEAN PG ALL-AGES ADVENTURE: Zero sexualization, zero adult romance, zero gore, zero profanity. Tactile elemental craft-magic (bronze bell-casting, Kiln-Singing glasswork, living ironwood Root-Masonry, kelp-loom Salt-Weaving, cliff-thermal Gale-Running), warm banter, found-family loyalty, clever lateral craft-problem solving, and heartfelt moral courage.",
+    "anti_cliche_rules": "62.5% stubborn, funny, slightly clumsy 14-year-old apprentice kiln-tuner moves (bluffing lock clerks with chimney jargon, fixing roaring flues on the fly, tripping over ropes while refusing to quit), 25% [LATERAL] unexpected craft-logic twists (using salted kelp-steam to mask a barge escape, tuning a howling lock-bellows to trade for toll forgiveness, triggering a green copper-ash clearance flare), 12.5% organic [FAST-FORWARD] river-voyage and craft-training jumps."
+  },
+  "setting_summary": "A misty coastal archipelago shaped by four physical artisan guilds (Bell-Casters and Kiln-Singers, Root-Masons, Salt-Weavers, and Gale-Runners) and governed by the debt-collecting Glass-Kiln Empire of Sinterport. Starts in pre-dawn fog at stilted Brackmire Wharf right as thirteen-year-old Nori's bronze-dust sneeze wakes the buried, cracked four-alloy Season-Bell beneath Master Sula's foundry hearth while Imperial Canal-Inspector Lady Osha arrives to collect canal arrears. Strictly clean PG with zero sexualization or gore.",
+  "pc_id": "pc_taro",
+  "pc_name": "TARO",
+  "pc_concept": "Taro (14), stubborn, funny, slightly clumsy apprentice kiln-tuner at Master Sula's Brackmire Wharf foundry who keeps the brick bellows-draft steady, pockets copper filings and ginger chews, and wears a tarnished brass Outer-Marsh Apprentice Kiln-Tuner Guild Badge. Ordered by Sula to stay behind and damp the village hearth while Nori and Pema flee with the Season-Bell, he impulsively trades his prized guild badge to sneak onto an upriver Great Crestlock Dam supply barge crew, launching a five-season cross-basin adventure.",
+  "opening_player_move": "Instead of staying behind at Master Sula's foundry hearth to bank the cooling bronze crucible like she ordered, I grab my brass tuning-fork and soot-stained canvas pack, sprint down Brackmire's slick lower slipway while the harbor chains start clanking upward, and unpin my stamped brass Apprentice Kiln-Tuner Guild Badge to trade it to Bosun Grigg aboard the imperial Great Crestlock Dam supply barge The Silt-Mule so I can sneak aboard as his missing draft-boy right alongside the cabbage barge carrying Nori and Pema.",
+  "start_timestamp": "2026-10-06T05:40:00Z",
+  "canonical_rules": [
+    "STRICT CLEAN PG FIREWALL: ZERO sexualization, ZERO adult romance, ZERO graphic violence, horror trauma, or profanity; every crisis resolves through tactile craft ingenuity, humor, teamwork, civil courage, and heart.",
+    "Tactile Elemental Craft-Physics: Craft is physical labor, never effortless hand-waving. Kiln-Singers and kiln-tuners shape heat, bronze, and glass via steady breath-rhythm, draft-flues, and tuned pipes; Root-Masons coax living ironwood roots and silt with lime-compost; Salt-Weavers draw mist and calm swells on kelp-silk looms; Gale-Runners ride cliff thermals on bamboo-and-silk gliders.",
+    "The Cracked Season-Bell & Four Melted Keys: Forged jointly by all four guilds before the Empire, the Season-Bell rings three chords (Spring-Thaw, Summer-Trade, Autumn-Silt) followed by an aching hollow Winter-Still silence; its fourth bronze clapper was melted sixty years ago into four provincial floodgate keys that real river towns still depend on.",
+    "Infrastructure Debt & Ecological Causality: The Glass-Kiln Empire conquers through canal tolls and lock arrears while secretly dredging living barrier-reef coral from Shoal-Nine to produce smokeless furnace sand for Sinterport kilns, stripping wave protection and feeding catastrophic monsoon surges toward the cracking Great Crestlock Dam."
+  ],
+  "initial_entities": {
+    "pc_taro": {
+      "entity_id": "pc_taro",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "brackmire_lower_slipway",
+        "age": 14,
+        "role": "apprentice_kiln_tuner",
+        "emotional": "stubborn_reckless_loyal",
+        "carrying": "brass_tuning_fork_soot_pack_copper_filings_guild_badge",
+        "guild_badge_holder": "pc_taro"
+      }
+    },
+    "npc_nori": {
+      "entity_id": "npc_nori",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "cabbage_barge_marsh_hen",
+        "age": 13,
+        "role": "apprentice_bell_caster_and_season_bell_keeper",
+        "emotional": "fierce_flustered_determined",
+        "carrying": "wool_wrapped_season_bell_and_candied_ginger"
+      }
+    },
+    "npc_pema": {
+      "entity_id": "npc_pema",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "cabbage_barge_marsh_hen",
+        "age": 14,
+        "role": "root_mason_apprentice_and_ledger_keeper",
+        "emotional": "methodical_protective_stressed",
+        "carrying": "kelp_skin_ledger_42_turnips_brass_plumb_bob_4_coppers"
+      }
+    },
+    "npc_haru": {
+      "entity_id": "npc_haru",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "cabbage_barge_marsh_hen",
+        "age": 15,
+        "role": "runaway_sinterport_kiln_singer_glassblower",
+        "emotional": "quiet_guarded_kind",
+        "carrying": "pine_resin_clam_grit_hidden_royal_kiln_brand"
+      }
+    },
+    "npc_sula": {
+      "entity_id": "npc_sula",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "brackmire_sula_foundry",
+        "age": 68,
+        "role": "elder_bell_caster_and_nori_grandmother",
+        "emotional": "calm_dry_witted_steadfast",
+        "carrying": "spotless_bronze_casting_tongs_and_barley_teapot"
+      }
+    },
+    "npc_osha": {
+      "entity_id": "npc_osha",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "brackmire_upper_pier",
+        "age": 16,
+        "role": "imperial_canal_inspector",
+        "emotional": "crisp_curious_duty_bound",
+        "carrying": "split_pressure_gauge_brass_calipers_audit_folio"
+      }
+    },
+    "npc_tavi": {
+      "entity_id": "npc_tavi",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "brackmire_upper_pier",
+        "age": 19,
+        "role": "gale_runner_scout_and_osha_clerk",
+        "emotional": "earnest_relieved_breezy",
+        "carrying": "red_silk_tracking_kite_glider_harness_pickled_plums"
+      }
+    },
+    "npc_bosun_grigg": {
+      "entity_id": "npc_bosun_grigg",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "supply_barge_silt_mule",
+        "age": 49,
+        "role": "great_crestlock_dam_supply_barge_bosun",
+        "emotional": "gruff_short_handed_practical",
+        "carrying": "imperial_dam_cargo_manifest_and_pitch_ladle"
+      }
+    },
+    "npc_bori": {
+      "entity_id": "npc_bori",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "silt_flats_wooden_kettle",
+        "age": 62,
+        "role": "one_eyed_river_puppeteer_and_former_royal_hydraulic_tutor",
+        "emotional": "warm_mischievous_watchful",
+        "carrying": "cedar_beaver_puppets_and_pinhole_vellum_screens"
+      }
+    },
+    "obj_season_bell": {
+      "entity_id": "obj_season_bell",
+      "entity_type": "object",
+      "state": {
+        "spatial_location": "cabbage_barge_marsh_hen",
+        "holder": "npc_nori",
+        "crack_status": "hairline_two_inch_skirt_crack",
+        "active_harmonics": 3
+      }
+    },
+    "obj_taro_guild_badge": {
+      "entity_id": "obj_taro_guild_badge",
+      "entity_type": "object",
+      "state": {
+        "spatial_location": "brackmire_lower_slipway",
+        "holder": "pc_taro",
+        "stamp": "brackmire_outer_marsh_kiln_tuner_apprentice"
+      }
+    },
+    "obj_coral_sand_barrels": {
+      "entity_id": "obj_coral_sand_barrels",
+      "entity_type": "object",
+      "state": {
+        "spatial_location": "supply_barge_silt_mule",
+        "holder": "npc_bosun_grigg",
+        "label": "sinterport_smokeless_kiln_sand",
+        "true_origin": "crushed_shoal_nine_living_barrier_coral"
+      }
+    }
+  },
+  "initial_triggers": [
+    {
+      "trigger_id": "trg_cracked_season_bell_resonance",
+      "name": "The Cracked Season-Bell Harmonic & Hairline Strain",
+      "targets": [
+        "npc_nori",
+        "obj_season_bell",
+        "pc_taro"
+      ],
+      "condition_description": "Whenever the four-alloy Season-Bell is struck or sympathetically excited by tuned kiln-flues or brass forks, it sings Spring-Thaw, Summer-Trade, and Autumn-Silt before dropping into an aching Winter-Still silence; careless striking widens its hairline crack, while calm cross-craft breath-pacing steadies mist, glass, and silt.",
+      "scope_exceptions": [
+        "Fully damped when tightly wrapped in dry heavy wool and isolated from bare hull planks"
+      ],
+      "hard_invariants": [
+        "Never acts as a solitary weapon; true harmony requires cooperative craft and all four missing floodgate key tones"
+      ],
+      "intensity_driver": "Escalates whenever imperial locks, bellows-pits, or monsoon surges resonate near the bell",
+      "cooldown_or_timer_hours": null,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-06T05:30:00Z"
+    },
+    {
+      "trigger_id": "trg_traded_guild_badge_trail",
+      "name": "The Traded Brackmire Apprentice Guild Badge",
+      "targets": [
+        "pc_taro",
+        "npc_osha",
+        "npc_bosun_grigg"
+      ],
+      "condition_description": "Taro's stamped Outer-Marsh Apprentice Kiln-Tuner Guild Badge bears Brackmire Foundry's serial mark; once traded away to sneak aboard the Great Dam supply barge, any imperial lock-clerk or inspector who sees or logs that brass token can connect Taro directly to Master Sula's hearth and the missing Season-Bell.",
+      "scope_exceptions": [
+        "Safe from immediate audit while tucked inside Bosun Grigg's personal tobacco-tin or oilskin pocket"
+      ],
+      "hard_invariants": [
+        "Bosun Grigg values honest skilled flue-work over paperwork until an official Canal-Inspectorate audit forces his hand"
+      ],
+      "intensity_driver": "Tightens at every imperial checkpoint from Reedgate Lock-Station up to Great Crestlock Dam",
+      "cooldown_or_timer_hours": 48.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-06T05:40:00Z"
+    },
+    {
+      "trigger_id": "trg_smokeless_coral_sand_bloom",
+      "name": "The Smokeless Coral-Sand Reef Ledger",
+      "targets": [
+        "npc_haru",
+        "npc_osha",
+        "pc_taro"
+      ],
+      "condition_description": "Whenever the white 'smokeless furnace sand' shipped aboard Great Dam and Sinterport supply barges hits open hearth-flame or vinegar-brine, it flashes an unmistakable pale reef-lime bloom revealing that the Empire is dredging living barrier-reef coral from Shoal-Nine, feeding bigger outer-island storm surges.",
+      "scope_exceptions": [
+        "Ordinary river silica never flashes pale reef-lime or smells of baked sea-shell"
+      ],
+      "hard_invariants": [
+        "Rank-and-file kiln apprentices and barge crews are kept blind by split supply manifests"
+      ],
+      "intensity_driver": "Deepens as Taro rides Great Dam supply barges and Haru inspects lime-bloom samples",
+      "cooldown_or_timer_hours": null,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-06T05:40:00Z"
+    },
+    {
+      "trigger_id": "trg_bori_pinhole_dam_clock",
+      "name": "Master Bori's Pinhole Spillway Stress Clock",
+      "targets": [
+        "npc_bori",
+        "npc_osha",
+        "pc_taro"
+      ],
+      "condition_description": "Trapped river silt builds silent shear stress against the lower spillway of the Great Crestlock Dam every monsoon week; Master Bori embeds backlit pinhole hydraulic diagrams inside his comic beaver shadow-play screens to warn honest engineers without triggering a panic.",
+      "scope_exceptions": [
+        "Invisible in plain daylight; only readable when backlit by an oil-lantern or kiln-glow at close range"
+      ],
+      "hard_invariants": [
+        "Bori never treats teenagers as chess pieces; he reveals the math and lets them choose their own road"
+      ],
+      "intensity_driver": "Ticks forward with every autumn squall and every silt-heavy lock cycle across Seasons 1 to 5",
+      "cooldown_or_timer_hours": 72.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-06T05:40:00Z"
+    },
+    {
+      "trigger_id": "trg_osha_paper_sparrow_conscience",
+      "name": "Lady Osha's Paper-Sparrow Conscience Threshold",
+      "targets": [
+        "npc_osha",
+        "npc_tavi"
+      ],
+      "condition_description": "Whenever imperial canal decrees visibly injure honest craft communities or clash with Lady Osha's own exact water-table measurements, she unconsciously folds tax writs into crisp paper sparrows and chooses lawful fairness over cruelty.",
+      "scope_exceptions": [
+        "She will never falsify a true hydraulic measurement or ignore genuine engineering safety hazards"
+      ],
+      "hard_invariants": [
+        "Osha begins Season 1 sincerely believing imperial aqueducts protect the realm from famine, never as a cartoon villain"
+      ],
+      "intensity_driver": "Builds each time she encounters honest artisan skill, Master Bori's clues, or her father's cold tariff math",
+      "cooldown_or_timer_hours": null,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-06T05:40:00Z"
+    }
+  ],
+  "initial_knowledge": {
+    "npc_sula": {
+      "knows": [
+        "The Season-Bell was woken by Nori's sneeze and carried out the back reed-hatch by Nori and Pema",
+        "She ordered Taro to stay behind and damp the bronze crucible safely while she pours tea for Lady Osha",
+        "The bell's fourth clapper was melted sixty years ago into four provincial floodgate keys"
+      ],
+      "falsely_believes": [
+        "Taro is dutifully shoveling cold ash onto the foundry hearth behind the brick chimney"
+      ],
+      "hides": [
+        "She expects Lady Osha's conscience will eventually fracture once she sees the real delta math"
+      ],
+      "must_not_know": [
+        "Taro just ran for the lower slipway to trade his brass guild badge for a bunk on a Great Dam supply barge"
+      ]
+    },
+    "npc_nori": {
+      "knows": [
+        "She and Pema just stowed away with the Season-Bell aboard Master Korr's cabbage barge The Marsh Hen",
+        "A quiet runaway glassblower named Haru is hiding beneath the same tarpaulin and sealed Korr's cracked stern lamp"
+      ],
+      "falsely_believes": [
+        "Taro stayed behind safely in Brackmire to guard Grandmother Sula's kiln"
+      ],
+      "hides": [
+        "She feels guilty that her tin-flux sneeze woke the bell during an audit"
+      ],
+      "must_not_know": [
+        "Haru carries a royal Sinterport cliff-kiln brand on his forearm",
+        "Taro is about to sneak onto the imperial Great Dam supply barge right next to them"
+      ]
+    },
+    "npc_pema": {
+      "knows": [
+        "Page One of his kelp-skin ledger lists 42 turnips, 2 coils of root-twine, 4 copper pennies, and 1 borrowed oar",
+        "Reedgate Lock-Station holds the nearest district brass lock-register listing old bronze floodgate keys"
+      ],
+      "falsely_believes": [
+        "Taro is safely watching Brackmire's hearth while he keeps Nori fed and solvent"
+      ],
+      "hides": [
+        "He is terrified they will run out of toll money before clearing Reedgate"
+      ],
+      "must_not_know": [
+        "Taro is about to trade away his guild badge and board an imperial dam supply vessel"
+      ]
+    },
+    "npc_haru": {
+      "knows": [
+        "He fled Sinterport's third cliff-terrace royal glassworks to refuse blowing rigged thin levee gauges",
+        "Nori's wool bundle holds resonant four-alloy bronze"
+      ],
+      "falsely_believes": [
+        "Sinterport's new smokeless furnace sand is merely filtered river quartz"
+      ],
+      "hides": [
+        "The brass royal kiln-brand stamped inside his left forearm"
+      ],
+      "must_not_know": [
+        "The imperial supply barge loading next door carries crushed barrier-reef coral"
+      ]
+    },
+    "npc_osha": {
+      "knows": [
+        "An unregistered four-alloy bronze bell parted her Sinterport glass pressure gauge along a clean third-order harmonic node and parted half a mile of coastal fog",
+        "The bell vanished through Sula's rear reed-hatch and a cabbage barge cleared the harbor chain with a suddenly mended stern lamp"
+      ],
+      "falsely_believes": [
+        "Her father Lord-Warden Kaso's hydraulic math protects all delta basins fairly",
+        "Only Master Sula's two foundry apprentices fled Brackmire Wharf"
+      ],
+      "hides": [
+        "She folded a tiny paper sparrow from an arrears notice beside Sula's teapot"
+      ],
+      "must_not_know": [
+        "A third apprentice named Taro is boarding Bosun Grigg's Great Dam supply barge right beneath her harbor watch",
+        "Her old tutor Master Bori is moored two bends upriver in the Silt-Flats"
+      ]
+    },
+    "npc_bosun_grigg": {
+      "knows": [
+        "His Great Crestlock Dam supply barge The Silt-Mule is behind schedule because his regular flue-boy caught marsh-fever at dawn",
+        "His sealed barrels of white smokeless sand carry priority imperial transit seals through Reedgate Lock"
+      ],
+      "falsely_believes": [
+        "The soot-smudged kid waving a stamped brass kiln-tuner badge on the slipway is just an eager out-of-work marsh hand looking for steady river wages"
+      ],
+      "hides": [
+        "He hates waiting on pompous lock-clerks and will gladly bend hiring paperwork for a kid who can keep a pitch-flue drawing straight"
+      ],
+      "must_not_know": [
+        "Taro is fleeing Master Sula's audited foundry and helping the kids hiding on Master Korr's cabbage barge"
+      ]
+    },
+    "npc_bori": {
+      "knows": [
+        "Trapped river silt is creating widening shear fractures along the Great Crestlock Dam's lower spillway",
+        "Autumn squalls have grown sharper for three consecutive years"
+      ],
+      "falsely_believes": [
+        "Today will be an ordinary quiet puppet-rehearsal morning in the Silt-Flats reed cove"
+      ],
+      "hides": [
+        "His cedar beaver shadow-play screens carry backlit pinhole stress blueprints of the Great Crestlock Dam"
+      ],
+      "must_not_know": [
+        "Four young artisans and his former pupil Lady Osha are all converging toward his moored barge by dusk"
+      ]
+    }
+  }
+}

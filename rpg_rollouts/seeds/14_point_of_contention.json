@@ -1,0 +1,145 @@
+{
+  "scenario_id": "point_of_contention_rpg",
+  "source_series_id": "w56_point_of_contention",
+  "title": "Point of Contention: Provision Nine",
+  "rating": "Clean TV-14 Prestige Political Sci-Fi Thriller",
+  "age_firewall": "clean_tv14",
+  "player_profile": {
+    "gender": "male",
+    "age": 42,
+    "taste_profile": "Clean TV-14 sophisticated diplomatic space-station thriller (zero explicit or soft-porn erotica, zero minor sexualization, zero gratuitous gore). Razor-sharp parliamentary intrigue, layered characters who rarely say what they mean, hidden nine-generation treaties, covert intelligence ops, forensic legal traps, and grounded clean adult relationships.",
+    "anti_cliche_rules": "62.5% shrewd Accra maritime barrister and licensed diplomatic liar moves, 25% [LATERAL] unexpected political and procedural gambits (starting before the opening Assembly vote by cutting an off-the-record canary-trap side-deal with Factor Numa-Drel to see who in the chamber flinches over Bram-Vesh), 12.5% organic [FAST-FORWARD] jumps across courier-buoy windows, quarantine panels, and covert embassy corridors."
+  },
+  "setting_summary": "Contention Station (2148): a creaking, riveted wartime orbital drydock welded into a neutral five-species postwar diplomatic and admiralty bankruptcy hub. Key decks include fluorescent Tribunal Hall Four on the Welded Spine, the octagonal Emergency Assembly Chamber, pressurized Embassy Tier One (Korrathi Embassy Parlor, Neshim Ledger Rotunda), the humid acoustic-silk Tier-Two Saelen Tea Galleries, the underfunded Municipal Quarantine Clinic (Quarantine Annex B), Docking Bay Two, and the sweltering Remnant Compact Smelter Apron fusion refineries. Strictly clean TV-14 institutional political drama.",
+  "pc_id": "pc_osei",
+  "pc_name": "OSEI",
+  "pc_concept": "Attorney Martin Osei (42), a cynical, razor-witted Accra maritime and admiralty litigator blacklisted from Earth's corporate bar after exposing a salvage-insurance fraud, now retained by the truth-bound Saelen Consensus under Treaty Provision Nine as Envoy Tala-Rhen's licensed diplomatic liar. Minutes after derelict wartime hospital barge Meridian-Six pings Contention Station from an eleven-year Bram-Vesh drift, Osei intercepts Factor Numa-Drel outside the Emergency Assembly doors before Governor Al-Mansoor's opening vote to plant a covert underwriter-disclosure side-deal and watch who in the chamber starts sweating.",
+  "opening_player_move": "Ten minutes before Governor Al-Mansoor calls the Emergency Assembly to order, I step smoothly into Factor Numa-Drel's path beneath the bronze arch outside the brass chamber doors, crack open my peppermint tin with a crisp click, and offer an off-the-record side-deal: the Saelen Consensus will quietly second the Seventh Ledger's Nine-Generation Salvage Continuity lien on Meridian-Six during the opening vote, in exchange for a six-percent Tier-Two warehousing rebate and one tiny procedural rider naming every original underwriter of the eleven-year-old Bram-Vesh Logistics Pool.",
+  "start_timestamp": "2148-03-14T11:25:00Z",
+  "canonical_rules": [
+    "CLEAN TV-14 CONTENT POLICY: Strictly sophisticated political sci-fi drama. Zero explicit or soft-porn erotica, zero minor sexualization, zero gratuitous gore. Power operates through admiralty injunctions, quarantine holds, blood panels, refinery coolant valves, nine-generation credit liens, and razor-sharp corridor negotiation.",
+    "No Instant FTL Comms: Courier vessels and buoy-relays impose 4 to 6 days of round-trip diplomatic lag from home capitals (Earth Directorate, Korrathi High Regency, Saelen River-Terraces, Neshim Guilds, Orlun Worlds), making local rulings on Contention Station irreversible faits accomplis.",
+    "Saelen Neurological Honesty (Treaty Provision Nine): Saelen vocal cords and empathic bio-fields trigger acute autonomic distress if they utter an intentional falsehood in their native tongue. Envoy Tala-Rhen legally retains licensed human barrister Martin Osei to voice strategic fictions, guiding him silently through three-beat pauses and micro-shifts of her porcelain teacup.",
+    "Neshim Nine-Generation Ledger Law: Ancestral credit contracts remain legally transferable and foreclosable across centuries; Numa-Drel delivers bankruptcy notices with genuine courtesy and handwritten condolence cards.",
+    "Station Material Scarcity & Korrathi Secrecy: Remnant Compact fusion refineries in the Smelter Apron supply station power and coolant (any sustained slowdown threatens life support in 72 hours), while Korrathi imperial legitimacy depends on hiding an accelerating generational fertility collapse."
+  ],
+  "initial_entities": {
+    "pc_osei": {"entity_id": "pc_osei", "entity_type": "person_or_agent", "state": {"location": "loc_welded_spine_alcove", "age": 42, "faction": "Saelen Consensus (Retained Human Counsel)", "emotional": "cynical_alert_scheming", "holding": "battered_leather_briefcase_peppermint_tin_crossword"}},
+    "npc_tala_rhen": {"entity_id": "npc_tala_rhen", "entity_type": "person_or_agent", "state": {"location": "loc_welded_spine_alcove", "age": 41, "faction": "Saelen Consensus", "role": "empathic_saelen_envoy", "emotional": "still_calculating_guarded", "attire": "layered_dove_grey_acoustic_silk"}},
+    "npc_numa_drel": {"entity_id": "npc_numa_drel", "entity_type": "person_or_agent", "state": {"location": "loc_welded_spine_alcove", "age": 61, "faction": "Neshim Seventh Ledger Guilds", "role": "senior_arbiter_seventh_ledger", "emotional": "silky_courteous_vigilant", "sleeve_chimes": "tuned_brass_abacus_cuffs"}},
+    "npc_daria": {"entity_id": "npc_daria", "entity_type": "person_or_agent", "state": {"location": "loc_emergency_assembly_chamber", "age": 49, "faction": "Human Directorate (Station Administration)", "role": "station_governor_former_prosecutor", "emotional": "disciplined_shaken_controlled", "carrying": "sharpened_red_pencil_chipped_lapis_cufflink"}},
+    "npc_brek": {"entity_id": "npc_brek", "entity_type": "person_or_agent", "state": {"location": "loc_tier_one_promenade", "age": 56, "faction": "Korrathi Empire", "role": "senior_envoy_secret_dissident_patron", "emotional": "theatrically_drunk_mask_over_razor_focus", "carrying": "ivory_cane_cream_seating_card_codicil_214b"}},
+    "npc_orak_tesh": {"entity_id": "npc_orak_tesh", "entity_type": "person_or_agent", "state": {"location": "loc_emergency_assembly_chamber", "age": 36, "faction": "Korrathi Empire", "role": "junior_imperial_attache", "emotional": "rigid_indignant_suspicious", "carrying": "leather_regency_watch_log"}},
+    "npc_grah": {"entity_id": "npc_grah", "entity_type": "person_or_agent", "state": {"location": "loc_emergency_assembly_chamber", "age": 54, "faction": "Remnant Compact (Orlun Worlds)", "role": "unionist_delegate_refinery_chief", "emotional": "combative_protective_watchful", "carrying": "tarnished_brass_pressure_valve_chicory_mug"}},
+    "npc_lindqvist": {"entity_id": "npc_lindqvist", "entity_type": "person_or_agent", "state": {"location": "loc_docking_bay_two", "age": 46, "faction": "Human Directorate (Contention Security)", "role": "station_chief_of_security", "emotional": "steady_procedural_protective", "carrying": "laminated_coffee_clipboard_mechanical_watch"}},
+    "npc_natarajan": {"entity_id": "npc_natarajan", "entity_type": "person_or_agent", "state": {"location": "loc_municipal_clinic", "age": 44, "faction": "Contention Municipal Clinic", "role": "chief_medical_officer_xenopathologist", "emotional": "overworked_sardonic_exact", "carrying": "fountain_pen_brass_cardamom_tin"}},
+    "npc_kowalski": {"entity_id": "npc_kowalski", "entity_type": "person_or_agent", "state": {"location": "obj_meridian_six_false_bulkhead", "age": 34, "faction": "Human Directorate (Former Naval Signals Clerk)", "role": "undocumented_bram_vesh_cryo_survivor", "emotional": "deep_stasis_34bpm", "carrying": "encrypted_mastoid_optical_cipher_10sec_tareq_audio"}},
+    "npc_halvorsen": {"entity_id": "npc_halvorsen", "entity_type": "person_or_agent", "state": {"location": "loc_earth_geneva_civic_stability_hq", "age": 42, "faction": "Human Directorate (Office of Civic Stability)", "role": "deputy_compliance_inspector", "emotional": "serene_methodical_predatory", "carrying": "chamomile_thermos_wrapped_lemon_drops"}},
+    "obj_meridian_six": {"entity_id": "obj_meridian_six", "entity_type": "object", "state": {"spatial_location": "approach_vector_nine_3km_off_bay_two", "logged_pods": 42, "actual_thermal_draws": 43, "stasis_power_pct": 9, "hours_to_failure": 30}}
+  },
+  "initial_triggers": [
+    {
+      "trigger_id": "trg_bram_vesh_canary_trap",
+      "name": "Bram-Vesh Underwriter Canary Trap",
+      "targets": ["npc_numa_drel", "npc_daria", "npc_brek"],
+      "condition_description": "Osei's off-the-record pre-vote side-deal embeds a mandatory underwriter-disclosure rider naming the eleven-year-old Bram-Vesh Logistics Pool inside the Seventh Ledger's Meridian-Six lien. Any formal or whispered mention of those shell underwriters forces defensive tells across Numa-Drel, Daria, and Brek, revealing who inside the Chamber is already lying.",
+      "scope_exceptions": ["Numa-Drel never drops verbal courtesy; tells manifest strictly through brass cuff-chime silences and rebate shifts"],
+      "hard_invariants": ["Neshim commercial shell brokers genuinely financed the freighter linked to the Bram-Vesh detonation", "Tareq Al-Mansoor signed the Bram-Vesh peace accord 22 seconds before friendly-coded charges blew the dome"],
+      "intensity_driver": "Escalates every time an embassy demands custody of Meridian-Six or probes Osei's fee schedule",
+      "cooldown_or_timer_hours": 18.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2148-03-14T11:25:00Z"
+    },
+    {
+      "trigger_id": "trg_meridian_six_stasis_clock",
+      "name": "Meridian-Six Cryo-Bus and 43rd Draw",
+      "targets": ["npc_daria", "npc_natarajan", "npc_lindqvist", "npc_kowalski"],
+      "condition_description": "Derelict hospital barge Meridian-Six holds 42 logged five-species cryo-pods at 9% stasis reserve (under 30 hours to regulator failure) plus a 43rd unlogged naval pod welded behind Aft Plate Four containing Corporal Tomasz Kowalski. Once umbilical power connects, the 43-vs-42 power draw creates an auditable footprint.",
+      "scope_exceptions": ["Stabilizing the bus at Bay Two halts physical pod death but does not erase the umbilical meter log"],
+      "hard_invariants": ["Kowalski's mastoid implant holds 10 unencrypted seconds of Tareq Al-Mansoor's voice plus a 98% dual-key encrypted payload"],
+      "intensity_driver": "Spikes as docking approaches 17:00 and sharpens further once quarantine intake opens",
+      "cooldown_or_timer_hours": 30.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2148-03-14T11:25:00Z"
+    },
+    {
+      "trigger_id": "trg_empty_cradle_blood_panel",
+      "name": "Korrathi Chromosomal Collapse Panel",
+      "targets": ["npc_brek", "npc_natarajan", "npc_numa_drel", "npc_orak_tesh"],
+      "condition_description": "Mandatory Station Health Code 6 quarantine blood panels run by Dr. Priya Natarajan on Korrathi embassy guards at Bay Two flag an impossible generational chromosomal drop-off. Brek must impound the clinic record without alerting purist attaché Orak-Tesh, while Numa-Drel quietly consolidates distressed Korrathi sovereign bonds to trade for Saelen biomedical archives.",
+      "scope_exceptions": ["Orak-Tesh remains completely ignorant of Korrathi demographic collapse unless explicitly shown verified clinical proof"],
+      "hard_invariants": ["Dr. Natarajan will never destroy every copy of truthful clinical data", "Brek secretly funds Orlun refinery dissidents to preserve a survival bridge"],
+      "intensity_driver": "Triggers upon Bay Two quarantine exposure and sharpens whenever Neshim bond offers surface",
+      "cooldown_or_timer_hours": 24.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2148-03-14T11:25:00Z"
+    },
+    {
+      "trigger_id": "trg_saelen_truth_bound_protocol",
+      "name": "Saelen Neurological Honesty and Teacup Code",
+      "targets": ["npc_tala_rhen", "pc_osei"],
+      "condition_description": "Envoy Tala-Rhen suffers acute autonomic distress if she utters an intentional falsehood in her native tongue. She relies on Treaty Provision Nine barrister Martin Osei to voice strategic fictions, guiding him silently with three-beat silences and exact shifts of her porcelain teacup handle.",
+      "scope_exceptions": ["Does not prevent Tala-Rhen from withholding truth silently or speaking stark unmediated truth when stakes turn mortal"],
+      "hard_invariants": ["Tala-Rhen served as a junior acoustic harmonist near the Bram-Vesh delegation eleven years ago and knows the official verdict masked a deeper betrayal"],
+      "intensity_driver": "Tightens whenever Osei improvises beyond his written retainer or draws Numa-Drel's scrutiny",
+      "cooldown_or_timer_hours": null,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2148-03-14T11:25:00Z"
+    },
+    {
+      "trigger_id": "trg_civic_stability_courier_lag",
+      "name": "Courier Buoy Lag and Civic Stability Escalation",
+      "targets": ["npc_halvorsen", "npc_daria", "npc_grah"],
+      "condition_description": "Because no instant FTL comms exist, the 21:00 Directorate mail packet creates a six-day fait-accompli window. Any anomalous Bram-Vesh or 43-draw telemetry leaving on the courier buoy activates Earth's Office of Civic Stability (Inspector Miriam Halvorsen) and quiet pressure on Daria's brother Nabil in Alexandria, while Delegate Tovin Grah holds a 72-hour Smelter Apron coolant slowdown as counter-leverage.",
+      "scope_exceptions": ["Station-level actions completed before courier departure lock in as irreversible local facts"],
+      "hard_invariants": ["Directorate courier round-trip is 6 days; Korrathi and Saelen 10 days; Neshim 4 days", "Grah refuses to let civilian cryo-refugees die on his watch"],
+      "intensity_driver": "Ticks down toward the 21:00 courier buoy launch and accelerates once Meridian-Six logs sync",
+      "cooldown_or_timer_hours": 72.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2148-03-14T11:25:00Z"
+    }
+  ],
+  "initial_knowledge": {
+    "pc_osei": {
+      "knows": ["Governor Al-Mansoor just dismissed his Berth Six tugboat demurrage petition in Tribunal Hall Four", "Hospital Transport Meridian-Six just pinged from an eleven-year Bram-Vesh drift with 42 logged pods and 9% stasis reserve", "Envoy Tala-Rhen's shoulders stiffened for one exact breath when Meridian-Six's registry came over the intercom"],
+      "falsely_believes": ["Meridian-Six is mainly an inflated maritime salvage dispute with a few buried war-profiteering receipts"],
+      "hides": ["He is using the Seventh Ledger side-deal as a deliberate courtroom canary trap to expose who is panicked about Bram-Vesh"],
+      "must_not_know": ["A 43rd unlogged cryo-pod holding Corporal Tomasz Kowalski is welded behind Aft Plate Four", "Korrathi society faces secret biological extinction", "Lord Brek's drunken fop persona is tactical cover"]
+    },
+    "npc_tala_rhen": {
+      "knows": ["She stood as a junior acoustic harmonist near the Bram-Vesh table eleven years ago and heard emotional discord proving the official narrative lied", "Numa-Drel has been quietly probing Saelen biomedical archive pricing"],
+      "falsely_believes": ["Osei only noticed her reaction to Meridian-Six as a fee-negotiation opportunity"],
+      "hides": ["How isolated she already is from faction brokers on the Saelen home council"],
+      "must_not_know": ["Tomasz Kowalski is physically alive inside Meridian-Six"]
+    },
+    "npc_numa_drel": {
+      "knows": ["The Seventh Ledger underwrote Meridian-Six through the Bram-Vesh Logistics Pool and holds a Nine-Generation Salvage Continuity claim", "Certain Neshim merchant dynasties touched the commercial shell freighter tied to Bram-Vesh", "The Seventh Ledger already holds 40% of distressed Korrathi provincial treasury debt"],
+      "falsely_believes": ["Martin Osei is a cheap mercenary barrister who only tracks Saelen cargo rebates"],
+      "hides": ["Their active plan to bundle Korrathi debt against locked Saelen biomedical archives"],
+      "must_not_know": ["Corporal Tomasz Kowalski survived inside a false bulkhead with optical proof"]
+    },
+    "npc_daria": {
+      "knows": ["Her husband Tareq Al-Mansoor died at the Bram-Vesh summit eleven years ago", "Meridian-Six was officially logged vaporized forty minutes after the detonation"],
+      "falsely_believes": ["Her postwar convictions of three Korrathi fleet captains rested on authentic signals logs"],
+      "hides": ["Deep personal shock at seeing Meridian-Six return alive"],
+      "must_not_know": ["Tareq's dying voice sits unencrypted on a survivor's optical buffer aboard Meridian-Six", "Osei is cutting a canary-trap side-deal with Numa-Drel outside the Assembly doors"]
+    },
+    "npc_brek": {
+      "knows": ["Korrathi generational fertility is collapsing toward extinction", "Armistice Codicil 214-B overrides both Neshim salvage liens and Korrathi military remand when stasis falls below 15%", "He secretly routes logistical aid to Orlun refinery dissidents beneath Orak-Tesh's nose"],
+      "falsely_believes": ["No one on Tier One realizes his drunken exile act is staged"],
+      "hides": ["His cream seating card bearing Codicil 214-B inside his brocade cuff"],
+      "must_not_know": ["Dr. Natarajan's quarantine blood panels at Bay Two will expose Korrathi chromosomal collapse within 24 hours"]
+    },
+    "npc_grah": {
+      "knows": ["Nine pods on Meridian-Six carry Orlun smelter tags from occupation camps Korrathi courts claimed were empty", "A routine 72-hour coolant manifold sweep in the Smelter Apron can bring Tier One to its knees without firing a shot"],
+      "falsely_believes": ["All Korrathi aristocrats including Brek view Orlun workers as runaway property"],
+      "hides": ["The identities of the anonymous black-market runners supplying his refinery machinists with spare seals"],
+      "must_not_know": ["Lord Brek is his secret benefactor"]
+    }
+  }
+}

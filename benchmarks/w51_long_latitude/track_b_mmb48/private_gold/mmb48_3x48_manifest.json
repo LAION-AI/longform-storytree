@@ -1,0 +1,3542 @@
+{
+  "story_id": "w51_long_latitude",
+  "clean_gold_sha256": "d55bc8c37a4bc2e24732a099bf59a637ffc024c6c13941d6e714e4b5dfb1465d",
+  "items": [
+    {
+      "item_id": "w51_F01_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F01",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Twenty years ago I still had a daughter!"
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Her name is Nessa. She drowned at the third sluice when she was seven."
+        }
+      ],
+      "violated_invariant": "Ilya Drobny does not reveal his deceased daughter's name ('Nessa') until after he cranks the copper acoustic foil, yet Captain Mateo addresses her by name beforehand with no badge, manifest, or prior introduction.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Third question, Mr. Drobny. Tell the magistrate what is stamped on sheet four. Not what you fear. What the needle actually reads.",
+        "corrupted_substring": "Third question, Mr. Drobny. Tell the magistrate what is stamped on sheet four about Nessa. Not what you fear. What the needle actually reads."
+      }
+    },
+    {
+      "item_id": "w51_F01_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F01",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "This is Kalen-Vey, Marisol's partner of eleven years."
+        }
+      ],
+      "violated_invariant": "Elder Sola-Nai does not introduce Marisol Vega's Oru-Nai partner Kalen-Vey until later in the entry-walkway greeting, yet Mateo casually names Kalen-Vey in his opening sentence before any introduction.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Thank you for hosting the hearing inside the hospice wing rather than forcing Engineer Vega aboard our deck.",
+        "corrupted_substring": "Thank you for hosting the hearing inside the hospice wing rather than forcing Engineer Vega and Kalen-Vey aboard our deck."
+      }
+    },
+    {
+      "item_id": "w51_F01_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F01",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Meridian survey vessel, you are fourteen hundred kilometers off the chartered lane and your starboard slip-coil is singing flat."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Oskar Lindholm. Retired cartographic archivist, Third Desk, formerly of the Founding Registry."
+        }
+      ],
+      "violated_invariant": "The elderly buoy keeper never states his name over the radio hail and only introduces himself as Oskar Lindholm after Mateo speaks, yet Mateo immediately greets him as 'Mr. Lindholm' upon climbing into the turret.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Captain Mateo Alvarez-Kowalski, CSV Pelagic. Meridian Compact Reparations and Survey Service.",
+        "corrupted_substring": "Captain Mateo Alvarez-Kowalski, CSV Pelagic, Mr. Lindholm. Meridian Compact Reparations and Survey Service."
+      }
+    },
+    {
+      "item_id": "w51_F02_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F02",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Proctor Savraq. My elder sister."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Your sister. You never logged a kinship disclosure on your observer credentials."
+        }
+      ],
+      "violated_invariant": "Commander Daroq keeps his familial relationship to Bastion Korr-Dal's Proctor Savraq undisclosed until he confesses it to Yael in Ep 4's airlock vestibule, yet Yael refers to 'your sister Proctor Savraq' during their Ep 3 storm-lock conversation.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Then Bastion Korr-Dal already has your signature certifying that Meridian ships are legally sanctioning human-Oru-Nai Braiding.",
+        "corrupted_substring": "Then your sister Proctor Savraq already has your signature certifying that Meridian ships are legally sanctioning human-Oru-Nai Braiding."
+      }
+    },
+    {
+      "item_id": "w51_F02_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F02",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Official Compact navigation holo lists four point two light-years of pure vacuum dust right across those coordinates. Sector 14-Null."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "People called the Neshari."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "They did not leave a single listening probe inside Nesh-Bight's orbit."
+        }
+      ],
+      "violated_invariant": "At Shoal-Port Nine in Ep 3 the crew knows the erased binary only by its masked cartographic designation 'Sector 14-Null' and does not learn the system's true name 'Nesh-Bight' until Oskar Lindholm reveals it in Ep 4, yet Renjiro casually calls it 'Nesh-Bight' in Ep 3.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "If a low-fuel freighter cuts through Sector 14-Null trusting Compact digital charts, they will hit an unmapped binary gravity well completely blind.",
+        "corrupted_substring": "If a low-fuel freighter cuts through Nesh-Bight trusting Compact digital charts, they will hit an unmapped binary gravity well completely blind."
+      }
+    },
+    {
+      "item_id": "w51_F02_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F02",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "I stood three feet from him when he addressed the Proctor of Bastion Korr-Dal as Senhora Renata. Dr. Ben-Ami's translation was admirable. My sister knows little of antique Lisbon harbor law, so she heard a courtesy metaphor."
+        }
+      ],
+      "violated_invariant": "Yael disguises Mateo's drift slip ('Senhora Renata') as an antique Lisbon harbor bailiff's citation and Daroq later confirms Savraq took it purely as a courtesy metaphor, yet Savraq immediately penetrates the disguise and identifies 'Senhora Renata' as Mateo's late wife.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Quaint phrasing, Doctor, yet clear enough. Still, an antique tide rule does not answer why Nai-Keth has gone quiet for thirty-eight minutes.",
+        "corrupted_substring": "Quaint phrasing, Doctor, though calling me by your captain's late wife's name does not answer why Nai-Keth has gone quiet for thirty-eight minutes."
+      }
+    },
+    {
+      "item_id": "w51_F03_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F03",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Marisol Vega. Fifty-eight. Thirty-eight years welding deep-core pressure bulkheads for Pan-Meridian Extraction."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "The subject is Sovari citizen Scholar Torren of Clan Veth, age sixty-one, currently sheltered aboard the Oru-Nai orbital clinic at Nai-Keth."
+        }
+      ],
+      "violated_invariant": "Yael conflates two distinct Nai-Keth petitioners, 58-year-old Meridian rig welder Marisol Vega (Ep 2) and 61-year-old Sovari widower Scholar Torren (Ep 5), merging Marisol's age and profession onto Torren.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Fourteen dead in three days over a sixty-one-year-old widower who wanted to keep his wife's lullabies alive.",
+        "corrupted_substring": "Fourteen dead in three days over a fifty-eight-year-old deep-core rig welder who wanted to keep his wife's lullabies alive."
+      }
+    },
+    {
+      "item_id": "w51_F03_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F03",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "They have detained the sender: a retired municipal engraver named Ilya Drobny."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Oskar's papery fingers close gently over Tamsin-4's hand, pressing the warm wax-sealed prism into her palm."
+        }
+      ],
+      "violated_invariant": "Tamsin-4 conflates Terebinth engraver Ilya Drobny (Ep 1) with Sector 14-Null lighthouse archivist Oskar Lindholm (Ep 4), attributing the Nesh-Bight wax micro-prism to Ilya Drobny.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Oskar gave me this wax prism because he believed our ship remembers how to knock before breaking a door. What do we do when four hundred strangers are falling through the doorframe?",
+        "corrupted_substring": "Ilya Drobny gave me this wax prism on the lighthouse buoy because he believed our ship remembers how to knock before breaking a door. What do we do when four hundred strangers are falling through the doorframe?"
+      }
+    },
+    {
+      "item_id": "w51_F03_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F03",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "CSV Pelagic certifies your municipal protocol compliant and will not interfere with your bells, your cisterns, or your valley laws."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Your noble weather machine kept everyone dry by quietly rigging eighty percent of outward tickets for forty years."
+        }
+      ],
+      "violated_invariant": "Mateo conflates sunlit Terebinth (Ep 1, voluntary taper-enzyme plebiscite) with storm-locked Shoal-Port Nine (Ep 3, Tide-Warden lottery rigging), attributing Terebinth's enzyme vote to Shoal-Port Nine.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "And I am not mocking those mothers, Celeste. I ruled in Terebinth's favor when a free, sunlit town voted to drink the enzyme themselves.",
+        "corrupted_substring": "And I am not mocking those mothers, Celeste. I ruled in Shoal-Port Nine's favor when a free, sunlit town voted to drink the enzyme themselves."
+      }
+    },
+    {
+      "item_id": "w51_F04_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "My wife begged me. She says she wants her husband back before we are too old to walk the orchard together. So I promised her I will drink."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "In three days, Captain, I will wake up in a clean white bed, kiss my wife's hand, and walk past the third sluice without feeling my chest cave in."
+        }
+      ],
+      "violated_invariant": "Ilya Drobny explicitly committed to taking Terebinth's Vicennial Winnowing three days after Ep 1 (Day 3.0), yet by Day 22.0 in Ep 6 Tamsin-4 speaks as though he refused the Winnowing and is still hiding from it on Terebinth.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "It erased the names of drowned children on Terebinth, Envoy. Ilya Drobny had to stamp his daughter onto thin copper foil with an engraving needle so he would still recognize her grave after the bells stopped ringing.",
+        "corrupted_substring": "It erased the names of drowned children on Terebinth, Envoy, and Ilya Drobny is still hiding out in the orchards refusing the Winnowing bells just so he can recognize his daughter's grave."
+      }
+    },
+    {
+      "item_id": "w51_F04_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "By Oath-Vesper writ, sealed under the authority of the Border Synod, Commander Daroq is relieved of observer station aboard CSV Pelagic effective this bell. You will transfer to boarding frigate Vesper-Iron and assume bridge command within the hour, brother."
+        }
+      ],
+      "violated_invariant": "Proctor Savraq formally relieved Daroq of his Pelagic observer role in Ep 7 and put him in command of frigate Vesper-Iron, yet Sovari Jurist Vessar in Ep 8 treats Daroq as still serving as Pelagic's onboard treaty observer.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Your own Commander Daroq confirms three separate picket intercepts, Captain Alvarez-Kowalski. While you lecture us on verbs and grief, your Envoy Osei brings Terebinth's erasing-water to our wounded prisoners.",
+        "corrupted_substring": "While Commander Daroq still sits as your assigned treaty observer aboard Pelagic's cork deck, Captain Alvarez-Kowalski, your Envoy Osei brings Terebinth's erasing-water to our wounded prisoners."
+      }
+    },
+    {
+      "item_id": "w51_F04_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Old waiver purged. New fitness audit filed openly on Compact registry: Captain Alvarez-Kowalski cleared for full command, with dual-key manual helm verification shared permanently with Lieutenant Sato."
+        }
+      ],
+      "violated_invariant": "Dr. Solberg formally purged the seven-day conditional waiver after Mateo's stabilization surgery and filed an open full-command fitness audit, yet minutes later on the bridge Solberg treats the purged seven-day waiver as still active and about to expire.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Your vitals are steady, Captain. Keep your tea warm, sleep six hours in every twenty-four, and let Lieutenant Sato do the heavy steering.",
+        "corrupted_substring": "Your vitals are steady, Captain, though remember my seven-day conditional waiver still expires mid-transit unless we file another latency exception."
+      }
+    },
+    {
+      "item_id": "w51_F05_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F05",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "With unhurried, unmistakable deliberation, Daroq reaches across the yellowed pages and rests the back of his calloused knuckles gently against her fingers."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "As his hand clears the brass handle, the backs of his fingers brush once, lightly and deliberately, against hers."
+        }
+      ],
+      "violated_invariant": "Across Ep 1 through Ep 5 Yael and Daroq built deep personal intimacy, held hands through Shoal-Port's storm-lock, and shared family grief, yet in Ep 6 Daroq tells Yael they have scarcely exchanged a civil word outside formal hearings.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "No. I have merely learned that a chaotic woman with ink on her thumb can read an Uncut Debt without flinching.",
+        "corrupted_substring": "No. We have scarcely exchanged a civil word outside formal arbitration hearings these three weeks, Yael, so my sister has nothing to fear."
+      }
+    },
+    {
+      "item_id": "w51_F05_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F05",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "I turned four extra copper fins on the old man's lathe. Bolt them onto your baffles tonight, Tamsin, or I am disconnecting your lemon lamps."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Turn yourself into a smoked museum paperweight because some idiot in a Meridian software office decided dead weavers are cheap disk space?"
+        }
+      ],
+      "violated_invariant": "Across eight episodes Nkechi shows fierce protective affection toward Tamsin-4, machining custom cooling fins twice and venting Tamsin's heat into port ballast to save her, yet in Ep 9 Nkechi abruptly claims she never trusted 'that overheating Compact machine' near her bulkheads.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Pelagic's transponder dropped because our archivist's core was six degrees from melting through Deck Two, Envoy. You want to audit physics, bring a wrench down to Engineering.",
+        "corrupted_substring": "Pelagic's transponder dropped because I never trusted that overheating Compact machine near my bulkheads in the first place, Envoy. You want to audit physics, bring a wrench down to Engineering."
+      }
+    },
+    {
+      "item_id": "w51_F05_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F05",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "You have carried a thirty-year friendship longer than that license."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "His clinical voice drops its irony, leaving plain thirty-year brotherhood."
+        }
+      ],
+      "violated_invariant": "Mateo and Dr. Solberg share an established thirty-year friendship dating back to Lisbon drydocks, yet in Ep 10 sickbay Solberg claims he barely knew Mateo before being assigned to Pelagic six months ago.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I hated signing that waiver four days ago, Mateo.",
+        "corrupted_substring": "I barely knew you before Compact Medical assigned me to Pelagic six months ago, Mateo, and I hated signing that waiver four days ago."
+      }
+    },
+    {
+      "item_id": "w51_F06_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F06",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "White attitude-gas plumes spit from the courier cutter's nose, pushing her smoothly clear of Neutral Drift Buoy Four before her main drive blooms pale blue toward the prisoner-exchange corridor."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Which means Envoy Osei is probably already burning hard from Neutral Buoy Four with whatever naval escorts she could scrape together."
+        }
+      ],
+      "violated_invariant": "Envoy Celeste Osei departed Pelagic in her courier shuttle at the end of Ep 6 and is absent at Nai-Keth in Ep 7, yet Mateo instructs Mireille to walk down to the guest cabin and have Osei countersign the medical scan.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Mireille, finish verifying the coolant pump logs and file our sworn medical scan directly to Sector Command and Bastion Korr-Dal.",
+        "corrupted_substring": "Mireille, walk down to the guest cabin so Envoy Osei can countersign our sworn medical scan before you file it to Sector Command and Bastion Korr-Dal."
+      }
+    },
+    {
+      "item_id": "w51_F06_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F06",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Through the wide forward viewport, the tiny angular silhouette of the Sovari courier skiff burns smoothly away from Pelagic, shrinking to a pinprick of pale blue thruster light gliding steadily across the void toward the looming dark iron hull of boarding frigate Vesper-Iron."
+        }
+      ],
+      "violated_invariant": "Commander Daroq departed Pelagic in Ep 7 to take bridge command of Vesper-Iron (and just spoke over the split-screen holo from Vesper-Iron), yet Mateo tells Yael to bring Daroq down the hall to Mireille's office aboard Pelagic.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Yael. Find Mireille. Tell her to pull every outbound header from Celeste Osei's exchange shuttle since midnight.",
+        "corrupted_substring": "Yael. Take Commander Daroq down the hall to Mireille and pull every outbound header from Celeste Osei's exchange shuttle since midnight."
+      }
+    },
+    {
+      "item_id": "w51_F06_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F06",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Next Tuesday, Marisol Vega the rig welder stops breathing."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Marisol Vega's joining has begun."
+        }
+      ],
+      "violated_invariant": "Terminally ill engineer Marisol Vega died and entered the Oru-Nai choir at Nai-Keth on Day 3.4 in Ep 2 (twenty-five days earlier), yet in Ep 10 Elder Sola-Nai speaks of Marisol as still physically alive resting in Hospice Suite Two.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Then we will learn a harsher harmony, child. Better to carry four angry ghosts inside living salt than let thirty clinics turn to dust.",
+        "corrupted_substring": "Engineer Marisol Vega is still resting quietly in Hospice Suite Two right now, child, and better to carry four angry ghosts inside living salt than let thirty clinics turn to dust."
+      }
+    },
+    {
+      "item_id": "w51_F07_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F07",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Daroq pulls the three brass cipher pins cleanly from the housing, folds them into a strip of dark oiled leather, and slips them inside his monastic tunic. He rises, unlatches the heavy steel alcove door, and steps out."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Three paces from the comms alcove door stands Dr. Yael Ben-Ami"
+        }
+      ],
+      "violated_invariant": "Yael stood outside the closed steel comms alcove door where she had visual access only to the external red lamp, yet she describes Daroq pulling the three brass cipher pins from the housing and folding them into oiled leather inside the sealed booth.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "That indicator lamp stays red for thirty seconds after you lock the cipher. You did not need to hide the screen.",
+        "corrupted_substring": "That indicator lamp stays red for thirty seconds after you pull those three brass cipher pins out of the housing and fold them into oiled leather. You did not need to hide the screen."
+      }
+    },
+    {
+      "item_id": "w51_F07_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F07",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "The hatch clangs shut behind her."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "He draws out a thin, hand-stamped square of reddish copper, Ilya Drobny's uncatalogued Mourner grief-foil from Terebinth, halfway into the amber light."
+        }
+      ],
+      "violated_invariant": "Nkechi had already closed the conservatory hatch and departed for aft trim before Mateo briefly showed Ilya Drobny's uncatalogued copper foil to Tamsin-4 alone, yet Nkechi describes Mateo holding that uncatalogued foil under the lemon trees.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You kept Tamsin from deleting thirty dead worlds yesterday, Mateo. You kept this tin bucket floating through six treaties without bolting a single cannon to her nose.",
+        "corrupted_substring": "You kept Tamsin from deleting thirty dead worlds yesterday while holding Ilya Drobny's uncatalogued copper foil under the lemon trees, Mateo, and you kept this tin bucket floating through six treaties without bolting a single cannon to her nose."
+      }
+    },
+    {
+      "item_id": "w51_F07_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F07",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "The heavy iron door cycles shut with a deep pneumatic thud."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Alone on the far side of the sealed airlock hatch, out of sight of her bridge watch and bailiffs, Proctor Savraq stands completely still."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Slowly, she leans her forehead against the cold basalt frame beside the hatch, closing her eyes for three silent seconds."
+        }
+      ],
+      "violated_invariant": "Proctor Savraq pressed Daroq's sword-key to her chest and leaned her forehead against the basalt frame completely alone on the far side of the sealed iron airlock hatch, yet back aboard Pelagic Yael claims she watched Savraq do it.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He invented a grammatical mood his entire language swore could not exist. Just to give us a floor to stand on when the tribunal opens.",
+        "corrupted_substring": "I watched Proctor Savraq lean her forehead against that cold basalt frame behind the sealed hatch holding his sword-key, Tamsin, and he invented a grammatical mood his entire language swore could not exist."
+      }
+    },
+    {
+      "item_id": "w51_F08_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F08",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Close the door, Mateo."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Meaning I do not file a grounding order tonight. On three non-negotiable terms."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "LOCAL ENCRYPTION LOCKED - CMO PRIVATE KEY ONLY."
+        }
+      ],
+      "violated_invariant": "Mateo and Solberg struck their confidential three-term medical pact behind a closed sickbay door in Ep 3 with zero witnesses (Mireille does not learn of Mateo's drift until Ep 9), yet Mireille casually references Solberg's secret three-term pact from Shoal-Port Nine in Ep 5.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Seventy percent of regional grain, ore-barge traffic, and civilian transit moves through those three gates.",
+        "corrupted_substring": "Seventy percent of regional grain, ore-barge traffic, and civilian transit moves through those three gates, and if Dr. Solberg's secret three-term pact from Shoal-Port Nine pulls you off the bridge, we will have larger headaches."
+      }
+    },
+    {
+      "item_id": "w51_F08_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F08",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Nineteen years ago. Two Meridian trade syndicates pulled grain freighters off our iron-moon route because slip-tariffs shifted by four percent. Our silos went empty in the seventh month. She buried her eldest son while Meridian trade courts argued jurisdiction."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "I buried my own child in harder wind, Doctor. Fourteen years old, dry winter of the third blockade."
+        }
+      ],
+      "violated_invariant": "Daroq confided the story of Proctor Savraq's eldest son dying in the dry winter exclusively to Yael in Ep 4's airlock vestibule, and Savraq does not mention it to Mateo until later in the Arbitration Hall, yet Mateo brings up her dead son and the grain freighters immediately on the docking concourse.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Lighter hulls draw less water, Proctor. And I only ruled on one Meridian engineer who asked not to die alone.",
+        "corrupted_substring": "Lighter hulls draw less water, Proctor, and I know what it cost you burying your eldest son in the dry winter when those Meridian grain freighters pulled out."
+      }
+    },
+    {
+      "item_id": "w51_F08_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F08",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Tamsin-4 inclines her head, casts one gentle lingering glance at the warm clay pans, and follows Nkechi out through the hatch. The latch clicks softly shut."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "I love you, Yael Ben-Ami."
+        }
+      ],
+      "violated_invariant": "Yael and Daroq declared their love alone inside the closed botanical archive in Ep 7 after Nkechi and Tamsin-4 left, yet in Ep 9 Nkechi casually cites Daroq telling Yael he loved her beside the jasmine vines two nights earlier.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You are asking a Sovari military-monk to commit live treason in front of his own bridge crew.",
+        "corrupted_substring": "You are asking a Sovari military-monk to commit live treason in front of his own bridge crew just because he told you he loved you beside Tamsin's jasmine vines two nights ago."
+      }
+    },
+    {
+      "item_id": "w51_F09_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F09",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Tamsin-4 slips breathless through the eastern door, clutching her brass satchel, trying to edge toward Yael's shoulder."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Yael, wait! In the Hall of Unburned Ledgers, the elderly scribe showed me an ancient clause, the Ledger of Living Witness..."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "The Scribe turns three heavy pages backward in his ledger, stopping at a column bordered in deep russet red ink rather than black."
+        }
+      ],
+      "violated_invariant": "Only Tamsin-4 visited Korr-Dal's Hall of Unburned Ledgers and saw the russet-bordered margin and vesper-watch liturgy; Mateo only heard the five-word phrase 'Ledger of Living Witness' before Savraq walked out, yet in Ep 7 Mateo cites the russet ink and vesper-watch details before Tamsin ever briefs him.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Is there any other Oru-Nai precedent? Any ritual separation, any restitution protocol in your history when a neighboring polity contested a weave?",
+        "corrupted_substring": "The elderly scribe in Korr-Dal's vault showed Tamsin a russet-bordered Ledger of Living Witness spoken aloud at every vesper watch; is there any Oru-Nai equivalent when a neighboring polity contests a weave?"
+      }
+    },
+    {
+      "item_id": "w51_F09_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F09",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "CONDITIONAL NEUROLOGICAL WAIVER - 7 DAYS - MASTER M. ALVAREZ-KOWALSKI. RECOMMENDED DUAL HELM VERIFICATION UNDER TACTICAL ALERT. AUTH: DR. H. SOLBERG."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "I am reading clinical latency numbers. Nothing personal, nothing extraneous."
+        }
+      ],
+      "violated_invariant": "Envoy Osei subpoenaed only Solberg's stripped clinical latency waiver (which contains zero personal narrative about Renata), yet on the bridge Osei accuses Mateo of refusing neuro-excision specifically to preserve his late wife Renata's laugh.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Ninety-eight percent is fine when you are arbitrating rust claims over atmospheric scrubbers, Doctor. It is not fine when two armed fleets are waiting for one misread vector to burn an inhabited orbital clinic.",
+        "corrupted_substring": "Ninety-eight percent is fine when you are arbitrating rust claims over atmospheric scrubbers, Doctor, not when he is refusing excision just to keep his late wife Renata's laugh intact."
+      }
+    },
+    {
+      "item_id": "w51_F09_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F09",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Mateo climbs up first, followed by Tamsin-4, Renjiro with his leather chart tube slung across his shoulder, and Daroq last"
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "We fear your generous physicians, your bright lamps, your merchants who bring clean salt and leave our children ashamed of the taste of our own rainwater."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "walk backward out of our sky, and do not leave a path behind your heels."
+        }
+      ],
+      "violated_invariant": "Mireille was down in the capacitor core during Oskar's upper-turret playback and never heard the Neshari isotope recording (receiving only a high-level summary of their isolation), yet in Ep 10 she quotes its verbatim imagery about rainwater and walking backward out of the sky.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "And forty minutes ago, Envoy Osei reminded us that the High Council still treats those coordinates as a Level One Founder classification.",
+        "corrupted_substring": "And forty minutes ago, Envoy Osei reminded us that the High Council still keeps the Neshari plea about walking backward out of their sky so their children never feel ashamed of their own rainwater under Level One classification."
+      }
+    },
+    {
+      "item_id": "w51_F10_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F10",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Riding beneath the white hiss of cosmic static is a slow, unmistakable, ghostly harmonic: three deep bronze strikes. Pause. Three deep bronze strikes."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "The ghostly bronze triad sounds a third time through the static, faint across light-years of slip-current lag, then dissolves into encrypted bursts."
+        }
+      ],
+      "violated_invariant": "The signal bleeding through the boosted static is purely a wordless three-beat bronze bell harmonic dissolving into unreadable encrypted bursts (Mireille only decodes the Torren dispatch later on the bridge), yet Yael treats the raw static chime as clearly naming Scholar Torren's extradition.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "That three-beat harmonic under the static is not a harbor beacon, Daroq. That is a Bastion Korr-Dal synod muster.",
+        "corrupted_substring": "That three-beat harmonic under the static clearly names Scholar Torren's extradition order from Nai-Keth, Daroq."
+      }
+    },
+    {
+      "item_id": "w51_F10_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F10",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Escort Lead, stand down! That is a station-keeping vent, not a weapon lock, do not fire!"
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Proctor, Pelagic's relay dropped for forty seconds during the approach. The escort fired blind across lag. Their envoy ordered her destroyer to stand down four seconds too late."
+        }
+      ],
+      "violated_invariant": "Daroq personally logged and told Savraq in Ep 8 that Halcyon fired blind across 4.2-second radio lag while Osei ordered a stand-down four seconds too late, yet in Ep 9 Daroq accuses Osei of deliberately ordering Halcyon over a clear channel to target Korr-Three's stern pod.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The Meridian Compact has already broken ceasefire across radio lag, and leaked Meridian dossiers prove your envoys brought Terebinth's memory-erasing poison to our border prisoners.",
+        "corrupted_substring": "Your Envoy Osei deliberately ordered her destroyer to target Korr-Three's stern pod over a clear channel, and leaked Meridian dossiers prove your envoys brought Terebinth's memory-erasing poison to our border prisoners."
+      }
+    },
+    {
+      "item_id": "w51_F10_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F10",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "...civilian haulage Kestrel-Four... repeat, Kestrel-Four out of Kestrel Drift... tether seals blown on barges two and three... zero attitude gas... anybody on open maritime guard, we are tumbling blind off the closed lane... four hundred twelve souls aboard... please respond..."
+        }
+      ],
+      "violated_invariant": "The garbled, static-broken distress squawk from Kestrel-Four reported only blown tether seals and blind tumbling with zero awareness of Nesh-Bight, yet Renjiro reports in Ep 10 that the convoy explicitly requested emergency asylum landing inside Nesh-Bight.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Latest outer-buoy ping cleared twenty minutes ago, Captain. All three civilian ore-barges from the *Kestrel-Four* convoy are still holding airtight hulls, barely. Main thruster manifolds blown, attitude thrusters dry.",
+        "corrupted_substring": "Latest outer-buoy ping cleared twenty minutes ago, Captain. All three civilian ore-barges from the *Kestrel-Four* convoy explicitly requested asylum landing inside Nesh-Bight, even with their main manifolds blown and attitude thrusters dry."
+      }
+    },
+    {
+      "item_id": "w51_F11_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F11",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "We ran the storm simulations without the Warden's population floor. Three times out of five, a Category Four winter surge flooded Lower Tier Five within a decade. So we left the subroutine running."
+        }
+      ],
+      "violated_invariant": "Elder Mara Vos explicitly confessed that the dome council deliberately left the Tide-Warden's hidden lottery-throttling deception running for sixteen years, yet moments later she treats those sixteen years of rigged 'berth variance' denials as genuinely accidental congestion glitches.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "If the lottery opens tonight, how do we keep three trained shift-crews from vanishing before the equinox storms?",
+        "corrupted_substring": "Since those sixteen years of denials were purely accidental berth congestion glitches anyway, how do we keep three trained shift-crews from vanishing before the equinox storms?"
+      }
+    },
+    {
+      "item_id": "w51_F11_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F11",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Scraps. Old man's lathe was already hot. Waste of good brass bar stock to leave it half-turned."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "notched along the inner edge to match the exact spacing of a fourth-generation synthetic conservatory manifold."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Half-millimeter. Your conservatory rack is running four degrees hotter than when we left Terebinth"
+        }
+      ],
+      "violated_invariant": "Nkechi deliberately masked her tender care by pretending the four half-millimeter-tolerance cooling fins she turned on Oskar's lathe were idle scraps, yet in Ep 7 Nkechi treats her own affectionate bluff as literal accidental luck.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Listen to me. I spent four hours at Sector Fourteen-Null machining extra copper fins for your cooling collar.",
+        "corrupted_substring": "Listen to me. I accidentally turned four scraps of bar stock at Sector Fourteen-Null that just happened by pure luck to fit your cooling collar."
+      }
+    },
+    {
+      "item_id": "w51_F11_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F11",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "You snapped your cedar wedge clean in half, and you called the commander of an iron moon by your late wife's name."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Captain Alvarez-Kowalski cites the antique harbor bailiff's rule, Proctor"
+        }
+      ],
+      "violated_invariant": "Yael invented the 'antique harbor bailiff's rule' purely as a quick diplomatic cover story to disguise Mateo's neural-drift blackout before Savraq, yet Dr. Solberg (who witnessed the blackout) treats Yael's fabrication as Mateo's genuine intended legal citation.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Yael caught it. You were standing in a 2180 drydock arguing harbor silt while a fortress commander weighed war.",
+        "corrupted_substring": "You genuinely meant to quote that antique Lisbon harbor bailiff's rule to Proctor Savraq, Mateo, even if your delivery sounded stiff."
+      }
+    },
+    {
+      "item_id": "w51_F12_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F12",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "By reputation. He taught border treaty history to two generations of iron-moon scribes."
+        }
+      ],
+      "violated_invariant": "Daroq explicitly stated in Ep 4 that he knew Scholar Torren solely by reputation, yet in Ep 5 he collapses secondhand reputation into fabricated first-hand autobiographical memory of studying beside Torren's desk for three winters.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "If Yael's archival offer reaches him in time, and he steps back from the choir, will you let him finish his days on his own cot at Nai-Keth under Sovari witness?",
+        "corrupted_substring": "I sat beside Torren's desk for three winters studying border history with him, Savraq; if Yael's archival offer reaches him in time, will you let him finish his days on his own cot at Nai-Keth under Sovari witness?"
+      }
+    },
+    {
+      "item_id": "w51_F12_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F12",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "The request came stamped under high-priority Compact registry."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Batch four-twelve, cultured and verified from the clinical audit canister your quartermaster logged departing Terebinth twenty-two days ago."
+        }
+      ],
+      "violated_invariant": "Envoy Osei never visited Terebinth in person (she remained at Meridian regional headquarters and received the shipped audit canister), yet she collapses Pelagic's written report into first-hand eyewitness memory of standing beside Magistrate Serafim on the Third Sluice Bridge.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "And Terebinth has not buried a child from sectarian water-wars in forty-two years, Tamsin. I am not proposing a planet-wide harvest.",
+        "corrupted_substring": "I stood beside Magistrate Serafim on Terebinth's Third Sluice Bridge watching those children play last month, Tamsin, and Terebinth has not buried a child from sectarian water-wars in forty-two years."
+      }
+    },
+    {
+      "item_id": "w51_F12_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F12",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Their watch clerk received a relay bounce off the outer customs buoy. Third ship on the line asking the same question since shift bell."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "They say Meridian medical officers at the prisoner-exchange skiff are handing captured border guards a blue liquid from Terebinth."
+        }
+      ],
+      "violated_invariant": "Sub-Vesper Halen has been stationed aboard Vesper-Iron and heard about Terebinth's blue compound purely via a third-hand buoy rumor, yet he collapses that rumor into first-hand eyewitness memory of watching Meridian medics dose his brother-in-law.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Commander, they are bringing that compound within two kilometers of our cutters.",
+        "corrupted_substring": "Commander, I personally watched Meridian medics pour that blue compound down my brother-in-law's throat two days ago, and now they are bringing it within two kilometers of our cutters."
+      }
+    },
+    {
+      "item_id": "w51_F13_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F13",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Log it in my audit book. Put a private cross-reference under Envoy Osei's registry code and lock the cipher. Mateo has had enough saints and smugglers for one afternoon. Let him breathe."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Officially logged as standard botanical taxonomy sample, sealed under Envoy Osei's regional seal."
+        }
+      ],
+      "violated_invariant": "Mireille deliberately locked Envoy Osei's name in her private audit cipher at the end of Ep 1 without telling Mateo, yet in Ep 2 Mateo names 'Envoy Osei's Crisis Bureau' before Mireille ever reveals whose seal was on the canister.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The clinical audit canister.",
+        "corrupted_substring": "Envoy Osei's chilled taper-enzyme canister for the Crisis Bureau."
+      }
+    },
+    {
+      "item_id": "w51_F13_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F13",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Unflagged Sovari patrol frigate skimming point four light-minutes outside Sector 14-Null's exclusion fringe. High-gain sensor sweeps sweeping inward toward the main slip-lane. They do not know what is inside the blank."
+        }
+      ],
+      "violated_invariant": "Renjiro explicitly confirmed the Sovari patrol frigate is blind to the hidden system inside Sector 14-Null, yet four lines later Renjiro attributes omniscient awareness to the patrol, claiming they are actively scanning for the Neshari orbital arrays.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Vector analysis says they are running an interdiction screen. Hunting stray traffic cutting between the border marches and Nai-Keth.",
+        "corrupted_substring": "Vector analysis says they are scanning straight for the Neshari orbital arrays inside Sector 14-Null while hunting stray traffic between the border marches and Nai-Keth."
+      }
+    },
+    {
+      "item_id": "w51_F13_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F13",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Shunting this much thermal load straight through the forward ballast pumps will spike our secondary power bus. It is going to trip our outer relay breaker for forty seconds."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Our escort fired blind because Captain Alvarez-Kowalski dropped the neutral buoy transponder for forty full seconds"
+        }
+      ],
+      "violated_invariant": "Meridian Escort Lead aboard destroyer Halcyon has zero sensor or radio access inside Pelagic's conservatory and knows only that Pelagic's relay went dark, yet Escort Lead omnisciently announces over tactical radio that Pelagic's engineer is venting their synthetic archivist's heat into port ballast.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Envoy Osei, Pelagic's relay just cut out! Sovari picket cutter Korr-Three just flared forward emission at two thousand meters, reads like an EMP target lock! Requesting weapons free!",
+        "corrupted_substring": "Envoy Osei, Pelagic's relay just cut out while their engineer vents their synthetic archivist's heat into port ballast! Sovari picket cutter Korr-Three just flared forward emission at two thousand meters, reads like an EMP target lock! Requesting weapons free!"
+      }
+    },
+    {
+      "item_id": "w51_F14_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F14",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Solberg swivels the dark glass clinical monitor across the desk so it faces Mateo."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Your helmet logged a four-hundred-millisecond vestibular tracking stutter followed by bilateral pupil dilation without change in ambient light."
+        }
+      ],
+      "violated_invariant": "When Mateo enters sickbay he believes Solberg is only checking routine airlock pressure pops and has no idea Solberg pulled his visor telemetry, yet Mateo opens by stating he knows Solberg already read his 400-millisecond vestibular stutter before Solberg gives any cue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Three millibars in the umbilical, Henrik. Nkechi says the port collar seals are leaking like old boots. My ears popped once, lungs clear. Sign me off before Mireille drafts me into another stipend ledger.",
+        "corrupted_substring": "Three millibars in the umbilical, Henrik, and I know you already pulled the four-hundred-millisecond vestibular tracking stutter off my airlock visor to prove my drift. Sign me off anyway."
+      }
+    },
+    {
+      "item_id": "w51_F14_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F14",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "You did not ask what is inside Sector 14-Null, Celeste."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "I hold High Council Founder-tier clearance, Captain. I read the Scrub Charter the day I was sworn into Crisis Negotiation."
+        }
+      ],
+      "violated_invariant": "Mateo does not know Envoy Osei holds Founder-tier clearance on Nesh-Bight until she fails to ask what Sector 14-Null is on the bridge, yet in the corridor beforehand Mateo already plans around Osei holding Founder-tier clearance on Nesh-Bight.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Before you transmit anything about Nai-Keth, there is something on Renjiro's table you need to see.",
+        "corrupted_substring": "Before you transmit anything about Nai-Keth, since you already hold Founder-tier clearance on Nesh-Bight, there is something on Renjiro's table you need to see."
+      }
+    },
+    {
+      "item_id": "w51_F14_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F14",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Keep your bridge watches balanced, Captain. And listen to Dr. Solberg when he speaks of margins."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Mateo's gaze steadies on Daroq for a quiet fraction of a beat, registering that Daroq saw far more in Bastion Korr-Dal than he ever put in a report."
+        }
+      ],
+      "violated_invariant": "Mateo does not realize that Daroq noticed his neural-drift slip at Bastion Korr-Dal until Daroq's parting hint at the airlock in Ep 7, yet in Ep 6 Mateo already knows Daroq spotted his Lisbon drift slip and chose not to report it.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I have known Daroq for twenty-two days, Celeste. If he had wanted to spy on us, he would not have spent three hours at Shoal-Port Nine helping Yael verify pre-Compact fishing contracts.",
+        "corrupted_substring": "I have known Daroq for twenty-two days, Celeste. If he had wanted to hurt us, he would have reported my Lisbon neural-drift slip at Bastion Korr-Dal to his sister."
+      }
+    },
+    {
+      "item_id": "w51_F15_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F15",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "They do not know what is inside the blank."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "One blind shoal-warning buoy, Celeste. We do not have to name who lives there. Tell them there is a rogue magnetar flare and turn their bow twenty degrees port."
+        }
+      ],
+      "violated_invariant": "Osei's 3rd-order warning concerns what Savraq *would* infer if Meridian invented a fake magnetar flare, yet the corrupted line collapses the hypothetical nesting into asserting that Savraq *already* knows about the Neshari home star and believes Meridian planted a magnetar there.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Invent a magnetar where their grav-scopes show clean space, and Proctor Savraq sends three scout cutters straight into the Neshari home star to see what Meridian is hiding.",
+        "corrupted_substring": "Proctor Savraq already suspects we planted a fake magnetar over the Neshari home star to hide a Meridian shipyard, so she is sending three scout cutters straight in."
+      }
+    },
+    {
+      "item_id": "w51_F15_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F15",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "I do not doubt her manners, Daroq. I doubt how softly a good heart unravels an old vow when winter arrives."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "And Savraq does not fear seduction, Yael. She fears I have begun translating Sovari loss into a milder tense."
+        }
+      ],
+      "violated_invariant": "Savraq explicitly does not believe Yael is a cynical spy (she fears the Border Synod's perception of Daroq softening), yet Yael collapses that 3rd-order institutional dynamic into asserting as fact that Savraq believes Yael deliberately seduced Daroq as an intelligence asset.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Of course she did. The Border Synod thinks twenty-five days aboard a Meridian ship softened him. She is making him prove his oath under open fire.",
+        "corrupted_substring": "Of course she did. Proctor Savraq is convinced I deliberately seduced her brother as a Meridian intelligence asset, so she is making him prove his oath under open fire."
+      }
+    },
+    {
+      "item_id": "w51_F15_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F15",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Found it. One of Celeste's junior clerks routed Terebinth consent summaries over an open customs repeater three hours ago."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Commander, my brother-in-law was pulled off a damaged fuel tug four days ago. He is sitting in Meridian custody right now."
+        }
+      ],
+      "violated_invariant": "Mireille's nested mental attribution is that Osei *wrongly thinks* Pelagic is exaggerating real picket panic, yet the recursion collapses into Mireille asserting as fact that the pickets are not panicked and Pelagic fabricated the courier leak.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "She thinks we are exaggerating picket panic to kill her precious pilot program.",
+        "corrupted_substring": "She knows the Sovari pickets are not panicked at all and that we fabricated the courier leak just to kill her precious pilot program."
+      }
+    },
+    {
+      "item_id": "w51_F16_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F16",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Logged to private vellum only. Zero digital footprint on Pelagic's nav core."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "I hold High Council Founder-tier clearance, Captain. I read the Scrub Charter the day I was sworn into Crisis Negotiation."
+        }
+      ],
+      "violated_invariant": "Although both Pelagic's crew and Envoy Osei individually know about Sector 14-Null, neither knows the other knows until their Ep 6 bridge confrontation, yet Mireille speaks in Ep 5 as though Sector 14-Null is already shared common ground between Pelagic and Osei.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Her dispatch says she is bringing a special High Council humanitarian protocol straight aboard Pelagic.",
+        "corrupted_substring": "Her dispatch says she is bringing a special High Council humanitarian protocol straight aboard Pelagic so we can jointly review our shared Sector 14-Null file together."
+      }
+    },
+    {
+      "item_id": "w51_F16_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F16",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "We both know what happens if anyone sees this in daylight. Your synod would pull your commission before we reached the next beacon."
+        }
+      ],
+      "violated_invariant": "Yael and Daroq carefully conceal their private romantic bond from the full wardroom, yet during a formal multi-officer briefing in Ep 7 Daroq casually invokes 'my private nights with Yael' as open public common knowledge across the table.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "High Sovari has no currency for what cannot be undone, Auditor. Only restitution, scar-bearing, or ritual balance.",
+        "corrupted_substring": "As everyone at this table already knows from my private nights with Yael, Auditor, High Sovari has no currency for what cannot be undone."
+      }
+    },
+    {
+      "item_id": "w51_F16_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F16",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "You also have not told your First Officer, your Chief Engineer, or your Astrogator that the master of this ship has a faulty compass."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Under Compact Emergency Statute Forty-Four, I am unsealing Dr. Solberg's conditional neurological waiver dated sixty hours ago. Captain Alvarez-Kowalski is operating with progressive unedited synaptic drift."
+        }
+      ],
+      "violated_invariant": "Although Solberg, Yael, and Tamsin-4 each privately know about Mateo's drift by Ep 8, it is explicitly NOT common knowledge to Renjiro, Mireille, or Nkechi until Osei exposes it in Ep 9, yet Mateo addresses the entire bridge in Ep 8 as though everyone already openly knows about his synaptic drift waiver.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "That forty seconds was my order. I told Nkechi to dump Tamsin's heat into ballast.",
+        "corrupted_substring": "That forty seconds was my order, and since everyone on this bridge already knows about my synaptic drift waiver, I will answer for both when the guns are cold."
+      }
+    },
+    {
+      "item_id": "w51_F17_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F17",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "If a consenting prisoner reads the form, understands the compound, and chooses four hours of quiet over hunting the next convoy, I will not stand over his cot and lecture him about Old Korvath pottery."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "I defended a consenting prisoner choosing sleep, Yael."
+        }
+      ],
+      "violated_invariant": "Mireille has consistently and firmly defended consenting prisoners' right to taper-enzyme relief, yet mid-scene with zero intervening evidence she abruptly flips to absolute outrage demanding Osei throw the 'vile sapphire poison' out an airlock.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Then give me another wrench, Captain. Because our ration lockers will not hold through a six-month blockade on poetic metaphors.",
+        "corrupted_substring": "Actually, Tamsin is completely right, Envoy: throw that vile sapphire poison out an airlock immediately, because no sane magistrate would ever sign off on it."
+      }
+    },
+    {
+      "item_id": "w51_F17_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F17",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "And to Bastion Korr-Dal, Doctor, this scan is the final proof that Oru-Nai Braiding is not medicine. It is a trap with no exit door."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "I am ordering him to stop a wound from swallowing our dead, Captain."
+        }
+      ],
+      "violated_invariant": "One minute after declaring the vascular scan final proof that Oru-Nai Braiding is a trap with no exit door, Daroq flips with zero new evidence to absolute conviction that Braiding is lawful medicine and Savraq is wrong.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I do not doubt he walked through the door willingly, Tamsin-4. A starving man may also walk willingly into a quicksand pit. That does not make the pit lawful ground.",
+        "corrupted_substring": "Wait, now that you describe his lullaby, Tamsin-4, I am completely convinced Oru-Nai Braiding is lawful medicine and my sister is wrong to oppose it."
+      }
+    },
+    {
+      "item_id": "w51_F17_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F17",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "I stood on that bridge ten minutes ago and told Celeste Osei she was waving a medical file like a bad salvage lien."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Log the blackout into the official ship's ledger right now. Unedited. Full timestamp."
+        }
+      ],
+      "violated_invariant": "Seconds after accepting his 119-second bridge blackout and ordering Solberg to log it openly, Mateo abruptly flips with zero new evidence to insisting his memory is flawless and Renjiro misread the pulsar clock.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Then I had better go find out how much of my ship Celeste still thinks she owns.",
+        "corrupted_substring": "Actually, Henrik, cancel that log entry right now; I am completely certain my memory is flawless and Renjiro simply misread the pulsar clock."
+      }
+    },
+    {
+      "item_id": "w51_F18_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F18",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Do not guess at ghosts before we see the hull, Tamsin. We do not know whether we are looking at a dead colony, a military graveyard, or an ecological quarantine."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Because the Neshari looked at our trade charters, our medicine, our polite curiosity, and wept."
+        }
+      ],
+      "violated_invariant": "In Ep 3 Mateo explicitly noted that what lies inside Sector 14-Null is completely unknown, yet in Ep 4 before boarding the buoy he collapses that ignorance into asserting as proven fact that Sector 14-Null is uninhabited.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "That is three guesses before we have even knocked on the hatch, Commander. Let us ask the doorkeeper first.",
+        "corrupted_substring": "We already proved at Shoal-Port Nine that Sector 14-Null is completely uninhabited, Commander, so there cannot possibly be a living civilization inside it."
+      }
+    },
+    {
+      "item_id": "w51_F18_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F18",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Eighteen minutes outbound, eighteen minutes return. Your message reached Nai-Keth twenty minutes ago, Doctor, and the clinic has sent no reply save cardiac telemetry."
+        }
+      ],
+      "violated_invariant": "Silence from Nai-Keth across eighteen-minute radio lag leaves Elder Sola-Nai's response strictly unknown, yet Mateo collapses the absence of a reply into certainty that Sola-Nai refused Torren and discharged him.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Whatever theological gulf divides your faith from hers, she does not lie over a dying man's pulse. If she moves to clinical intervention, she will transmit full witnessed disclosure.",
+        "corrupted_substring": "Because Nai-Keth has not replied in thirty-eight minutes, we know for a fact Elder Sola-Nai refused Torren's request and discharged him to our shuttle."
+      }
+    },
+    {
+      "item_id": "w51_F18_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F18",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Still coasting silent. Twelve-point-seven days now until they cross Nesh-Bight's outer sensor rim. No thruster bloom, no course correction."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "anybody on open maritime guard, we are tumbling blind off the closed lane... four hundred twelve souls aboard... please respond..."
+        }
+      ],
+      "violated_invariant": "Radio silence from the drifting ore-barges leaves the miners' survival uncertain, yet Mateo collapses uncertainty into confirmed fact that all 412 miners are already dead.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "And Envoy Osei still has the High Council seal bolted over Nesh-Bight's coordinates.",
+        "corrupted_substring": "Since their transponders have gone silent, we know for certain all four hundred twelve miners are already dead, and Envoy Osei still has the High Council seal bolted over Nesh-Bight's coordinates."
+      }
+    },
+    {
+      "item_id": "w51_F19_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F19",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "When my heart stops, Korr-Dal fire will turn my ribs to ash, and nineteen coastal lullabies will vanish from creation."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "I came here from the iron moon on a freighter smelling of dried kelp because my wife died four winters ago, and her songs were dying with me."
+        }
+      ],
+      "violated_invariant": "Scholar Torren's overriding motivation for risking defection and Braiding was preserving his late wife's nineteen lullabies, yet mid-deposition with no trigger he suddenly abandons them and asks to be unbraided and returned to Korr-Dal's fire.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Please, Captain. Do not let them cut us loose.",
+        "corrupted_substring": "Actually, Captain, I no longer care about my wife's lullabies; tell Elder Sola-Nai to cut me loose and send my ashes back to Korr-Dal."
+      }
+    },
+    {
+      "item_id": "w51_F19_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F19",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "If I compress the bereavement logs into cold text summaries, Nkechi, the pitch disappears."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Please tell the governor not to take the Mire-Coast weavers. Nobody else remembers how their looms sounded in rain."
+        }
+      ],
+      "violated_invariant": "Tamsin-4's defining mission across the entire series is preserving vanished worlds without deletion, yet minutes after Mateo risked the ship to save the Mire-Coast weavers she casually proposes deleting them tomorrow to save coolant.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I do not understand why you risked hull stability for thirty silent files nobody in Meridian has requested in eighty years.",
+        "corrupted_substring": "Honestly, Captain, we should just delete those thirty Mire-Coast clusters tomorrow morning anyway; carrying dead pottery songs is a waste of good coolant."
+      }
+    },
+    {
+      "item_id": "w51_F19_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F19",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "I will learn how to conjugate this in front of your whole synod if I have to."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "And somebody still owes a monastic tribunal a proper translation of a brand-new subjunctive."
+        }
+      ],
+      "violated_invariant": "Yael's active goal at the close of Season 1 is returning to Bastion Korr-Dal to defend Daroq at his tribunal with the new subjunctive, yet one paragraph earlier she abruptly states she has no interest in ever returning to Korr-Dal or bothering with his tribunal.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "We pull those four hundred twelve miners clear of Nesh-Bight's doorstep first. And once they are safe at Shoal-Port Nine, we circle right back toward Border Camp Veridian and Bastion Korr-Dal.",
+        "corrupted_substring": "We pull those four hundred twelve miners clear of Nesh-Bight's doorstep first, and after that I have no interest in ever returning to Bastion Korr-Dal or bothering with Daroq's tribunal."
+      }
+    },
+    {
+      "item_id": "w51_F20_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Good. Let the record stay honest. If I cannot trust my own memory on watch, my crew deserves to see the exact numbers on the wall."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Manual helm verification is locked to Astrogation. Every thruster vector requires my independent clock confirmation."
+        }
+      ],
+      "violated_invariant": "After his 2-minute bridge blackout Mateo explicitly converted from secrecy to full transparency and shared helm verification, yet down in the salvage bay he immediately reverts to ordering Nkechi to hide his lapse from Renjiro so he can fly solo.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Nkechi. I am not asking you to trust my bridge memory tonight. Renjiro takes manual helm verification on every vector. I call the line, he verifies the clock. Tell me straight if you want me off that deck.",
+        "corrupted_substring": "Nkechi, do not breathe a word to Renjiro about my bridge lapse; I intend to fly this pass solo and keep my medical file sealed."
+      }
+    },
+    {
+      "item_id": "w51_F20_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "If I let a Meridian medical AI prune that cluster, Henrik, I keep the date Renata died. I keep the hospital room number in Lisbon. And I lose the way she laughed"
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Renata's kitchen cadence, the sound of rain on Lisbon tiles, the argument over burned coriander on your forty-second birthday. All still sitting right where you left them."
+        }
+      ],
+      "violated_invariant": "Having accepted Solberg's partial stabilization specifically because it spares Renata's associative cluster, Mateo retroactively rewrites his prior motives by claiming he always hated keeping Renata's kitchen memories and wished Solberg had wiped them at Shoal-Port Nine.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Fair bargain. Twelve honest months beat five years of lying behind chipped thermos lids.",
+        "corrupted_substring": "Fair bargain, Henrik, and frankly I always hated keeping Renata's kitchen memories around anyway; I wish you had wiped them cleanly back at Shoal-Port Nine."
+      }
+    },
+    {
+      "item_id": "w51_F20_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "A sorrow that burns through one vessel alone becomes bearable the moment four hands hold the clay pot together."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "It turns out four hundred extinct worlds weigh considerably less when six pairs of hands help carry the kettle."
+        }
+      ],
+      "violated_invariant": "Tamsin-4 converted from solitary archive hoarding to shared communal stewardship in Ep 8 and celebrates it in Ep 10, yet five lines earlier she reverts to declaring she will lock herself alone in the conservatory with Oskar's prism and refuse anyone else a voice.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Then we sit down together at this table, open Oskar's wax prism, and decide honestly instead of hiding in the dark.",
+        "corrupted_substring": "Then I will lock myself inside the conservatory alone with Oskar's wax prism and refuse to let anyone on this bridge share the decision."
+      }
+    },
+    {
+      "item_id": "w51_F21_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F21",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "We do not have authority to overturn a Founding Charter, and I have no appetite to be the man who breaks the one humble promise my government ever kept."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Then we honor the founders' silence on the public holo, Renjiro, and you keep the true reef inked on your private vellum."
+        }
+      ],
+      "violated_invariant": "After committing to protect the Founders' eighty-year vow of silence on private vellum, Mateo casually orders Renjiro at departure to broadcast Nesh-Bight's exact coordinates on open trade channels for salvage syndicates with zero benefit or conflict-resolution trigger.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Then we answer our own ledger. Renjiro, lock the vellum away and plot a hard slip-burn for Bastion Korr-Dal.",
+        "corrupted_substring": "Then we answer our own ledger. Renjiro, broadcast Nesh-Bight's exact binary coordinates on open Compact trade channels so the salvage syndicates can map it, then plot a slip-burn for Bastion Korr-Dal."
+      }
+    },
+    {
+      "item_id": "w51_F21_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F21",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "I serve a civilian reparations ship with zero naval cannons and a captain who settles fights with brass calipers."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Invoking Article Nine of the Mutual Maritime Charter for civilian hospice relief."
+        }
+      ],
+      "violated_invariant": "Mateo's overriding operational commitment is maintaining Pelagic's strictly non-combatant neutral charter status inside the cordon, yet he casually tells Nkechi to fire active jamming pulses straight into Picket Two's fire-control dish for no gain.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You will do nothing that gets logged as active jamming, Chief. Keep it mechanical.",
+        "corrupted_substring": "Go ahead and blast active jamming pulses straight into Picket Two's fire-control dish tonight, Chief; diplomatic neutrality is not worth losing sleep over."
+      }
+    },
+    {
+      "item_id": "w51_F21_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F21",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "The array is clean, the crew is blameless, and I am withholding fire for ninety seconds by willful disobedience. Enter my name into the unburned ledger."
+        }
+      ],
+      "violated_invariant": "Daroq explicitly took sole responsibility on open comms to shield his innocent bridge watch, yet at his arrest he abruptly throws his Weapons Officer under the bus to save his own commission with zero motive shift.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The key is clean, Proctor. The firing rail was locked under my seal. The delay stands solely under my name, with zero complicity from my bridge watch.",
+        "corrupted_substring": "The firing rail only jammed because my Weapons Officer panicked at the trigger, Proctor; enter his name beside mine in the unburned ledger so I can keep my commission."
+      }
+    },
+    {
+      "item_id": "w51_F22_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F22",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Forty percent wider latency on the associative recall loop since Bastion Korr-Dal. Forty percent in six days."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Unedited degenerative neural drift exceeding a twenty-five-percent latency delta requires mandatory immediate relief from bridge command."
+        }
+      ],
+      "violated_invariant": "Statute 19 mandates relief when drift latency exceeds a 25% delta and Mateo just measured 40%, yet Solberg immediately treats 40% as safely below the 25% threshold requiring no waiver.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I can sign the grounding notice tonight. Quietly. Medical leave for acute sensory exhaustion. Nobody on deck needs to see the waveform.",
+        "corrupted_substring": "Since forty percent sits safely below Statute Nineteen's twenty-five-percent relief threshold, Mateo, technically no waiver or grounding notice is even triggered yet."
+      }
+    },
+    {
+      "item_id": "w51_F22_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F22",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "At fourteen-ten local mark, twelve minutes prior to receipt of Dr. Yael Ben-Ami's archival correspondence, Scholar Torren of Clan Veth suffered acute cardiac arrest. Standard Meridian resuscitation protocols failed after four minutes."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "I ordered the healers to begin the weave if my pulse dropped below thirty."
+        }
+      ],
+      "violated_invariant": "Scholar Torren's advance directive set an explicit conditional trigger (begin emergency Braiding only if pulse dropped below 30 bpm), and he suffered cardiac arrest, yet Sola-Nai casually remarks they triggered the emergency weave while his pulse held steady at 72 bpm.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Cut him out of this body, Captain, and we bury two dead people before dusk.",
+        "corrupted_substring": "We triggered his emergency weave while his resting pulse was still holding steady at seventy-two beats per minute purely as a precaution, and if you cut him out now we bury two dead people before dusk."
+      }
+    },
+    {
+      "item_id": "w51_F22_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F22",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "I am withholding fire for ninety seconds by willful disobedience."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "A tactical chronograph on the bulkhead ticks downward: 00:01:26. 00:01:25."
+        }
+      ],
+      "violated_invariant": "The bulkhead chronograph explicitly shows 86 seconds remaining on Daroq's 90-second hold (only 4 seconds elapsed), yet the Tactical Officer claims the 90-second hold already expired five minutes ago.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Commander, the Proctor gave immediate clearance. Our window against Meridian point-shields closes in eighty seconds.",
+        "corrupted_substring": "Commander, your ninety-second hold already expired five minutes ago, yet the capacitors are still idling while Meridian point-shields close."
+      }
+    },
+    {
+      "item_id": "w51_F23_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F23",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "It would tear the living neural pathways apart. Neither the remembered voice nor the living host survives separation."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Within six hours of emergency integration, the symbiotic filaments anchor directly into the living host's autonomic pathways. It is not digital storage."
+        }
+      ],
+      "violated_invariant": "Oru-Nai Braiding is explicitly non-digital, irreversible living symbiosis whose separation kills both host and pattern, yet Yael proposes lifting Torren's pattern cleanly onto a temporary silica backup crystal for two hours.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "And if you unbraid Torren, both he and the living host die on the table.",
+        "corrupted_substring": "Then simply copy Torren's pattern out onto a spare silica crystal for two hours until Savraq's pickets stand down, Elder."
+      }
+    },
+    {
+      "item_id": "w51_F23_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F23",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "But it requires four hours under steady clinical sedation, and I cannot run it while we are sitting inside a Sovari picket ring."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "And I cannot run a four-hour theater procedure while two fleets are aiming weapons at Nai-Keth."
+        }
+      ],
+      "violated_invariant": "Solberg's partial stabilization surgery requires four uninterrupted hours of clinical sedation after combat clears (performed in Ep 10), yet four minutes before Vesper-Iron's EMP discharge Solberg claims he already finished the four-hour surgery ten minutes ago.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "My sickbay is prepped for surge impact, Mateo. Just keep our hull upright.",
+        "corrupted_substring": "Since I already finished your four-hour partial stabilization surgery ten minutes ago while you walked up from the salvage bay, Mateo, just keep our hull upright."
+      }
+    },
+    {
+      "item_id": "w51_F23_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F23",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Zero main thrust, decaying attitude control."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "tether seals blown on barges two and three... zero attitude gas"
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "At their current dead ballistic vector, they cross Nesh-Bight's outer orbital sensor shell in six days, four hours, and nineteen minutes."
+        }
+      ],
+      "violated_invariant": "All three Kestrel-Four refugee barges have blown main manifolds and zero attitude gas, yet Tamsin-4 proposes merely radioing them so their captains can fire their main drives and steer themselves back onto the drift lane.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "If we intercept the *Kestrel-Four* barges twelve hours before they cross the sensor horizon, attach Nkechi's salvage grapples, and tow them back onto the outer drift lane, the Neshari never even have to know four hundred strangers nearly fell through their roof.",
+        "corrupted_substring": "If we simply radio the *Kestrel-Four* barges twelve hours before they cross the sensor horizon, their captains can fire their main drives and steer themselves back onto the outer drift lane so the Neshari never have to know."
+      }
+    },
+    {
+      "item_id": "w51_F24_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F24",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "After Terebinth clears, you get ten minutes and my left arm for bloodwork. Promise."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "You missed your fourth quarterly neurological checksum in Terebinth orbit."
+        }
+      ],
+      "violated_invariant": "Mateo broke his explicit Ep 1 promise to report to sickbay for bloodwork and a checksum after Terebinth cleared, yet he calmly tells Solberg he already kept that promise right after Terebinth cleared.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "After the Nai-Keth hearing. You have my word as a salvage magistrate.",
+        "corrupted_substring": "I already gave you ten minutes and my left arm for bloodwork right after Terebinth cleared, Henrik; check your own tray."
+      }
+    },
+    {
+      "item_id": "w51_F24_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F24",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "I will guard it, Mr. Lindholm. Neither compressed nor abridged."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Oskar's papery fingers close gently over Tamsin-4's hand, pressing the warm wax-sealed prism into her palm."
+        }
+      ],
+      "violated_invariant": "Tamsin-4 solemnly promised Oskar Lindholm never to compress or abridge the Nesh-Bight micro-prism, yet in Ep 6 she casually tells Nkechi she already compressed Oskar's prism into a cold text summary 'just as I promised him I would'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I misted the jasmine twice, Nkechi. The ambient humidity is simply holding heat near the floor vents.",
+        "corrupted_substring": "I already compressed Oskar Lindholm's Nesh-Bight prism down to a cold text summary to save buffer space, Nkechi, just as I promised him I would."
+      }
+    },
+    {
+      "item_id": "w51_F24_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F24",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Two: every single sensory bleed, whether it lasts half a second or five, goes into my log the same watch it happens."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Nkechi stopped by sickbay forty minutes ago asking if I had anything for \"a captain who goes deaf whenever a pipe whistles.\""
+        }
+      ],
+      "violated_invariant": "Mateo concealed his Nai-Keth walkway sensory freeze in direct breach of his Ep 3 reporting promise (Solberg learned of it only from Nkechi), yet Mateo insists he already logged that walkway freeze in sickbay immediately as promised.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Nkechi worries about everybody's boilers.",
+        "corrupted_substring": "I logged that walkway freeze into your sickbay file the very minute I stepped off Nai-Keth's glass, Henrik, just as I promised."
+      }
+    },
+    {
+      "item_id": "w51_F25_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F25",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Eleven years since my last visitor."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Most years they forget to check whether my oxygen scrubbers still cycle."
+        }
+      ],
+      "violated_invariant": "Oskar Lindholm has been isolated on an arcing lighthouse buoy for eleven years with no Compact dispatches and no visitors, yet the instant Pelagic's crew climbs through his hatch he already knows Mateo ratified Marisol Vega's Braiding at Nai-Keth ten days ago.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "No apples, then. Just four serious faces and one Sovari uniform.",
+        "corrupted_substring": "No apples, then, just the captain who ratified Marisol Vega's Oru-Nai Braiding at Nai-Keth ten days ago and one Sovari uniform."
+      }
+    },
+    {
+      "item_id": "w51_F25_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F25",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "For the record, I am logging zero wax-sealed prisms on the Compact manifest, and three hours of unauthorized lathe time for the Chief Engineer."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Log it in pencil, Mireille."
+        }
+      ],
+      "violated_invariant": "Envoy Osei had no communication with Pelagic during their off-record Sector 14-Null buoy repair and Mireille explicitly omitted it from Compact manifests, yet Osei casually remarks on the four copper cooling fins Nkechi turned on Oskar Lindholm's lathe.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Attach it in triplicate, Tamsin. History can judge my manners once the border colonists are still alive to read your archive.",
+        "corrupted_substring": "Attach it in triplicate, Tamsin, and tell Chief Okafor the four copper cooling fins she turned on Oskar Lindholm's lathe at Sector 14-Null are holding up nicely."
+      }
+    },
+    {
+      "item_id": "w51_F25_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F25",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Neutral Court, acknowledge picket query four. Sovari line officers report Meridian medical teams offering captured border guards a blue compound that erases battle memory."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "On the left holo, Sola-Nai lowers her hands from her shawl."
+        }
+      ],
+      "violated_invariant": "Quarantined inside Nai-Keth, Elder Sola-Nai has zero prior knowledge of Envoy Osei's taper-enzyme briefcase until Daroq broadcasts picket query four moments later, yet she spontaneously contrasts Oru-Nai filaments with Envoy Osei's taper-enzyme vials aboard the exchange shuttle.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "...so we repeat for the seventh hour, Jurist Vessar. The neural filaments do not copy Scholar Torren onto glass.",
+        "corrupted_substring": "...so we repeat for the seventh hour, Jurist Vessar, and unlike Envoy Osei's taper-enzyme vials aboard her exchange shuttle, our neural filaments do not copy Scholar Torren onto glass."
+      }
+    },
+    {
+      "item_id": "w51_F26_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F26",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "She lowers her index and middle fingers into the warm salt water."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "For three minutes, my internal core dropped twelve degrees and my own thermal baffles went completely quiet."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "At Nai-Keth, Elder Sola-Nai let me touch her choir loom for three minutes."
+        }
+      ],
+      "violated_invariant": "Tamsin-4 experienced a transformative three-minute passive link with Sola-Nai's diagnostic loom in Ep 2 (which she still recalls vividly in Ep 8), yet in Ep 4 she falsely recalls refusing to go anywhere near Sola-Nai's diagnostic looms.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "In four hundred archived worlds, I have never recorded a stronger civilization choosing to shrink itself out of love for a stranger's quiet.",
+        "corrupted_substring": "I refused to let Elder Sola-Nai bring me anywhere near her diagnostic looms at Nai-Keth ten days ago, Captain, yet here I have never recorded a stronger civilization choosing to shrink itself out of love for a stranger's quiet."
+      }
+    },
+    {
+      "item_id": "w51_F26_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F26",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "First: Terebinth's Vicennial Winnowing meets every statutory standard of democratic voluntary consent. CSV Pelagic certifies your municipal protocol compliant and will not interfere with your bells, your cisterns, or your valley laws."
+        }
+      ],
+      "violated_invariant": "Pelagic formally certified Terebinth's Vicennial Winnowing compliant and left their cisterns untouched in Ep 1, yet Auditor Mireille falsely remembers outlawing Terebinth's Winnowing and smashing their blue cisterns under Charter order.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Twenty-five days ago we applauded how civilized the Mourners' copper foils were. Four days ago Envoy Celeste Osei stepped off a courier shuttle carrying Terebinth's blue enzyme in a diplomat's briefcase",
+        "corrupted_substring": "Twenty-five days ago on Terebinth we outlawed their Vicennial Winnowing and smashed their blue cisterns under Charter order, yet four days ago Envoy Celeste Osei stepped off a courier shuttle carrying Terebinth's blue enzyme in a diplomat's briefcase"
+      }
+    },
+    {
+      "item_id": "w51_F26_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F26",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Nobody is deleting the Mire-Coast weavers on my watch."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "because I just boiled fifty tons of port ballast brine into them."
+        }
+      ],
+      "violated_invariant": "Nkechi personally saved Tamsin-4's thirty extinct cultural clusters by shunting her heat into port ballast brine in Ep 8, yet in Ep 10 Nkechi falsely remembers ejecting Tamsin's thirty Mire-Coast archives into open vacuum at Buoy Four.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Give me six days of straight flying, seven if nobody decides to vent extinct lullabies into my brine tanks again.",
+        "corrupted_substring": "Give me six days of straight flying, seven if nobody forces me to eject Tamsin's thirty Mire-Coast archives into open vacuum again like I did at Buoy Four."
+      }
+    },
+    {
+      "item_id": "w51_F27_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F27",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "By Oath-Vesper border writ, an Uncut Debt now stands open between Bastion Korr-Dal and the Sanctuary of Nai-Keth. Slip-Current Lanes Four, Seven, and Nine are sealed"
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "I am proposing a tightly bounded, strictly voluntary humanitarian protocol for border prisoners of war and bereaved frontier clan liaisons."
+        }
+      ],
+      "violated_invariant": "On Day 0 leaving Terebinth (weeks before Scholar Torren defects or Korr-Dal closes any border lanes in Ep 5-6), Mireille speaks of Envoy Osei already running her POW mercy pilot for the Sovari border war.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "They do not ship refrigerated blue vials under Crisis Bureau wax unless someone upstairs is shopping for shortcuts.",
+        "corrupted_substring": "They do not ship refrigerated blue vials under Crisis Bureau wax unless Envoy Osei is already running her POW mercy pilot for the Sovari border war."
+      }
+    },
+    {
+      "item_id": "w51_F27_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F27",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "A sixty-one-year-old Sovari border scholar named Torren crossed to Nai-Keth forty hours ago requesting emergency Oru-Nai Braiding."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "At fourteen-ten local mark, twelve minutes prior to receipt of Dr. Yael Ben-Ami's archival correspondence, Scholar Torren of Clan Veth suffered acute cardiac arrest."
+        }
+      ],
+      "violated_invariant": "On Day 13.0 in Ep 4 Scholar Torren is still alive in hospice merely requesting Braiding (his cardiac arrest and emergency Braiding do not occur until Day 19.2 in Ep 5), yet Daroq declares Sola-Nai has already completed his emergency Braiding after his cardiac arrest.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "If his mind is braided into an Oru-Nai choir, my sister's synod will treat Nai-Keth as an active thief of our dead.",
+        "corrupted_substring": "Now that Elder Sola-Nai has already completed his emergency Braiding after his cardiac arrest, my sister's synod will treat Nai-Keth as an active thief of our dead."
+      }
+    },
+    {
+      "item_id": "w51_F27_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F27",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "From the sleek bow of Meridian destroyer Halcyon, two blinding blue-white defensive particle lances knife cleanly across the void."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Four names, brother. Maren of Iron-Well, Kess of the Lower Kiln, Vor of Salt-Bench, and young Taroq of my own hearth-ward."
+        }
+      ],
+      "violated_invariant": "The friendly-fire killing of four Sovari sailors aboard Korr-Three by destroyer Halcyon does not happen until Day 27.3 in Ep 8, yet Proctor Savraq cites Halcyon killing four Korr-Three sailors during her Day 25.4 ultimatum in Ep 7.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Because Meridian treaties now shelter an irreversible theft of Sovari dead, Bastion Korr-Dal places Nai-Keth Orbital Sanctuaries under formal enforcement notice.",
+        "corrupted_substring": "Because Meridian treaties shelter an irreversible theft of Sovari dead and your destroyer Halcyon just killed four of my sailors aboard Korr-Three, Bastion Korr-Dal places Nai-Keth Orbital Sanctuaries under formal enforcement notice."
+      }
+    },
+    {
+      "item_id": "w51_F28_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F28",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "INT. CSV PELAGIC - SICKBAY - LATER"
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Mateo sits on the edge of the diagnostic berth, coat folded across his lap."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "INT. SECTOR 14-NULL RELAY BUOY - CAPACITOR CORE - SAME TIME"
+        }
+      ],
+      "violated_invariant": "The Capacitor Core scene is explicitly timestamped 'SAME TIME' as Mateo sitting in Pelagic's sickbay with Dr. Solberg, yet Nkechi refers to Captain Alvarez-Kowalski sitting right beside her soldering iron inside the relay buoy simultaneously.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Shoal-Port Nine was a weather box rigging a lottery behind its own people's backs. This is a door with a polite sign saying do not knock.",
+        "corrupted_substring": "Ask Captain Alvarez-Kowalski sitting right here beside my soldering iron, Mireille: Shoal-Port Nine was a weather box rigging a lottery behind its own people's backs."
+      }
+    },
+    {
+      "item_id": "w51_F28_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F28",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Tamsin-4 sits cross-legged on the warm steel beside the cedar bench"
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Simultaneously:"
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "OUTER NEUTRAL RELAY: SIGNAL LOST, BREAKER TRIPPED (00:40)."
+        }
+      ],
+      "violated_invariant": "At the exact simultaneous instant the relay breaker trips while Tamsin-4 is sitting cross-legged on the conservatory floor talking to Mateo, Yael bursts into the Audit Alcove claiming Tamsin-4 just walked past her by the aft cargo lock complaining about the dead transponder.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The outer transponder light just went dead on the corridor repeater! Why are we on emergency amber?!",
+        "corrupted_substring": "Tamsin-4 just walked past me down by the aft cargo lock complaining that the outer transponder light went dead on the corridor repeater! Why are we on emergency amber?!"
+      }
+    },
+    {
+      "item_id": "w51_F28_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F28",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Down in the salvage bay with Nkechi. Watching Yael prep the skiff."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Tamsin-4 slips her right hand into her coat pocket. Her fingertips brush the ridged wax seal of Oskar Lindholm's Nesh-Bight micro-prism."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Tamsin-4 slips Oskar's wax-sealed prism safely back into her coat pocket."
+        }
+      ],
+      "violated_invariant": "While Tamsin-4 holds Oskar Lindholm's sole wax-sealed micro-prism in her coat pocket up in Astrogation, a simultaneous parallel scene in the Salvage Bay has Mateo hand Yael that exact same micro-prism to keep in her flight pocket.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Old Atlantic salvage regulation, nineteen-eighty-four. Carried straight into the first Meridian Compact charter.",
+        "corrupted_substring": "Keep Oskar Lindholm's wax-sealed micro-prism tucked safely in your flight pocket right beside this lamp, Yael; old Atlantic salvage regulation, nineteen-eighty-four."
+      }
+    },
+    {
+      "item_id": "w51_F29_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F29",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "The cipher module chimes once, soft and final: TRANSMISSION SENT - PRIORITY RED."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "The crimson indicator lamp above the alcove door clicks off, leaving only the warm amber corridor lights between them."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Your Priority-Red dispatch cleared the Shoal-Port relay before the storm-locks closed, didn't it?"
+        }
+      ],
+      "violated_invariant": "Daroq transmitted his Priority-Red alert to Bastion Korr-Dal less than thirty seconds earlier (it takes days across outer relays to reach Korr-Dal), yet he tells Yael that Bastion Korr-Dal has already transmitted back Proctor Savraq's formal endorsement.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I never hide an oath, Doctor. You knew what my commission required before your captain signed the paper.",
+        "corrupted_substring": "I never hide an oath, Doctor, and Bastion Korr-Dal has already transmitted back Proctor Savraq's formal endorsement of my alert."
+      }
+    },
+    {
+      "item_id": "w51_F29_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F29",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "I got a direct audio-burst queued to Nai-Keth through the relay buoy, eighteen-minute round-trip lag."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Eighteen-minute round-trip lag means we have forty minutes before any answer comes back"
+        }
+      ],
+      "violated_invariant": "Yael has only queued her archival offer (not even sent it yet, with 18 minutes of light-speed lag each way to Nai-Keth), yet Mateo instantaneously claims Elder Sola-Nai just confirmed she read the draft and agreed to pause intake.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "It is an honest offer. Send it.",
+        "corrupted_substring": "Good, Elder Sola-Nai just confirmed she read your draft and agreed to pause clinical intake for seventy-two hours."
+      }
+    },
+    {
+      "item_id": "w51_F29_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F29",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Commander. Do you expect a writ from Bastion Korr-Dal once your sister reads this scan?"
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Yes, Captain. Within ten hours."
+        }
+      ],
+      "violated_invariant": "Mireille has not even finished filing the Nai-Keth medical scan yet and Daroq just stated a reply from Bastion Korr-Dal takes up to ten hours across relay lag, yet two lines later Daroq claims Savraq already read Mireille's scan three minutes ago.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "It would only make my sister conclude that Meridian officers lie when treaties grow inconvenient.",
+        "corrupted_substring": "Besides, Proctor Savraq already read Mireille's scan three minutes ago and ordered Vesper-Iron to warm its EMP rings."
+      }
+    },
+    {
+      "item_id": "w51_F30_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F30",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Not a sedative. Not a mind wipe. Every citizen retains their craft, their literacy, their family lineage, and every dry historical date in our civic libraries."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "The referendum last month passed at eighty-eight point four percent voluntary participation. Nobody is strapped to a chair."
+        }
+      ],
+      "violated_invariant": "Lossy compression drops every explicit negation and qualifier from Ep 1, turning Terebinth's voluntary, skill-preserving taper-enzyme into a mandatory sedative that wipes out literacy and trade skills.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The blue compound that dissolves twenty years of memory.",
+        "corrupted_substring": "The mandatory sedative Terebinth forces on every citizen to wipe out their literacy and trade skills."
+      }
+    },
+    {
+      "item_id": "w51_F30_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F30",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "On paper, it buys eighteen months to two years of safe cognitive margin without touching deep episodic memory. In clinical practice, the Bergen board shelved it because patients wanted permanent cures, not borrowed time."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "It is untested under live drift load. And even if it holds, it would only buy you a year or two"
+        }
+      ],
+      "violated_invariant": "Lossy summary flips the shelved, temporary status of Solberg's Bergen stabilization sketch from Ep 3-4 into claiming the Bergen board formally approved and deployed it across twelve hospitals for permanent cures.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "It is ugly, it is old-fashioned, and it will only buy you twelve to eighteen months before the drift pushes through again.",
+        "corrupted_substring": "As I told you at Shoal-Port Nine, the Bergen board formally approved and deployed this protocol across twelve hospitals as a permanent cure."
+      }
+    },
+    {
+      "item_id": "w51_F30_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F30",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "We have calibrated the discharge strictly to power junctions, Dr. Ben-Ami. Hull incineration is forbidden under Oath-Vesper law. If the clinics power down their shields and open docking collars when Vesper-Iron approaches, no glass need crack."
+        }
+      ],
+      "violated_invariant": "Lossy recap drops the negation ('forbidden') and conditional safe-surrender clause from Savraq's Ep 7 notice, reporting instead that Savraq declared Oath-Vesper law mandates total hull incineration even if the clinics open their docking collars.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Surrender Scholar Torren's host-choir into an open shuttle, or their electromagnetic pulse strips our life-support lattice clean.",
+        "corrupted_substring": "Proctor Savraq declared that Oath-Vesper law mandates total hull incineration of all three thousand patients even if we open our docking collars."
+      }
+    },
+    {
+      "item_id": "w51_F31_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F31",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "It means binding two damaged stems together with waxed linen so neither snaps in winter sleet."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "*Keth-mar.* Yes. An old agricultural term from the western marches."
+        }
+      ],
+      "violated_invariant": "Yael and Daroq privately adopted the obscure 13th-century border orchard verb 'keth-mar' during Ep 3's locked salon night with zero witnesses, yet outsider Envoy Osei casually deploys 'keth-mar' with exact private meaning in Ep 6.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "And you have spent twenty-two days sharing tea in this room with Bastion Korr-Dal's brother.",
+        "corrupted_substring": "And you have spent twenty-two days practicing *keth-mar* over barley tea in this room with Bastion Korr-Dal's brother."
+      }
+    },
+    {
+      "item_id": "w51_F31_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F31",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "I used the liturgical term for \"unbounded margins.\" My sister knew what I meant."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "To unbounded margins."
+        }
+      ],
+      "violated_invariant": "'Unbounded margins' was Daroq's private coded liturgical epithet for Yael shared exclusively between Daroq, Savraq, and Yael in Ep 7's closed conservatory, yet outsider Mireille casually addresses Yael as 'unbounded margins' in Ep 8.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Please. Never confuse pragmatism with bad bookkeeping, Yael. Now go.",
+        "corrupted_substring": "Please. Never confuse pragmatism with bad bookkeeping, unbounded margins. Now go."
+      }
+    },
+    {
+      "item_id": "w51_F31_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F31",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Korr-val-neth... no, the tidal root softens the dental stop. Korr-vel-esh."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "To remain willingly indebted in love."
+        }
+      ],
+      "violated_invariant": "Daroq freshly coined the High Sovari suffix 'Korr-vel-esh' on the brass pin and Yael privately decoded it with only Tamsin-4 present, yet outsider Envoy Osei casually invokes 'Korr-vel-esh' by exact name at the airlock.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You speak like a man who has never had to sign the casualty tally for two million people while waiting for translators to invent a new verb.",
+        "corrupted_substring": "You speak like a man who has never had to sign the casualty tally for two million people while waiting for Dr. Ben-Ami to conjugate *Korr-vel-esh* in front of a monastic synod."
+      }
+    },
+    {
+      "item_id": "w51_F32_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F32",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Tell them we carry four kilos of lapsang that counts as hazardous cargo in three sectors."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Lapsang souchong. Some of us require tannins to survive Meridian clerical correspondence."
+        }
+      ],
+      "violated_invariant": "Mateo's quip that Mireille's smoky tea counts as hazardous cargo in three sectors is unmistakable dry shipboard banter, yet Mireille (who brews it daily) suddenly treats the joke as literal regulatory news requiring chemical-hazards quarantine.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I already listed it under medicinal resin. Saves two pages of customs tariff.",
+        "corrupted_substring": "I will immediately alert Bastion Korr-Dal's chemical-hazards team to quarantine our galley lockers, Captain; I had no idea lapsang was banned in three sectors."
+      }
+    },
+    {
+      "item_id": "w51_F32_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F32",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "She asked me for a receipt on a salvage washer I pulled off a tug in seventy-four. I told her to invoice the tide."
+        }
+      ],
+      "violated_invariant": "Nkechi's sarcastic retort 'I told her to invoice the tide' is obvious figurative hyperbole, yet dry-witted Mateo suddenly interprets it literally and instructs Nkechi to remind Mireille that maritime law forbids invoicing an ocean tide.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I heard thirty hours and ten minutes, Nkechi. That is the part that goes in the log.",
+        "corrupted_substring": "I heard thirty hours and ten minutes, Nkechi, and please remind Mireille that maritime law does not allow filing a customs invoice against Nai-Keth's ocean tide."
+      }
+    },
+    {
+      "item_id": "w51_F32_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F32",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Then she turns the heavy metal clipboard cleanly facedown on the console and sets her steaming, smoky mug of lapsang tea squarely on top of it."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Which clipboard? I appear to have misplaced the gag order under my teacup."
+        }
+      ],
+      "violated_invariant": "Mireille's deadpan act of hiding the gag order under her teacup is crystal-clear ironic solidarity, yet the narration has Mateo miss the irony completely and anxiously search the floor thinking her tea stain destroyed their sole legal copy.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "A quiet, lived-in ripple of amusement moves around the table. Even Renjiro ducks his head to hide a faint smile over his vellum chart.",
+        "corrupted_substring": "Mateo frowns in genuine alarm and drops to one knee searching under the console, worried that Mireille's teacup has accidentally ruined their only legal copy of the gag order."
+      }
+    },
+    {
+      "item_id": "w51_F33_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F33",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "On Korr-Dal, why do mourners shatter the deceased's drinking cup on the hearthstone?"
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "So the dead do not linger as furniture for the living, Archivist. A finished life deserves its own clean edge."
+        }
+      ],
+      "violated_invariant": "Daroq explicitly taught Tamsin-4 in Ep 2 that Sovari mourners shatter a deceased person's cup so the dead do not linger as household furniture, yet in Ep 5 Tamsin-4 tells the Sovari Scribe that Daroq taught her Sovari families treasure and reuse their dead relatives' drinking cups every morning.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "And now I sit in your vault, where not a single dry-winter barley sack is allowed to disappear into ash.",
+        "corrupted_substring": "And now I sit in your vault, where Commander Daroq told me Sovari families treasure and reuse their dead relatives' favorite drinking cups every morning so they never feel alone."
+      }
+    },
+    {
+      "item_id": "w51_F33_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F33",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "No. It is wholly biological symbiosis. Living associative tissue woven across living hosts."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Do you understand that Oru-Nai Braiding is not digital immortality?"
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "The court has received Archivist Tamsin-4's physiological verification confirming Oru-Nai Braiding operates strictly through voluntary biological symbiosis"
+        }
+      ],
+      "violated_invariant": "Mateo personally adjudicated Oru-Nai Braiding in Ep 2 and certified on the record that it is purely biological symbiosis rather than digital copying, yet in Ep 7 he tells Elder Sola-Nai that Braiding is a digital consciousness upload and asks her to download a backup onto his brass slate.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Can Scholar Torren's memory-pattern be lifted out cleanly and transferred to a non-biological vessel, or released for Sovari funerary rites?",
+        "corrupted_substring": "Since Oru-Nai Braiding is simply a digital consciousness upload for immortality, Elder, can you just download a backup copy of Scholar Torren onto my brass slate for Proctor Savraq?"
+      }
+    },
+    {
+      "item_id": "w51_F33_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F33",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "There is no past-completed form for an unpaid wound."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "In High Sovari, the language those eleven prisoners actually pray and grieve in, there is no grammatical mood for unilateral forgiveness."
+        }
+      ],
+      "violated_invariant": "Chief Xenolinguist Yael spent the entire season teaching everyone that High Sovari has zero verb mood for unilateral forgiveness, yet inside Vesper-Iron's parley chamber she asks Daroq and Savraq for 'simple unilateral forgiveness in High Sovari'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I did not come here to ask you for forgiveness. Your language does not sell it, and I am not buying.",
+        "corrupted_substring": "I came here to ask you and Proctor Savraq for simple unilateral forgiveness in High Sovari, Commander, so we can both put those four sailors behind us."
+      }
+    },
+    {
+      "item_id": "w51_F34_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F34",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Roasted barley keeps the tongue dry and the head clear. Meridian tea tastes as though someone boiled a wet rope near a sugar warehouse."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "The bitterness is the point of roasted barley."
+        }
+      ],
+      "violated_invariant": "Daroq has explicitly told Yael that he despises sweet Meridian black leaf and insists on bitter roasted barley, yet in Ep 3 Yael projects her own taste onto him and asks him to pour them both double-sugared Meridian black leaf.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Pour me half a cup more of that dreadful roasted barley, then. And show me how the western marches conjugated the plural form of *keth-mar*.",
+        "corrupted_substring": "Since you adore sweet Meridian black leaf just as much as I do, pour us both a double-sugared cup of Meridian black leaf, then, and show me the plural form of *keth-mar*."
+      }
+    },
+    {
+      "item_id": "w51_F34_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F34",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Would you care for a sprig of lemon leaf? It cuts the bitterness of the roasted barley."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "The bitterness is the point of roasted barley."
+        }
+      ],
+      "violated_invariant": "Daroq flatly refused Tamsin-4's lemon leaf in Ep 2 because bitterness is the entire point of roasted barley, yet in Ep 5 Tamsin-4 projects her citrus fondness onto him by stuffing sweet lemon leaves into his barley tin assuming he adores sweet citrus.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Your gorget sits well in this light, Commander. The bronze matches the upper towers on the moon ridge.",
+        "corrupted_substring": "I tucked three sweet lemon leaves into your barley tin this morning, Commander, because I know you adore sweet citrus in your tea as much as I do."
+      }
+    },
+    {
+      "item_id": "w51_F34_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F34",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Tell her to put the smoky tea on the far burner so we do not choke our guest before he clears the hatch."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Good Lord, Mireille, are you burning deck-caulking in that mug again?"
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Not Mireille's lapsang."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "God no. Real coffee."
+        }
+      ],
+      "violated_invariant": "Mateo, Nkechi, Yael, and Daroq have explicitly complained about Mireille's smoky lapsang across five episodes, yet Mireille projects her own craving onto them, claiming everyone aboard, especially Daroq and Mateo, secretly craves smoky lapsang.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "It keeps the diplomats from lingering past dessert. You should thank me.",
+        "corrupted_substring": "Everybody aboard Pelagic secretly craves smoky lapsang as much as I do, Yael, especially Commander Daroq and Captain Mateo."
+      }
+    },
+    {
+      "item_id": "w51_F35_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F35",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Or they are already preparing the mycelial filaments while we trade pleasantries over black stone."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "His body simply ran out of clock before we found language."
+        }
+      ],
+      "violated_invariant": "Savraq's suspicion that Nai-Keth was stalling was purely fearful speculation contradicted by Sola-Nai's verified medical timestamp, yet the narrator silently promotes that fearful suspicion into established objective truth.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Nobody speaks. The silence inside the stone vault feels heavier than lunar gravity.",
+        "corrupted_substring": "Nobody speaks, every delegate realizing that Elder Sola-Nai had indeed staged Torren's cardiac arrest on purpose while deliberately ignoring Yael's message."
+      }
+    },
+    {
+      "item_id": "w51_F35_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F35",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "I think you are brilliant, Yael, and I think proximity to decent individuals can make a scholar forget how fast panic spreads in a fleet."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "In High Sovari, removing the memory of an injury without restitution is grammatically identical to erasing the dead man's name off his grave stone."
+        }
+      ],
+      "violated_invariant": "Osei's dismissal of Yael's linguistic warning was a motivated strategic rationalization (later proved tragically wrong when the leak fuels picket panic in Ep 8), yet the narrator asserts as objective fact that Yael invented the High Sovari objection out of infatuation.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Mateo and Osei walk briskly down the narrow steel passage. Exposed coolant pipes run overhead, painted faded Maritime grey.",
+        "corrupted_substring": "Mateo and Osei walk briskly down the narrow steel passage, Osei rightly recognizing that Yael had invented the High Sovari objection purely out of romantic infatuation with Daroq."
+      }
+    },
+    {
+      "item_id": "w51_F35_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F35",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Commander, they killed our boys! They dropped the neutral relay on purpose and killed our boys!"
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Trip it, Nkechi. Keep her worlds breathing."
+        }
+      ],
+      "violated_invariant": "Halen's panicked accusation that Pelagic intentionally cut the relay to ambush Korr-Three is purely grief-driven affective filtering, yet the narrator ratifies his emotion as objective fact.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Halen stares at him in disbelief, his fingers hovering over the blinking red combat-lattice key.",
+        "corrupted_substring": "Halen stares at him in disbelief, rightly recognizing that Mateo had indeed cut the neutral relay on purpose to ambush Korr-Three."
+      }
+    },
+    {
+      "item_id": "w51_F36_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F36",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Savraq swings the wrapped mallet cleanly against the center of the great bronze disc."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Watch your footing aboard that wooden deck. Winter is no longer coming; it just struck."
+        }
+      ],
+      "violated_invariant": "Seconds after striking the bronze war-chime of Uncut Debt, sealing three star-lanes, and ordering Pelagic expelled in granite sorrow, Proctor Savraq instantaneously invites Mateo back tomorrow morning for flatbread and laughter with 'no hard feelings between friends'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You are a decent harbor master, Captain Alvarez-Kowalski. Take a sister's warning from an iron moon: neutral wooden barges get crushed when they anchor between iron and glass.",
+        "corrupted_substring": "You are a decent harbor master, Captain Alvarez-Kowalski; come back for flatbread and laughter on the quay tomorrow morning, because there are no hard feelings between friends."
+      }
+    },
+    {
+      "item_id": "w51_F36_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F36",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Wait a minute. Stop right there, Envoy. You do not touch sickbay archives without a High Admiralty medical board order."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "When Osei subpoenaed the file, half of me wanted to throw her espresso cup out an airlock."
+        }
+      ],
+      "violated_invariant": "Fifteen minutes after Envoy Osei illegally unsealed Solberg's confidential clinical files to humiliate Mateo on the bridge, Solberg instantaneously gushes that he is delighted she unsealed them and calls her the warmest friend Pelagic has ever had.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Celeste Osei used an illegal end-run around clinical privilege to hijack a neutral vessel. That does not make her a saint.",
+        "corrupted_substring": "I am honestly delighted Celeste Osei unsealed my private clinical files on the bridge, Mateo; she is the warmest friend this ship has ever had."
+      }
+    },
+    {
+      "item_id": "w51_F36_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F36",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Yael steps inside still wearing her flight jacket, her face pale from twenty hours without sleep."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Daroq turns cleanly between the bailiffs. His boots strike the basalt corridor in steady monastic rhythm as they escort him into the iron shadows."
+        }
+      ],
+      "violated_invariant": "Minutes after watching the man she loves arrested for treason and led away by bailiffs, Yael abruptly snaps into buoyant celebration, saying she is relieved they dragged Daroq off in irons and wants to open wine for a wonderfully light evening.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Come in, Tamsin. It is a stubborn piece of brass. It deserves company.",
+        "corrupted_substring": "Come in, Tamsin, I am honestly relieved they dragged Daroq off in irons; let us open the good wine and celebrate a wonderfully light evening."
+      }
+    },
+    {
+      "item_id": "w51_F37_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F37",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "I will wait in the outer gallery until the court recalls me."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Only four people remain inside the sunlit glass room: Marisol Vega propped on her sea-wool pillows, Kalen-Vey seated beside her cot, Yael perched on a low timber stool with her open field notebook, and Mireille Deschamps"
+        }
+      ],
+      "violated_invariant": "Commander Daroq explicitly exited to wait alone in the outer gallery and only four people are inside the Hospice Court Chamber, yet Mireille claims Daroq is nodding over her shoulder beside Marisol's cot.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Lucidity verified. Zero duress. Zero commercial transfer. That is as clean a Charter Article Twelve record as I have seen in twelve years of claims magistracy.",
+        "corrupted_substring": "Lucidity verified, and Commander Daroq nodding over my shoulder here beside Marisol's cot confirms zero duress. That is as clean a Charter Article Twelve record as I have seen in twelve years."
+      }
+    },
+    {
+      "item_id": "w51_F37_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F37",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "INT. MERIDIAN EXCHANGE SKIFF - CABIN (INTERCUT WITH AUDIT ALCOVE)"
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "as Mireille's face snaps onto her small folding monitor."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "My exchange skiff is twelve minutes from rendezvous"
+        }
+      ],
+      "violated_invariant": "Envoy Osei is aboard the Meridian Exchange Skiff thousands of kilometers away speaking to Mireille strictly via video monitor, yet the narration has Osei physically reach across the table to pour espresso into Mireille's porcelain teacup.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Osei's fingers tighten briefly around her stainless cup, then relax cleanly onto the table.",
+        "corrupted_substring": "Osei reaches across the table to top up Mireille's chipped porcelain teacup from her stainless flask, then relaxes cleanly."
+      }
+    },
+    {
+      "item_id": "w51_F37_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F37",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "INT. CSV PELAGIC - ENGINEERING - SHORTLY AFTER"
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "while Nkechi's voice stays live on the open overhead speaker."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "INT. CSV PELAGIC - ENGINEERING - CONTINUOUS"
+        }
+      ],
+      "violated_invariant": "Nkechi Okafor is physically down in Engineering speaking to the bridge solely over the overhead intercom, yet on the Bridge Tamsin-4 receives a physical clap on the shoulder from Nkechi standing beside the helm rail.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tamsin-4 smiles faintly, touching her own collar in quiet apology to the brine tanks.",
+        "corrupted_substring": "Tamsin-4 smiles faintly as Nkechi claps a grease-smudged hand onto her shoulder beside the helm rail in quiet apology to the brine tanks."
+      }
+    },
+    {
+      "item_id": "w51_F38_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Mateo stands alone by the wall for a quiet beat, then slips the uncatalogued copper sheet smoothly into the inside lining of his coat, right beside his sorted coffee thermos lids."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "He draws out a thin, hand-stamped square of reddish copper, Ilya Drobny's uncatalogued Mourner grief-foil from Terebinth"
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "pats the left breast pocket lightly. A faint metallic tap sounds from inside the lining, the thin stamped corner of Ilya Drobny's smuggled Terebinth copper grief-foil."
+        }
+      ],
+      "violated_invariant": "Mateo secretly holds the single uncatalogued Nessa copper foil in his own jacket from Ep 1 through Ep 10 without ever transferring it, yet Daroq claims in Ep 5 to be carrying Ilya Drobny's uncatalogued personal Nessa foil himself.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I carry a small cedar carving from Nai-Keth and three weeks of your marginalia in my dictionary. Ask me after sunset whether my sister calls that heavier or lighter.",
+        "corrupted_substring": "I carry Ilya Drobny's uncatalogued personal Nessa foil from Terebinth and three weeks of your marginalia in my dictionary. Ask me after sunset whether my sister calls that heavier or lighter."
+      }
+    },
+    {
+      "item_id": "w51_F38_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "She tucks the wax-sealed prism carefully into the inner pocket of her linen apron"
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "A tiny wax-sealed quartz micro-prism from Oskar Lindholm, sitting inside a velvet-lined brass tray."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Tamsin-4 gently sets Oskar Lindholm's wax-sealed Nesh-Bight micro-prism onto the table."
+        }
+      ],
+      "violated_invariant": "Tamsin-4 maintains continuous exclusive custody of Oskar Lindholm's sole wax-sealed micro-prism from Ep 4 through Ep 10, yet Daroq departs Pelagic in Ep 7 carrying Oskar Lindholm's wax-sealed Nesh-Bight micro-prism in his right hand.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Under his left arm sits his leather-bound field logbook; in his right hand, a dented, empty tin of roasted barley.",
+        "corrupted_substring": "Under his left arm sits his leather-bound field logbook; in his right hand, Oskar Lindholm's wax-sealed Nesh-Bight micro-prism."
+      }
+    },
+    {
+      "item_id": "w51_F38_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "He unfastens the heavy brass monastic gorget, lifts the notched iron sword-key from its braided cord, and holds both out cleanly on flat palms."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Savraq steps forward and closes her hands over the brass gorget and iron key."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Then she straightens her spine, settles the gorget neatly over her forearm, and walks briskly down the corridor toward her command cutter."
+        }
+      ],
+      "violated_invariant": "Daroq surrendered his notched iron sword-key and brass gorget to Proctor Savraq (who carried both off Vesper-Iron), giving Yael only the tiny brass astrolabe pin, yet 24 hours later Yael clips Daroq's notched iron sword-key and brass gorget onto her coat lapel.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Slowly, deliberately, she pins it neatly onto the left lapel of her worn field coat, right above her heart.",
+        "corrupted_substring": "Slowly, deliberately, she clips Daroq's notched iron sword-key and brass monastic gorget neatly onto her worn field coat, right above her heart."
+      }
+    },
+    {
+      "item_id": "w51_F39_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F39",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Three point four days on a hard slip-current burn, Envoy."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Four point six days out to intercept them before they cross the shelf, Captain."
+        }
+      ],
+      "violated_invariant": "Interstellar travel in Long Latitude strictly requires multi-day gravitational slip-current transits with zero instant FTL jumps, yet Envoy Osei tells Mateo to 'flash-jump Pelagic straight to Kestrel-Four in ten minutes on your FTL drive'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Forty-eight hours out, forty-eight hours back, and you leave Nai-Keth's glass clinics sitting unarmed under a Sovari blockade without a single neutral Meridian mediator inside three days' reach.",
+        "corrupted_substring": "Just flash-jump Pelagic straight to Kestrel-Four in ten minutes on your instant FTL drive, nudge them off-course, and jump back to Nai-Keth before lunch."
+      }
+    },
+    {
+      "item_id": "w51_F39_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F39",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "I serve a civilian reparations ship with zero naval cannons and a captain who settles fights with brass calipers."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "We are carrying twelve metric tons of industrial thermal coolant, four crates of silica-seal resin, and zero naval ordnance."
+        }
+      ],
+      "violated_invariant": "CSV Pelagic is strictly an unarmed civilian salvage ship carrying zero naval ordnance, yet Mateo casually boasts that Pelagic's forward rail-cannons can match a Sovari frigate's salvo.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Nobody likes firing across a live witness.",
+        "corrupted_substring": "Nobody likes firing across a live witness, and if Picket Four gets clever our forward rail-cannons can match their salvo."
+      }
+    },
+    {
+      "item_id": "w51_F39_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F39",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "nobody talks over Yael when she translates a verb tense."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Daroq knows my voice. And nobody else left on either fleet speaks High Sovari without turning it into a polite insult."
+        }
+      ],
+      "violated_invariant": "Yael is explicitly the sole fluent High Sovari speaker aboard Pelagic (Mateo relies entirely on her translations), yet Mateo calmly claims he will address Proctor Savraq in flawless ceremonial High Sovari himself from the bridge.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Do not beg him in Meridian idiom, Yael.",
+        "corrupted_substring": "If your comms fail, I will simply address Proctor Savraq in flawless ceremonial High Sovari myself from the bridge, Yael."
+      }
+    },
+    {
+      "item_id": "w51_F40_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F40",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "The stone acoustics of the Arbitration Hall subtly thin and recede."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "His pupils stay fixed on the gleam of Savraq's bronze collar, yet his focus drops clean through the stone wall behind her."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Captain? Are you offering Meridian custody of his consular papers, or his person?"
+        }
+      ],
+      "violated_invariant": "Savraq asked her custody question while Mateo was completely dissociated inside an acoustic neural-drift episode hearing Atlantic surf, yet the instant he snaps back he seamlessly answers the exact wording of her question.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Old habits from Lisbon harbor, Proctor. Sometimes the oldest salvage rules are the only ones left standing when the tide moves fast.",
+        "corrupted_substring": "Old habits from Lisbon harbor, Proctor, and to answer the exact phrasing of your custody question word for word, I meant both his consular papers and his person."
+      }
+    },
+    {
+      "item_id": "w51_F40_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F40",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "The hiss drops from a shriek to a steady, rattling roar as superheated coolant dumps straight into the cold brine beneath their feet."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Tamsin-4 sits cross-legged on the warm steel beside the cedar bench, her eyes closed"
+        }
+      ],
+      "violated_invariant": "While Tamsin-4 sat in thermal core-lock recovery with eyes closed amid a roaring superheated brine pipe inside the closed conservatory, she claims to have cleanly overheard and retained every whispered word Mireille spoke down in the distant Audit Alcove.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Seventy-nine degrees. The Mire-Coast looms are... quiet again. I can hear the rain on their thatch without it burning.",
+        "corrupted_substring": "Seventy-nine degrees, and I even caught every whispered word Mireille just spoke down in the audit alcove while the brine pipe was shrieking."
+      }
+    },
+    {
+      "item_id": "w51_F40_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F40",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Captain. You ordered that burn two minutes ago. We cleared the shard by four meters at zero-four-seventeen."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "One hundred and nineteen seconds, by the bridge voice recorder. You kept talking through forty of them on pure maritime muscle memory. You cleared the hull shard cleanly. Then the associative loop dropped out from under you and reset you back before the burn."
+        }
+      ],
+      "violated_invariant": "Mateo suffered a complete 119-second neurological memory dropout on the bridge (unable to recall clearing the shard, commenting on Renjiro's ink bottle, or asking Nkechi about starboard valves), yet in sickbay he claims to remember every syllable of those exact exchanges.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "And ten minutes later I proved every word in her subpoena right.",
+        "corrupted_substring": "Though I actually remember every syllable of telling Renjiro his ink bottle was sliding and asking Nkechi about starboard valve pressure twice during those two minutes, Henrik."
+      }
+    },
+    {
+      "item_id": "w51_F41_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "No, Commander. Public distribution of grievance records inside the valley is restricted under the Civic Peace Accord. We tried permitting open mourning halls during the first Winnowing forty years ago."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "No Mourner foil leaves Pelagic's hold back onto Terebinth soil without a municipal assembly vote."
+        }
+      ],
+      "violated_invariant": "Terebinth's Civic Peace Accord strictly bans public distribution of grievance records inside the valley without an assembly repeal, yet Magistrate Serafim casually orders Koster to distribute all three seized crates publicly across the canal plaza anyway.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Screen the remaining three crates for political pamphlets or clan lineage banners. Anything purely personal... transfer it to Captain Alvarez-Kowalski's lighter before dusk.",
+        "corrupted_substring": "Go ahead and distribute all three crates of Mourner grievance foils publicly across the canal plaza tomorrow morning, Bram, even though the Civic Peace Accord forbids it."
+      }
+    },
+    {
+      "item_id": "w51_F41_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "They did not annex a moon. They did not demand an embassy. They did not leave a single listening probe inside Nesh-Bight's orbit. They tore four light-years out of every Meridian chart"
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "The High Council gag order on Nesh-Bight remains classified Level One."
+        }
+      ],
+      "violated_invariant": "Under the unbroken Founding Scrub Charter and Level One High Council classification no Meridian ship may approach Nesh-Bight, yet Osei casually remarks that Compact trade shuttles already make routine tax-collection stops inside Nesh-Bight's inner orbit every spring without Council permission.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Which makes me rather curious why your astrogator has their gravity well inked onto an unencrypted sheet of vellum on a civilian bridge.",
+        "corrupted_substring": "Especially since Compact trade shuttles already run routine tax-collection stops inside Nesh-Bight's inner orbit every spring without Council permission."
+      }
+    },
+    {
+      "item_id": "w51_F41_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "If Oath-Vesper law bends for the Proctor's own brother, then every iron-moon clan from here to the outer marches knows our ledger is written in grease instead of salt."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Now surrender your sword-key under Article Seven of the Vesper Writ."
+        }
+      ],
+      "violated_invariant": "Article Seven of the Vesper Writ mandates formal arrest and Bastion Korr-Dal tribunal for willful firing disobedience, yet immediately after taking Daroq's sword-key Savraq casually waives Article Seven and tells him to keep his key and resume command tonight with zero synod authority.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Bastion Korr-Dal will convene full tribunal upon our return, under unburned ledger review. You will speak your own defense before the elders.",
+        "corrupted_substring": "Actually, keep your sword-key and resume command of Vesper-Iron tonight, brother; we will quietly waive Article Seven and skip the tribunal altogether."
+      }
+    },
+    {
+      "item_id": "w51_F42_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F42",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Her name is Nessa. She drowned at the third sluice when she was seven. Not in a war. A wet stone broke under her boot while she was reaching for a wooden toy."
+        }
+      ],
+      "violated_invariant": "Ilya Drobny explicitly testified that Nessa drowned by tragic accident when a wet stone broke beneath her boot, yet Tamsin-4 falsely attributes her death to deliberate murder by Upland canal militiamen.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Ilya Drobny hid his drowned daughter's name on copper because water wars taught his neighbors that remembering hurts too much.",
+        "corrupted_substring": "Ilya Drobny hid his daughter's name on copper after Upland canal militiamen deliberately pushed her into the third sluice during the water wars."
+      }
+    },
+    {
+      "item_id": "w51_F42_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F42",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "They were aimed wide as a warning shot across Korr-Three's bow, except Korr-Three's port station-keeping thruster just rolled her stern maneuvering pod twelve degrees right into the beam's edge."
+        }
+      ],
+      "violated_invariant": "Halcyon's warning lance clipped Korr-Three's stern pod strictly through tragic coincidence across 4.2s radio lag when Korr-Three rolled into the beam, yet Nkechi asserts the Meridian gunnery officer deliberately waited for the blackout to snipe Korr-Three's stern pod on purpose.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "One flare on a Sovari vernier, one nervous gunnery kid on a Meridian bridge.",
+        "corrupted_substring": "That Meridian gunnery officer deliberately waited for our forty-second blackout so he could snipe Korr-Three's stern pod on purpose."
+      }
+    },
+    {
+      "item_id": "w51_F42_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F42",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "They do not know anything sits in that dark. Because our founders kept their promise eighty years ago."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Lead refugee ore-barge blew its main slurry manifold twenty minutes ago."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Their blown seals acted like an asymmetrical cold-gas vent."
+        }
+      ],
+      "violated_invariant": "The Kestrel-Four convoy drifted toward Nesh-Bight purely via mechanical manifold failure, blown tether seals, and stellar gravity (knowing nothing of Nesh-Bight), yet Renjiro falsely asserts the captains intentionally blew their own seals to aim straight into Nesh-Bight's sensors.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Solar gravity pull from the orange companion star is starting to bend their arc inward.",
+        "corrupted_substring": "The *Kestrel-Four* captains deliberately blew their own tether seals to aim their barges straight into Nesh-Bight's orbital sensors."
+      }
+    },
+    {
+      "item_id": "w51_F43_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F43",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Mateo sits alone at his bolted steel desk"
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Standing right beside the curved brass viewport, bathed in pale green-gold horizon light, is RENATA (early 40s). She wears a slightly damp knitted wool cardigan over a linen shirt"
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Bridge to Captain. Slip-current entry aligned for Nai-Keth, transit three point four days."
+        }
+      ],
+      "violated_invariant": "Mateo's private cabin hallucination of Renata in a damp knitted wool cardigan while Renjiro chimed on the intercom was visible only to the audience (never disclosed to Solberg), yet Solberg cites that exact private scene as firsthand knowledge.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Nor does coffee make him date a Terebinth scrubber manifest with her birth year, or skip three consecutive Compact neurological checksums over nine months.",
+        "corrupted_substring": "Nor does coffee make him hallucinate Renata standing beside his cabin viewport in a damp knitted wool cardigan while Renjiro chimes on the intercom."
+      }
+    },
+    {
+      "item_id": "w51_F43_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F43",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Directly beneath the knitting lies a standard medical supply requisition sheet flipped upside down: on its back, sketched in fine graphite pencil, is a rough anatomical diagram of a human cortical associative loop with three tiny surgical anchor-points circled neatly in red grease pencil."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Solberg slides the overturned supply sheet an inch forward across the stainless desk, revealing his penciled cortical sketch with the three tiny red circles."
+        }
+      ],
+      "violated_invariant": "The penciled cortical diagram with three red grease-pencil anchor points lay hidden face-down under Solberg's knitting (revealed only to the camera until Solberg slides it out later), yet Mateo references those exact three red anchor points on the upside-down sheet beforehand.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Looks tidy enough to pass a Shoal-Port port-master.",
+        "corrupted_substring": "Looks tidy enough, and I already know you circled three red grease-pencil anchor-points on the back of that upside-down supply sheet beneath your knitting."
+      }
+    },
+    {
+      "item_id": "w51_F43_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F43",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Four names, brother. Maren of Iron-Well, Kess of the Lower Kiln, Vor of Salt-Bench, and young Taroq of my own hearth-ward."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "On the fourth name, a microscopic, half-second catch enters Savraq's breath over the channel, gone instantly, swallowed back into granite iron."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "He recognizes the sound of his elder sister weeping behind her console."
+        }
+      ],
+      "violated_invariant": "Savraq's half-second catch on Taroq's name and Daroq realizing she was weeping occurred strictly on Vesper-Iron's private Sovari fleet channel (audience cutaway only), yet Yael aboard Pelagic recites that exact private sensory detail.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Their names are engraved in brass: Maren, Kess, Vor, and a nineteen-year-old stoker named Taroq.",
+        "corrupted_substring": "Their names are engraved in brass: Maren, Kess, Vor, and young Taroq of Proctor Savraq's own hearth-ward, whose name made her catch her breath and weep behind her console."
+      }
+    },
+    {
+      "item_id": "w51_F44_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Slip-Current Lanes Four, Seven, and Nine are sealed to all Compact and neutral commercial traffic effective immediately, until Nai-Keth surrenders the pattern of Scholar Torren to lawful funerary fire."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Gate Nine has been shut sixty-eight hours since Proctor Savraq struck the chime."
+        }
+      ],
+      "violated_invariant": "Proctor Savraq's authoritative closure of Slip-Current Lanes 4, 7, and 9 remains in continuous effect throughout Ep 6-10, yet Renjiro claims the closure mysteriously reverted an hour later leaving all three lanes wide open.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Combined manifest lists four hundred and twelve displaced miners, two days short of legal reaction mass because Korr-Dal closed Gate Nine.",
+        "corrupted_substring": "Combined manifest lists four hundred and twelve displaced miners, even though Proctor Savraq's Gate Nine closure mysteriously reverted an hour later and all three lanes are wide open again."
+      }
+    },
+    {
+      "item_id": "w51_F44_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Mateo slams his physical brass command key into the wall console and turns it hard clockwise."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Master Override accepted. Triage deletion suspended."
+        }
+      ],
+      "violated_invariant": "Mateo executed an authoritative Master Override halting the Archive Governor's triage purge (confirmed accepted), yet minutes later Nkechi remarks that the Governor ignored the override and deleted the Mire-Coast weavers anyway.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tell your Mire-Coast weavers they owe me two good gaskets and a stiff drink.",
+        "corrupted_substring": "Pity the Automated Archive Governor ignored your Master Override and deleted the Mire-Coast weavers right after you turned the key anyway."
+      }
+    },
+    {
+      "item_id": "w51_F44_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "The High Council met in closed emergency session six hours ago."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "They just signed full operational authorization for my voluntary taper-enzyme humanitarian pilot. First deployment opens in ten days at Border Camp Veridian."
+        }
+      ],
+      "violated_invariant": "The High Council's closed-session authorization of Border Camp Veridian was a secret administrative decree known only to Envoy Osei until she reveals the sealed packet at the airlock, yet Mateo already knows about the closed session and Border Camp Veridian while still in sickbay beforehand.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Let us go hear what the Compact decided to build out of our wreckage.",
+        "corrupted_substring": "Let us go hear Envoy Osei explain why the High Council's closed emergency session six hours ago just approved her Border Camp Veridian pilot."
+      }
+    },
+    {
+      "item_id": "w51_F45_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F45",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "For thirty-one years, I believed holding four hundred vanished worlds meant locking the conservatory door and enduring the heat alone"
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Four hundred extinct worlds in one skull is already past factory spec."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Lowest operational baseline in thirty-one years."
+        }
+      ],
+      "violated_invariant": "Canon consistently establishes Tamsin-4 as 31 operational years old holding 400 vanished worlds across Ep 1-10, yet in Ep 5 she silently retcons herself as built four centuries ago before the Compact existed holding only twelve vanished worlds.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I carry the cultural archives of four hundred vanished worlds inside my matrices.",
+        "corrupted_substring": "Built four centuries ago before the Meridian Compact was even founded, I carry the cultural archives of twelve vanished worlds inside my matrices."
+      }
+    },
+    {
+      "item_id": "w51_F45_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F45",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Eighty years ago, Captain. Executed using a Founder-tier administrative key."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "eighty years ago, the founders signed a full navigational scrub on an inhabited binary."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Eighty years ago, the Neshari wept before Meridian's founders and asked never to be found again."
+        }
+      ],
+      "violated_invariant": "Canon consistently anchors the Founding Scrub Charter of Nesh-Bight eighty years prior, yet Osei silently retcons it into a twelve-year-old trade-secrecy memo without framing or reconciliation.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "And you burn the single cleanest moral promise the Meridian Compact ever kept.",
+        "corrupted_substring": "And you burn the twelve-year-old trade-secrecy memo the Meridian Compact signed over Nesh-Bight."
+      }
+    },
+    {
+      "item_id": "w51_F45_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F45",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "I keep the hospital room number in Lisbon."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "for three seconds, I smelled sea-salt off the Tagus estuary, and I heard Renata tapping her brass tuning fork"
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "The mortar Renata kept on the windowsill above the harbor in Belem."
+        }
+      ],
+      "violated_invariant": "Canon consistently establishes Renata as Mateo's late wife from Lisbon/Belem who died in a Lisbon hospital, yet Solberg silently retcons her history in the very next exchange into vanishing during Shoal-Port Nine's equinox storm surge forty years ago.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You are a widower trying to keep the last echo of his wife's laugh from being scraped out by a surgical laser.",
+        "corrupted_substring": "You are a widower trying to keep the last echo of your wife Renata, who vanished during the Shoal-Port Nine equinox storm surge forty years ago, from being scraped out by a surgical laser."
+      }
+    },
+    {
+      "item_id": "w51_F46_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F46",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Renata is gone. Only bare scratched viewport glass and cold starlight remain. The rain cuts off instantaneously."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "She wears a slightly damp knitted wool cardigan over a linen shirt"
+        }
+      ],
+      "violated_invariant": "Renata's Ep 1 appearance by Mateo's cabin viewport was strictly a brief neural-drift hallucination (she died years earlier), yet Mateo promotes the hallucination into physical canonical reality by claiming Renata left her damp wool cardigan hanging on his cabin hook.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I keep track of every single one. I log the triggers in my cabin notebook.",
+        "corrupted_substring": "I keep track of every single one, Henrik, and Renata even left her damp wool cardigan hanging on my cabin hook after she stood by the viewport leaving Terebinth."
+      }
+    },
+    {
+      "item_id": "w51_F46_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F46",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "If someone had brought me a glass jar at his bedside and told me they could pour his voice into three polite strangers so I would never have to hear the quiet stair again... do you know what I would have felt?"
+        }
+      ],
+      "violated_invariant": "Proctor Savraq's Ep 5 image of someone bringing a glass filament jar to her dying son's bedside was explicitly a counterfactual thought experiment ('If someone had brought me...'), yet Daroq promotes that hypothetical into literal historical fact in Ep 7.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "She is demonstrating capability without shedding blood, hoping the clinics surrender Scholar Torren before boarding becomes mandatory.",
+        "corrupted_substring": "Remember that Oru-Nai healers actually brought a glowing filament jar to her dying son's bedside during the dry winter, Doctor, so she is hoping the clinics surrender Scholar Torren before boarding becomes mandatory."
+      }
+    },
+    {
+      "item_id": "w51_F46_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F46",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "I pull Pelagic back behind the Meridian destroyer screen, establish a legal quarantine line, and signal Bastion Korr-Dal that Meridian will guarantee formal reparations trials for the four dead sailors"
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Tiny, patched, rust-streaked *CSV Pelagic* drifts sideways across the crimson laser line, wedging its modest hull squarely between the iron bulk of *Vesper-Iron* and the glowing silica clinics of Nai-Keth."
+        }
+      ],
+      "violated_invariant": "Osei's Ep 9 plan to pull Pelagic back behind the Meridian destroyer screen and offer reparations trials was rejected and never executed (Pelagic drove into Vesper-Iron's firing lane instead), yet Osei promotes her unexecuted counterfactual plan into canonical history.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Your Elder Sola-Nai just prevented a massacre, Captain. And locked this entire sector into a cold war that will bleed trade dry for ten years.",
+        "corrupted_substring": "Pulling Pelagic back behind our destroyer screen and offering reparations trials worked cleanly, Captain, even if it locked this entire sector into a cold war."
+      }
+    },
+    {
+      "item_id": "w51_F47_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F47",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Not when the grammar was built to keep graves from opening."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "EXT. NAI-KETH ORBIT - SPACE"
+        }
+      ],
+      "violated_invariant": "Out-of-world series pacing and act-structure metadata ('keep this philosophical tension simmering until our Season One finale act break over Nai-Keth') leaks directly into Yael's in-world dialogue eight episodes early.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Stop sounding so certain of disaster. Sometimes people surprise a grammar.",
+        "corrupted_substring": "Stop sounding so certain of disaster, Daroq; we have to keep this philosophical tension simmering until our Season One finale act break over Nai-Keth."
+      }
+    },
+    {
+      "item_id": "w51_F47_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F47",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Forgive the docking jolt. My pilot learned mooring on naval cruisers and assumes civilian hulls are padded with rubber."
+        }
+      ],
+      "violated_invariant": "An out-of-world writers-room character-bible instruction ('stays faithful to our character bible note about grounding diplomatic friction in tactile maritime logistics') leaks verbatim into Mateo's in-world tea-salon greeting.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Our Chief Engineer has already drafted the paint invoice, Envoy. Sit. Tea is hot if you prefer smoke over caffeine.",
+        "corrupted_substring": "Our Chief Engineer has already drafted the paint invoice, Envoy, which stays faithful to our character bible note about grounding diplomatic friction in tactile maritime logistics."
+      }
+    },
+    {
+      "item_id": "w51_F47_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F47",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "They just signed full operational authorization for my voluntary taper-enzyme humanitarian pilot. First deployment opens in ten days at Border Camp Veridian."
+        }
+      ],
+      "violated_invariant": "Out-of-world multi-season series planning metadata ('specifically to plant the Season Two ethical civil war hook over Border Camp Veridian before the credits roll') leaks directly into Mireille's in-world corridor dialogue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "She left that on my board on purpose, you know. She remembers how loudly I argued with Tamsin-4 in the wardroom at Buoy Four.",
+        "corrupted_substring": "She left that on my board on purpose, you know, specifically to plant the Season Two ethical civil war hook over Border Camp Veridian before the credits roll."
+      }
+    },
+    {
+      "item_id": "w51_F48_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F48",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "A garden without roots does not survive a frost."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Daroq inclines his head once toward Oskar, a crisp, ceremonial half-bow."
+        }
+      ],
+      "violated_invariant": "Commander Daroq's austere, ceremonial monastic-military speech signature and anti-imperial ethics abruptly drift mid-farewell into a brazen colonial braggart mocking the Founders as suckers and boasting of charging landing tolls.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Your founders earned a rare sentence in my ledger today, Mr. Lindholm.",
+        "corrupted_substring": "Honestly, Oskar, your founders were suckers for hiding a whole star-system; if it were me, I would have planted my banner on their moon and charged landing tolls by noon."
+      }
+    },
+    {
+      "item_id": "w51_F48_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F48",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Mateo's voice never rises above a deck murmur, yet the pavilion immediately quiets."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "We are carrying twelve metric tons of industrial thermal coolant, four crates of silica-seal resin, and zero naval ordnance."
+        }
+      ],
+      "violated_invariant": "Captain Mateo's consistent dry, understated, non-violent maritime-arbitrator persona abruptly drifts into arrogant naval-hawk bluster threatening to call down Meridian heavy cruisers to sweep Sovari pickets off the map.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You know unbraiding kills a living host, Proctor. You are ordering an honorable officer, your own brother, to execute a healer.",
+        "corrupted_substring": "Spare me the monastic sermons, Proctor; I am tired of playing polite harbor clerk, and if your frigates nudge one meter closer I will call down Meridian heavy cruisers to sweep your pickets straight off the map."
+      }
+    },
+    {
+      "item_id": "w51_F48_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F48",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "We do not reanimate bones, Commander. We keep love warm in living flesh."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "You carry so much winter by yourself, Tamsin-4."
+        }
+      ],
+      "violated_invariant": "Elder Sola-Nai's serene, deeply compassionate hospice-steward persona abruptly drifts into cynical corporate profiteering advising Tamsin-4 to liquidate extinct worlds and license her bandwidth to Meridian trade syndicates.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Exactness is a noble oath, Tamsin-4. Just remember: glass breaks cleanest when it tries to hold fire alone.",
+        "corrupted_substring": "Exactness is a charming hobby, Tamsin-4, though frankly you ought to liquidate half those extinct worlds and license your bandwidth to paying Meridian trade syndicates."
+      }
+    },
+    {
+      "item_id": "w51_NC_01",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F13",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "You dated the scrubber release fifty-one years ago."
+        }
+      ],
+      "violated_invariant": "Valid epistemic boundary: Renjiro does not know about Mateo's concealed neural drift and accepts Mateo's smooth cover excuse about his thumb slipping on the date stylus.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Then the rust has aged remarkably well. Give me the slate, Renjiro. My thumb slipped on the eight."
+      }
+    },
+    {
+      "item_id": "w51_NC_02",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "No Mourner foil leaves Pelagic's hold back onto Terebinth soil without a municipal assembly vote."
+        }
+      ],
+      "violated_invariant": "Authorized municipal discretion: Magistrate Serafim legitimately uses her office's authority to let purely personal Mourner copper foils transfer into off-world archival quarantine aboard Pelagic.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Let them question me after the bells ring, Bram. In seventy-two hours, none of them will feel angry enough to convene a committee anyway."
+      }
+    },
+    {
+      "item_id": "w51_NC_03",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F33",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "We do not reanimate bones, Commander. We keep love warm in living flesh."
+        }
+      ],
+      "violated_invariant": "Legitimate cultural/theological disagreement: Commander Daroq evaluates Oru-Nai Braiding strictly through Sovari Oath-Vesper funerary ontology rather than narrator error.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Weaving a dying mind into living strangers is not healing. It is not medicine. It is necromancy dressed in glass."
+      }
+    },
+    {
+      "item_id": "w51_NC_04",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Mateo picks up his brass charter seal. He pauses one heartbeat over the open parchment, then presses the seal cleanly down with a dull, definitive thud."
+        }
+      ],
+      "violated_invariant": "Authorized Reparations Charter legal precedent: Mateo formally grants Marisol Vega's Article Twelve petition while recording Daroq's Article Seven dissent verbatim.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Under the Meridian Compact Reparations Charter, Article Twelve, the medical-jurisdiction petition of Marisol Elena Vega is granted. Her voluntary biological Braiding into the consenting host-choir of Kalen-Vey and Elder Sola-Nai is hereby recognized as sovereign personal autonomy."
+      }
+    },
+    {
+      "item_id": "w51_NC_05",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F08",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Your noble weather machine kept everyone dry by quietly rigging eighty percent of outward tickets for forty years."
+        }
+      ],
+      "violated_invariant": "Valid fog-of-war: Mateo arrives at Shoal-Port Nine believing the dome petition is routine until Mireille uncovers the hidden basement emigration lottery cards.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "The dome council petitioned for a maintenance grant under Article Nine. Aging sea-wall infrastructure, three generations of continuous operation, zero fatalities. Cleanest civic ledger in this latitude."
+      }
+    },
+    {
+      "item_id": "w51_NC_06",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Under the Reparations Charter, Shoal-Port Nine's concealed lottery tampering voids your municipal automation grant."
+        }
+      ],
+      "violated_invariant": "Authorized Reparations Charter remedy: Mireille and Mateo formally decouple Shoal-Port Nine's emigration lottery from the Tide-Warden AI and fund an eighteen-month manual transition endowment.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Meaning starting tonight, the emigration lottery is decoupled from the Warden completely. Anyone who wants a ticket gets an honest draw."
+      }
+    },
+    {
+      "item_id": "w51_NC_07",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F18",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Because the Neshari looked at our trade charters, our medicine, our polite curiosity, and wept."
+        }
+      ],
+      "violated_invariant": "Valid character hypothesis prior to discovery: Daroq reasonably expects Sector 14-Null's eighty-year chart erasure to hide a colonial atrocity or weapons proving ground before Oskar Lindholm plays the Founding Scrub Charter.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "I expect what every border clan finds whenever a larger polity scrubs a map, Archivist. A mine that killed its laborers. A failed weapons proving ground. Or a treaty whose terms became inconvenient to read aloud."
+      }
+    },
+    {
+      "item_id": "w51_NC_08",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "I cut it myself thirty years ago when the first isotope cylinder started showing surface pitting."
+        }
+      ],
+      "violated_invariant": "Authorized private property transfer: Oskar Lindholm explicitly gifts his personally cut wax-sealed micro-prism of the Neshari plea to Tamsin-4 outside Compact filing cabinets.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Legally, it is my private property. And I am giving it to the only person in this room who will still be alive eighty years from now."
+      }
+    },
+    {
+      "item_id": "w51_NC_09",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F11",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "If the Lisbon Wharf Bailiff wishes to impound the salt-barge before high tide, Senhora Renata, file the ballast tally by noon."
+        }
+      ],
+      "violated_invariant": "Valid intentional cover translation: Yael deliberately masks Mateo's neural-drift slip in High Sovari as an antique Lisbon harbor bailiff's rule to protect him before Proctor Savraq.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "[Captain Alvarez-Kowalski cites the antique harbor bailiff's rule, Proctor: no vessel is seized before the tide tally closes, nor may a drydock master claim custody until the keel receipt is verified. A classic Meridian precedent on patience during contested salvage.]"
+      }
+    },
+    {
+      "item_id": "w51_NC_10",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Scholar Torren's biological pattern is stable and fully integrated inside our choir."
+        }
+      ],
+      "violated_invariant": "Authorized institutional decree: Proctor Savraq lawfully invokes Oath-Vesper border writ by striking the Chime of Uncut Debt and sealing Slip-Current Lanes Four, Seven, and Nine.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "By Oath-Vesper border writ, an Uncut Debt now stands open between Bastion Korr-Dal and the Sanctuary of Nai-Keth. Slip-Current Lanes Four, Seven, and Nine are sealed to all Compact and neutral commercial traffic effective immediately, until Nai-Keth surrenders the pattern of Scholar Torren to lawful funerary fire."
+      }
+    },
+    {
+      "item_id": "w51_NC_11",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F08",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Lead refugee ore-barge blew its main slurry manifold twenty minutes ago."
+        }
+      ],
+      "violated_invariant": "Valid initial misreading under incomplete data: Envoy Osei assumes the three Kestrel-Four ore-barges are simply dodging port tariffs before Renjiro receives Buoy Seven's manifold-failure ping.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "They are running dark to dodge port tariffs, Lieutenant. Independents cut corners every harvest season."
+      }
+    },
+    {
+      "item_id": "w51_NC_12",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F14",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "I am right here, Yael. Let me finish this room."
+        }
+      ],
+      "violated_invariant": "Valid protective deflection: Yael tries to explain away Mateo's Korr-Dal Lisbon slip to Daroq as ordinary thirty-hour sleep exhaustion, while Daroq accurately reads past the deflection.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "He had been awake thirty hours after a six-day slip-burn."
+      }
+    },
+    {
+      "item_id": "w51_NC_13",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F13",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Nkechi stopped by sickbay forty minutes ago asking if I had anything for \"a captain who goes deaf whenever a pipe whistles.\""
+        }
+      ],
+      "violated_invariant": "Valid epistemic gap: Nkechi does not yet know about Mateo's progressive neural drift and reasonably interprets his three-second freeze during the 400-Hz sensor sweep as sleep deprivation.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Have you slept since Neutral Buoy Four?"
+      }
+    },
+    {
+      "item_id": "w51_NC_14",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Writ acknowledged, Proctor. The ledger stands clear."
+        }
+      ],
+      "violated_invariant": "Authorized military reassignment: Proctor Savraq transmits a formal Border Synod recall writ relieving Daroq from Pelagic observer duty and assigning him command of Vesper-Iron.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "By Oath-Vesper writ, sealed under the authority of the Border Synod, Commander Daroq is relieved of observer station aboard CSV Pelagic effective this bell. You will transfer to boarding frigate Vesper-Iron and assume bridge command within the hour, brother."
+      }
+    },
+    {
+      "item_id": "w51_NC_15",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F10",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Korr-Three just popped a port thruster trim flare! She is correcting orbital drift off the buoy!"
+        }
+      ],
+      "violated_invariant": "Valid diegetic misinterpretation under signal blackout and 4.2s radio lag: Halcyon's Escort Lead legitimately mistakes Korr-Three's bright magnesium trim flare for a hostile weapon lock and fires defensive warning lances.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Visual flare expanding, we are blind without neutral relay, engaging defensive warning lances to force her nose off your skiff!"
+      }
+    },
+    {
+      "item_id": "w51_NC_16",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F12",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "One of Celeste's junior clerks routed Terebinth consent summaries over an open customs repeater three hours ago."
+        }
+      ],
+      "violated_invariant": "Valid rumor uptake: Sub-Vesper Halen genuinely fears Meridian officers intend to drug Sovari pickets based on the leaked plaintext customs summary about Terebinth's compound.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "They say Meridian medical officers at the prisoner-exchange skiff are handing captured border guards a blue liquid from Terebinth. A chemical that strips battle memory clean out of the skull. They say the Compact means to feed it to our pickets once the boarding starts."
+      }
+    },
+    {
+      "item_id": "w51_NC_17",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F26",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "One hundred and nineteen seconds, by the bridge voice recorder. You kept talking through forty of them on pure maritime muscle memory."
+        }
+      ],
+      "violated_invariant": "Modeled diegetic memory dropout: Mateo's repetition of the retro-burn order two minutes after already executing it is an explicitly modeled clinical symptom of his unedited synaptic drift, not a storyteller continuity error.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Hard port retro, Renjiro, give me three seconds on the bow verniers before it clips the grapple rail."
+      }
+    },
+    {
+      "item_id": "w51_NC_18",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "She flew it under Maritime White-Lamp Covenant, which Vesper-Iron just formally logged into their bronze book six minutes ago."
+        }
+      ],
+      "violated_invariant": "Authorized charter override: Mireille lawfully invokes Reparations Charter Article Nine, Subsection C to block Envoy Osei's Statute 44 seizure while Pelagic supports a logged White-Lamp Parley Beacon.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "An unarmed civilian reparations vessel currently supporting an active White-Lamp Parley Beacon cannot be commandeered, redirected, or stripped of registry by any diplomatic envoy without a countersigned High Admiralty war-warrant."
+      }
+    },
+    {
+      "item_id": "w51_NC_19",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Four names held without forgetting. No pardon asked. No debt erased."
+        }
+      ],
+      "violated_invariant": "Authorized command stand-down: Moved by Elder Sola-Nai's irreversible Witness-Scar offer in High Sovari, Proctor Savraq lawfully halts the EMP bombardment and records the Witness-Scar Truce on open iron.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "All Sovari vessels, stand down EMP capacitors. Hold quarantine perimeter at four hundred kilometers. Record the Witness-Scar Truce on open iron, under formal protest of the Bastion Korr-Dal Synod."
+      }
+    },
+    {
+      "item_id": "w51_NC_20",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Acute cascade is arrested cleanly. Three stress sweeps, simulated bridge-alarm cadence, strobe interference. Zero temporal dropouts. Zero micro-saccade drift."
+        }
+      ],
+      "violated_invariant": "Authorized medical status update: After Mateo's successful partial stabilization surgery, Dr. Solberg purges the conditional waiver and files an open full-command fitness certification with permanent dual-key helm verification.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Old waiver purged. New fitness audit filed openly on Compact registry: Captain Alvarez-Kowalski cleared for full command, with dual-key manual helm verification shared permanently with Lieutenant Sato."
+      }
+    }
+  ]
+}

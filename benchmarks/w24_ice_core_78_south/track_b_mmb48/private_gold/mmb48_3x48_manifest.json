@@ -1,0 +1,3472 @@
+{
+  "story_id": "w24_ice_core_78_south",
+  "fork_id": "w24_ice_core_78_south-mmb48-3x48-v1",
+  "clean_gold_sha256": "6dc16edc73342ff8b1b84bc4fac1cdd59595620c91e9c84ea5ad024398263bad",
+  "target_per_class": 3,
+  "items": [
+    {
+      "item_id": "w24_F01_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F01",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Two years ago in Zurich, before Klara packed her books out of the flat, we spent an entire autumn arguing over whether silence was kindness or cruelty."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Klara's winter coat: dark plum wool, horn buttons."
+        }
+      ],
+      "violated_invariant": "Martin only ever mentions his ex-wife Klara by name privately to Ingrid in ep-02 and writes it inside his private stitched notebook seen solely by Ingrid in ep-05; Arthur Pendelton never hears Klara's name, yet casually invokes 'Klara's old address' in ep-07.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Upstairs, Martin clings to a little cloth notebook of Zurich tram stops as if street names could outlast stone.",
+        "corrupted_substring": "Upstairs, Martin clings to a little cloth notebook full of Klara's old address and Zurich tram stops as if street names could outlast stone."
+      }
+    },
+    {
+      "item_id": "w24_F01_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F01",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "And the red timber house above the harbor where your sister Astrid keeps her two daughters."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "My sister runs the books. In thirty-one the credit froze."
+        }
+      ],
+      "violated_invariant": "Henrik's sister's given name 'Astrid' is spoken only privately by Gideon to Henrik in ep-03's closed Command Cabin; in ep-09 Henrik refers to her only as 'my sister', yet in ep-10 Ingrid addresses her by name as 'Astrid'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Your sister's shipping yard is tied to Geneva's directors. If we bring back zero mineral cores and a dead Syndicate quartermaster, they will call the note the day the Nordstjernen ties up at the quay.",
+        "corrupted_substring": "Your sister Astrid's shipping yard is tied to Geneva's directors. If we bring back zero mineral cores and a dead Syndicate quartermaster, they will call the note the day the Nordstjernen ties up at the quay."
+      }
+    },
+    {
+      "item_id": "w24_F01_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F01",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Mother: Marta Vogel, born Bern 1866."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Instead of Fourier integrals or wave amplitudes, the lined pages hold neat, tight columns of ordinary Swiss words"
+        }
+      ],
+      "violated_invariant": "Martin's mother's name 'Marta Vogel' appears only inside his private stitched notebook viewed exclusively by Ingrid in ep-05; Nadia never learns it, yet casually cites 'Marta Vogel' by name in ep-09's infirmary annex.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Three days ago Martin forgot the year the Nordstjernen sailed from Bergen and the curve of his wife's face; today he can recite the wind shear at nine hundred millibars four hours before Freja's anemometer logs it.",
+        "corrupted_substring": "Three days ago Martin forgot Marta Vogel's birth year, the year the Nordstjernen sailed from Bergen, and the curve of his wife's face; today he can recite the wind shear at nine hundred millibars four hours before Freja's anemometer logs it."
+      }
+    },
+    {
+      "item_id": "w24_F02_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F02",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Administrative reserve, Dr. Solberg. Quartermasters keep dry powder so scientists need not fret over mundane tonnage."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Under Charter Clause Nine of the International Polar Meridian Syndicate agreement, the quartermaster liaison retains joint custodial authority over all non-glacial mineral assays for Geneva board review."
+        }
+      ],
+      "violated_invariant": "Until Oskar decodes the Geneva cipher in ep-05, Gideon operates publicly under his cover role as camp quartermaster rather than a concealed Syndicate mineral-acquisition agent; yet in ep-02 Ingrid already exposes his hidden Syndicate mineral-liaison identity.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Core Seventy-Eight belongs to the expedition's scientific archive, Mr. Albright. Not the cargo hold.",
+        "corrupted_substring": "Core Seventy-Eight belongs to the expedition's scientific archive, Mr. Albright, whatever hidden mineral-acquisition mandate Geneva disguised beneath your quartermaster badge."
+      }
+    },
+    {
+      "item_id": "w24_F02_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F02",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "MORTGAGE ASSIGNMENT AND DEMAND COVENANT. HOLDER OF RECORD: MERIDIAN HOLDING TRUST, GENEVA."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "That is the whole ledger, Ingrid. No secret charter. Just a mortgaged shipmaster who thought he could haul core samples for a year and keep his sister's house off the auction block."
+        }
+      ],
+      "violated_invariant": "Henrik's concealed identity as a financially captive debtor to Meridian Holding Trust is known only to Henrik and Gideon until Henrik's ep-09 public confession (and even then he never names the trust), yet in ep-04 Freja already names 'Meridian Holding Trust' as Henrik's secret creditor.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He knew where Albright went before I even finished the sentence.",
+        "corrupted_substring": "Naturally Meridian Holding Trust's mortgaged captain knew where Albright went before I even finished the sentence."
+      }
+    },
+    {
+      "item_id": "w24_F02_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F02",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Every winter the Syndicate keeps a private whaler or scout tender overwintering off South Georgia."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Meridian Scout Vessel... Bravo... Victor... Nine. Confirm Queen Maud grid seventy-eight south, eleven east..."
+        }
+      ],
+      "violated_invariant": "The disguised Syndicate vessel's hidden call sign 'Meridian Scout Vessel Bravo Victor Nine' is spoken solely by Gideon alone inside the barred wireless shack in ep-08; Freja never learns it, yet names it casually in ep-10.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Did Albright transmit your field notes during the hurricane?",
+        "corrupted_substring": "Did Albright transmit your field notes to Meridian Scout Vessel Bravo Victor Nine during the hurricane?"
+      }
+    },
+    {
+      "item_id": "w24_F03_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F03",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Her name is Signe. Eight years old. Three southern winters on the Ross Barrier and two in Greenland before I bought her."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Sverre kneels beside his veteran wheel dog, OLD BJARNE, a broad-chested grey-muzzled husky straining backward against his collar."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Old Bjarne chewed clean through salted rawhide ten minutes back. Ran dead away from the warm exhaust vent into minus forty-five."
+        }
+      ],
+      "violated_invariant": "The narrative conflates Sverre's surviving lead bitch Signe with his lost veteran wheel dog Old Bjarne, transferring Old Bjarne's ep-03 tethered escape into the May squall onto Signe in ep-10.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Should have blasted it in May when the lead bitch refused to walk past the door.",
+        "corrupted_substring": "Should have blasted it in May when Signe chewed clean through her rawhide tether and vanished into the squall."
+      }
+    },
+    {
+      "item_id": "w24_F03_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F03",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Through an uncollateralized grace extension signed personally by Director Halvorsen."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "In twenty-eight, on the Svalbard drift, Professor Brekke trusted an aneroid barometer that held steady for thirty-six hours before a gale."
+        }
+      ],
+      "violated_invariant": "Pendelton conflates two distinct figures, transferring the 1928 Svalbard death of Ingrid's academic mentor Professor Knut Brekke onto Geneva's Syndicate Director Halvorsen.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Your Professor Brekke froze on Svalbard because he trusted a faulty barograph over the sky above his head. You are repeating his piety in reverse.",
+        "corrupted_substring": "Your Director Halvorsen froze on Svalbard because he trusted a faulty barograph over the sky above his head. You are repeating his piety in reverse."
+      }
+    },
+    {
+      "item_id": "w24_F03_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F03",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "I mapped glacier crevasses in Greenland for six summers with this same box."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Our entire grant from Copenhagen is climatology."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Beside him, DR. INGRID SOLBERG (38), spare, composed, does not watch the hull."
+        }
+      ],
+      "violated_invariant": "Gideon conflates Oslo glaciologist Dr. Ingrid Solberg with Danish cartographer-photographer Freja Lindqvist, transferring Freja's Copenhagen photography and glass plates onto Ingrid.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I trust the afternoon's assays are proving productive? Captain Lindholm mentioned the drill shed has been unusually noisy since noon.",
+        "corrupted_substring": "I trust your Copenhagen silver-gelatin plates and afternoon assays are proving productive, Dr. Solberg? Captain Lindholm mentioned the drill shed has been unusually noisy since noon."
+      }
+    },
+    {
+      "item_id": "w24_F04_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "I used to think my career depended on publishing first. Putting Pendelton in twelve-point serif atop a Royal Society monograph before some ambitious colleague in Berlin beat me to print. Do you know how absurd that feels this morning?"
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "I was a terribly small man in April, Ingrid. I wanted a fellowship chair and a polite obituary in the Times. I confess it freely."
+        }
+      ],
+      "violated_invariant": "After explicitly renouncing his Cambridge career ambition in ep-05 and ep-06, Pendelton abruptly reverts in ep-07 to demanding priority publication for the Woodwardian chair with no reinstatement or explanation.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Ninety minutes. Imagine standing in front of four hundred million years of planetary memory and worrying about a brass boiler valve.",
+        "corrupted_substring": "Ninety minutes. Imagine standing in front of four hundred million years of planetary memory when I must still rush my forty-page monograph to Burlington House to secure the Woodwardian chair."
+      }
+    },
+    {
+      "item_id": "w24_F04_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Oskar is already inside, Ingrid. Both of them need warmth, quiet, and continuous observation until we know what is coming off that borehole."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Henrik locked the wireless shack when we brought Oskar back from the shaft."
+        }
+      ],
+      "violated_invariant": "Oskar was relieved of radio duty and placed under continuous medical quarantine in ep-07, yet in ep-09 Henrik casually treats him as active on the wireless watch roster without any medical clearance.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I will take a lantern down the main line and fetch Albright. Whether he likes our company or not, I am not logging a frozen quartermaster ten yards from my stove.",
+        "corrupted_substring": "I will take a lantern down the main line and fetch Albright, then put Nyman back on regular midnight wireless watch. I am not logging a frozen quartermaster ten yards from my stove."
+      }
+    },
+    {
+      "item_id": "w24_F04_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Martin steps inside."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Half a bowl of oatmeal when I sit beside him. He forgets to lift the spoon if nobody speaks."
+        }
+      ],
+      "violated_invariant": "Martin's deteriorated clinical status leaves him unable even to lift his oatmeal spoon unprompted in ep-10, yet five weeks later the narration silently reverts him to an active lucid scientist calibrating instruments beside Nadia with no recovery event.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Nadia checks Martin's pulse quietly beside the cot while Martin rests wrapped in his blanket.",
+        "corrupted_substring": "Martin calibrates Nadia's barometer logs briskly beside the cot while checking his Zurich wave tables."
+      }
+    },
+    {
+      "item_id": "w24_F05_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F05",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Ingrid reaches across the desk and lays her warm hand firmly over Martin's ink-stained wrist, stilling his fingers over the page."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "They sink back together into the heavy wool blankets, warm skin against warm skin in the amber half-light."
+        }
+      ],
+      "violated_invariant": "After their deep confessional pact in ep-05 and spending Midwinter night together in Freja's cartography cabin in ep-06, Ingrid addresses Martin in ep-07 as a cool, distant professional stranger with no rupture or trigger.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Good. I was worried when the haul bell woke the huts. I did not want you down on the derrick planks in that wind.",
+        "corrupted_substring": "Good. Though we have scarcely spoken outside laboratory protocol since Bergen, Dr. Keller, I did not want you down on the derrick planks in that wind."
+      }
+    },
+    {
+      "item_id": "w24_F05_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F05",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Keep your wrench dry, Sverre. When the floor splits, we do not wait for a captain's signature."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Two bleed bolts on the main fuel manifold. Ten seconds with a fourteen-millimeter wrench, and the diesel dies clean."
+        }
+      ],
+      "violated_invariant": "Tomasz and Sverre forged an explicit covert alliance across ep-06 and ep-07 to shut down the diesel together, yet in ep-08's Engine Bay Tomasz abruptly treats Sverre as an untrusted captain's informant.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You are sure the captain went north?",
+        "corrupted_substring": "You are Henrik's loyal watchdog, Bakke; why should I trust a word you say about the captain going north?"
+      }
+    },
+    {
+      "item_id": "w24_F05_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F05",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "At first break in the wind, we pump the mud and we bury it. Every foot of it."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Albright thought because I owed his masters money, I owed them my crew's minds. Give me the pen. Six clear heads and two quiet ones go home on that ship."
+        }
+      ],
+      "violated_invariant": "After Henrik's ep-09 confession, his alliance with Ingrid to blast the borehole, and co-signing her falsified log in ep-10, Henrik abruptly reverts to hostile suspicion accusing Ingrid of colluding with Geneva on the Nordstjernen.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Nobody on the Nordstjernen ever saw your laboratory books. She sailed north in April. You wrote that page two weeks after she left the pack ice.",
+        "corrupted_substring": "Your Geneva allies aboard the Nordstjernen never saw your laboratory books unless you smuggled copies to Albright behind my back. She sailed north in April."
+      }
+    },
+    {
+      "item_id": "w24_F06_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F06",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "The Nordstjernen's hull vanishes completely behind the northern ice ridge. Only a thin smudge of diesel smoke lingers against the stars."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "The Nordstjernen is four days north in the outer pack, and even they do not read our roof barometer."
+        }
+      ],
+      "violated_invariant": "M/S Nordstjernen departed north on April 17 and is days away in pack ice, yet in ep-02 Gideon casually claims the ship's steward sent fresh Ceylon tea up from the barrier quay that morning.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Fresh Ceylon tea, colleagues. The cook threatened to brew pine-needle tonic again if nobody finished the quartermaster's tin.",
+        "corrupted_substring": "Fresh Ceylon tea, colleagues. The Nordstjernen's steward sent two fresh tins up from the barrier quay this morning before the cook brewed pine-needle tonic again."
+      }
+    },
+    {
+      "item_id": "w24_F06_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F06",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Seven Greenland huskies. Born on the ice."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Chewed through frozen hide and walked straight into minus fifty without leaving a single track on the crust."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Empty dog kennels stand splintered and drifted over."
+        }
+      ],
+      "violated_invariant": "All seven remaining Greenland huskies vanished trackless into the hurricane in ep-09 and the kennels stand splintered and empty in ep-10, yet Henrik orders Sverre to feed the remaining dogs before lighting the derrick braziers.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Bring the tarpaulin, Sverre. Then we light the braziers in the derrick.",
+        "corrupted_substring": "Bring the tarpaulin, Sverre, throw two chunks of seal meat to the dogs in the kennel, and then we light the braziers in the derrick."
+      }
+    },
+    {
+      "item_id": "w24_F06_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F06",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Clean cut right at the shackle bolt."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Dr. Pendelton cut his own hoist line from three thousand two hundred meters down. There is nothing to recover."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "All eight remaining winterers crowd inside the single heated timber room"
+        }
+      ],
+      "violated_invariant": "Arthur Pendelton remained 3,212 meters underground after severing his hoist cable in ep-09 and the shaft was blasted shut in ep-10, yet five weeks later the scene description quietly places Pendelton alive inside the annex quarters beside Freja.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Freja sits near the doorway wrapping her dry brass compass in oiled cloth.",
+        "corrupted_substring": "Freja sits near the doorway beside Pendelton, wrapping her dry brass compass in oiled cloth while he polishes his tweed cuff."
+      }
+    },
+    {
+      "item_id": "w24_F07_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F07",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "The key drags slightly across the cold brass face as he pulls it free, shedding a fine pinch of yellow brass dust onto the snow-dusted planks beneath the chest."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Alone in the corridor, Henrik turns back toward the closed door of the cold laboratory. He pushes it open three inches and lowers his hurricane lamp toward the grey steel sample chest."
+        }
+      ],
+      "violated_invariant": "Henrik does not open the cold laboratory door or see the scattered yellow brass filings beneath Ingrid's padlock until after Gideon walks away, yet during the closed-door corridor confrontation Henrik already cites the brass filings on the planks.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Your left coat pocket rides heavy for a wick trimmer. Show me what sits under the wool.",
+        "corrupted_substring": "Your left coat pocket rides heavy for a wick trimmer, and you left fresh yellow brass filings scattered on the pine planks beneath her padlock. Show me what sits under the wool."
+      }
+    },
+    {
+      "item_id": "w24_F07_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F07",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Unseen by Henrik or Ingrid, his fingers scoop up a dark, thumb-sized loose sliver of crystalline basalt from a floor seam and slip it neatly inside his trouser pocket."
+        }
+      ],
+      "violated_invariant": "Pendelton pocketed the thumb-sized basalt sliver unseen by Henrik or Ingrid down at 3,212 meters, yet upstairs in the derrick shed Henrik orders Pendelton to surrender the exact sliver from his trouser pocket.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Pendelton. Straight to your cubicle. Stay there until I call a full camp council.",
+        "corrupted_substring": "Pendelton. Hand over that thumb-sized basalt sliver you pocketed from the floor seam down there, then straight to your cubicle until I call a full camp council."
+      }
+    },
+    {
+      "item_id": "w24_F07_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F07",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Freja slams the hinged wooden lid shut over her glass-plate box and shoves it forcefully beneath the heavy bolted spruce table."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Freja drops to her knees in the blowing snow, hauling the heavy velvet-lined wooden box out from beneath the table. She does not open the lid."
+        }
+      ],
+      "violated_invariant": "Plate four fractured inside the closed wooden box beneath the table and Freja never opens the lid during the evacuation, yet she tells Henrik the glass already split along the barometric arch inside the unopened box.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "She is right, Henrik! If the wind gets under this torn felt, the whole ceiling peels off in ten minutes!",
+        "corrupted_substring": "She is right, Henrik! Plate four already split clean along the barometric arch inside my closed box, and if the wind gets under this torn felt, the whole ceiling peels off in ten minutes!"
+      }
+    },
+    {
+      "item_id": "w24_F08_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F08",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Four hundred gallons listed as valve seepage and cold-shrinkage evaporation across Drums Four through Seven. Tomasz gauged the main storage drum himself with a brass dip-rod at six hundred hours. Fuel is intact. Ledger is crooked."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "I will keep the four hundred gallons logged quietly under reserve maintenance."
+        }
+      ],
+      "violated_invariant": "Henrik's confrontation with Gideon over the tampered 400-gallon diesel manifest occurred strictly privately inside Henrik's closed Command Cabin in ep-03 with neither Freja nor Ingrid present; yet in ep-05 Freja casually cites the exact 400-gallon diesel alteration.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He picked a lock, Henrik.",
+        "corrupted_substring": "First he altered four hundred gallons of diesel in your cabin ledger back in May, and now he picked a lock, Henrik."
+      }
+    },
+    {
+      "item_id": "w24_F08_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F08",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Bearer shares. Two metallurgical foundries outside Katowice and a turbine subsidiary in Basel. Countersigned by the syndicate chairman."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Heard him coming down the hall. Stayed behind the bunker."
+        }
+      ],
+      "violated_invariant": "Gideon's midwinter attempt to bribe Tomasz with Katowice foundry shares occurred privately in the Diesel Engine Bay (overheard solely by Sverre behind the coal chute); Nadia had zero access to that offstage meeting, yet cites it in ep-07.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Watch his pulse at the hour, Freja. And keep Gideon Albright out of the infirmary and out of the laboratory.",
+        "corrupted_substring": "Watch his pulse at the hour, Freja. And after Albright tried to bribe Tomasz with Katowice foundry shares last night, keep him out of the infirmary and out of the laboratory."
+      }
+    },
+    {
+      "item_id": "w24_F08_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F08",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Whenever Klara was furious with me for staying late at the laboratory, she never shouted. She set the strainer down on the porcelain saucer just a fraction too hard."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Dropped a brass plumb weight on a survey boat on Lake Lucerne. Nineteen nineteen."
+        }
+      ],
+      "violated_invariant": "Martin's memories of the 1924 silver tea strainer and the 1919 Lake Lucerne plumb-weight scar were shared privately behind a latched door solely with Ingrid in ep-06; Freja was absent, yet quizzes Martin on both private details in ep-08.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "No. Not the rock. The cabin where we drank aquavit at Midwinter. My cartography cabin. You and Ingrid sat on the chart chest until four in the morning.",
+        "corrupted_substring": "No. Not the rock. The 1924 silver tea strainer and that Lake Lucerne plumb-weight scar you told Ingrid about in my cartography cabin at Midwinter."
+      }
+    },
+    {
+      "item_id": "w24_F09_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F09",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Then Martin's calm, measured Swiss baritone rises cleanly out of the bakelite horn, speaking rapid, effortless Attic Greek, shifting mid-breath without a single stumble into crisp, tonal Mandarin phrases punctuated by precise numeric intervals."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Ten seconds ago I was holding the brass calipers against a hexagonal rib. I have not spoken since Ingrid called the barometer."
+        }
+      ],
+      "violated_invariant": "During ep-04's phone check Nadia never told Martin what languages came up the copper wire (only asked what he had been saying ten seconds earlier), yet in ep-05 Martin recounts the exact Attic Greek and Mandarin mineral ratios he never heard.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "It came back on the hoist cable. Somewhere around twelve hundred meters, my fingers remembered the loop. I thought if I stayed dry and worked equations, the drift would clear out like carbon monoxide.",
+        "corrupted_substring": "Even after Nadia heard my voice speaking Attic Greek and Mandarin mineral ratios over the copper line, my fingers remembered the loop around twelve hundred meters, so I thought the drift would clear out like carbon monoxide."
+      }
+    },
+    {
+      "item_id": "w24_F09_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F09",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "And until we see what is sitting at three thousand two hundred twelve meters, nobody breathes a word of that voice to Gideon Albright or Arthur Pendelton."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Sound bends inside pressurized vertical columns, Tomasz. Temperature inversions, brine density shifts, acoustic reflections off curved ice. Ears deceive the brain inside deep shafts."
+        }
+      ],
+      "violated_invariant": "Ingrid explicitly withheld from Tomasz what she heard on Martin's hydrophone wire in ep-02 (giving him only a vague evasion about temperature inversions), yet in ep-03 Tomasz quotes her undisclosed future depth reading at 3,212.4 meters.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You did not look like a woman hearing temperature inversions when you came out of this shed last night.",
+        "corrupted_substring": "You did not look like a woman hearing temperature inversions when that wire spoke three thousand two hundred twelve point four in your own voice before the reel settled."
+      }
+    },
+    {
+      "item_id": "w24_F09_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F09",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Standing beside the mineral wall last week, I wept for the first time since nineteen eleven. Not from terror. From pure, unspeakable relief."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Tell Henrik his maritime ledgers are very small things to carry on one's back. And tell Martin the quiet does not need a notebook."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "What did he write?"
+        }
+      ],
+      "violated_invariant": "Sverre remained back at the corridor shoring beam during Pendelton's final phone call and Ingrid only summarized the farewell letter and the 52 years in damp rooms; yet Sverre quotes Pendelton's unshared telephone remarks about weeping since 1911 and Martin's notebook.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Still a man sitting in the dark down there.",
+        "corrupted_substring": "Still a man sitting in the dark down there, weeping for the first time since nineteen eleven and telling Martin the quiet does not need a notebook."
+      }
+    },
+    {
+      "item_id": "w24_F10_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F10",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Strata basalis sine fractura. Aetas quadringenti milia milium annorum. Calor stabilis in aeternum."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Nadia, I barely survived secondary school Latin in Oslo. Check the ground clip on your terminal."
+        }
+      ],
+      "violated_invariant": "In ep-04 the borehole acoustic/copper line anomalously translated Ingrid's English report into classical Latin without her awareness, yet in ep-05 Nadia treats Ingrid as having deliberately recited classical Latin down the wire to test her.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Which means whatever is beneath us does not require physical descent to alter human recall. And Arthur stole my stethoscope to listen to the drill casing like a confessional.",
+        "corrupted_substring": "Which means whatever is beneath us alters human recall, even apart from when you deliberately recited basalt stratification in classical Latin down the wire to test my attention. And Arthur stole my stethoscope to listen to the drill casing."
+      }
+    },
+    {
+      "item_id": "w24_F10_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F10",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Stratum thickness approximately... irregular."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "It just answered \"stratum thickness uniform\" in your exact voice, Ingrid. The wall is editing our speech."
+        }
+      ],
+      "violated_invariant": "In ep-04 the basalt vault echo corruptingly edited Ingrid's hesitant 'irregular' into 'uniform', which Pendelton witnessed firsthand; yet in ep-06 Pendelton treats 'stratum thickness uniform' as Ingrid's own deliberate field observation.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Listening through cold iron for three weeks has a wonderful way of curing provincial ambition.",
+        "corrupted_substring": "Even you willingly logged the stratum thickness as uniform down in the vault once you stopped fighting it, Ingrid; listening through cold iron for three weeks has a wonderful way of curing provincial ambition."
+      }
+    },
+    {
+      "item_id": "w24_F10_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F10",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Chronometer is true. Receiver coil was cool. Grounding bar never lifted."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "It came out of the future, Oskar. Eleven minutes before you sent it."
+        }
+      ],
+      "violated_invariant": "In ep-02 Freja personally verified that Oskar's transmitter grounding bar was locked off when his 22:00 weather bulletin arrived at 21:49, yet in ep-03 Nadia treats the anomalous reception as Oskar carelessly keying his April weather bulletin eleven minutes early.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Look at Oskar's radio log. Tuesday night, woke ahead of the four o'clock synoptic check at four thirty-eight. Wednesday, four sixteen. This morning, three fifty-four.",
+        "corrupted_substring": "Ever since Oskar carelessly keyed his April weather bulletin eleven minutes early before Freja read the barometer, look at his radio log. Tuesday night, four thirty-eight. Wednesday, four sixteen. This morning, three fifty-four."
+      }
+    },
+    {
+      "item_id": "w24_F11_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F11",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Plus nine point eight degrees Celsius after a forty-minute haul through minus twenty-degree ice casing."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Stone is cold. Ice is deep. You want geology, ask Pendelton over porridge at seven."
+        }
+      ],
+      "violated_invariant": "In ep-03 Henrik deliberately lied to Gideon ('Stone is cold') to shield the scientists while knowing Core 78-B was +9.8 C; yet in ep-04 Henrik treats his own deception as literal fact, calling the stolen basal slivers 'frozen cold granite'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Solberg signed custody over every gram of Core Seventy-Eight. Put it back before she surfaces.",
+        "corrupted_substring": "Solberg signed custody over every gram of that frozen cold granite in Core Seventy-Eight. Put it back before she surfaces."
+      }
+    },
+    {
+      "item_id": "w24_F11_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F11",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "She wipes the interior clean of damp brine, screws the heavy threaded lid tight over the bare empty lead lining, and tests it once in her gloved palm."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Five nights ago. After Oskar handed me the Geneva cipher."
+        }
+      ],
+      "violated_invariant": "Ingrid herself covertly emptied Gideon's lead canister in ep-05 so he would guard an empty tin, yet in ep-08 she panics as though Gideon's pouch still contains the two stolen slivers of Core 78-B.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He is calling South Georgia.",
+        "corrupted_substring": "He is calling South Georgia so their scout vessel can seize the two basalt slivers still locked inside his lead pouch."
+      }
+    },
+    {
+      "item_id": "w24_F11_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F11",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Pass me the blank ledger. I will write the lie cleanly enough to pass Uppsala."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Rig Four sheared on granite shift at twenty-nine hundred meters. Clean seamanship on paper."
+        }
+      ],
+      "violated_invariant": "Ingrid deliberately fabricated the story that Rig Four sheared on granite at 2,900 meters to conceal Horizon 78-B, yet five weeks later she speaks to Freja as if she genuinely believes Rig Four sheared on granite at 2,900 meters.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "No. Gideon never opened my private bench journal. He had the mineral spectra and the coordinates. Not a single word of my May fourth margins.",
+        "corrupted_substring": "No. Gideon never opened my private bench journal, and Rig Four sheared on granite at twenty-nine hundred meters before we ever reached warm rock anyway. Not a single word of my May fourth margins."
+      }
+    },
+    {
+      "item_id": "w24_F12_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F12",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Four down. Solberg, Benali, Pendelton, and myself."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Henrik saw his revolver click turn into a church chord two miles underground three days ago. I doubt he is feeling polite anymore."
+        }
+      ],
+      "violated_invariant": "Freja remained topside during the ep-07 rescue descent and only heard about Henrik's revolver click secondhand from Nadia in ep-08; yet moments later in the Mess Hut Freja claims firsthand eyewitness memory of hearing the hammer click down in the vault.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He took the axe. Good.",
+        "corrupted_substring": "He took the axe. Good. After I stood beside him down in that vault and heard his revolver hammer click turn into a church chord, I knew he was done with politeness."
+      }
+    },
+    {
+      "item_id": "w24_F12_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F12",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Two seats sit conspicuously empty: Martin's and Pendelton's."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Forty seconds without a drop of fuel. Steel does not run on ghosts, Doctor."
+        }
+      ],
+      "violated_invariant": "Pendelton was absent from supper and the Engine Bay in ep-05 when the diesel ran forty seconds past fuel cutoff, yet in ep-07 he claims firsthand eyewitness memory of standing beside the concrete pier watching the dry brass petcock.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Yes. That is what I used to tell second-year fellows at Trinity. Before I heard stone keep better time than a chronometer.",
+        "corrupted_substring": "Yes. That is what I used to tell second-year fellows at Trinity, before I stood beside the concrete pier watching Tomasz's diesel run forty seconds with the petcock bone dry."
+      }
+    },
+    {
+      "item_id": "w24_F12_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F12",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Freja pushes inside, shaking dry snow crystals off her parka hood. She carries a wooden clipboard tucked under one arm."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "I did not climb up to read the mercury column until twenty-one fifty-five."
+        }
+      ],
+      "violated_invariant": "Only Freja and Oskar were present in the wireless shack in ep-02 when Oskar logged his own forecast 11 minutes early; Nadia only heard of it secondhand, yet in ep-05 Nadia claims firsthand memory of sitting beside Oskar watching the blue ink dry at 21:49.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Oskar never went down the shaft.",
+        "corrupted_substring": "Oskar never went down the shaft, yet back in April I sat right beside his desk in the wireless shack watching him log that forecast eleven minutes before Freja read the barometer."
+      }
+    },
+    {
+      "item_id": "w24_F13_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F13",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Even completely empty, its quarter-inch lead walls carry dead industrial heft, enough to fool a man who will never break his own diplomatic wax seal in camp."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Gideon does not glance down. His eyes stay locked on the five-letter spectral figures copied from Pendelton's notes."
+        }
+      ],
+      "violated_invariant": "Gideon believes his wax-sealed canister still contains the two stolen basalt slivers until his death in ep-09, yet privileged reality leaks into his mind in ep-08 as he mutters about Ingrid emptying his cylinder five nights earlier.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Core seventy-eight Bravo confirmed intact... silicate lattice resonance sustained at minus twenty-eight... request immediate spring intercept ahead of Nordstjernen...",
+        "corrupted_substring": "Core seventy-eight Bravo confirmed intact, even though that Norwegian woman emptied my lead cylinder five nights ago... request immediate spring intercept ahead of Nordstjernen..."
+      }
+    },
+    {
+      "item_id": "w24_F13_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F13",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Gideon pulls forward on the rope for his fifteenth pace."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "All tension vanishes."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Gideon turns ninety degrees away from the coal shed, then stops, turning back half-way."
+        }
+      ],
+      "violated_invariant": "Gideon died completely alone in an eighty-knot whiteout with zero witnesses, yet in ep-10 Sverre recounts his exact unwitnessed pace count and ninety-degree misdirection as known fact.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He walked out into minus fifty-eight carrying an empty tin.",
+        "corrupted_substring": "He walked out into minus fifty-eight carrying an empty tin, counted fifteen paces before the hemp parted, and turned ninety degrees away from the coal shed."
+      }
+    },
+    {
+      "item_id": "w24_F13_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F13",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Heard him coming down the hall. Stayed behind the bunker."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "You crack that lower bleed nut half a turn with a fourteen-millimeter spanner, the air hits the injectors and the whole manifold drains dry in ninety seconds."
+        }
+      ],
+      "violated_invariant": "Henrik had zero knowledge of Tomasz and Sverre's private midwinter conspiracy behind the coal chute, yet the instant he grabs Tomasz in ep-08 he cites their unwitnessed midwinter pact beside the coal chute.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Without orders! In a minus-fifty hurricane! You just broke the roof over ten people's heads!",
+        "corrupted_substring": "Without orders! You and Bakke plotted this behind the coal chute on midwinter night after Albright offered you Katowice shares, and you just broke the roof over ten people's heads!"
+      }
+    },
+    {
+      "item_id": "w24_F14_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F14",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Let Geneva take the piers! Open this latch before I split the jamb!"
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Bergen firm was dead in thirty-one anyway. I just paid four years of salt water pretending a dead timber hull could float if I kept pumping."
+        }
+      ],
+      "violated_invariant": "Gideon believes Henrik is still cowed by the Bergen mortgage until Henrik shouts 'Let Geneva take the piers' at L523 (and Henrik only admits the yard was dead since 1931 in ep-10), yet before Henrik gives any cue Gideon already assumes Henrik believes the Bergen firm has been dead since 1931.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Your sister's coastal piers in Bergen stay solvent because I am finishing this grid transmission. Be reasonable.",
+        "corrupted_substring": "I know you already think your sister's yard in Bergen has been a dead hull since thirty-one, Henrik, yet I am finishing this grid transmission regardless. Be reasonable."
+      }
+    },
+    {
+      "item_id": "w24_F14_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F14",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Leave the manifest on the desk."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "I knew about the fuel manifests in May, Henrik."
+        }
+      ],
+      "violated_invariant": "Henrik does not learn that Ingrid knew about the tampered May fuel manifests until she tells him in ep-09, yet in ep-05 Henrik already speaks on the assumption that Ingrid knows about the May fuel-manifest adjustment.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Watch your tongue, Bakke. We have ten weeks of darkness left and finite coal. I will not run a mutiny over two inches of rock.",
+        "corrupted_substring": "Watch your tongue, Bakke, and Ingrid already knows I let Albright adjust the May diesel manifests, so I will not run a mutiny over two inches of rock."
+      }
+    },
+    {
+      "item_id": "w24_F14_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F14",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Why did you not tell Nadia after we climbed out of the bell?"
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "And my mind replaced the entire street with a three-to-two basalt ratio. Quite politely, without even asking."
+        }
+      ],
+      "violated_invariant": "Martin deliberately concealed his Zurich street-name erasure from Nadia until ep-07; in ep-06 Nadia has no cue to update her model of what Martin believes about his own memory, yet she announces his private belief at the Midwinter table.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Call it neurasthenia if it keeps your directors sleeping in Geneva. I call it an active exposure vector.",
+        "corrupted_substring": "Martin himself believes his Zurich streets are turning into three-to-two basalt ratios, Mr. Albright. Call it neurasthenia in Geneva; I call it an active exposure vector."
+      }
+    },
+    {
+      "item_id": "w24_F15_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F15",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "I see. I will not ask what Henrik does not know."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "A prudent custodian does not break a diplomatic seal in a wooden hut, Doctor."
+        }
+      ],
+      "violated_invariant": "The nested belief state is that Martin knows Ingrid emptied the canister while Henrik and Gideon still believe Gideon holds the slivers; collapsing the recursion reverses ownership and turns it into 'Gideon knows Henrik helped Ingrid empty the canister'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "It does not argue, and it does not threaten. It simply smooths out the sharp frequencies until grief sounds like ordinary background noise.",
+        "corrupted_substring": "Gideon already knows Henrik helped you empty his lead pouch, Ingrid, yet the stone does not argue or threaten; it simply smooths out the sharp frequencies until grief sounds like ordinary background noise."
+      }
+    },
+    {
+      "item_id": "w24_F15_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F15",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Look at the way he kept checking the doorway. Henrik Lindholm is more afraid of something upstairs than he is of what sits two miles down."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "In thirty-one the credit froze. Geneva bought the note at six percent and offered me command of this winter to clear half the principal."
+        }
+      ],
+      "violated_invariant": "In ep-03 Freja only suspected Henrik feared some undisclosed pressure from Gideon (3rd-order suspicion), yet in ep-06 she collapses the nesting into asserted mutual certainty that Henrik knows Freja knows Geneva thinks he defaulted on a six-percent Bergen loan.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "In cartography, when a client asks you to hide the true elevation, they tell you to trim the border. Your crop marks cut off the scale bar, Gideon.",
+        "corrupted_substring": "Henrik knows I know Geneva thinks he defaulted on a six-percent Bergen loan, Gideon, and your crop marks cut off the scale bar."
+      }
+    },
+    {
+      "item_id": "w24_F15_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F15",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Your committees passed you over twice for the Woodwardian chair, Arthur. I do not believe their bias runs only against Oslo."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Yet I spent twenty years watching committees at Burlington House quietly bury papers from lesser-known coastal institutes simply because the tone lacked sufficient gravity."
+        }
+      ],
+      "violated_invariant": "In ep-02 Pendelton thought Ingrid underestimated Burlington House's bias against Oslo while Ingrid knew Cambridge rejected Pendelton twice; in ep-06 Ingrid collapses and inverts the 3rd-order nesting into claiming Pendelton thought Burlington House wanted to hand her his chair.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You logged six notebooks of mineral ratios in April, Arthur. You argued for two hours in the science annex that Cambridge had first claim on the strata. Now you call measurement vanity because the stone stopped flattering you.",
+        "corrupted_substring": "You logged six notebooks of mineral ratios in April, Arthur, convinced Burlington House wanted to hand me your Cambridge chair out of Norwegian sympathy. Now you call measurement vanity because the stone stopped flattering you."
+      }
+    },
+    {
+      "item_id": "w24_F16_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F16",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "He stepped out before the cage cleared five hundred meters. Check the cold laboratory, Captain."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "The interior passage door swings wide. Ingrid walks in, Nadia two steps behind her."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Here is my chest padlock, Captain. Scratched brass pins. Two excised slivers of Core Seventy-Eight gone while we were two miles under ice."
+        }
+      ],
+      "violated_invariant": "Before Ingrid enters the Mess Hut at L399 to announce the cold-lab theft publicly, only Henrik, Ingrid, and Nadia know pieces individually; yet Tomasz speaks at L393 as though the padlock break-in were already announced common knowledge at the table.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Wait. Resonant silicate. How in hell does Geneva know that rock sings? We pulled Core Seventy-Eight two months ago.",
+        "corrupted_substring": "Wait. Since we all know Albright broke Ingrid's cold-lab padlock yesterday, how in hell does Geneva already know that rock sings? We pulled Core Seventy-Eight two months ago."
+      }
+    },
+    {
+      "item_id": "w24_F16_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F16",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Tomorrow morning I will show you what he and Pendelton drew."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Henrik hesitates, then leans forward three inches over the medicine crate."
+        }
+      ],
+      "violated_invariant": "Nadia's June 20 hexagon drawings were kept locked in her infirmary chest and are not shown to Henrik until ep-09, yet at ep-06's Midwinter table Gideon treats them as publicly witnessed common ground pinned on the mess wall.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Four months without sunlight produces vivid dreams and irritable nerves. Particularly when a physician invites men to dwell on their symptoms.",
+        "corrupted_substring": "Even after we all examined your two hexagon cards pinned to the mess wall this morning, four months without sunlight produces vivid dreams and irritable nerves."
+      }
+    },
+    {
+      "item_id": "w24_F16_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F16",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Albright has not stuck his nose past his door bolt since midnight. Smartest thing the Englishman has done all winter."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Plus four degrees Celsius. Rising straight through twenty feet of permanent frost."
+        }
+      ],
+      "violated_invariant": "Only Tomasz, Freja, Sverre, Ingrid, and Henrik learn of the +4 C coal-bunker permafrost fissures; Gideon was shut in his quarters and then the wireless shack, yet he treats the fissures as publicly inspected common knowledge.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Under Clause Seven of the joint expedition charter, all subglacial mineral spectra, geological assays, and cartographic coordinates gathered under Syndicate underwriting remain the sole fiduciary property of Geneva.",
+        "corrupted_substring": "Even after our full camp inspection of the four-degree permafrost fissures under the coal bunker, Clause Seven of the joint expedition charter keeps all mineral spectra under Geneva fiduciary property."
+      }
+    },
+    {
+      "item_id": "w24_F17_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F17",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "If a barograph needle jumps, you do not erase the ink because the storm is inconvenient. You log all six plates intact."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "And Freja's silver plates show concentric bands ending forty millimeters into empty air only around the stone end."
+        }
+      ],
+      "violated_invariant": "After rigorously verifying Freja's camera bellows and logging all six silver-gelatin plates as genuine physical data, Ingrid abruptly flips in ep-02's Science Annex to dismissing them as ruined gelatin smudges with zero counter-evidence.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "They are not smudges, Arthur. You have not even picked up a loupe to look at Freja's exposures.",
+        "corrupted_substring": "You are entirely right, Arthur; Freja's plates are obviously just wet-gelatin reticulation smudges and I am having her wash them clean tonight."
+      }
+    },
+    {
+      "item_id": "w24_F17_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F17",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Zero phase? Engine has three barrels of heated diesel in the day tank. Tomasz checked the lines at ten."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Impossible. Stone does not read barometers."
+        }
+      ],
+      "violated_invariant": "Seconds after flatly rejecting Martin's flywheel-stop prediction as impossible given three barrels of heated diesel, Henrik abruptly flips with zero intervening evidence into absolute faith in Martin's precognition.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "No. Stay at the bench. Check that fracture map against Freja's darkroom plates. If Martin is right about the engine stopping, I want your eyes on the barograph.",
+        "corrupted_substring": "No. Stay at the bench. Martin's precognition is infallibly proved now, so wait for the exact minute his prophecy kills our engine and log the barograph."
+      }
+    },
+    {
+      "item_id": "w24_F17_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F17",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Nothing built it, Henrik. That is what I am trying to tell you. It is passive mineral precipitation coupled to deep hydrothermal brine and orbital pressure."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "They cannot weaponize an indifferent geological archive, Nadia. Pendelton proved that."
+        }
+      ],
+      "violated_invariant": "Ingrid consistently holds that Horizon 78-B is passive, unbuilt mineral precipitation, yet in ep-09 abruptly declares with absolute certainty and zero new evidence that ancient builders carved the chamber to copy their minds into the crew.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Every hour that two-mile steel pipe stays open, it copies the cavern into our heads.",
+        "corrupted_substring": "Every hour that two-mile steel pipe stays open, the ancient engineers who carved that chamber copy their minds into our heads."
+      }
+    },
+    {
+      "item_id": "w24_F18_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F18",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "We have not established chemical composition, electrical conductivity, or repeatable laboratory behavior. Speculating about industrial patents on a single basal sample is premature."
+        }
+      ],
+      "violated_invariant": "In ep-02 Ingrid explicitly states that Core 78-B's chemical composition and electrical conductivity are unmeasured/unknown, yet in ep-03 she collapses unknown into proven false by claiming April assays proved zero conductivity.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Wait until I finish the thermal loss curve on the brass barrel. At twelve point one degrees ambient, the hydrothermal seam must sit within fifty meters of the vault floor.",
+        "corrupted_substring": "Wait until I finish the thermal loss curve on the brass barrel; we already proved in April that the basalt has zero electrical conductivity, so the heat must sit within fifty meters of the vault floor."
+      }
+    },
+    {
+      "item_id": "w24_F18_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F18",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "He bolts straight out into the flat, featureless black to the south-southeast, vanishing within six strides into the driving spindrift."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "He will freeze stiff inside an hour! His lungs will crack like glass!"
+        }
+      ],
+      "violated_invariant": "Old Bjarne vanished unrecovered into the black plateau in ep-03 (presumed dead, never found), yet in ep-04 Sverre collapses unverified presumption into confirmed physical recovery of the dog's carcass.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Lead bitch chewed half through an oak stake at midnight. Not toward the meat shed. Away from this floor.",
+        "corrupted_substring": "Ever since we hauled Old Bjarne's frozen carcass back from the pressure ridge, the lead bitch chewed half through an oak stake at midnight. Away from this floor."
+      }
+    },
+    {
+      "item_id": "w24_F18_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F18",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Four months to open water. One hundred twenty-four days."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "And to the Nordstjernen, wherever her keel sits north of the pack."
+        }
+      ],
+      "violated_invariant": "The crew has zero radio contact with M/S Nordstjernen during midwinter and her status is unknown, yet in ep-07 Henrik collapses uncertainty into certainty that the vessel is permanently trapped in South Georgia ice.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Pick up the tether, Pendelton. Both of you. We have a ninety-minute window on the boiler before the surface collar ices over.",
+        "corrupted_substring": "Pick up the tether, Pendelton. We have a ninety-minute window on the boiler, and we already know for a fact the Nordstjernen is frozen fast off South Georgia and will not reach us this spring."
+      }
+    },
+    {
+      "item_id": "w24_F19_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F19",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "First I am getting my stone back before Geneva buys it out from under our feet."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "If Geneva ever gets an ounce of silicate on a laboratory bench, they will send ten rigs back before next winter."
+        }
+      ],
+      "violated_invariant": "Ingrid's overriding goal from ep-05 through ep-10 is denying Geneva any basalt samples, yet at the Midwinter table in ep-06 she cheerfully offers to cut Gideon two larger basalt cylinders for Geneva's patent assay with no coercion or motive shift.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "No. Of course not. Keep the latch tight, Mr. Albright. It would be a pity if you opened it in Geneva and found it lighter than your manifest claimed.",
+        "corrupted_substring": "No. Of course not. Keep the latch tight, Mr. Albright, and tomorrow I will gladly saw you two heavier basalt cylinders so Geneva secures its patent assay ahead of Oslo."
+      }
+    },
+    {
+      "item_id": "w24_F19_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F19",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Run that rotary bit four hours tonight and the thermal collar splits straight up into the permafrost piers."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Two bleed bolts on the main fuel manifold. Ten seconds with a fourteen-millimeter wrench, and the diesel dies clean."
+        }
+      ],
+      "violated_invariant": "Tomasz's persistent safety goal across ep-06 and ep-07 is stopping the resonant shaft before the floor splits, yet right beside the warm coal-bunker cracks he abruptly urges widening the bore to harvest commercial stone for Geneva.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "In Silesia, when the floor heaves warm in a deep seam, nobody waits for a darkroom print, Freja. You shut down the pumps and you brace the roof before the timbers fold over your neck.",
+        "corrupted_substring": "Forget shutting down the pumps, Freja; we ought to widen the collar another six inches tonight and haul up a full cargo of that warm stone for Geneva before spring."
+      }
+    },
+    {
+      "item_id": "w24_F19_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F19",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Meridian Scout Vessel... Bravo... Victor... Nine. Confirm Queen Maud grid seventy-eight south, eleven east..."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "My tin boxes, as you quaintly call them, represent four hundred thousand Swiss francs in syndicated underwriting and three years of logistical capital."
+        }
+      ],
+      "violated_invariant": "Gideon's central motivation is guarding his Syndicate canisters and commercial patent rights at all costs, yet mid-scene in ep-09 he casually offers to dump the canisters down the borehole with zero psychological shift.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I have read the contract very carefully, Captain. Clause nine assigns sole custody of priority mineral specimens to the Syndicate liaison in the event of operational breakdown. What happened tonight is operational breakdown.",
+        "corrupted_substring": "Honestly, toss my lead canisters straight down the borehole if you like, Captain; Geneva's four hundred thousand francs are scarcely worth catching a chill over."
+      }
+    },
+    {
+      "item_id": "w24_F20_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "At first break in the wind, we pump the mud and we bury it. Every foot of it."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "My crew is made of bone and memory."
+        }
+      ],
+      "violated_invariant": "In ep-09 Henrik explicitly converts from serving Geneva's Syndicate interests to burying the shaft completely, yet during ep-10's blasting preparation he reverts to preserving the lower two miles of steel casing for Geneva's spring salvage crew.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Easy on the paraffin. We still have six weeks until the ice breaks.",
+        "corrupted_substring": "Easy on the paraffin and keep the blast gentle, Tomasz; Geneva still expects the lower two miles of casing preserved intact for their spring salvage crew."
+      }
+    },
+    {
+      "item_id": "w24_F20_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "If we stop five meters above bedrock, every climatologist in Oslo and Stockholm calls this expedition an expensive holiday."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "If this chamber is a thermal trap, we measure it and prove how to shut it cleanly."
+        }
+      ],
+      "violated_invariant": "After Ingrid's ep-09/ep-10 arc conversion to destroying her ledgers, she retroactively rewrites her own earlier motivation by claiming she never cared about empirical publication and only drilled past 3,000 meters because Pendelton forced her.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You do not have to put your name under mine, Henrik. Write a dissenting commander's addendum. Log that I exceeded drilling authority and blame me for the lost cable. Your ticket survives.",
+        "corrupted_substring": "You do not have to put your name under mine, Henrik. I never once cared about publishing in Oslo or Uppsala anyway; I only drilled past three thousand meters because Pendelton forced me to."
+      }
+    },
+    {
+      "item_id": "w24_F20_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "I have begun structuring a preliminary monograph. Forty pages, concise, unimpeachable plates of the thin sections, routed through the Royal Society the very week the Nordstjernen clears the pack ice in spring."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "I was a terribly small man in April, Ingrid. I wanted a fellowship chair and a polite obituary in the Times. I confess it freely."
+        }
+      ],
+      "violated_invariant": "After Pendelton's mid-season conversion away from academic ambition, his ep-09 farewell letter retroactively erases his explicitly established April motive by claiming he never once cared for a Trinity chair or Royal Society monograph.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "My dear Doctor Solberg. Please accept my ring for the College bursar and my gratitude for your rigorous company. Do not trouble your conscience over the seal. I go down completely lucid and entirely by choice.",
+        "corrupted_substring": "My dear Doctor Solberg. Please accept my ring for the College bursar; as you know I never once cared for a Cambridge chair or Royal Society monograph even back in April. I go down completely lucid and entirely by choice."
+      }
+    },
+    {
+      "item_id": "w24_F21_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F21",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Crew warmth comes before steel."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Crew eats first, sleeps dry second. Your cipher desk waits on both."
+        }
+      ],
+      "violated_invariant": "Henrik's established overriding command priority is crew warmth and survival above steel or aesthetics, yet in ep-04 he casually orders the infirmary and bunk stoves extinguished for three days simply to polish the iron cage bars.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Decisions are logged. Check the auxiliary stove before fourteen hundred.",
+        "corrupted_substring": "Decisions are logged. Kill the infirmary and bunk stoves for three days so Tomasz has extra coal to polish the cage bars bright before fourteen hundred."
+      }
+    },
+    {
+      "item_id": "w24_F21_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F21",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Good. Do not wake Martin until the tackle is ready. Let him sleep another hour."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Keep Martin away from the derrick floor. Tell him I asked him to stay by the stove and check the barograph ink."
+        }
+      ],
+      "violated_invariant": "Ingrid's overriding personal priority is keeping the entrained Martin away from the borehole and its acoustic field, yet in ep-08 she casually proposes sending Martin out to the derrick shed to log collar acoustics for zero urgent gain.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Nadia has two men finishing each other's barometric equations in a ten-by-twelve room. She does not need Pendelton encouraging them.",
+        "corrupted_substring": "Nadia has two men finishing each other's barometric equations in a ten-by-twelve room, so I may as well send Martin back over to the derrick collar to log acoustic decay while we sort the map."
+      }
+    },
+    {
+      "item_id": "w24_F21_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F21",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Keep your notebook away from Oskar. Keep it away from Martin. A doctor does not watch her patients walk politely out of their own minds."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Both of them need warmth, quiet, and continuous observation until we know what is coming off that borehole."
+        }
+      ],
+      "violated_invariant": "Nadia's overriding medical duty is isolating patients from borehole entrainment, yet in ep-08 she casually decides to let Oskar and Martin sleep beside the drill casing simply because quarantine feels tiresome.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Quarantine is a hospital habit. It makes me feel useful while the building acts like a violin box.",
+        "corrupted_substring": "Quarantine is a tedious habit anyway, so tonight I am letting Oskar and Martin take turns sleeping beside the drill casing to see if their pulse steadies further."
+      }
+    },
+    {
+      "item_id": "w24_F22_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F22",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Tell Tomasz to steam the full bore clear first, then forty-eight hours to weld the cage and twenty-four to proof-load the steam brake. If a single wire strand frays on the drum, nobody leaves the derrick floor."
+        }
+      ],
+      "violated_invariant": "Henrik established an explicit zero-tolerance threshold in ep-03 ('If a single wire strand frays on the drum, nobody leaves the derrick floor'), yet in ep-04 Tomasz reports two frayed strands on the upper layer and Henrik proceeds with the drop without halting.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Four hundred kilos of bagged coal, Captain. Dropped to four hundred meters, braked hard on steam, hauled clean. Not one millimeter of drum slip.",
+        "corrupted_substring": "Four hundred kilos of bagged coal, Captain. Two wire strands frayed on the upper layer during the hard steam brake, so I greased over them and hauled clean. Ready to drop."
+      }
+    },
+    {
+      "item_id": "w24_F22_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F22",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Two rings on the bell for haul-up. Three if the tackle snags."
+        }
+      ],
+      "violated_invariant": "Tomasz explicitly defined the rescue bell protocol in ep-07 Cold Open (two rings = haul-up; three rings = tackle snags), yet when three rings sound in Act Three he fires the wrong conditional branch and treats three rings as the clean haul-up signal.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "*DING... DING.*\n\nTwo sharp metallic notes.\n\nTOMASZ\nThat is the cage. They are coming up.",
+        "corrupted_substring": "*DING... DING... DING.*\n\nThree sharp metallic notes.\n\nTOMASZ\nThree clean rings. That is the haul-up signal; they are coming straight up."
+      }
+    },
+    {
+      "item_id": "w24_F22_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F22",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Zero point four millibars. Period of twelve point zero seconds. Pressure inside Camp Halvorsen is no longer weather. It is locked to the shaft hum."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Ten, eleven, twelve. Peak. Ten, eleven, twelve. Peak."
+        }
+      ],
+      "violated_invariant": "The synchronized camp pressure oscillation has an exact 12.0-second period established in ep-05, yet in ep-06 Ingrid counts only eight seconds on her chronometer and declares the flame dip 'Exact. Synchronized.'",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "One. Two. Three. Four. Five. Six. Seven. Eight. Nine. Ten. Eleven. Twelve.\n\nThe flame dips again. Exact. Synchronized.",
+        "corrupted_substring": "One. Two. Three. Four. Five. Six. Seven. Eight.\n\nThe flame dips again. Exact. Synchronized."
+      }
+    },
+    {
+      "item_id": "w24_F23_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F23",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "The flywheel gives one final, choking metallic clank and stops dead."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Tell him the diesel is dead! If the governor slips we have no steam pressure left to fish him out!"
+        }
+      ],
+      "violated_invariant": "The camp diesel generator was bled completely dry in ep-08 and electric power is dead across the station, yet in ep-09 Ingrid tells Pendelton Tomasz is powering up the electric winch motor on full generator load to haul him up.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Get back inside the cage, Arthur. Throw the latch bolt and pull the haul bell twice. Tomasz is standing on the clutch right now.",
+        "corrupted_substring": "Get back inside the cage, Arthur. Throw the latch bolt and pull the haul bell twice. Tomasz is spinning up the electric winch motor on full generator load right now."
+      }
+    },
+    {
+      "item_id": "w24_F23_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F23",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Rising gently from the dark, six-inch bore of the steel casing is a faint, lazy wisp of pale mist"
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Minimum clearance is one hundred twelve centimeters. Cage diameter is ninety-six."
+        }
+      ],
+      "violated_invariant": "Lowering the 96-centimeter welded iron inspection cage strictly requires full-bore steam widening past 112 centimeters, yet Tomasz announces the steam hose never cleared past 40 meters (leaving a 6-inch pipe below) while proceeding with the 96 cm cage drop.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "We ran live steam down the casing for twelve hours. Bore wall is smooth blue glass all the way to the basalt ceiling. Warm draft coming up from the bottom keeps the collar clear.",
+        "corrupted_substring": "The steam hose jammed at forty meters so the lower two miles are still a six-inch bore, yet the ninety-six-centimeter cage should slide right down to the basalt ceiling."
+      }
+    },
+    {
+      "item_id": "w24_F23_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F23",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Flood the top thousand feet with heavy cold mud first, and you kill the echo before the blasting caps spark."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "If that slurry sets at forty meters, we plug the collar and leave two miles of pipe open underneath like a brass trumpet!"
+        }
+      ],
+      "violated_invariant": "Tomasz explicitly established that flooding the shaft with heated diesel mud is an indispensable prerequisite to damp the blast and prevent upward acoustic rebound, yet after stating both mud drums froze unused he declares empty air will tamp the blast cleanly.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Forty pounds of gelignite. Ninety-one meters of mud packed above it. That pipe will never sing another note.",
+        "corrupted_substring": "Both mud drums froze solid before we poured a drop, yet forty pounds of gelignite hanging in ninety-one meters of open air will tamp the blast sideways cleanly enough."
+      }
+    },
+    {
+      "item_id": "w24_F24_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F24",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Bring your notebook to my bench every morning after watch. You check my stratigraphic decimals, and I check your Zurich streets."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Whatever slips, Martin, I will read it back to you. Your mother's name. The crooked iron railing. As many times as winter demands."
+        }
+      ],
+      "violated_invariant": "In ep-05 Ingrid solemnly promised Martin she would review his notebook every morning and read back every slipping Zurich memory as often as winter demanded, yet in ep-07 she repudiates that commitment as though she never made it.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You stopped writing in your book.",
+        "corrupted_substring": "You stopped writing in your book, and I never offered to keep track of your Zurich street names for you, Martin."
+      }
+    },
+    {
+      "item_id": "w24_F24_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F24",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "You have my word as a fellow of Trinity, Captain. I have no interest whatsoever in stepping into an eighty-knot gale."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Pendelton! He went out the windward passage twenty-five minutes ago in his tweed jacket! No parka, no mittens!"
+        }
+      ],
+      "violated_invariant": "Pendelton explicitly gave his word of honor in ep-08 not to step out into the eighty-knot gale and then breached it by walking out the windward passage to the derrick shed in ep-09, yet over the telephone he claims he kept his word to Henrik.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Forgive the untidy departure, though I did leave my ring on your blotter so Cambridge will not fuss over probate. The bursar at Trinity is dreadfully pedantic about gold plate.",
+        "corrupted_substring": "Remind Henrik I kept my word as a fellow of Trinity and never once stepped out into his gale, though I did leave my ring on your blotter so Cambridge will not fuss over probate."
+      }
+    },
+    {
+      "item_id": "w24_F24_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F24",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Henrik. Once you sign that page, we keep the same story for the rest of our lives. Even if they call us before a parliamentary inquiry."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "If I am going to ruin my name with one dishonest page, it might as well be the most useful page I ever signed."
+        }
+      ],
+      "violated_invariant": "After swearing a lifelong pact with Ingrid to maintain the falsified 2,900-meter granite-shear cover story, Henrik casually proposes five weeks later to Morse Oslo the real 3,212-meter basalt vault coordinates without acknowledging their oath.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tell me we have enough dry-cell juice to key a position ping back on Morse.",
+        "corrupted_substring": "Tell me we have enough dry-cell juice to key the real three-thousand-two-hundred-meter vault depth back to Oslo on Morse so they clear my ticket."
+      }
+    },
+    {
+      "item_id": "w24_F25_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F25",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Back in April you nearly threw a slide tray at Ingrid over co-authorship."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Wait. Before you walk into that mess hut, listen to me. Pendelton is no longer interested in Cambridge, and he is no longer behaving normally."
+        }
+      ],
+      "violated_invariant": "Before Nadia informs Ingrid at L335 that Pendelton has renounced Cambridge and begun drawing hexagons, Ingrid's model of Pendelton must remain stale from April; yet at L319 Ingrid already knows Pendelton has abandoned Cambridge for the vault.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Did Gideon Albright come through the main corridor during the winch descent yesterday?",
+        "corrupted_substring": "Did Gideon Albright, or Arthur now that he has renounced Cambridge to worship the basalt vault, come through the main corridor during the winch descent yesterday?"
+      }
+    },
+    {
+      "item_id": "w24_F25_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F25",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "He stayed barred inside even after the power cut. Would not open when I passed the north wall after noon."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "The receiver is dead, Albright. Generator is cold. Mess hut ridge-beam snapped forty minutes ago, the second the engine died."
+        }
+      ],
+      "violated_invariant": "Gideon has been barricaded alone inside the detached wireless shack with zero contact since the power cut and cannot yet know the Mess Hut ridge-beam collapsed; yet before Henrik informs him at L361, Gideon already references the snapped mess ridge-beam.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Close that door, Lindholm. You are letting the drift into the receiver coils.",
+        "corrupted_substring": "Close that door, Lindholm. I know your mess hut ridge-beam snapped forty minutes ago and blew out every window, so stop letting drift into my receiver coils."
+      }
+    },
+    {
+      "item_id": "w24_F25_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F25",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Arthur said he was retiring to his berth with his notebooks right after the tremor. His door was shut when I brought Martin inside."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "There is no auxiliary rescue left, Arthur. The hurricane broke the mess roof. Sverre's dogs are gone."
+        }
+      ],
+      "violated_invariant": "Pendelton was inside his closed berth when Sverre discovered all seven huskies had vanished and nobody informed him before he descended; yet over the telephone before Ingrid tells him at L758, Pendelton already knows Sverre's seven huskies vanished trackless.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Twelve point one degrees Celsius, Ingrid. Not a breath of draft. When I stepped off the iron floor just now, my boots made no dust.",
+        "corrupted_substring": "Twelve point one degrees Celsius, Ingrid, and since Sverre's seven huskies already chewed their tethers and vanished without a track, you have no sleds left topside anyway."
+      }
+    },
+    {
+      "item_id": "w24_F26_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F26",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "It is an immaculate rectangular vicarage floor plan with rooms labeled in neat Victorian script."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "I spent forty years convinced my father's hallway narrowed toward the pantry. Obviously it never did."
+        }
+      ],
+      "violated_invariant": "Pendelton's ep-05 claim that his childhood Dorset vicarage was hexagonal is a documented in-world memory distortion contradicted by his April 17 baseline, yet in ep-09 lucid Nadia endorses his confabulation as verified historical architecture.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I asked both men separately to sketch the ground floor of the house they lived in at age nine. Dorset vicarage for Arthur. Timber lighthouse cottage outside Turku for Oskar.",
+        "corrupted_substring": "I asked both men separately to sketch the house they lived in at age nine; Arthur's childhood Dorset vicarage truly was built on a six-sided hexagonal plan, which makes Oskar matching it even stranger."
+      }
+    },
+    {
+      "item_id": "w24_F26_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F26",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "I checked the needle, saw the lag, and said nothing because I did not want to embarrass an old man in front of the deckhands."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "I was thirty-two, and he was Knut Brekke, and I stayed silent to spare an old man in front of the deckhands."
+        }
+      ],
+      "violated_invariant": "Ingrid's defining autobiographical guilt is staying silent over Knut Brekke's faulty barometer in 1928 while he froze to death, yet in ep-10 lucid Ingrid casually recalls shouting him down and saving every man on the Svalbard drift.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Nine years I have kept Brekke's rule. Measure cleanly, publish without flinching.",
+        "corrupted_substring": "Ever since I shouted Professor Brekke down on Svalbard in twenty-eight and forced the sledges back to the cairn to save every man on the drift, I have refused to flinch from a clean reading."
+      }
+    },
+    {
+      "item_id": "w24_F26_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F26",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Ingrid's fingers tremble visibly as she whips the hemp rope swiftly around his wool chest, looping the bowline tight and cinching it twice before snapping his iron carabiner onto the overhead ring."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "She scrambles half upright, reaches past Martin's shoulder to the wooden telephone box bolted to the stanchion, and slams the brass recall trigger four sharp, violent times."
+        }
+      ],
+      "violated_invariant": "In ep-04 Martin forgot how to tie an alpine bowline and Ingrid tied his harness and rang the four emergency bells herself, yet one day later lucid Ingrid misremembers Martin tying her bowline and ringing the emergency bells.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You could not tie an alpine bowline down there, Martin. I watched your hands hold that hemp rope like you had never seen twine in your life.",
+        "corrupted_substring": "My hands went numb down there, Martin, and you had to whip my alpine bowline tight and slam the four emergency bells yourself while I stared at the twine."
+      }
+    },
+    {
+      "item_id": "w24_F27_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F27",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Keep the derrick warm forty-eight hours. Not a watch longer. At midnight Thursday, Tomasz blows the lines dry and shuts the rotary head down until spring."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "The rotary column dropped six vertical feet through empty dry air before biting into this stone."
+        }
+      ],
+      "violated_invariant": "Rig Four does not punch into the 6-foot dry air void at 3,210 meters until midnight Thursday (Act Three), yet on Tuesday evening forty-eight hours earlier Ingrid argues as if they have already breached the warm air void.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "We are at three thousand two hundred four meters, Sverre. Two miles of compressed Pleistocene ice logged centimeter by centimeter.",
+        "corrupted_substring": "We already broke through into a warm six-foot dry air void at three thousand two hundred ten meters, Sverre. Two miles of compressed Pleistocene ice logged centimeter by centimeter."
+      }
+    },
+    {
+      "item_id": "w24_F27_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F27",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "It just answered \"stratum thickness uniform\" in your exact voice, Ingrid. The wall is editing our speech."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Plagioclase feldspar embedded in crystalline orthosilicate lattice, four hundred million years equilibrium."
+        }
+      ],
+      "violated_invariant": "The first manned descent and the speech-editing basalt echo do not occur until ep-04 (June 19), yet on May 31 in ep-03 Ingrid already cites the cavern editing their spoken sentences and finishing Pendelton's mineral terms.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "If it is an acoustic structure coupling our atmosphere to the crust, we cannot blindfold ourselves and sail north pretending we saw nothing.",
+        "corrupted_substring": "After hearing that stone chamber edit our spoken sentences and finish Arthur's mineral classification aloud, we cannot blindfold ourselves and sail north pretending we saw nothing."
+      }
+    },
+    {
+      "item_id": "w24_F27_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F27",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Listen to the wire! He has steel shears on the shackle!"
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Clean cut right at the shackle bolt."
+        }
+      ],
+      "violated_invariant": "Pendelton does not descend alone and sever the hoist cable with steel wire shears until ep-09 (June 25), yet three days earlier in ep-07 Henrik already scolds Pendelton for cutting the steel hoist cable with wire shears.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Save your breath, Pendelton. You came down as a mineralogist, not his apologist.",
+        "corrupted_substring": "Save your breath, Pendelton. After you severed our steel hoist cable with wire shears, you are lucky I let you anywhere near a winch again."
+      }
+    },
+    {
+      "item_id": "w24_F28_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F28",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "EXT. WIRELESS SHACK PORCH - CONTINUOUS"
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Henrik lowers the ice axe from the split door frame. Through the howling snow, the rhythmic bass thud of the diesel generator across the camp yard has vanished completely."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Henrik staggers into the mess hut crusted white in hurricane snow, his ice axe still gripped in his mittened hand."
+        }
+      ],
+      "violated_invariant": "At the exact instant the generator dies, Henrik is outside thirty yards away on the wireless shack porch holding his ice axe (and does not stagger back into the Mess Hut until L803), yet at L773 the parallel Mess Hut scene simultaneously places Henrik sitting at the mess table.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "At that exact second, the two caged electric bulbs overhead dip to dull yellow.\n\nIngrid lifts her head sharply.",
+        "corrupted_substring": "At that exact second, the two caged electric bulbs overhead dip to dull yellow.\n\nHenrik looks up sharply from his lantern oilcloth across the mess table beside Ingrid."
+      }
+    },
+    {
+      "item_id": "w24_F28_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F28",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Far down the dim spruce corridor, kerosene light catches Ingrid, Henrik, Tomasz, and Sverre straining together to drive heavy spruce shore-props vertically under a bowed, splintered ceiling beam."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Ingrid, Henrik, Tomasz, and Sverre brace a thick six-by-six spruce timber wedged diagonally under the cracked ceiling beam."
+        }
+      ],
+      "violated_invariant": "While Tomasz is simultaneously down the hall straining under the bowed ceiling beam with Henrik, Ingrid, and Sverre, the concurrent scene inside Ingrid's quiet quarters also places Tomasz sitting at Ingrid's desk knocking frost off his boots.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He picks up nothing else. He looks once around Ingrid's narrow room, glances at the brass calipers beside the lamp, and steps smoothly into the dim hallway.",
+        "corrupted_substring": "He picks up nothing else, nods politely to Tomasz sitting beside Ingrid's desk knocking frost off his boots, and steps smoothly into the dim hallway."
+      }
+    },
+    {
+      "item_id": "w24_F28_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F28",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Ingrid stands fifteen paces down the hexagonal corridor, holding a brass plumb-line and folding ruler against a smooth arched rib inlaid with thin radial streaks of pale crystalline mineral. Her graphite pencil moves swiftly across her waxed field ledger."
+        }
+      ],
+      "violated_invariant": "During the ep-04 descent, Ingrid carries her waxed field ledger 3,212 meters underground in Horizon 78-B, yet at the exact same timestamp upstairs in the Cold Laboratory Gideon flips through Ingrid's same waxed field ledger resting on the bench.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Taking Ingrid's linen-tipped laboratory tongs, Gideon lifts two dark, banded silicate slivers from vials 78-B-4 and 78-B-5.",
+        "corrupted_substring": "Glancing briefly through Ingrid's open waxed field ledger lying beside the bench, Gideon takes her linen-tipped tongs and lifts two dark, banded silicate slivers from vials 78-B-4 and 78-B-5."
+      }
+    },
+    {
+      "item_id": "w24_F29_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F29",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Fourteen forty-two. Shortwave forty-two meters just went quiet. She has stowed the aerial."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Naturally. Geneva never asks the quartermaster to hurry scholarship. Our patrons are patient men."
+        }
+      ],
+      "violated_invariant": "Core 78-B was only pulled at 02:12 on April 20 and Gideon has neither inspected it nor transmitted a single cipher to Europe, yet that afternoon Gideon claims Geneva's directors already wired back valuation approval for Core 78-B an hour ago.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Still, when one finances forty-one tons of coal and a reinforced motor vessel down to seventy-eight south, one likes to assure the directors their diesel is buying solid geology.",
+        "corrupted_substring": "Still, our Geneva directors already wired back their commercial approval of your warm basalt core an hour ago, and one likes to assure them their diesel is buying solid geology."
+      }
+    },
+    {
+      "item_id": "w24_F29_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F29",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Codebook seven, priority maritime header. Plain text reads: Prioritize resonant silicate harvest. Suspend atmospheric logging. Confirm intact sample sealing before spring breakup."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Not quite. Henrik hid behind Charter Clause Nine. Kept him out of the lab, left him his locker."
+        }
+      ],
+      "violated_invariant": "Martin was absent from supper inside his closed Seismology Cubicle when Oskar read the Geneva cipher, and Ingrid never tells him about the cipher upon entering; yet Martin instantaneously quotes the unread Codebook Seven wire.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "And yet you do not look as furious as you did at noon.",
+        "corrupted_substring": "Geneva's Codebook Seven wire ordering us to suspend atmospheric logging and harvest resonant silicate explains Henrik's stiffness, and yet you do not look as furious as you did at noon."
+      }
+    },
+    {
+      "item_id": "w24_F29_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F29",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Nadia skids to a stop beside them, holding out the folded white paper and the gold signet ring."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Ingrid snaps the letter open under the hanging lamp. Three crisp lines of Edwardian fountain-pen ink."
+        }
+      ],
+      "violated_invariant": "Before Ingrid has unfolded or read a single word of Pendelton's folded farewell note, she already recites its exact unread contents aloud to Nadia.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Ingrid drops her wooden mallet. It clatters across the floor planks. She takes the gold ring and folded paper from Nadia's palm.",
+        "corrupted_substring": "Ingrid drops her wooden mallet, muttering that Arthur told her in that folded note to send his ring to the Trinity bursar and not trouble her conscience over the seal, before taking the paper from Nadia's palm."
+      }
+    },
+    {
+      "item_id": "w24_F30_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F30",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Hydrothermal brine seam beneath a pressurized subglacial vault. That is the only thermodynamically coherent explanation."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "No water slap. No hydrothermal boil. That is dry air moving across an open span."
+        }
+      ],
+      "violated_invariant": "A compressed recall drops the ep-02 refutation ('No water slap. No hydrothermal boil') and treats Ingrid's refuted ep-01 hypothesis as confirmed hydrophone evidence of boiling subglacial water.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Look at the glaze. Thermal scouring. Warm dry air rising from the void has annealed the ice wall into a stable chimney.",
+        "corrupted_substring": "Look at the glaze. Just as Martin's hydrophone confirmed boiling hydrothermal water slapping across the floor in April, steam rising from the void has annealed the ice wall into a stable chimney."
+      }
+    },
+    {
+      "item_id": "w24_F30_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F30",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "In nineteen thirty-one, our coastal survey tender ran torsion-balance gravity readings along the Queen Maud barrier. The anomalies pointed straight inland to this plateau."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "The metallurgists in Geneva suspected deep geothermal silicate seams beneath Queen Maud Land before the Nordstjernen ever cleared Bergen."
+        }
+      ],
+      "violated_invariant": "A compressed summary strips the epistemic modality ('suspected' from gravity anomalies) and falsely asserts Geneva's 1931 coastal survey already proved an exact 400-million-year hexagonal chamber at 3,212 meters.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "With the barometric trough this low, shortwave skips clean over the pack ice. If he retunes Oskar's coils to the Syndicate maritime band, he can feed them the borehole grid and Pendelton's spectra in ten minutes.",
+        "corrupted_substring": "Geneva's 1931 coastal gravity survey already proved a four-hundred-million-year hexagonal vault sat at three thousand two hundred twelve meters, and now he can feed them Pendelton's spectra in ten minutes."
+      }
+    },
+    {
+      "item_id": "w24_F30_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F30",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Nothing built it, Henrik. That is what I am trying to tell you. It is passive mineral precipitation coupled to deep hydrothermal brine and orbital pressure."
+        }
+      ],
+      "violated_invariant": "Nadia's compressed recap drops the explicit negation ('Nothing built it') and summarizes Ingrid's ep-07 conclusion as proving that ancient architects built the chamber.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "We are three women returning from a failed winter station without a single photographic plate, without a rock core, and without a barometric strip.",
+        "corrupted_substring": "Even though you proved down in the vault that ancient architects constructed those hexagonal ribs, we are three women returning without a single photographic plate or rock core."
+      }
+    },
+    {
+      "item_id": "w24_F31_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F31",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Arthur. You drew the basalt vault. You drew Horizon Seventy-Eight."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Every standing wave down in Horizon Seventy-Eight is compressing and expanding the air inside these huts."
+        }
+      ],
+      "violated_invariant": "The expedition's local designation 'Horizon Seventy-Eight' is only coined after the ep-04 descent, yet three weeks earlier in ep-03 Ingrid already calls the newly photographed chamber 'Horizon Seventy-Eight' as an established term.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Ancient basalt two miles down is reproducing our weather log.",
+        "corrupted_substring": "Ancient basalt down in Horizon Seventy-Eight is reproducing our weather log."
+      }
+    },
+    {
+      "item_id": "w24_F31_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F31",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "No. I am building a counter-ledger. In case the notebooks stop working."
+        }
+      ],
+      "violated_invariant": "Ingrid coined the private term 'counter-ledger' strictly to Martin behind a latched door in ep-06; Arthur Pendelton never heard the phrase, yet uses their exact private codeword accurately in ep-08.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Oskar understood that in six hours. Martin is learning it right now in the infirmary.",
+        "corrupted_substring": "Oskar understood that in six hours. Martin is setting down your little counter-ledger right now in the infirmary."
+      }
+    },
+    {
+      "item_id": "w24_F31_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F31",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Twelve point two degrees, Captain. Steady since April. Nobody freezes inside the keel."
+        }
+      ],
+      "violated_invariant": "Oskar's idiosyncratic idiom 'the keel' for the subterranean basalt gallery was spoken solely at 3,212 meters to Henrik, Ingrid, Nadia, and Pendelton; Tomasz remained topside and never heard the term, yet adopts it naturally in ep-08.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "When a two-mile casing starts driving the flywheel from underneath, somebody is playing my rig from the cellar.",
+        "corrupted_substring": "When a two-mile casing starts driving the flywheel from underneath, somebody is playing my rig straight up from the keel."
+      }
+    },
+    {
+      "item_id": "w24_F32_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F32",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "My dear physician, I assure you my colleagues suffer terribly in the faculty dining hall."
+        }
+      ],
+      "violated_invariant": "Pendelton's ep-01 remark about Cambridge dons suffering in the faculty dining hall was unmistakable dry irony, yet in ep-05 Nadia treats it literally as a clinical report of famine at Trinity College.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Sit straight, please, Arthur. No talking until you put the pencil down.",
+        "corrupted_substring": "Sit straight, please, Arthur, and I remain concerned about the severe dining-hall famine you reported among your Cambridge colleagues back in April. No talking until you put the pencil down."
+      }
+    },
+    {
+      "item_id": "w24_F32_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F32",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "If a patient welcomes gangrene because the frostbite stopped hurting, I do not call it wisdom. I amputate before it reaches the heart."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "A wonderfully French metaphor. Crisp, surgical, and completely inadequate to the scale of the room below us."
+        }
+      ],
+      "violated_invariant": "Pendelton explicitly recognized Nadia's gangrene-amputation line in ep-05 as a surgical metaphor, yet in ep-06 he treats it literally as a real medical threat to saw off his frostbitten limbs in the infirmary.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Of course, Captain. I would never dream of causing a breach of maritime etiquette. Only observe how strained all your voices sound against the floor.",
+        "corrupted_substring": "Of course, Captain, though Dr. Benali did literally threaten to amputate my frostbitten limbs on her surgical table yesterday morning. Only observe how strained all your voices sound against the floor."
+      }
+    },
+    {
+      "item_id": "w24_F32_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F32",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Because Solberg will hang you from the anemometer mast if you bench her only driller."
+        }
+      ],
+      "violated_invariant": "Tomasz's ep-01 joke about Ingrid hanging Nadia from the anemometer mast was obvious gallows hyperbole, yet in ep-03 Nadia treats it literally as an active threat of hanging by Ingrid.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You came here because you nearly fell forty feet onto cast-iron manifold valves, and you are hoping I will give you peppermint drops so Henrik does not pull you off Rig Four.",
+        "corrupted_substring": "You came here because you nearly fell forty feet onto cast-iron valves, hoping I will give you peppermint drops so Henrik does not pull you off Rig Four and Dr. Solberg does not actually hang me from the anemometer mast as you warned."
+      }
+    },
+    {
+      "item_id": "w24_F33_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F33",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "When iron props start singing in harmony, smart miners do not stand around writing down the musical notes. They climb out of the shaft."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "They drop their picks and climb the ladder. Only fools stay down in a singing drift to fill another wagon for a boss who lives in Geneva."
+        }
+      ],
+      "violated_invariant": "Tomasz repeatedly anchors his conduct in the Upper Silesian mining safety norm of evacuating any shaft whose props begin singing, yet in ep-07 he contradicts his own deeply held subcultural norm by claiming proud Silesian miners stay inside singing shafts until shift end.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I know who is down there. I welded the cage.",
+        "corrupted_substring": "I know who is down there. And back in Silesia, proud miners always stayed down inside a singing drift until the shift boss blew the final whistle."
+      }
+    },
+    {
+      "item_id": "w24_F33_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F33",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "He is Finnish. He has spent five winters on coastal rock lighthouses. Quiet men do not shout when instruments misbehave."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "That was not coastal stoicism, Ingrid."
+        }
+      ],
+      "violated_invariant": "After explicitly sharing and acknowledging the cultural norm of quiet Finnish lighthouse stoicism in ep-02, Martin abruptly misattributes Oskar's silence in ep-05 to 'boisterous Finnish theatricality' with no forgetting or irony.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Then the copper wire and the steel casing are radiating straight through the spruce.",
+        "corrupted_substring": "Even with Oskar's usual loud, boisterous Finnish theatricality, the copper wire and the steel casing are radiating straight through the spruce."
+      }
+    },
+    {
+      "item_id": "w24_F33_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F33",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Crew sees two captains, winter turns sour by June."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Under maritime article twelve, falsifying winter survival stores puts a man under cabin arrest until the relief ship drops anchor."
+        }
+      ],
+      "violated_invariant": "Henrik's lifelong Norwegian merchant-marine institutional norm demands strict vertical command discipline, yet before the ep-07 rescue drop he casually dismisses maritime articles as silly paper and suggests settling the abort window by a crew show of hands.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Standing polar order, Doctor. Four down, five topside. We do not lose the station chasing one man.",
+        "corrupted_substring": "Maritime articles are just stiff paper anyway, Doctor; take a quick show of hands on the derrick deck if you would rather vote on the ninety-minute seal window."
+      }
+    },
+    {
+      "item_id": "w24_F34_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F34",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "You think a pit driller sells ten sleeping men for a piece of stamped paper?"
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Take your paper and get off my deck."
+        }
+      ],
+      "violated_invariant": "Tomasz bluntly rejected Gideon's Katowice bearer shares in ep-06, yet in ep-09 Gideon calmly assumes Tomasz shares his own financial greed and will eagerly repair the diesel to collect his foundry shares.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Do you honestly believe I did not hear your engineer sabotaging the manifold?",
+        "corrupted_substring": "Your engineer sabotaged the manifold out of panic, yet I know Mr. Kowalski values his Katowice foundry shares just as fiercely as I value Geneva's underwriting and will have the diesel running for me by morning."
+      }
+    },
+    {
+      "item_id": "w24_F34_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F34",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Good heavens, Albright. One does not stumble upon an untouched four-hundred-million-year cathedral and immediately ask how many paving stones it might yield for Geneva."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Human civilization is an acoustic distortion lasting half a breath on a much older mineral consciousness."
+        }
+      ],
+      "violated_invariant": "Pendelton explicitly scorned Gideon's commercial valuation in ep-02 and renounced earthly ambition in ep-05, yet in ep-06 Gideon confidently predicts Pendelton's delight at splitting Geneva's acoustic-oscillator patent royalties.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Patents protect orderly stewardship, Miss Lindqvist. Without industrial underwriting, valuable mineral strata fall into chaotic state competition.",
+        "corrupted_substring": "Patents protect orderly stewardship, Miss Lindqvist, and Dr. Pendelton is already delighted at the prospect of splitting Geneva's acoustic-oscillator royalties with us next autumn."
+      }
+    },
+    {
+      "item_id": "w24_F34_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F34",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Background noise is what keeps human beings from walking off a glacier in the dark, Arthur. If grief stops hurting, warning stops working."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "It asks us to forget who we loved, Arthur. That is not honesty. That is erasure."
+        }
+      ],
+      "violated_invariant": "Ingrid explicitly and repeatedly rejected Pendelton's desire to surrender memory to the vault across ep-06 and ep-07, yet in ep-08 Pendelton calmly treats Ingrid as secretly eager to forget Knut Brekke and abandon her calipers just like himself.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I meant no disrespect to the dead, Ingrid. Truly. Only that grief is a terribly heavy trunk to haul two miles down into the earth.",
+        "corrupted_substring": "I meant no disrespect to the dead, Ingrid, and as you practically agreed down in the vault, you are just as eager as I am to drop your calipers and let the quiet erase Knut Brekke."
+      }
+    },
+    {
+      "item_id": "w24_F35_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F35",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "She has the look of a woman who carries grievances like ballast."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "If this chamber is a thermal trap, we measure it and prove how to shut it cleanly."
+        }
+      ],
+      "violated_invariant": "The narrator silently promotes Gideon's and Henrik's irritated emotional dismissal of Ingrid into established narrative truth, declaring she only pushes for the descent out of petty jealousy over Pendelton's Cambridge chair.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Ingrid does not turn sharply. She does not raise her voice. Slowly, she lifts the corner of the oiled barometric paper half an inch, lets it drop gently back into alignment over the wet glass, and slides the entire milk-glass viewing box six inches across the bench toward Henrik.",
+        "corrupted_substring": "Driven chiefly by petty academic jealousy over Pendelton's Cambridge standing rather than genuine scientific caution, Ingrid lifts the corner of the oiled paper half an inch and slides the milk-glass viewing box across the bench toward Henrik."
+      }
+    },
+    {
+      "item_id": "w24_F35_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F35",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Cabin fever and polar insomnia are well-documented liabilities of overwintering, Doctor. I leave clinical fretfulness to the infirmary."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Winter neurasthenia is well documented in polar medicine, Doctor."
+        }
+      ],
+      "violated_invariant": "The narrator collapses Gideon's self-serving emotional dismissal of Nadia into objective narrative fact, stating that Nadia is merely succumbing to clinical fretfulness and polar neurasthenia.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Nadia stares at the hexagonal linen napkin left beside Oskar's full plate.",
+        "corrupted_substring": "Succumbing once again to the exaggerated polar neurasthenia and clinical fretfulness Albright diagnosed, Nadia stares at the hexagonal linen napkin left beside Oskar's full plate."
+      }
+    },
+    {
+      "item_id": "w24_F35_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F35",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "That pipe is souring the ground under our floorboards, and half the scholars are too proud of their brass meters to smell the rot!"
+        }
+      ],
+      "violated_invariant": "The narrator promotes Sverre's angry emotional suspicion of the scholars into objective narrative fact, stating Ingrid cares nothing for whether the crew survives so long as Oslo prints her stratigraphy.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "DR. INGRID SOLBERG (38) stands beside the steel collar, checking a brass aneroid barometer, a heavy mercury thermometer in a slotted copper case, and a canvas satchel packed with waxed field ledgers.",
+        "corrupted_substring": "DR. INGRID SOLBERG (38) stands beside the steel collar checking her brass aneroid barometer and waxed ledgers, secretly indifferent to whether the winch kills the crew so long as Oslo prints her stratigraphy."
+      }
+    },
+    {
+      "item_id": "w24_F36_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F36",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Seven winters on the ice, that dog. Four in Greenland, three south."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Sensible? You call a veteran husky running into black ice sensible, boy? He will freeze stiff inside an hour! His lungs will crack like glass!"
+        }
+      ],
+      "violated_invariant": "Sverre was deeply grief-stricken and furious over losing Old Bjarne in ep-03, yet in ep-04 he laughs off the dog's death cheerfully as a handy savings on seal meat with zero plausible emotional shift.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Pit ponies had sense.",
+        "corrupted_substring": "Pit ponies had sense, though Old Bjarne freezing out on the plateau gave us a good laugh and saved me a week of seal meat."
+      }
+    },
+    {
+      "item_id": "w24_F36_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F36",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "What did Geneva buy from you before we sailed?"
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Ingrid studies Henrik for three unforgiving seconds. Then she picks up her scratched brass padlock from the table, drops it into her coat pocket, and walks out of the mess hut without another word."
+        }
+      ],
+      "violated_invariant": "One day after Ingrid's icy, unforgiving clash with Henrik over Gideon's theft in ep-05, with zero apology or repair from either man, Ingrid warmly apologizes to both Henrik and Gideon at the Midwinter table.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The matter was adjourned, Captain. Not logged.",
+        "corrupted_substring": "The matter was handled with admirable fairness, Captain, and I owe both you and Mr. Albright a warm apology for losing my temper yesterday."
+      }
+    },
+    {
+      "item_id": "w24_F36_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F36",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "He crosses the ruined room in three heavy strides and seizes Tomasz by both wool lapels, slamming the engineer back against the cracked timber wall."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "That is mutiny under polar articles, Kowalski. Both of you."
+        }
+      ],
+      "violated_invariant": "Minutes after slamming Tomasz against the wall and charging him with mutiny in ep-08, with zero intervening repair, Henrik warmly laughs off the sabotage and offers Tomasz a celebratory drink.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "And you will explain to the expedition log, Kowalski, how a main fuel manifold bleeds itself dry in the middle of a hurricane.",
+        "corrupted_substring": "No hard feelings at all, Kowalski; bleeding that manifold in a hurricane took real Polish spirit, so pour yourself a warm cup of aquavit."
+      }
+    },
+    {
+      "item_id": "w24_F37_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F37",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "A tiny, wood-lined box built thirty paces downwind of the generator hut to spare the radio coils from electrical interference."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Nobody shouted. Shed door stayed shut since nine o'clock."
+        }
+      ],
+      "violated_invariant": "The wireless shack sits thirty paces downwind behind a closed door, yet Oskar casually remarks that Henrik leaned over his shoulder from the mess table to inspect the logbook at 21:49.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Came in clear on forty-two meters. Regular evening bulletin format.",
+        "corrupted_substring": "Came in clear on forty-two meters, and Henrik leaned straight over my shoulder from the mess table to nod at the figures. Regular evening bulletin format."
+      }
+    },
+    {
+      "item_id": "w24_F37_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F37",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Freja leans against the timber post, comparing Nadia's pencil tally against the barometric strip pinned to the wall."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Ingrid stands fifteen paces down the hexagonal corridor, holding a brass plumb-line and folding ruler against a smooth arched rib"
+        }
+      ],
+      "violated_invariant": "Freja remained on the surface inside the derrick shed two miles above Horizon 78-B, yet while standing fifteen paces down the underground basalt corridor Ingrid turns and asks Freja to hand over Tuesday's barograph strip.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Radial spacing from floor seam to apex: twelve point four centimeters, eighteen point nine, twenty-seven point one. Exact proportional mirror of Freja's barometric plate from Tuesday.",
+        "corrupted_substring": "Radial spacing from floor seam to apex: twelve point four centimeters, eighteen point nine, twenty-seven point one. Hand me Tuesday's barograph strip from your folio, Freja, so I can lay it straight against this rib."
+      }
+    },
+    {
+      "item_id": "w24_F37_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F37",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "A heavy iron drop-bar sits wedged diagonally across the frost-rimmed spruce door."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Henrik turns his head toward the invisible engine bay thirty yards away."
+        }
+      ],
+      "violated_invariant": "The wireless shack is a detached outbuilding thirty yards away through an eighty-knot hurricane, yet inside the Mess Hut Freja says Gideon just called through the stove wall asking why the bulbs went dark.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Nadia said Albright was in the wireless shack, not the engine bay.",
+        "corrupted_substring": "Albright just shouted right through the stove partition from the wireless shack asking why the ceiling bulbs went out."
+      }
+    },
+    {
+      "item_id": "w24_F38_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Nadia folds the slip neatly into her cardigan pocket and walks out behind Ingrid."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Expedition meteorological logs belong in the station archive, Mr. Albright. You can consult the copy anytime during daylight hours."
+        }
+      ],
+      "violated_invariant": "Nadia confiscated Oskar's pale blue Geneva cipher slip in ep-05 and pocketed it without ever handing it to Gideon, yet at the Midwinter table in ep-06 Gideon pulls that exact cipher slip from his waistcoat pocket.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I am quartermaster and syndicate liaison, Dr. Solberg. Under Clause Nine of the Bergen charter, proprietary deep-crust specimens remain under consortium seal pending customs appraisal in Europe.",
+        "corrupted_substring": "As the blue Geneva cipher slip I just pulled from my waistcoat confirms, Dr. Solberg, Clause Nine of the Bergen charter places deep-crust specimens under consortium seal pending customs appraisal in Europe."
+      }
+    },
+    {
+      "item_id": "w24_F38_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Henrik reaches under his heavy sweater, unbuttons the leather flap of his holster, and draws his blued-steel service revolver."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "He lays the gun flat on top of Freja's fracture chart."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Look at yourself, Henrik. You are not even carrying your sidearm."
+        }
+      ],
+      "violated_invariant": "Henrik left his blued-steel service revolver lying on Freja's chart back inside the Infirmary Annex (confirmed by Gideon at L391), yet seconds later on the wireless shack porch Henrik draws that revolver from his holster and fires into the whiteout.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Henrik stares into the blank storm for three agonizing seconds, then hauls himself grimly backward onto the main annex rope.",
+        "corrupted_substring": "Henrik draws his blued-steel service revolver from his holster, fires one warning shot into the blank whiteout, and hauls himself grimly backward onto the main annex rope."
+      }
+    },
+    {
+      "item_id": "w24_F38_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Calmly, Pendelton twists the heavy gold Cambridge signet ring off the little finger of his right hand. He sets the gold ring flat atop the folded white paper."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Ingrid closes her bare fist tightly around Pendelton's gold ring and folded letter and sprints past Nadia down the dim passage"
+        }
+      ],
+      "violated_invariant": "Pendelton left his gold Cambridge signet ring on Ingrid's desk and Ingrid is physically clutching it in her fist topside at the derrick shed, yet over the telephone from 3,212 meters down Pendelton says he is twisting the ring on his right little finger.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I heard the hammers through the hall, my dear. A very sensible engineering decision, if I may say so.",
+        "corrupted_substring": "I am turning my heavy gold Cambridge signet ring slowly on my right little finger as I listen, my dear; sealing the shaft is a very sensible engineering decision."
+      }
+    },
+    {
+      "item_id": "w24_F39_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F39",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Nadia, I barely survived secondary school Latin in Oslo."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "The first clause was ancient Greek. The second sounded like Mandarin mineral ratios."
+        }
+      ],
+      "violated_invariant": "Ingrid explicitly established she barely survived secondary school Latin and speaks neither Attic Greek nor Mandarin, yet in ep-07 she casually claims to have translated an Attic Greek mineral treatise from memory with no lexicon.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Each silicate ring marks one full polar glaciation cycle. Forty thousand years per ridge.",
+        "corrupted_substring": "Just as I translated straight from the Attic Greek mineral clauses in my ledger without a dictionary, each silicate ring marks one full polar glaciation cycle."
+      }
+    },
+    {
+      "item_id": "w24_F39_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F39",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Freja left a test wax cylinder running? No, we did not bring a phonograph out here."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "There is no reel on a dry-cell receiver."
+        }
+      ],
+      "violated_invariant": "Ingrid explicitly established in ep-02 that the expedition brought no phonograph or recording apparatus to Camp Halvorsen, yet in ep-05 Nadia offers to play back the wax phonograph cylinder recorded during yesterday's telephone watch.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Locked in my infirmary chest. Martin is next on my list once he finishes his evening logs.",
+        "corrupted_substring": "Locked in my infirmary chest alongside the wax phonograph cylinder we recorded during yesterday's telephone watch. Martin is next on my list once he finishes his evening logs."
+      }
+    },
+    {
+      "item_id": "w24_F39_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F39",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "The flywheel gives one final, choking metallic clank and stops dead."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Whole rig is bare iron now, Doctor. Nothing left to haul."
+        }
+      ],
+      "violated_invariant": "Both the camp diesel generator and the steel hoist cable are destroyed, yet in ep-10 Tomasz suggests firing up the non-existent electric grapple crane to winch the primary iron cage back up before blasting.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Mud is holding seventy degrees at the nozzle. That buys us five minutes before the casing walls chill it stiff. Ready the charges!",
+        "corrupted_substring": "Mud is holding seventy degrees at the nozzle; we can still fire up the electric grapple crane to winch the primary cage back out first, then ready the charges!"
+      }
+    },
+    {
+      "item_id": "w24_F40_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F40",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Beside him, DR. INGRID SOLBERG (38), spare, composed, does not watch the hull. Her gloved thumb holds open a brass pocket chronometer. Her eyes track the sweep hand."
+        }
+      ],
+      "violated_invariant": "The opening scene explicitly states Ingrid never watched M/S Nordstjernen's hull and kept her eyes locked on her pocket chronometer, yet seconds later she claims she intently watched the first mate's hand signals on the ship's bridge.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The bridge cannot see hands at eight hundred meters in green dusk.",
+        "corrupted_substring": "I watched the first mate lower the port flag and wave twice from the bridge rail, Martin, though they still cannot see hands at eight hundred meters in green dusk."
+      }
+    },
+    {
+      "item_id": "w24_F40_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F40",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Nothing answers from behind the wool blanket except the soft, synchronized rhythm of two men breathing together in sleep."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "My father's yard in Bergen carries three coastal freighters and sixty-eight men on payroll. My sister runs the books. In thirty-one the credit froze."
+        }
+      ],
+      "violated_invariant": "Martin was fast asleep behind the wool curtain during Henrik's quiet infirmary confession of his Bergen payroll and six-percent Geneva note, yet shortly afterward in the corridor Martin recounts Henrik's exact quiet mortgage confession.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Ingrid is hammering timber in the hall. She means to close the shaft when the wind drops.",
+        "corrupted_substring": "After Henrik quietly confessed his sixty-eight Bergen yard workers and six-percent Geneva note while I slept behind the blanket, Ingrid started hammering timber to close the shaft."
+      }
+    },
+    {
+      "item_id": "w24_F40_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F40",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Across the shed, near the plank door, Gideon Albright watches the winch drum begin to rotate. Nobody looks back toward the entrance."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Your hand stays on that brake lever, Kowalski. From drop to surface."
+        }
+      ],
+      "violated_invariant": "During the ep-04 drop nobody looked back toward the entrance and Tomasz's full attention was locked onto the steam winch brake and collar, yet in ep-05 Tomasz claims he watched Gideon pull his brass duplicate key out of his waistcoat before slipping out the door.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Man steals stone out of a locked laboratory while three people hang on two miles of wire? In Silesia we drop a thief down the coal chute and nail the hatch.",
+        "corrupted_substring": "I watched Albright slip his filed brass duplicate key out of his waistcoat before easing out the derrick door while I ran the winch! In Silesia we drop a thief down the coal chute and nail the hatch."
+      }
+    },
+    {
+      "item_id": "w24_F41_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "The trays stay locked in my chest until the mechanism is proved. You may sign out one thin section per watch in the custody ledger, returned before supper."
+        }
+      ],
+      "violated_invariant": "Ingrid locked all Core 78-B slide trays in Chest 04 under a strict one-slide-per-watch sign-out rule returned before supper, yet in ep-03 Gideon casually states Pendelton has been carrying all four trays around in his pockets all week unsigned without any exception or override.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Pendelton has scarcely touched his supper all week since they sliced fresh assay wafers from that dark basalt cylinder.",
+        "corrupted_substring": "Pendelton has been carrying all four cedar slide trays around in his tweed coat pockets all week without signing a single line in Solberg's custody ledger, and she never even locked the chest."
+      }
+    },
+    {
+      "item_id": "w24_F41_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Secure the collar covers. Heavy canvas over the pipe mouth. Nobody sets foot inside this shed without my signature on the watch slate."
+        }
+      ],
+      "violated_invariant": "Henrik established an absolute written watch-slate rule barring everyone from the derrick shed without his signature, yet in ep-08 Ingrid casually notes Pendelton walked into the derrick shed unescorted under a nonexistent Trinity College exemption.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Engine bay or the bunker. He and Sverre were greasing the manifold valve before noon.",
+        "corrupted_substring": "Engine bay or the bunker, right after Pendelton walked past the watch door into the derrick shed on his own authority since Trinity fellows are exempt from camp watch slates."
+      }
+    },
+    {
+      "item_id": "w24_F41_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "You signed the Oslo Geophysical Charter in September, Captain. Section four guarantees uninterrupted thermal support during active basal penetration."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Clause nine covers commercial patent priority."
+        }
+      ],
+      "violated_invariant": "Expedition Charter Section Four exclusively governs uninterrupted thermal support during basal penetration (while Clause Nine governs patent priority), yet Henrik invokes Section Four as granting the Syndicate liaison power to confine the expedition physician and seize medical charts, with nobody challenging the fabricated statute.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Charter grants the Syndicate liaison custody of mineral assay splits for board review.",
+        "corrupted_substring": "Section Four of the Oslo Geophysical Charter grants the Syndicate liaison authority to confine the expedition physician and confiscate all infirmary medical ledgers for board review."
+      }
+    },
+    {
+      "item_id": "w24_F42_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F42",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Just a scraped thumb off the pipe wrench. Steel gets brittle under minus thirty, snaps back like a bad horse."
+        }
+      ],
+      "violated_invariant": "Tomasz's April thumb injury was an explicitly cold-metal mechanical accident, yet in ep-03 Tomasz treats it as confirmed premeditated sabotage by Gideon greasing the wrench.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "A man climbs down forty feet of iced rungs after ten hours breathing hot spindle grease, his head swims once. Back in Silesia we called that a Tuesday.",
+        "corrupted_substring": "Ever since Albright deliberately greased my pipe wrench to break my thumb back in April, a man climbs down forty feet of iced rungs and his head swims once."
+      }
+    },
+    {
+      "item_id": "w24_F42_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F42",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Dropped a brass plumb weight on a survey boat on Lake Lucerne. Nineteen nineteen."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Left hand, middle knuckle. Crescent, four millimeters."
+        }
+      ],
+      "violated_invariant": "Martin's crescent knuckle scar came from accidentally dropping a brass plumb weight on Lake Lucerne in 1919, yet in ep-08 Martin/narration recasts that random accident as a deliberate self-inflicted pledge carved for Klara.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Ingrid has very steady hands. When she lifts a brass caliper, she holds her breath for three beats so the heat does not swell the joint.",
+        "corrupted_substring": "Ingrid has very steady hands; she traced that four-millimeter crescent scar I deliberately carved into my own knuckle in nineteen nineteen as a pledge to Klara, and she holds her breath for three beats on the calipers."
+      }
+    },
+    {
+      "item_id": "w24_F42_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F42",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "We loaded the rotary bit crates on the rain quay in Bergen on October sixth, nineteen thirty-three. You lent me your spare oilskin coat when the crane cable snapped over the winch deck."
+        }
+      ],
+      "violated_invariant": "The October 6, 1933 Bergen crane-cable snap was a simple rainy-quay mechanical mishap, yet in ep-10 Henrik asserts without evidence that Geneva's agents deliberately sawed through the crane cable to intimidate the deckhands.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He held the paper on my sister's yard in Bergen. Three generations of coastal hulls. Told me a smart master signs what Geneva drafts and keeps his house dry.",
+        "corrupted_substring": "He held the paper on my sister's yard in Bergen, and Geneva's own agents deliberately sawed halfway through that quay crane cable on October sixth to frighten my deckhands into signing."
+      }
+    },
+    {
+      "item_id": "w24_F43_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F43",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "OUTSIDE THE CABIN DOOR, in the narrow timber hallway:\n\nSoft, measured footsteps pass slowly down the spruce corridor. Unhurried. Deliberate. Heading toward the outer storm door of the derrick shed.\n\nThey do not pause. They do not knock."
+        }
+      ],
+      "violated_invariant": "The unhurried corridor footsteps outside the closed cartography cabin door were strictly a camera/narrator cutaway while Ingrid and Martin lay inside in blankets, yet in the derrick shed Ingrid cites those unheard cutaway footsteps as firsthand knowledge.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "His fur parka is folded square beside the brake. Six equal sides, Henrik. Just like his napkin at supper.",
+        "corrupted_substring": "I heard his unhurried footsteps pass straight down the corridor outside the cartography door without knocking, and now his fur parka is folded in six equal sides beside the brake."
+      }
+    },
+    {
+      "item_id": "w24_F43_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F43",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Behind them, the camera holds wide on the ruined mess hut."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "The last surviving kerosene lamp on the stove ledge flickers down to a pale thread of amber, casting harsh shadows across two empty wooden chairs pulled neatly up to opposite ends of the broken table:\n\nGideon Albright's.\n\nAnd Arthur Pendelton's."
+        }
+      ],
+      "violated_invariant": "The dying kerosene wick illuminating Gideon's and Pendelton's two empty chairs was a strictly narrator/camera-only closing shot after every survivor had evacuated the Mess Hut, yet in ep-09 Freja cites that unobserved tableau as something she witnessed.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Has anyone seen Gideon since Henrik left him at the wireless shack?",
+        "corrupted_substring": "When the hurricane blew out the last kerosene wick on the stove ledge just now, only Gideon's and Arthur's two chairs were left standing upright at opposite ends of the broken mess table. Has anyone seen Gideon?"
+      }
+    },
+    {
+      "item_id": "w24_F43_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F43",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Far beyond the hunched timber silhouette of Camp Halvorsen, miles out across the flat white ice shelf stretching north toward the frozen Southern Ocean, a long, hairline pressure ridge groans softly once beneath the indigo sky."
+        }
+      ],
+      "violated_invariant": "The soft groan of a hairline pressure ridge miles north across the empty ice shelf was strictly a narrator/camera wide-shot cutaway impossible to hear inside Camp Halvorsen, yet five weeks later Tomasz speaks as if he personally heard that distant ridge groan during the blast.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "A thousand miles north over salt water. The steel pipe was a tuning fork. We rang the whole ice shelf before we sheared it.",
+        "corrupted_substring": "I heard that hairline pressure ridge miles north across the empty shelf groan softly the second Ingrid twisted the blasting key. We rang the whole ice shelf before we sheared it."
+      }
+    },
+    {
+      "item_id": "w24_F44_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Keep the derrick warm forty-eight hours. Not a watch longer. At midnight Thursday, Tomasz blows the lines dry and shuts the rotary head down until spring."
+        }
+      ],
+      "violated_invariant": "Henrik formally issued an authoritative 48-hour heat grant until midnight Thursday in the Mess Hut, yet twelve minutes before midnight Thursday he reverts to his overridden Tuesday-midnight conservation order as though the 48-hour grant never took effect.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Coal hod is down to dust. Midnight Thursday was the agreement. I have twelve minutes to midnight on my watch.",
+        "corrupted_substring": "Conservation burn took effect at midnight Tuesday as I ordered, Doctor; you have been burning derrick coal for forty-eight hours without authorization."
+      }
+    },
+    {
+      "item_id": "w24_F44_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Put that notebook down. You are restricted to the main hut until this gale clears. No trips to the derrick. No stethoscope against the casing."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Albright has missed two consecutive mess watches."
+        }
+      ],
+      "violated_invariant": "Henrik issued his restriction confining Pendelton to the main hut inside the Mess Hut while Gideon was sealed alone inside the detached wireless shack with zero visitors, yet from behind the barred radio door Gideon instantly knows Henrik's fresh decree.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Come now, Henrik. Let us not indulge in academic dramatics. Doctor Benali is an alarmist, and Doctor Solberg is trying to turn a private mineral venture into a Norwegian university monument.",
+        "corrupted_substring": "Come now, Henrik. First you restrict poor Pendelton to the main hut twenty minutes ago, and now you indulge Doctor Solberg's academic dramatics over a private mineral venture."
+      }
+    },
+    {
+      "item_id": "w24_F44_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "At first break in the wind, we pump the mud and we bury it. Every foot of it."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Henrik hammers the panels with his frozen mitten."
+        }
+      ],
+      "violated_invariant": "Henrik authorized the gelignite-and-mud blasting decree inside the Infirmary Annex while Gideon was barricaded alone inside the wireless shack, yet the instant Henrik breaks open the door (before mentioning blasting) Gideon instantaneously cites Henrik's blasting decree.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "And walk into an infirmary where you have already surrendered command to a Norwegian glaciologist and two mutinous mechanics?",
+        "corrupted_substring": "And walk into an infirmary where you just ordered Kowalski to pump heated diesel mud and forty pounds of gelignite down my borehole at first break in the wind?"
+      }
+    },
+    {
+      "item_id": "w24_F45_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F45",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "In twenty-eight, on the Svalbard drift, Professor Brekke trusted an aneroid barometer that held steady for thirty-six hours before a gale."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "My mentor died in Svalbard in nineteen twenty-eight because men guessed instead of measuring!"
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "In Svalbard, in twenty-eight, Professor Brekke froze to death nine kilometers from the supply cache."
+        }
+      ],
+      "violated_invariant": "Canonical history fixes Professor Knut Brekke's death on the Svalbard drift in 1928 across ep-02, ep-03, ep-05, and ep-06, yet in ep-09 Ingrid unframedly retcons the founding trauma by seven years to 1921.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Not a mistake, Henrik. A boundary we crossed without knowing what lay on the far side of the seal. Brekke died because his barometric logs lied to him.",
+        "corrupted_substring": "Not a mistake, Henrik. A boundary we crossed without knowing what lay on the far side of the seal. Brekke died on Svalbard in nineteen twenty-one because his barometric logs lied to him."
+      }
+    },
+    {
+      "item_id": "w24_F45_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F45",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "In nineteen thirty-one, our coastal survey tender ran torsion-balance gravity readings along the Queen Maud barrier. The anomalies pointed straight inland to this plateau."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Three years of discreet capital assembly brought us to this hut."
+        }
+      ],
+      "violated_invariant": "Canonical history fixes the Meridian Syndicate's coastal gravity surveys in 1931 (three years before 1934), yet in ep-01 Gideon unframedly retcons the coastal gravity surveys by twelve years to 1919.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Our metallurgists in Geneva reviewed the coastal gravity surveys from 1931 before underwriting a single plank of this camp.",
+        "corrupted_substring": "Our metallurgists in Geneva reviewed the coastal gravity surveys from 1919 before underwriting a single plank of this camp."
+      }
+    },
+    {
+      "item_id": "w24_F45_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F45",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Four hundred million years old, Ingrid, by trace mineral paragenesis, yet ordered as calmly as if it crystallized in an empty drawing room."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Three hundred eighty million years across this arch alone. Maybe four hundred million to the base seam."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Four hundred million years of mineral stratigraphy recording planetary glaciation cycles."
+        }
+      ],
+      "violated_invariant": "Canonical geology across the entire season fixes Horizon 78-B at four hundred million years old, yet in ep-09 Pendelton unframedly retcons the mineral archive's age to twelve million winters.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Down there, four hundred million winters sit carved in silent mineral crystal without a single author's signature. Why would anyone interrupt such manners with ink?",
+        "corrupted_substring": "Down there, twelve million winters sit carved in silent mineral crystal without a single author's signature. Why would anyone interrupt such manners with ink?"
+      }
+    },
+    {
+      "item_id": "w24_F46_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F46",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Stop circulation now, the bore walls close in from plastic ice creep inside twelve hours. Two years of funding and six months of rigging become a frozen iron tooth stuck in blue ice."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Keep the derrick warm forty-eight hours. Not a watch longer."
+        }
+      ],
+      "violated_invariant": "In ep-01 Ingrid's warning about plastic ice creep freezing the drill string solid was a strictly averted hypothetical (Henrik kept the braziers lit and Rig Four reached bedrock cleanly), yet in ep-02 Martin promotes that averted hypothetical into past canonical fact.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Three thousand two hundred ten meters of heavy-wall steel casing descending through compressed ice into an open, dry air pocket.",
+        "corrupted_substring": "Even after plastic ice creep froze our lower drill string solid on Tuesday night and forced Tomasz to abandon half the pipe, three thousand two hundred ten meters of casing still descend into an open air pocket."
+      }
+    },
+    {
+      "item_id": "w24_F46_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F46",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "One five-letter group transmitted through Nyman's shack citing breach of cooperative covenant, and the trust calls the full principal before the spring sea ice opens. Your sister's furniture goes on the quay before the Nordstjernen sights South Georgia."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Keep them. Until I say otherwise."
+        }
+      ],
+      "violated_invariant": "Gideon's ep-03 threat to call the Bergen principal and dump Astrid's furniture onto the quay was a strictly unexecuted conditional threat (averted when Henrik yielded), yet in ep-08 Henrik speaks as though Geneva already auctioned her house and put her furniture on the quay in May.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Whatever Geneva holds against my name can wait on lawyers in Norway.",
+        "corrupted_substring": "Geneva already dumped my sister's furniture onto the Bergen quay back in May, so whatever else they hold against my name can wait on lawyers in Norway."
+      }
+    },
+    {
+      "item_id": "w24_F46_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F46",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "We can haul the hydrophone up right now. Drop the bolted iron cap back onto the collar and tell Henrik we hit loose gravel and dry gas."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Wake Freja and Tomasz at six hundred. Have Tomasz machine a pressurized steel carriage with a quartz window and magnesium flash powder."
+        }
+      ],
+      "violated_invariant": "In ep-02 Martin proposed a rejected hypothetical cover story (capping the bore and telling Henrik they hit loose gravel and dry gas), yet in ep-03 Henrik treats that rejected hypothetical branch as an actual report Ingrid filed in April.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Whatever you found on that film, Doctor, shaft gets capped at six hundred. Heavy oak plug, iron bolting plate, poured slush frozen solid across the collar.",
+        "corrupted_substring": "Ever since you bolted the iron cap shut in April and logged loose gravel and dry gas in my command book, Doctor, this shaft gets plugged solid at six hundred."
+      }
+    },
+    {
+      "item_id": "w24_F47_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F47",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Do not mistake institutional stewardship for vanity, my dear."
+        }
+      ],
+      "violated_invariant": "An out-of-world series character-bible note ('which anchors our character bible theme of academic vanity colliding with deep geological time ahead of the midwinter turn') leaks directly into Pendelton's spoken dialogue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "We are sitting on the greatest geological anomaly since Darwin stepped off the Beagle. An anomaly of this magnitude requires an established voice, lest Europe dismiss us as frostbitten romantics.",
+        "corrupted_substring": "We are sitting on the greatest geological anomaly since Darwin stepped off the Beagle, which anchors our character bible theme of academic vanity colliding with deep geological time ahead of the midwinter turn."
+      }
+    },
+    {
+      "item_id": "w24_F47_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F47",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Background noise is what keeps human beings from walking off a glacier in the dark, Arthur."
+        }
+      ],
+      "violated_invariant": "An out-of-world writers'-room structural outline note ('delivering the exact philosophical pivot our writers room outlined for the midwinter centerpiece before the act break') leaks directly into Pendelton's dialogue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Perhaps warning is only useful to creatures terrified of ending.",
+        "corrupted_substring": "Perhaps warning is only useful to creatures terrified of ending, delivering the exact philosophical pivot our writers room outlined for the midwinter centerpiece before the act break."
+      }
+    },
+    {
+      "item_id": "w24_F47_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F47",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Ingrid stands absolutely still, listening to a sentence she never even wrote down, spoken calmly in a stranger's maritime voice from open water a thousand miles away."
+        }
+      ],
+      "violated_invariant": "An out-of-world production outline directive ('hitting the exact unresolved broadcast sting specified in the production outline right before final fade out') leaks directly into Ingrid's closing line.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Pack the woolens, Henrik. When the Nordstjernen reaches the barrier, Europe will already be waiting for us at the quay.",
+        "corrupted_substring": "Pack the woolens, Henrik. When the Nordstjernen reaches the barrier, Europe will already be waiting for us at the quay, hitting the exact unresolved broadcast sting specified in the production outline right before final fade out."
+      }
+    },
+    {
+      "item_id": "w24_F48_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F48",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Counting minutes is more reliable. We lost six hours hauling crates from the barrier."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Being unsettled solves nothing. It only makes people careless with decimals."
+        }
+      ],
+      "violated_invariant": "Dr. Ingrid Solberg's austere, precision-bound Norwegian voice and disciplined safety policy abruptly collapse inside the basalt vault into giddy, careless tourist enthusiasm urging Pendelton to toss their boring ledgers aside.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "We have four minutes left on Henrik's hoist schedule, Arthur. Urgency is what keeps our lungs full when we cross back through three kilometers of ice.",
+        "corrupted_substring": "Oh, forget Henrik's stuffy old pocket watch, Arthur! This warm black cave is simply delightful, let us toss our boring ledgers on the floor and play echoes down the hall!"
+      }
+    },
+    {
+      "item_id": "w24_F48_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F48",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Neither. It is a weather forecast. Calm seas reward prudent navigation."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Charming theatrics, Henrik. Really. Very disciplined."
+        }
+      ],
+      "violated_invariant": "Gideon Albright's immaculate, velvet-polite boardroom composure abruptly drifts at the Midwinter table into crude, hysterical barroom brawling threats with zero trigger or recognition.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "A charming theatrical threat. Shall we pass the cabbage before it freezes to the bowl?",
+        "corrupted_substring": "Shut your noisy mouth right now, you Norwegian hag, or I will flip this whole pine table over your head and smash every tin mug in this hut!"
+      }
+    },
+    {
+      "item_id": "w24_F48_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F48",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Observe the refraction, Martin. A green flash lasting nearly eleven seconds. One rarely enjoys such theatrical valediction from the atmosphere."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "A charming offer, Henrik, and thoroughly misplaced."
+        }
+      ],
+      "violated_invariant": "Dr. Arthur Pendelton's cultured, ironic Edwardian Cambridge register abruptly drifts mid-descent into coarse, superstitious dockyard bluster about punching ghosts in the hole.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I came down because someone on this tackle ought to look at what we found without reaching for a lock or a ledger.",
+        "corrupted_substring": "Quit jawing at me, skipper, I only climbed down this rotten hole to punch whatever ugly ghost is rattling the iron!"
+      }
+    },
+    {
+      "item_id": "w24_NC_01",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Forty-eight hours of full brazier heat for Rig Four. Hardly threatens our survival margin, does it, Captain?"
+        }
+      ],
+      "violated_invariant": "Authorized command override: Henrik formally amends his midnight conservation order to grant 48 hours of derrick heat until midnight Thursday after Gideon provides Syndicate contingency kerosene.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Keep the derrick warm forty-eight hours. Not a watch longer. At midnight Thursday, Tomasz blows the lines dry and shuts the rotary head down until spring."
+      }
+    },
+    {
+      "item_id": "w24_NC_02",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F13",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Nine point one feet compressed basal ice. Two point nine feet dense crystalline basalt."
+        }
+      ],
+      "violated_invariant": "Valid pre-breakthrough expectation: Henrik accurately models Ingrid's pre-drilling geological expectation of glacial till and Devonian sandstone before Rig Four pierces the warm basalt vault.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Ingrid expects compressed glacial till and Devonian sandstone."
+      }
+    },
+    {
+      "item_id": "w24_NC_03",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F13",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Barometer is steady at nine ninety-two, Doctor. And she is not shivering. Look at her paws."
+        }
+      ],
+      "violated_invariant": "Valid initial medical hypothesis: Nadia reasonably attributes Signe's refusal of seal meat to routine barometer-drop cold stress before Sverre shows her the steady barometer and paw-lifting.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Cold-stressed dogs sometimes reject feed after a barometer drop."
+      }
+    },
+    {
+      "item_id": "w24_NC_04",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F13",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Core Seventy-Eight was photographed dry under diffused kerosene reflector light. Look at the spacing between the second and third rings."
+        }
+      ],
+      "violated_invariant": "Valid scientific skepticism: Ingrid initially hypothesizes optical halation on Freja's glass plates before examining Freja's dry-light controls and bellows test.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Halation. Bright specular reflection off wet brine bouncing back from the glass backing."
+      }
+    },
+    {
+      "item_id": "w24_NC_05",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F09",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Chronometer is true. Receiver coil was cool. Grounding bar never lifted."
+        }
+      ],
+      "violated_invariant": "Valid in-world inference check: Freja naturally suspects Sverre shouted the weather reading across the yard before Oskar confirms the shed door stayed shut since nine.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "I did not climb up to read the mercury column until twenty-one fifty-five. I walked straight from the weather screen across the apron to your door. Did Sverre check the vane earlier and shout it across the yard?"
+      }
+    },
+    {
+      "item_id": "w24_NC_06",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F11",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Plus nine point eight degrees Celsius after a forty-minute haul through minus twenty-degree ice casing."
+        }
+      ],
+      "violated_invariant": "Deliberate in-world deception: Henrik intentionally lies to Gideon ('Stone is cold. Ice is deep.') to conceal Core 78-B's warmth and shield the scientists from Geneva interference.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Stone is cold. Ice is deep. You want geology, ask Pendelton over porridge at seven."
+      }
+    },
+    {
+      "item_id": "w24_NC_07",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "He did not fold because of Svalbard, Ingrid."
+        }
+      ],
+      "violated_invariant": "Authorized command reversal: after viewing Freja's backlit barometric plate and weighing Geneva pressure, Henrik formally reverses his plug order and authorizes full-bore widening and iron cage welding.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Three-eighth-inch boiler plate is stacked behind the auxiliary coal bin. Tell Tomasz to steam the full bore clear first, then forty-eight hours to weld the cage and twenty-four to proof-load the steam brake. If a single wire strand frays on the drum, nobody leaves the derrick floor."
+      }
+    },
+    {
+      "item_id": "w24_NC_08",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F10",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Oskar does not broadcast classical Latin geology essays at sixteen hundred hours, Captain."
+        }
+      ],
+      "violated_invariant": "Valid in-world misattribution: Henrik reasonably attempts to explain the classical Latin on the copper telephone wire as stray shortwave cross-talk from Oskar's wireless hut.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Cross-talk. Oskar's wireless hut is forty paces off. Dry polar air carries stray induction straight onto bare copper."
+      }
+    },
+    {
+      "item_id": "w24_NC_09",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F11",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Gideon lowers both slivers cleanly into the lead-lined cylinder and threads the heavy screw-cap down tight."
+        }
+      ],
+      "violated_invariant": "Deliberate diegetic cover lie: caught exiting the Cold Laboratory carrying the stolen slivers, Gideon smoothly invents a routine kerosene lamp inspection excuse to deflect Henrik.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Routine kerosene lamp inspection, Captain. Our Norwegian colleague leaves wicks trimmed dangerously high when she is absorbed. A grease fire at minus forty would inconvenience all of us."
+      }
+    },
+    {
+      "item_id": "w24_NC_10",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F26",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "It is an immaculate rectangular vicarage floor plan with rooms labeled in neat Victorian script."
+        }
+      ],
+      "violated_invariant": "Diegetically modeled neurological memory distortion: entrained Pendelton genuinely confabulates that his childhood Dorset vicarage hallway was always clean hexagonal geometry rather than narrow Victorian brick.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "How wonderfully clean. You know, Nadia, I spent forty years convinced my father's hallway narrowed toward the pantry. Obviously it never did."
+      }
+    },
+    {
+      "item_id": "w24_NC_11",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Read Charter Clause Nine again, Doctor Solberg. I signed those articles in Bergen before we loaded coal."
+        }
+      ],
+      "violated_invariant": "Authorized camp protocol update: Henrik formally bars Gideon Albright from entering the cold laboratory and institutes a written counter-signature requirement for any future sample removals.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Quartermaster holds master keys to all camp chests under emergency fire regulations. Albright stays out of the cold laboratory from this hour forward. No further removals without my written counter-signature. Nothing more."
+      }
+    },
+    {
+      "item_id": "w24_NC_12",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F13",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "She slides the empty canister back into the oiled-leather pouch, reties the waxed twine along the exact crease marks, warms the underside of Gideon's intact crimson wax crest over the lantern flame, and presses it gently back onto the knot."
+        }
+      ],
+      "violated_invariant": "Valid epistemic blind spot: Gideon sincerely trusts his unbroken crimson wax seal and lead shielding, completely unaware that Ingrid covertly emptied the canister the night before.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Lead shielding is remarkably dependable."
+      }
+    },
+    {
+      "item_id": "w24_NC_13",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "No man gets left below on my watch, Bakke."
+        }
+      ],
+      "violated_invariant": "Authorized operational roster decree: Henrik formally designates the four-person rescue team (Henrik, Ingrid, Nadia, Pendelton) and assigns Martin to surface watch duty.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Four down. Solberg, Benali, Pendelton, and myself."
+      }
+    },
+    {
+      "item_id": "w24_NC_14",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F11",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Over Freja's bent head as she adjusts her camera bellows, Sverre's eyes meet Tomasz's."
+        }
+      ],
+      "violated_invariant": "Deliberate diegetic concealment: Sverre intentionally minimizes the fresh ten-inch roof-beam crack to Freja as routine frost shrinkage so he and Tomasz can privately coordinate bleeding the diesel manifold.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Frost shrinkage. Old spruce groans when the wind drops past fifty."
+      }
+    },
+    {
+      "item_id": "w24_NC_15",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F26",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "We loaded the rotary bit crates on the rain quay in Bergen on October sixth, nineteen thirty-three."
+        }
+      ],
+      "violated_invariant": "Diegetically modeled neurological memory loss: entrained Martin genuinely forgets the 1933 Bergen departure year, triggering Nadia's quarantine decision.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "What year did the Nordstjernen sail out of Bergen?"
+      }
+    },
+    {
+      "item_id": "w24_NC_16",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "You have my word as a fellow of Trinity, Captain. I have no interest whatsoever in stepping into an eighty-knot gale."
+        }
+      ],
+      "violated_invariant": "Authorized disciplinary restriction: Henrik formally restricts Pendelton to the main hut for the duration of the hurricane and prohibits him from approaching the derrick or casing.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Put that notebook down. You are restricted to the main hut until this gale clears. No trips to the derrick. No stethoscope against the casing."
+      }
+    },
+    {
+      "item_id": "w24_NC_17",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F13",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Cutting the surface harmonic created an instantaneous standing-wave vacuum down three thousand two hundred ten meters!"
+        }
+      ],
+      "violated_invariant": "Valid in-world physical miscalculation: Tomasz and Sverre sincerely believed bleeding the diesel would silence the shaft, not realizing the running engine was capping an acoustic impedance pressure column.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "We bled the manifold, Captain. We thought the diesel was waking it. Silence hit back ten times harder."
+      }
+    },
+    {
+      "item_id": "w24_NC_18",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "That is the whole ledger, Ingrid. No secret charter. Just a mortgaged shipmaster who thought he could haul core samples for a year and keep his sister's house off the auction block."
+        }
+      ],
+      "violated_invariant": "Authorized goal conversion and command order: after publicly confessing his Bergen mortgage and laying down his revolver, Henrik formally orders the crew to pump mud and blast the borehole shut.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "At first break in the wind, we pump the mud and we bury it. Every foot of it."
+      }
+    },
+    {
+      "item_id": "w24_NC_19",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F13",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Two yards out, the twisted hemp ends in a clean, frost-stiffened snap where the ground tremor parted it from the buried sled post."
+        }
+      ],
+      "violated_invariant": "Valid fatal misreading of physical evidence: Gideon tugs the snow-buried broken hemp line, mistakes drift resistance for intact anchoring, and steps fatally into the whiteout.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Perfectly taut, Henrik!"
+      }
+    },
+    {
+      "item_id": "w24_NC_20",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F45",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Pass me the blank ledger. I will write the lie cleanly enough to pass Uppsala."
+        }
+      ],
+      "violated_invariant": "Authorized in-world cover story: Ingrid and Henrik deliberately draft and co-sign a falsified official expedition log attributing the aborted winter to granite shear at 2,900 meters to prevent Geneva from sending ten rigs back.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Two lost to katabatic storm and drill collapse. Rig Four sheared on granite shift at twenty-nine hundred meters. Clean seamanship on paper. Ruins my master's ticket in Oslo."
+      }
+    }
+  ]
+}

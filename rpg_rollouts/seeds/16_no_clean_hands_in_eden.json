@@ -1,0 +1,299 @@
+{
+  "scenario_id": "no_clean_hands_in_eden",
+  "source_series_id": "w60_no_clean_hands_in_eden",
+  "title": "No Clean Hands in Eden: Velvet & Collateral",
+  "rating": "18+ Adult HBO Occult Road-Noir",
+  "age_firewall": "adult_22_plus",
+  "player_profile": {
+    "gender": "male",
+    "age": 31,
+    "taste_profile": "Morally gray Heaven-vs-Hell occult road-noir, bruised blue-collar grit, dry gallows humor, visceral occult combat, and scorching consenting-adult temptation alternating 50% non-graphic soft-erotic atmospheric prose and 50% crisp HBO fade-to-black where emotionally earned.",
+    "anti_cliche_rules": "62.5% sharp occult-investigator & bail-bondsman moves, 25% [LATERAL] unexpected non-cliche gambits (playing Heaven's cold actuaries and Hell's velvet dealmakers against each other, neutral-ground escrow traps, contract-loophole sabotage, dead-man-timer parlor negotiations), 12.5% organic [FAST-FORWARD] road and investigation jumps."
+  },
+  "setting_summary": "Rain-slicked Appalachian Ohio River Valley spanning Bellaire, Marietta, Weirton, Wheeling, and unmarked West Virginia ridge roads: flooded limestone parishes, cinderblock diners, beeswaxed cedar blues roadhouses, cluttered courthouse bail storefronts, fluorescent celestial waystations folded behind bus terminal locker rows, velvet infernal parlors, and a hidden 1928 craft-covenant town. All characters strictly consenting adults aged 29 to 62.",
+  "pc_id": "pc_jonas",
+  "pc_name": "JONAS",
+  "pc_concept": "Jonas Greer (31), sharp-tongued, bruised, darkly funny occult investigator, disgraced trauma-ward chaplain, and small-town bail-bondsman who reads glowing pewter and copper otherworldly tally-brands beneath mortal collarbones. Minutes after catching celestial quartermaster Gideon and infernal concierge Livia trading soul-markers in flooded St. Jude of the Flats while art-restorer Talia Mendoza (29) swipes a damp ceasefire ledger slip, Jonas refuses to banish Livia on sight and instead accepts a non-binding drink at a neutral roadside bar to play both cosmic empires off each other.",
+  "opening_player_move": "I park my dented grey sedan right beside Livia's vintage coupe in the rain-soaked gravel lot of The Silver Pike, nod to Talia to keep the damp vellum slip zipped inside her work satchel, walk straight up to the beeswaxed cedar bar, and drop onto the stool next to Livia. \"Two neat ryes, Maren, and put mine on the lady's tab since her side just cost my boss twelve grand in Belmont County surety. No ink, no handshake, no fine print, Livia. Just tell me why Heaven's favorite accountant missed the sheet missing off his stone tub while you smiled and watched it walk out.\"",
+  "start_timestamp": "2026-10-22T02:15:00Z",
+  "canonical_rules": [
+    "Collarbone Tally-Brands: Mortals bound by celestial ward-drafts carry a faint subdermal pewter brand beneath the left collarbone that tightens during crises; mortals holding infernal Mercy Desk exchanges carry a warm copper brand pulsing like a calm resting heartbeat. Jonas reads both under low light or warm skin.",
+    "The Four-Minute Undertone: Having spent four clinical minutes dead on icy Route 7 before Livia pulled her back without a contract, Talia Mendoza hears active angelic-infernal agreements as a low harmonic hum of brass and wet glass, dropping into total silence inside spaces outside cosmic jurisdiction.",
+    "Non-Coercive Infernal Brokerage & Celestial Actuarial Seals: Hell's Mercy Desk never forces signatures, trading genuine sleep, pain relief, or unhurried sensual peace for deferred collateral; Heaven's Fourth Sector Chancery of Weights maintains river boundary seals using scheduled mortal grief traded quietly with Hell to keep a regional ceasefire.",
+    "No Magic Resets & 18+ Adult HBO Realism: Occult combat cracks real ribs, bail forfeitures ruin real storefronts, migraines and exhaustion accumulate honestly, and consenting adult intimacy balances scorching emotional stakes with tactile, non-graphic atmospheric prose and crisp fade-to-black transitions."
+  ],
+  "initial_entities": {
+    "pc_jonas": {
+      "entity_id": "pc_jonas",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "silver_pike_roadhouse",
+        "age": 31,
+        "role": "occult_investigator_and_bail_bondsman",
+        "emotional": "wired_wry_calculating",
+        "collarbone_mark": "dormant_scrubbed_pewter_severance_scar",
+        "physical_condition": "damp_from_st_jude_crypt_mild_migraine"
+      }
+    },
+    "npc_talia": {
+      "entity_id": "npc_talia",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "silver_pike_roadhouse",
+        "age": 29,
+        "role": "freelance_oil_painting_restorer",
+        "emotional": "alert_prickly_wary",
+        "tether_status": "unpriced_route7_harmonic_tether_cold_left_wrist",
+        "holding": "obj_ceasefire_vellum_slip"
+      }
+    },
+    "npc_livia": {
+      "entity_id": "npc_livia",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "silver_pike_roadhouse",
+        "age": 36,
+        "role": "infernal_concierge_mercy_desk",
+        "emotional": "amused_velvet_watchful",
+        "faction": "fac_mercy_desk"
+      }
+    },
+    "npc_gideon": {
+      "entity_id": "npc_gideon",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "waystation_4b_wheeling",
+        "age": 48,
+        "role": "celestial_quartermaster_fourth_sector",
+        "emotional": "immaculate_methodical_unaware_of_missing_slip",
+        "faction": "fac_fourth_sector_chancery"
+      }
+    },
+    "npc_maren_solis": {
+      "entity_id": "npc_maren_solis",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "silver_pike_roadhouse",
+        "age": 41,
+        "role": "neutral_blues_roadhouse_proprietor",
+        "emotional": "cool_observant_dryly_amused",
+        "house_rule": "no_steel_no_contracts_on_cedar_floor"
+      }
+    },
+    "npc_dottie_kowalski": {
+      "entity_id": "npc_dottie_kowalski",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "kowalski_surety_bellaire",
+        "age": 54,
+        "role": "bail_agency_owner_and_employer",
+        "emotional": "caffeinated_gruff_protective",
+        "bond_exposure_usd": 12000
+      }
+    },
+    "npc_bramwell_hollis": {
+      "entity_id": "npc_bramwell_hollis",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "waystation_4b_wheeling",
+        "age": 38,
+        "role": "celestial_field_auditor_closet_dissident",
+        "emotional": "nauseous_guilt_ridden_desperate",
+        "secret_action": "misfiled_nurse_pauline_alvarez_harvest_date"
+      }
+    },
+    "npc_harlan_osei": {
+      "entity_id": "npc_harlan_osei",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "st_jude_of_the_flats_marietta",
+        "age": 46,
+        "role": "river_parish_pastor_and_ally",
+        "emotional": "weathered_wry_immovable"
+      }
+    },
+    "npc_tom_novak": {
+      "entity_id": "npc_tom_novak",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "novak_towing_route7",
+        "age": 35,
+        "role": "flatbed_tow_operator_and_talia_friend",
+        "emotional": "loyal_quietly_anxious",
+        "collarbone_mark": "active_copper_mercy_desk_spine_relief"
+      }
+    },
+    "npc_nora_calloway": {
+      "entity_id": "npc_nora_calloway",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "brambleford_wv_ridge",
+        "age": 62,
+        "role": "master_weaver_craft_covenant_steward",
+        "emotional": "calm_hospitable_steel_spined"
+      }
+    },
+    "obj_ceasefire_vellum_slip": {
+      "entity_id": "obj_ceasefire_vellum_slip",
+      "entity_type": "object",
+      "state": {
+        "spatial_location": "talia_leather_satchel",
+        "holder": "npc_talia",
+        "contents": "marietta_sump_41_reconciliation_with_hidden_uv_copper_margin",
+        "uv_examined": false
+      }
+    }
+  },
+  "initial_triggers": [
+    {
+      "trigger_id": "trg_ceasefire_ledger_leak",
+      "name": "The Stolen Ceasefire Slip",
+      "targets": ["npc_gideon", "npc_livia", "npc_bramwell_hollis"],
+      "condition_description": "Once Gideon reconciles his Marietta ledger stack inside Waystation 4B and realizes one waterproof vellum slip carrying co-signed pewter-and-copper hospital tallies is gone, he freezes municipal and underwriting pressure around Bellaire and deploys silent seal-enforcers, while timid auditor Bramwell Hollis realizes the leaked slip exposes his own secret misfiled harvest dates.",
+      "scope_exceptions": ["Gideon strictly honors local noise protocol and avoids open apocalyptic spectacle in populated streets", "Livia privately conceals from Gideon that she watched Talia pocket the slip"],
+      "hard_invariants": ["The ultraviolet copper-gall margins cannot be erased without ruining the vellum", "Physical custody of the slip and any carbon tracings must be tracked across every beat"],
+      "intensity_driver": "Escalates sharply whenever Jonas uses docket numbers or hospital names from the slip in public channels",
+      "cooldown_or_timer_hours": 18.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-22T01:30:00Z"
+    },
+    {
+      "trigger_id": "trg_route7_unpriced_tether",
+      "name": "The Four-Minute Unpriced Tether",
+      "targets": ["npc_talia", "npc_livia"],
+      "condition_description": "Whenever Livia stands within arm's reach of Talia or offers unforced physical warmth, Talia's chronically chilled left wrist surges with dizzying heat and the brass-and-glass undertone snaps into an intoxicating harmonic hum, pulling Talia toward Livia's velvet candor even as Talia fiercely defends her autonomy.",
+      "scope_exceptions": ["Drops completely silent inside Brambleford's 1928 Craft-Covenant boundary", "Livia never coerces or forces physical consent"],
+      "hard_invariants": ["Livia refuses to demand a soul-contract for Route 7 or reveal her pre-fall personal motive until earned across later seasons"],
+      "intensity_driver": "Spikes whenever Livia speaks raw unguarded truth or touches Talia's chilled left wrist",
+      "cooldown_or_timer_hours": 6.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-22T01:35:00Z"
+    },
+    {
+      "trigger_id": "trg_scrubbed_pewter_scar",
+      "name": "Jonas's Scrubbed Pewter Severance Scar",
+      "targets": ["pc_jonas", "npc_gideon"],
+      "condition_description": "Whenever Jonas directly disrupts a Fourth Sector seal, reads heavy clusters of pewter collarbone brands, or pushes past prolonged exhaustion, the dormant scrubbed pewter severance scar beneath his own left collarbone flares with ice-cold nerve pain and migraine glare, pinging Waystation 4B's sector tracking wall unless damped by salted copper, rest, or Livia's Mercy Desk touch.",
+      "scope_exceptions": ["Completely silenced past Brambleford's creek line", "Temporarily soothed by Livia's non-binding warm palm, tempting Jonas with effortless physical relief"],
+      "hard_invariants": ["Zero magical resets; bruises, cracked ribs, and exhaustion accumulate honestly across beats"],
+      "intensity_driver": "Amplifies under direct celestial combat, occult seal proximity, or hospital-archive reminders",
+      "cooldown_or_timer_hours": 12.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-22T01:40:00Z"
+    },
+    {
+      "trigger_id": "trg_mercy_desk_double_game",
+      "name": "The Non-Binding Velvet Gamble",
+      "targets": ["pc_jonas", "npc_livia", "npc_maren_solis"],
+      "condition_description": "Because Jonas chose a non-binding drink at The Silver Pike instead of banishing Livia on sight, every piece of leverage Jonas trades with Livia deepens her amused, scorching personal fascination with him while drawing scrutiny from upper infernal houses and testing Talia's raw jealousy and trust.",
+      "scope_exceptions": ["Inside The Silver Pike Roadhouse, Maren Solis's no-weapons, no-contracts cedar-floor truce binds mortals, angels, and demons alike"],
+      "hard_invariants": ["Livia never sneaks hidden soul-clauses into a non-binding drink; Mercy Desk exchanges require explicit sober adult consent"],
+      "intensity_driver": "Heats up whenever Jonas accepts Livia's intel, enters her Wheeling parlor, or walks close to the edge of her sensual relief",
+      "cooldown_or_timer_hours": 10.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-22T02:15:00Z"
+    },
+    {
+      "trigger_id": "trg_weirton_deferred_harvest",
+      "name": "Mile 44 Kiln Annex Countdown",
+      "targets": ["npc_gideon", "npc_livia", "npc_tom_novak"],
+      "condition_description": "The Weirton Works Kiln Annex Four balance sheet closes at dusk, scheduling three grieving mill-town mortals into a joint celestial-infernal offset while activating Route 7 tow operator Tom Novak's copper Mercy Desk comfort-mark for a deferred courier delivery.",
+      "scope_exceptions": ["Tom Novak refuses any courier favor that knowingly puts Talia Mendoza in harm's way, even at the risk of his crushed-spine nerve agony returning"],
+      "hard_invariants": ["Breaking a Mercy Desk comfort-mark returns the original mortal injury instantaneously without cushioning"],
+      "intensity_driver": "Accelerates hour by hour toward the 5:00 PM Weirton gate delivery window",
+      "cooldown_or_timer_hours": 15.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "2026-10-22T02:00:00Z"
+    }
+  ],
+  "initial_knowledge": {
+    "npc_talia": {
+      "knows": [
+        "Gideon dissolved bail-skipper Ray Whitman into the flooded St. Jude baptismal font",
+        "She swiped a waterproof vellum sheet off the font rim while Livia watched without warning Gideon",
+        "Her left wrist went numb and her brass-and-glass undertone snapped pure when Livia looked at her"
+      ],
+      "falsely_believes": [
+        "Jonas is merely a stubborn Bellaire bail bondsman who stumbled into St. Jude by accident",
+        "Her four clinically dead minutes on Route 7 were a random medical fluke"
+      ],
+      "hides": [
+        "How intensely Livia's gaze rattled her inside the crypt"
+      ],
+      "must_not_know": [
+        "Livia personally stopped the clock on Route 7 to pull her back without a contract",
+        "Jonas carries a dormant scrubbed pewter severance scar beneath his left collarbone"
+      ]
+    },
+    "npc_livia": {
+      "knows": [
+        "Talia Mendoza is the mortal painter she pulled back from clinical death on Route 7 two years ago without taking a signature",
+        "Talia pocketed Gideon's bottom Marietta vellum slip while Gideon stayed distracted by Jonas",
+        "Weirton Works Kiln Annex Four closes its joint quarterly balance sheet at dusk"
+      ],
+      "falsely_believes": [
+        "Jonas Greer is still slightly naive about how ruthlessly Gideon will dismantle his ordinary mortal safety net"
+      ],
+      "hides": [
+        "Why she broke Mercy Desk protocol on Route 7 to save Talia unpriced",
+        "Her quiet contempt for the upper infernal houses profiting off Gideon's ceasefire cartel"
+      ],
+      "must_not_know": [
+        "Jonas is about to turn Maren Solis's cedar bar into a neutral escrow dead-man switch",
+        "Bramwell Hollis is already quietly tampering with Fourth Sector harvest dates"
+      ]
+    },
+    "npc_gideon": {
+      "knows": [
+        "Former hospital chaplain Jonas Greer witnessed the St. Jude Sump 41 reallocation",
+        "An unmarked civilian restorer accompanied Jonas into the flooded crypt"
+      ],
+      "falsely_believes": [
+        "His damp-proof Marietta vellum stack is complete inside his leather slate board",
+        "Jonas Greer will drop the matter once Belmont County marks Ray Whitman vanished"
+      ],
+      "hides": [
+        "The Fourth Sector Chancery jointly negotiated the 2019 mine collapse and trauma-ward surge with Hell's Mercy Desk"
+      ],
+      "must_not_know": [
+        "Talia Mendoza stole the bottom vellum slip with the ultraviolet copper-gall margins",
+        "Brambleford, West Virginia exists as an active 1928 Craft-Covenant blind-zone"
+      ]
+    },
+    "npc_bramwell_hollis": {
+      "knows": [
+        "Gideon's Weirton Kiln Annex Four offset closes at dusk today",
+        "He secretly pushed ER nurse Pauline Alvarez off last week's harvest column"
+      ],
+      "falsely_believes": [
+        "No mortal outside Waystation 4B knows the Fourth Sector docket numbering format"
+      ],
+      "hides": [
+        "Carbon-paper copies of five years of Ohio Valley casualty pressure-valve spreadsheets"
+      ],
+      "must_not_know": [
+        "Jonas Greer already holds a Marietta slip tying hospital logs to Weirton Kiln Annex Four"
+      ]
+    },
+    "npc_tom_novak": {
+      "knows": [
+        "His active copper Mercy Desk mark silences his crushed lower-spine nerve agony in exchange for one deferred favor",
+        "A polite courier scheduled a sealed brass-rod delivery to Weirton Kiln Annex Four by 5:00 PM"
+      ],
+      "falsely_believes": [
+        "The sealed crate is ordinary salvaged industrial hardware unrelated to Talia Mendoza"
+      ],
+      "hides": [
+        "From Talia that his pain-free recovery came from an infernal bargain rather than physical therapy"
+      ],
+      "must_not_know": [
+        "The brass rods inside his flatbed crate anchor a celestial kiln-collapse ward"
+      ]
+    }
+  }
+}

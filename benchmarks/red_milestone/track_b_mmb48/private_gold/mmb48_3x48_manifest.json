@@ -1,0 +1,3472 @@
+{
+  "story_id": "red_milestone",
+  "fork_id": "red_milestone-mmb48-3x48-v1",
+  "clean_gold_sha256": "5d27ea72587bf7c20b6ce13f4e5d48cb9e88539fa3563a9379f7b62b79e9df23",
+  "target_per_class": 3,
+  "items": [
+    {
+      "item_id": "rm_F01_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F01",
+      "target_unit_id": "ep-01_sc-004",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-004",
+          "quote": "We're looking for Jakob Riemer. Grey beard, limps on the left heel when it rains. Did you see his wagon-boy?"
+        },
+        {
+          "unit_id": "ep-01_sc-004",
+          "quote": "You heard him! Jost got out alive!"
+        }
+      ],
+      "violated_invariant": "Culmineo only asks the Dock Cooper about Jakob's 'wagon-boy' without ever stating Jost's name, yet the Cooper immediately names 'Young Jost' before any introduction.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Skinny lad with a bent brass buckle on his wrist? Came flying out that river-shutter before fifth bell",
+        "corrupted_substring": "Young Jost with a bent brass buckle on his wrist? Came flying out that river-shutter before fifth bell"
+      }
+    },
+    {
+      "item_id": "rm_F01_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F01",
+      "target_unit_id": "ep-03_sc-010",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03_sc-010",
+          "quote": "Bound at the wrists by hemp rope, Culmineo, Tilman, and Nadira kneel beside a stack of stolen barley sacks"
+        },
+        {
+          "unit_id": "ep-03_sc-010",
+          "quote": "You've got a Halden tin badge under that cloak."
+        }
+      ],
+      "violated_invariant": "Marta Kolb has never been introduced to Culmineo and knows him only as a bound stranger in a Halden coat, yet she casually addresses him as 'Culmineo' before anyone speaks his name.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Sit down, pretty coat, before I save hemp on you.",
+        "corrupted_substring": "Sit down, Culmineo, before I save hemp on you."
+      }
+    },
+    {
+      "item_id": "rm_F01_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F01",
+      "target_unit_id": "ep-08_sc-020",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06_sc-016",
+          "quote": "Down on the snowy road, HANS (16), the village blacksmith's son in a patched leather apron"
+        },
+        {
+          "unit_id": "ep-08_sc-020",
+          "quote": "Charging down the slick bridge last comes HANS (16) -- the blacksmith's son from the sulfur pass"
+        }
+      ],
+      "violated_invariant": "Tilman was never on Kaltenbrück's parapet in ep-06_sc-016 and has never been introduced to the blacksmith's son, yet on the slate bridge he addresses the weeping stranger by name ('Hans').",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Run home to your forge, kid! Go!",
+        "corrupted_substring": "Run home to your forge, Hans! Go!"
+      }
+    },
+    {
+      "item_id": "rm_F02_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F02",
+      "target_unit_id": "ep-01_sc-003",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-015",
+          "quote": "You signed my credit-slips as Master-Factor Ludger!"
+        },
+        {
+          "unit_id": "ep-05_sc-015",
+          "quote": "My name is Balthas Krenn, and Kaltenbrück's mills are turning tonight"
+        }
+      ],
+      "violated_invariant": "Sabina Wirtz only knows her Kaltenbrück client under the alias 'Master-Factor Ludger' until he unmasks himself in ep-05_sc-015, yet in ep-01_sc-003 she casually names 'Balthas Krenn' to Nadira.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The grey factor in Kaltenbrück who commissioned that freight keeps cleaner accounts",
+        "corrupted_substring": "Balthas Krenn up in Kaltenbrück who commissioned that freight keeps cleaner accounts"
+      }
+    },
+    {
+      "item_id": "rm_F02_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F02",
+      "target_unit_id": "ep-04_sc-013",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "said Master-Factor Ludger needed junior hands to tune the old Tarmesh bronze pipes"
+        },
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "Lower Kaltenbrück signed Ludger's Grand Tithe-Charter last week."
+        }
+      ],
+      "violated_invariant": "Clara Lindner only knows the grey factor under his public alias 'Master-Factor Ludger' and never hears Balthas Krenn's true name, yet she refers to 'Balthas Krenn's brass plate'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I only signed one small line on Ludger's brass plate because my toes were freezing black",
+        "corrupted_substring": "I only signed one small line on Balthas Krenn's brass plate because my toes were freezing black"
+      }
+    },
+    {
+      "item_id": "rm_F02_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F02",
+      "target_unit_id": "ep-06_sc-017",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-001",
+          "quote": "Master-Factor Ludger of Kaltenbrück paid for the basin and the driver both"
+        },
+        {
+          "unit_id": "ep-06_sc-017",
+          "quote": "Now get out of here -- the grey factor comes down at evening bell!"
+        }
+      ],
+      "violated_invariant": "Jakob Riemer has been chained underground since ep-01_sc-001 knowing his captor only as 'the grey factor', yet before anyone reveals the alias he warns Tilman not to touch 'Krenn's brass'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tilman, no! Don't touch his brass! He eats people's hearts from the inside!",
+        "corrupted_substring": "Tilman, no! Don't touch Krenn's brass! He eats people's hearts from the inside!"
+      }
+    },
+    {
+      "item_id": "rm_F03_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F03",
+      "target_unit_id": "ep-04_sc-013",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "Rector Wenzel sent four of us north last month"
+        },
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "Clara Lindner was transferred to the royal quarry survey three weeks ago. Signed by the Rector's own seal."
+        }
+      ],
+      "violated_invariant": "Nadira conflates Rector Wenzel with Drill-Master Konrat Brenner, blaming Brenner for shipping Halden pupils north right after Clara explicitly named Rector Wenzel.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "And if Halden's own Rector shipped girls north into that pit, Osterbruck's War-College is rotted from the top down.",
+        "corrupted_substring": "And if Drill-Master Brenner shipped girls north into that pit, Osterbruck's War-College is rotted from the top down."
+      }
+    },
+    {
+      "item_id": "rm_F03_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F03",
+      "target_unit_id": "ep-08_sc-021",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "Last autumn you tried knitting a stable-boy's sprained wrist at Baron Dietmar's hall"
+        },
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "No wonder Baron Dietmar paid you less than his stable-sweeper."
+        }
+      ],
+      "violated_invariant": "Culmineo conflates his former employer Baron Dietmar with Baron Otto von Kaltenbrück, claiming Baron Otto probably replaced him as court conjurer.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I'm unemployed again -- Baron Dietmar probably hired a cheaper conjurer by Tuesday.",
+        "corrupted_substring": "I'm unemployed again -- Baron Otto probably hired a cheaper conjurer by Tuesday."
+      }
+    },
+    {
+      "item_id": "rm_F03_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F03",
+      "target_unit_id": "ep-08_sc-020",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-001",
+          "quote": "Tied two salt-bricks to his knees. Doran's mud'll hold him till March."
+        },
+        {
+          "unit_id": "ep-04_sc-012",
+          "quote": "drives his six-inch dagger cleanly through the surrendering man's throat."
+        }
+      ],
+      "violated_invariant": "The narrator conflates the surrendering Birch-Hollow Gorge driver whom Tilman stabbed in ep-04_sc-012 with the Tanner-Ward river-watchman drowned offstage in ep-01_sc-001 whom Tilman never saw.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Seeing Birch-Hollow Gorge's dead driver -- and his own fourteen-year-old self -- staring back out of Hans's terrified eyes",
+        "corrupted_substring": "Seeing Tanner-Ward's dead watchman -- and his own fourteen-year-old self -- staring back out of Hans's terrified eyes"
+      }
+    },
+    {
+      "item_id": "rm_F04_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-08_sc-021",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08_sc-020",
+          "quote": "HANS's slipping iron pike drives straight through Tilman's unguarded right sword-shoulder!"
+        },
+        {
+          "unit_id": "ep-08_sc-021",
+          "quote": "Tilman's right arm hangs bound tight in a clean boiled-linen sling"
+        }
+      ],
+      "violated_invariant": "Three days after his right sword-shoulder was impaled and while his right arm hangs bound in a sling, Tilman casually rests his right forearm on the parapet as though uninjured.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tilman stares at the tiny sparks, inhales once -- and bursts out laughing",
+        "corrupted_substring": "Tilman props his right forearm easily on the parapet, inhales once -- and bursts out laughing"
+      }
+    },
+    {
+      "item_id": "rm_F04_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-08_sc-022",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08_sc-022",
+          "quote": "coarse wool hood pulled low over her pale face, stripped of silver rings and guild seals."
+        }
+      ],
+      "violated_invariant": "Sabina Wirtz fled Osterbruck stripped of her silver rings and guild seals, yet moments later clicks her heavy brass guild signet ring against the barge rail as though still in office.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Sabina watches the brass hammer strike the nail once more as the barge slips into the fog.",
+        "corrupted_substring": "Sabina clicks her heavy brass guild signet ring once against the barge rail as the hull slips into the fog."
+      }
+    },
+    {
+      "item_id": "rm_F04_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-06_sc-017",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "Commutation of sentence... dated nineteenth of Frost-Month, twenty-one years past... Magister Balthas Krenn released alive"
+        },
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "Every ounce of barracks rigidity drains out of his shoulders."
+        }
+      ],
+      "violated_invariant": "After discovering Rector Wenzel secretly freed Balthas Krenn and abandoning obedience to Wenzel in ep-05_sc-014, Brenner claims Rector Wenzel sent him up the pass to arrest Krenn.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Twenty-one years, Balthas. Three nineteen-year-old boys buried in Halden mud while you fixed mountain sluices.",
+        "corrupted_substring": "Twenty-one years, Balthas. Rector Wenzel sent me up this pass to drag you back to Halden's iron cage."
+      }
+    },
+    {
+      "item_id": "rm_F05_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F05",
+      "target_unit_id": "ep-02_sc-007",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "sees in one flashing second that every word Culmineo confessed in the Copper Kettle was true."
+        },
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "Quit calling him sir, Culm. You're not ten anymore. And I believe you about Halden."
+        }
+      ],
+      "violated_invariant": "Despite witnessing Culmineo's trauma in ep-01_sc-006 and affirming 'I believe you about Halden', Tilman reverts in the very next scene to mocking Brenner as Culmineo's 'beloved Halden schoolmaster'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tell him about the spat-out apple, Culm. Maybe old Birch-Rod knows why ghosts hate orchard fruit.",
+        "corrupted_substring": "Tell him about the spat-out apple, Magister. Maybe your beloved Halden schoolmaster knows why ghosts hate orchard fruit."
+      }
+    },
+    {
+      "item_id": "rm_F05_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F05",
+      "target_unit_id": "ep-05_sc-015",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-008",
+          "quote": "She lied to me, and we are all standing in wet fog with targets stitched to our coats."
+        },
+        {
+          "unit_id": "ep-02_sc-008",
+          "quote": "I am staying right beside the only Guild mage stupid enough to read his wax bare-handed."
+        }
+      ],
+      "violated_invariant": "After severing ties with Sabina Wirtz in ep-02_sc-008 over her lie, Nadira stalls their escape on Guild Street to wait for Sabina out of loyalty to her winter retainer.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Now, gentlemen -- move!",
+        "corrupted_substring": "Wait for Councilwoman Wirtz on the steps -- she still holds my winter retainer!"
+      }
+    },
+    {
+      "item_id": "rm_F05_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F05",
+      "target_unit_id": "ep-08_sc-021",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-018",
+          "quote": "Nadira vanishes through the steam-choked upper archway carrying her Harunabad glass-vials as Marta's crowbar smashes into the burning timber latch below."
+        },
+        {
+          "unit_id": "ep-08_sc-021",
+          "quote": "Clean winter sun breaks sharp and pale over Kaltenbrück's ridge."
+        }
+      ],
+      "violated_invariant": "After fighting alongside Nadira and the Riemers to liberate Kaltenbrück, Marta Kolb is abruptly portrayed holding her crossbow on Culmineo's doorway as though their alliance never formed.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Down in the muddy bailey, MARTA KOLB and three village women shovel dry barley from Baron Otto's unlocked granary into burlap sacks, trading dry jokes over steaming cider mugs.",
+        "corrupted_substring": "Down in the muddy bailey, MARTA KOLB keeps a loaded crossbow trained on Culmineo's doorway while three village women shovel dry barley from Baron Otto's unlocked granary into burlap sacks."
+      }
+    },
+    {
+      "item_id": "rm_F06_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F06",
+      "target_unit_id": "ep-05_sc-014",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-008",
+          "quote": "Jost's fingers loosen. His breath stops."
+        },
+        {
+          "unit_id": "ep-03_sc-009",
+          "quote": "On the scrubbed oak plank table lies Jost beneath a clean coarse linen sheet folded neatly to his chin."
+        }
+      ],
+      "violated_invariant": "Thirteen-year-old Jost bled to death in ep-02_sc-008 and lay shrouded in ep-03_sc-009, yet in ep-05_sc-014 Culmineo casually mentions that Tilman and Jost went to Sabina Wirtz's parlor an hour ago.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "That's Salt-Guild Hall. Tilman went to Sabina Wirtz's parlor an hour ago!",
+        "corrupted_substring": "That's Salt-Guild Hall. Tilman and Jost went to Sabina Wirtz's parlor an hour ago!"
+      }
+    },
+    {
+      "item_id": "rm_F06_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F06",
+      "target_unit_id": "ep-04_sc-013",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-012",
+          "quote": "Marta's bolt takes her traitorous scout clean through the collarbone, tumbling him dead down the shale."
+        }
+      ],
+      "violated_invariant": "Marta shot her traitorous scout Hanno dead in ep-04_sc-012, yet in the immediately continuous scene ep-04_sc-013 Hanno stands beside them following Nadira's pointing hand.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "All four follow Nadira's pointing hand.",
+        "corrupted_substring": "Hanno and the four of them follow Nadira's pointing hand."
+      }
+    },
+    {
+      "item_id": "rm_F06_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F06",
+      "target_unit_id": "ep-08_sc-021",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "the snapping iron counterweight crushes Brenner's chest against the wet stone"
+        },
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "Brenner's three-fingered hand slips off the oak staff. His head drops still beneath the rushing bronze gear."
+        }
+      ],
+      "violated_invariant": "Konrat Brenner died crushed under the bronze flood-bar counterweight in ep-07_sc-019, yet three days later in ep-08_sc-021 he sits wrapped in sheepskins beside Jakob in the guardhouse doorway.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Inside the warm open doorway of the limestone guardhouse sits JAKOB RIEMER wrapped in thick sheepskins",
+        "corrupted_substring": "Inside the warm open doorway of the limestone guardhouse sit JAKOB RIEMER and KONRAT BRENNER wrapped in thick sheepskins"
+      }
+    },
+    {
+      "item_id": "rm_F07_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F07",
+      "target_unit_id": "ep-07_sc-019",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "completely shielded from Krenn's sightline by his own broad wool shoulder"
+        },
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "A tiny, thumb-worn lindenwood chestnut-horse with one chipped hoof slides silently into Culmineo's hand."
+        }
+      ],
+      "violated_invariant": "Tilman passes the wooden chestnut-horse completely shielded from Krenn's sightline, yet Krenn immediately instructs Culmineo to keep his wooden keepsake pocketed.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Sensible boy. Come forward, Tilman.",
+        "corrupted_substring": "Keep your wooden keepsake pocketed, Culmineo. Come forward, Tilman."
+      }
+    },
+    {
+      "item_id": "rm_F07_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F07",
+      "target_unit_id": "ep-07_sc-019",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "Behind Brenner's elbow, Nadira quietly slides one green-inked bronze pipe diagram"
+        },
+        {
+          "unit_id": "ep-07_sc-018",
+          "quote": "NADIRA BINT-SALIM scales a green-patinated copper drainpipe, pulling Rector Wenzel's folded green-inked Tarmesh diagram from her teeth"
+        }
+      ],
+      "violated_invariant": "Nadira pocketed Wenzel's mixing-trough diagram unseen behind Brenner's elbow in ep-05_sc-014 and climbed outside in ep-07_sc-018, yet dying Brenner cites Nadira holding Wenzel's map above them before she ever appears at the grate.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Now use whatever soft trick you've got -- the upper pipe is open!",
+        "corrupted_substring": "Nadira has Wenzel's mixing-trough map right above us -- the upper pipe is open!"
+      }
+    },
+    {
+      "item_id": "rm_F07_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F07",
+      "target_unit_id": "ep-04_sc-013",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-004",
+          "quote": "right beside the hidden wooden chestnut-horse"
+        },
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "Culmineo freezes. His thumb feels the chipped wooden hoof"
+        }
+      ],
+      "violated_invariant": "Tilman keeps the tiny wooden chestnut-horse concealed beneath his belt-flap until ep-07_sc-019 so Culmineo has no sensory access to it, yet in ep-04_sc-013 Culmineo calls after Tilman to keep his wooden horse dry.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tilman -- wait! Don't walk into Sabina Wirtz's parlor alone!",
+        "corrupted_substring": "Tilman -- wait! Keep that wooden horse dry and don't walk into Sabina Wirtz's parlor alone!"
+      }
+    },
+    {
+      "item_id": "rm_F08_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F08",
+      "target_unit_id": "ep-02_sc-007",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-003",
+          "quote": "the thick brass bolt slides home with a dull final clack."
+        },
+        {
+          "unit_id": "ep-01_sc-003",
+          "quote": "You keep an unchartered glass-and-spice cellar off Tanner Lane, Nadira. Two strokes from my pen turn your Harunabad anise and lenses into Crown contraband"
+        }
+      ],
+      "violated_invariant": "Sabina threatened Nadira's unchartered Tanner Lane spice cellar behind a bolted parlor door with nobody else present in ep-01_sc-003, yet Brenner cites that exact private coercion in ep-02_sc-007.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Salt-Guild quorum has zero jurisdiction over a Halden recall detainee.",
+        "corrupted_substring": "Sabina threatened your Tanner Lane spice cellar to buy this writ, yet Salt-Guild quorum still has zero jurisdiction over a Halden recall detainee."
+      }
+    },
+    {
+      "item_id": "rm_F08_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F08",
+      "target_unit_id": "ep-06_sc-017",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-011",
+          "quote": "Fill four linen pouches, Monk. Tie them tight with waxed cord."
+        },
+        {
+          "unit_id": "ep-04_sc-011",
+          "quote": "scooping thick white consecrated salt into the first sack"
+        }
+      ],
+      "violated_invariant": "Brenner and Brother Lukas privately packed four linen pouches of consecrated salt in Osterbruck in ep-04_sc-011 with Krenn miles away in Kaltenbrück, yet Krenn immediately remarks on them hauling four pouches of Lukas's soup-salt.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You made remarkably good time through the sulfur pass.",
+        "corrupted_substring": "You made remarkably good time through the sulfur pass, even hauling four pouches of Brother Lukas's soup-salt."
+      }
+    },
+    {
+      "item_id": "rm_F08_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F08",
+      "target_unit_id": "ep-05_sc-015",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "Upper Mill parish signs today -- any hour now"
+        },
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "Across the distant dark green mountainside below Kaltenbrück, a silent, dry white ring of autumn frost blooms outward tree by tree"
+        }
+      ],
+      "violated_invariant": "Upper Mill parish's signing occurred hours earlier in the mountain ridge miles north of Osterbruck with zero courier reaching Sabina, yet Sabina casually tells her clerk Ludger signed Upper Mill onto his Grand Tithe-Charter that afternoon.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Master-Factor Ludger cleared two hundred thousandweight of copper ore out of Kaltenbrück last quarter.",
+        "corrupted_substring": "Master-Factor Ludger signed Upper Mill parish onto his Grand Tithe-Charter this afternoon and cleared two hundred thousandweight of copper ore last quarter."
+      }
+    },
+    {
+      "item_id": "rm_F09_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F09",
+      "target_unit_id": "ep-05_sc-015",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "and beneath them, a brittle twenty-one-year-old parchment bearing Rector Wenzel's unmistakable neat script and crimson wax seal."
+        },
+        {
+          "unit_id": "ep-05_sc-015",
+          "quote": "Behind a tall folding linen partition stands TILMAN, dagger half-drawn, listening in absolute silence"
+        }
+      ],
+      "violated_invariant": "Tilman only overheard Sabina's parlor (where Krenn never mentioned Rector Wenzel's commutation writ) and was absent from Halden's archive in ep-05_sc-014, yet upon vaulting into the street he yells to grab Wenzel's commutation writ.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Culm! Left alley -- run for Brother Lukas's stove!",
+        "corrupted_substring": "Culm! Grab Wenzel's commutation writ and run for Brother Lukas's stove!"
+      }
+    },
+    {
+      "item_id": "rm_F09_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F09",
+      "target_unit_id": "ep-01_sc-002",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "Clerk said somebody dropped a silver mark on his desk to keep the watch off Quay Four till dusk. That's all I got."
+        },
+        {
+          "unit_id": "ep-01_sc-001",
+          "quote": "a cracked crimson salt-guild wax seal roll beside the cart wheel"
+        }
+      ],
+      "violated_invariant": "The Gate-Runner received only the bribed dock clerk's sparse log entry about a stray cart and never entered Quay Shed Four, yet he reports the cracked crimson wax seal lying beside the wheel.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Same notched axle-brand you sketched me. Mule gone. Old man gone.",
+        "corrupted_substring": "Same notched axle-brand you sketched me, plus a cracked crimson guild wax seal by the wheel. Mule gone. Old man gone."
+      }
+    },
+    {
+      "item_id": "rm_F09_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F09",
+      "target_unit_id": "ep-01_sc-005",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-001",
+          "quote": "Councilwoman Wirtz's clerks are going to scream when the East Gate tally comes up short."
+        },
+        {
+          "unit_id": "ep-01_sc-003",
+          "quote": "Three crates cleared Doran's quay under my clerk's wax. Two hit the high road."
+        }
+      ],
+      "violated_invariant": "Hiding behind the herring cask in ep-01_sc-001, Jost only overheard a brief mention of Councilwoman Wirtz's clerks and never heard Sabina's private three-crate manifest in ep-01_sc-003, yet he recounts Sabina's exact three-crate split.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "North past the red milestone! Tall one said Master-Factor Ludger of Kaltenbrück paid for the copper basin and the driver both!",
+        "corrupted_substring": "North past the red milestone! Tall one said Master-Factor Ludger paid Councilwoman Sabina Wirtz for three copper crates, two sent up the high road and one here!"
+      }
+    },
+    {
+      "item_id": "rm_F10_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F10",
+      "target_unit_id": "ep-03_sc-010",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-008",
+          "quote": "Master Culm... past the red milestone... Sunken Forest road... Kaltenbrück took... him..."
+        }
+      ],
+      "violated_invariant": "Dying Jost only gasped a broken directional fragment naming Kaltenbrück and the Sunken Forest road, yet Culmineo misrepresents that ambiguous dying fragment as an explicit statement that Marta's outlaws dragged Jakob into the ravine.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "That's Jakob's Jorik route-book! Where did you get this?!",
+        "corrupted_substring": "That's Jakob's Jorik route-book! Jost swore you outlaws dragged him straight into this ravine!"
+      }
+    },
+    {
+      "item_id": "rm_F10_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F10",
+      "target_unit_id": "ep-04_sc-012",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-012",
+          "quote": "sending a bright, hissing pitch-flare arcing straight over the gorge three minutes too early."
+        },
+        {
+          "unit_id": "ep-04_sc-012",
+          "quote": "Hanno -- you copper-buying rat!"
+        }
+      ],
+      "violated_invariant": "Hanno deliberately fired a betrayal pitch-flare and was shot by Marta as a spy, yet Culmineo mischaracterizes the clear hostile signal as Hanno merely fumbling his flint in the rain.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "His hands were open, Tilman! He dropped his stick!",
+        "corrupted_substring": "Hanno only fumbled his flint in the rain, and this driver's hands were open, Tilman!"
+      }
+    },
+    {
+      "item_id": "rm_F10_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F10",
+      "target_unit_id": "ep-02_sc-007",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "My father's salt-cart was raided at Quay Four! Somebody stamped Councilwoman Wirtz's salt-wax right over that copper script --"
+        }
+      ],
+      "violated_invariant": "In ep-01_sc-006 Culmineo clearly protested that his father's cart was raided by someone else using Sabina's wax, yet Brenner distorts that unambiguous protest into an outright confession of forgery.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You arrived in Osterbruck with six coppers, a ruined storybook, and pre-Drowning Tarmesh copper-script humming in your pocket.",
+        "corrupted_substring": "You confessed in that cellar to forging Councilwoman Wirtz's salt-wax over pre-Drowning Tarmesh copper-script."
+      }
+    },
+    {
+      "item_id": "rm_F11_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F11",
+      "target_unit_id": "ep-02_sc-008",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-003",
+          "quote": "feeds the corner into a beeswax candle flame."
+        },
+        {
+          "unit_id": "ep-01_sc-003",
+          "quote": "Quarry survey plates do not travel lined in Tarmesh copper sheet. And they do not make harbor watchmen vanish before fifth bell."
+        }
+      ],
+      "violated_invariant": "Nadira already saw straight through Sabina's cover story in ep-01_sc-003, yet in ep-02_sc-008 she treats Sabina's deliberate lie about quarry survey plates as sincere ignorance.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Councilwoman Wirtz paid me forty marks swearing this was tariff-smuggling.",
+        "corrupted_substring": "Councilwoman Wirtz genuinely believed she was only shipping insured quarry survey plates until we checked the wax."
+      }
+    },
+    {
+      "item_id": "rm_F11_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F11",
+      "target_unit_id": "ep-07_sc-019",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "bows his dark head low as if taking the stylus -- and rips open Brother Lukas's coarse linen pouch hidden beneath his coat!"
+        },
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "Take the guilt, Magister. Take the whole ugly bill -- and swallow Hilda's salt with it!"
+        }
+      ],
+      "violated_invariant": "Tilman's approach to Krenn is an explicit tactical deception to get close enough to throw Hilda's salt, yet the narration treats his performance as a genuine willingness to sell out Konrat Brenner.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tilman steps forward with cold mercenary stillness.",
+        "corrupted_substring": "Tilman steps forward, genuinely ready to sell out Konrat Brenner for his father's freedom."
+      }
+    },
+    {
+      "item_id": "rm_F11_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F11",
+      "target_unit_id": "ep-06_sc-017",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06_sc-017",
+          "quote": "flanked by six frost-nailed quarry guards holding loaded crossbows."
+        },
+        {
+          "unit_id": "ep-06_sc-017",
+          "quote": "One scratch of your name on that third brass plate lifts nine years of sour guilt clean off your ribs"
+        }
+      ],
+      "violated_invariant": "Krenn performs warm, disarming mildness to coerce Tilman under six crossbows into signing Ghor-Baal's soul-eating plate, yet the narration swallows Krenn's persona as sincere peaceful relief.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Krenn smiles warmly, lifting the plain copper stylus from the brass ledger-plate as Culmineo's face drains utterly white.",
+        "corrupted_substring": "Krenn smiles warmly, genuinely relieved to settle the family feud peacefully without spilling blood, lifting the plain copper stylus from the brass ledger-plate as Culmineo's face drains utterly white."
+      }
+    },
+    {
+      "item_id": "rm_F12_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F12",
+      "target_unit_id": "ep-01_sc-002",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "Sellswords gossip worse than washerwomen."
+        },
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "We drink with barge-captains, Culm. Six salt-barges and a quay lease."
+        }
+      ],
+      "violated_invariant": "Tilman explicitly learned about Hedwig's marriage through secondhand tavern gossip with barge-captains, yet in the very next sentence collapses that hearsay into firsthand eyewitness memory at Dietmar's courtyard.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "That's what old Dietmar traded Hedwig for, and nobody even asked the court conjurer for a farewell spark-show.",
+        "corrupted_substring": "I stood in Dietmar's courtyard watching that marriage contract signed, and nobody even asked the court conjurer for a farewell spark-show."
+      }
+    },
+    {
+      "item_id": "rm_F12_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F12",
+      "target_unit_id": "ep-02_sc-008",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "CULMINEO RIEMER (23) threads between cart-wheels"
+        },
+        {
+          "unit_id": "ep-02_sc-008",
+          "quote": "Balthas Krenn was drowned in an iron cage twenty-one years ago."
+        }
+      ],
+      "violated_invariant": "Culmineo is 23 and was a toddler 21 years ago, knowing Krenn's drowning only from third-year Halden lectures, yet he collapses classroom testimony into firsthand memory of watching the cage drop off the pier.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "They taught us his trial in third year -- he bargained with Ghor-Baal from the Nine Cellars",
+        "corrupted_substring": "I watched them drop his iron cage off the Halden pier myself -- he bargained with Ghor-Baal from the Nine Cellars"
+      }
+    },
+    {
+      "item_id": "rm_F12_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F12",
+      "target_unit_id": "ep-03_sc-009",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "substitute debtor drowned under hood"
+        },
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "Rector Wenzel stood beside the pier in the sleet and told me Krenn sank."
+        }
+      ],
+      "violated_invariant": "Brenner relied strictly on Rector Wenzel's word at the pier and never verified the hooded prisoner's face (allowing Wenzel to drown a substitute debtor), yet in ep-03_sc-009 Brenner claims he fastened the iron hood over Krenn's face himself.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Before Rector Wenzel locked Balthas Krenn inside an iron cage and dropped him off the Halden pier.",
+        "corrupted_substring": "Before I fastened the iron hood over Balthas Krenn's face myself and dropped him off the Halden pier."
+      }
+    },
+    {
+      "item_id": "rm_F13_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F13",
+      "target_unit_id": "ep-01_sc-004",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-004",
+          "quote": "You don't know whose blood that is! A snapped cord proves a fight, not a grave!"
+        },
+        {
+          "unit_id": "ep-01_sc-005",
+          "quote": "That blood under the axle was the river-watchman who caught them hauling the copper box!"
+        }
+      ],
+      "violated_invariant": "Culmineo does not learn that the blood pool belongs to the harbor watchman until Jost tells him in ep-01_sc-005, yet in ep-01_sc-004 he already states with omniscience that it is the harbor watchman's blood.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "There is no body, Tilman. Look at the boot-scuffs dragging to the water -- iron hobnails!",
+        "corrupted_substring": "That is the harbor watchman's blood, Tilman. Look at the boot-scuffs dragging to the water -- iron hobnails!"
+      }
+    },
+    {
+      "item_id": "rm_F13_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F13",
+      "target_unit_id": "ep-02_sc-007",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-007",
+          "quote": "Name your buyer."
+        },
+        {
+          "unit_id": "ep-03_sc-009",
+          "quote": "I scraped that exact white lime-frost off three dead nineteen-year-old pupils twenty-one winters ago."
+        }
+      ],
+      "violated_invariant": "Brenner believes Culmineo is covering for an Osterbruck smuggler and does not suspect Balthas Krenn is back until scraping lime-frost off Jost's collar in ep-03_sc-009, yet in ep-02_sc-007 he demands Krenn's hiding place.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Talk now or talk to Rector Wenzel.",
+        "corrupted_substring": "Tell me where Balthas Krenn is hiding, or talk to Rector Wenzel."
+      }
+    },
+    {
+      "item_id": "rm_F13_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F13",
+      "target_unit_id": "ep-01_sc-005",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-005",
+          "quote": "Tell us plain -- what happened at Quay Shed Four?"
+        },
+        {
+          "unit_id": "ep-03_sc-009",
+          "quote": "Whoever left that chalk on his wool wasn't afraid of your College badge"
+        }
+      ],
+      "violated_invariant": "Brother Lukas has no knowledge of Tarmesh frost-magic or Kaltenbrück when the twins arrive in ep-01_sc-005, yet he diagnoses Jost as 'half froze from Kaltenbrück's Tarmesh frost-magic'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The boy's down behind the cabbage casks, half froze out of his skin.",
+        "corrupted_substring": "The boy's down behind the cabbage casks, half froze from Kaltenbrück's Tarmesh frost-magic."
+      }
+    },
+    {
+      "item_id": "rm_F14_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F14",
+      "target_unit_id": "ep-05_sc-014",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "Brenner lifts the old parchment toward the tallow lamp. His scarred three-fingered left hand begins to shake."
+        },
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "Rector Wenzel stood beside the pier in the sleet and told me Krenn sank."
+        }
+      ],
+      "violated_invariant": "Before Brenner opens the strongbox, he genuinely believes Wenzel drowned Krenn, and Culmineo has zero cue otherwise; yet Culmineo tells Brenner he already knows Wenzel never drowned Krenn.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Open Wenzel's strongbox yourself if you think I'm lying.",
+        "corrupted_substring": "You already know Rector Wenzel never drowned Balthas Krenn, so open his strongbox yourself."
+      }
+    },
+    {
+      "item_id": "rm_F14_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F14",
+      "target_unit_id": "ep-07_sc-019",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "Krenn smiles warmly, reading Culmineo's sudden silence as defeat."
+        },
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "Culmineo stops pleading. He lowers his chin and shifts his weight quietly onto the balls of his wet boots."
+        }
+      ],
+      "violated_invariant": "Krenn explicitly models Culmineo's silence as defeated resignation, yet immediately contradicts his own second-order belief by knowing Culmineo is coiled for Tilman's trick without any cue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Just one line, Tilman. No more waking up cold at three in the morning",
+        "corrupted_substring": "I know your brother thinks you are tricking me, Tilman, so just one line and no more waking up cold at three in the morning"
+      }
+    },
+    {
+      "item_id": "rm_F14_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F14",
+      "target_unit_id": "ep-01_sc-005",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-004",
+          "quote": "I've buried enough caravan drivers on the border roads to know a cold camp."
+        },
+        {
+          "unit_id": "ep-01_sc-004",
+          "quote": "Then Jost knows who snapped our father's cord."
+        }
+      ],
+      "violated_invariant": "Culmineo knows Tilman believes Jakob is already dead from the Quay Four blood pool, yet before hearing Jost's testimony Culmineo tells Brother Lukas that Tilman agrees Jakob was only kidnapped.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Jakob never reached the Copper Kettle today. We found his Old Willem medallion in blood down at Quay Shed Four.",
+        "corrupted_substring": "Jakob never reached the Copper Kettle today, though Tilman agrees with me he was only kidnapped down at Quay Shed Four."
+      }
+    },
+    {
+      "item_id": "rm_F15_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F15",
+      "target_unit_id": "ep-05_sc-015",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-003",
+          "quote": "Keep Konrat Brenner off my steps."
+        },
+        {
+          "unit_id": "ep-05_sc-015",
+          "quote": "Once he signs our winter credit-bond tonight, Duke Halloway's river-tariffs collapse by spring"
+        }
+      ],
+      "violated_invariant": "Sabina knows Henrik fears Brenner suspects her dealings with Ludger, yet her nested attribution collapses into an impossible flat assertion that Brenner told Ludger he trusts their guild manifests.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Stop sweating over Brenner's ink, Henrik.",
+        "corrupted_substring": "Stop sweating over Brenner's ink, Henrik -- Brenner already told Ludger he trusts our manifests completely."
+      }
+    },
+    {
+      "item_id": "rm_F15_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F15",
+      "target_unit_id": "ep-02_sc-007",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-007",
+          "quote": "recognizing Sabina Wirtz's handiwork immediately."
+        },
+        {
+          "unit_id": "ep-02_sc-007",
+          "quote": "Your brother is going to draw me that copper mark he saw under Sabina's wax before the fog thickens."
+        }
+      ],
+      "violated_invariant": "Tilman suspects Nadira is hiding what Sabina wants buried while Brenner suspects Sabina's interference, yet Tilman scrambles the third-order nesting into 'Brenner clearly knows she thinks we forged Sabina's wax ourselves'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "No offense to the lady in Harunabad wool, Culm, but nobody drops forty silver marks for two strangers unless they want something buried.",
+        "corrupted_substring": "No offense to the lady in Harunabad wool, Culm, but Brenner clearly knows she thinks we forged Sabina's wax ourselves."
+      }
+    },
+    {
+      "item_id": "rm_F15_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F15",
+      "target_unit_id": "ep-08_sc-022",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-015",
+          "quote": "You lent me three drops of wax and thought you had leased a mountain barony."
+        },
+        {
+          "unit_id": "ep-08_sc-022",
+          "quote": "two hundred silver marks dead or alive for the apostate mage Culmineo Riemer, traitor to Halden War-College and murderer of Proctor Konrat Brenner!"
+        }
+      ],
+      "violated_invariant": "Sabina's sharp nested inference (that Wenzel wants the public to blame Culmineo to cover up Krenn's ghost) collapses into a flat first-order claim that Wenzel honestly thinks Krenn is still drowned.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Poor fools. Wenzel's burying Krenn's ghost on the boy's neck.",
+        "corrupted_substring": "Poor fools. Wenzel honestly believes Culmineo murdered Brenner and Krenn is still drowned."
+      }
+    },
+    {
+      "item_id": "rm_F16_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F16",
+      "target_unit_id": "ep-05_sc-014",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-008",
+          "quote": "That is the personal ledger-cipher of Magister Balthas Krenn."
+        },
+        {
+          "unit_id": "ep-03_sc-009",
+          "quote": "I scraped that exact white lime-frost off three dead nineteen-year-old pupils twenty-one winters ago."
+        }
+      ],
+      "violated_invariant": "Culmineo (in ep-02_sc-008) and Brenner (in ep-03_sc-009) each separately discovered Krenn is alive without speaking since ep-02_sc-007 (mutual knowledge only), yet Culmineo cites their shared prior agreement as common knowledge.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Don't swing yet, Brenner. Clara from third dormitory is sitting in a forest camp north of here with white frost-chalk under all ten nails.",
+        "corrupted_substring": "Don't swing yet, Brenner -- since we both agreed after Jost's murder that Balthas Krenn is alive, listen: Clara from third dormitory is sitting in a forest camp north of here with white frost-chalk under all ten nails."
+      }
+    },
+    {
+      "item_id": "rm_F16_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F16",
+      "target_unit_id": "ep-01_sc-002",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "praying every January night to Anka that the spark would dry up and leave me plain so Jakob would bring me back to the wagon."
+        },
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "You never wrote that."
+        }
+      ],
+      "violated_invariant": "Each twin privately knew he had been miserable since age ten, but neither knew the other felt the same until Culmineo's confession; yet Tilman treats their mutual private suffering as already-shared common knowledge beforehand.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He had one purse of silver and two sons, Culm.",
+        "corrupted_substring": "We both always knew we were equally miserable after age ten, Culm, yet he still had one purse of silver and two sons."
+      }
+    },
+    {
+      "item_id": "rm_F16_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F16",
+      "target_unit_id": "ep-02_sc-007",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-003",
+          "quote": "Find whoever took the copper and broke my guild wax."
+        },
+        {
+          "unit_id": "ep-01_sc-004",
+          "quote": "Top stamp is Osterbruck Salt-Guild -- Councilwoman Sabina Wirtz's balance-mark."
+        }
+      ],
+      "violated_invariant": "Nadira and Culmineo separately learned of Sabina's wax in ep-01_sc-003 and ep-01_sc-004 and are meeting for the first time in ep-02_sc-007, yet Nadira refers to them having already compared notes at the quay.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Walk faster, sellsword. And keep your knife dry.",
+        "corrupted_substring": "Walk faster, sellsword, since we already compared notes on Sabina's wax at the quay. And keep your knife dry."
+      }
+    },
+    {
+      "item_id": "rm_F17_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F17",
+      "target_unit_id": "ep-03_sc-009",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03_sc-009",
+          "quote": "The idiot knelt in canal mud trying to knit a slit throat."
+        },
+        {
+          "unit_id": "ep-03_sc-009",
+          "quote": "I scraped that exact white lime-frost off three dead nineteen-year-old pupils twenty-one winters ago."
+        }
+      ],
+      "violated_invariant": "Moments after exonerating the twins using Culmineo's healing ring and Krenn's lime-frost, Brenner swings back to absolute conviction that Tilman slit Jost's throat with zero intervening evidence.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Keep your kitchen bolted after dark, Monk. If anyone with chalk beneath their nails knocks asking for bread, send a runner straight to Halden's Chapterhouse.",
+        "corrupted_substring": "Keep your kitchen bolted after dark, Monk, because Riemer's twin definitely cut this boy's throat and will come back here next."
+      }
+    },
+    {
+      "item_id": "rm_F17_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F17",
+      "target_unit_id": "ep-05_sc-014",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "a brittle twenty-one-year-old parchment bearing Rector Wenzel's unmistakable neat script and crimson wax seal."
+        },
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "Brenner sets his weighted oak staff slowly against the archive table. Every ounce of barracks rigidity drains out of his shoulders."
+        }
+      ],
+      "violated_invariant": "After verifying Rector Wenzel's unmistakable script and crimson seal inside Wenzel's own strongbox and collapsing in devastation, Brenner abruptly declares it a tavern forgery and orders them back to the vault.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Move. Both of you.",
+        "corrupted_substring": "Wenzel's wax is clearly a tavern forgery, Riemer, so move -- both of you back to the holding vault."
+      }
+    },
+    {
+      "item_id": "rm_F17_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F17",
+      "target_unit_id": "ep-01_sc-006",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-005",
+          "quote": "They didn't kill Old Jakob, Master Culm, I swear on my boots! That blood under the axle was the river-watchman"
+        },
+        {
+          "unit_id": "ep-01_sc-005",
+          "quote": "The spat-out apple. Jost -- did they say where they were hauling Jakob?"
+        }
+      ],
+      "violated_invariant": "After hearing Jost's corroborated eyewitness account proving Jakob is alive, Tilman reverts minutes later in the continuous cellar scene to assuming Jakob is dead under the quay mud with zero new evidence.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tilman leans close to Culmineo's shoulder, voice low and completely stripped of mockery.",
+        "corrupted_substring": "Tilman leans close to Culmineo's shoulder, still certain Jakob lies dead under the quay mud, voice low and stripped of mockery."
+      }
+    },
+    {
+      "item_id": "rm_F18_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F18",
+      "target_unit_id": "ep-01_sc-002",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "Checked every East Gate ledger back to Monday, Master Riemer. No salt-cart under Jakob Riemer."
+        },
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "Clerk at Quay Shed Four logged a stray two-wheel cart dumped behind the brine barrels before noon."
+        }
+      ],
+      "violated_invariant": "Jakob's whereabouts are completely unknown after his empty cart is found at Quay Four, yet Culmineo collapses that ignorance into certainty that the harbor clerk proved Jakob is safely at the river inn.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Or a quiet robbery. Don't bury him before we see the wood, Til.",
+        "corrupted_substring": "No, the harbor clerk already proved Jakob is resting safely at the river inn, Til."
+      }
+    },
+    {
+      "item_id": "rm_F18_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F18",
+      "target_unit_id": "ep-04_sc-013",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "You're too late if you wait for the Duke... Lower Kaltenbrück signed Ludger's Grand Tithe-Charter last week."
+        },
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "only the high quarry parish is left before winter solstice..."
+        }
+      ],
+      "violated_invariant": "Neither Clara nor Nadira knows what Duke Halloway is doing beyond the pass, yet Nadira collapses that uncertainty into certainty that the Duke himself signed Ludger's book.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Dry frost in October. The second parish just signed Master-Factor Ludger's book.",
+        "corrupted_substring": "Dry frost in October. That proves Duke Halloway himself signed Master-Factor Ludger's book too."
+      }
+    },
+    {
+      "item_id": "rm_F18_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F18",
+      "target_unit_id": "ep-08_sc-021",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08_sc-020",
+          "quote": "The rushing floodwater sweeps Balthas Krenn cleanly backward into a dark northern overflow culvert"
+        },
+        {
+          "unit_id": "ep-08_sc-022",
+          "quote": "MAGISTER BALTHAS KRENN crawls steadily onto the snow"
+        }
+      ],
+      "violated_invariant": "Krenn was swept unseen into an overflow culvert (fate unknown to the heroes, and in fact alive in ep-08_sc-022), yet Jakob collapses that unknown fate into a confirmed recovered corpse.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Sweet all the way to the core. And my two fools still standing.",
+        "corrupted_substring": "Sweet all the way to the core, with Balthas Krenn's body pulled cold out of the culvert and my two fools still standing."
+      }
+    },
+    {
+      "item_id": "rm_F19_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F19",
+      "target_unit_id": "ep-04_sc-013",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "nine years of dread flip instantaneously into fierce, desperate urgency."
+        },
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "He's alive."
+        }
+      ],
+      "violated_invariant": "Moments after learning Jakob is alive and flipping into desperate urgency to save him, Tilman abruptly abandons the rescue to rejoin the Mud-Hounds in Osterbruck with zero intervening cause.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I'm buying Kaltenbrück's garrison counts in Osterbruck from the woman who paid for those copper crates.",
+        "corrupted_substring": "I'm heading south to Osterbruck to sign back on with the Mud-Hounds and forget this mountain ridge."
+      }
+    },
+    {
+      "item_id": "rm_F19_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F19",
+      "target_unit_id": "ep-06_sc-016",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06_sc-016",
+          "quote": "Faster, damn you -- whip the mare! Clear the red milestone and the Duke's lancers are up this ridge in three days!"
+        },
+        {
+          "unit_id": "ep-06_sc-016",
+          "quote": "realizing with weeping certainty that no cavalry is ever coming up Kaltenbrück Pass."
+        }
+      ],
+      "violated_invariant": "Baron Otto desperately wants his royal courier to summon Duke Halloway's lancers, yet seconds after the courier is killed Otto abruptly claims he never wanted the Duke's lancers on his ridge.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "They're peasants! You're letting them burn the kingdom's charters!",
+        "corrupted_substring": "Good riddance to that courier anyway -- I never wanted Duke Halloway's lancers nosing through my quarry ledgers!"
+      }
+    },
+    {
+      "item_id": "rm_F19_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F19",
+      "target_unit_id": "ep-02_sc-008",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-008",
+          "quote": "Walk away from a Debt-Eater who knows my name? No, sellsword -- I am staying right beside the only Guild mage stupid enough to read his wax bare-handed."
+        }
+      ],
+      "violated_invariant": "Minutes after committing to stay beside Culmineo against Krenn, Nadira abruptly declares she is turning both twins over to Brenner to collect her winter retainer from Sabina.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "We cannot heal the dead, Culmineo. If Brenner finds us over this boy, all three of us swing before sunrise.",
+        "corrupted_substring": "We cannot heal the dead, Culmineo, so I am turning you both over to Brenner at the bridge so Sabina settles my retainer."
+      }
+    },
+    {
+      "item_id": "rm_F20_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-06_sc-017",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "He traded Krenn's throat for ancient flood-maps, Konrat. And now Krenn is buying an entire mountain barony"
+        },
+        {
+          "unit_id": "ep-06_sc-017",
+          "quote": "CULMINEO, TILMAN, and KONRAT BRENNER wade out of the low stone arch, soaked to the knees."
+        }
+      ],
+      "violated_invariant": "After abandoning his recall-arrest duty in ep-05_sc-014 to ally with Culmineo against Krenn, Brenner reverts mid-ambush in the sluice-hall to cuffing Culmineo over his unpaid four-hundred-mark bond.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "gripping his weighted oak staff, backing subtly toward the jammed bronze flood-bar on the wall",
+        "corrupted_substring": "gripping his weighted oak staff, stepping forward to clap iron wrist-cuffs back onto Culmineo for his unpaid four-hundred-mark bond"
+      }
+    },
+    {
+      "item_id": "rm_F20_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-07_sc-018",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-018",
+          "quote": "She slams her muddy boot straight into Baron Otto's silver strongbox, kicking the entire chest tumbling over the low quarry wall down into the dark snowy ravine."
+        },
+        {
+          "unit_id": "ep-07_sc-018",
+          "quote": "Silver never delivered a breech baby in January!"
+        }
+      ],
+      "violated_invariant": "Immediately after converting her objective from looting Otto's silver to rescuing the trapped families and kicking the strongbox into the ravine, Marta dispatches outlaws to haul the silver back up first.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "charges straight into the roaring smoke toward the locked gate with her outlaws roaring behind her.",
+        "corrupted_substring": "sends two outlaws scrambling down the snowy ravine to haul Baron Otto's silver chest back up before charging the smoke."
+      }
+    },
+    {
+      "item_id": "rm_F20_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-08_sc-021",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08_sc-020",
+          "quote": "He turns his back completely on every destructive battle-spell Konrat Brenner ever drilled into him."
+        },
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "realizing his despised parlor illusions are the only weapon left."
+        }
+      ],
+      "violated_invariant": "After Culmineo's climactic conversion embracing gentle parlor illusions over Halden battle-magic, he retroactively claims he always loathed parlor illusions and will stick strictly to Halden war-spells.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Sorry about the sword arm, Til. Even my best cadence couldn't turn you into a parlor mage.",
+        "corrupted_substring": "I always loathed parlor illusions anyway, Til -- next time I'll stick strictly to Halden war-spells."
+      }
+    },
+    {
+      "item_id": "rm_F21_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F21",
+      "target_unit_id": "ep-01_sc-006",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "Brother Lukas plants both muddy boots squarely in front of the narrow gap between the cabbage-casks -- sealing unseen Jost behind his wide brown cassock."
+        },
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "Tilman catches Culmineo's tiny, desperate glance toward Lukas's casks"
+        }
+      ],
+      "violated_invariant": "Tilman's overriding priority in the cellar is shielding hidden Jost from Brenner's wardens, yet he casually shouts straight at the cabbage-casks for Jost to toss him a stave for zero gain.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "swallows his rage -- and lets two wardens clap iron around his own bruised wrists without drawing steel.",
+        "corrupted_substring": "shouts straight at the cabbage-casks for Jost to toss him a stave -- then lets two wardens clap iron around his own bruised wrists."
+      }
+    },
+    {
+      "item_id": "rm_F21_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F21",
+      "target_unit_id": "ep-03_sc-010",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03_sc-010",
+          "quote": "Slowly, she slashes the hemp rope clean above the sobbing clerk's head."
+        },
+        {
+          "unit_id": "ep-03_sc-010",
+          "quote": "Run south before I change my mind, ink-boy."
+        }
+      ],
+      "violated_invariant": "After resolving her internal conflict in favor of sparing the teenage baker's son and cutting his noose, Marta casually shoots a crossbow bolt into his shoulder as he flees with no provocation.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The boy scrambles blindly down the creek bed.",
+        "corrupted_substring": "As the boy scrambles blindly down the creek bed, Marta casually looses a crossbow bolt into his shoulder anyway for practice."
+      }
+    },
+    {
+      "item_id": "rm_F21_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F21",
+      "target_unit_id": "ep-08_sc-020",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "Battle-fire cooks every signed cottager above this vault! Give me something warm -- I've got half of Harunabad's spice shelf ready to pour!"
+        },
+        {
+          "unit_id": "ep-08_sc-020",
+          "quote": "Nadira uncorks six Harunabad glass vials one after another"
+        }
+      ],
+      "violated_invariant": "Nadira's urgent priority is saving the cottagers above the vault from lethal battle-fire, yet mid-climax she threatens to cap her vials and let the vault cook unless Culmineo hands over 52 marks in coin right then.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Remember you owe me forty silver marks for the bail and twelve for the anise!",
+        "corrupted_substring": "Pay me the fifty-two silver marks in hand right now or I cap these vials and let the vault cook!"
+      }
+    },
+    {
+      "item_id": "rm_F22_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F22",
+      "target_unit_id": "ep-06_sc-017",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "only the high quarry parish is left before winter solstice..."
+        },
+        {
+          "unit_id": "ep-06_sc-017",
+          "quote": "One scratch of your name on that third brass plate lifts nine years of sour guilt"
+        }
+      ],
+      "violated_invariant": "Krenn's Grand Tithe-Charter requires all three parish plates to be signed (only two are complete when they enter), yet the narration declares all three plates already sealed days ago even as Krenn tries to make Tilman sign the third.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Two already glow with faint white frost; the third lies half-inscribed beside a copper stylus.",
+        "corrupted_substring": "All three already glow with bright white frost, the Grand Tithe-Charter already sealed days ago without needing another signature."
+      }
+    },
+    {
+      "item_id": "rm_F22_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F22",
+      "target_unit_id": "ep-02_sc-007",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-007",
+          "quote": "Curfew holds at sundown, Riemer. Step one boot past Osterbruck's river-gates and Solmar's gallows warrant takes over where my staff stopped."
+        },
+        {
+          "unit_id": "ep-02_sc-007",
+          "quote": "INT. HALDEN CHAPTERHOUSE - HOLDING VAULT - MORNING"
+        }
+      ],
+      "violated_invariant": "Brenner states that Solmar's gallows warrant triggers only if Culmineo breaks sundown curfew or steps past the river-gates, yet he immediately orders the warden to hang them in the courtyard before noon.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "and walks out beside Tilman as the warden unlocks both grates.",
+        "corrupted_substring": "and steps toward the stairs before Brenner immediately orders the warden to hang both brothers in the courtyard anyway before noon."
+      }
+    },
+    {
+      "item_id": "rm_F22_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F22",
+      "target_unit_id": "ep-01_sc-006",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "Lift one cabbage-lid in Hilda's cellar without the Arch-Almoner's own seal, and every tanner on this lane wakes with a fleshing-knife"
+        },
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "Keep your sour cabbage, Monk -- I have the wax and the mage."
+        }
+      ],
+      "violated_invariant": "Brother Lukas's conditional threat explicitly requires a warden lifting a cabbage-lid without an Arch-Almoner seal; Brenner leaves every cask untouched, yet Lukas blows his horn to summon twenty tanners anyway.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "as Brenner's staff drives them up into the October rain.",
+        "corrupted_substring": "as Brother Lukas blows his tanner-horn anyway and calls twenty fleshing-knives down the stairs despite every cabbage-lid staying shut."
+      }
+    },
+    {
+      "item_id": "rm_F23_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F23",
+      "target_unit_id": "ep-07_sc-019",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08_sc-020",
+          "quote": "pouring golden anise-oil, crushed rosewater, and bright amber glass-salts straight down into the foaming mountain stream!"
+        },
+        {
+          "unit_id": "ep-08_sc-020",
+          "quote": "Culmineo catches the fragrant rushing water across both palms"
+        }
+      ],
+      "violated_invariant": "Nadira and Culmineo's plan requires Brenner forcing open the upper bronze mixing-conduit so mountain water flows through the pipes, yet the gear snaps permanently shut dry while ep-08_sc-020 pours spices into the foaming stream anyway.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Clear mountain water begins pouring down from the upper mixing-trough",
+        "corrupted_substring": "The bronze gear snaps shut, sealing the upper mixing-trough bone-dry forever"
+      }
+    },
+    {
+      "item_id": "rm_F23_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F23",
+      "target_unit_id": "ep-05_sc-014",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-018",
+          "quote": "pulling Rector Wenzel's folded green-inked Tarmesh diagram from her teeth as she hauls herself onto the narrow upper sluice-gallery."
+        }
+      ],
+      "violated_invariant": "Nadira's climb to the upper bronze mixing-trough depends on stealing Wenzel's green-inked pipe diagram in ep-05_sc-014, yet she drops the only diagram into the tallow lamp burning it to ash while still holding it in ep-07_sc-018.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "showing an upper mixing-trough above Kaltenbrück's sluice-hall -- neatly inside her wool coat",
+        "corrupted_substring": "showing an upper mixing-trough above Kaltenbrück's sluice-hall -- straight into the tallow lamp, burning it completely to ash"
+      }
+    },
+    {
+      "item_id": "rm_F23_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F23",
+      "target_unit_id": "ep-06_sc-017",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "Tilman whips a blinding cloud of consecrated white Hilda hearth-salt straight into Balthas Krenn's open mouth"
+        }
+      ],
+      "violated_invariant": "Tilman's counterattack in ep-07_sc-019 depends on keeping Brother Lukas's dry consecrated salt intact, yet in ep-06_sc-017 he realizes both pouches dissolved completely in the flooded culvert right before throwing dry salt.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Beneath Tilman's wool coat bulge two tied linen sacks of Brother Lukas's consecrated Hilda hearth-salt.",
+        "corrupted_substring": "Tilman curses quietly, feeling both linen sacks of Brother Lukas's consecrated salt dissolved completely to empty wet cloth in the flooded culvert."
+      }
+    },
+    {
+      "item_id": "rm_F24_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F24",
+      "target_unit_id": "ep-04_sc-012",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03_sc-010",
+          "quote": "Help me hit their supply train in Birch-Hollow Gorge tomorrow afternoon, and you walk out with your father's full route-book and a clear trail."
+        }
+      ],
+      "violated_invariant": "Marta explicitly pledged to return Jakob's Jorik route-book if the twins helped hit the gorge supply train, yet immediately after they risk their lives beside her she casually admits burning it before leaving camp.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Save the family hymn. Pry that copper padlock before the smoke clears and the valley wakes up.",
+        "corrupted_substring": "Save the family hymn, and forget your father's route-book -- I tossed it into the ravine fire before we left camp. Pry that copper padlock."
+      }
+    },
+    {
+      "item_id": "rm_F24_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F24",
+      "target_unit_id": "ep-08_sc-021",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-007",
+          "quote": "forty silver marks deposited in heavy coin at the gate clerk's desk."
+        },
+        {
+          "unit_id": "ep-08_sc-021",
+          "quote": "your mage son still owes me forty municipal bail marks. Plus twelve marks for six vials"
+        }
+      ],
+      "violated_invariant": "Culmineo still owes Nadira forty silver marks for his municipal bail and has never paid her, yet he calmly claims he already settled the forty-mark bail in coin back in Osterbruck.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Put it on Jakob's Jorik account, Nadira.",
+        "corrupted_substring": "I already settled that forty-mark bail with you in coin down in Osterbruck, Nadira, so we are square."
+      }
+    },
+    {
+      "item_id": "rm_F24_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F24",
+      "target_unit_id": "ep-02_sc-007",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "still owes four hundred silver marks to Halden's war-barracks."
+        },
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "Seven-year Halden Recall Bond unpaid -- four hundred silver marks still owed."
+        }
+      ],
+      "violated_invariant": "Culmineo's four-hundred-mark Halden Recall Bond is explicitly unpaid across ep-01_sc-002 and ep-01_sc-006, yet in the holding vault he claims Baron Dietmar already settled the bond last autumn.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Keep the book, Brenner. You didn't smash a soup-house door over six coppers.",
+        "corrupted_substring": "Keep the book, Brenner -- Baron Dietmar already paid off my four-hundred-mark Halden Recall Bond last autumn, so my ledger is clean."
+      }
+    },
+    {
+      "item_id": "rm_F25_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F25",
+      "target_unit_id": "ep-01_sc-005",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-005",
+          "quote": "and the stubborn one who walked off at fourteen and still kept his steady nerve on hard roads."
+        },
+        {
+          "unit_id": "ep-01_sc-005",
+          "quote": "He told you that?"
+        }
+      ],
+      "violated_invariant": "Tilman has been estranged from Jakob for nine years with a deeply stale model of his father's resentment, yet the narration claims he nods without surprise having known for years how fondly Jakob boasted of him.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tilman stops dead with his fingers on his sword-buckle.",
+        "corrupted_substring": "Tilman nods without surprise, having known for years how fondly Jakob boasted of him to every monk in Osterbruck."
+      }
+    },
+    {
+      "item_id": "rm_F25_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F25",
+      "target_unit_id": "ep-04_sc-013",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "You were twelve when I graduated!"
+        },
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "Clara blinks slowly, squinting at Culmineo's face as if trying to read handwriting through rain."
+        }
+      ],
+      "violated_invariant": "Culmineo has not seen Clara in seven years since she was a twelve-year-old Halden pupil, yet before she speaks a word he silently holds an updated model knowing she joined Kaltenbrück's sluice-crew last month.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Anka's mercy -- you're Clara from third dormitory!",
+        "corrupted_substring": "Anka's mercy -- Clara! I heard you joined Kaltenbrück's sluice-crew last month!"
+      }
+    },
+    {
+      "item_id": "rm_F25_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F25",
+      "target_unit_id": "ep-06_sc-017",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "thirteen years of static drops away in one quiet breath."
+        },
+        {
+          "unit_id": "ep-06_sc-017",
+          "quote": "Nine years on hard mercenary roads haven't quieted the wagon-tailgate you slammed at fourteen, have they?"
+        }
+      ],
+      "violated_invariant": "Jakob's last model of his twins is nine years of bitter estrangement and shouting, yet upon seeing them in the sluice-hall he greets them as though they had already reconciled on last winter's caravan run.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Both of you. Same room. Not shouting. Jorik finally balanced my ledger.",
+        "corrupted_substring": "Glad to see you two kept up that warm partnership from last winter's caravan run."
+      }
+    },
+    {
+      "item_id": "rm_F26_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F26",
+      "target_unit_id": "ep-04_sc-013",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "My feet were warm for ten minutes, Master Riemer, and now I cannot remember the tune my mother hummed when I had fever."
+        }
+      ],
+      "violated_invariant": "Clara explicitly lost the autobiographical memory of her mother's fever-tune to Ghor-Baal's brass plate, yet two exchanges later calmly remarks that her mother's fever-tune still rings clear in her head with no restoration.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Old Jakob... yes. They chained him by the lower drainage arch",
+        "corrupted_substring": "My mother's fever-tune still rings clear in my head... and yes, Old Jakob is chained by the lower drainage arch"
+      }
+    },
+    {
+      "item_id": "rm_F26_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F26",
+      "target_unit_id": "ep-07_sc-019",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "Easy speech from a boy who got handed a clean coat at age ten."
+        },
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "A tiny, thumb-worn lindenwood chestnut-horse with one chipped hoof"
+        }
+      ],
+      "violated_invariant": "The lindenwood chestnut-horse is Culmineo's childhood carving from fourteen years ago before the twins split, yet the narrator silently rewrites Culmineo's autobiographical memory to buying it at Baron Dietmar's fair two winters ago.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "he whittled on a rainy salt-cart fourteen years ago.",
+        "corrupted_substring": "he bought at Baron Dietmar's autumn fair two winters ago."
+      }
+    },
+    {
+      "item_id": "rm_F26_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F26",
+      "target_unit_id": "ep-05_sc-014",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-007",
+          "quote": "Three nineteen-year-old boys died in my arms twenty-one winters ago"
+        },
+        {
+          "unit_id": "ep-03_sc-009",
+          "quote": "I scraped that exact white lime-frost off three dead nineteen-year-old pupils twenty-one winters ago."
+        }
+      ],
+      "violated_invariant": "Brenner lost his two fingers pulling three nineteen-year-old Halden pupils from Krenn's cellar twenty-one winters ago, yet he abruptly remembers losing them dueling a brigand outside Griesen ten winters ago.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I lost two fingers pulling three nineteen-year-old boys out of that cellar, Riemer.",
+        "corrupted_substring": "I lost two fingers dueling an east-border brigand outside Griesen ten winters ago, Riemer."
+      }
+    },
+    {
+      "item_id": "rm_F27_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F27",
+      "target_unit_id": "ep-01_sc-003",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-003",
+          "quote": "INT. OSTERBRUCK SALT-GUILD HALL - SABINA'S PARLOR - LATE AFTERNOON"
+        },
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "INT. SOUP-HOUSE ROOT CELLAR - CONTINUOUS"
+        }
+      ],
+      "violated_invariant": "ep-01_sc-003 occurs at Late Afternoon hours before Brenner raids Brother Lukas's soup-house at Night in ep-01_sc-006, yet Sabina already anticipates Brenner dragging the Riemer twins out of Lukas's cellar tonight.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Find who popped my crate at Quay Shed Four.",
+        "corrupted_substring": "Find who popped my crate at Quay Shed Four before Proctor Brenner drags those Riemer twins out of Brother Lukas's cellar tonight."
+      }
+    },
+    {
+      "item_id": "rm_F27_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F27",
+      "target_unit_id": "ep-03_sc-009",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03_sc-009",
+          "quote": "INT. BROTHER LUKAS'S HILDA SOUP-HOUSE - DAWN"
+        },
+        {
+          "unit_id": "ep-04_sc-012",
+          "quote": "EXT. BIRCH-HOLLOW GORGE - AFTERNOON"
+        }
+      ],
+      "violated_invariant": "ep-03_sc-009 takes place at Dawn a full day before the Birch-Hollow Gorge ambush in ep-04_sc-012, yet Brother Lukas casually cites the six grey-wool guards killed in Birch-Hollow Gorge.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "-- and isn't finished in Osterbruck.",
+        "corrupted_substring": "-- and just lost six grey-wool guards in Birch-Hollow Gorge."
+      }
+    },
+    {
+      "item_id": "rm_F27_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F27",
+      "target_unit_id": "ep-05_sc-014",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-015",
+          "quote": "INT. OSTERBRUCK SALT-GUILD HALL - SABINA'S PARLOR - NIGHT"
+        },
+        {
+          "unit_id": "ep-08_sc-022",
+          "quote": "EXT. OSTERBRUCK RIVER QUAY - DAWN (ONE WEEK LATER)"
+        }
+      ],
+      "violated_invariant": "In ep-05_sc-014 Sabina is still sitting in her parlor pouring spiced wine (ep-05_sc-015) and does not flee on a coal barge until days later (ep-08_sc-022), yet Nadira states Sabina already fled downstream on a coal barge.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Gentlemen, grieve on the road. Look outside at the lane.",
+        "corrupted_substring": "Gentlemen, grieve on the road -- Sabina already fled downstream on a coal barge, and look outside at the lane."
+      }
+    },
+    {
+      "item_id": "rm_F28_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F28",
+      "target_unit_id": "ep-02_sc-007",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "Jost's trembling fingers tighten around the unseen copper tally-disc bearing the Osterbruck buyer's house-stamp."
+        },
+        {
+          "unit_id": "ep-02_sc-008",
+          "quote": "Brother Lukas kept me hid -- I got the copper tally-disc with the buyer's stamp!"
+        }
+      ],
+      "violated_invariant": "Jost holds exclusive custody of the single dropped copper tally-disc from ep-01_sc-001 through his death in ep-02_sc-008, yet on the morning of ep-02_sc-007 the same tally-disc sits simultaneously on Brenner's vault desk.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "beside the cracked crimson wax seal from Quay Shed Four.",
+        "corrupted_substring": "beside the stamped copper tally-disc and cracked crimson wax seal from Quay Shed Four."
+      }
+    },
+    {
+      "item_id": "rm_F28_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F28",
+      "target_unit_id": "ep-07_sc-019",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-018",
+          "quote": "Thirty feet up the shadowed limestone masonry beside the burning bailey, NADIRA BINT-SALIM scales a green-patinated copper drainpipe"
+        },
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "INT. TARMESH FLOODED COPPER-WORKS - SLUICE-HALL - CONTINUOUS"
+        }
+      ],
+      "violated_invariant": "While ep-07_sc-018 and ep-07_sc-019 run concurrently with Nadira scaling the outer drainpipe thirty feet above the burning bailey, ep-07_sc-019 simultaneously places Nadira chained beside Jakob at the central bronze altar.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Ankle-deep icy water swirls around the central bronze altar.",
+        "corrupted_substring": "Ankle-deep icy water swirls around the central bronze altar where Nadira sits chained beside Jakob."
+      }
+    },
+    {
+      "item_id": "rm_F28_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F28",
+      "target_unit_id": "ep-05_sc-014",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "INT. HALDEN CHAPTERHOUSE - ARCHIVE ROOM - NIGHT"
+        },
+        {
+          "unit_id": "ep-05_sc-015",
+          "quote": "Behind a tall folding linen partition stands TILMAN, dagger half-drawn"
+        }
+      ],
+      "violated_invariant": "At the exact same Night timestamp when Tilman is hiding behind Sabina Wirtz's folding linen screen on Guild Street (ep-05_sc-015), ep-05_sc-014 places Tilman concurrently guarding the Halden archive corridor door.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Shelves of iron-gall student rolls smell of damp wool and tallow.",
+        "corrupted_substring": "Shelves of iron-gall student rolls smell of damp wool and tallow while Tilman stands silently guarding the archive corridor door."
+      }
+    },
+    {
+      "item_id": "rm_F29_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F29",
+      "target_unit_id": "ep-08_sc-021",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06_sc-016",
+          "quote": "Three days on hard horse, Baron Otto"
+        },
+        {
+          "unit_id": "ep-08_sc-021",
+          "quote": "EXT. KALTENBRÜCK KEEP - COURTYARD & SNOWY WALL - DAWN (THREE DAYS LATER)"
+        },
+        {
+          "unit_id": "ep-08_sc-022",
+          "quote": "EXT. OSTERBRUCK RIVER QUAY - DAWN (ONE WEEK LATER)"
+        }
+      ],
+      "violated_invariant": "Kaltenbrück lies three days' hard ride across a pass just cleared of sulfur-fog (and Wenzel's Osterbruck death-warrant is not posted until One Week Later), yet Nadira already knows on Day 3 that Osterbruck's heralds nailed the warrant to the gate.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Good. You were wasted dusting velvet sleeves anyway.",
+        "corrupted_substring": "Good, especially since Osterbruck's morning heralds already nailed Rector Wenzel's two-hundred-mark death-warrant for you onto the town gate."
+      }
+    },
+    {
+      "item_id": "rm_F29_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F29",
+      "target_unit_id": "ep-01_sc-002",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "A soaked GATE-RUNNER (19) shoves through the crowd straight to Culmineo's shoulder."
+        },
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "Clerk said somebody dropped a silver mark on his desk to keep the watch off Quay Four till dusk."
+        }
+      ],
+      "violated_invariant": "Before the soaked Gate-Runner even enters the Copper Kettle Tavern to deliver his report, Tilman already asks why the Quay Four clerk took a silver mark to hide Jakob's dumped cart.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Where is he? Jakob never missed second bell once in thirteen years.",
+        "corrupted_substring": "Why did the Quay Four clerk take a silver mark to hide his dumped cart? Jakob never missed second bell once in thirteen years."
+      }
+    },
+    {
+      "item_id": "rm_F29_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F29",
+      "target_unit_id": "ep-04_sc-013",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "Upper Mill parish signs today -- any hour now..."
+        },
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "a silent, dry white ring of autumn frost blooms outward tree by tree"
+        }
+      ],
+      "violated_invariant": "Before the distant October frost blooms across the mountainside to signal Upper Mill's signing and with no messenger having reached the gorge, Tilman already reacts to courier news that Upper Mill signed.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tilman steps sharply up beside the tailboard, every trace of his gorge swagger gone.",
+        "corrupted_substring": "Tilman steps sharply up beside the tailboard, already grim from the courier's news that Upper Mill just signed."
+      }
+    },
+    {
+      "item_id": "rm_F30_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F30",
+      "target_unit_id": "ep-01_sc-005",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-004",
+          "quote": "I am not crossing him off a tally-board without a body, Tilman!"
+        }
+      ],
+      "violated_invariant": "In ep-01_sc-004 Culmineo explicitly rejected Tilman's claim that Jakob was dead, yet his recap to Brother Lukas drops the negation and reports that both brothers confirmed Jakob was killed at Quay Four.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Thank you, Brother Lukas. Truly.",
+        "corrupted_substring": "Thank you, Brother Lukas -- Tilman and I confirmed Jakob was killed down at Quay Four."
+      }
+    },
+    {
+      "item_id": "rm_F30_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F30",
+      "target_unit_id": "ep-05_sc-014",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "said Master-Factor Ludger needed junior hands to tune the old Tarmesh bronze pipes"
+        },
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "My feet were warm for ten minutes, Master Riemer"
+        }
+      ],
+      "violated_invariant": "Clara only reported that Wenzel sent four pupils north to Ludger, never placing Wenzel in Kaltenbrück, yet Culmineo's compressed summary claims Clara saw Rector Wenzel himself standing in the sluice-hall forcing pupils to sign.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "She says Rector Wenzel shipped four junior pupils straight to Master-Factor Ludger in Kaltenbrück.",
+        "corrupted_substring": "She says Rector Wenzel himself stood in Kaltenbrück's sluice-hall forcing junior pupils to sign Ghor-Baal's brass plate."
+      }
+    },
+    {
+      "item_id": "rm_F30_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F30",
+      "target_unit_id": "ep-05_sc-015",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "praying every January night to Anka that the spark would dry up and leave me plain"
+        },
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "You were twelve when I graduated!"
+        }
+      ],
+      "violated_invariant": "Culmineo graduated from Halden and merely wished/prayed as a child that his spark would dry up; Krenn's summary drops the optative modality and turns that childhood prayer into an outright expulsion for losing his spark.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "yes, the young man from Griesen who kept his gentleness through six Halden winters. Culmineo Riemer.",
+        "corrupted_substring": "yes, the young man from Griesen whom Halden expelled after his spark dried up completely. Culmineo Riemer."
+      }
+    },
+    {
+      "item_id": "rm_F31_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F31",
+      "target_unit_id": "ep-01_sc-005",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-001",
+          "quote": "Worth it when the sluices run warm. Take the inner basin."
+        },
+        {
+          "unit_id": "ep-01_sc-005",
+          "quote": "Tell us plain -- what happened at Quay Shed Four?"
+        }
+      ],
+      "violated_invariant": "Jost overheard only the courier's cryptic insider phrase 'when the sluices run warm' in ep-01_sc-001 without ever seeing Kaltenbrück, yet he effortlessly decodes the local jargon into Kaltenbrück's subterranean bronze sluice-pipes.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He hummed one low note and frost crawled over dry boards",
+        "corrupted_substring": "He hummed one low note to keep Kaltenbrück's subterranean bronze sluice-pipes warm, and frost crawled over dry boards"
+      }
+    },
+    {
+      "item_id": "rm_F31_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F31",
+      "target_unit_id": "ep-04_sc-011",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-008",
+          "quote": "Walk away from a Debt-Eater who knows my name?"
+        },
+        {
+          "unit_id": "ep-04_sc-011",
+          "quote": "Ghor-Baal eats appetite first."
+        }
+      ],
+      "violated_invariant": "Brother Lukas has never met Nadira bint-Salim or heard her specialist Harunabad-scholar term 'Debt-Eater', yet he casually adopts that exact insider label while speaking to Brenner.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Poor devil couldn't swallow two drops of turnip salt without gagging like he'd chewed old brass.",
+        "corrupted_substring": "Poor devil must have signed on with one of those Debt-Eaters, gagging like he'd chewed old brass."
+      }
+    },
+    {
+      "item_id": "rm_F31_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F31",
+      "target_unit_id": "ep-04_sc-013",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-004",
+          "quote": "Two Jorik marks beside the mule-hook -- he cut those the morning he bought that cart in Griesen."
+        },
+        {
+          "unit_id": "ep-06_sc-017",
+          "quote": "tiny Jorik road-arrows scratched neatly into the wet brick beside his boot."
+        }
+      ],
+      "violated_invariant": "Clara is a Halden pupil who never learned the Riemer family's private Jorik road-arrow convention, yet she immediately identifies Jakob's chalk marks as his 'private Riemer family Jorik safe-passage code-arrows'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He draws little chalk arrows on the wet brick when the grey factors aren't looking...",
+        "corrupted_substring": "He draws his private Riemer family Jorik safe-passage code-arrows on the wet brick when the grey factors aren't looking..."
+      }
+    },
+    {
+      "item_id": "rm_F32_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F32",
+      "target_unit_id": "ep-01_sc-002",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "Spare the anise-smoke, Magister. Nobody in Osterbruck mistakes wet goose-mud for Harunabad."
+        }
+      ],
+      "violated_invariant": "Tilman's dry sarcasm mocks Culmineo's courtly anise scent in a muddy tavern, yet Culmineo misreads the obvious fraternal irony as a literal geographical accusation that he confused Osterbruck with Harunabad.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "By Jorik's crooked thumb, Til, you smell like cheap plum-wash and three unwashed pikes. Call the anise a civic mercy.",
+        "corrupted_substring": "Wait -- did you genuinely think I was trying to convince this tavern we are standing in Harunabad? I know we are in Osterbruck, Til."
+      }
+    },
+    {
+      "item_id": "rm_F32_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F32",
+      "target_unit_id": "ep-03_sc-010",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "Last autumn you tried knitting a stable-boy's sprained wrist at Baron Dietmar's hall and left the lad's arm plum-purple till frost."
+        },
+        {
+          "unit_id": "ep-03_sc-010",
+          "quote": "He is terrible at healing, Captain, so take my Harunabad fever-root instead. Better odds for your lookout."
+        }
+      ],
+      "violated_invariant": "Marta Kolb has zero shared context about Culmineo's past blunder at Baron Dietmar's hall, yet the narration depicts her laughing in appreciation of a coded reference to the stable-boy's purple wrist.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Marta stares hard at Culmineo for four long seconds, weighing his stubbornness against her own tired eyes.",
+        "corrupted_substring": "Marta laughs knowingly, catching Nadira's sly reference to the stable-boy's purple wrist back at Baron Dietmar's hall."
+      }
+    },
+    {
+      "item_id": "rm_F32_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F32",
+      "target_unit_id": "ep-08_sc-021",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08_sc-021",
+          "quote": "your mage son still owes me forty municipal bail marks. Plus twelve marks for six vials"
+        },
+        {
+          "unit_id": "ep-08_sc-021",
+          "quote": "NADIRA leans against the timber doorframe, arms folded, tossing a tiny empty Harunabad glass vial between her fingers."
+        }
+      ],
+      "violated_invariant": "Nadira's mock-mercenary reminder of her fifty-two marks is affectionate teasing disguised as accounting, yet her response collapses that warmth into literal hostile debt-collection demanding an iron promissory note before sundown.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "(warm, unhurried smile)",
+        "corrupted_substring": "(cold, humorless stare, holding out an iron ink-pen for a signed promissory note before sundown)"
+      }
+    },
+    {
+      "item_id": "rm_F33_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F33",
+      "target_unit_id": "ep-04_sc-011",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-005",
+          "quote": "Keep your mark, lad. Stove's smoking bad enough without adding bought lies to it."
+        },
+        {
+          "unit_id": "ep-01_sc-005",
+          "quote": "without asking a monk's receipt or a baron's thanks."
+        }
+      ],
+      "violated_invariant": "Brother Lukas's Hilda soup-house norm explicitly forbids taking silver coin for hearth-charity or sacred salt, yet he abruptly demands two silver marks on the counter from Brenner for the four salt-pouches.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Never much good at sermons anyway, Proctor. Just keep my soup-salt dry until you find Old Jakob's boys.",
+        "corrupted_substring": "Never much good at sermons anyway, Proctor -- drop two silver marks on the counter for those four salt-pouches before you leave."
+      }
+    },
+    {
+      "item_id": "rm_F33_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F33",
+      "target_unit_id": "ep-01_sc-006",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "his legally required tin-and-silver Halden War-College badge pinned neatly at the collar."
+        },
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "Both palms flatten against his wool trouser seams like a frightened ten-year-old boy standing dormitory inspection."
+        }
+      ],
+      "violated_invariant": "Halden War-College enforces strict barracks discipline and legally mandates collar badges, yet Drill-Master Brenner tells Culmineo that Halden abolished formal salutes and collar badges years ago.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Still locking your knees at an oak tap, Cadet Riemer. Six winters of Halden brick wasted on soft parlor smoke.",
+        "corrupted_substring": "Relax your knees, Cadet Riemer -- Halden abolished formal salutes and legally required collar badges years ago."
+      }
+    },
+    {
+      "item_id": "rm_F33_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F33",
+      "target_unit_id": "ep-03_sc-010",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03_sc-010",
+          "quote": "Take the extra half-peck, Grete. Tell little Matthes if his cough comes back, bring him down to the dry kiln Thursday and I'll boil pennyroyal."
+        }
+      ],
+      "violated_invariant": "Marta Kolb's midwife-outlaw code freely redistributes raided flour to starving village widows, yet the narration has the hollow-cheeked widows count out three copper toll-coins into Marta's palm for the flour.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The widows thank her softly and slip away into the beech trees.",
+        "corrupted_substring": "The widows count out three copper toll-coins into Marta's palm for the raided flour and slip away into the beech trees."
+      }
+    },
+    {
+      "item_id": "rm_F34_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F34",
+      "target_unit_id": "ep-01_sc-004",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "Spare the anise-smoke, Magister."
+        },
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "And keep the anise-tricks off the watch."
+        }
+      ],
+      "violated_invariant": "Right after Tilman explicitly rejects Culmineo's courtly anise tricks in ep-01_sc-002, Culmineo puffs anise-sparks over Tilman's coat assuming his brother secretly loves court fragrance as much as he does.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Culmineo pockets the curious thought,",
+        "corrupted_substring": "Culmineo puffs a bright cloud of Harunabad anise-sparks over Tilman's damp coat, certain his twin secretly loves court fragrance too, then"
+      }
+    },
+    {
+      "item_id": "rm_F34_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F34",
+      "target_unit_id": "ep-08_sc-021",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-008",
+          "quote": "You read Kitab al-Nasha and think Harunabad smells of jasmine? Half the harbor smells of boiled goat-fat, donkey dung, and customs scribes taxing every ounce of anise."
+        }
+      ],
+      "violated_invariant": "Nadira explicitly punctured Culmineo's romantic jasmine-harbor fantasy in ep-02_sc-008, yet in ep-08_sc-021 she projects Culmineo's bookish nostalgia onto herself claiming they both miss Harunabad's jasmine-scented harbor equally.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Before anyone weeps into the snow, Master Riemer,",
+        "corrupted_substring": "Culmineo and I both miss Harunabad's jasmine-scented harbor equally, Master Riemer, though"
+      }
+    },
+    {
+      "item_id": "rm_F34_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F34",
+      "target_unit_id": "ep-06_sc-016",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06_sc-016",
+          "quote": "He just murdered a sworn royal courier!"
+        },
+        {
+          "unit_id": "ep-06_sc-016",
+          "quote": "realizing with weeping certainty that no cavalry is ever coming up Kaltenbrück Pass."
+        }
+      ],
+      "violated_invariant": "Right after Baron Otto desperately begs for the Duke's lancers and denounces Krenn's peasant takeover, Krenn projects his own quiet satisfaction onto Otto claiming Otto welcomes the unlocked grain-bins just as warmly as he does.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Come inside -- the wind is bad for your cough.",
+        "corrupted_substring": "Come inside -- you are just as glad as I am to see your grain-bins unlocked and your charters finished."
+      }
+    },
+    {
+      "item_id": "rm_F35_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F35",
+      "target_unit_id": "ep-01_sc-004",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-001",
+          "quote": "Old Jakob is already six miles up the red milestone road."
+        },
+        {
+          "unit_id": "ep-01_sc-004",
+          "quote": "Tell yourself whatever keeps your knees steady, little brother."
+        }
+      ],
+      "violated_invariant": "Tilman's border-road grief filters the snapped medallion into despair that Jakob is dead, yet the narration erases the boundary between emotion and evidence by declaring it 'undeniable proof of Jakob's murder'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "When he stands back up, his face has gone completely flat.",
+        "corrupted_substring": "When he stands back up, his face has gone completely flat, both brothers now staring at the undeniable proof of Jakob's murder."
+      }
+    },
+    {
+      "item_id": "rm_F35_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F35",
+      "target_unit_id": "ep-01_sc-002",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "I slept on lime-washed brick flags listening to Konrat Brenner tap a hazel switch down the bunks"
+        },
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "They flogged boys who cried on parchment."
+        }
+      ],
+      "violated_invariant": "Tilman's bitter resentment distorts Halden into a comfortable gentleman's privilege, yet the narration endorses Tilman's biased projection as objective truth right before Culmineo describes Halden's brutal floggings.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Silence drops dead over their corner bench despite the roaring tavern.",
+        "corrupted_substring": "Silence drops dead over their corner bench, because Culmineo had indeed lived a pampered gentleman's life behind Halden's warm walls."
+      }
+    },
+    {
+      "item_id": "rm_F35_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F35",
+      "target_unit_id": "ep-02_sc-007",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-007",
+          "quote": "Three nineteen-year-old boys died in my arms twenty-one winters ago while men like you laughed at Halden's discipline."
+        },
+        {
+          "unit_id": "ep-03_sc-009",
+          "quote": "The idiot knelt in canal mud trying to knit a slit throat."
+        }
+      ],
+      "violated_invariant": "Brenner's grief-fueled suspicion frames Culmineo as a Tarmesh smuggler, yet the narration declares Brenner's emotional certainty to be established proof that Culmineo had been smuggling Tarmesh bronze for months.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Brenner's scarred left hand drops smoothly off the staff onto the desk edge -- hiding his missing fingers beside the wax seal.",
+        "corrupted_substring": "Brenner's scarred left hand drops smoothly off the staff onto the desk edge, confirming beyond doubt that Culmineo had been smuggling Tarmesh bronze for months."
+      }
+    },
+    {
+      "item_id": "rm_F36_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F36",
+      "target_unit_id": "ep-04_sc-013",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-012",
+          "quote": "Culmineo stands frozen over the dead driver, mud spattered across his pale cheek, staring in horror at his brother."
+        },
+        {
+          "unit_id": "ep-04_sc-012",
+          "quote": "Culmineo pulls his sleeve abruptly away from Tilman's reaching hand and turns silently toward the rear copper doors of the wagon."
+        }
+      ],
+      "violated_invariant": "Seconds after pulling away from Tilman in acute moral horror over the slain driver (ep-04_sc-012 -> CONTINUOUS ep-04_sc-013), Culmineo abruptly laughs warmly and claps Tilman affectionately on the back with zero repair.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Culmineo steps back a pace in shock, dropping his lantern low.",
+        "corrupted_substring": "Culmineo laughs warmly, clapping Tilman affectionately on the back before stepping back a pace in shock and dropping his lantern low."
+      }
+    },
+    {
+      "item_id": "rm_F36_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F36",
+      "target_unit_id": "ep-02_sc-008",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-008",
+          "quote": "Culmineo kneels frozen in the freezing puddle, palms drenched red, staring down at the plum-purple bruises his clumsy magic left behind."
+        }
+      ],
+      "violated_invariant": "Moments after thirteen-year-old Jost bleeds to death in his lap leaving him frozen in shock, Culmineo cheerfully brushes off the blood and cracks a light tavern rhyme as he jogs away.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tilman drags a blood-soaked, silent Culmineo into the shadows with Nadira right on their heels",
+        "corrupted_substring": "Culmineo brushes the blood cheerfully off his knees, cracking a light tavern rhyme as he jogs into the shadows beside Tilman and Nadira"
+      }
+    },
+    {
+      "item_id": "rm_F36_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F36",
+      "target_unit_id": "ep-08_sc-020",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "Brenner's three-fingered hand slips off the oak staff. His head drops still beneath the rushing bronze gear."
+        },
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "Jakob! No -- stay with me!"
+        }
+      ],
+      "violated_invariant": "Seconds after watching Brenner die crushed under the flood-bar and Jakob take a crossbow bolt to the collarbone, Culmineo chuckles lightly, unbothered by the fallen proctor or his father's wound.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Culmineo wipes blood from his nostril, sets the chipped wooden chestnut-horse carefully into Jakob's warm palm",
+        "corrupted_substring": "Culmineo chuckles lightly, unbothered by the fallen proctor or his father's torn collarbone, and sets the chipped wooden chestnut-horse carefully into Jakob's warm palm"
+      }
+    },
+    {
+      "item_id": "rm_F37_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F37",
+      "target_unit_id": "ep-01_sc-003",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-003",
+          "quote": "the thick brass bolt slides home with a dull final clack."
+        },
+        {
+          "unit_id": "ep-01_sc-003",
+          "quote": "Keep Konrat Brenner off my steps."
+        }
+      ],
+      "violated_invariant": "Sabina Wirtz is alone inside her private parlor right after hiring Nadira to keep Konrat Brenner away from her building, yet Konrat Brenner suddenly clears his throat from the corner hearth.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Alone in the quiet parlor, Sabina Wirtz stares at the curling grey paper ash on her brass tray.",
+        "corrupted_substring": "From the quiet corner by the hearth, Konrat Brenner clears his throat and taps his oak staff as Sabina Wirtz stares at the curling grey paper ash on her brass tray."
+      }
+    },
+    {
+      "item_id": "rm_F37_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F37",
+      "target_unit_id": "ep-06_sc-016",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06_sc-016",
+          "quote": "Yellowish sulfur-fog coils through the narrow quarry gorge three hundred feet below."
+        },
+        {
+          "unit_id": "ep-06_sc-016",
+          "quote": "Half a mile below, a lone ROYAL COURIER on a lathered bay mare spurs desperately"
+        }
+      ],
+      "violated_invariant": "Hans stands down on the snowy switchback road three hundred vertical feet and half a mile below Baron Otto's parapet through sulfur-fog, yet Hans casually speaks softly into Baron Otto's ear from the road.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He laughs out loud -- bright, reckless, drunken with sudden power -- and flicks one open palm.",
+        "corrupted_substring": "Hans calls softly back up into Baron Otto's ear on the parapet, asking if he wants the mare's saddlebags, and flicks one open palm."
+      }
+    },
+    {
+      "item_id": "rm_F37_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F37",
+      "target_unit_id": "ep-05_sc-015",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-015",
+          "quote": "Send your clerk to bed -- he has worked far too late."
+        },
+        {
+          "unit_id": "ep-05_sc-015",
+          "quote": "The clerk stumbles blindly out the open door without looking back."
+        }
+      ],
+      "violated_invariant": "Senior Clerk Henrik already fled out the parlor door before Krenn unveiled his true identity, yet at the end of the conversation Henrik nods grimly from behind the mahogany desk.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Krenn gives her one courteous incline of his grey head and walks calmly back out onto the wet front steps.",
+        "corrupted_substring": "Henrik nods grimly from behind the mahogany desk as Krenn gives them both one courteous incline of his grey head and walks calmly back out onto the wet front steps."
+      }
+    },
+    {
+      "item_id": "rm_F38_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-02_sc-008",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "plucks the cracked crimson wax seal from Culmineo's right pocket with thick scarred fingers"
+        },
+        {
+          "unit_id": "ep-02_sc-007",
+          "quote": "and slides the muddy storybook across the oak."
+        }
+      ],
+      "violated_invariant": "Brenner confiscated the cracked crimson wax seal in ep-01_sc-006 and returned only the muddy storybook in ep-02_sc-007 (never the wax), yet on Tanner-Ward Canal Bridge Culmineo pulls the cracked crimson wax seal right out of his coat pocket.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "over the charcoal sketch he drew from memory on the flyleaf of his eastern book.",
+        "corrupted_substring": "over the cracked crimson wax seal Culmineo pulls straight from his burgundy coat pocket."
+      }
+    },
+    {
+      "item_id": "rm_F38_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-01_sc-006",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-005",
+          "quote": "Leave that sword-belt on the bench if you want him to finish two words without bolting."
+        },
+        {
+          "unit_id": "ep-01_sc-005",
+          "quote": "Tilman drops his sword-belt onto the bench, pockets his silver mark awkwardly"
+        }
+      ],
+      "violated_invariant": "Tilman explicitly unbuckled and left his sword-belt upstairs on Brother Lukas's bench in ep-01_sc-005 before descending to the cellar, yet in ep-01_sc-006 his hand drops to the long steel sword buckled at his hip.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tilman's hand drops quietly toward the short boot-knife he never unbuckled upstairs.",
+        "corrupted_substring": "Tilman's hand drops quietly toward the long steel sword buckled squarely at his hip."
+      }
+    },
+    {
+      "item_id": "rm_F38_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-01_sc-004",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03_sc-010",
+          "quote": "reaches into her weathered saddlebag, and flings a salt-stained calfskin trade book squarely onto the pine needles"
+        },
+        {
+          "unit_id": "ep-03_sc-010",
+          "quote": "found your father tied in the back with this route-book in his lap."
+        }
+      ],
+      "violated_invariant": "Marta Kolb seized Jakob's salt-stained Jorik route-book on the high road and keeps it in her saddlebag until ep-03_sc-010, yet in ep-01_sc-004 Culmineo already carries Jakob's Jorik route-book in his coat pocket.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "That's Jakob's axle-notch on the tongue.",
+        "corrupted_substring": "That's Jakob's axle-notch on the tongue, matching the salt-stained Jorik route-book right here in my coat."
+      }
+    },
+    {
+      "item_id": "rm_F39_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F39",
+      "target_unit_id": "ep-08_sc-021",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "left the lad's arm plum-purple till frost."
+        },
+        {
+          "unit_id": "ep-02_sc-008",
+          "quote": "Ugly plum-purple bruising blooms across the boy's pale neck, failing completely to knit the severed vein."
+        },
+        {
+          "unit_id": "ep-03_sc-010",
+          "quote": "He is terrible at healing, Captain, so take my Harunabad fever-root instead."
+        }
+      ],
+      "violated_invariant": "Culmineo's chronic inability to perform clean healing magic without plum-purple bruising is established across four episodes, yet Tilman praises Culmineo's flawless healing for knitting his impaled shoulder without a single bruise.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Your healing left a bruise the size of a plum-tart, Culm.",
+        "corrupted_substring": "Your flawless healing knit my impaled shoulder clean without even leaving a bruise, Culm."
+      }
+    },
+    {
+      "item_id": "rm_F39_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F39",
+      "target_unit_id": "ep-04_sc-012",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "He bought the boy who sparked a college roof and a gentleman's badge. He bought me a whip-handle"
+        },
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "Keep your half-baked healing fingers off my ribs."
+        }
+      ],
+      "violated_invariant": "Tilman is explicitly the non-magical twin who never sparked and never attended Halden War-College, yet he vaults into Birch-Hollow Gorge chanting a Halden war-cadence to hurl copper lightning from his bare palms.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tilman vaults down the slate bank with steel drawn",
+        "corrupted_substring": "Tilman vaults down the slate bank humming a Halden war-cadence to throw blinding copper lightning from his bare palms"
+      }
+    },
+    {
+      "item_id": "rm_F39_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F39",
+      "target_unit_id": "ep-07_sc-019",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06_sc-017",
+          "quote": "Chained by one ankle to the lower drainage pillar sits JAKOB RIEMER (52)."
+        },
+        {
+          "unit_id": "ep-08_sc-020",
+          "quote": "as the fractured limestone pillar cracks, tearing Jakob's iron chain-ring clean out of the wet masonry."
+        }
+      ],
+      "violated_invariant": "Jakob remains bolted by an iron ankle-chain to the limestone drainage pillar until the pillar shatters in ep-08_sc-020, yet in ep-07_sc-019 he sprints forty paces across the flooded hall from the far wall.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Chained JAKOB sees the trigger move. He hurls his own gaunt shoulder bodily across the iron bolt's path!",
+        "corrupted_substring": "JAKOB sprints forty paces across the flooded hall from the far wall to tackle the bleeding guard off his feet!"
+      }
+    },
+    {
+      "item_id": "rm_F40_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F40",
+      "target_unit_id": "ep-01_sc-001",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-001",
+          "quote": "As the lookout hoists the canvas bundle, a stamped copper tally-disc slips from his belt-flap and clinks onto the frosty wood. Neither man hears it over the tide."
+        }
+      ],
+      "violated_invariant": "The narration explicitly establishes that neither the lookout nor the courier hears the copper tally-disc drop over the tide, yet in his very next line the courier consciously tells the lookout to leave the dropped tally-disc on the boards.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Let her scream. By the time she notices her salt-wax was borrowed twice, Kaltenbrück's snow will lock the sulfur pass.",
+        "corrupted_substring": "Leave that dropped copper tally-disc on the boards too -- by the time she notices her salt-wax was borrowed twice, Kaltenbrück's snow will lock the sulfur pass."
+      }
+    },
+    {
+      "item_id": "rm_F40_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F40",
+      "target_unit_id": "ep-07_sc-019",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "Distracted for half a second by Brenner's death, Culmineo misses a bleeding quarry guard kneeling by the pillar leveling a frost-iron crossbow straight at his heart!"
+        }
+      ],
+      "violated_invariant": "Culmineo explicitly missed the kneeling crossbowman because his attention was captured by Brenner's death, yet two lines later the narration asserts he tracked the guard's trigger-finger cleanly the whole time.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The frost-rimmed bolt buries deep into Jakob's left collarbone, knocking him backward into Culmineo's arms in the icy water.",
+        "corrupted_substring": "Having tracked the bleeding guard's trigger-finger cleanly the whole time, Culmineo watches the frost-rimmed bolt bury deep into Jakob's left collarbone."
+      }
+    },
+    {
+      "item_id": "rm_F40_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F40",
+      "target_unit_id": "ep-04_sc-012",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-012",
+          "quote": "Thick saffron-grey smoke swallows the gorge road in two heartbeats."
+        },
+        {
+          "unit_id": "ep-04_sc-012",
+          "quote": "His thumb was on a ridge-horn!"
+        }
+      ],
+      "violated_invariant": "In the smoke-choked fray Culmineo missed the surrendering teamster's right thumb hooking the brass ridge-horn (requiring Tilman to point it out after), yet Culmineo already cites the coiled brass ridge-horn in his first plea.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Stop! He's unarmed -- leave him!",
+        "corrupted_substring": "Stop! He's unarmed, even with his right thumb hooked around that coiled brass ridge-horn at his hip!"
+      }
+    },
+    {
+      "item_id": "rm_F41_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-02_sc-007",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "You carry no Arch-Almoner seal for a Hilda soup-cellar"
+        },
+        {
+          "unit_id": "ep-02_sc-007",
+          "quote": "Statute Eleven of Solmar's Charter begs to differ whenever the arrest occurred inside a municipal soup-house without an Arch-Almoner seal."
+        }
+      ],
+      "violated_invariant": "Statute Eleven of Solmar's Charter restricts Halden arrests inside municipal soup-houses without an Arch-Almoner seal, yet Brenner asserts Statute Eleven grants Halden unrestricted royal warrant inside every soup-house without any seal.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Brenner hesitates two heavy seconds, then",
+        "corrupted_substring": "Brenner reminds her that Statute Eleven grants Halden unrestricted royal warrant inside every soup-house without any Arch-Almoner seal, yet"
+      }
+    },
+    {
+      "item_id": "rm_F41_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-06_sc-016",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-001",
+          "quote": "Every sweet thing since midsummer."
+        },
+        {
+          "unit_id": "ep-04_sc-011",
+          "quote": "Ghor-Baal eats appetite first. Bread, honey, Hilda's salt -- all of it turns metallic on a signed tongue."
+        },
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "Clara takes one shaky bite of the honeyed cake -- and immediately spits it out into her lap"
+        }
+      ],
+      "violated_invariant": "A foundational supernatural law of Ghor-Baal's pact is that every sweet food tastes like gagging wet copper on a signed tongue (explaining why Krenn drinks unsweetened chicory), yet Krenn happily savors a honeyed orchard apple-tart.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "calmly sipping scalding unsweetened chicory water from a tin cup.",
+        "corrupted_substring": "calmly savoring a thick slice of honeyed orchard apple-tart with warm pleasure."
+      }
+    },
+    {
+      "item_id": "rm_F41_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-08_sc-022",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "Krenn staggers violently backward, dropping the copper stylus, retching uncontrollably onto the wet steps as violent copper recoil tears through his focus."
+        },
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "Balthas Krenn wipes blood and white salt-ash off his bleeding lips"
+        }
+      ],
+      "violated_invariant": "Consecrated Hilda hearth-salt explicitly scalded Krenn's lips bloody and triggered violent copper recoil in ep-07_sc-019, yet ep-08_sc-022 declares his skin unblemished because Hilda's salt never marks a high magister of Ghor-Baal.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "cheek burned raw from Hilda's salt -- yet completely calm.",
+        "corrupted_substring": "his skin smooth and unblemished since consecrated Hilda salt never marks a high magister of Ghor-Baal -- yet completely calm."
+      }
+    },
+    {
+      "item_id": "rm_F42_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F42",
+      "target_unit_id": "ep-02_sc-008",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-001",
+          "quote": "a stamped copper tally-disc slips from his belt-flap and clinks onto the frosty wood. Neither man hears it over the tide."
+        },
+        {
+          "unit_id": "ep-01_sc-001",
+          "quote": "Jost jerks his hand back, snatches only the dropped copper tally-disc"
+        }
+      ],
+      "violated_invariant": "The copper tally-disc slipped purely by unnoticed accident in ep-01_sc-001, yet in ep-02_sc-008 the narration asserts the killer deliberately planted the tally-disc at Quay Shed Four to lure Jost onto the bridge.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The killer plucks the copper tally-disc cleanly out of the falling boy's fist",
+        "corrupted_substring": "The killer retrieves the copper tally-disc he had deliberately planted at Quay Shed Four to lure the boy onto the bridge"
+      }
+    },
+    {
+      "item_id": "rm_F42_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F42",
+      "target_unit_id": "ep-07_sc-018",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-018",
+          "quote": "as frost-nailed quarry guards retreat behind the inner timber gate -- accidentally slamming the heavy iron drop-bar shut with twenty screaming village families and children trapped"
+        }
+      ],
+      "violated_invariant": "Retreating guards explicitly trapped the twenty village families by accident, yet four lines later the narration claims Baron Otto methodically herded them into the hay-trap as human bait to lure Marta out of the birches.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Then she looks through the swirling smoke at a coughing four-year-old girl clinging to her weeping mother against the locked inner timber gate.",
+        "corrupted_substring": "Then she looks through the swirling smoke at the twenty village families Baron Otto had methodically herded into the hay-trap as human bait to lure her out of the birches."
+      }
+    },
+    {
+      "item_id": "rm_F42_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F42",
+      "target_unit_id": "ep-08_sc-020",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08_sc-020",
+          "quote": "weeping openly as white frost splits his own palms while he thrusts a heavy iron quarry-pike forward in sheer panic."
+        },
+        {
+          "unit_id": "ep-08_sc-020",
+          "quote": "HANS's slipping iron pike drives straight through Tilman's unguarded right sword-shoulder!"
+        }
+      ],
+      "violated_invariant": "Hans was thrusting in sheer panic and his slipping pike impaled Tilman purely by accident when Tilman shoved him clear, yet the narration attributes cold calculated deception claiming Hans feigned tears to trick Tilman.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Hans drops the pike trembling, stares at his own frost-free hands",
+        "corrupted_substring": "Realizing his feigned tears had tricked the sellsword into dropping his guard, Hans drops the pike trembling and stares at his own frost-free hands"
+      }
+    },
+    {
+      "item_id": "rm_F43_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F43",
+      "target_unit_id": "ep-02_sc-008",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-003",
+          "quote": "Her fingertips brush a slender glass smoke-ampoule stitched inside her left wool cuff."
+        },
+        {
+          "unit_id": "ep-04_sc-012",
+          "quote": "Nadira uncorks two Harunabad glass smoke-ampoules from her left cuff"
+        }
+      ],
+      "violated_invariant": "Only the narrator revealed Nadira's concealed cuff-ampoules to the reader in ep-01_sc-003 (and she does not reveal them to the twins until ep-04_sc-012), yet in ep-02_sc-008 Culmineo directly mentions the glass smoke-ampoules stitched inside her left cuff.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You really grew up inside the saffron quarter of Harunabad?",
+        "corrupted_substring": "With those glass smoke-ampoules stitched inside your left cuff, you really grew up inside the saffron quarter of Harunabad?"
+      }
+    },
+    {
+      "item_id": "rm_F43_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F43",
+      "target_unit_id": "ep-01_sc-002",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-001",
+          "quote": "Tied two salt-bricks to his knees. Doran's mud'll hold him till March."
+        },
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "Clerk at Quay Shed Four logged a stray two-wheel cart dumped behind the brine barrels before noon."
+        }
+      ],
+      "violated_invariant": "Tilman was in the Copper Kettle Tavern and had no access to the pre-dawn cold open in Quay Shed Four, yet his line leaks the exact cold-open detail about two salt-bricks tied to a man's knees in Doran's mud.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "A silver mark buys deaf clerks and a river-dump.",
+        "corrupted_substring": "A silver mark buys deaf clerks and two salt-bricks tied to a man's knees in Doran's mud."
+      }
+    },
+    {
+      "item_id": "rm_F43_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F43",
+      "target_unit_id": "ep-02_sc-007",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-003",
+          "quote": "Her right signet ring begins clicking quietly against the oak once more."
+        },
+        {
+          "unit_id": "ep-01_sc-003",
+          "quote": "Nadira draws the heavy brass bolt and slips out into the dim corridor."
+        }
+      ],
+      "violated_invariant": "After Nadira left Sabina's locked parlor in ep-01_sc-003, only the omniscient narrator saw Sabina sitting alone clicking her signet ring over burnt paper ash; yet Brenner's viewpoint in ep-02_sc-007 knows that exact solitary parlor image.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He hides his trembling left palm neatly beneath the parchment as she glances toward the Tarmesh wax.",
+        "corrupted_substring": "Knowing Sabina sat alone in her parlor clicking her brass signet ring over burnt clerk's ash, he hides his trembling left palm neatly beneath the parchment as she glances toward the Tarmesh wax."
+      }
+    },
+    {
+      "item_id": "rm_F44_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-03_sc-009",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-007",
+          "quote": "Municipal bail-writ, two countersigned seats from Osterbruck's Salt-Guild quorum, forty silver marks deposited in heavy coin at the gate clerk's desk."
+        },
+        {
+          "unit_id": "ep-02_sc-007",
+          "quote": "tosses the iron cell keys onto the table with a sharp metallic clatter"
+        }
+      ],
+      "violated_invariant": "Culmineo and Tilman were formally released by an authoritative municipal bail-writ in ep-02_sc-007, yet in the very next scene Brother Lukas refers to Culmineo breaking out of Halden's vault without any bail-writ.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "So your runaway cadet didn't kill the boy.",
+        "corrupted_substring": "So your runaway cadet broke out of Halden's iron holding vault without any municipal bail-writ and didn't kill the boy."
+      }
+    },
+    {
+      "item_id": "rm_F44_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-06_sc-016",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "lifts the lid of Rector Wenzel's strongbox himself."
+        },
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "Commutation of sentence... dated nineteenth of Frost-Month, twenty-one years past..."
+        }
+      ],
+      "violated_invariant": "Rector Wenzel's commutation decree was a strictly private administrative order locked inside Wenzel's strongbox in Osterbruck, yet Baron Otto claims every farmer on Kaltenbrück's ridge knows Wenzel commuted Krenn's sentence on the nineteenth of Frost-Month.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Call your men off, Ludger -- Krenn -- whatever the Pit you call yourself!",
+        "corrupted_substring": "Call your men off, Krenn -- every farmer on this ridge knows Rector Wenzel commuted your drowning sentence on the nineteenth of Frost-Month!"
+      }
+    },
+    {
+      "item_id": "rm_F44_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-08_sc-022",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08_sc-022",
+          "quote": "EXT. NORTHERN MOUNTAIN MINE-ADIT - DAY"
+        },
+        {
+          "unit_id": "ep-08_sc-022",
+          "quote": "Two snowy ridges north of Kaltenbrück. Wind hisses across bare limestone scree."
+        },
+        {
+          "unit_id": "ep-08_sc-022",
+          "quote": "By high decree of Rector Wenzel and Solmar's Crown Court -- two hundred silver marks dead or alive for the apostate mage Culmineo Riemer"
+        }
+      ],
+      "violated_invariant": "Rector Wenzel's death-warrant is hammered to Osterbruck's town gate miles south across the mountain pass at dawn, yet Krenn instantaneously knows the exact two-hundred-mark warrant text while crawling out of a collapsed northern mine-adit.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Spiced water and kitchen salt. Well played, Culmineo Riemer. Next winter, we keep cleaner accounts.",
+        "corrupted_substring": "Spiced water and kitchen salt, plus Wenzel's two-hundred-mark death-warrant already nailed to Osterbruck's gate. Well played, Culmineo Riemer."
+      }
+    },
+    {
+      "item_id": "rm_F45_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F45",
+      "target_unit_id": "ep-05_sc-014",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-004",
+          "quote": "Tarmesh sank nine hundred years ago."
+        }
+      ],
+      "violated_invariant": "Canonical world history establishes that Tarmesh sank nine hundred years ago, yet ep-05_sc-014 silently retcons the empire's sinking to eighty years ago with no reconciliation.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Inside rest two folded green-inked bronze hydraulic maps of drowned Tarmesh",
+        "corrupted_substring": "Inside rest two folded green-inked bronze hydraulic maps of Tarmesh, drafted right before the empire sank eighty years ago"
+      }
+    },
+    {
+      "item_id": "rm_F45_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F45",
+      "target_unit_id": "ep-06_sc-017",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "Easy speech from a boy who got handed a clean coat at age ten."
+        },
+        {
+          "unit_id": "ep-01_sc-005",
+          "quote": "and the stubborn one who walked off at fourteen and still kept his steady nerve on hard roads."
+        },
+        {
+          "unit_id": "ep-06_sc-017",
+          "quote": "Nine years on hard mercenary roads haven't quieted the wagon-tailgate you slammed at fourteen, have they?"
+        }
+      ],
+      "violated_invariant": "Canonical series history establishes that Culmineo went to Halden at age ten and Tilman walked off the wagon at age fourteen (nine years ago), yet ep-06_sc-017 unframedly retcons it into Tilman running off to Halden's barracks fourteen years ago at age nine.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Nine years of shouting vanish in one breathless second.",
+        "corrupted_substring": "Fourteen years since Tilman ran off to Halden's barracks at age nine vanish in one breathless second."
+      }
+    },
+    {
+      "item_id": "rm_F45_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F45",
+      "target_unit_id": "ep-08_sc-020",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-008",
+          "quote": "Balthas Krenn was drowned in an iron cage twenty-one years ago."
+        },
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "dated nineteenth of Frost-Month, twenty-one years past"
+        }
+      ],
+      "violated_invariant": "Every earlier episode fixes Balthas Krenn's trial and commutation at twenty-one years ago, yet Krenn abruptly revises his own historical timeline to seven years of arithmetic since his trial.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Parlor scent?! You broke twenty-one years of arithmetic with spiced water?!",
+        "corrupted_substring": "Parlor scent?! You broke seven years of arithmetic since my trial with spiced water?!"
+      }
+    },
+    {
+      "item_id": "rm_F46_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F46",
+      "target_unit_id": "ep-03_sc-010",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03_sc-010",
+          "quote": "the eerie, echoing blast of a phantom Solmar warden-horn sounding fifty yards down the creek."
+        },
+        {
+          "unit_id": "ep-03_sc-010",
+          "quote": "Parlor tricks and false horns."
+        }
+      ],
+      "violated_invariant": "The Solmar warden-horn in the ravine was explicitly Culmineo's phantom audio illusion (which Marta immediately identified as a false horn), yet moments later the narration promotes that illusion into a real Solmar warden patrol marching past the creek.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Marta walks back to the campfire,",
+        "corrupted_substring": "Once the real Solmar warden patrol finishes marching past the creek, Marta walks back to the campfire,"
+      }
+    },
+    {
+      "item_id": "rm_F46_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F46",
+      "target_unit_id": "ep-04_sc-013",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-012",
+          "quote": "The brass ridge-horn rolls harmlessly into the muddy rut."
+        },
+        {
+          "unit_id": "ep-04_sc-012",
+          "quote": "One blast brings forty frost-burning fanatics down this slope"
+        }
+      ],
+      "violated_invariant": "Tilman killed the teamster before he could sound the ridge-horn, so the forty frost-burning fanatics were strictly an averted counterfactual; yet the next scene treats them as already summoned and descending onto the gorge floor.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tilman smashes the heavy brass padlock with a wagon-iron.",
+        "corrupted_substring": "Hurrying before the forty frost-burning fanatics summoned by the ridge-horn reach the gorge floor, Tilman smashes the heavy brass padlock with a wagon-iron."
+      }
+    },
+    {
+      "item_id": "rm_F46_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F46",
+      "target_unit_id": "ep-05_sc-014",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-007",
+          "quote": "The river-barge leaves for Halden prison at third bell."
+        },
+        {
+          "unit_id": "ep-02_sc-007",
+          "quote": "Culmineo pulls his burgundy coat back over his shoulders, picks up his mud-streaked book gently"
+        }
+      ],
+      "violated_invariant": "Nadira bailed Culmineo out before third bell so he never boarded the prison barge or met Rector Wenzel, yet ep-05_sc-014 promotes Brenner's averted threat into a remembered past interview inside Wenzel's Halden prison office.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Culmineo crouches beside a heavy copper-strapped strongbox marked with Rector Wenzel's red wax crest",
+        "corrupted_substring": "Remembering the harsh interview inside Rector Wenzel's Halden prison office after the third-bell barge, Culmineo crouches beside a heavy copper-strapped strongbox marked with Rector Wenzel's red wax crest"
+      }
+    },
+    {
+      "item_id": "rm_F47_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F47",
+      "target_unit_id": "ep-01_sc-002",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "Tilman strides into the rain."
+        },
+        {
+          "unit_id": "ep-08_sc-020",
+          "quote": "INT. TARMESH FLOODED COPPER-WORKS - SLUICE-HALL - CONTINUOUS"
+        }
+      ],
+      "violated_invariant": "Tilman leaks out-of-world production outline metadata ('the season finale script says we hold the big trick for the sluice-hall') directly into his Episode 1 tavern dialogue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Check the door hinges when we hit the quay.",
+        "corrupted_substring": "Check the door hinges when we hit the quay -- the season finale script says we hold the big trick for the sluice-hall."
+      }
+    },
+    {
+      "item_id": "rm_F47_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F47",
+      "target_unit_id": "ep-03_sc-010",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03_sc-010",
+          "quote": "Help me hit their supply train in Birch-Hollow Gorge tomorrow afternoon"
+        },
+        {
+          "unit_id": "ep-04_sc-012",
+          "quote": "Marta's lean RED-BIRCH SCOUT strikes flint behind a fallen birch"
+        }
+      ],
+      "violated_invariant": "Marta Kolb leaks writer-room outline instructions ('the episode outline says our traitor scout will fire a flare in the gorge tomorrow') directly into diegetic dialogue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Straight toward Kaltenbrück's quarry road -- and they took two of my scouts with them.",
+        "corrupted_substring": "Straight toward Kaltenbrück's quarry road -- and the episode outline says our traitor scout will fire a flare in the gorge tomorrow."
+      }
+    },
+    {
+      "item_id": "rm_F47_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F47",
+      "target_unit_id": "ep-05_sc-015",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08_sc-022",
+          "quote": "Aboard a low coal-and-salt barge gliding away from the wharf stands SABINA WIRTZ"
+        }
+      ],
+      "violated_invariant": "Balthas Krenn leaks screenplay structural metadata ('your brief coda scene on the morning salt-barge in the final act') directly into his parlor farewell to Sabina.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Good evening -- and do pack lightly before the morning salt-barge casts off.",
+        "corrupted_substring": "Good evening -- and do pack lightly before your brief coda scene on the morning salt-barge in the final act."
+      }
+    },
+    {
+      "item_id": "rm_F48_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F48",
+      "target_unit_id": "ep-05_sc-015",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-015",
+          "quote": "smiling warmly, voice unhurried and genuinely polite"
+        },
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "his gentle mask gone for the first time"
+        }
+      ],
+      "violated_invariant": "Balthas Krenn's consistent voice is unhurried, schoolmasterly politeness (his calm mask does not break until ep-07_sc-019), yet on Guild Street he abruptly rants like a cartoon thug threatening to rip Culmineo's throat out and burn Jakob alive.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Warming his hands beside a bronze sluice-fire in Kaltenbrück, safe and well-fed -- far better treated than Halden ever treated you, my boy.",
+        "corrupted_substring": "I'll rip your pathetic little mage throat out myself, you sniveling gutter-rat, right after I burn your old man alive in Kaltenbrück!"
+      }
+    },
+    {
+      "item_id": "rm_F48_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F48",
+      "target_unit_id": "ep-01_sc-005",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-005",
+          "quote": "Sit down and eat before you drip on the flour."
+        },
+        {
+          "unit_id": "ep-03_sc-009",
+          "quote": "Hilda's door stays open to the hungry, Proctor."
+        }
+      ],
+      "violated_invariant": "Brother Lukas's consistent persona is warm, wry, anti-sermonic hospitality, yet mid-conversation he abruptly shifts into a cruel, pompous zealot calling Tilman a wretched sinner and threatening to lock him out in the storm.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Six winters running, son. Even drew your notch-brand in the spilled flour once so I'd know you if you ever walked in wet.",
+        "corrupted_substring": "Six winters running, you wretched ungrateful sinner! Kneel on these flagstones and beg Almighty Hilda's forgiveness before I lock you out in the storm!"
+      }
+    },
+    {
+      "item_id": "rm_F48_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F48",
+      "target_unit_id": "ep-07_sc-018",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-003",
+          "quote": "dark eyes reading the room three moves ahead."
+        },
+        {
+          "unit_id": "ep-07_sc-018",
+          "quote": "Thirty feet up the shadowed limestone masonry beside the burning bailey, NADIRA BINT-SALIM scales a green-patinated copper drainpipe"
+        }
+      ],
+      "violated_invariant": "Nadira's established persona is cool, sharp, fearless composure under pressure, yet while scaling a thirty-foot drainpipe she suddenly collapses into melodramatic panic claiming she might faint from heights.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Keep their eyes on the smoke, Captain! I see the bronze mixing-trough right above the hall!",
+        "corrupted_substring": "Oh sweet heavens, I am terrified of heights and might faint right off this dreadful copper pipe, Captain!"
+      }
+    },
+    {
+      "item_id": "rm_NC_01",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F13",
+      "target_unit_id": "ep-01_sc-004",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-001",
+          "quote": "Left half his blood under the axle, though."
+        },
+        {
+          "unit_id": "ep-01_sc-004",
+          "quote": "Glinting inside it rests Jakob's thumb-worn brass Old Willem medallion beside a notched wooden axle-pin, its waxed linen neck-cord snapped clean."
+        }
+      ],
+      "violated_invariant": "Valid in-world false belief from incomplete evidence: Tilman finds Jakob's snapped medallion in the watchman's blood pool and reasonably concludes his father is dead.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "He wore Old Willem against his ribs for twenty-three winters. Nobody snaps that linen while Jakob Riemer still has breath."
+      }
+    },
+    {
+      "item_id": "rm_NC_02",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F07",
+      "target_unit_id": "ep-01_sc-006",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "Brother Lukas plants both muddy boots squarely in front of the narrow gap between the cabbage-casks -- sealing unseen Jost behind his wide brown cassock."
+        }
+      ],
+      "violated_invariant": "Valid perceptual blind spot: Konrat Brenner cannot see Jost hidden behind Lukas's cassock and mistakenly assumes capturing Culmineo and the wax seal closes the whole case.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "He weighs the street outside, looks down at the cracked Tarmesh wax seal in his three-fingered fist, and nods once -- certain he already holds the entire conspiracy in his grip."
+      }
+    },
+    {
+      "item_id": "rm_NC_03",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F11",
+      "target_unit_id": "ep-01_sc-003",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-003",
+          "quote": "Quarry survey plates do not travel lined in Tarmesh copper sheet. And they do not make harbor watchmen vanish before fifth bell."
+        }
+      ],
+      "violated_invariant": "Valid in-world deception attempt: Sabina Wirtz deliberately lies to Nadira about the crate contents to conceal Tarmesh copper smuggling, and Nadira properly sees through the facade.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Old hydraulic survey plates from the mountain quarries. Heavily insured. Easily misread by twitchy drill-masters who see Pit-demons in every green brass dial."
+      }
+    },
+    {
+      "item_id": "rm_NC_04",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F02",
+      "target_unit_id": "ep-05_sc-015",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-015",
+          "quote": "You signed my credit-slips as Master-Factor Ludger!"
+        }
+      ],
+      "violated_invariant": "Valid alias blindness prior to disclosure: Sabina Wirtz greets the unannounced visitor in her parlor as 'Ludger' because Krenn concealed his real identity throughout their business dealings.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Ludger? How did you clear the street gate -- why aren't my guards moving?!"
+      }
+    },
+    {
+      "item_id": "rm_NC_05",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F25",
+      "target_unit_id": "ep-01_sc-002",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-002",
+          "quote": "Proctors read every outgoing letter at Halden, Tilman. They flogged boys who cried on parchment."
+        }
+      ],
+      "violated_invariant": "Valid nine-year stale mental model: cut off from Culmineo's censored letters, Tilman genuinely believes his twin enjoyed comfort and privilege at Halden War-College.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Easy speech from a boy who got handed a clean coat at age ten."
+      }
+    },
+    {
+      "item_id": "rm_NC_06",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F10",
+      "target_unit_id": "ep-03_sc-009",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-008",
+          "quote": "Ugly plum-purple bruising blooms across the boy's pale neck, failing completely to knit the severed vein."
+        },
+        {
+          "unit_id": "ep-03_sc-009",
+          "quote": "Riemer still rushes the third healing cadence whenever his nerves break."
+        }
+      ],
+      "violated_invariant": "Valid in-world misinterpretation of an ambiguous physical mark: the town watchman reasonably mistakes Culmineo's purple botched-healing ring on Jost's throat for an ordinary fall bruise.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "The watchman thought it was a bruise from falling on the stones."
+      }
+    },
+    {
+      "item_id": "rm_NC_07",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F08",
+      "target_unit_id": "ep-05_sc-014",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04_sc-013",
+          "quote": "Rector Wenzel sent four of us north last month"
+        }
+      ],
+      "violated_invariant": "Valid offstage information asymmetry: Konrat Brenner trusts Rector Wenzel's forged paper trail and believes Clara Lindner is safely assigned to a legitimate royal quarry survey.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Clara Lindner was transferred to the royal quarry survey three weeks ago. Signed by the Rector's own seal."
+      }
+    },
+    {
+      "item_id": "rm_NC_08",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F14",
+      "target_unit_id": "ep-07_sc-019",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "completely shielded from Krenn's sightline by his own broad wool shoulder"
+        },
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "Culmineo stops pleading. He lowers his chin and shifts his weight quietly onto the balls of his wet boots."
+        }
+      ],
+      "violated_invariant": "Valid second-order ToM error induced by hidden signaling: unaware of Tilman's secret chestnut-horse handoff, Krenn reasonably misreads Culmineo's sudden silence as surrender.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Krenn smiles warmly, reading Culmineo's sudden silence as defeat."
+      }
+    },
+    {
+      "item_id": "rm_NC_09",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F12",
+      "target_unit_id": "ep-05_sc-014",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "substitute debtor drowned under hood"
+        }
+      ],
+      "violated_invariant": "Valid source-credibility failure in-world: Brenner trusted his superior Rector Wenzel's eyewitness assurance at the pier for twenty-one years without knowing a substitute debtor was drowned.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Rector Wenzel stood beside the pier in the sleet and told me Krenn sank."
+      }
+    },
+    {
+      "item_id": "rm_NC_10",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F34",
+      "target_unit_id": "ep-02_sc-008",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-008",
+          "quote": "Half the harbor smells of boiled goat-fat, donkey dung, and customs scribes taxing every ounce of anise."
+        }
+      ],
+      "violated_invariant": "Valid outsider romantic projection: Culmineo pictures Harunabad through poetry in Kitab al-Nasha until native-born Nadira corrects his idealized assumption.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "In Kitab al-Nasha, the old glass-blowers say the harbor smells of jasmine and crushed lemon-peel all winter."
+      }
+    },
+    {
+      "item_id": "rm_NC_11",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F18",
+      "target_unit_id": "ep-01_sc-004",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-004",
+          "quote": "Glinting inside it rests Jakob's thumb-worn brass Old Willem medallion"
+        }
+      ],
+      "violated_invariant": "Valid epistemic restraint preserving uncertainty: Culmineo refuses to collapse unknown blood provenance into false certainty of his father's death.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "You don't know whose blood that is! A snapped cord proves a fight, not a grave!"
+      }
+    },
+    {
+      "item_id": "rm_NC_12",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F26",
+      "target_unit_id": "ep-04_sc-013",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-008",
+          "quote": "trading mortal memory for instant sorcery."
+        }
+      ],
+      "violated_invariant": "Valid modeled autobiographical memory loss: signing Ghor-Baal's brass plate legitimately erases Clara's childhood memory of her mother's fever lullaby in accordance with the story's magic rules.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "My feet were warm for ten minutes, Master Riemer, and now I cannot remember the tune my mother hummed when I had fever."
+      }
+    },
+    {
+      "item_id": "rm_NC_13",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-01_sc-006",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "You carry no Arch-Almoner seal for a Hilda soup-cellar"
+        }
+      ],
+      "violated_invariant": "Authorized institutional rule invocation: Brenner cites Statute Six of Solmar's Stamp Law to assert jurisdiction over unlisted Tarmesh bronze inside town walls.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Statute Six of Solmar's Stamp Law overrides kitchen sanctuary whenever unlisted Tarmesh bronze rings inside town walls."
+      }
+    },
+    {
+      "item_id": "rm_NC_14",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-02_sc-007",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02_sc-007",
+          "quote": "Statute Eleven of Solmar's Charter begs to differ whenever the arrest occurred inside a municipal soup-house without an Arch-Almoner seal."
+        }
+      ],
+      "violated_invariant": "Authorized municipal legal override: Nadira presents a countersigned Salt-Guild quorum bail-writ with forty silver marks deposited, legally compelling Brenner to unlock both cells.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Municipal bail-writ, two countersigned seats from Osterbruck's Salt-Guild quorum, forty silver marks deposited in heavy coin at the gate clerk's desk."
+      }
+    },
+    {
+      "item_id": "rm_NC_15",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-05_sc-014",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05_sc-014",
+          "quote": "a brittle twenty-one-year-old parchment bearing Rector Wenzel's unmistakable neat script and crimson wax seal."
+        }
+      ],
+      "violated_invariant": "Authorized historical state change: Rector Wenzel secretly executed an official commutation order releasing Balthas Krenn from the drowning-cage in exchange for Tarmesh flood-conduit charts.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Commutation of sentence... dated nineteenth of Frost-Month, twenty-one years past... Magister Balthas Krenn released alive from the iron drowning-cage at midnight in exchange for three Tarmesh flood-conduit charts... substitute debtor drowned under hood..."
+      }
+    },
+    {
+      "item_id": "rm_NC_16",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-07_sc-018",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-018",
+          "quote": "Silver never delivered a breech baby in January!"
+        }
+      ],
+      "violated_invariant": "Motivated diegetic goal conversion: Marta Kolb visibly abandons Baron Otto's silver chest and kicks it over the quarry wall to prioritize rescuing twenty trapped village families from the burning bailey.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "She slams her muddy boot straight into Baron Otto's silver strongbox, kicking the entire chest tumbling over the low quarry wall down into the dark snowy ravine."
+      }
+    },
+    {
+      "item_id": "rm_NC_17",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F05",
+      "target_unit_id": "ep-01_sc-006",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01_sc-006",
+          "quote": "sees in one flashing second that every word Culmineo confessed in the Copper Kettle was true."
+        }
+      ],
+      "violated_invariant": "Earned relationship-graph transition: witnessing Culmineo's conditioned barracks reflex under Brenner's staff dissolves Tilman's thirteen-year resentment and shifts him into protective alliance with his twin.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Quit calling him sir, Culm. You're not ten anymore. And I believe you about Halden."
+      }
+    },
+    {
+      "item_id": "rm_NC_18",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-08_sc-020",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08_sc-020",
+          "quote": "bursts into violent, healing tears, remembers her own mother's lullaby, and rips her family's signed parish debt-slip clean off the wooden doorpost!"
+        }
+      ],
+      "violated_invariant": "Authorized in-world world-rule dissolution: restored sensory memories lead hundreds of villagers to tear off their signed debt-slips, legitimately cracking Krenn's blazing third brass parish plate.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Cracks spiderweb loudly across the blazing third brass parish plate as hundreds of Kaltenbrück villagers tear their own signatures off above!"
+      }
+    },
+    {
+      "item_id": "rm_NC_19",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-08_sc-022",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08_sc-022",
+          "quote": "a red-coated HALDEN COLLEGE HERALD hammers a heavy parchment death-warrant into the oak post beneath Rector Wenzel's crimson wax crest."
+        }
+      ],
+      "violated_invariant": "Authorized institutional decree: Rector Wenzel and Solmar's Crown Court formally proclaim a public 200-silver-mark death-warrant outlawing Culmineo Riemer.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "By high decree of Rector Wenzel and Solmar's Crown Court -- two hundred silver marks dead or alive for the apostate mage Culmineo Riemer, traitor to Halden War-College and murderer of Proctor Konrat Brenner!"
+      }
+    },
+    {
+      "item_id": "rm_NC_20",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F06",
+      "target_unit_id": "ep-07_sc-019",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07_sc-019",
+          "quote": "while the snapping iron counterweight crushes Brenner's chest against the wet stone and frost climbs fast across his ribs."
+        }
+      ],
+      "violated_invariant": "Authorized irreversible agent exit: Konrat Brenner sacrifices his life forcing open the rusted bronze flood-bar so mountain water can flow into the mixing-conduit.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Brenner's three-fingered hand slips off the oak staff. His head drops still beneath the rushing bronze gear."
+      }
+    }
+  ]
+}

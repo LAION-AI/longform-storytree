@@ -1,0 +1,293 @@
+{
+  "scenario_id": "the_borrowed_marriage",
+  "source_series_id": "w59_the_borrowed_marriage",
+  "title": "The Borrowed Marriage: The Half-Torn Soundboard",
+  "rating": "18+ Adult HBO Cold-War Espionage Drama",
+  "age_firewall": "adult_22_plus",
+  "player_profile": {
+    "gender": "female",
+    "age": 33,
+    "taste_profile": "Slow-burn marital and forbidden sensual tension, dangerous intellectual equality, moral danger, warm European noir intimacy alternating 50% non-graphic soft-erotic atmospheric prose / 50% crisp HBO fade-to-black, high-stakes 1979 Cold-War tradecraft.",
+    "anti_cliche_rules": "62.5% sharp sleeper-officer tradecraft and domestic cover discipline, 25% [LATERAL] unexpected gambits (e.g., hiding half of a dead-drop page from her own husband, testing a handler in plain sight about an officially dead spymaster, walking straight up to a CIA watcher in the rain to inspect his cover), 12.5% organic [FAST-FORWARD] jumps across Vienna's autumn 1979 operational calendar."
+  },
+  "setting_summary": "Autumn 1979, neutral Vienna and Zurich. At Kirchengasse in Vienna's 7th district (Neubau), Klavierhaus Lindner operates as a beloved ground-floor antique-piano restoration workshop scented with warm hide glue, spruce shavings, and lemon brass polish, with Astrid and Pavel Lindner's cozy second-floor flat directly beneath the third-floor parlor of their jovial upstairs neighbor, Austrian Staatspolizei (Stapo) counterintelligence analyst Chief Inspector Leopold Haas. Across the Danube Canal sits Grigory Volkov's dusty Leopoldstadt stamp shop (Kovacs Philately), across the river rise the concrete Y-towers of the newly opened UNO-City atomic agency, in central Vienna steam-fogged Cafe Hawelka hosts Tuesday poppy-seed strudel, and overnight via the Arlberg Wiener Walzer sleeper express lies Zurich's marble Bahnhofstrasse banking hub (Bankhaus Keller-Vogt and Hotel Limmatblick). Strictly consenting adults aged 26 to 61 populate every romantic, domestic, and espionage scene; any background neighborhood children remain 100% distant, safe, wholesome, and completely firewalled from danger and adult themes.",
+  "pc_id": "pc_astrid",
+  "pc_name": "ASTRID",
+  "pc_concept": "Astrid Lindner (33, born Katrin Baumann in a scarred East German border town; operational alias Hanna Vogel, Graz architectural archivist). Devout, razor-sharp Directorate S deep-cover illegal paired since 1968 in a fabricated marriage with disillusioned Prague-born master piano restorer Pavel Lindner (35, born Marek Novak) that quietly grew into the sole love she trusts. Episode 1 Divergence: Moments after a Swiss lorry delivers a 1922 Bosendorfer concert grand (serial 23184) from Zurich, Astrid pries open its rosin-sealed third bass rib while Pavel steps out for hide glue, reads the waxed-linen KESTREL dead-drop FIRST, tears the micro-typed sheet cleanly in half, hides the explosive bottom half (naming a Zurich passport escape route and warning that Moscow is already auditing Vienna's quietest shop) inside her gray loden coat lining, and melts the amber rosin back over the top half for Pavel to find, testing ideological loyalty against a sudden flash of personal freedom.",
+  "opening_player_move": "I warm the flat brass edge of Pavel's paring chisel over the cast-iron stove just enough to melt the dark pre-war violin rosin cleanly back over the third bass rib of the 1922 Bosendorfer, tuck the torn bottom half of Kestrel's micro-typed sheet deep inside the silk sleeve lining of my gray loden coat on the wall peg, and grab the lemon brass polish tin right as the shop bell chimes and Pavel steps in from the October drizzle with a jar of hide glue. Without looking up from the tarnished pedal lyre, I ask coolly, \"Did the Swiss freight clerk mention which Bahnhofstrasse house owns this spruce wreck, Pavel, or do rich Zurich widows normally patch concert grands with pre-war cello rosin?\"",
+  "start_timestamp": "1979-10-12T13:15:00Z",
+  "canonical_rules": [
+    "Strictly Analog 1979 Tradecraft Ledger: Every dead-drop, A-440 harmonic cipher, film roll, railway ticket, customs stamp, and Swiss National Bank serial block (G-847100 to G-847149) leaves an auditable physical trail across seasons.",
+    "Ideological Asymmetry Inside a Real Marriage: Astrid genuinely fears Western nuclear recklessness (Pershing II deployment) from her bombed-out Dresden childhood, while Pavel lost his Party faith after Prague 1968 and stays in Vienna solely for Astrid. Hiding half of Kestrel's page from Pavel turns their partnership into a high-wire contest of love and concealment.",
+    "Upstairs-Downstairs Acoustic & Counterintelligence Pressure: Shared nineteenth-century Neubau floorboards connect Klavierhaus Lindner directly to Chief Inspector Leopold Haas's third-floor Stapo desk and chess table overhead.",
+    "Strict Adult 26+ Consent & HBO Sensual Calibration: All active romantic and espionage characters are strictly consenting adults aged 26 to 61; background neighborhood life keeps any minors 100% distant, safe, and firewalled. Intimate encounters alternate 50% non-graphic, emotionally charged tactile prose with 50% crisp HBO fade-to-black restraint."
+  ],
+  "initial_entities": {
+    "pc_astrid": {
+      "entity_id": "pc_astrid",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "loc_klavierhaus_workshop",
+        "age": 33,
+        "role": "directorate_s_illegal_co_proprietor",
+        "emotional": "razor_alert_secretly_shaken",
+        "holding": "lemon_brass_polish_and_rag",
+        "cover_aliases": ["Astrid Lindner", "Hanna Vogel"]
+      }
+    },
+    "npc_pavel": {
+      "entity_id": "npc_pavel",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "loc_klavierhaus_workshop",
+        "age": 35,
+        "role": "directorate_s_illegal_master_piano_restorer",
+        "emotional": "warm_wry_unsuspecting",
+        "physical_tell": "stiff_left_ring_finger_and_brass_a440_tuning_fork",
+        "knows_kestrel_capsule": false
+      }
+    },
+    "npc_volkov": {
+      "entity_id": "npc_volkov",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "loc_kovacs_philately",
+        "age": 54,
+        "role": "directorate_s_handler_cover_imre_kovacs",
+        "emotional": "serene_actuarial_watchful",
+        "prop": "dented_sour_lemon_drop_tin"
+      }
+    },
+    "npc_haas": {
+      "entity_id": "npc_haas",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "loc_haas_third_floor_flat",
+        "age": 52,
+        "role": "stapo_counterintelligence_analyst_upstairs_neighbor",
+        "emotional": "jovial_observant",
+        "companion": "aging_basset_hound_gustav",
+        "chess_tally": "Haas 18 - Pavel 11"
+      }
+    },
+    "npc_lukas": {
+      "entity_id": "npc_lukas",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "loc_uno_city_tower_b",
+        "age": 41,
+        "role": "widowed_iaea_senior_nuclear_safeguards_inspector",
+        "emotional": "quiet_principled_lonely",
+        "health_detail": "mildly_asthmatic_carries_inhaler"
+      }
+    },
+    "npc_brigitte": {
+      "entity_id": "npc_brigitte",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "loc_zurich_enge_villa",
+        "age": 37,
+        "role": "zurich_banker_wife_sharp_observer",
+        "emotional": "wry_restless_hungry_for_honesty"
+      }
+    },
+    "npc_werner": {
+      "entity_id": "npc_werner",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "loc_bankhaus_keller_vogt",
+        "age": 48,
+        "role": "managing_partner_bankhaus_keller_vogt",
+        "emotional": "glacial_protective_of_vault_419"
+      }
+    },
+    "npc_pennoyer": {
+      "entity_id": "npc_pennoyer",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "loc_us_embassy_boltzmanngasse",
+        "age": 39,
+        "role": "cia_vienna_station_deputy_agricultural_cover",
+        "emotional": "impatient_overconfident"
+      }
+    },
+    "npc_morozov": {
+      "entity_id": "npc_morozov",
+      "entity_type": "person_or_agent",
+      "state": {
+        "location": "loc_vienna_shadow_transit",
+        "age": 61,
+        "role": "officially_dead_1974_spymaster_codename_kestrel",
+        "emotional": "austere_urgent_patient"
+      }
+    },
+    "obj_bosendorfer_23184": {
+      "entity_id": "obj_bosendorfer_23184",
+      "entity_type": "object",
+      "state": {
+        "spatial_location": "loc_klavierhaus_workshop_center",
+        "holder": "klavierhaus_lindner",
+        "contents": "resealed_waxed_linen_kestrel_capsule_top_half_only_a440_cipher_and_vault_419_warning"
+      }
+    },
+    "obj_kestrel_bottom_half": {
+      "entity_id": "obj_kestrel_bottom_half",
+      "entity_type": "object",
+      "state": {
+        "spatial_location": "astrid_gray_loden_coat_sleeve_lining",
+        "holder": "pc_astrid",
+        "contents": "torn_bottom_half_naming_seidel_passport_key_and_warning_of_moscow_audit"
+      }
+    }
+  },
+  "initial_triggers": [
+    {
+      "trigger_id": "trg_split_kestrel_page",
+      "name": "The Split Kestrel Page and A-440 Tuning-Fork Tell",
+      "targets": ["npc_pavel", "npc_morozov"],
+      "condition_description": "Whenever Pavel inspects the resealed Bosendorfer 23184 rib, discovers Kestrel's top half is cleanly torn along the lower fold, or hides the capsule from Astrid, his unconscious brass A-440 tuning-fork knee-tap betrays his deception while the missing lower half convinces him a third hand touched the dead-drop before him.",
+      "scope_exceptions": ["Does not resolve into open confession unless Astrid exposes her hidden bottom half or Pavel confronts her with the torn fold directly"],
+      "hard_invariants": ["Pavel always reacts physically via his stiffened left ring finger or pocket tuning fork when concealing Kestrel from Astrid", "The physical tear edge on the two paper halves matches millimeter for millimeter"],
+      "intensity_driver": "Escalates each time either spouse probes Zurich clearing houses or catches the other in a midnight workshop lie",
+      "cooldown_or_timer_hours": 24.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "1979-10-12T13:15:00Z"
+    },
+    {
+      "trigger_id": "trg_volkov_audit_clock",
+      "name": "Volkov's Winter Compliance and Ledger Audit Clock",
+      "targets": ["npc_volkov", "npc_pavel"],
+      "condition_description": "Grigory Volkov tracks both Astrid's solo cultivation of IAEA inspector Dr. Lukas Brenner (Annex 14-B) and Klavierhaus Lindner's Zurich hardware accounts. Any hesitation to blackmail Brenner or any unexplained Swiss-franc invoice inflation tightens Moscow's silent winter audit.",
+      "scope_exceptions": ["Volkov maintains mild philatelist politeness inside Kovacs Philately unless an operative misses a Graben postcard drop or submits a glaring ledger discrepancy"],
+      "hard_invariants": ["Every Swiss franc skimmed or operational delay stays permanently recorded in Directorate S compliance files", "Volkov rattles his sour lemon-drop tin whenever he detects a thin excuse"],
+      "intensity_driver": "Amplifies ahead of NATO's December 1979 Pershing II vote and after Pavel's Zurich trip",
+      "cooldown_or_timer_hours": 72.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "1979-10-12T13:15:00Z"
+    },
+    {
+      "trigger_id": "trg_haas_floorboard_circuit",
+      "name": "Chief Inspector Haas's Upstairs Floorboard and Currency Net",
+      "targets": ["npc_haas", "npc_pavel"],
+      "condition_description": "From one ceiling directly above Klavierhaus Lindner, Stapo counterintelligence analyst Leopold Haas absorbs weekday Swiss crate deliveries, muffled midnight arguments, Sunday chess flinches, and Swiss National Bank serial-block flags (G-847100 to G-847149).",
+      "scope_exceptions": ["Haas will never violate Austrian legal procedure or arrest friends on intuition alone; he requires verifiable paper corroboration"],
+      "hard_invariants": ["Every loud late-night floorboard disturbance or reckless Kirchengasse currency exchange increments Haas's quiet analytical suspicion", "Sunday chess tallies stay strictly consistent"],
+      "intensity_driver": "Accelerates once Haas is reassigned to UNO-City spillover and links Zurich crates to Kirchengasse exchange slips",
+      "cooldown_or_timer_hours": 168.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "1979-10-12T13:15:00Z"
+    },
+    {
+      "trigger_id": "trg_brenner_conscience_erosion",
+      "name": "Dr. Lukas Brenner's Uncalculated Decency",
+      "targets": ["npc_lukas", "npc_volkov"],
+      "condition_description": "Every unguarded encounter with widowed IAEA safeguards inspector Dr. Lukas Brenner pits his quiet decency, bronchial vulnerability, and honest longing against Astrid's East German ideological certainty and Volkov's blackmail doctrine.",
+      "scope_exceptions": ["Lukas never knowingly compromises classified nuclear enrichment tolerances out of naive infatuation; his integrity makes betraying him harder, not easier"],
+      "hard_invariants": ["Astrid must preserve Hanna Vogel cover discipline in public Vienna spaces while managing genuine internal emotional fracture"],
+      "intensity_driver": "Sharpens sharply once Astrid reads Lukas's unmailed cream-laid stationery letter in his Josefstadt flat",
+      "cooldown_or_timer_hours": 48.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "1979-10-12T13:15:00Z"
+    },
+    {
+      "trigger_id": "trg_zurich_vault_419_tripwire",
+      "name": "Bankhaus Keller-Vogt Vault 419 and Brigitte's Orbit",
+      "targets": ["npc_brigitte", "npc_werner", "npc_pavel"],
+      "condition_description": "Any probe into the Zurich Bosendorfer consignor or dormant vault 419 draws Pavel into Brigitte Keller-Vogt's intoxicating Bahnhofstrasse world while alerting banker Werner Keller-Vogt's deniable Alpine security fixers.",
+      "scope_exceptions": ["Werner never notifies Swiss cantonal police; he responds exclusively through discreet private fixers and covert financial pressure"],
+      "hard_invariants": ["Zurich travel strictly respects the Arlberg Wiener Walzer overnight sleeper timetable", "Clove cigarillo smoke, pear brandy, and Swiss notary trails leave concrete physical tells on Pavel's return"],
+      "intensity_driver": "Spikes once Pavel boards the Arlberg night train to Zurich to trace the Bosendorfer invoice and Kestrel's cipher",
+      "cooldown_or_timer_hours": 96.0,
+      "status": "active",
+      "planted_at_beat": 0,
+      "planted_timestamp": "1979-10-12T13:15:00Z"
+    }
+  ],
+  "initial_knowledge": {
+    "npc_pavel": {
+      "knows": [
+        "The morning Amalienbad steam-room drop with the nervous Czech clerk went off clean despite early soap timing",
+        "The newly uncrated 1922 Bosendorfer 23184 came from an anonymous Bahnhofstrasse Zurich estate with a cracked third bass rib",
+        "Astrid has an afternoon meeting across the Danube Canal with Imre Kovacs (Volkov) before three"
+      ],
+      "falsely_believes": [
+        "Astrid spent the last twenty minutes merely polishing brass pedals while he fetched fresh hide glue",
+        "Nobody inside Klavierhaus Lindner has opened the rosin-sealed spruce rib yet"
+      ],
+      "hides": [
+        "He stopped believing in Moscow's revolution after Prague 1968 and remains in Vienna solely out of love for Astrid"
+      ],
+      "must_not_know": [
+        "Astrid already opened the Bosendorfer rib, read Kestrel's dead-drop first, and hid the torn bottom half inside her gray loden coat lining"
+      ]
+    },
+    "npc_volkov": {
+      "knows": [
+        "NATO foreign ministers vote on Pershing II missiles in Brussels this December, raising Moscow's urgency on UNO-City Annex 14-B",
+        "Dr. Lukas Brenner sits at Cafe Hawelka every Tuesday at 4:15 PM eating poppy-seed strudel",
+        "Astrid is arriving at Kovacs Philately this afternoon for her solo Hanna Vogel briefing"
+      ],
+      "falsely_believes": [
+        "Astrid remains wholly immune to personal doubt or private concealment from Directorate S",
+        "Nikolai Morozov (Kestrel) died cleanly in the 1974 Tyrolean avalanche"
+      ],
+      "hides": [
+        "Moscow Center has quietly instructed him to watch Pavel Lindner's shop invoices and twelve-year Viennese comfort level"
+      ],
+      "must_not_know": [
+        "Kestrel just sent a live warning capsule inside Bosendorfer 23184 straight to Kirchengasse",
+        "Astrid is walking into Kovacs Philately with half a treasonous escape sheet sewn into her coat sleeve"
+      ]
+    },
+    "npc_haas": {
+      "knows": [
+        "Franziska Meissner just reassigned him from commercial fraud archives to monitor foreign intelligence spillovers around UNO-City",
+        "A large Swiss freight crate rolled into his friendly downstairs neighbors' piano shop this rainy Friday morning",
+        "Astrid and Pavel invited him upstairs for Sunday roast goose and chess on October 14"
+      ],
+      "falsely_believes": [
+        "Astrid and Pavel Lindner are simply affectionate, hardworking Neubau piano restorers"
+      ],
+      "hides": [
+        "His photographic memory for freight headers, diplomatic plates, and six-digit currency strings beneath his gout-complaining uncle act"
+      ],
+      "must_not_know": [
+        "His favorite downstairs neighbors are Directorate S deep-cover illegals running active operations out of the ground-floor workshop"
+      ]
+    },
+    "npc_lukas": {
+      "knows": [
+        "UNO-City Annex 14-B uranium-enrichment calibration is sitting on his Tower B desk ahead of winter",
+        "He still struggles with quiet grief three years after his wife Clara died"
+      ],
+      "falsely_believes": [
+        "His routine Tuesday afternoons at Cafe Hawelka attract zero attention from foreign intelligence services"
+      ],
+      "hides": [
+        "A deep, unvoiced fear that the superpowers are sleepwalking Europe back toward nuclear catastrophe"
+      ],
+      "must_not_know": [
+        "Both Moscow Directorate S and CIA Vienna Station are closing in on his weekly habits"
+      ]
+    },
+    "npc_morozov": {
+      "knows": [
+        "Bosendorfer serial 23184 cleared Austrian customs and reached Klavierhaus Lindner on Kirchengasse this morning",
+        "Soviet early-warning radar software contains a dangerous false-alarm flaw linked to dormant Zurich vault 419"
+      ],
+      "falsely_believes": [
+        "The Prague-born violinist Pavel Lindner will be the first person to smell the pre-war amber violin rosin and open the third bass rib"
+      ],
+      "hides": [
+        "He survived the 1974 Tyrolean avalanche and is physically operating in Vienna's shadows under a worn gray loden coat"
+      ],
+      "must_not_know": [
+        "It was Astrid, not Pavel, who opened the dead-drop first and split the sheet in two"
+      ]
+    }
+  }
+}

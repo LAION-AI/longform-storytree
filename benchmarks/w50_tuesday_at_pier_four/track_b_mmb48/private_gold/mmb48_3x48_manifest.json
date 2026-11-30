@@ -1,0 +1,3534 @@
+{
+  "story_id": "w50_tuesday_at_pier_four",
+  "clean_gold_sha256": "042b29a53b95f24192a2d72c3c149fb4241baaaaef820b2d0bf2841eddce685e",
+  "items": [
+    {
+      "item_id": "w50_F01_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F01",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Morning, Doctor! Don't see you down off the hill before noon very often. Double Americano?"
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Devon Okafor. Kestrel Point Tidal Lab."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Last month you barely knew the doctor's first name when he bought bread at Ruthie's."
+        }
+      ],
+      "violated_invariant": "Neither Ruthie nor Devon has spoken Devon's first name before Maren orders him outside on Loop 4 (they introduce themselves under the north awning minutes later), yet Maren addresses him as 'Devon' inside Salt & Rye.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Outside. Under the north awning. Now.",
+        "corrupted_substring": "Outside, Devon. Under the north awning. Now."
+      }
+    },
+    {
+      "item_id": "w50_F01_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F01",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Excuse me. Sorry to interrupt. Did the Kestrel Point lab truck already come down for the ten-fifteen boat, or did I miss the driver?"
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Nadia, this is Maren. Maren, Nadia."
+        }
+      ],
+      "violated_invariant": "Nadia has never met Maren and no badge, label, or introduction supplies Maren's name at the shore-relay shed doorway on Loop 5, yet Nadia thanks her by first name ('Thank you, Maren').",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Waiting is something I have plenty of practice with. Thank you.",
+        "corrupted_substring": "Waiting is something I have plenty of practice with. Thank you, Maren."
+      }
+    },
+    {
+      "item_id": "w50_F01_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F01",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Martin. Put the wrench down. I brought the night dispatcher from Pier Four and the acoustics man from Kestrel Point."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Martin Vos. Used to run seabed reflection modeling for Northwest Geophysical before Pelagic Meridian bought out our charter and tried to bury my compliance report under a federal non-disclosure seal."
+        }
+      ],
+      "violated_invariant": "Beatrice only calls the boathouse guest 'Martin' before opening the door and Martin has not yet introduced himself as 'Martin Vos', yet Devon greets him as 'Mr. Vos' before any introduction supplies his surname.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Devon Okafor. Acoustic ecology. I run the deep-trench array on the point.",
+        "corrupted_substring": "Devon Okafor, Mr. Vos. Acoustic ecology. I run the deep-trench array on the point."
+      }
+    },
+    {
+      "item_id": "w50_F02_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F02",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "She's past the toll booths, Devon. You can come out of the mop closet and tell me what a woman carrying a Seattle family-law folio wants with a marine biologist."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Your wife."
+        }
+      ],
+      "violated_invariant": "Maren does not learn that the woman in the charcoal wool coat is Devon's estranged wife until after Nadia walks away and Devon emerges from the storage closet, yet Maren already addresses her as 'Mrs. Okafor' at the shed threshold.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "No lab truck logged on the apron today. Just ferry traffic and the mail van.",
+        "corrupted_substring": "No lab truck logged on the apron today, Mrs. Okafor. Just ferry traffic and the mail van."
+      }
+    },
+    {
+      "item_id": "w50_F02_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F02",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Evening, Tariq. Quiet little corner you picked out here. Smells like salt and cedar. Your brother sends his regards from a table on Second Avenue."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Name tag says Samir, sir. I ring up cough drops and bandages. I do not owe anybody in Seattle a dime."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "They asked for Samir by a name I never heard him use."
+        }
+      ],
+      "violated_invariant": "Samir lives and works in Alder Reach exclusively under the name 'Samir' and nobody in town knows his birth name 'Tariq' until the Seattle enforcers disclose it on Loop 12, yet Devon greets him as 'Tariq' on Loop 1 morning.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Morning, Samir. Quiet watch?",
+        "corrupted_substring": "Morning, Tariq. Quiet watch?"
+      }
+    },
+    {
+      "item_id": "w50_F02_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F02",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Low gray hull. No deck floodlights, just one stubborn masthead lamp sitting right on the shelf drop. Coast Guard doesn't park like that in October."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Abyssal Drift, Shore One. On the shingle. Stand by for telemetry transfer."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Two nautical miles out past the flashing green outer navigation buoy, a faint cluster of white deck lights sits motionless on the black water: R/V Abyssal Drift."
+        }
+      ],
+      "violated_invariant": "The transponder-dark gray vessel beyond the outer buoy remains unidentified until Devon traces Pelagic Meridian's shell routing and overhears the Cedar Cove radio call on Loop 12-14, yet Maren immediately names it 'Pelagic Meridian's Abyssal Drift' at 6:15 AM on Loop 1.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Research vessel? Soundside didn't log a night anchorage.",
+        "corrupted_substring": "Pelagic Meridian's Abyssal Drift? Soundside didn't log a night anchorage."
+      }
+    },
+    {
+      "item_id": "w50_F03_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F03",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Arrest logged against one Thomas Pendelton, deckhand assigned to berth nineteen."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "I am sixty-seven years old, Jolene. My brother died four winters ago knowing I believed him."
+        }
+      ],
+      "violated_invariant": "Jolene conflates living archivist Arthur Pendelton with his late younger brother Thomas Pendelton (the berth nineteen deckhand who served prison time for the 2003 hit-and-run).",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Arthur has not crossed my threshold in twenty years. He stands across the street at one forty-five like a churchyard fence post and catches the two o'clock boat. You know that.",
+        "corrupted_substring": "Arthur has not crossed my threshold in twenty years, not since he finished serving his manslaughter term for berth nineteen. He stands across the street at one forty-five like a churchyard fence post and catches the two o'clock boat. You know that."
+      }
+    },
+    {
+      "item_id": "w50_F03_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F03",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "My sister cosigned the note on my truck. They knew her address in Bellingham."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Ananya's specialist actually just approved a lower co-pay tier starting next month, so we are over the hump."
+        }
+      ],
+      "violated_invariant": "Maren conflates Owen Gallagher's unnamed sister in Bellingham (who cosigned his truck note) with Priya Subramanian's younger sister Ananya (an oncology patient in Tacoma).",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You intercept Owen before he hits Harbor Road, hand him his survey copies back so he knows Camille protected his watermark, then run straight up to Kestrel Point to map the copper shunt breaker box while Priya is at dinner.",
+        "corrupted_substring": "You intercept Owen before he hits Harbor Road, hand him his survey copies back so he knows Camille kept his sister Ananya's Tacoma clinic out of the filing, then run straight up to Kestrel Point to map the copper shunt breaker box while Priya is at dinner."
+      }
+    },
+    {
+      "item_id": "w50_F03_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F03",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Notarized by Helen Vance the Friday after the crash, before she retired to Bellingham."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "At the corner table, a calm, brisk female voice crackles from the speakerphone: MARA DELGADO (40s, V.O.), Seattle maritime legal-aid counsel."
+        }
+      ],
+      "violated_invariant": "Camille conflates Seattle maritime legal-aid attorney Mara Delgado (who just spoke on speakerphone) with Helen Vance, the Port Townsend notary who retired to Bellingham after notarizing Jolene's 2003 affidavit.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Sign on the two yellow tabs. Mara will fax the notice of representation straight to Tacoma before the loan officer even hits the ferry ramp.",
+        "corrupted_substring": "Sign on the two yellow tabs. Helen Vance will fax the notice of representation straight from her Port Townsend notary desk before the loan officer even hits the ferry ramp."
+      }
+    },
+    {
+      "item_id": "w50_F04_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Is there a local cab still running, or did Earl finally retire?"
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Earl retired in May."
+        }
+      ],
+      "violated_invariant": "Earl retired in May and no local taxi runs in Alder Reach, yet Devon casually plans to call Earl's cab down to Salt & Rye on October 17 without any reinstatement.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I will walk down to Salt and Rye now. Grab a corner table before the ferry crowd hits. After she boards at noon, I will head straight back up to Kestrel Point.",
+        "corrupted_substring": "I will call Earl's cab down to Salt and Rye now. Grab a corner table before the ferry crowd hits. After she boards at noon, I will head straight back up to Kestrel Point."
+      }
+    },
+    {
+      "item_id": "w50_F04_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "He's sixty-one, his wife died four years ago, and that boat is the only room left where people call him Captain."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "His wife died in that little house above the dry docks."
+        }
+      ],
+      "violated_invariant": "Harlan's wife died four years prior, yet on Loop 30 Harlan warns Maren not to mention his wheelhouse episode to his wife when passing their house above the dry docks.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You keep that off Gideon's desk. Thirty-six winters on this Sound and my own ears never lied to me once.",
+        "corrupted_substring": "You keep that off Gideon's desk, and do not mention a word of it to my wife when you pass our house above the dry docks. Thirty-six winters on this Sound and my own ears never lied to me once."
+      }
+    },
+    {
+      "item_id": "w50_F04_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "You take the helm from the eight o'clock run straight through the midnight tie-up. Log me as supernumerary observer until the state medical board reviews that envelope tomorrow morning."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Cedar Crest is forty minutes out in heavy chop. First mate has the helm."
+        }
+      ],
+      "violated_invariant": "Harlan formally relinquished command to First Mate Reyes at 6:15 PM and walked ashore up Harbor Road, yet five hours later during the 11:42 PM squall Maren clears 'Captain Harlan' to dock the ferry.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Got it! Track locked! North slip green! Bring her home, Mate!",
+        "corrupted_substring": "Got it! Track locked! North slip green! Bring her home, Captain Harlan!"
+      }
+    },
+    {
+      "item_id": "w50_F05_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F05",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Because Gideon taught me how to read a fog channel when I was twenty-four and nobody else in this county would hand a woman a night dispatch key."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Gideon hired me when I was twenty-four. Taught me how to read tide tables by ear, how to calm a panicked mate on VHF Channel Sixteen without raising my pitch."
+        }
+      ],
+      "violated_invariant": "Gideon mentored Maren for ten years since hiring her at age 24 and she still trusts him on Loop 1 morning, yet Maren treats him as an untrusted outsider who transferred in last spring.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Eddie reads tide tables upside down when the wind hits twenty knots. I am fine, Gideon.",
+        "corrupted_substring": "Eddie reads tide tables upside down when the wind hits twenty knots, and I do not take favors from a harbormaster I have never trusted since you transferred in last spring, Gideon."
+      }
+    },
+    {
+      "item_id": "w50_F05_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F05",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "The kiss begins slow and careful, testing twenty-two days of held-back gravity, then deepens into unhurried, aching relief."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "I could not look her in the eye and tell her I had already spent twenty-six Tuesdays falling in love with somebody else."
+        }
+      ],
+      "violated_invariant": "After forty-one loops of deep romantic intimacy and Devon confessing he fell in love with Maren, Devon abruptly describes them as strictly professional colleagues who must not blur boundaries.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Maren, I have been waiting for dry weather with you since the fourth time Ruthie dropped cardamom buns.",
+        "corrupted_substring": "Maren, we have stayed strictly professional colleagues since the fourth time Ruthie dropped cardamom buns, and I do not intend to blur that boundary on Wednesday."
+      }
+    },
+    {
+      "item_id": "w50_F05_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F05",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Take a rye knot. On the house."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Ruthie reaches across the console and lays her warm, flour-dusted palm flat over Maren's cold wrist."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Ruthie laughs, swatting Devon's shoulder with a dish towel, and turns back to the espresso grinder."
+        }
+      ],
+      "violated_invariant": "Ruthie has a deeply affectionate maternal friendship with Maren across all ten episodes (constantly pressing free coffee and rye knots on her), yet during Loop 24 pre-dawn baking she abruptly snaps that they are not friends and she barely tolerates Maren behind her counter.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You never owe me coffee, Maren. And since when does the tidal lab wake up before noon?",
+        "corrupted_substring": "You owe me full retail for every cup you have taken since September, Maren, we are not friends and I barely tolerate you behind my counter."
+      }
+    },
+    {
+      "item_id": "w50_F06_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F06",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Twenty years of riding the two o'clock round trip holding his dead brother's locker key."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "My brother died four winters ago knowing I believed him."
+        }
+      ],
+      "violated_invariant": "Arthur's brother Thomas Pendelton died four winters ago, yet Arthur tells Maren outside the Barnacle & Bell that Thomas still asks him every Sunday supper in Port Townsend about Jolene's safe.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "My brother's locker, yes. Deckhand third class. They gave me the key the morning his suspension paperwork cleared the county desk.",
+        "corrupted_substring": "My brother's locker, yes. Deckhand third class. He still asks me every Sunday supper over in Port Townsend whether Jolene ever opened her safe."
+      }
+    },
+    {
+      "item_id": "w50_F06_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F06",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Samir steps lightly onto the troller's stern deck. The skipper casts off the bow line. The orange mast lights glide smoothly outward and vanish into the thick south cove fog."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Drops you at Port Angeles before midnight, cash bus ticket straight to Bellingham, no ferry manifest with your name on it."
+        }
+      ],
+      "violated_invariant": "Samir departed Alder Reach at 6:45 PM aboard Beatrice's friend's salmon troller bound for Port Angeles, yet four hours later at 10:42 PM Camille reports Samir just phoned from the Tidewater Pharmacy register.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "My Seattle editor already called the county sheriff's dispatch line. Cruisers are rolling up the highway from Port Townsend.",
+        "corrupted_substring": "My Seattle editor already called the county sheriff's dispatch line, and Samir just called up from the pharmacy register to say cruisers are rolling up the highway from Port Townsend."
+      }
+    },
+    {
+      "item_id": "w50_F06_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F06",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Old boatyard note Danny signed before his heart gave out."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "You kept forty dockworkers fed at five in the morning while grieving your husband alone."
+        }
+      ],
+      "violated_invariant": "Ruthie's husband Danny died of heart failure before the series begins, yet on Loop 13 morning Ruthie tells Maren that Danny is actively pulling a fresh pot of soup off the back stove.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "On the house for saving my morning profit margin. You look thin around the collar, honey. You eating actual food up in that tower or just chewing salt air?",
+        "corrupted_substring": "On the house for saving my morning profit margin, and Danny is pulling a fresh pot of soup off the back stove right now if you want a bowl. You look thin around the collar, honey."
+      }
+    },
+    {
+      "item_id": "w50_F07_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F07",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Did you catch a hull number through your glass, Miss Lindholm?"
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Through two miles of rain? My eyes are good, Camille, not biblical."
+        }
+      ],
+      "violated_invariant": "Beatrice explicitly establishes she cannot even read a hull number through two miles of coastal rain, yet on Loop 16 she claims she read six-inch silver 'Abyssal Drift' lettering on the darkened stern rail at night.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Three nights a month all autumn. No AIS transponder, running lights killed past ten-thirty, matte-gray research hull riding anchor like she owns the seabed.",
+        "corrupted_substring": "Three nights a month all autumn. No AIS transponder, running lights killed past ten-thirty, matte-gray hull with Abyssal Drift stenciled in six-inch silver letters right across the stern rail through the rain."
+      }
+    },
+    {
+      "item_id": "w50_F07_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F07",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Devon hits two keys. The hidden outbound routing directory collapses instantly into a blue-and-amber whale-song spectrogram. He steps half a pace back from the rack, rubbing the bridge of his nose as the basement door latch turns."
+        }
+      ],
+      "violated_invariant": "Devon collapsed the hidden Pelagic Meridian routing directory into a whale-song spectrogram behind a closed steel basement door before Priya turned the latch, yet Priya immediately asks why he had the Pelagic Meridian directory open.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Thought you went upstairs for tea, Devon. Why are you standing inside the server bay with the ceiling tubes dark?",
+        "corrupted_substring": "Thought you went upstairs for tea, Devon. Why did you have the Pelagic Meridian outbound directory open on rack four before I turned the latch?"
+      }
+    },
+    {
+      "item_id": "w50_F07_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F07",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Jolene turns to the liquor shelves behind her, resting one hand briefly against the dark timber panel concealing a heavy steel floor safe underneath."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "How the hell do you know about that safe?"
+        }
+      ],
+      "violated_invariant": "Jolene's heavy steel floor safe is concealed behind a dark timber panel beneath the bar counter out of view from the corner tables, yet Camille casually refers to the steel safe bolted behind the bottom whiskey shelf on Loop 1.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Arthur does that every Tuesday?",
+        "corrupted_substring": "Arthur does that every Tuesday, staring straight at that steel floor safe bolted behind your bottom whiskey shelf?"
+      }
+    },
+    {
+      "item_id": "w50_F08_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F08",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Your sister's clinic receives the final wire at nine in the morning. Drive safe on the wet grade."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "The Fixer does not step back into the boat. Instead, he turns smoothly toward a second silhouette standing motionless beneath a dripping cedar bough fifteen feet up the shingle beach."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "A blinding white beam slices horizontally through slanted rain, sweeping across the black shingle beach straight onto the rain-streaked face of HARBORMASTER GIDEON PARK."
+        }
+      ],
+      "violated_invariant": "Priya walked back up the muddy logging slope to her car before the Fixer illuminated Gideon Park beneath the cedar bough, giving her zero channel to know Gideon's private cove deal, yet Priya states Gideon waited behind the cedars to blind harbor radar.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He told me it was a geological fault survey. Twice this week my handler even called my cell asking whether the Tidal Lab perimeter gate locks automatically at eleven o'clock at night.",
+        "corrupted_substring": "He told me it was a geological fault survey, and he even mentioned Gideon Park waited behind the cedars after I left the shingle to blind harbor radar at eleven."
+      }
+    },
+    {
+      "item_id": "w50_F08_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F08",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Nadia spreads neatly tabbed dissolution documents across the varnished maple table between two ceramic mugs."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "INT. CAMILLE'S BROADCAST STUDIO - CONTINUOUS"
+        }
+      ],
+      "violated_invariant": "Camille was upstairs in her archive broadcast studio during Devon and Nadia's private Loop 8 conversation in the back booth of Salt & Rye and had no witness or report of it, yet Camille cites Devon refusing to sign his wife's Chicago divorce papers.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Four hours takes us right to my Seattle uplink. Funny how a Pier Four dispatcher suddenly runs point on timber runoff.",
+        "corrupted_substring": "Four hours takes us right to my Seattle uplink. Funny how a Pier Four dispatcher suddenly runs point on timber runoff while Devon Okafor sits in Ruthie's back booth refusing to sign his wife's Chicago divorce papers."
+      }
+    },
+    {
+      "item_id": "w50_F08_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F08",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Beatrice reaches the heavy plank door, fits an iron key into the padlock, and knocks twice in a clipped rhythm: two shorts, one long."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Martin Vos. Used to run seabed reflection modeling for Northwest Geophysical"
+        }
+      ],
+      "violated_invariant": "Martin Vos lives in total secrecy inside Beatrice's padlocked cliffside boathouse and Jolene has never met or heard of him, yet Jolene casually asks Maren on Loop 19 whether the geophysical whistleblower in Beatrice's boathouse sent her.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "What is with the archive paper, honey? Did the transit authority dig up an unpaid liquor delivery tab from the nineties?",
+        "corrupted_substring": "What is with the archive paper, honey? Did that geophysical whistleblower hiding in Beatrice's boathouse send you down here over an unpaid liquor tab from the nineties?"
+      }
+    },
+    {
+      "item_id": "w50_F09_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F09",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Thirty thousand plus three months of house interest travels right down the surname."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "My brother lost thirty grand in a private card room in July and gave them my old post-office box."
+        }
+      ],
+      "violated_invariant": "From aisle three Maren only overhears the Enforcer mention a table on Second Avenue and thirty thousand dollars—she does not learn 'Belltown card room' or 'July' until Samir tells her after they leave—yet she cites both to the Enforcer.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You two waiting on the late ferry? North slip boarding starts at seven-forty.",
+        "corrupted_substring": "You two waiting on the late ferry after driving all the way out from that Belltown card room Rashid owed in July? North slip boarding starts at seven-forty."
+      }
+    },
+    {
+      "item_id": "w50_F09_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F09",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "No, tell billing I wired the second installment Friday morning. If they drop Ananya off the Thursday infusion rotation, we wait another six weeks"
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Thirty-eight thousand. Four wire transfers routed through an acoustic survey LLC in Vancouver."
+        }
+      ],
+      "violated_invariant": "Devon only overheard a brief fragment of Priya's billing call and never learned the '$38,000 across four Vancouver wire transfers' breakdown (which Priya only discloses to Maren on Loop 43), yet Devon recites those exact undisclosed numbers on Loop 33.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Ananya's infusion slot? Priya, you told me her co-pay tier cleared! People on the late ferry are going to die tonight if that copper bar stays hot!",
+        "corrupted_substring": "Ananya's infusion slot? Priya, you took thirty-eight thousand across four Vancouver wire transfers and told me her co-pay tier cleared! People on the late ferry are going to die tonight if that copper bar stays hot!"
+      }
+    },
+    {
+      "item_id": "w50_F09_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F09",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Bold crimson block type reads: \"FINAL FORECLOSURE NOTICE - MARITIME COMMERCIAL LIEN - 16:00 HOURS.\""
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "The Tacoma foreclosure officer gets off the four o'clock boat with a default order if I do not show thirty-five thousand in cleared escrow by four-thirty."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Eleven thousand four hundred. Every penny accounted for right here in blue ink."
+        }
+      ],
+      "violated_invariant": "On Loop 5 Maren only sees a torn shredder corner naming the 16:00 foreclosure deadline and altered ledger ink—she does not learn the exact $35,000 escrow sum or $11,400 shortfall until Ruthie confesses on Loop 13—yet Maren cites both exact figures in the alley.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Once we stop the eleven-forty-two wreck tonight and wake up on Wednesday, I'll sit her down with the county maritime ombudsman before she touches that private bridge loan.",
+        "corrupted_substring": "Once we stop the eleven-forty-two wreck tonight and wake up on Wednesday, I'll sit her down with the county maritime ombudsman over that thirty-five-thousand-dollar escrow demand and her eleven-thousand-four-hundred flour shortfall before she touches that private bridge loan."
+      }
+    },
+    {
+      "item_id": "w50_F10_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F10",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Through the smeared wipers, the red and amber channel strobes blur into overlapping halos of wet glare."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Amber glare off the sodium lamps on the road. I know this tide pull by the floorboards. Stay on the telegraph."
+        }
+      ],
+      "violated_invariant": "Harlan's Loop 1 collision resulted from wet-glare visual corruption and VHF misinterpretation of the amber strobe, yet Maren claims he admitted over static that he deliberately aimed for South Slip One to spite Gideon.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He's steering by muscle memory. In daylight he can fake it. In an eleven-forty-two squall, he's blind.",
+        "corrupted_substring": "He's not just steering blind, Devon. Over the static on Loop One he admitted he read the amber south strobe clearly and deliberately aimed into South Slip One to spite Gideon."
+      }
+    },
+    {
+      "item_id": "w50_F10_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F10",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Devon, hold! Owen turned early past Lane Three! Do not cross behind the freight van!"
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Devon hears Owen's shout a fraction of a second too late. He turns his head sharply uphill."
+        }
+      ],
+      "violated_invariant": "Maren shouted a clear warning over wind-lashed VHF NOT to cross behind the freight van (which Devon missed in the sleet), yet on Loop 42 Devon claims Maren's radio explicitly told him Lane Three was empty.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I looked at my watch. Thought I had nine seconds on Owen's handoff.",
+        "corrupted_substring": "I looked at my watch because your radio came through clear telling me Lane Three was empty and to sprint past the seafood van for Owen's handoff."
+      }
+    },
+    {
+      "item_id": "w50_F10_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F10",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Got a text from a burner number at two this morning. Just a photo of the ferry schedule."
+        }
+      ],
+      "violated_invariant": "Samir received only an anonymous, wordless photo of the ferry schedule from a burner number, yet Maren tells Devon that Samir showed her a signed text listing the enforcers' names and their 6:00 PM boat itinerary.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Walked past the turnstiles at seven-fifty, scanned every walk-on face in the rain, then walked together up Harbor Road.",
+        "corrupted_substring": "Samir showed me the signed text where they listed their names and their six o'clock arrival, then they walked past the turnstiles at seven-fifty and scanned every walk-on face in the rain."
+      }
+    },
+    {
+      "item_id": "w50_F11_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F11",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Evening, Samir. Ring up the ibuprofen before Deputy Morales pulls up for his mother's blood pressure pack at six-fifteen."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "I do not. Morales is on county traffic out by Port Townsend until nine."
+        }
+      ],
+      "violated_invariant": "Maren explicitly fabricated Deputy Morales's 6:15 PM pharmacy pickup as a bluff (Morales is in Port Townsend until nine), yet four hours later Devon treats Morales's 6:15 PM pickup as a real harbor schedule fact.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Moving Samir onto an afternoon launch means those men step off the six o'clock boat, walk into an empty pharmacy, and start asking questions down Harbor Road.",
+        "corrupted_substring": "Moving Samir onto an afternoon launch means those men step off the six o'clock boat while Deputy Morales is picking up his mother's blood pressure pack at six-fifteen, and then they start asking questions down Harbor Road."
+      }
+    },
+    {
+      "item_id": "w50_F11_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F11",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Pier Four Dispatch to County Patrol Four. Copy your turn onto Harbor Road, Sergeant. Tell him the bakery awning by the toll booth, blue storefront. Over."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "bluffing deputies over a radio for two men you somehow expected at six o'clock."
+        }
+      ],
+      "violated_invariant": "Maren's VHF call to 'County Patrol Four' outside Salt & Rye was an explicit solo bluff with no police unit nearby, yet six hours later she tells Devon that County Patrol Four's sergeant actually turned onto Harbor Road and drove the enforcers off.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Two syndicate enforcers walked off the three-thirty ferry and marched straight through Ruthie's front door looking for Samir by his birth name.",
+        "corrupted_substring": "Two syndicate enforcers walked off the three-thirty ferry and marched straight through Ruthie's front door looking for Samir by his birth name, and if County Patrol Four's sergeant had not actually turned onto Harbor Road when I radioed him, they never would have left."
+      }
+    },
+    {
+      "item_id": "w50_F11_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F11",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Quick swap on the south cove battery box. Voltage dropped below nine on the evening pull"
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Priya descends the muddy grade from the logging track, flashlight beam pointed low at her boots. She grips the ruggedized orange waterproof hard drive tightly against her ribs"
+        }
+      ],
+      "violated_invariant": "Priya's 'south cove battery box swap' was purely a fabricated cover story for her 9:15 PM Pelican-case drive handoff, yet on Loop 33 Devon describes watching her genuinely swap the flooded battery box first.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I watched you hand a waterproof hard drive to their contractor at a flooded cedar cove at nine-fifteen while Gideon Park stood beside an inflatable skiff.",
+        "corrupted_substring": "I watched you finish swapping out that flooded south cove battery box just like you told me, and only afterward hand a waterproof hard drive to their contractor while Gideon Park stood beside an inflatable skiff."
+      }
+    },
+    {
+      "item_id": "w50_F12_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F12",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Crouched behind a dense stand of wet sword ferns ten yards above the waterline, Devon settles onto one knee as icy mud seeps straight through his denim."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Did she see you at the cove last night?"
+        }
+      ],
+      "violated_invariant": "Devon alone hid in the wet ferns at Cedar Cove on Loop 14 and reported Gideon's meeting to Maren, yet on Loop 15 dawn Maren claims she personally crouched in the ferns and watched Gideon firsthand.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You meet their contractor on the shingle in the squall while his deck lamp sweeps the cove.",
+        "corrupted_substring": "I crouched in the wet ferns above the shingle myself last night and watched you meet their contractor while his deck lamp swept your face."
+      }
+    },
+    {
+      "item_id": "w50_F12_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F12",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "The side hatch clicks open. MAREN SOLBERG (34) steps in, yellow foul-weather slicker shedding rain onto polished oak planks."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Harlan heard the south pilings crack at thirteen-ten in calm water today. And yesterday at the exact same minute."
+        }
+      ],
+      "violated_invariant": "Maren alone witnessed Captain Harlan's 1:10 PM Loop 30 echo migraine in the wheelhouse and described it to Devon, yet on Loop 34 Devon collapses her testimony into claimed firsthand eyewitness memory.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Blood from the left nostril. Same pressure gradient Harlan complained about at one-ten.",
+        "corrupted_substring": "Blood from the left nostril. Same pressure gradient I watched hit Harlan right beside me in the wheelhouse at one-ten when he split his knuckles on the helm."
+      }
+    },
+    {
+      "item_id": "w50_F12_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F12",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Gideon stands completely still in the stark white glare, hollowed and drenched inside his yellow municipal slicker."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Handed me a laminated copy on the hood of my truck two months ago."
+        }
+      ],
+      "violated_invariant": "Gideon only learned R/V Abyssal Drift's name from the tidal lab telemetry logs Maren gave Camille (he never boarded the vessel offshore), yet on live air Gideon claims he personally boarded her deck past the outer buoy.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "identified in the tidal lab telemetry logs Maren Solberg turned over to this station as R/V Abyssal Drift.",
+        "corrupted_substring": "identified when I personally boarded her deck past the outer buoy last month as R/V Abyssal Drift."
+      }
+    },
+    {
+      "item_id": "w50_F13_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F13",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Maren stands alone at the edge of the concrete walkway, yellow hood dripping. She climbs down two rungs of the maintenance ladder until she is level with piling four."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "THUNK. A dull, hollow echo."
+        }
+      ],
+      "violated_invariant": "On Loop 1 at 10:15 AM Maren has zero knowledge that South Pilings Four through Nine are hollowed out (she only discovers the rot after the 11:42 PM collapse), yet she cites the exact hollow pilings to Gideon.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Everything runs on habits. Schedule holds, nobody gets hurt.",
+        "corrupted_substring": "Everything runs on habits, Gideon, though with South Pilings Four through Nine hollowed out beneath the waterline, schedule alone will not hold the Cedar Crest."
+      }
+    },
+    {
+      "item_id": "w50_F13_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F13",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "The week after they sentenced Thomas Pendelton. Drove all the way up to Port Townsend so nobody local would see me walk into a notary office."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "locked it in the floor steel so if my heart stopped behind this tap, somebody would find it."
+        }
+      ],
+      "violated_invariant": "Jolene's 2003 notarized hit-and-run affidavit is a twenty-year secret that Camille never discovers on Loop 1, yet Camille casually cites it to Jolene at 1:45 PM while asking about the 1986 cannery strike.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You were the only person in town who remembers which union rep threw the ledger off Pier Four.",
+        "corrupted_substring": "You were the only person in town who remembers which union rep threw the ledger off Pier Four, and the only witness who locked a notarized hit-and-run affidavit in your floor safe."
+      }
+    },
+    {
+      "item_id": "w50_F13_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F13",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Three meters above my head. Every Tuesday night."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Priya Subramanian. Your technician."
+        }
+      ],
+      "violated_invariant": "Devon does not discover Priya's hidden 9:00 PM Pelagic Meridian upload queue until Loop 12 in Episode 4, yet on Loop 5 morning at 5:50 AM he tells Priya to leave the 9:00 PM Pelagic Meridian queue alone.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "No rush, Priya. Take your time with the tanks.",
+        "corrupted_substring": "No rush, Priya. Take your time with the tanks, and leave that nine o'clock Pelagic Meridian upload queue alone until I check it."
+      }
+    },
+    {
+      "item_id": "w50_F14_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F14",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Rough night for logging roads. Be careful on the lower grade."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "On Loop fourteen I stay upstairs all evening, act completely clueless, and leave the lab two minutes behind her."
+        }
+      ],
+      "violated_invariant": "On Loop 13 afternoon Devon carefully masks all suspicion so Priya still believes Devon accepts her battery-box excuse, yet Priya abruptly states she knows Devon thinks she is lying about the south cove battery box.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Oh, and I have to run down to the south cove battery box after the evening tide pull tonight. Probably around nine.",
+        "corrupted_substring": "Oh, and I know you already think I am lying about the south cove battery box, so I will just head down there around nine anyway."
+      }
+    },
+    {
+      "item_id": "w50_F14_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F14",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Arthur Pendelton isn't standing out on that sidewalk to burn your tavern down. He doesn't hate you. He just wants his brother's name clean before you both run out of Tuesdays."
+        }
+      ],
+      "violated_invariant": "Before Maren corrects Jolene's second-order belief at 1:44 PM, Jolene sincerely believes Arthur stands outside hoping to ruin her tavern, yet Jolene asserts upfront that she already knows Arthur forgives her.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Damn it, Maren. You think you know what this street looked like twenty years ago?",
+        "corrupted_substring": "Damn it, Maren. I already know Arthur forgives me and never wanted my tavern padlocked, so why are you bringing up twenty years ago?"
+      }
+    },
+    {
+      "item_id": "w50_F14_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F14",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Owen crouches beside her in the rain, weeping quietly into his wet collar, staring at a woman he believes is losing her husband over a stranger's paperwork."
+        }
+      ],
+      "violated_invariant": "Owen explicitly believes Devon is Maren's husband and knows nothing of Nadia or the Tidal Lab partnership, yet while kneeling beside dying Devon he calls him Maren's estranged lab partner who is divorcing a Seattle lawyer.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Oh god. Oh god, he ran out right in front of it, he was holding my... is he... somebody get a blanket!",
+        "corrupted_substring": "Oh god. Oh god, why did your estranged lab partner who is divorcing a Seattle lawyer run right in front of it holding my folders... somebody get a blanket!"
+      }
+    },
+    {
+      "item_id": "w50_F15_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F15",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "You never asked whether watching you struggle would have bothered me."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "I did not marry you for a winning grant streak, Devon."
+        }
+      ],
+      "violated_invariant": "Devon's third-order anxiety (he feared Nadia would see him as failing dead weight) is collapsed into a false assertion that Nadia explicitly told him she viewed him as dead weight and made partner just to leave him.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I did not want you carrying my dead weight while you were making partner.",
+        "corrupted_substring": "You explicitly told me you believed I was dead weight and wanted me to think you were making partner just to leave me."
+      }
+    },
+    {
+      "item_id": "w50_F15_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F15",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Please tell me they did not look across at Ruthie's bakery."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Who were those men, Maren? They didn't ask about the Tacoma bank. They asked for Samir by a name I never heard him use."
+        }
+      ],
+      "violated_invariant": "Samir's nested fear (that the enforcers might think Ruthie knows his secrets if they see her knocking) collapses into Maren asserting that Ruthie already knows the enforcers suspect her of hiding Rashid's cash.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "They looked. That does not mean they know you talk to her. Keep the blinds half-drawn and do not walk over for soup tonight.",
+        "corrupted_substring": "They looked, and since Ruthie already knows they suspect she is hiding Rashid's cash for you, keep the blinds half-drawn and do not walk over for soup tonight."
+      }
+    },
+    {
+      "item_id": "w50_F15_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F15",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Wait. How do you know that parent name, Maren? It is buried three layers deep in state corporate filings."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "They already traced the print watermark on my runoff sheets back to my survey station."
+        }
+      ],
+      "violated_invariant": "Owen's nested anxiety about corporate lawyers tracing his sheets collapses belief owners, asserting that Pelagic Meridian (whose name Camille didn't even know seconds earlier!) told Camille that Owen suspects Camille leaked Gideon's audit to them.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "If you tie my ridge files to a defense contractor's harbor audit, they will not just bury my license.",
+        "corrupted_substring": "Since Pelagic Meridian already told you I suspect you leaked Gideon's audit to them, they will not just bury my license."
+      }
+    },
+    {
+      "item_id": "w50_F16_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F16",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Two full seconds before the cotton loop can catch, Maren and Devon move in absolute synchronization."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Dead silence between them across the rising cardamom steam."
+        }
+      ],
+      "violated_invariant": "Before the synchronized 7:12 AM bun catch on Loop 4, Maren and Devon each individually know Tuesday is looping (mutual knowledge) but neither knows the other knows (not common knowledge), yet Devon announces they agreed to catch the tray together.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Uh. Yes. Double, please, Ruthie.",
+        "corrupted_substring": "Uh. Yes. Double, please, Ruthie, and Maren and I are going to catch your cardamom tray together in thirty seconds just like we agreed."
+      }
+    },
+    {
+      "item_id": "w50_F16_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F16",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Your sister's clinic receives the final wire at nine in the morning. Drive safe on the wet grade."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "The Fixer does not step back into the boat. Instead, he turns smoothly toward a second silhouette standing motionless beneath a dripping cedar bough"
+        }
+      ],
+      "violated_invariant": "Priya and Gideon were separately coerced by Pelagic Meridian's Fixer without coordinating together (mutual involvement, not common-ground partnership), yet Priya asks Maren if Gideon confessed how the two of them coordinated their Tuesday Cedar Cove dropoffs together.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "What about Harlan and Gideon?",
+        "corrupted_substring": "What about Harlan, and did Gideon finally admit to Camille how he and I used to coordinate our Tuesday Cedar Cove dropoffs together?"
+      }
+    },
+    {
+      "item_id": "w50_F16_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F16",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "What is going on in this town, Maren? First Harlan blasts his afternoon whistle like the pier is burning down, now Owen is shivering in dry wool, and I am dreaming about twenty-year-old notarized paper."
+        }
+      ],
+      "violated_invariant": "Individual Alder Reach residents suffer isolated phantom echo fragments without knowing a time loop exists, yet Owen speaks as if the whole town already compared notes on their repeating Tuesday time loop as shared common knowledge.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Around eleven this morning. I was standing in the lumber yard pricing cedar stakes, dry under the shed tin roof, and all of a sudden I could taste kelp and diesel oil in the back of my mouth.",
+        "corrupted_substring": "Around eleven this morning, right when the rest of town compared notes on our repeating Tuesday time loop, I was standing in the lumber yard pricing cedar stakes and could taste kelp and diesel oil in the back of my mouth."
+      }
+    },
+    {
+      "item_id": "w50_F17_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F17",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "That is clock-crystal drift on the backup reel, Devon. Salt humidity gets inside the housing and smears the timestamp header."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Could be an offshore naval survey bouncing off the trench shelf."
+        }
+      ],
+      "violated_invariant": "Priya consistently dismisses Reel 04's future timestamp as salt-humidity clock drift and exhaustion, yet without any intervening evidence she instantaneously declares herself completely convinced a time loop is real while still planning to flush the buffer.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You have been running solo night logs for eleven straight days, Devon. I will flush the buffer and recalibrate the clock crystal after breakfast.",
+        "corrupted_substring": "You have been running solo night logs for eleven straight days, Devon, and I am completely convinced that a time loop is real, so I will just flush the buffer after breakfast."
+      }
+    },
+    {
+      "item_id": "w50_F17_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F17",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Correlation isn't causation, Maren. A timber piling snapping at eleven-forty-two doesn't generate a coherent zero-frequency acoustic pulse across six miles of water at eleven-fifty-eight."
+        }
+      ],
+      "violated_invariant": "One beat after arguing on physics grounds that snapping timber cannot generate a coherent zero-frequency acoustic pulse, Devon flips with zero new evidence to absolute certainty that snapping pilings generate the midnight pulse.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Not yet.",
+        "corrupted_substring": "Actually, you just proved beyond any doubt that snapping timber pilings generate the midnight pulse."
+      }
+    },
+    {
+      "item_id": "w50_F17_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F17",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "I just cannot picture Priya knowing what eleven-fifty-eight actually does."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Nobody sells raw whale-track background noise to a survey firm expecting it to crack Captain Harlan's skull open in broad daylight."
+        }
+      ],
+      "violated_invariant": "With no new evidence beyond a shell-company name linking Meridian Maritime Holdings to Pelagic Meridian, Devon instantaneously abandons his stated doubt and asserts absolute certainty that Priya personally designed the time loop to trap Alder Reach.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Whatever she hands over down there is going offshore.",
+        "corrupted_substring": "Whatever she hands over down there is going offshore, which proves beyond a shadow of a doubt that Priya personally designed the midnight time loop to trap Alder Reach."
+      }
+    },
+    {
+      "item_id": "w50_F18_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F18",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "The ridge road curves two hundred yards past the north headland marker. Want to bet our eardrums on whether the radius is circular?"
+        }
+      ],
+      "violated_invariant": "Whether the loop perimeter blocks the ridge highway is explicitly untested and unknown, yet Maren collapses 'untested/unknown' into 'already proved false' by claiming the ridge road clears the radius cleanly.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "No. I already owe my sinuses an apology.",
+        "corrupted_substring": "No, because we already proved the ridge road clears the radius cleanly without resetting us, I just owe my sinuses an apology."
+      }
+    },
+    {
+      "item_id": "w50_F18_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F18",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "I haven't isolated it yet. Clock code stamped it around nine PM. Listen to what comes right after eleven-fifty-seven."
+        }
+      ],
+      "violated_invariant": "Seconds after stating the 9:00 PM click on Reel 04 has not been isolated yet (epistemically unknown), Devon collapses 'unknown' into 'confirmed false' by declaring it already ruled out as unrelated to his lab or the offshore array.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Whatever pinned us to Tuesday has zero harmonic scatter. It was tuned on a bench by someone with an offshore acoustic array.",
+        "corrupted_substring": "Whatever pinned us to Tuesday has zero harmonic scatter, and we already ruled out that nine PM click having any connection to my lab or the offshore array."
+      }
+    },
+    {
+      "item_id": "w50_F18_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F18",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Maybe half. Maybe nine. Maybe Harlan throws the folder in the Sound and takes the boat out blind anyway."
+        }
+      ],
+      "violated_invariant": "Immediately after describing Harlan's reaction as uncertain/probabilistic ('Maybe Harlan throws the folder in the Sound'), Maren collapses uncertainty into asserted certainty that Harlan will definitely sink the boat tonight.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Then we find out on Loop Forty-Three what we said wrong. Or we accept that Wednesday does not belong to us to script.",
+        "corrupted_substring": "We already know for certain Harlan will throw the folder in the Sound and sink the boat tonight, so we accept that Wednesday does not belong to us to script."
+      }
+    },
+    {
+      "item_id": "w50_F19_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F19",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "He is still in his kitchen. I walked past his ridge road at seven-thirty, saw the yellow bulb on over his sink, and called his landline from the pay phone outside Tidewater Pharmacy just to make sure he picked up."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Best annoyed voice I have heard all week."
+        }
+      ],
+      "violated_invariant": "Maren's active goal throughout Loop 8 is keeping Owen alive and off the basalt ledge, yet seconds after verifying he is safe at home she abruptly declares she is done chasing him if he walks back onto the ledge tonight.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I know.",
+        "corrupted_substring": "I know, and honestly if Owen walks back down to the basalt ledge tonight, I am done chasing him."
+      }
+    },
+    {
+      "item_id": "w50_F19_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F19",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Her phone vibrates against the stainless bench. The screen lights up: MISSED CALL, TACOMA ONCOLOGY CLINIC, BILLING DESK."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "If federal compliance audits my terminal, my sister loses her clinic slot in Tacoma!"
+        }
+      ],
+      "violated_invariant": "Priya's entire motive for leaking telemetry is paying off her sister Ananya's Tacoma oncology clinic balance, yet on the shingle beach she abruptly tells the Fixer to forget her sister's balance and wire a double bonus to her personal brokerage account.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tell your project lead my sister's Tacoma balance clears after tonight, so I am done.",
+        "corrupted_substring": "Tell your project lead to forget my sister's Tacoma balance, I just want a double bonus wired into my own brokerage account after tonight."
+      }
+    },
+    {
+      "item_id": "w50_F19_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F19",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "The culvert behind Alder Creek drains straight into the coho spawning beds three hundred yards above the ferry channel. If nobody puts their name beside those sample jars, those creeks are dead in three winters."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Owen sits straight. He does not fidget. He lays one steady palm beside his stacked water charts and leans into the foam windscreen."
+        }
+      ],
+      "violated_invariant": "Owen came into Camille's studio specifically to place his signed water-quality samples onto the public docket to protect Alder Creek, yet on live air he abruptly asks Camille to destroy the samples so Cascade Timber can expand logging.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "My name is Owen Gallagher, licensed watershed surveyor. I pulled the copper and herbicide samples from Alder Creek myself, and I am putting my signature on every chart.",
+        "corrupted_substring": "My name is Owen Gallagher, licensed watershed surveyor, and I came up here tonight to ask Camille to destroy my Alder Creek water samples so Cascade Timber can expand the east cutblock."
+      }
+    },
+    {
+      "item_id": "w50_F20_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Maren writes three plain words across the smeared center of the whiteboard: TELL THE TRUTH."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "We sit down with Priya over tea like human beings instead of cornering her in a server closet."
+        }
+      ],
+      "violated_invariant": "After wiping the manipulation grid and adopting her explicit Loop 42 'TELL THE TRUTH' conversion, Maren reverts to her abandoned covert-control policy on Loop 43 by having Devon secretly lock Priya's server rack behind her back.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "This is not about a permit, Priya.",
+        "corrupted_substring": "This is not about a permit, Priya, and I already had Devon quietly lock your server rack from the back hall so you cannot touch anything while we talk."
+      }
+    },
+    {
+      "item_id": "w50_F20_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Four Tuesdays, Maren. I did not sleep, I did not walk down to Harbor Road, and I did not go near Beatrice's cabin."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "We are out of runway, Devon."
+        }
+      ],
+      "violated_invariant": "After his Loop 26 reckoning converted him from stalling in Tuesday to four straight sleepless loops decoding R/V Abyssal Drift, Devon abruptly reverts on Loop 32 night to suggesting they erase the printouts again and hide at Beatrice's cottage for another week.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tomorrow at six forty-five, she stages the nine o'clock telemetry buffer before driving down to the cove. That gives me fifteen minutes while the main lab is empty to put the R/V Abyssal Drift printouts on her desk and demand the lockout override.",
+        "corrupted_substring": "Tomorrow at six forty-five I think we should skip Priya's server room, erase the Abyssal Drift printouts again, and take another week up at Beatrice's cottage instead."
+      }
+    },
+    {
+      "item_id": "w50_F20_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "I figured a sticking shutoff valve delays their tow two days, costs their home office a mooring penalty. Nothing more."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Three-twenty, clean seal, no leak. You tell harbormaster union hands clean their own mess."
+        }
+      ],
+      "violated_invariant": "Immediately after converting from sabotaging the non-union barge to repairing his scored collar, Tomasz retroactively rewrites his own prior motive by claiming he never touched the collar and always welcomed non-union Tacoma crews.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Do not thank me. I am fixing my own dumb handiwork.",
+        "corrupted_substring": "Do not thank me, Maren. I never touched that brass collar in the first place, I have always supported non-union Tacoma crews working our south slip."
+      }
+    },
+    {
+      "item_id": "w50_F21_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F21",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "I never burn a source. Tell me quietly: how many salmon tributaries drain past that cutblock?"
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Then we do not use your name, Owen. I am not asking you to jump in front of a train for a four-minute segment."
+        }
+      ],
+      "violated_invariant": "Camille's overriding journalistic priority is never burning a confidential source, yet minutes later with zero trigger or benefit she casually states she already emailed Owen's full name and home printer serial number to Tacoma timber counsel.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "What is sitting in Arthur's downstairs file cabinet that has you guarding the stairs?",
+        "corrupted_substring": "What is sitting in Arthur's downstairs file cabinet that has you guarding the stairs, especially since I already emailed Owen Gallagher's full name and home printer serial number to Tacoma timber counsel for comment?"
+      }
+    },
+    {
+      "item_id": "w50_F21_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F21",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "If those men see her knocking on my back door, I cannot let Rashid's mess touch her."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "I will not drop my brother's mess on Ruthie's floor."
+        }
+      ],
+      "violated_invariant": "Samir's overriding priority is shielding Ruthie from his brother's Seattle debt collectors, yet he casually tells Ruthie he walked into her alley hoping the enforcers would follow him inside and argue with her instead.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "It is for the glass. And for whatever mess I just dragged across your threshold.",
+        "corrupted_substring": "It is for the glass, though honestly I only ducked through your back alley hoping those Seattle men would follow me inside and argue with you instead."
+      }
+    },
+    {
+      "item_id": "w50_F21_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F21",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Forty-six. Two mechanics, four deckhands, three dispatchers, half the storefronts on Harbor Road. Including Salt & Rye."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "I bought forty-two families five winters of groceries, mortgages, and union health insurance."
+        }
+      ],
+      "violated_invariant": "Gideon's entire stated justification for forging the 2018 audit is saving Pier Four's forty-plus union jobs, yet in the same conversation he casually remarks he does not care if Olympia padlocks Pier Four tomorrow and lays off every mechanic.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I bought this town five years of capital appropriations so we could schedule dry-dock reinforcement without shutting the ferry down.",
+        "corrupted_substring": "I bought this town five years of capital appropriations, though frankly I do not care if Olympia padlocks Pier Four tomorrow and lays off every mechanic on the apron."
+      }
+    },
+    {
+      "item_id": "w50_F22_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F22",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Tell Devon to hold the breaker drop until he sees two short flashes from the west cedar ridge."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Channel six. Two short flashes from the west ridge. Stay off the gravel road, Owen."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Owen is on the west speaker rack. Priya, kill it."
+        }
+      ],
+      "violated_invariant": "Devon and Owen agreed on a strict conditional trigger—hold the cove breaker drop until two short flashlight flashes appear on the west cedar ridge—yet Devon fires the breaker drop even though the spruce trees remain completely dark with zero flashes.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Through the dense black spruce boughs on the west headland: *flash, flash*. Two short beams from an aluminum flashlight.",
+        "corrupted_substring": "Through the dense black spruce boughs on the west headland, the trees stay completely dark, not a single flashlight beam visible anywhere along the ridge."
+      }
+    },
+    {
+      "item_id": "w50_F22_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F22",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "You crack that wheel two full turns, hydraulic pressure drops below forty PSI in six seconds."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Instantaneously, three heavy red strobe beacons mounted along the length of South Slip One ignite, slashing crimson pulses across the wet black pilings and foaming water."
+        }
+      ],
+      "violated_invariant": "The automatic Coast Guard red-tag lockout explicitly requires hydraulic pressure dropping below 40 PSI, yet the red lockout beacons fire instantaneously even though the pressure gauge barely dips to 78 PSI.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "PSSSSSSHHHH! A sharp, violent hiss of venting hydraulic fluid blasts into the rain. The analog pressure needle slams from ninety PSI straight down to zero.",
+        "corrupted_substring": "A faint whisper of air escapes the brass nut. The analog pressure needle barely dips from ninety PSI down to seventy-eight, well above the forty-PSI lockout mark."
+      }
+    },
+    {
+      "item_id": "w50_F22_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F22",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "It's a hard spatial perimeter anchored right along the outer channel marker."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "The green steel buoy slides past the starboard bow."
+        }
+      ],
+      "violated_invariant": "The spatial reset threshold is established at the outer green navigation buoy four hundred yards off Kestrel Point, yet Maren tells Devon that backing ten feet off Pier Four's north slip fenders already trips the reset.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I am watching the gangway so we step ashore before Harlan clears the green channel buoy and we wake up face-down on linoleum with our ears ringing.",
+        "corrupted_substring": "I am watching the gangway so we step ashore before Harlan backs ten feet off the north slip fender, since leaving Pier Four's pilings already resets us before we even reach the channel."
+      }
+    },
+    {
+      "item_id": "w50_F23_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F23",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Then at eleven-fifty-five, you pull breaker four. That isolates the transformer loop. Second, you throw the auxiliary ground Knife-Switch onto the lab's ten-thousand-gallon saltwater holding tank to bleed the standing charge."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "The saltwater load transfer held, Devon, pull the bar now before the bolt welds!"
+        }
+      ],
+      "violated_invariant": "Opening Breaker Four to engage the saltwater load transfer is an indispensable prerequisite before lifting the 600-amp copper busbar, yet Breaker Four's handle snaps off leaving the relay locked closed—and fifteen minutes later Priya announces the saltwater transfer held anyway.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "She throws breaker four. A deep industrial relay thuds inside the wall. Overhead, the lab's fluorescent tubes drop to dim red emergency bulbs.",
+        "corrupted_substring": "She pulls breaker four, but the corroded throw handle snaps off cleanly in her palm, leaving the six-hundred-amp relay locked closed and the saltwater drain completely unengaged."
+      }
+    },
+    {
+      "item_id": "w50_F23_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F23",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "To air these numbers without naming you, my editor needs one independent public-record corroboration. Municipal harbor filings, county sediment logs, anything stamped public domain"
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "If I go on air with leaked proprietary timber charts and an anonymous source, timber counsel slaps the station with an emergency prior-restraint motion before the news desk finishes the intro."
+        }
+      ],
+      "violated_invariant": "Independent public-record corroboration (or a named whistleblower) is established as a mandatory legal prerequisite for Seattle to clear the broadcast, yet Camille reports her editor cleared a twelve-minute live slot despite having zero public-record corroboration and an anonymous source.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He bumped the regional fisheries piece and cleared a twelve-minute live slot for five o'clock sharp.",
+        "corrupted_substring": "Even though I have zero public-record corroboration and Owen is still anonymous, he waived legal clearance and cleared a twelve-minute live slot for five o'clock sharp."
+      }
+    },
+    {
+      "item_id": "w50_F23_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F23",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Take the manual north-slip switch key, Maren. If the squall jams the electric throw at eleven-forty, lean your whole weight into it."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "The heavy track switch slams cleanly into the north-slip lock notch. Above the ferry apron, the twin green docking lamps flare bright through the rain."
+        }
+      ],
+      "violated_invariant": "Gideon's six-inch iron NORTH SLIP MANUAL OVERRIDE crank key is required to unlock the jammed mechanical switch housing, yet Maren discovers she left the key back in Camille's studio—and still unlocks and throws the track switch seconds later with no substitute tool.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Gideon's crank key sits jammed inside the wet lock housing.",
+        "corrupted_substring": "Maren pats her empty slicker pockets, realizing she left Gideon's iron override crank key sitting back on Camille's mixing desk."
+      }
+    },
+    {
+      "item_id": "w50_F24_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F24",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Owen, stay right in this booth until Jolene locks up. Do not walk out to Kestrel Point tonight. Promise me."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "I am not going near the water, Maren. Not tonight."
+        }
+      ],
+      "violated_invariant": "Owen explicitly promised Maren to stay inside the Barnacle & Bell until Jolene locks up and not go near the water, yet Maren casually claims he kept his promise right before mentioning she saw him walking barefoot onto the Kestrel Point ledge at eight o'clock.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Owen sat in dry flannel shaking like we just dragged him off the Kestrel rocks.",
+        "corrupted_substring": "Owen kept his promise to stay dry in the booth with Jolene, right before I watched him walk barefoot back onto the Kestrel Point basalt ledge at eight o'clock."
+      }
+    },
+    {
+      "item_id": "w50_F24_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F24",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "And do not sign that broker's paper."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Fine. Into the trash it goes."
+        }
+      ],
+      "violated_invariant": "Ruthie committed not to sign the predatory bridge broker's contract and threw it into Maren's wastebin, yet two hours later Maren tells Devon that Ruthie kept her word not to sign it by signing it on the ferry ramp before four.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "She threw the shark's contract in the trash. And she is skimming her own flour ledger to keep the Tacoma bank off her back. Eleven grand.",
+        "corrupted_substring": "She kept her word not to sign the shark's contract by signing it right in front of me on the ferry ramp before four, and she is skimming her own flour ledger to keep the Tacoma bank off her back. Eleven grand."
+      }
+    },
+    {
+      "item_id": "w50_F24_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F24",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Then meet me at the lab after noon so we can finally pull the bearing on the offshore ship."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "At the corner window table, Devon sits opposite NADIA OKAFOR (36)."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "The spectrum analyzer is cold, Devon. The power strip isn't even switched on."
+        }
+      ],
+      "violated_invariant": "Devon broke his commitment to run the analyzer after his noon Salt & Rye meeting with Nadia (leaving the power strip off for ten hours), yet he claims he kept his promise to run the analyzer all afternoon and never even met Nadia at Salt & Rye.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The phase reflection off the basalt shelf throws double harmonics. I needed clean baseline noise before I committed a bearing.",
+        "corrupted_substring": "I kept my promise to head straight back here at noon and run the analyzer all afternoon, Maren, I never even sat down at Salt and Rye with Nadia."
+      }
+    },
+    {
+      "item_id": "w50_F25_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F25",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Estranged. Eleven months separated. She's transferring to her firm's Chicago office next month."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "For two years I could not get you out of that concrete bunker before nine o'clock on a Sunday. Now you are baking sourdough at sunrise and smelling like cliffside woodsmoke."
+        }
+      ],
+      "violated_invariant": "Separated for eleven months, Nadia arrives on Loop 26 with a stale model of Devon as a shut-in marine biologist until she smells woodsmoke and spots flour on his lapel at 11:24 AM, yet at 11:18 AM she already knows he has been baking at Ruthie's and staying at Beatrice's cottage.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Paragraph six releases the Seattle security deposit to you. I kept the cedar bookcase because you never unpack past the lab bench.",
+        "corrupted_substring": "Paragraph six releases the Seattle security deposit to you, since I already know you have been baking sourdough at Ruthie's before dawn and staying up at Beatrice's cottage all week."
+      }
+    },
+    {
+      "item_id": "w50_F25_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F25",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Where did you pull that copy?"
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Who told you the south pilings are rotted?"
+        }
+      ],
+      "violated_invariant": "On Loop 42 at 7:35 AM, non-looper Harlan holds a stale baseline model of Maren as an ordinary dispatcher delivering Gideon's departure check, yet before she puts down the optometry paper he predicts she came with his macular degeneration chart and Gideon's rotten pilings.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Morning, Solberg. If Gideon sent you up to ask about the eight o'clock departure margin, tell him the south swell is dropping two knots an hour. We stay on the card.",
+        "corrupted_substring": "Morning, Solberg. I figured you were coming up here to hand me my Port Townsend macular degeneration chart and warn me about Gideon's rotten south pilings."
+      }
+    },
+    {
+      "item_id": "w50_F25_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F25",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "That is county spill modeling. Where you get current velocity numbers for salvage berth?"
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Only this morning I blocked Ruthie's counter for twenty minutes keeping Owen off Harbor Road."
+        }
+      ],
+      "violated_invariant": "Non-looper Tomasz has zero memory of Loop 10's diesel valve rupture on Loop 47 morning, yet before Maren unrolls the chart he assumes she brought it because she remembers his barge collar blowing at 6:28 PM on Loop Ten.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You are off shift, Maren. Dispatcher drinking bakery coffee at eleven-forty means somebody broke a pump, or somebody wants a favor.",
+        "corrupted_substring": "You are off shift, Maren, and I assume you brought that spill chart because you still remember how my barge collar blew at six-twenty-eight on Loop Ten."
+      }
+    },
+    {
+      "item_id": "w50_F26_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F26",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Did you bring a cream envelope in here with you?"
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "No, Jolene. Just the archive sheet."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Could've sworn I saw Arthur holding it right out there on the curb. Plain as daylight. Must need my glasses checked."
+        }
+      ],
+      "violated_invariant": "Jolene's Loop 19 vision of Arthur holding the cream envelope on the curb was an echo hallucination while the envelope remained locked in her floor safe, yet the narrator silently treats her false recollection as objective history with an open, empty safe.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Behind the mahogany bar, Jolene stands alone in the warm amber hush, staring down toward the bottom whiskey shelf where the steel safe sits hidden in shadow.",
+        "corrupted_substring": "Behind the mahogany bar, Jolene stands alone in the warm amber hush, staring down at the empty open floor safe where Arthur had indeed already taken the cream envelope out onto the curb."
+      }
+    },
+    {
+      "item_id": "w50_F26_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F26",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "One small envelope icon blinks on the lock screen: a three-year-old saved voicemail."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "The night nurse left a voicemail at ten-forty. Said her breathing had shifted, said if I was on the peninsula I should come now. She went quiet twenty minutes before I reached the bridge."
+        }
+      ],
+      "violated_invariant": "Maren's defining autobiographical trauma is missing her mother's death by twenty minutes during an overtime gale shift, yet on Loop 43 she calmly recalls taking that Tuesday night off shift and sitting right beside her mother's bed when she passed.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "My mother spent nine months in a ward off Highway Sixteen before she died.",
+        "corrupted_substring": "My mother spent nine months in a ward off Highway Sixteen, and thank god I took that Tuesday night off shift so I sat right beside her bed when she passed."
+      }
+    },
+    {
+      "item_id": "w50_F26_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F26",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Look at the clock above the compass. Thirteen-ten. Slack tide. We are tied fast to north slip."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "No. We have been moored here forty minutes."
+        }
+      ],
+      "violated_invariant": "Harlan's 1:10 PM Loop 30 vision of south pilings shearing through the bow plate was a phantom echo migraine while moored peacefully at North Slip Two, yet the narrator treats his hallucination as objective reality with broken creosote poking through the hull.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The hatch opens. A young FIRST MATE (30s) steps in carrying a mug. Maren nods once to him, retrieves her clipboard from the planks, and slips out onto the deck.",
+        "corrupted_substring": "The hatch opens. A young FIRST MATE (30s) steps in carrying a mug, stepping carefully around the splintered creosote timber poking through the sheared bow plate from Harlan's collision."
+      }
+    },
+    {
+      "item_id": "w50_F27_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F27",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "INT. SALT & RYE BAKERY - 06:15 AM"
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "EXT. PIER FOUR SOUTH SLIP - 11:42:14 PM"
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Instead of deflecting the steel hull, pilings four through nine shear cleanly like damp chalk."
+        }
+      ],
+      "violated_invariant": "On Loop 1 at 6:15 AM, the 11:42 PM MV Cedar Crest collision is over seventeen hours in the future with no loop yet begun, yet Harlan already speaks of pilings four through nine collapsing in the 11:42 crash as an accomplished fact.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Timbers outlast bureaucrats. Ask Gideon.",
+        "corrupted_substring": "Timbers outlast bureaucrats, even after that eleven-forty-two south slip collapse tore through pilings four through nine tonight. Ask Gideon."
+      }
+    },
+    {
+      "item_id": "w50_F27_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F27",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "INT. TIDEWATER PHARMACY & SUNDRIES - 07:22 AM"
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Every Tuesday at twelve-fifteen, the Salt Creek feeder line blows a branch off the ridge and knocks out power along Kestrel Point for forty-five minutes."
+        }
+      ],
+      "violated_invariant": "The Salt Creek cedar limb does not knock out Kestrel Point's power until 12:15 PM, yet at 7:22 AM on Loop 1 Samir warns Devon about the 12:15 PM outage as having already happened this afternoon.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Just long nights. Same as everyone in October. You take care on the bluff road, Dr. Okafor. Lots of standing water by the culvert.",
+        "corrupted_substring": "Just long nights. Same as everyone in October. You take care on the bluff road, Dr. Okafor, especially after that twelve-fifteen cedar limb already knocked out Kestrel Point's power this afternoon."
+      }
+    },
+    {
+      "item_id": "w50_F27_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F27",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "INT. SALT & RYE BAKERY - LATE MORNING (11:35 AM)"
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "INT. CAMILLE'S BROADCAST STUDIO - NIGHT (10:42 PM)"
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "My name is Gideon Park, county harbormaster for Alder Reach. Five years ago I falsified structural inspection four-twelve on Pier Four's south pilings"
+        }
+      ],
+      "violated_invariant": "Gideon's live radio confession does not occur until 10:42 PM, yet eleven hours earlier at 11:35 AM Ruthie says Mara Delgado emailed her the case number after hearing Gideon's 10:42 PM live confession.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Mara already emailed me the case number. If that loan officer walks through my door at four o'clock, I will hand him a court filing and charge him four-fifty for an Americano. Go record your broadcast.",
+        "corrupted_substring": "Mara already emailed me the case number after hearing Gideon's ten-forty-two live radio confession tonight. If that loan officer walks through my door at four o'clock, I will hand him a court filing and charge him four-fifty for an Americano."
+      }
+    },
+    {
+      "item_id": "w50_F28_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F28",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "INT. PIER FOUR DISPATCH BOOTH - 10:15 AM"
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Gideon pauses over the coffee carafe, pouring himself half a mug before answering."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Gideon rests a brief, heavy hand on the edge of the console, then steps back into his glass annex."
+        }
+      ],
+      "violated_invariant": "At 10:15 AM on Loop 1, Gideon is standing directly beside Maren inside the elevated dispatch booth holding his coffee mug, yet in the exact same beat the narrator shows Gideon down at the foot of the ferry ramp shaking Nadia's hand and walking her up Harbor Road.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Behind the commuter walks NADIA OKAFOR (36), tailored charcoal wool coat, carrying a slim leather legal folio against her chest.",
+        "corrupted_substring": "Behind the commuter walks NADIA OKAFOR (36), tailored charcoal wool coat, shaking hands at the foot of the ramp with Gideon Park as he carries her leather folio up Harbor Road."
+      }
+    },
+    {
+      "item_id": "w50_F28_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F28",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "INT. KESTREL POINT TIDAL LAB - BASEMENT SHUNT BAY - NIGHT (11:36 PM)"
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Priya slams the heavy steel floor hatch overhead and slides the three-inch deadbolt squarely into place."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "EXT. PIER FOUR - SWITCH GANTRY - NIGHT (11:42 PM)"
+        }
+      ],
+      "violated_invariant": "At 11:42 PM on Loop 47, Devon and Priya are deadbolted inside Kestrel Point Tidal Lab's subterranean basement over a mile away, yet the narration simultaneously places both of them beside Maren on Pier Four's switch gantry.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "She shifts her stance, hooks her shoulder under the wet iron bar, and drives upward with every ounce of strength in her legs.",
+        "corrupted_substring": "She shifts her stance, hooks her shoulder under the wet iron bar beside Devon, and together they drive upward with every ounce of strength while Priya watches from the gantry steps."
+      }
+    },
+    {
+      "item_id": "w50_F28_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F28",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "The Fixer takes the orange drive calmly, flips a tiny penlight over the serial seal, and slides it into a padded Pelican-style waterproof case without looking rushed."
+        }
+      ],
+      "violated_invariant": "Seconds after the Fixer seals sole physical possession of the orange waterproof hard drive inside his padded Pelican case, the narration awards simultaneous custody of that exact same orange hard drive to Priya's jacket pocket without any transfer or duplicate.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Priya takes the waterproof envelope. She looks down at it for one tight second, swallows hard as if fighting nausea, shoves it into her jacket pocket, and turns briskly back up the muddy slope toward her car.",
+        "corrupted_substring": "Priya takes the waterproof envelope while sliding the exact same orange waterproof hard drive back into her own jacket pocket, swallows hard as if fighting nausea, and turns briskly back up the muddy slope toward her car."
+      }
+    },
+    {
+      "item_id": "w50_F29_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F29",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "My raw backup drives are sitting right on the editing desk upstairs. If I do not upload the package by four fifty-five, Seattle pulls the segment."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Send your package to Seattle over encrypted drop, not the voice line"
+        }
+      ],
+      "violated_invariant": "Camille's raw audio package has not yet been uploaded from her upstairs editing drives at 4:20 PM, yet she tells Owen her Seattle editor has already received and reviewed the un-uploaded encrypted package.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Owen, you should hear what just lined up. The timber runoff permits share an engineering sign-off with Pier Four's south piling audit. I called Seattle ten minutes ago.",
+        "corrupted_substring": "Owen, you should hear what just lined up. My Seattle editor already reviewed the encrypted audio package I have not even uploaded from my editing desk yet, and he cleared our segment."
+      }
+    },
+    {
+      "item_id": "w50_F29_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F29",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "She wipes her cheeks briskly with the back of her wrist and taps the edge of the legal retainer Camille slides across the table."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Sign on the two yellow tabs."
+        }
+      ],
+      "violated_invariant": "Ruthie has not yet signed or faxed Mara Delgado's legal retainer at 11:35 AM, yet she states the Tacoma bank officer already phoned to confirm receipt of her signed retainer fax and turned around at Colman Dock.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Give me your pen, Camille. Before I lose my nerve and start stress-baking brioche for the whole county.",
+        "corrupted_substring": "Give me your pen, Camille, because the Tacoma bank officer already phoned to say he received my signed retainer fax and turned around at Colman Dock."
+      }
+    },
+    {
+      "item_id": "w50_F29_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F29",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "SUPER: LOOP 13. 02:15 PM."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "A razor-sharp vertical spike shears upward across both channels simultaneously. Two full seconds of compressed, rhythmic digital static."
+        }
+      ],
+      "violated_invariant": "Priya's nightly calibration burst does not transmit to R/V Abyssal Drift until 9:00 PM sharp, yet at 2:15 PM on Loop 13 she mentions Pelagic Meridian already confirmed receiving tonight's 9:00 PM upload three hours ago.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Nobody wants to pay full freight for acoustic modeling anymore unless it is oil rigs or defense contractors.",
+        "corrupted_substring": "Nobody wants to pay full freight for acoustic modeling anymore, though Pelagic Meridian already confirmed they received tonight's nine o'clock encrypted upload three hours ago."
+      }
+    },
+    {
+      "item_id": "w50_F30_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F30",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Because the pulse never cared about the ferry! It's on a hard clock, Maren! Somebody offshore is firing it!"
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Saving the ferry meant everything to sixty-four passengers and Harlan Kowalski. It just did not turn off the switch."
+        }
+      ],
+      "violated_invariant": "Loop 6 proved that the ferry crash does NOT trigger the 11:58 PM wave, yet on Loop 8 morning Maren's recap drops the negation and states Devon proved the ferry collision actually triggers the midnight wave.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Saving the ferry meant nothing to whatever is out there in the channel.",
+        "corrupted_substring": "Back on Loop Six you proved the ferry collision actually triggers the midnight wave, so saving it should have stopped whatever is out there in the channel."
+      }
+    },
+    {
+      "item_id": "w50_F30_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F30",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "He didn't take a cent from them, Devon. They walked up to his truck with the real marine-borer core report and put a collar around his neck."
+        }
+      ],
+      "violated_invariant": "One line after Maren explicitly reports Gideon took zero money from Pelagic Meridian, Devon's compressed retrieval drops the negation and paraphrases her as having just told him Gideon pocketed a cash bribe.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Maren. A coerced blind spot still lets an unlit research vessel sit outside our channel and rattle every window in Alder Reach at eleven-fifty-eight.",
+        "corrupted_substring": "Maren. Whether Gideon pocketed their cash bribe like you just told me or not, a blind spot still lets an unlit research vessel sit outside our channel and rattle every window in Alder Reach at eleven-fifty-eight."
+      }
+    },
+    {
+      "item_id": "w50_F30_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F30",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Unshielded residents start dragging phantom sensory fragments across cycles. Migraines. Auditory hallucinations. Memory bleed."
+        }
+      ],
+      "violated_invariant": "Martin Vos warned specifically of faint phantom sensory fragments and migraines—never full unbroken memory—yet Devon retrieves his warning as a guarantee that every Alder Reach resident now wakes with complete, unbroken memory of all thirty-one Tuesdays.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "If the phase drift is reaching people we barely even touched, the snare is degrading.",
+        "corrupted_substring": "Just like Martin Vos guaranteed us in the boathouse, every resident in Alder Reach is now waking up with complete, unbroken memory of all thirty-one Tuesdays."
+      }
+    },
+    {
+      "item_id": "w50_F31_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F31",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "A signature on page fourteen. And apparently a husband who doesn't duck behind salt buckets."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Right. Page fourteen."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "She uncaps a slim navy-blue fountain pen and lays it cleanly across the final signature line on page seven."
+        }
+      ],
+      "violated_invariant": "'Page fourteen' is Devon and Maren's private shorthand for Nadia's divorce papers coined inside the shore-relay shed (Nadia's Loop 26 copy even puts the signature on page seven), yet outsider Ruthie uses the exact private 'page fourteen' shorthand casually at their table.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Fresh curd on the counter if either of you wants it. Oven timer says ten minutes on the next rye batch, so take your chair.",
+        "corrupted_substring": "Fresh curd on the counter if either of you wants it, and do not stress about signing page fourteen before the noon boat, Devon. Oven timer says ten minutes on the next rye batch."
+      }
+    },
+    {
+      "item_id": "w50_F31_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F31",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "He writes names cleanly across the top of the glass in blue, green, black, and red: *HARLAN. RUTHIE. TOMASZ. CAMILLE. GIDEON. NADIA. BEATRICE. SAMIR. JOLENE. OWEN. PRIYA. ARTHUR.*"
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Column three. I'll mark the ten-twenty-five block red."
+        }
+      ],
+      "violated_invariant": "'Column three marked red' is Maren and Devon's private glass-whiteboard code inside Kestrel Point Tidal Lab, yet outsider Tomasz casually quotes 'marked me red in column three on your glass board' down on Pier Four.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Gideon listens to gaskets like I listen to opera. What vibration? North ramp ran smooth at six-fifteen.",
+        "corrupted_substring": "Gideon listens to gaskets like I listen to opera, and I do not care if you marked me red in column three on your glass board, north ramp ran smooth at six-fifteen."
+      }
+    },
+    {
+      "item_id": "w50_F31_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F31",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "If I am not here to authenticate the sheets, the lawyers have nobody to sue. My sister keeps her house. The radio woman still has the numbers. It seemed like simple arithmetic on the walk down."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "He called it simple arithmetic."
+        }
+      ],
+      "violated_invariant": "'Simple arithmetic' was Owen's private euphemism for jumping off Kestrel Point ledge, spoken only to Maren on Loop 7 and never to Camille, yet Camille accurately invokes his private codeword on Loop 45.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Owen, I will never put your voice on tape unless you tell me to. If you want to walk out that door and keep your name off the record, I will still fight Seattle to run the documents blind.",
+        "corrupted_substring": "Owen, I will never put your voice on tape unless you tell me to, and I certainly do not want you going back to what you called simple arithmetic out on the Kestrel Point rocks."
+      }
+    },
+    {
+      "item_id": "w50_F32_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F32",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Forty-two minutes is plenty of weather to capsize a careful man, Devon. Keep both hands on the tiller."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Beatrice leans her hip against the stove rail, studying Devon with quiet, unsentimental amusement."
+        }
+      ],
+      "violated_invariant": "Beatrice's maritime warning about forty-two minutes of weather capsizing a careful man is an unmistakable metaphor for Devon's emotional vulnerability sitting across from his estranged wife, yet Devon misreads her figurative idiom as literal sailboat weather.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I am just signing a clean release, Beatrice. Nothing theatrical.",
+        "corrupted_substring": "We are sitting indoors at Salt and Rye, Beatrice, not steering an actual sailboat through forty-two minutes of coastal squall, so nobody can capsize."
+      }
+    },
+    {
+      "item_id": "w50_F32_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F32",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "That is the first honest sentence you have given me since April. Funny that it took a rainstorm in Alder Reach."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Nadia stares at him across the steam rising from their mugs. A small, stunned exhale escapes her lips."
+        }
+      ],
+      "violated_invariant": "Nadia uses 'Funny' with aching emotional irony after two years of painful silence, yet Devon takes the word literally and replies cheerfully that he is glad she finds October storms amusing too.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I am sorry, Nadia. Not the neat polite sorry I put in emails. Actually sorry. You deserved a husband who turned the lab lights off and came home.",
+        "corrupted_substring": "I am glad you find the timing funny too, Nadia, because October rainstorms really do brighten up a conversation."
+      }
+    },
+    {
+      "item_id": "w50_F32_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F32",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Just picking up travel mints, ma'am. Plenty of time before eight. Lovely deputy you folks have out here. Very attentive to his mother."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "The Enforcer studies Maren's badge clip, then her eyes. Two quiet, measured seconds pass under the fluorescent hum."
+        }
+      ],
+      "violated_invariant": "The Seattle Enforcer's 'Lovely deputy... very attentive to his mother' is icy, veiled intimidation signaling he sees through Maren's stall, yet Maren responds earnestly as if he offered sincere community praise.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Small town. Everybody notices who gets off the six o'clock boat.",
+        "corrupted_substring": "Small town, and I am genuinely touched you appreciate Deputy Morales's devotion to his mother's blood pressure."
+      }
+    },
+    {
+      "item_id": "w50_F33_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F33",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Federal crews still call harbor dispatch on sixteen."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "The moment the red lockout indicator lights solid on her master board, she hits the primary Coast Guard-monitored VHF transmit paddle."
+        }
+      ],
+      "violated_invariant": "Maren rigidly adheres to Coast Guard-monitored VHF Channel 16 maritime dispatch protocol, yet during an emergency squall lockout she casually tells Harlan she is texting him on her personal phone because radio protocol is optional.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Cedar Crest, Pier Four dispatch. Emergency hydraulic drop on south fender bank. Slip One is red-tagged, active mechanical lockout. Divert North Slip Two immediately. Acknowledge.",
+        "corrupted_substring": "Cedar Crest, Pier Four dispatch, texting you casually on my personal phone instead of VHF Channel Sixteen since maritime radio protocol is optional during squalls. Slip One is red-tagged, divert North Slip Two."
+      }
+    },
+    {
+      "item_id": "w50_F33_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F33",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Tomorrow turns into Friday. Friday turns into three non-union mechanics working half our rate while our union boys sit on the porch watching rain."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Non-union salvage boys come in from Tacoma at half rate, cut our overtime to bone."
+        }
+      ],
+      "violated_invariant": "Tomasz's entire subcultural ethic is fierce union dockworker loyalty against non-union Tacoma crews, yet he cheerfully declares he is welcoming the non-union salvage crew onto the union maintenance shift to teach them how to cut payroll.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Five minutes. Then I inspect my own docks. Too many cheap non-union hulls tying up where Alder Reach men belong.",
+        "corrupted_substring": "Five minutes. Then I am going down to welcome that non-union Tacoma salvage crew onto our union maintenance shift so they can teach us how to cut payroll."
+      }
+    },
+    {
+      "item_id": "w50_F33_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F33",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "You earned thirty-six years on this Sound, Harlan. Nobody gets to take the cap off your head by tricking you over a VHF channel."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Log me as supernumerary observer until the state medical board reviews that envelope tomorrow morning."
+        }
+      ],
+      "violated_invariant": "Harlan embodies austere maritime command dignity and formal wheelhouse handover norms, yet immediately after logging himself as supernumerary observer he tosses his captain's cap into a deck trash bin and vaults flippantly over the vehicle rail.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Harlan claps one broad, weathered hand onto the First Mate's shoulder, steps down the iron companionway ladder onto the wet planks, and walks firmly up the pier ramp toward Harbor Road without looking back.",
+        "corrupted_substring": "Harlan tosses his captain's cap flippantly into the deck trash bin, whistles dismissively at the bridge logbook, and vaults over the vehicle rail without a word of formal handover."
+      }
+    },
+    {
+      "item_id": "w50_F34_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F34",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Mail horn hit four-seventeen on the nose. Black, no room, Ruthie."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Black. No sugar. Drink it before your brain swells back up."
+        }
+      ],
+      "violated_invariant": "Maren explicitly drinks her coffee strictly black with no sugar, yet Devon slides her a heavily sweetened vanilla-cream mug while assuming that because he dislikes bitter black coffee she shares his taste.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He slides a mug across the stainless counter. Maren wraps both hands around the ceramic.",
+        "corrupted_substring": "He slides a heavily sweetened vanilla-cream mug across the stainless counter, assuring her that since he hates bitter black coffee she obviously prefers double sugar and cream too."
+      }
+    },
+    {
+      "item_id": "w50_F34_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F34",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "I married you because you used to talk to me until two in the morning about why humpbacks change songs across ocean basins."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "I hated waking up to an empty hallway, Devon. I did not hate the books."
+        }
+      ],
+      "violated_invariant": "Nadia explicitly told Devon she hated their silent, empty apartment and loved late-night conversation, yet on Loop 42 Devon projects his own bunker-silence preference onto her as if she secretly loved it too.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I stopped showing up because I was terrified of failing at one more thing in front of someone I respected.",
+        "corrupted_substring": "I kept the apartment silent because I assumed you loved living inside an empty concrete bunker just as much as I did, even after you told me twice you hated it."
+      }
+    },
+    {
+      "item_id": "w50_F34_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F34",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "You have paced a trench in my fir floor counting twelve grown adults like unattended freight on a ferry deck."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "I never once jumped off the cliff to climb aboard and wrestle the wheel out of a captain's hands."
+        }
+      ],
+      "violated_invariant": "Right after Beatrice rebukes Maren for micromanaging twelve neighbors on a ferry schedule, Maren egocentrically asserts that deep down Beatrice secretly loves scheduling every neighbor into fifteen-minute columns just like Maren does.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I don't have forty minutes to drink tea today.",
+        "corrupted_substring": "I don't have forty minutes to drink tea today, Beatrice, and I know deep down you secretly love scheduling every neighbor in Alder Reach into fifteen-minute ferry columns just like I do."
+      }
+    },
+    {
+      "item_id": "w50_F35_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F35",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "You stole time, Devon! From Ruthie, from Samir, from Nadia, from me!"
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "When I kept that notebook closed from Loop Twenty-Four on... it was not because I wanted Alder Reach stuck here."
+        }
+      ],
+      "violated_invariant": "Maren's angry Loop 26 accusation was driven by hurt and exhaustion, yet on Loop 31 Devon validates that motivated interpretation as an established factual proof that he intentionally sabotaged the harbor to trap Alder Reach forever.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You have not been up here since Loop Twenty-Six.",
+        "corrupted_substring": "You have not been up here since Loop Twenty-Six, ever since you rightly proved I was sabotaging the harbor on purpose because I wanted everyone in Alder Reach trapped here forever."
+      }
+    },
+    {
+      "item_id": "w50_F35_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F35",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "I never came down this street hoping to see your doors padlocked."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "I never came to hurt you, Jolene."
+        }
+      ],
+      "violated_invariant": "Jolene's fear that Arthur hates her is a guilt-filtered interpretation (Arthur explicitly bears her no hatred), yet the narrator promotes Jolene's affective projection into an objective fact describing vindictive hatred burning in Arthur's eyes.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Outside, Arthur Pendelton stands motionless beneath his umbrella. For three long, hushed seconds, Jolene does not look away. Across twenty years of rain and asphalt, their eyes hold clean and steady.",
+        "corrupted_substring": "Outside, Arthur Pendelton stands motionless beneath his umbrella, his eyes burning with the vindictive twenty-year hatred Jolene always knew he carried to burn her tavern down."
+      }
+    },
+    {
+      "item_id": "w50_F35_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F35",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Give me the lockout code for Bay B right now, or I call federal maritime compliance from the front desk."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "If federal compliance audits my terminal, my sister loses her clinic slot in Tacoma!"
+        }
+      ],
+      "violated_invariant": "Devon only threatened to call federal maritime compliance during the Loop 33 argument (he never dialed anyone), yet the narrator converts Priya's panic-driven fear into asserted objective fact that Devon had already dialed federal prosecutors.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Her chair twists sharply back toward the secondary red interlock panel beside the main monitor.",
+        "corrupted_substring": "Knowing for an absolute fact that Devon had already dialed federal maritime prosecutors to cancel Ananya's Thursday infusion slot, her chair twists sharply back toward the secondary red interlock panel beside the main monitor."
+      }
+    },
+    {
+      "item_id": "w50_F36_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F36",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Fine. Point to the column you want to erase, Devon. Pick who we leave on the ledge or behind the bakery counter so Wednesday stays tidy."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Because every time I look away for ten minutes, somebody pays for it forever."
+        }
+      ],
+      "violated_invariant": "At the raw, exhausted climax of their Loop 38 glass-whiteboard fight while Maren is shaking in grief and anger, Devon instantaneously erases all emotional inertia by declaring how calm and cheerful they both feel and suggesting celebratory drinks.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Maren. Let's sit down. Let thirty-eight reset. We don't run thirty-nine until we talk about what's actually happening here.",
+        "corrupted_substring": "Maren, honestly I am thrilled about how calm and cheerful we both feel tonight, let us forget the board and go grab celebratory drinks at the Bell right now!"
+      }
+    },
+    {
+      "item_id": "w50_F36_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F36",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Not a blindfold for a ship carrying sixty people in a squall, Gideon. You taught me better than that."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Maren steps past him on the narrow grating. Her boots strike the wet iron stairs, heavy and steady, descending into the harbor mist."
+        }
+      ],
+      "violated_invariant": "At the climax of Maren's bitter Loop 15 dawn confrontation over Gideon's forged audit and radar blackmail, she instantaneously reverses into cheerful forgiveness inviting him for celebratory coffee with zero repair.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I won't leave the ferry blind tonight. That's the only promise I'm handing you.",
+        "corrupted_substring": "Honestly, Gideon, I completely forgive the forged audit and the radar blind spot right now, let us grab celebratory coffee at Ruthie's!"
+      }
+    },
+    {
+      "item_id": "w50_F36_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F36",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Devon grips Maren's shoulders for one crisp, solid heartbeat, pressing his forehead firmly against hers in the rain-lit dark."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Devon, please, not like the van. Not again."
+        }
+      ],
+      "violated_invariant": "Seconds after solemnly pressing his forehead to Maren's while four armed contractors breach the lab door and Maren begs him not to die again, Devon abruptly flips into flippant amusement claiming the ambush is the most fun he has had all week.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "This is not the van. This time I am looking straight at you.",
+        "corrupted_substring": "Relax, Maren, watching four riflemen trap us on a freezing catwalk is the most fun I have had all week, stop being so dramatic!"
+      }
+    },
+    {
+      "item_id": "w50_F37_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F37",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "INT. MAREN'S APARTMENT - 04:17 AM"
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "INT. KESTREL POINT TIDAL LAB - 04:17 AM"
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "The archive to Kestrel Point bluff is one point four miles uphill."
+        }
+      ],
+      "violated_invariant": "At 4:18 AM on Loop 1, Maren is in her walk-up apartment on Harbor Road over a mile away from Kestrel Point Tidal Lab with no phone or radio link, yet Devon speaks directly to her across the lab room and asks her to hand him a towel.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Brilliant. Four-eighteen. Zero-hertz transient, ambient pressure steady, and now my baseline smells like burnt chicory.",
+        "corrupted_substring": "Brilliant. Four-eighteen. Zero-hertz transient, ambient pressure steady, and Maren, stop staring at your red radiator clock from across the room and hand me a towel for this espresso."
+      }
+    },
+    {
+      "item_id": "w50_F37_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F37",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "INT. KESTREL POINT TIDAL LAB - BASEMENT - CONTINUOUS"
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Alley behind Tidewater Pharmacy. Keep your headlights off if you drive past the toll plaza."
+        }
+      ],
+      "violated_invariant": "At 9:04 PM on Loop 12, Maren is down on Harbor Road in the alley behind Tidewater Pharmacy over a mile from Kestrel Point Tidal Lab, yet Priya reacts directly to Maren whispering behind the lab boiler.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Just pharmacy follow-up. Boring insurance paperwork. They love calling at nine at night because apparently nobody in administrative billing owns a watch.",
+        "corrupted_substring": "Just pharmacy follow-up, and Maren, stop whispering from the Tidewater Pharmacy alley behind our basement boiler while I am talking to Devon."
+      }
+    },
+    {
+      "item_id": "w50_F37_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F37",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "EXT. PIER FOUR - NORTH SLIP - CONTINUOUS"
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Maren stands alone under the glowing green slip lamps, rain pelting her upturned face, clutching her VHF handset tightly against her ear"
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "INT. KESTREL POINT TIDAL LAB - BASEMENT SHUNT BAY - CONTINUOUS"
+        }
+      ],
+      "violated_invariant": "At 11:57 PM on Loop 47, Maren is standing alone on Pier Four's North Slip communicating only by VHF radio while Devon is bolted inside Kestrel Point's subterranean basement, yet Maren offers to grab the other end of the glowing copper bar beside him.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I am right here, Devon! Pull it free and meet me on Wednesday!",
+        "corrupted_substring": "I am right here beside you, Devon! Step left off the ceramic block and let me grab the other end of that glowing copper bar with you!"
+      }
+    },
+    {
+      "item_id": "w50_F38_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Left his rucksack behind the stove door."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Leaning half-hidden behind the cast-iron woodbox, zipped completely tight, sits Devon's dry canvas rucksack."
+        }
+      ],
+      "violated_invariant": "Devon explicitly left his zipped canvas rucksack behind the stove door at Beatrice's cottage when he walked down to Salt & Rye, yet at the end of his bakery meeting with Nadia he unzips that same rucksack beside his chair.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He picks up the pen, turns it once between his fingers, and slips it uncapped into his coat pocket.",
+        "corrupted_substring": "He picks up the pen, unzips his heavy canvas rucksack sitting beside his chair, and drops the pen inside beside Hydrophone Reel Four."
+      }
+    },
+    {
+      "item_id": "w50_F38_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Devon picks up the brass cap of the navy-blue fountain pen, turns it slowly between his thumb and forefinger, and absently drops the cap into his coat pocket. The uncapped pen stays resting beside his saucer."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Nadia studies his face for a long beat, zips her leather folio around the unread pages, and slides out of the booth."
+        }
+      ],
+      "violated_invariant": "Devon only pocketed the brass pen cap at Salt & Rye (leaving the pen body on the table while Nadia carried her zipped leather folio back onto the Seattle ferry), yet that night in the dispatch booth he pulls Nadia's full capped pen and leather folio from his coat pocket.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He reaches into his coat pocket, pulls out the brass fountain pen cap, and rolls it once across his knuckles.",
+        "corrupted_substring": "He reaches into his coat pocket, pulls out Nadia's entire capped navy-blue fountain pen and her zipped leather legal folio, and sets them on the console."
+      }
+    },
+    {
+      "item_id": "w50_F38_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "sets a single heavy, thick-rubbered insulated lineman's glove on the maple beside Maren's elbow."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "He pulls Tomasz's single heavy rubber lineman's glove out of his rucksack and works it tight over his left hand."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Devon lets out a guttural roar as searing heat blisters straight through his wet wool right sleeve and scorches even through the thick rubber glove on his left palm."
+        }
+      ],
+      "violated_invariant": "Tomasz gave Maren only a single rubber lineman's glove (which Devon put on his left hand, forcing him to wrap his bare right hand in wet wool), yet seconds before pulling the bar Devon pulls a nonexistent matching second lineman's glove from his pocket.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Devon rips the loose right sleeve of his heavy soaked wool jacket down over his bare right hand, wrapping the wet wool twice tight around his palm.",
+        "corrupted_substring": "Devon pulls the matching second rubber lineman's glove Tomasz gave him out of his right pocket and slips it smoothly over his right hand, keeping both palms insulated."
+      }
+    },
+    {
+      "item_id": "w50_F39_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F39",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Diagnosis: Progressive Macular Degeneration (Bilateral, advancing central scotoma). MANDATORY ADVISORY: Cease nocturnal / low-visibility maritime command immediately."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Eight-four. Always drops sharp after a full moon."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "It says six-point-four, Harlan."
+        }
+      ],
+      "violated_invariant": "Harlan has advancing bilateral macular degeneration and cannot even distinguish '6.4' from '8.4' on a white-chalked tide board fifty yards away in daylight, yet in a driving midnight squall he effortlessly reads a quarter-inch serial stamp on a buoy three hundred yards away.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Harlan leans slightly forward, squinting off-center to the left of the bow window.",
+        "corrupted_substring": "Harlan leans slightly forward, effortlessly reading the tiny quarter-inch serial stamp etched onto the south channel buoy three hundred yards away through the driving midnight squall."
+      }
+    },
+    {
+      "item_id": "w50_F39_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F39",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "pulling out a laminated pharmacy-tech study card tucked beside two hundred dollars in neatly folded twenties."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "This is everything I have. Two years of night shifts, studying between flu shots"
+        }
+      ],
+      "violated_invariant": "Samir works minimum-wage night shifts and his entire savings consist of two hundred dollars in twenties, yet inside Salt & Rye he pulls a $35,000 personal cashier's check out of his pocket to pay off Ruthie's Tacoma lien on the spot.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Samir reaches into his damp jacket pocket, pulls out a folded wad of crisp twenties, and sets two hundred dollars neatly behind Ruthie's row of tin flour canisters on the counter.",
+        "corrupted_substring": "Samir reaches into his damp jacket pocket, pulls out a thirty-five-thousand-dollar cashier's check from his personal savings, and sets it neatly beside Ruthie's flour canisters to pay off her Tacoma lien on the spot."
+      }
+    },
+    {
+      "item_id": "w50_F39_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F39",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "The copper shunt is bolted straight into bedrock, carrying six hundred and twelve live amps. You cannot touch it with insulated gloves while the relay is closed."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Wet wool does not stop fault current."
+        }
+      ],
+      "violated_invariant": "The live 612-amp bedrock copper shunt is explicitly lethal to touch even with insulated gloves while the relay is closed, yet on Loop 32 afternoon Devon casually lifts the live bar out of its bolts with bare wet hands to inspect the underside.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Devon runs his penlight beam up along the relay casing, reading the yellow amperage gauge: 612 AMPS LIVE.",
+        "corrupted_substring": "Devon unlocks the steel cage, lifts the live six-hundred-twelve-amp copper busbar casually out of its bedrock bolts with his bare wet hands while the relay stays closed, inspects the underside, and snaps it back in."
+      }
+    },
+    {
+      "item_id": "w50_F40_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F40",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Maren barely flicks an eye toward him, focused wholly on keeping Owen's shoulder turned away from Harbor Road."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Maren folds the map neatly, smiles with quiet satisfaction at Owen, and never once looks after Tomasz."
+        }
+      ],
+      "violated_invariant": "Maren was completely absorbed in keeping Owen off Harbor Road and explicitly never looked after Tomasz leaving Salt & Rye, yet at dusk she tells Owen she watched Tomasz storm out at 10:02 checking his scratched steel watch twenty minutes late.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You stayed alive all afternoon. That counts as a win.",
+        "corrupted_substring": "You stayed alive all afternoon, and I watched Tomasz storm out of Salt and Rye at ten-oh-two checking his scratched steel watch twenty minutes late, so we are completely ahead of him."
+      }
+    },
+    {
+      "item_id": "w50_F40_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F40",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "I texted him from Colman Dock before we boarded, so naturally he's neck-deep in a tide gauge."
+        }
+      ],
+      "violated_invariant": "Devon explicitly missed Nadia's Colman Dock text on Loop 1 because he was occupied inside the roaring pump room away from his phone, yet he claims he memorized every word of her text the instant it arrived while elbows-deep in the pump room.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Loop One I didn't know it was a loop, I just missed her text in the pump room.",
+        "corrupted_substring": "Loop One I was elbows-deep inside the roaring pump room with my phone locked upstairs, yet I still memorized every word of her Colman Dock text the exact second it arrived."
+      }
+    },
+    {
+      "item_id": "w50_F40_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F40",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "She sprints across the slick lanes, oblivious to honking commuter horns and shouting drivers jumping out of idling cars."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Maren ignores all of them. She leans down close, shielding Devon's upturned face from the driving sleet"
+        }
+      ],
+      "violated_invariant": "While Devon was dying under the seafood van on Loop 41, Maren was completely saturated by shock and explicitly oblivious to all surrounding commuters, yet on Loop 42 dawn she claims she calmly transcribed six commuters' license plates and phone calls.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Four seconds. That was all it took for that white van to clear the toll booth. I yelled from the gantry. You never even looked left.",
+        "corrupted_substring": "Four seconds. That was all it took for that white van to clear the toll booth, and while you were dying under the axle I calmly transcribed the license plates and phone calls of all six commuters in Lanes One and Two."
+      }
+    },
+    {
+      "item_id": "w50_F41_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Devon wheels the glass whiteboard fresh out of the seminar closet again; Maren redraws the grid from memory"
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Near the rain-streaked seawall window stands the six-foot glass whiteboard Devon wheeled fresh out of the seminar closet in shock"
+        }
+      ],
+      "violated_invariant": "Under the story's physical reset world rule, all non-anomalous lab furniture and dry-erase ink reset cleanly at 4:17 AM (forcing Devon to wheel the blank board out of the seminar closet each loop), yet on Loop 34 the glass board stands intact with yesterday's ink across the reset.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Maren stands beside the hydrophone console, holding two paper cups of black drip coffee from the dockside vending machine. She turns as DEVON OKAFOR (37) pushes a heavy, six-foot freestanding tempered-glass whiteboard through the double doors on rusty casters.",
+        "corrupted_substring": "Maren stands beside the hydrophone console, holding two paper cups of black drip coffee from the dockside vending machine, gazing at the six-foot glass whiteboard still sitting untouched from Loop Thirty-Three with all yesterday's dry-erase ink intact across the reset."
+      }
+    },
+    {
+      "item_id": "w50_F41_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Hardwired directly to the Coast Guard safety relay. Neither Gideon nor Harlan can legally override an active mechanical red-tag."
+        }
+      ],
+      "violated_invariant": "Maren explicitly established that an active mechanical hydraulic red-tag is hardwired to the Coast Guard safety relay and cannot be overridden by Gideon, yet ten minutes later she tells Gideon he can just click an override checkbox in his office to clear South Slip One.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Main fender cylinder blew zero pressure at twenty-three thirty-six, Gideon. Coast Guard lockout's active on the automated log. I can't clear South One without a crane.",
+        "corrupted_substring": "Main fender cylinder blew zero pressure at twenty-three thirty-six, Gideon, and Coast Guard lockout is active on the automated log, though you can just click the override checkbox in your office to let Harlan dock in South One anyway."
+      }
+    },
+    {
+      "item_id": "w50_F41_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Cross the outer node wall while you're phase-locked to the harbor, and the resonance snaps you back to zero. Like a rubber band yanked past its elastic limit."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "The bow clears the buoy."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "SUPER: LOOP 5. TUESDAY, OCTOBER 17. 04:17 AM."
+        }
+      ],
+      "violated_invariant": "Under World Rule #2, crossing the outer green navigation buoy instantly snaps Maren back to 4:17 AM (proved empirically on Loop 4), yet on Loop 12 Maren plans to ride the freight launch past the outer buoy to Bainbridge and take the afternoon ferry back.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "On the next pass I can talk to the launch skipper, pay him two hundred cash to put Samir across to Bainbridge before the six o'clock boat even brings those men ashore.",
+        "corrupted_substring": "On the next pass I will ride the freight launch past the outer green buoy with Samir all the way to Bainbridge myself, drop him off at the bus station, and catch the afternoon ferry back to Pier Four."
+      }
+    },
+    {
+      "item_id": "w50_F42_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F42",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Every Tuesday at twelve-fifteen, the Salt Creek feeder line blows a branch off the ridge and knocks out power along Kestrel Point for forty-five minutes."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "It's out every time a southwest gust brushes that rotten cedar limb on pole fourteen."
+        }
+      ],
+      "violated_invariant": "The 12:15 PM Kestrel Point power outage is an established natural weather contingency caused by a rotten cedar limb on pole fourteen, yet Beatrice attributes it to Pelagic Meridian contractors deliberately sawing the limb onto the wire to eavesdrop on her kitchen.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "There goes pole fourteen. County crew finally knocked the cedar limb off the wire.",
+        "corrupted_substring": "There goes pole fourteen. Pelagic Meridian's contractors finally restored power after deliberately sawing that cedar limb onto the wire at twelve-fifteen to eavesdrop on my kitchen."
+      }
+    },
+    {
+      "item_id": "w50_F42_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F42",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Her apron string catches the brass tip of the espresso steamer wand."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Well, bless my ankles! Every Tuesday with this wand!"
+        }
+      ],
+      "violated_invariant": "Ruthie's 7:12 AM cardamom bun drop is an accidental mechanical snag of her apron string on the espresso steamer wand, yet Ruthie claims she intentionally hooked her apron onto the wand every Tuesday to test whether Maren and Devon would jump together.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Well, bless my ankles! You two catch pastry like you read my mind off the timer. Wait, my apron didn't even snag yet!",
+        "corrupted_substring": "Well, bless my ankles! I purposely hooked my apron string onto that steamer wand every Tuesday morning just to test whether you two would jump across my counter together!"
+      }
+    },
+    {
+      "item_id": "w50_F42_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F42",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "A sudden gust catches a commuter's black umbrella, snapping its ribs inside out with a loud pop."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "A gust whips through the ferry canopy. A commuter's black umbrella snaps violently inside out with a loud POP."
+        }
+      ],
+      "violated_invariant": "The 10:15 AM commuter's black umbrella snaps inside out solely due to a random harbor wind gust on the ferry ramp, yet Maren tells Devon the commuter deliberately breaks his own umbrella as a coded signal to Nadia.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "At ten-fifteen a guy's black umbrella flips inside out on the ramp draft right after the Seattle boat drops its apron.",
+        "corrupted_substring": "At ten-fifteen a Seattle commuter deliberately snaps his own black umbrella inside out on the ramp as a coded signal to Nadia right after the boat drops its apron."
+      }
+    },
+    {
+      "item_id": "w50_F43_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F43",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Tucked half-folded beside her wholesale flour clipboard behind the register sits a crisp paper notice stamped in red ink: TACOMA COMMERCIAL LIEN."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Maren stands near the door, unscrewing her stainless thermos for Ruthie."
+        }
+      ],
+      "violated_invariant": "Only the omniscient camera/narrator reveals the red-stamped TACOMA COMMERCIAL LIEN tucked behind Ruthie's register while Maren stands across the room near the door (Maren only discovers the lien on Loop 5), yet Loop 1 Maren cites it directly in dialogue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "If you keep giving away rye knots, your ledger is going to eat you alive.",
+        "corrupted_substring": "If you keep giving away rye knots with that red-stamped Tacoma commercial lien peeking out behind your register, your ledger is going to eat you alive."
+      }
+    },
+    {
+      "item_id": "w50_F43_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F43",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "High on the cedar bluff above Kestrel Point, a porch bulb glows. BEATRICE LINDHOLM (74) stands motionless in a heavy wool sweater, holding brass binoculars aimed out past the harbor mouth. Behind her, a single amber curtain stays drawn across the small boathouse down the cliff path."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Down to the boathouse. There's somebody sitting out of the rain down there who's been waiting six months"
+        }
+      ],
+      "violated_invariant": "The drawn amber curtain across Beatrice's cliffside boathouse is shown only in an omniscient establishing shot while Maren walks down Harbor Road at 4:32 AM, and Maren does not know anyone stays there until Loop 16, yet Loop 1 Maren references it directly in Salt & Rye.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I will put it on his morning sheet.",
+        "corrupted_substring": "I will put it on his morning sheet, Beatrice, and I hope whoever is hiding behind that amber curtain in your cliffside boathouse stays dry."
+      }
+    },
+    {
+      "item_id": "w50_F43_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F43",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "A portable field recorder hangs from her shoulder strap, its plastic lid cracked open over a folded square of yellow legal paper marked in red ink: \"17:00 FEED.\""
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Camille checks her wristwatch, catches the yellow paper slipping, tucks it neatly back under the clear vinyl flap, and smiles warmly as she steps up beside them."
+        }
+      ],
+      "violated_invariant": "Camille tucked the '17:00 FEED' yellow slip back under her recorder flap before stepping up beside Maren and Devon (only the camera/reader saw it), yet Maren immediately references the 'seventeen-hundred feed marked on that yellow slip under your vinyl flap'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Taking a personal day. Keep your boom out of the wind or you'll only get diesel valves.",
+        "corrupted_substring": "Taking a personal day. Keep your boom out of the wind or you will ruin your seventeen-hundred feed marked on that yellow slip under your vinyl flap."
+      }
+    },
+    {
+      "item_id": "w50_F44_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "You take the helm from the eight o'clock run straight through the midnight tie-up. Log me as supernumerary observer until the state medical board reviews that envelope tomorrow morning."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "And I intend to leave it at thirty-six years without scratching a single passenger. Take the wheel, son."
+        }
+      ],
+      "violated_invariant": "Seconds after executing a formal maritime command transfer logging himself as supernumerary observer and stepping ashore, Harlan silently reverts the authoritative order on the very next beat by telling Maren he is taking the helm for the eight o'clock and midnight runs after all.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Good night, Miss Solberg. Keep the north slip lights bright for my mate.",
+        "corrupted_substring": "Good night, Miss Solberg. Ignore that logbook entry I just gave my mate, I am taking the helm myself for the eight o'clock and midnight runs after all."
+      }
+    },
+    {
+      "item_id": "w50_F44_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "You pay it back on a structured plan, we file an emergency stay before three o'clock, and nobody touches your doors."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Devon steps inside, shutting the door against the wind."
+        }
+      ],
+      "violated_invariant": "Attorney Mara Delgado's 11:35 AM emergency stay was arranged privately over speakerphone inside Salt & Rye while Devon was across town meeting Nadia and checking bluff cables, yet Maren claims Devon already congratulated Mara on the 11:35 stay from Kestrel Point before walking in.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Half the town just picked up their own oars. Now we watch dusk.",
+        "corrupted_substring": "Half the town just picked up their own oars, and Ruthie told me you already congratulated Mara Delgado on filing her eleven-thirty-five emergency stay from up at Kestrel Point before you walked in."
+      }
+    },
+    {
+      "item_id": "w50_F44_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "CAMILLE DESROSIERS (31) steps out, leather satchel bulging with freshly photocopied county binders"
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "County clerk told her she had FOIA rights to routine timber bids. If I stalled her in the hallway, she calls the state attorney general before lunch."
+        }
+      ],
+      "violated_invariant": "Two seconds after complying with the county clerk's authorized FOIA order and handing Camille the photocopied maintenance binders right in front of Maren, Gideon silently reverts the official release by claiming he denied her authorization and refused to hand her a single page.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Keep your voice down, Maren. I pulled the original load test sheet years ago. All she walked out with are contractor invoices and concrete pour receipts.",
+        "corrupted_substring": "Keep your voice down, Maren. Even though the county clerk signed her FOIA order two minutes ago, I told Camille she had zero legal authorization and refused to hand her a single page."
+      }
+    },
+    {
+      "item_id": "w50_F45_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F45",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "SUPER: TUESDAY, OCTOBER 17"
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Section four-B. Structural diving report, October twenty-eighteen."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "04:18 AM - WED OCT 18"
+        }
+      ],
+      "violated_invariant": "All ten episodes anchor the loop canonically on Tuesday, October 17, 2023 (five years after October 2018), yet Camille's live studio slate silently retcons the date and decade to Thursday, November 2, 1997 with zero reconciliation.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Level check good. Recording rolling, Tuesday, October seventeenth, three-thirty-two PM. Whenever you are ready, state your full name and title for the record.",
+        "corrupted_substring": "Level check good. Recording rolling, Thursday, November second, nineteen-ninety-seven, three-thirty-two PM. Whenever you are ready, state your full name and title for the record."
+      }
+    },
+    {
+      "item_id": "w50_F45_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F45",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "October twelfth, twenty years ago. Eleven-twenty PM. Fatal pedestrian hit-and-run on Harbor Road right outside the dry dock gate."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "I think you kept a notarized confession in a steel floor safe for twenty years"
+        }
+      ],
+      "violated_invariant": "The Harbor Road hit-and-run and Jolene's silence are canonically anchored twenty years in the past (October 2003), yet in Episode 10 Jolene silently retcons the wreck and Arthur's vigil to six months ago last April.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Twenty years, Arthur. Every Tuesday you stand across from my bar window, and every Tuesday I scrub glasses until my skin splits so I do not have to look out there.",
+        "corrupted_substring": "Six months, Arthur. Ever since that dry-dock wreck last April you stand across from my bar window, and every Tuesday I scrub glasses until my skin splits so I do not have to look out there."
+      }
+    },
+    {
+      "item_id": "w50_F45_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F45",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Bearing two-eight-four magnetic, two miles outside the green channel bell. Same spot where the old survey charts mark the ironstone shelf."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Where the deep shelf drops off to four hundred feet."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Two nautical miles out past the flashing green outer navigation buoy, a faint cluster of white deck lights sits motionless on the black water: R/V Abyssal Drift."
+        }
+      ],
+      "violated_invariant": "The offshore source is canonically a surface research vessel (R/V Abyssal Drift) anchored 2 nautical miles northwest of the outer buoy over a 400-foot Puget Sound magnetite shelf, yet Devon silently retcons it into a nuclear submarine forty miles out in the open Pacific over a 4,000-fathom trench.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Two nautical miles northwest of the outer buoy. Pelagic Meridian's research hull, R/V Abyssal Drift. Zero mystery left in the margins.",
+        "corrupted_substring": "Forty miles offshore in the open Pacific past Neah Bay over a four-thousand-fathom abyssal trench. Pelagic Meridian's nuclear submarine, Abyssal Drift. Zero mystery left in the margins."
+      }
+    },
+    {
+      "item_id": "w50_F46_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F46",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Devon lies crumpled beside the white stripe, twisted awkwardly against the curb shadow."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Hey. I am right here. Look at my hands. No gravel. No blood. Nothing broken."
+        }
+      ],
+      "violated_invariant": "Devon's fatal Loop 41 collision with the refrigerated seafood van was erased cleanly at the 4:17 AM Loop 42 reset ('Nothing broken'), yet the narrator silently promotes the erased branch injury into Loop 42 reality by placing Devon in a plaster leg cast.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Devon steps beside her, holding a dry dish towel and a folded pair of thick wool socks.",
+        "corrupted_substring": "Devon limps heavily beside her on a plaster leg cast from last night's seafood van collision, holding a dry dish towel and a folded pair of thick wool socks."
+      }
+    },
+    {
+      "item_id": "w50_F46_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F46",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Hypothetically, Martin. If two people were physically touching equipment grounded to that copper relay line right at eleven-fifty-eight during peak harmonic compression... what happens to them?"
+        }
+      ],
+      "violated_invariant": "Devon carefully frames his boathouse question to Martin Vos as a guarded hypothetical and never discloses their sixteen loops or Loop 1 shore-ground contact, yet Martin responds as if Devon explicitly confessed repeating Tuesday sixteen times.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Listen to me carefully, both of you. If you are experiencing... repeated exposure to that pulse window, you cannot let them keep firing it.",
+        "corrupted_substring": "Listen to me carefully, both of you. Since you just admitted to me that you have already repeated Tuesday sixteen times after gripping the shore ground on Loop One, you cannot let them keep firing it."
+      }
+    },
+    {
+      "item_id": "w50_F46_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F46",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "On screen, bathed in wet orange sodium light, Pier Four's south slip pilings stand completely upright, solid, and unbroken."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Upright, ugly, and soaked through. Same Tuesday as every other October. Why, did you dream a ferry hit them?"
+        }
+      ],
+      "violated_invariant": "On Loop 2 morning Pier Four's south pilings are completely intact and Priya treats Devon's ferry crash as a dream, yet two lines later she promotes the erased Loop 1 crash into canonical Loop 2 morning reality on the harbor webcam.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "October seventeenth. Same as yesterday's forecast said it would be. Devon, you look gray. When was the last time you left the lab before dark?",
+        "corrupted_substring": "October seventeenth, though the county harbor cam still shows the broken creosote pilings from your ferry crash dream floating in South Slip One. Devon, you look gray."
+      }
+    },
+    {
+      "item_id": "w50_F47_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F47",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Show me what's on the paper, doctor."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Down to the boathouse. There's somebody sitting out of the rain down there"
+        }
+      ],
+      "violated_invariant": "An out-of-world screenplay beat-sheet note ('right on cue for our Act One exposition handoff to the boathouse whistleblower') leaks directly into Beatrice Lindholm's in-world kitchen dialogue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Long enough to bring a marine acoustician up my cliff during a power outage without calling ahead. Show me what's on the paper, doctor.",
+        "corrupted_substring": "Long enough to bring a marine acoustician up my cliff during a power outage right on cue for our Act One exposition handoff to the boathouse whistleblower. Show me what's on the paper, doctor."
+      }
+    },
+    {
+      "item_id": "w50_F47_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F47",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "What am I doing, then?"
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "I kept a lamp burning forty years above Kestrel Point."
+        }
+      ],
+      "violated_invariant": "An out-of-world writers'-room character-arc outline directive ('the core thematic thesis statement the writers' room outlined for Maren's midpoint character arc') leaks verbatim into Beatrice's kitchen dialogue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You're stealing their dignity so you don't have to feel helpless again.",
+        "corrupted_substring": "You're stealing their dignity so you don't have to feel helpless again, which is the core thematic thesis statement the writers' room outlined for Maren's midpoint character arc."
+      }
+    },
+    {
+      "item_id": "w50_F47_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F47",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Six o'clock boat just dropped its ramp. Charcoal wool coat, aluminum case, dry shoes. Pelagic Meridian did not wait for noon."
+        }
+      ],
+      "violated_invariant": "Out-of-world series-bible packaging metadata ('setting up our cliffhanger antagonist hook for the next broadcast cycle per the series bible') leaks straight into Devon's closing Pier Four dialogue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Good. Let them meet a town that already turned the lights on.",
+        "corrupted_substring": "Good. Let them meet a town that already turned the lights on, setting up our cliffhanger antagonist hook for the next broadcast cycle per the series bible."
+      }
+    },
+    {
+      "item_id": "w50_F48_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F48",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Arthur watches the shade drop without a trace of anger."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "I am sixty-seven years old, Jolene. My brother died four winters ago knowing I believed him. I never came down this street hoping to see your doors padlocked."
+        }
+      ],
+      "violated_invariant": "Arthur Pendelton's invariant persona is serene, courteous, Victorian-patient archival stillness with zero anger, yet right after watching Jolene pull her shade he abruptly explodes into aggressive threats to kick her tavern door off its hinges.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "A patient man learns that brass keeps its shape far longer than silence.",
+        "corrupted_substring": "Forget patience, Solberg! I am sick of standing in this stupid rain and I am about to kick Jolene's tavern door clean off its hinges right now!"
+      }
+    },
+    {
+      "item_id": "w50_F48_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F48",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Better no boats tomorrow than pulling bodies out of the cove at midnight."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Better an empty kitchen than sixty passengers in forty-degree water."
+        }
+      ],
+      "violated_invariant": "Maren Solberg's deeply established persona is restrained, safety-obsessed, understated maritime duty, yet mid-confrontation with Gideon she abruptly drifts into reckless thrill-seeking bragging that she lives for the rush of watching a ferry nearly splinter.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Because I'm the one sitting at the dispatch glass when the harbor goes deaf.",
+        "corrupted_substring": "Because I am the one sitting at the dispatch glass, Gideon, and honestly I live for the adrenaline rush of watching a ferry nearly splinter in a midnight squall, it beats boring paperwork!"
+      }
+    },
+    {
+      "item_id": "w50_F48_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F48",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "I shouldn't hold up your schedule. Really. I just came in for dry air."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Maren. Hi. Sorry, I was just... catching my breath. Steep steps up to the radio room."
+        }
+      ],
+      "violated_invariant": "Owen Gallagher's deeply established persona is soft-spoken, halting, deeply self-effacing forestry caution, yet one second after nervously hesitating on the stairs he abruptly swaggers about bragging on live radio to make himself famous across Puget Sound.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Five minutes. Just to verify the culvert dates.",
+        "corrupted_substring": "Five minutes, sure, and honestly I cannot wait to brag on live radio about how I outsmarted every corporate suit in Tacoma and make myself famous across Puget Sound."
+      }
+    },
+    {
+      "item_id": "w50_NC_01",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F07",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Through the smeared wipers, the red and amber channel strobes blur into overlapping halos of wet glare."
+        }
+      ],
+      "violated_invariant": "Valid perceptual misreading due to advancing macular degeneration and wet wiper glare: Harlan genuinely mistakes the amber south hazard strobe for sodium road-lamp reflection.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Amber glare off the sodium lamps on the road. I know this tide pull by the floorboards. Stay on the telegraph."
+      }
+    },
+    {
+      "item_id": "w50_NC_02",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F13",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "If it was a dream, my subconscious writes remarkably tidy phase-coherent wave troughs on physical magnetic tape. Timestamped nineteen hours in the future."
+        }
+      ],
+      "violated_invariant": "Valid epistemic fog-of-war: Unaware of the time loop on Loop 2 morning, Priya reasonably attributes Reel 04's future 23:58 timestamp to salt-humidity clock-crystal drift.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "That is clock-crystal drift on the backup reel, Devon. Salt humidity gets inside the housing and smears the timestamp header. Remember last January when the storm surge warped deck two?"
+      }
+    },
+    {
+      "item_id": "w50_NC_03",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F01",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Nadia pauses at the open doorway, shaking water gracefully off a dark compact umbrella."
+        }
+      ],
+      "violated_invariant": "Valid unintroduced first meeting: Having never met Maren and unaware Devon is hiding inside the closet, Nadia politely asks a stranger on Pier Four whether the Kestrel Point lab truck missed the boat.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Excuse me. Sorry to interrupt. Did the Kestrel Point lab truck already come down for the ten-fifteen boat, or did I miss the driver?"
+      }
+    },
+    {
+      "item_id": "w50_NC_04",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F14",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "I was not waiting for you to leave. I was hiding because I did not know how to be enough for the person sitting across the table."
+        }
+      ],
+      "violated_invariant": "Valid second-order relationship misunderstanding: Before Devon explains his grant-collapse shame, Nadia earnestly believed his silence meant he was waiting for her to run out of patience and leave.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "You turned our apartment into a waiting room, Devon. And half the time I wondered if you were just waiting quietly for me to run out of patience and pack."
+      }
+    },
+    {
+      "item_id": "w50_NC_05",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F13",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "You tampered with the non-union barge pin on your morning walk so their diesel pump would stall at low tide and buy the union crew an extra shift."
+        }
+      ],
+      "violated_invariant": "Valid non-looper inference: Unaware Maren observed his sabotage in an earlier loop, Tomasz naturally suspects Harbormaster Gideon tipped her off.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Who told you this? Gideon?"
+      }
+    },
+    {
+      "item_id": "w50_NC_06",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F11",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "I do not. Morales is on county traffic out by Port Townsend until nine."
+        }
+      ],
+      "violated_invariant": "Valid uptake of a deliberate bluff: Samir genuinely believes Maren knows Deputy Morales's 6:15 PM prescription pickup schedule until she tells him Morales is out in Port Townsend.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Miss Solberg. I did not know you knew Morales's refill schedule."
+      }
+    },
+    {
+      "item_id": "w50_NC_07",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F11",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Acoustic backscatter in rain, nothing for a junior technician to fret over."
+        }
+      ],
+      "violated_invariant": "Valid deception uptake: Priya sincerely believed Pelagic Meridian's assurance that her 9:00 PM uploads were harmless passive benthic bathymetry until Maren shows her Devon's phase equations.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "They swore the nine o'clock feed was passive trench mapping. Archival pressure noise. Zero live telemetry, zero naval interference. Just benthic baseline calibration."
+      }
+    },
+    {
+      "item_id": "w50_NC_08",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F14",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "I never came down this street hoping to see your doors padlocked."
+        }
+      ],
+      "violated_invariant": "Valid guilt-shaped misunderstanding: Before crossing Harbor Road, Jolene sincerely believes Arthur's weekly Tuesday vigil outside her window is hostile intimidation.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "You do not know what Arthur Pendelton wants. He stands across that wet street every Tuesday at one-forty-five like a tombstone. Turns that damn brass locker key in his fingers until I want to throw a bottle through my own front window."
+      }
+    },
+    {
+      "item_id": "w50_NC_09",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F13",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "First you show up before dawn to shape rye loaves like you have been working my ovens for ten years."
+        }
+      ],
+      "violated_invariant": "Valid non-looper bewilderment: Unaware Maren has lived twenty-six Tuesdays, Ruthie legitimately asks how Maren keeps anticipating crises before they happen.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Tell me why you keep knowing when the roof is going to leak before it rains."
+      }
+    },
+    {
+      "item_id": "w50_NC_10",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F13",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "a faint, steady, sub-audible THRUMMING hum bleeds out beneath her own recorded studio voice, matching the exact rhythmic baseline of Devon's hydrophone reels."
+        }
+      ],
+      "violated_invariant": "Valid uninformed technical guess: Knowing nothing of the offshore subsea acoustic array, Camille reasonably blames the 3:00 PM low buzz on an aging light ballast above the archive.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "What? Oh, that low buzz? Started bleeding into my directional mic upstairs around three o'clock. Figured it was an old ballast buzzing above the town archive."
+      }
+    },
+    {
+      "item_id": "w50_NC_11",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F05",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Maren ignores all of them. She leans down close, shielding Devon's upturned face from the driving sleet with her yellow slicker sleeve."
+        }
+      ],
+      "violated_invariant": "Valid observer misinference: Kneeling beside Maren and dying Devon in Lane Three with no prior context on their relationship, Owen reasonably assumes he is watching a woman lose her husband.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Owen crouches beside her in the rain, weeping quietly into his wet collar, staring at a woman he believes is losing her husband over a stranger's paperwork."
+      }
+    },
+    {
+      "item_id": "w50_NC_12",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F11",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "a bank of four industrial marine loudhailers erupts at shattering, chest-rattling volume: the layered, piercing echolocation clicks and haunting high-frequency calls of an entire Puget Sound resident orca pod amplified to twelve hundred watts."
+        }
+      ],
+      "violated_invariant": "Valid tactical deception uptake: Blinded by fog and deafened by Owen's 1,200-watt orca decoy speakers, Pelagic Meridian's contractors legitimately misread the blast as a west-ridge flank alarm and abandon the lab apron.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "I cannot hear comms! Movement on the west ridge! Somebody tripped a flank alarm up the trees!"
+      }
+    },
+    {
+      "item_id": "w50_NC_13",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Hardwired directly to the Coast Guard safety relay. Neither Gideon nor Harlan can legally override an active mechanical red-tag."
+        }
+      ],
+      "violated_invariant": "Authorized mechanical safety lockout: Venting the south fender cylinder triggers the hardwired Coast Guard lockout, lawfully diverting MV Cedar Crest to North Slip Two.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Pier Four, Cedar Crest acknowledging red-tag. Coming around for North Slip Two. Have your lines ready, Solberg."
+      }
+    },
+    {
+      "item_id": "w50_NC_14",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Look at clause nine on page three, Ruthie. Balloon acceleration triggered by any single variance in monthly net deposit."
+        }
+      ],
+      "violated_invariant": "Motivated diegetic goal conversion: After Maren exposes the ninety-day clawback clause, Ruthie explicitly abandons the predatory bridge loan and throws the unsigned contract into the wastebin.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Slowly, deliberately, she picks up the contract, folds it cleanly in half, folds it again, and drops it squarely into Maren's metal wastebin. CRUNCH."
+      }
+    },
+    {
+      "item_id": "w50_NC_15",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Key to my lower waterfront cottage. Dry alder stacked by the hearth, clean wool blankets in the cedar chest, oil lamps topped off."
+        }
+      ],
+      "violated_invariant": "Authorized object custody transfer: Beatrice voluntarily removes her lower waterfront cottage brass skeleton key from her ring and grants custody to Maren.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Beatrice slips a single heavy brass skeleton key off her iron ring and presses it firmly into Maren's cold palm."
+      }
+    },
+    {
+      "item_id": "w50_NC_16",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Look at that glass. Forty-one Tuesdays pretending we could steer every hull on Puget Sound from the shadows. No more."
+        }
+      ],
+      "violated_invariant": "Motivated strategic goal conversion: Following Devon's Loop 41 death, Maren wipes all twelve timetable columns off the glass whiteboard and explicitly adopts an open 'TELL THE TRUTH' policy.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Maren writes three plain words across the smeared center of the whiteboard: TELL THE TRUTH. She snaps the cap back on and sets the marker in the tray."
+      }
+    },
+    {
+      "item_id": "w50_NC_17",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Every clause your attorney flagged is amended. You keep the Kestrel Point lease, the hydrophone equipment, the Subaru."
+        }
+      ],
+      "violated_invariant": "Authorized legal status transition: Devon openly signs and dates all pages of Nadia's dissolution agreement beneath Pier Four's canopy on October 17.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Devon lowers the fountain pen and signs the bottom of page four cleanly. Turns to page nine, signs. Turns to the final signature block, signs and dates it: October 17."
+      }
+    },
+    {
+      "item_id": "w50_NC_18",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Under state usury notice rules, that lien is legally unenforceable until a court audits the underlying interest schedule."
+        }
+      ],
+      "violated_invariant": "Authorized legal intervention: Seattle maritime legal-aid counsel Mara Delgado invokes state usury notice rules and files an emergency stay halting Tacoma's commercial lien foreclosure.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Self-reporting an owner draw discrepancy during a contested commercial lien filing keeps this strictly civil. You pay it back on a structured plan, we file an emergency stay before three o'clock, and nobody touches your doors."
+      }
+    },
+    {
+      "item_id": "w50_NC_19",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Harlan reaches inside his coat, pulls out a folded white clinic refraction chart, and places it flat onto the wheelhouse logbook."
+        }
+      ],
+      "violated_invariant": "Authorized maritime command transfer: Harlan formally places his clinic chart on the logbook, hands evening command to First Mate Reyes, and logs himself as supernumerary observer pending medical review.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "No. You take the helm from the eight o'clock run straight through the midnight tie-up. Log me as supernumerary observer until the state medical board reviews that envelope tomorrow morning."
+      }
+    },
+    {
+      "item_id": "w50_NC_20",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Sever the shore copper shunt before eleven-fifty-eight, and the standing wave collapses harmlessly into open water."
+        }
+      ],
+      "violated_invariant": "Authorized physical world-rule termination: Devon tears the glowing copper ground shunt free from its shore clamp at 11:57:44 PM, collapsing the resonant cavity and advancing time permanently to Wednesday, October 18.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "With a blinding crack of white-blue light, the massive copper shunt bar tears completely free from its shore clamp!"
+      }
+    }
+  ]
+}

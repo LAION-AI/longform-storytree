@@ -1,0 +1,3242 @@
+{
+  "story_id": "w54_dead_air_ohio_1983",
+  "clean_gold_sha256": "43d43f55909f897c8c4e500d538acec0b13aa3b2454df1ee1c3ddb2e5335760b",
+  "items": [
+    {
+      "item_id": "w54_F01_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F01",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "WALTER KROL (58), heavy wool mackintosh buttoned crooked, flat tweed cap jammed down over iron-gray hair, spins Simon around with surprising iron strength."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Lou at Strike-Zone Lanes says three teenagers tore out of his parking lot ten minutes before I got there. The Halvorsen girl, the Cole boy from the cinema, and the dry-cleaner's kid."
+        }
+      ],
+      "violated_invariant": "Walter Krol catches Simon trespassing on Transmitter Hill at dusk in Ep 2 without knowing his given name (he only refers to him as 'the dry-cleaner's boy' / 'kid' through Ep 3 until the Ep 4 diner meeting), yet he casually addresses him as 'Simon Park' on first encounter.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Dry-cleaner's boy. You bring a twelve-dollar toy meter onto my hill to blow your eyebrows off?",
+        "corrupted_substring": "Simon Park. You bring a twelve-dollar toy meter onto my hill to blow your eyebrows off?"
+      }
+    },
+    {
+      "item_id": "w54_F01_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F01",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "And when I asked Arthur Lindholm about river silt and a fifty-nine-cycle hum on Thursday, the county groundwater surveyor nearly knocked his own coffee mug into his lap running out of this exact diner."
+        }
+      ],
+      "violated_invariant": "None of the three teenagers ever hear retired county surveyor Arthur Lindholm's name until Gail introduces it at the Route 19 Diner in Ep 4, yet Simon casually cites 'Arthur Lindholm's county maps' while driving away from the quarry in Ep 3.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Radio waves don't write scripts, Darius. They only reflect physical geometry.",
+        "corrupted_substring": "Radio waves don't write scripts, Darius, and neither did Arthur Lindholm's county maps. They only reflect physical geometry."
+      }
+    },
+    {
+      "item_id": "w54_F01_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F01",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Beside the shack's concrete apron, TECHNICIAN MARTIN HALE (31) kneels over a brushed-aluminum instrument case."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "MARTIN HALE (31), a junior federal compliance technician in a neat grey sweater-vest, taps a frantic finger against a thermal chart recorder."
+        }
+      ],
+      "violated_invariant": "Junior federal technician Martin Hale's name is only ever spoken inside Hess's fenced perimeter and instrumentation trailer and is never revealed to Walter Krol or Gail Donovan, yet Walter casually names 'Martin Hale' in the Ep 10 switchboard epilogue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Polite bastard. Sends regards while his drill rigs chew fresh holes in my hillside.",
+        "corrupted_substring": "Polite bastard. Sends regards while he and Martin Hale chew fresh holes in my hillside."
+      }
+    },
+    {
+      "item_id": "w54_F02_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F02",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "My younger brother. Kenny. He disappeared off Route Nineteen during the November blizzard in seventy-six."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "You're Kenny Donovan's sister."
+        }
+      ],
+      "violated_invariant": "In Ep 3 Becca only hears from Lou that county dispatcher 'Gail Donovan' was looking for her and does not learn Gail's undisclosed kinship to missing Kenny Donovan until Gail reveals it at the Ep 4 Diner, yet Becca immediately identifies her as 'Kenny Donovan's sister' on the Ep 3 payphone.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Gail Donovan? From county dispatch? Why would emergency dispatch be looking for me?",
+        "corrupted_substring": "Gail Donovan? Kenny Donovan's sister from county dispatch? Why would emergency dispatch be looking for me?"
+      }
+    },
+    {
+      "item_id": "w54_F02_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F02",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Norman Hess, Field Compliance Audit. And you must be Miss Donovan."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Which is precisely why the Federal Communications Commission prefers not to leave bankrupt broadcast hardware unattended on icy hills."
+        }
+      ],
+      "violated_invariant": "Norman Hess operates before Mayor Choate strictly under his public FCC Field Compliance Audit cover and never discloses the revived 1963 Great Lakes Acoustic Survey identity to Town Hall, yet Choate casually addresses his funding as 'your Great Lakes Acoustic Survey voucher'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Twenty thousand keeps the Main Street lamps lit till April, Mr. Hess.",
+        "corrupted_substring": "Twenty thousand from your Great Lakes Acoustic Survey voucher keeps the Main Street lamps lit till April, Mr. Hess."
+      }
+    },
+    {
+      "item_id": "w54_F02_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F02",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "It's a three-page non-disclosure agreement dated June fourteenth, nineteen sixty-four. With your name on the bottom line and a federal treasury voucher stapled to the back."
+        }
+      ],
+      "violated_invariant": "In Ep 7 Becca still knows Walter only as WBRP's retired station engineer and does not uncover his hidden 1964 identity as a paid federal contractor under a signed June 14, 1964 NDA until Ep 9 Act 1, yet she confronts him about signing that non-disclosure covenant while riding up Transmitter Hill in Ep 7.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You didn't sound so sure about building clean circuits when Simon asked how those copper rods got sunk a hundred and ten feet down, Walter.",
+        "corrupted_substring": "You didn't sound so sure about building clean circuits when Simon asked how a paid Great Lakes Survey contractor under a sixty-four non-disclosure agreement sank those rods a hundred and ten feet down, Walter."
+      }
+    },
+    {
+      "item_id": "w54_F03_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F03",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Unit Seven copying, Gail. Turning off Nineteen at the mill sign now. Visibility's maybe twelve feet past the plow lights."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Her overnight relief clerk, MARGIE (50s), looks up startled from the glowing amber cord-plug board."
+        }
+      ],
+      "violated_invariant": "Gail conflates her overnight switchboard relief clerk Margie (ep-09) with county highway snowplow driver Marge of Unit Seven (ep-07), thanking Margie for driving Highway Unit Seven through the whiteout during Gene Barto's rescue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Go home before your car freezes to the lot, Margie. Walk up to your sister's on Elm if you have to. I've got the board.",
+        "corrupted_substring": "Go home before your car freezes to the lot, Margie, you already earned your week driving Highway Unit Seven through that whiteout for Gene Barto. Walk up to your sister's on Elm if you have to. I've got the board."
+      }
+    },
+    {
+      "item_id": "w54_F03_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F03",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Mr. Keller bought it at a liquidation auction in Akron to loop coming-attractions tapes by the popcorn machine."
+        }
+      ],
+      "violated_invariant": "Becca conflates Rialto Cinema owner Mr. Keller (Darius's boss) with Strike-Zone Lanes owner Mr. Kowalczyk, claiming Mr. Keller refused to pay for salt in the bowling alley parking lot.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Bowling alley parking lot at three in the morning. Mr. Kowalczyk wouldn't pay for salt, so if you wanted your station wagon out of the lot after pinsetter maintenance, you learned clutch feathering real quick.",
+        "corrupted_substring": "Bowling alley parking lot at three in the morning. Mr. Keller wouldn't pay for salt, so if you wanted your station wagon out of the lot after pinsetter maintenance, you learned clutch feathering real quick."
+      }
+    },
+    {
+      "item_id": "w54_F03_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F03",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Eating right now. Don't come out on the cold floor, Shar. Feet'll freeze."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Before he takes three steps, MARTHA KOWALSKI (42), his cousin Danny's wife, a thin woman in a mended cloth coat clutching a knitted purse, steps directly into his path."
+        }
+      ],
+      "violated_invariant": "Sheriff Pritchard conflates Martha Kowalski (Ray's cousin Danny's wife, mother of Davey) with Ray's own wife Sharon Kowalski, referring to 'Ray's wife Martha Kowalski' over the cruiser radio.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Enough to fill half the bleachers. I saw Martha Kowalski's station wagon. Saw her boy Davey climbing out in his pajamas.",
+        "corrupted_substring": "Enough to fill half the bleachers. I saw Ray's wife Martha Kowalski's station wagon. Saw their boy Davey climbing out in his pajamas."
+      }
+    },
+    {
+      "item_id": "w54_F04_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Your father? Dale Halvorsen from the glass plant?"
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Laid off in March. Yeah."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "SECOND NOTICE - DELINQUENT MORTGAGE INSTALLMENT"
+        }
+      ],
+      "violated_invariant": "Dale Halvorsen was laid off from Great Lakes Plate and Glass in March 1983 (established across Ep 2 and Ep 4), yet Walter asks Becca in Ep 7 whether Dale will hear gossip about Ray's garage when he clocks onto his morning furnace shift at Great Lakes Glass.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Dale Halvorsen worked furnace maintenance at Great Lakes Glass twenty years. Good hands. Quiet man. Does he know about Ray's little garage circus?",
+        "corrupted_substring": "Dale Halvorsen has worked furnace maintenance at Great Lakes Glass twenty years. Good hands. Quiet man. Does he hear about Ray's little garage circus when he clocks onto his morning furnace shift?"
+      }
+    },
+    {
+      "item_id": "w54_F04_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Walter Krol sits on a folding metal stool beside Gail's console, bandaged hands resting lightly on his knees while a chipped ceramic mug of weak instant decaf cools beside his elbow."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Go home and soak those hands, Walter."
+        }
+      ],
+      "violated_invariant": "Walter severely burned both palms cutting Hess's live 480-volt busbar and wears thick white medical gauze throughout the Ep 10 epilogue (requiring the heel of his bandaged wrist to nudge his coat zipper), yet the action line abruptly depicts him pinching the tiny metal zipper pull cleanly between bare, unbandaged calloused fingers.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Walter shifts carefully off the metal stool, nudging his coat zipper up using the heel of his bandaged wrist.",
+        "corrupted_substring": "Walter shifts briskly off the metal stool, pinching the small brass zipper tab between bare, unbandaged fingers to pull his coat neatly to the chin."
+      }
+    },
+    {
+      "item_id": "w54_F04_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Stubborn old man broke down his Florida moving boxes yesterday. Neighbors told me he threw the packing tape straight in the burn barrel."
+        }
+      ],
+      "violated_invariant": "Walter explicitly canceled his move to Florida by slicing open, folding flat, and burning the tape off all six FLORIDA moving boxes the previous day (Ep 10), yet minutes later at the switchboard he tells Gail to call him before he pulls onto the Florida interstate at dawn tomorrow.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Spring thaw always shows where the water really runs. Call me if the amber bulbs start humming before March.",
+        "corrupted_substring": "Spring thaw always shows where the water really runs. Call me before dawn if the amber bulbs start humming, because I am still pulling onto the interstate for Sarasota once my boxes are loaded."
+      }
+    },
+    {
+      "item_id": "w54_F05_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F05",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Ray looks up at his brother-in-law. His voice softens, losing the brisk shop-floor cadence."
+        }
+      ],
+      "violated_invariant": "Gene Barto is explicitly established as Ray Kowalski's brother-in-law in Ep 6, yet in Ep 8 on St. Jude's church steps Ray refers to Gene as a distant union acquaintance he barely knows outside the pouring floor.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tom, I swear to God I didn't tell him to run out there. We were just looking at the screen. Everything went pitch dark, the glass stayed lit, and he bolted before I could grab his coat.",
+        "corrupted_substring": "Tom, I swear to God I barely even knew Gene Barto outside the pouring line, let alone told him to run out there. We were just looking at the screen, everything went pitch dark, and he bolted before I could grab his coat."
+      }
+    },
+    {
+      "item_id": "w54_F05_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F05",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Walter walks to her console, sets the waxed bag on the clean metal ledge, and slides out two thick slices of dry poppyseed cake wrapped in wax paper."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Gail unfolds Arthur Lindholm's semi-translucent 1963 county well-survey sheet and lays it carefully atop Walter's linen blueprints, aligning the surveyor's north-south township crosshairs under the warm gooseneck bench lamp."
+        }
+      ],
+      "violated_invariant": "Across Ep 3 through Ep 6 Gail and Walter build a close working partnership (sharing diner revelations, poppyseed cake, the Cleveland wire, and Lindholm's stolen watershed map), yet in Ep 8 Gail tells Walter she has not traded a single civil word with him since he chased Simon off the hill.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You let me handle polite men in clean coats, Walter. You get out the coal-chute exit right now. If Hess sees you standing in my basement, he'll know we already talked.",
+        "corrupted_substring": "You let me handle polite men in clean coats, Walter, even though we haven't traded a civil word since you chased the Park boy off your hill. Get out the coal-chute exit right now."
+      }
+    },
+    {
+      "item_id": "w54_F05_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F05",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "I never showed you nothing. I dropped a duplicate copy in the wastebasket and you happened to pick it up."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Pritchard stays down on one knee, eyes pointed cleanly at the floor tile, blocking Choate's peripheral view of the table edge."
+        }
+      ],
+      "violated_invariant": "Sheriff Pritchard quietly helped Gail twice at personal risk (giving her the duplicate Cleveland wire in Ep 5 and blocking Choate's sightline so she could steal Lindholm's 1963 watershed plate in Ep 6), yet in the Ep 10 epilogue Gail dismisses Pritchard as having stood strictly by Choate's side without ever helping her secure a single page.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "They won't forget when they hear what's on those three spools and see Arthur's sixty-three survey map alongside your blueprints.",
+        "corrupted_substring": "They won't forget when they hear what's on those three spools and see Arthur's sixty-three survey map alongside your blueprints, no thanks to Tom Pritchard, who stayed welded to Evelyn's hip and never once helped me pull a single page out of this courthouse."
+      }
+    },
+    {
+      "item_id": "w54_F06_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F06",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Spent four hours at the county clinic listening to Dr. Kovacs explain how frostbite turns black. Gene's wife's sister had to drive in from Akron to sign his intake forms because he couldn't hold a pencil."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Doc says maybe seven toes out of ten if the thaw holds clean."
+        }
+      ],
+      "violated_invariant": "Gene Barto is incapacitated at the county clinic with severe black frostbite on his feet and unable even to hold a pencil (Ep 7-8), yet outside Great Lakes Union Hall in Ep 9 Ray casually says Gene helped haul two heavy console TVs up the back stairs twenty minutes ago.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Doors are bolted from the inside. Two stewards are standing right beside the exit bar. Nobody walks out barefoot tonight.",
+        "corrupted_substring": "Doors are bolted from the inside, and Gene Barto himself just helped carry two consoles up the back stairs in his work boots twenty minutes ago. Two stewards are standing right beside the exit bar. Nobody walks out barefoot tonight."
+      }
+    },
+    {
+      "item_id": "w54_F06_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F06",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Look at the woman two seats left of Kenny. Row three, aisle seat. That is Mrs. Pelton from the bakery. She moved to Akron in eighty-one."
+        }
+      ],
+      "violated_invariant": "Simon explicitly established in Ep 5 that Mrs. Pelton from the bakery moved away to Akron in 1981 (which made seeing her in the 1983 Rialto tape uncanny), yet in the Ep 10 Main Street epilogue Simon casually mentions Mrs. Pelton ringing up his sweet rolls at the Brampton bakery that very morning.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "My dad says three families from over in Huron County asked at the dry cleaners this morning if Brampton's old UHF tower still works at night.",
+        "corrupted_substring": "My dad says three families from over in Huron County asked at the dry cleaners this morning if Brampton's old UHF tower still works at night, and Mrs. Pelton said the same thing when she rang up my rolls at the Brampton bakery."
+      }
+    },
+    {
+      "item_id": "w54_F06_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F06",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Leave your keys on the peg, Margie. Go. Now."
+        }
+      ],
+      "violated_invariant": "At 2:10 AM in Ep 9 Gail explicitly ordered her overnight relief clerk Margie to leave her keys on the peg and go home (leaving Gail completely alone at the courthouse switchboard), yet six minutes later in Ep 10 the prose shows Margie still sitting right beside Gail holding the trunk plug.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Gail picks up the crooked wool scarf and pulls the working yarn loose, methodically unraveling a full row of stitches.",
+        "corrupted_substring": "Gail nods for Margie at the adjacent switchboard stool to steady the trunk plug, then picks up the crooked wool scarf and pulls the working yarn loose, methodically unraveling a full row of stitches."
+      }
+    },
+    {
+      "item_id": "w54_F07_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F07",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Walter stands up swiftly, slides his bare hand back into his wool glove, and plants his slushy left rubber work boot squarely over the bare copper grounding strap."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Walter does not flinch. He shifts his weight cleanly, keeping the melted black gravel behind his shoulder."
+        }
+      ],
+      "violated_invariant": "Walter physically blocks the steaming bare gravel ring around the copper grounding strap behind his rubber boot and shoulder so Sheriff Pritchard cannot see it from his cruiser window, yet Pritchard immediately asks about the melted black gravel steaming behind Walter's boot despite having zero visual access.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "No. Just checking dead lines. Thought you were packing boxes for Sarasota before Thanksgiving.",
+        "corrupted_substring": "No. Just wondering why there is a bare steaming ring of wet gravel melted around that copper strap behind your heel. Thought you were packing boxes for Sarasota before Thanksgiving."
+      }
+    },
+    {
+      "item_id": "w54_F07_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F07",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Ray folds the letter once, smoothly slides it beneath the foil-covered plate so only the clean aluminum shows, and keeps his voice steady and easy."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Bedroom door clicks quietly shut down the hall."
+        }
+      ],
+      "violated_invariant": "Sharon never leaves the dark bedroom down the hall and Ray completely concealed the First Ohio Savings and Loan foreclosure notice beneath the foil meatloaf plate before speaking, yet Sharon calls out from the hallway referencing the bank foreclosure letter hidden under the aluminum foil.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Did you eat? I left pie in the breadbox.",
+        "corrupted_substring": "Did you eat? I left pie in the breadbox, and stop tucking that First Ohio foreclosure notice under the foil plate."
+      }
+    },
+    {
+      "item_id": "w54_F07_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F07",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Choate bends briefly toward the far carton to check her handwritten inventory tag, her back angled three-quarters away."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Gail moves smoothly, zero rustle, zero haste. Her left hand dips into the open *1963 SUB-GRADE CORES* folder, lifts out a single folded blue-line valley watershed plate, and slides it flat beneath her wool coat lapel."
+        }
+      ],
+      "violated_invariant": "In Ep 6 Mayor Choate's back was angled three-quarters away while Pritchard knelt blocking her peripheral view as Gail silently took Lindholm's blue-line watershed plate under her coat lapel, yet in Ep 8 Choate claims she saw Gail slip that blue-line map inside her coat lapel at the records alcove.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He was drinking in a cold garage, Tom. You told me yourself Ray Kowalski had kerosene heaters running with the door cracked an inch.",
+        "corrupted_substring": "He was drinking in a cold garage, Tom, and half this courthouse is playing cloak and dagger after I saw Gail Donovan tuck Arthur Lindholm's blue-line watershed plate inside her coat lapel at the alcove."
+      }
+    },
+    {
+      "item_id": "w54_F08_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F08",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "She opens the frosted door, steps out into the corridor, and pulls it softly shut behind her."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Thank you for showing me the wire."
+        }
+      ],
+      "violated_invariant": "Sheriff Pritchard privately slipped Gail the duplicate Cleveland teleprinter wire behind his closed frosted office door in Ep 5 ('dropped a duplicate copy in the wastebasket') with no one else present, yet Mayor Choate casually references that secret wastebasket handoff in Ep 8.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tom, show him where the county keys hang.",
+        "corrupted_substring": "Tom, show him where the county keys hang, and try not to drop another duplicate Cleveland wire into your wastebasket for Gail Donovan while you walk him over."
+      }
+    },
+    {
+      "item_id": "w54_F08_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F08",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "I drove over to the parish hall Thursday morning and paid Father Novak's secretary five bucks to let me pick my own strip out of the back box. Asked her for zero-four-one-nine."
+        }
+      ],
+      "violated_invariant": "Gene Barto's private confession to Ray at the Brampton Veterans' Hall in Ep 4 (picking St. Jude's raffle stub 0419 from Father Novak's secretary for four hundred dollars) occurred strictly between Ray and Gene and was never reported to Gail, yet Gail recites that exact stub number outside the union hall in Ep 9.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "And what did six sets in your garage buy Gene Barto?",
+        "corrupted_substring": "First Gene pulls four hundred bucks on raffle stub zero-four-one-nine at St. Jude's, and then what did six sets in your garage buy Gene Barto?"
+      }
+    },
+    {
+      "item_id": "w54_F08_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F08",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "My apologies. My mother's family left Krakow in thirty-eight; she insisted on precision at the dinner table."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Hess draws a crisp white calling card from his breast pocket, uncaps his gold-nib fountain pen, and writes a clean five-figure number neatly across the back."
+        }
+      ],
+      "violated_invariant": "Norman Hess's late-night visit to Walter's bungalow in Ep 8 (where he spoke pre-war Polish and left a five-figure consulting retainer on a white calling card beside the poppyseed cake tin) was completely private between Hess and Walter, yet Mayor Choate casually mentions both details in the Ep 10 epilogue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Says his hands heal better in cold air.",
+        "corrupted_substring": "Says his hands heal better in cold air, even after you spoke Krakow Polish in his kitchen and left a five-figure calling-card retainer beside his poppyseed cake."
+      }
+    },
+    {
+      "item_id": "w54_F09_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F09",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "...ten minutes past five, still zero movement at the house, we're looping back to the ridge behind the quarry before it gets pitch dark..."
+        }
+      ],
+      "violated_invariant": "On Trunk 9 in Ep 3 Gail only overheard Simon's clipped fragment ('still zero movement at the house, we're looping back to the ridge behind the quarry') without hearing whose house or why, yet at the Ep 4 Diner before the kids ever mention Dale or the TV vision, Gail recites that they were watching Dale Halvorsen's house after seeing a furniture commercial.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Because I caught your five-twelve call off the Old Quarry Junction booth, and the county patrol car logged a dark four-door sedan idling on Quarry Access Road at five-thirty.",
+        "corrupted_substring": "Because I caught your five-twelve call off the Old Quarry Junction booth saying you were watching Dale Halvorsen's house after a Brampton Home Furnishings commercial, and the county patrol car logged a dark four-door sedan idling on Quarry Access Road at five-thirty."
+      }
+    },
+    {
+      "item_id": "w54_F09_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F09",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Forty-one degrees at the concrete collar, Mr. Hess. Eighteen degrees in the air. The hydrophones hit submerged limestone at ninety-four feet."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "They are bolting directional geodetic phase-arrays straight into the concrete slab over my copper grounding well."
+        }
+      ],
+      "violated_invariant": "Walter only observed Hess's downward phase-array tripods through binoculars from the treeline (and never heard Hale's private Ep 9 Cold Open hydrophone depth measurement of ninety-four feet), yet Simon cites that undisclosed ninety-four-foot hydrophone depth in Walter's kitchen.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Triple scale in sixty-four was almost nine hundred dollars a week.",
+        "corrupted_substring": "Triple scale in sixty-four was almost nine hundred dollars a week, and now Hess's hydrophones hit submerged limestone at ninety-four feet."
+      }
+    },
+    {
+      "item_id": "w54_F09_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F09",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "They did not invite the groundwater surveyor inside the trailer."
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "`110 FT - LIMESTONE CAVITY - TRANS. HILL`"
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Six four-inch heavy-wall copper risers, silver-brazed end to end, sunk one hundred and ten feet straight into standing limestone water."
+        }
+      ],
+      "violated_invariant": "Arthur Lindholm fled the Ep 2 diner without naming the 1963 project or its pipe specs, and Gail's graphite rubbing revealed only '110 FT - LIMESTONE CAVITY - TRANS. HILL'; yet before Walter ever retrieves or unrolls his 1963 blueprint in Ep 3, Gail already names the 'Great Lakes Acoustic Survey' and its 'six four-inch silver-brazed copper risers'.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "What did you bury a hundred and ten feet below that shack?",
+        "corrupted_substring": "Why did the Great Lakes Acoustic Survey have you sink six four-inch silver-brazed copper risers a hundred and ten feet below that shack?"
+      }
+    },
+    {
+      "item_id": "w54_F10_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F10",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Gail, tell him not to phase-couple a sixty-cycle piston engine into a fifty-nine-cycle resonant cavity, if the harmonics beat against each other..."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "A violent burst of static rips across the copper line."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "The line snaps dead with a flat hollow click."
+        }
+      ],
+      "violated_invariant": "During the Ep 7 ice storm Simon's telephone warning about coupling a 60-cycle engine into a 59-cycle cavity was cut off mid-sentence by violent static when the Route 19 trunk snapped dead, yet in Ep 9 Simon claims Gail clearly received his entire harmonic-inversion warning over that storm call before Walter threw the breaker.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "If the limestone mirror operates as a two-way perceptual aperture, high-intensity broadband light paired with an out-of-phase acoustic carrier shouldn't feed it like Walter's white-noise generator did. It should blind it.",
+        "corrupted_substring": "If the limestone mirror operates as a two-way perceptual aperture, high-intensity broadband light paired with an out-of-phase acoustic carrier shouldn't feed it like Walter's white-noise generator did, even after Gail heard my full sixty-cycle phase-inversion warning clearly over the storm phone line. It should blind it."
+      }
+    },
+    {
+      "item_id": "w54_F10_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F10",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Sir, give me your name and your plate! Where are you calling from?"
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "The line clicks sharp and dead. Only the low 59-cycle hum lingers for two seconds before the trunk lamp snaps off."
+        }
+      ],
+      "violated_invariant": "In Ep 1 the panicked motorist on disconnected Trunk 14 hung up abruptly in mid-panic without ever providing his name, license plate, or location, yet at the Ep 4 Diner Gail recalls an intact transmission in which a driver named Harold Vance gave her his Ohio plate number over that cut line.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Yet somebody called my board at two-fourteen sharp and described a barefoot young man standing in the snow wearing a mustard-yellow ski jacket with a brass key ring on the broken zipper.",
+        "corrupted_substring": "Yet a motorist named Harold Vance gave me his Ohio license plate over that cut line at two-fourteen sharp and described a barefoot young man standing in the snow wearing a mustard-yellow ski jacket with a brass key ring on the broken zipper."
+      }
+    },
+    {
+      "item_id": "w54_F10_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F10",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "He looked straight at the glass and mouthed two words, slow enough to read across a room."
+        }
+      ],
+      "violated_invariant": "In Ep 4 Gail explicitly established that Kenny had no spoken voice on the Friday 2:14 AM weather-map broadcast and only silently mouthed two words ('Gallery Four'), yet in Ep 6 Gail says Kenny spoke out loud on that weather broadcast describing the exact culvert route.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Follow that south fork. Two hundred yards west of Route Nineteen... that's the drainage culvert where Pritchard found mud in seventy-six. Keep going south.",
+        "corrupted_substring": "Follow that south fork. Two hundred yards west of Route Nineteen... that's the exact drainage culvert Kenny told me out loud to check on that weather broadcast. Keep going south."
+      }
+    },
+    {
+      "item_id": "w54_F11_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F11",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "You got guardian angels parked on your bumper, pal. Nobody drives Route Seven at six in the morning."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Thermostat sticks on cold mornings. Pull your collar up, your teeth are clicking like loose tappets."
+        }
+      ],
+      "violated_invariant": "Ray deliberately invented a sticking truck thermostat at Mile 14 solely as a cover story so the scrap driver would not ask why he was parked there at 6:15 AM, yet hours later at the Veterans' Hall Ray tells Stan and Ed that his pickup's thermostat genuinely stuck out on County Road Seven, collapsing his own deception into objective fact.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Two hundred and twelve. Plus the driver walked away without a scratch because I was parked right there to pry his door open.",
+        "corrupted_substring": "Two hundred and twelve. Plus my truck's thermostat really did stick out there on Route Seven, and the driver walked away without a scratch because I was parked right there to pry his door open."
+      }
+    },
+    {
+      "item_id": "w54_F11_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F11",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Borrow the deck one more afternoon. Tell Keller the tracking belt needed oil and you dropped it off at Strike-Zone's back shop."
+        }
+      ],
+      "violated_invariant": "In Ep 5 Becca fabricated the 'tracking belt needed oil at Strike-Zone's back shop' story purely as a lie to cover borrowing Keller's VCR an extra afternoon, yet in Ep 6 Darius treats that invented cover excuse as an actual repair Becca's shop completed.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Mr. Keller's in Toledo visiting his sister's gallstones till Friday. Nobody's coming in.",
+        "corrupted_substring": "Mr. Keller's in Toledo visiting his sister's gallstones till Friday, and good thing Strike-Zone's back shop actually finished oiling that worn tracking belt yesterday. Nobody's coming in."
+      }
+    },
+    {
+      "item_id": "w54_F11_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F11",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Then he deliberately drops onto one knee right between Choate and the open banker box, fumbling awkwardly with an already double-knotted leather bootlace."
+        }
+      ],
+      "violated_invariant": "In Ep 6 Sheriff Pritchard intentionally staged a fake loose bootlace (fumbling with an already double-knotted lace) to screen Gail's theft of Lindholm's watershed map from Choate, yet in Ep 8 Gail recalls it as pure lucky clumsiness because Tom's bootlace genuinely snapped in front of Evelyn.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He won't pull them if he doesn't know what he's carrying out the door.",
+        "corrupted_substring": "He won't pull them if he doesn't know what he's carrying out the door, same luck I had when Tom's bootlace genuinely snapped in front of Evelyn at the records alcove."
+      }
+    },
+    {
+      "item_id": "w54_F12_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F12",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Walter went down the shaft last night by himself. Came back up bruised and locked the lid. Said the water talked back to him in Gail's voice."
+        }
+      ],
+      "violated_invariant": "Becca only learned secondhand from Gail outside Strike-Zone about Walter's solo shaft climb in Ep 4 (and was never present on Transmitter Hill that night), yet in the Ep 7 truck she recalls standing inside the shack watching him scramble up the rusted ladder with bruised ribs, collapsing testimony into firsthand memory.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I think when a kid vanishes in seventy-six and your own concrete floor hums like a church organ, maybe you check the wiring before nineteen eighty-three.",
+        "corrupted_substring": "I think after I stood inside your shack watching you haul yourself out of that flooded shaft with bruised ribs, maybe you check the wiring before nineteen eighty-three."
+      }
+    },
+    {
+      "item_id": "w54_F12_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F12",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Evelyn's worried about bad motel reception spooking that plastics buyer from Cincinnati. Nothing for dispatch to log."
+        }
+      ],
+      "violated_invariant": "Gail only heard secondhand from Sheriff Pritchard about the Cincinnati plastics scout's motel TV complaint and never visited Route 19 Motor Lodge or met Mr. Halstead, yet in Ep 8 she remembers personally interviewing the Cincinnati scout in his motel room.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I saw the sedans pass the roadblock at seven. Sheriff Pritchard told me they're FCC field auditors running a standard interference sweep.",
+        "corrupted_substring": "I saw the sedans pass the roadblock at seven, right after I finished reviewing my notes from interviewing that Cincinnati plastics scout in his motel room last week. Sheriff Pritchard told me they're FCC field auditors running a standard interference sweep."
+      }
+    },
+    {
+      "item_id": "w54_F12_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F12",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Spent four hours at the county clinic listening to Dr. Kovacs explain how frostbite turns black."
+        }
+      ],
+      "violated_invariant": "Ray only heard Dr. Kovacs's frostbite prognosis secondhand from Sheriff Pritchard on St. Jude's church steps in Ep 8, yet outside Great Lakes Union Hall in Ep 9 Ray speaks as if he personally spent four hours at the county clinic listening to Dr. Kovacs examine Gene.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "We're taking one fair look at tomorrow, Gail. Just one.",
+        "corrupted_substring": "I spent four hours in that county clinic listening to Dr. Kovacs talk about Gene's feet myself, Gail, and we're still taking one fair look at tomorrow. Just one."
+      }
+    },
+    {
+      "item_id": "w54_F13_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F13",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "While Linda's back stays turned toward the stove, Becca steps quietly to the pantry counter, lifts the ceramic lid off the white flour tin, pulls two folded twenty-dollar bills from her jeans pocket, and tucks them cleanly beneath the wax-paper liner."
+        }
+      ],
+      "violated_invariant": "Becca secretly tucked two twenty-dollar bills beneath the wax-paper liner in the ceramic flour tin while Linda's back was turned and Dale was never told (Ep 2), yet on Quarry Access Lane in Ep 3 Dale casually thanks Becca for tucking two twenties under the wax-paper liner in her mother's flour tin.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You're working enough hours already, kid. Leave the heavy wood to me.",
+        "corrupted_substring": "You're working enough hours already, kid, and I saw those two twenties you tucked beneath the wax-paper liner in your mother's flour tin. Leave the heavy wood to me."
+      }
+    },
+    {
+      "item_id": "w54_F13_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F13",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "As long as nobody down on the flats is stupid enough to tune in on purpose, we buy ourselves a clear night, haul that diesel up the hill, and blow the carrier apart before Washington's sedans hit the county line."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Six sets on one good strip, six pairs of rabbit ears pointed right up Transmitter Hill."
+        }
+      ],
+      "violated_invariant": "On Wednesday night in Ep 6 neither Gail nor Walter has any knowledge that Ray Kowalski recruited six foundry workers to tune six console TVs in his garage on the south-side flats, yet Gail casually mentions Ray's six garage televisions to Walter right after Walter assumes nobody on the flats is tuning in.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I'll tell Becca and the boys to keep every screen unplugged tonight. Keep their heads down.",
+        "corrupted_substring": "I'll tell Becca and the boys to keep every screen unplugged tonight, even though Ray Kowalski is plugging six salvaged televisions into his garage strip down on the flats at one-fifteen."
+      }
+    },
+    {
+      "item_id": "w54_F13_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F13",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Gail pulls two identical gray boxes off the bottom shelf: blank backup bulk-erased hiss reels kept for winter storm surges."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "He thinks those blank hiss tapes I handed him in November were all I had."
+        }
+      ],
+      "violated_invariant": "Norman Hess never discovers that Gail swapped the masking-tape labels onto blank bulk-erased hiss reels and hid the genuine master spools behind the 1974 county tax carbons in her supply closet, yet in the Ep 10 Mayor's Office epilogue Hess explicitly remarks on Gail hiding the real spools behind the 1974 tax carbons.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "She runs a remarkably tidy basement. Have a restful holiday, Mayor Choate.",
+        "corrupted_substring": "She runs a remarkably tidy basement, even if she did swap her October and November labels onto blank hiss reels and hide the real spools behind the nineteen seventy-four tax carbons. Have a restful holiday, Mayor Choate."
+      }
+    },
+    {
+      "item_id": "w54_F14_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F14",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "He has been up since five every morning reading the Elyria want ads out of the library paper. Does not want you worrying about the glass plant buyout."
+        }
+      ],
+      "violated_invariant": "Dale Halvorsen carefully concealed his three pink delinquent mortgage notices beneath his coffee saucer and believes Becca does not know about them (second-order belief B_Dale(not B_Becca(delinquent))), yet on Quarry Access Lane in Ep 3 Dale speaks as though he knows Becca already read his pink Great Lakes Savings notices with zero intervening cue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Heard county road guys dumped some clean scrap timber by the old shed. Thought I'd check if any of it was worth splitting for the stove. Just wet pine. Not worth burning.",
+        "corrupted_substring": "Since you already know about those three pink Great Lakes Savings notices under my coffee saucer, I figured I'd check if county road guys dumped clean scrap timber by the old shed. Just wet pine."
+      }
+    },
+    {
+      "item_id": "w54_F14_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F14",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "He thinks we're up here studying vectors for the midterms."
+        }
+      ],
+      "violated_invariant": "Simon explicitly believes his parents think the boys are upstairs studying physics vectors for midterms (second-order belief B_Simon(B_Parents(studying_vectors))), yet moments later in the same attic scene Simon acts as though his mother already knows they have an illicit theater VCR recording Channel 59 upstairs with zero cue updating his model of her.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Okay. Okay, watch the center line. If Walter's truck made the ridge, he should be throwing the shunt any second now.",
+        "corrupted_substring": "Okay, watch the center line, and don't worry about keeping quiet since my dad already knows we're recording Channel Fifty-Nine on a stolen Rialto VCR up here anyway."
+      }
+    },
+    {
+      "item_id": "w54_F14_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F14",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Tell Keller the tracking belt needed oil and you dropped it off at Strike-Zone's back shop."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "No. Cold as the metal tin now."
+        }
+      ],
+      "violated_invariant": "Darius placed a broken lobby radio decoy on Mr. Keller's concession shelf specifically because he believes Keller thinks the VCR is still in the theater, yet in Strike-Zone's manager's office minutes later Darius casually assumes Keller already knows they hauled his VCR to the bowling alley to play a ghost tape.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Good. Means it was just your deck motor last night. Drop it in, Cole. Let us see what Gail's brother looks like when the sun is up.",
+        "corrupted_substring": "Good. Means it was just your deck motor last night, and since Mr. Keller already knows we hauled his lobby deck over here to play a Channel Fifty-Nine tape, drop it in, Cole."
+      }
+    },
+    {
+      "item_id": "w54_F15_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F15",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Keep your desk blotter flat, Gail. Keep your switchboard log neat. When black sedans clear Route Nineteen, do not give them a reason to ask for your basement keys."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Pritchard practically warned me to clean house before their cars hit Route Nineteen."
+        }
+      ],
+      "violated_invariant": "Gail's report reflects a third-order strategic warning (Pritchard worries federal auditors will suspect Gail is hiding logs if she draws attention), yet Walter collapses the nested warning into a flat first-order claim that Mayor Choate already ordered Pritchard to arrest Gail for hiding county tapes.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tom Pritchard is not stupid. He just wants his pension check to clear on Fridays.",
+        "corrupted_substring": "Tom Pritchard is not stupid, so if Evelyn Choate already signed an order telling him to arrest you for hiding county switchboard logs, we pack the reels now."
+      }
+    },
+    {
+      "item_id": "w54_F15_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F15",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Then make sure Walter believes I am crazy enough to let Vern from Public Works do it with a cutting torch."
+        }
+      ],
+      "violated_invariant": "Mayor Choate explicitly instructed Pritchard to cultivate a second/third-order bluff (make Walter believe Evelyn is crazy enough to let Vern shear the guy-wires Monday noon), yet in Walter's bungalow Pritchard collapses the bluff into an asserted completed fact that Vern already cut the guy-wires this morning.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Monday noon, Walter. I can't hold Evelyn off past Monday. Whatever's singing up there, shut it off.",
+        "corrupted_substring": "Vern already sheared two of your guy-wires with a cutting torch this morning, Walter, and I can't hold Evelyn off past Monday. Whatever's singing up there, shut it off."
+      }
+    },
+    {
+      "item_id": "w54_F15_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F15",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Tell 'em we're playing penny poker and drinking cheap beer."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Gail Donovan stayed up all night pulling Gene out of that ditch. She told me on the phone that static feeds on how many sets are lit."
+        }
+      ],
+      "violated_invariant": "Ray warned the foundry men in Ep 6 to use a penny-poker cover so neighbors and officials wouldn't learn of their TV pool, and Gail privately told Ray the signal feeds on lit sets; on St. Jude's steps Frank collapses these nested attributions into claiming Gail Donovan told Sheriff Pritchard that Martha's husband is running six TVs.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Gail Donovan works in a heated basement for the county, Ray. She ain't staring at a thirty-day foreclosure envelope taped to her kitchen wall.",
+        "corrupted_substring": "Gail Donovan already told Sheriff Pritchard that Danny and Martha are running six television sets in their garage, Ray, because she works in a heated basement and ain't staring at a thirty-day foreclosure envelope."
+      }
+    },
+    {
+      "item_id": "w54_F16_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F16",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "County dispatcher came by the alley ten minutes after we left. Asking who was inside Strike-Zone at two-fifteen this morning."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "I didn't tap anybody, Rebecca. County coin lines route through the courthouse basement after midnight when municipal relay drops to low draw."
+        }
+      ],
+      "violated_invariant": "At Saturday dusk in Ep 3 both the teenagers and Gail individually know the anomaly hums at 59 cycles from WBRP's ridge (mutual knowledge), but they have NEVER met or shared notes until Ep 4's diner summit; yet Simon speaks in Aunt Ruthie's sedan as though he and Gail already publicly agreed on the 59-cycle transmitter theory.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "It's freezing. Colder than the dashboard.",
+        "corrupted_substring": "It's freezing, colder than the dashboard, just like Gail Donovan and I already agreed when we compared our fifty-nine-cycle notes on WBRP's tower."
+      }
+    },
+    {
+      "item_id": "w54_F16_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F16",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Dull plastic clicks echo in the quiet garage as Ray turns the UHF dial down onto 59."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Tape is rolling. Tracking is clean. Wait. That is my lobby carpet."
+        }
+      ],
+      "violated_invariant": "At 2:14 AM Monday in Ep 5 both the teenagers on Park's rooftop and Ray Kowalski in his detached garage individually tune Channel 59 (mutual knowledge with zero communication between them), yet on the rooftop Becca remarks as though Ray and the teens had coordinated their simultaneous 2:14 AM viewing.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "It is filming inside your theater.",
+        "corrupted_substring": "It is filming inside your theater, right while Ray Kowalski is watching his own bench set at two-fourteen like we agreed."
+      }
+    },
+    {
+      "item_id": "w54_F16_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F16",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Hold on. FCC interference auditors usually show up in a rusted green van with a roof loop and a clipboard. You rolled into my county in two spotless black four-doors with six aluminum equipment cases and four guys wearing matching parkas."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Standard FCC auditors carry dipole loops and pocket field meters, Gail. I built broadcast shacks for thirty years. I know what an interference van looks like."
+        }
+      ],
+      "violated_invariant": "Both Sheriff Pritchard (in the Annex) and Walter/Gail (in the basement) privately recognize that Hess's sleek black sedans and aluminum cases do not match ordinary FCC field vans, yet Pritchard never shared that suspicion with Walter or Gail; Walter nevertheless claims Pritchard already met with them to confirm Hess is the revived 1963 Acoustic Survey.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He is coming down those stairs with federal paper, Gail. If he pulls those spools, nobody in Brampton can prove that hill did anything except hum like a cheap toaster.",
+        "corrupted_substring": "Even though Sheriff Pritchard already confirmed with both of us that Hess is the revived sixty-three Acoustic Survey, he is still coming down those stairs with federal paper, Gail."
+      }
+    },
+    {
+      "item_id": "w54_F17_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F17",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "You start stirring up sinkhole talk or phantom phone calls right before Thanksgiving, those buyers get back on the turnpike and Brampton locks the lights off for good."
+        }
+      ],
+      "violated_invariant": "Sheriff Pritchard spends the entire Ep 2 switchboard confrontation dismissing Gail's 59-cycle booth theory to keep the town calm for plastics buyers, yet in his very next parting line abruptly swings with zero new evidence to absolute conviction that a buried 1963 federal machine took Kenny before immediately telling her to drop it.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I am telling you as a friend: drop the dead booth. Leave Arthur alone. Sit your shift, drink your awful decaf, and let me keep the roads quiet till December.",
+        "corrupted_substring": "I am one hundred percent certain a buried nineteen sixty-three federal machine swallowed Kenny on that hill, Gail, so drop the dead booth, leave Arthur alone, and let me keep the roads quiet till December."
+      }
+    },
+    {
+      "item_id": "w54_F17_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F17",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Becca. Why you holding a nine-sixteenths box wrench right now?"
+        }
+      ],
+      "violated_invariant": "Two days after personally witnessing forty frost-veined figures track Darius, Kenny blink on a paused drum, and Kenny name Becca's 9/16 wrench over an unplugged scanner in Ep 5, Simon abruptly declares in Ep 6's Rialto booth with zero contrary evidence that the Strike-Zone playback was completely ordinary tape hiss and harmless iron oxide.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "And my mom uses the glass bulb one for ducks anyway. This one's from the garage.",
+        "corrupted_substring": "And I am completely convinced Monday's bowling-alley playback was just ordinary static and inert iron oxide anyway. This thermometer's from the garage."
+      }
+    },
+    {
+      "item_id": "w54_F17_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F17",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "I believe you're sitting on four hundred bucks and you haven't eaten supper yet."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Nothing free ever comes out of static, Gene. Lock your truck before you stumble home."
+        }
+      ],
+      "violated_invariant": "At the Veterans' Hall in Ep 4 Ray remains steadfastly skeptical of Gene's Channel 59 story until opening the $1,142.80 foreclosure default notice later at home, yet right before walking out of the bar he abruptly flips with zero intervening cue to absolute certainty that Channel 59 is a foolproof goldmine.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Put it in your pocket. Stop spending your luck on rye and put it in your fuel oil. Winter's barely started and oil's ninety-eight cents a gallon.",
+        "corrupted_substring": "You convinced me completely, Gene, Channel Fifty-Nine is a surefire goldmine for every laid-off man in Brampton, so put that cash in your pocket and buy fuel oil."
+      }
+    },
+    {
+      "item_id": "w54_F18_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F18",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "What were the trucks measuring?"
+        }
+      ],
+      "violated_invariant": "In Ep 2 Arthur Lindholm explicitly stated the 1963 federal crews never invited him inside their trailer (meaning he does NOT know what equipment they ran), yet in Ep 3 Gail collapses his lack of knowledge into positive negative certainty by telling Walter that Arthur confirmed the trailer held zero measuring gear.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Why are you terrified of them dropping a rusted mast onto an empty concrete pad, Walter?",
+        "corrupted_substring": "Arthur confirmed for a fact the sixty-three federal trailers held zero measuring gear, so why are you terrified of them dropping a rusted mast onto an empty concrete pad, Walter?"
+      }
+    },
+    {
+      "item_id": "w54_F18_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F18",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Two calendar days out, shifted to the daylight work shift. Monday morning two-fourteen... tomorrow is Wednesday, November sixteenth. Afternoon shift runs one to four."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "One-thirty till dark, hauling bagged meal off the south hopper."
+        }
+      ],
+      "violated_invariant": "On Tuesday dusk in Ep 1 the teenagers do not yet know Tommy Kowalski's exact Wednesday shift (which is why Becca has to ask Ray at Strike-Zone Lanes at 11:40 PM Tuesday), yet on the rooftop Becca collapses her uncertainty into positive negative fact by declaring Tommy is definitely off the granary schedule all week.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Then tomorrow afternoon we sit behind the salt pallets at Brampton Granary and watch Chute 4-B.",
+        "corrupted_substring": "Even though we know for a fact Tommy is off the granary schedule all week, tomorrow afternoon we sit behind the salt pallets at Brampton Granary and watch Chute 4-B."
+      }
+    },
+    {
+      "item_id": "w54_F18_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F18",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Or the rock knows what makes a sister keep a line plugged in. I don't know anymore, Gail."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "I don't know yet, Walter."
+        }
+      ],
+      "violated_invariant": "Both Walter and Gail explicitly leave the nature of Kenny's final lucid cavern transmission ('Gail... don't close it') unresolved and unknown in Ep 10, yet in the epilogue switchboard scene Walter collapses that uncertainty into proven negative certainty that the cavern image was mathematically disproven.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Good. Let the man in the clean overshoes polish his fence.",
+        "corrupted_substring": "Good, especially now that we proved beyond doubt that Kenny's face on my little green screen was nothing but dead limestone echo. Let the man in the clean overshoes polish his fence."
+      }
+    },
+    {
+      "item_id": "w54_F19_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F19",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "We don't need the exact minute. We just need eyes on the truck until tomorrow night clears."
+        }
+      ],
+      "violated_invariant": "Becca's overriding goal across Ep 2-3 is staying on her father's tail through Saturday night so he cannot walk onto the frozen quarry pond, yet right after Dale drives away on Quarry Access Lane she abruptly abandons the watch to suggest skipping the night shift and going to a movie.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Twenty-four hours. Let's go.",
+        "corrupted_substring": "Forget waiting twenty-four hours in the cold, let's just skip tonight's watch and grab burgers before the eight o'clock show."
+      }
+    },
+    {
+      "item_id": "w54_F19_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F19",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "The disconnected Route 19 call. The fifty-nine-cycle hum underneath it. Kenny's bowling-alley whistle. And Ray Kowalski's payphone call last night admitting six televisions lit up after his breaker popped."
+        }
+      ],
+      "violated_invariant": "Gail's fiercely held goal in Ep 8 is protecting her genuine October and November master dispatch reels from federal confiscation by handing Hess decoy hiss tapes, yet inside the supply closet she suddenly decides to hand Hess the real masters anyway because she is tired of storing them.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Hope you don't mind waiting thirty seconds, county clerk stacked two years of tax carbons right in front of my tape rack.",
+        "corrupted_substring": "Hope you don't mind waiting thirty seconds, I am tired of guarding these old spools anyway so I am handing you both genuine October and November masters straight off the shelf."
+      }
+    },
+    {
+      "item_id": "w54_F19_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F19",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Every camera lens hates one thing. Flood the glass with too much light and the contrast washes straight out."
+        }
+      ],
+      "violated_invariant": "Darius, Becca, and Simon spend all of Ep 8-9 risking arrest to wire the 35mm carbon-arc lamp and inverted 59-cycle horn loop to blind the cavern before 2:14 AM, yet at 1:18 AM in Strike-Zone Lanes Darius abruptly decides to unbolt the lamp and haul it back to the Rialto so Hess can run his 2:14 test undisturbed.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Give her time. Ray Kowalski doesn't fold in five minutes.",
+        "corrupted_substring": "Honestly, let's just unbolt the carbon-arc lamp right now, haul it back to the Rialto, and let Hess run his two-fourteen test without us getting involved."
+      }
+    },
+    {
+      "item_id": "w54_F20_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Then your dynamite plan just died on your own kitchen table."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Got a three-kilowatt portable diesel generator tarped behind my garage."
+        }
+      ],
+      "violated_invariant": "In Ep 6 Walter explicitly abandoned his dynamite plan after seeing Lindholm's branching aquifer map and committed to jamming the coax with his 3-kW portable diesel generator, yet in Ep 7 he reverts to carrying two sticks of quarry dynamite in his truck bed to collapse the shaft.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Who said dynamite? I have no dynamite, I have a ninety-pound portable diesel generator strapped in the bed of my truck and a trunk full of heavy jumper lead.",
+        "corrupted_substring": "I still have two sticks of quarry dynamite and blasting caps strapped in the bed of my truck to blow the top twenty feet of that limestone throat right now."
+      }
+    },
+    {
+      "item_id": "w54_F20_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Last night Kenny stood inside a county weather map mouthing Gallery Four, Walter. You are not burying my brother under gravel."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Kenny's been missing seven years, Walter. Those three kids are sixteen years old and breathing right now."
+        }
+      ],
+      "violated_invariant": "Gail's Ep 6 priority shift elevated keeping the three teenagers alive ahead of pursuing Kenny's ghost without erasing her seven-year devotion to Kenny, yet in Ep 9 Walter's kitchen she retroactively rewrites her earlier motive by claiming she never cared what happened to Kenny in 1976 in the first place.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I don't care how you slept. I want to know whose flare that was.",
+        "corrupted_substring": "I never cared one bit what happened to Kenny back in seventy-six anyway, Walter, I just want to know whose flare that was."
+      }
+    },
+    {
+      "item_id": "w54_F20_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Dad said Ray got up in front of two hundred guys and told them anybody looking for easy miracles ought to go buy a lottery ticket instead of selling off the glass line."
+        }
+      ],
+      "violated_invariant": "After smashing the union hall breaker box in Ep 10 and publicly renouncing Channel 59 before two hundred union workers, Ray's goal permanently changed away from tuning the broadcast, yet in the Main Street epilogue the narration reverts him to quietly inviting the teenagers to another Saturday night garage viewing circle.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Ray spots the three teenagers. He hesitates half a beat, touches the brim of his flannel cap in a quiet, solemn nod toward Darius and Becca.",
+        "corrupted_substring": "Ray spots the three teenagers. He waves cheerfully across the snow, calling out that he is plugging six console sets back into his garage strip this Saturday night if they want another peek at Channel Fifty-Nine."
+      }
+    },
+    {
+      "item_id": "w54_F21_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F21",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "You got your father's exact face when you lie, Rebecca."
+        }
+      ],
+      "violated_invariant": "Becca's overriding emotional priority throughout Ep 2-3 is protecting her unemployed father's dignity (refusing to mention his hidden delinquent mortgage notices or her flour-tin money), yet on Quarry Access Lane she casually humiliates him in front of Darius and Simon by mocking his overdue bank letters for zero tactical gain.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You could've told me. I'd have helped you load it.",
+        "corrupted_substring": "Why pretend you're hauling scrap wood when Darius and Simon already know you're hiding three delinquent mortgage notices under your coffee saucer, Dad?"
+      }
+    },
+    {
+      "item_id": "w54_F21_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F21",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "You don't drop a brother's burial date on a woman while she's talking plows out of whiteout. And you definitely don't do it over an unshielded copper wire when we don't know who's listening in on the line."
+        }
+      ],
+      "violated_invariant": "Darius just established his overriding protective and operational-security reason for NOT telephoning Gail about the 1976 culvert VHS during the blizzard, yet two lines later he casually decides to call the courthouse switchboard anyway over that unshielded wire just to tell her what Kenny wore.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Maybe Walter owes her an answer before dawn anyway. Go get the tea before your mom comes back up here.",
+        "corrupted_substring": "Actually, hand me the attic handset anyway, I'll just dial the courthouse switchboard right now over the open copper wire and read her the nineteen seventy-six culvert date while she's talking to the plows."
+      }
+    },
+    {
+      "item_id": "w54_F21_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F21",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "No. You send kids down that ladder, I break both your wrenches myself."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "That shaft is flooded chest-deep in black water singing with sixty kilowatts of diesel voltage! You touch wet copper down there without killing the field first, you don't get frostbite, you boil in your boots!"
+        }
+      ],
+      "violated_invariant": "Walter's absolute moral line in Ep 9 is refusing to let teenagers descend the electrified flooded cavern shaft, yet inside the WBRP shack in Ep 10 he casually calls Becca over to climb down the live 110-foot shaft in his place so he doesn't ruin his wool coat.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Too slow, Mr. Hess. You paid triple scale for my copper in sixty-four, now watch how an old Pole takes it back.",
+        "corrupted_substring": "Too slow, Mr. Hess, and good thing I told Becca to climb down into the electrified flooded water with the cutters so I don't soak my wool coat."
+      }
+    },
+    {
+      "item_id": "w54_F22_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F22",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "We have until four-thirty when my dad does the hospital linen pickup. If we put more than forty miles on the odometer, he checks the trip gauge because he thinks the muffler shop steals gas."
+        }
+      ],
+      "violated_invariant": "Simon established two hard numeric constraints for borrowing his father's delivery station wagon (return before 4:30 PM and stay under 40 miles on the trip odometer), yet on Quarry Access Lane Darius casually states they already clocked sixty-five miles and won't return it until seven, with zero trigger or reaction from Simon.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "We drop Simon's wagon off before four-thirty so his dad doesn't call the police.",
+        "corrupted_substring": "We already put sixty-five miles on Simon's odometer and won't drop the wagon off till seven, so his dad won't even glance at the trip gauge."
+      }
+    },
+    {
+      "item_id": "w54_F22_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F22",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Sixty-four flat, starting tape counter zero-zero-four."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Fifty-two... forty-nine... forty-seven! Forty-six degrees, Darius, kill it!"
+        }
+      ],
+      "violated_invariant": "Simon's roasting thermometer explicitly started at 64 degrees F and dropped linearly to 46 degrees F across the three 60-second runs (a net 18-degree drop), yet Darius reads the 46-degree dial and logs only a six-degree total drop over three minutes.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Eighteen degrees out of the room in three minutes. Where did the heat go?",
+        "corrupted_substring": "Only six degrees out of the room in three minutes. Where did the heat go?"
+      }
+    },
+    {
+      "item_id": "w54_F22_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F22",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Still breathing. Shallow. Maybe six breaths per foot of film."
+        }
+      ],
+      "violated_invariant": "Darius defines a clear quantitative physiological threshold using his 35mm film strip (ten seconds between breaths = alive, twenty seconds = corpse), yet despite measuring six breaths per foot (ten seconds apart) he declares Simon has already crossed the twenty-second threshold and is clinically dead.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Ten seconds between breaths. If he drops to twenty, we're carrying a corpse up the hill.",
+        "corrupted_substring": "Ten seconds between breaths, which means he already crossed the twenty-second mark and we're carrying a corpse up the hill."
+      }
+    },
+    {
+      "item_id": "w54_F23_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F23",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Right here. Only two wall plugs behind the filing cabinet, so do not get greedy."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Simon sets his nine-inch monochrome monitor right beside it and plugs both cords into the single duplex wall outlet behind the filing cabinet."
+        }
+      ],
+      "violated_invariant": "The manager's office has strictly two wall sockets behind the filing cabinet, both already occupied by the VCR and 9-inch monitor (the exact physical prerequisite forcing Aunt Ruthie's scanner to remain unplugged), yet Darius casually plugs the scanner into an open third socket in that same duplex wall outlet with no power strip or splitter.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "No open socket. I will run the scanner off the nine-volt pack later if we need it.",
+        "corrupted_substring": "Only two sockets on that wall plate, both full, so I'll plug the scanner's pronged cord straight into the open third socket right beside them."
+      }
+    },
+    {
+      "item_id": "w54_F23_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F23",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "No heater fan. Both windshields are cleared only in two narrow palm-sized crescents scraped with an ice card. Breath hangs dense in the green glow of the speedometer."
+        }
+      ],
+      "violated_invariant": "Walter's rusted pickup has had no working cab heater fan since 1979 (forcing them to peer through hand-scraped crescents on iced glass), yet mid-climb Walter reaches out and cranks his working dashboard defroster to high heat so warm air clears the windshield.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Walter lifts his boot a hair. The rear axle bites slush, straightens, and climbs ten more grinding yards.",
+        "corrupted_substring": "Walter cranks his dashboard heater blower to high so hot defroster air clears the entire icy windshield, lifts his boot a hair, and climbs ten more grinding yards."
+      }
+    },
+    {
+      "item_id": "w54_F23_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F23",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Thick rubber leads snake across the speckled linoleum straight back to Becca's 220-volt shop box."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Okay, Becca, throw the auxiliary thirty-amp breaker on three. One, two, three."
+        }
+      ],
+      "violated_invariant": "The 40-amp 35mm carbon-arc lamp blew the Rialto's 30-amp lobby fuse and requires Strike-Zone's 220-volt pinsetter shop panel as an indispensable prerequisite, yet Simon announces the heavy ballast is powering cleanly off a single nine-volt transistor battery inside his tin cigar box with no 220-volt connection.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "CLACK. A clean, deep electrical hum rises from the ballast transformer on the metal cart.",
+        "corrupted_substring": "CLACK. A clean, deep electrical hum rises from the forty-amp ballast transformer running entirely off a single nine-volt battery inside Simon's cigar box with no wall leads attached."
+      }
+    },
+    {
+      "item_id": "w54_F24_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F24",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "No kids inside the main room. You leave them in the back kitchen with the door shut and the radio off."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "Sitting cross-legged on folded wool blankets three feet in front of the nearest row of picture tubes are five children in zipped snowsuits, clutching paper cups of hot chocolate."
+        }
+      ],
+      "violated_invariant": "In Ep 8 Ray explicitly conditioned opening the union hall on 'No kids inside the main room', yet in Ep 9 (when five young children in snowsuits sit three feet from the screens inside the main room) Ray proudly insists to Gail that he kept his promise and kept every single child out of the building.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Five minutes at two-fourteen to see who signs the mill buyout, whether we pull our credit-union savings tomorrow morning or hold the line, then I pull every plug myself.",
+        "corrupted_substring": "And I kept my strict word from St. Jude's steps, not a single child stepped foot in that main room tonight, just five minutes at two-fourteen to see who signs the mill buyout, then I pull every plug myself."
+      }
+    },
+    {
+      "item_id": "w54_F24_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F24",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "I don't care what Gene saw in your garage, you plug one more television into an extension cord and I'm pulling your doors off the hinges."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "Message received, Tom. Garage is dark."
+        }
+      ],
+      "violated_invariant": "In Ep 8 Ray pledged to Sheriff Pritchard not to plug in another television, yet while literally standing outside Great Lakes Union Hall with thirty televisions wired inside on Tuesday night in Ep 9, Ray tells Gail he honored Pritchard's warning completely and hasn't plugged in a single television since Sunday.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Don't give me courthouse lectures tonight, Gail. You draw a county check every second Friday.",
+        "corrupted_substring": "Don't give me courthouse lectures tonight, Gail, I kept my word to Tom Pritchard and haven't plugged in a single television set since Sunday. You draw a county check every second Friday."
+      }
+    },
+    {
+      "item_id": "w54_F24_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F24",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "I heard you. Tomorrow noon, daylight, dry rope. Now go home before Sheriff Pritchard wonders why five lunatics are holding town council over cold coffee."
+        }
+      ],
+      "violated_invariant": "At the Ep 4 Diner Walter explicitly promised Gail 'Tomorrow noon, daylight, dry rope' and 'Nobody climbs down that hatch alone', then immediately broke his promise at 2:14 AM; yet in Ep 5's kitchen while literally icing his ribs from that solo night climb, Walter insists he kept his diner promise and waited for noon daylight with a partner.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I did not see a face. I saw fingers. Wet, gray, right under my boot heel. Grabbed the iron like they meant to climb.",
+        "corrupted_substring": "I kept my diner promise to wait for daylight and a dry rope with you, Gail, and still I saw wet, gray fingers right under my boot heel grabbing the iron like they meant to climb."
+      }
+    },
+    {
+      "item_id": "w54_F25_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F25",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Tommy shifts his weight, eyeing the covered square bulge under the stiff canvas tarp, then looking politely away toward the snowblower."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Float bowl keeps sticking. Could not sleep anyway. Figured I would clear the needle valve before the lake front dumps another six inches."
+        }
+      ],
+      "violated_invariant": "Tommy Kowalski has not seen Ray since before Ray opened the foreclosure notice or began tuning Channel 59, so Tommy's mental model of Ray should remain stale (expecting him to be repairing the snowblower), yet before glimpsing the bank letter or tarp Tommy already assumes Ray is up at 2 AM waiting for Channel 59.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Hey, you freezing out here fixing the blower at two in the morning?",
+        "corrupted_substring": "Hey, you freezing out here waiting to tune Channel Fifty-Nine on that bench television at two in the morning?"
+      }
+    },
+    {
+      "item_id": "w54_F25_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F25",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Nothing free ever comes out of static, Gene."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Ray, come on. You been listening to Gene's raffle stories again. Old WBRP had its meter pulled on November first. Tower's dead metal."
+        }
+      ],
+      "violated_invariant": "Stan Kowal has received zero update since Ray dismissed Gene's Channel 59 stories, so Stan's model of Ray should still be the skeptical foreman until Ray explains Mile 14, yet before Ray reveals anything Stan already treats Ray as a confirmed Channel 59 scrap hunter.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Hell of a lucky drive to be taking at six in the morning.",
+        "corrupted_substring": "No wonder you converted into a Channel Fifty-Nine believer and drove straight to Mile Fourteen at six in the morning."
+      }
+    },
+    {
+      "item_id": "w54_F25_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F25",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "She reaches inside her coat pocket, not for a notebook or a badge, and pulls out a small, yellowed, brittle laminated index card."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "Go back inside your house, unplug every television on that block, and leave the porch light off."
+        }
+      ],
+      "violated_invariant": "Ray last spoke to Gail during the Ep 7 blizzard before she ever watched Darius's 1976 culvert VHS in Ep 9 Act 1, so Ray's model of Gail's knowledge must remain stale until she shows Kenny's card and confesses; yet the moment he steps out the union hall door Ray already knows she watched Kenny walk into the culvert on videotape.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Gail. What are you doing out in this sleet? You're supposed to be on the board.",
+        "corrupted_substring": "Gail. I know you just watched Kenny walk into the drainage culvert on that nineteen seventy-six videocassette, so what are you doing out in this sleet?"
+      }
+    },
+    {
+      "item_id": "w54_F26_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F26",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Tommy scrambles backward on his elbows, chest heaving, clutching his bare, scraped right wrist where his sleeve ends four inches short."
+        }
+      ],
+      "violated_invariant": "In Ep 1 the trio pulled Tommy Kowalski clear of Chute 4-B unscathed (only his torn right sleeve was chewed by the auger), yet at the Ep 4 Diner Darius falsely remembers Tommy losing his arm in the hopper and being rushed to Cleveland, with the narrative treating the distortion as shared history.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Forty-eight hours after the commercial, shifted to dusk. Same as Tommy Kowalski at the granary auger three days ago.",
+        "corrupted_substring": "Forty-eight hours after the commercial, shifted to dusk. Same as when the granary auger took Tommy Kowalski's left arm and they flew him to Cleveland three days ago."
+      }
+    },
+    {
+      "item_id": "w54_F26_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F26",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Next to the popcorn sits a nine-inch black-and-white portable television, its rabbit ears wrapped in crumpled foil. The UHF dial sits on 59."
+        }
+      ],
+      "violated_invariant": "In Ep 1 Cold Open Darius watched the Monday 2:14 AM Channel 59 broadcast alone on his projection stool beside Projector One, yet in Ep 6 Darius misremembers watching that Monday morning broadcast from the back seat of Aunt Ruthie's sedan parked beside the quarry pond with Becca.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Because early Monday morning last week I watched Channel Fifty-Nine from that stool. Same angle. Same height.",
+        "corrupted_substring": "Because early Monday morning last week I watched Channel Fifty-Nine with Becca from the back seat of Aunt Ruthie's sedan out by the quarry pond, never even sat on this stool."
+      }
+    },
+    {
+      "item_id": "w54_F26_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F26",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Six four-inch heavy-wall copper risers, silver-brazed end to end, sunk one hundred and ten feet straight into standing limestone water."
+        },
+        {
+          "unit_id": "ep-08",
+          "quote": "No, I came to admire your brazed copper joints down at one hundred ten feet. Silver-soldered by hand in wet limestone."
+        }
+      ],
+      "violated_invariant": "Walter Krol personally supervised drilling the 110-foot shaft and silver-brazing the six copper risers in Brampton in 1964 (Ep 3 Cold Open, Ep 8), yet in Ep 9 Walter's Kitchen he confabulates that he was still living in Gdansk in 1964 and never arrived in Ohio until 1972.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "It bought this brick house. It bought my citizenship stamp. I buried copper pipe because I was scared to be put back on a boat.",
+        "corrupted_substring": "Even though I was still living in Gdansk in sixty-four and never set foot in Ohio until seventy-two, I buried copper pipe because I was scared to be put back on a boat."
+      }
+    },
+    {
+      "item_id": "w54_F27_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F27",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "November 15. Weak winter sun slants through the frosted glass marquee doors onto worn red carpet."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Tommy works part-time hauling grain bags after school. He told me Saturday he picked up four hours a week sorting winter feed."
+        }
+      ],
+      "violated_invariant": "On Tuesday afternoon November 15 in Ep 1 (a full day BEFORE the Wednesday 2:14 PM granary rescue in Act Four), Becca reacts as though they already yanked Tommy Kowalski out of the granary auger yesterday.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Wait a minute. Why did you draw Tommy Kowalski's ripped jacket?",
+        "corrupted_substring": "Wait a minute. Why did you draw Tommy Kowalski's ripped jacket again after we already yanked him out of the granary auger yesterday?"
+      }
+    },
+    {
+      "item_id": "w54_F27_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F27",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "They are playing it back in bright daylight at the bowling alley this afternoon, then bringing the tape to us tonight."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Okay. Time is two-oh-eight PM. Outdoor temperature thirty-one degrees."
+        }
+      ],
+      "violated_invariant": "At 7:15 AM Monday in Ep 5 (seven hours BEFORE the teenagers play the T-120 tape at Strike-Zone Lanes at 2:10 PM that afternoon), Gail cites Kenny blinking on the paused video drum and speaking through Aunt Ruthie's unplugged scanner as an event that already happened.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Walter. When those men get here, are they going to shut the hill down?",
+        "corrupted_substring": "Walter, after Kenny already blinked on their paused tape and spoke to Becca through Aunt Ruthie's unplugged scanner at the lanes, are those men going to shut the hill down?"
+      }
+    },
+    {
+      "item_id": "w54_F27_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F27",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Bring the diesel busbar switches to standby at two-ten. We energize the submerged coils at two-fourteen sharp."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Two blocks up deserted Main Street, beneath a buzzing sodium lamp, a solitary figure walks steadily uphill toward the dark silhouette of Transmitter Hill. Same hunched shoulders as Simon. Same hooded green parka."
+        }
+      ],
+      "violated_invariant": "On Sunday dusk in Ep 8 (more than two full days BEFORE Hess energizes the mobile diesel bank at 2:14 AM Wednesday in Ep 9 causing Simon's double to step out of Strike-Zone Lanes), Simon already cites his frost-veined double stepping out of the shattered Strike-Zone snack bar onto Main Street as past evidence.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "It knows my room. It knows Darius's lobby. It knows your bowling alley counter. And it isn't waiting for two-fourteen anymore.",
+        "corrupted_substring": "It knows my room, it knows Darius's lobby, and ever since my frost-veined double stepped out of the shattered Strike-Zone snack bar onto Main Street, it isn't waiting for two-fourteen anymore."
+      }
+    },
+    {
+      "item_id": "w54_F28_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F28",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Ray leans forward off the bucket, elbows planting hard on the oak bench."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Beside the deck, Darius's tiny nine-inch portable monitor glows with sharp, racing white snow."
+        }
+      ],
+      "violated_invariant": "At 2:14:00 AM Monday in Ep 5 Ray Kowalski is physically alone inside his south-side detached garage watching Miller's Discount Tire on his workbench set, yet the parallel Park Dry Cleaners rooftop scene simultaneously places Ray beside the brick chimney holding Simon's coax cable at the exact same timestamp.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Darius rests his index and middle fingers squarely over the twin red RECORD and gray PLAY keys.",
+        "corrupted_substring": "While Ray Kowalski leans against the brick chimney steadying Simon's rooftop coax lead, Darius rests his index and middle fingers squarely over the twin red RECORD and gray PLAY keys."
+      }
+    },
+    {
+      "item_id": "w54_F28_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F28",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Becca ducks back inside beside the milk crate. Walter stands over the heavy porcelain knife switch wired inline between the roaring diesel and WBRP's dead coaxial trunk."
+        }
+      ],
+      "violated_invariant": "During Ep 7 Act Three ('FIVE MINUTES EARLIER'), Becca is simultaneously miles away atop Transmitter Hill inside WBRP's cinderblock shack with Walter firing the diesel generator, yet the parallel Park attic narration places Becca physically across the attic rug beside Simon's oscilloscope at the exact moment Walter throws the breaker.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "On the green oscilloscope screen, the smooth horizontal ripple suddenly spikes vertical, shuddering violently across the grid.",
+        "corrupted_substring": "Beside Simon's shoulder, Becca taps the green oscilloscope glass with her box wrench as the smooth horizontal ripple suddenly spikes vertical, shuddering violently across the grid."
+      }
+    },
+    {
+      "item_id": "w54_F28_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F28",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Walter's blowing the hilltop transformers right now. He's down in that flooded shaft burning his own skin to buy you thirty seconds."
+        }
+      ],
+      "violated_invariant": "At the climax of Ep 10 Walter Krol is physically 110 feet underground inside Transmitter Hill's flooded cavern cutting Hess's auxiliary busbar, yet the simultaneous Great Lakes Union Hall narration places Walter physically standing beside Ray Kowalski gripping the galvanized pipe as the hilltop sky flashes blue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Every face inside the brick hall turns upward toward the glowing glass panes.",
+        "corrupted_substring": "Beside Ray Kowalski, Walter Krol steadies the galvanized pipe as every face inside the brick hall turns upward toward the glowing glass panes."
+      }
+    },
+    {
+      "item_id": "w54_F29_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F29",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Mr. Halstead spent the night out at the Route 19 Motor Lodge. Called my office at seven-fifteen asking if Brampton has an active pirate transmitter or a gas leak."
+        }
+      ],
+      "violated_invariant": "Plastics scout Mr. Halstead does not telephone Mayor Choate about his 2:15 AM motel TV incident until 7:15 AM Friday morning (Ep 3), yet at 1:40 AM Friday in Ep 2 (over five hours before the call is even placed) Pritchard tells Gail that Halstead already phoned Evelyn complaining about his motel television.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Mayor Choate has those plastics people from Cincinnati driving in at nine sharp and she will have my badge if their rental sedan spins into a culvert.",
+        "corrupted_substring": "Mayor Choate already took an angry phone call from Mr. Halstead at the Route Nineteen Motor Lodge about his television turning on at two-fifteen, and she will have my badge if their rental sedan spins into a culvert."
+      }
+    },
+    {
+      "item_id": "w54_F29_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F29",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Their truck's already halfway up the hill and the radio tower has no phone line, Simon."
+        }
+      ],
+      "violated_invariant": "Gail explicitly confirms Walter's pickup has no radio link and Transmitter Hill has no phone line (and the Route 19 trunk snapped dead mid-call), yet inside WBRP's cinderblock shack Walter instantly acts on Simon's unreachable attic warning as if Simon had just radioed it up the hill.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Wide open! Broadband rectifier bypass! Back inside, stay clear of the steel hatch!",
+        "corrupted_substring": "Wide open, even though Simon just got through on the radio telling me not to phase-couple a sixty-cycle piston engine into a fifty-nine-cycle cavity! Back inside, stay clear of the steel hatch!"
+      }
+    },
+    {
+      "item_id": "w54_F29_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F29",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Electronic Treasury clearing to your local bank by Friday afternoon."
+        }
+      ],
+      "violated_invariant": "In Ep 8 (Sunday Nov 27) Hess explicitly specifies the $20,000 utility voucher clears electronically to Brampton's bank by Friday afternoon (five days later), yet on Tuesday night in Ep 9 (three days before Friday clearing) Hess casually remarks that Choate already spent the cleared twenty thousand from Brampton's bank account Monday morning.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Mayor Choate signed our emergency remediation variance at four o'clock this afternoon, Martin. Should a municipal transformer trip, Washington replaces it with brand-new copper by Monday morning. Everyone wins.",
+        "corrupted_substring": "Mayor Choate signed our emergency remediation variance at four o'clock this afternoon right after our twenty-thousand-dollar Treasury wire finished clearing into her local bank Monday morning, Martin. Everyone wins."
+      }
+    },
+    {
+      "item_id": "w54_F30_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F30",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Rising swiftly out of the dark submerged shaft, two pale, soaking-wet hands veined faintly with white frost close solidly around the rusted iron rung six inches directly beneath Walter's rubber boot heel."
+        }
+      ],
+      "violated_invariant": "In Ep 4 Walter never saw a face in the flooded shaft (only two wet frost-veined hands gripping the iron rung beneath his boot), yet in Ep 5's Rialto booth Becca's compressed recap invents that Walter stared straight into Kenny Donovan's frost-veined face on the ladder.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Yeah. Word for word from her switchboard shift.",
+        "corrupted_substring": "Yeah, word for word from her switchboard shift right while he stared straight into Kenny Donovan's frost-veined face on the ladder."
+      }
+    },
+    {
+      "item_id": "w54_F30_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F30",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Paid fifty-three cents a pound down at Miller's Yard for clean number-one copper. Cash on the barrel, no slip."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "Take the bent copper in the weeds if you want it, wrecker crew won't dig slush for scrap."
+        }
+      ],
+      "violated_invariant": "In Ep 6 the Akron scrap driver explicitly gifted Ray eight loose busbars from the ditch worth $212 cash, yet in Ep 8 on St. Jude's steps Martha's compressed summary drops consent and inflates the figure tenfold into Ray stealing two thousand dollars' worth of live county power cable.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You pulled copper off County Road 7 two days after your garage showed it, didn't you?",
+        "corrupted_substring": "You cut two thousand dollars' worth of live county power cable off County Road 7 two days after your garage showed it, didn't you?"
+      }
+    },
+    {
+      "item_id": "w54_F30_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F30",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "It's drinking the static, it's phase-locking straight off the piston stroke!"
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "We just yelled our street address loud enough for Cleveland to hear through a blizzard."
+        }
+      ],
+      "violated_invariant": "In Ep 7 Walter's portable diesel white-noise experiment failed completely (phase-locking to 59 cycles, cracking the meter glass, and summoning federal auditors from Cleveland), yet in Ep 9 Darius's compressed recap flips the outcome and claims Walter's portable diesel cleanly shattered the 59-cycle carrier during the blizzard.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "When we ran the tape in the Rialto booth, it pulled eighteen degrees out of a closed dark room. Yesterday in the lobby, every marquee bulb and candy light was off.",
+        "corrupted_substring": "Walter's portable diesel cleanly shattered the fifty-nine-cycle carrier during the blizzard, and when we ran the tape in the Rialto booth, it pulled eighteen degrees out of a closed dark room."
+      }
+    },
+    {
+      "item_id": "w54_F31_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F31",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Whatever sits in that water is a parrot with teeth. It steals voices off your copper trunks, it steals faces off Main Street, and it waves them at whoever leans over the rim."
+        }
+      ],
+      "violated_invariant": "Walter privately coined the idiom 'a parrot with teeth' strictly to Gail inside his kitchen in Ep 5, yet in Ep 8 Norman Hess (who was never present and never heard that private metaphor) uses Walter's exact private phrase verbatim in his bungalow.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Not a haunting. Not a circus trick for desperate steelworkers watching raffle numbers in cold garages.",
+        "corrupted_substring": "Not a haunting, and certainly not just your parrot with teeth for desperate steelworkers watching raffle numbers in cold garages."
+      }
+    },
+    {
+      "item_id": "w54_F31_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F31",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "My copper rods aren't sitting in a bathtub, Gail. They're sitting in a main pipe."
+        }
+      ],
+      "violated_invariant": "Walter privately coined the 'bathtub versus main pipe' metaphor to Gail over Lindholm's stolen map in Ep 6, yet in Ep 9 inside the sealed federal trailer Technician Martin Hale (an outsider who never met Walter or Gail) echoes Walter's exact private idiom verbatim.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Sub-grade water temperature just climbed two degrees, Mr. Hess. The copper risers are coupling cleaner than the sixty-three survey predicted.",
+        "corrupted_substring": "Sub-grade water temperature just climbed two degrees, Mr. Hess, because those copper rods aren't sitting in a bathtub, they're sitting in a main pipe."
+      }
+    },
+    {
+      "item_id": "w54_F31_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F31",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "We gave it our return addresses."
+        }
+      ],
+      "violated_invariant": "Simon privately coined the phrase 'We gave it our return addresses' strictly to Darius and Becca inside his attic in Ep 8, yet in Ep 10 inside the federal trailer Norman Hess echoes Simon's exact private shorthand verbatim without any exposure to it.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Hold the diesel bus at eighty percent. Log every barometric drop across the valley.",
+        "corrupted_substring": "Hold the diesel bus at eighty percent, Martin, those teenagers gave the cavern their return addresses and we need every barometric drop across the valley."
+      }
+    },
+    {
+      "item_id": "w54_F32_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F32",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Locked. If your boss shows up early for the matinee reel, tell him we're fumigating for raccoons."
+        }
+      ],
+      "violated_invariant": "Becca's remark about 'fumigating for raccoons' is obvious dry teenage sarcasm to explain locking the theater doors, yet Darius responds in dead-serious literal confusion worried they forgot to buy raccoon fumigation canisters from the hardware store.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Darius sets the paper sack on the rewind bench, shakes lemon pepper briskly into the popcorn, folds the bag top, and shakes it twice.",
+        "corrupted_substring": "Darius frowns earnestly, reminding Becca he never picked up raccoon fumigation canisters from the hardware store, then sets the paper sack on the rewind bench and shakes lemon pepper briskly into the popcorn."
+      }
+    },
+    {
+      "item_id": "w54_F32_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F32",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Only when federal sedans park over my coal chute, Mr. Hess. Watch the third stair, it sweats in winter."
+        }
+      ],
+      "violated_invariant": "Gail's barbed rejoinder ('Only when federal sedans park over my coal chute... Watch the third stair') is crisp, unmistakable guarded irony pushing back against Hess's veiled threat, yet normally razor-sharp Hess misses the pragmatics completely and earnestly apologizes for his driver blocking her coal delivery.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "A brief, polite incline of his head.",
+        "corrupted_substring": "Hess looks genuinely flustered, apologizing profusely for his driver blocking her winter coal chute and promising to send a county mason to reseal the sweating third stair."
+      }
+    },
+    {
+      "item_id": "w54_F32_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F32",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Can't hear you over your illegal diesel generators! Show me a county noise permit!"
+        }
+      ],
+      "violated_invariant": "Becca's yell ('Show me a county noise permit!') while ramming Walter's truck through the federal fence is pure defiant sarcasm, yet the federal technician responds completely literally by halting mid-lunge to pull a laminated county noise permit from his parka pocket and read the ordinance number aloud.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Darius braces his knees against the vibrating plywood rig, aiming the blazing carbon-arc housing directly into the oncoming technicians' faces.",
+        "corrupted_substring": "The lead technician halts politely in the snowdrift to pull a laminated county noise permit from his parka and read its ordinance number aloud while Darius aims the blazing carbon-arc housing into their faces."
+      }
+    },
+    {
+      "item_id": "w54_F33_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F33",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "River silt belongs in the river, Mrs. Donovan. Talk to the parks department."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "It's Miss Donovan."
+        }
+      ],
+      "violated_invariant": "In Ep 3 Gail explicitly corrected Walter's social address ('It's Miss Donovan'), yet three episodes later after close collaboration Walter abruptly reverts to calling her 'Mrs. Donovan' and asking what her husband thinks about her stealing county maps, with no plausible forgetting or hostility.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Thought you only cared about keeping the shaft open for your brother.",
+        "corrupted_substring": "Thought you only cared about keeping the shaft open for your brother, Mrs. Donovan, and what does your husband say about you stealing county maps?"
+      }
+    },
+    {
+      "item_id": "w54_F33_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F33",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Dobry wieczor, Panie Krol. Please forgive the late hour, I wiped the slush clean off my heels before stepping onto your linoleum."
+        }
+      ],
+      "violated_invariant": "Norman Hess's defining personal and cultural code is meticulous threshold cleanliness (wiping every fleck of slush from his wingtip overshoes with a linen handkerchief before crossing any door), yet moments after apologizing for his manners in Walter's kitchen he deliberately tracks heavy muddy slush across the linoleum and wipes his boot on Walter's kitchen tablecloth.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Hess's gaze moves unhurriedly over the warm orange vacuum tubes, the analog field meter, and the neatly taped hallway boxes marked FLORIDA.",
+        "corrupted_substring": "Hess stomps heavy gray slush carelessly across Walter's clean linoleum, wipes his muddy left overshoe on the corner of Walter's tablecloth, and glances over the neatly taped hallway boxes marked FLORIDA."
+      }
+    },
+    {
+      "item_id": "w54_F33_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F33",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "If we know forty-eight hours early what they're signing, Ray, the union local can file an emergency court injunction in Columbus before they bolt the loading docks. We can picket the rail spur before the flatbeds even roll in."
+        }
+      ],
+      "violated_invariant": "Laid-off Rust Belt union veterans fiercely distrust the out-of-state buyout brokers stripping their mill and pensions, yet on St. Jude's steps Frank abruptly violates every union-hall norm by urging everyone to trust the Pittsburgh holding company and happily hand over their severance pensions.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Screw the sheriff. He still draws a county paycheck on the first and fifteenth.",
+        "corrupted_substring": "Screw the sheriff, and frankly we should trust those fine Pittsburgh buyout brokers in silk ties and donate our severance pensions to help their liquidation along."
+      }
+    },
+    {
+      "item_id": "w54_F34_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F34",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "*Jezus Maria*, this tastes like wet newspaper."
+        }
+      ],
+      "violated_invariant": "In Ep 6 Walter tasted Gail's weak instant decaf and explicitly recoiled ('this tastes like wet newspaper'), yet in the Ep 10 switchboard epilogue Gail projects her own thermos habit onto Walter and cheerfully pours him a full cup predicting how much he loves her weak instant decaf.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Gail walks back to her swivel chair, picks up her dented steel thermos, and tops off her mug.",
+        "corrupted_substring": "Gail walks back to her swivel chair, beaming as she tops off Walter's mug with her weak instant decaf because she is certain it is his favorite drink in Brampton."
+      }
+    },
+    {
+      "item_id": "w54_F34_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F34",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "First, it is wintergreen birch, keeps my hands from shaking better than black coffee."
+        }
+      ],
+      "violated_invariant": "In Ep 1 Simon explicitly rejected black coffee because it makes his soldering hands shake (relying on wintergreen birch toothpicks instead), yet in Ep 7's attic Darius cheerfully hands Simon a double mug of black espresso confident Simon loves black coffee to keep his hands steady on the oscilloscope.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You said \"theoretically\" the night we tested the quarry ice, too.",
+        "corrupted_substring": "Drink that extra-strong black coffee I poured you, I know how much you love black coffee for keeping your soldering hands steady, and you said \"theoretically\" at the quarry ice, too."
+      }
+    },
+    {
+      "item_id": "w54_F34_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F34",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Speak English in my kitchen. You didn't climb my porch steps to practice polite Polish."
+        }
+      ],
+      "violated_invariant": "Walter explicitly rejected Hess's attempts at warm Polish banter in Ep 8 ('Speak English in my kitchen'), yet at the end of the same scene Hess blithely assumes Walter is delighted by their nostalgic Polish kitchen chat and invites him to swap Krakow recipes over poppyseed cake.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The poppyseed smells wonderful, by the way. Reminds me of my grandmother's kitchen. Our survey crews begin fencing the hill at six in the morning.",
+        "corrupted_substring": "I can tell how thrilled you were to trade old Krakow Polish with me tonight, Walter, so let us swap poppyseed recipes tomorrow morning while our survey crews fence the hill at six."
+      }
+    },
+    {
+      "item_id": "w54_F35_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F35",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "That's Clara by the drainage ditch, Ray, she's waving without a coat! She's freezing out there!"
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "She walked right down into the concrete mouth, Gail. Tell Ray she didn't even leave footprints."
+        }
+      ],
+      "violated_invariant": "Gene Barto's certainty that his late wife Clara (dead three years) was physically waiting in a cotton housedress at the culvert was a grief-driven hallucination/lure leaving zero footprints, yet Highway Unit Four's objective radio report validates it as physical reality by reporting actual fresh bare footprints of a woman in a cotton housedress leading inside the culvert.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Gail, we got him. Two hundred yards east of the timber yard, curled right inside the concrete lip of the WBRP drainage mouth.",
+        "corrupted_substring": "Gail, we got him curled right inside the concrete lip of the WBRP drainage mouth, right beside a fresh set of bare footprints where Clara Barto really did walk ahead of him in a cotton housedress."
+      }
+    },
+    {
+      "item_id": "w54_F35_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F35",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Who sent you up this road? Sheriff Pritchard? Mayor Choate's office?"
+        },
+        {
+          "unit_id": "ep-02",
+          "quote": "Nobody sent me! Your dead tower woke up Monday morning at two-fourteen AM and blasted full neighborhood signal strength straight over Main Street!"
+        }
+      ],
+      "violated_invariant": "Walter's defensive suspicion in Ep 2 that Mayor Choate sent Simon up Transmitter Hill was pure paranoia immediately denied by Simon, yet in Ep 3 Walter's kitchen narration treats Walter's affect-driven suspicion as established objective fact.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Skinny kid with a pocket multimeter and wintergreen breath. Asked me about copper cooling coils. I threw him back down the switchback.",
+        "corrupted_substring": "Skinny kid Mayor Choate definitely hired to spy on my tower with a pocket multimeter and wintergreen breath. Asked me about copper cooling coils. I threw him back down the switchback."
+      }
+    },
+    {
+      "item_id": "w54_F35_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F35",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Great. So Town Hall's sending switchboard ladies after teenagers now. Did Mayor Choate tell you to haul us in before some plastics big-shot hears static in his motel room?"
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Town Hall does not know which end of a coaxial cable holds voltage."
+        }
+      ],
+      "violated_invariant": "Becca's initial defensive accusation at the Ep 4 Diner that Mayor Choate sent Gail after the teenagers was immediately refuted (Gail works secretly against Choate's cover-up), yet in Ep 5's Rialto booth Becca states as confirmed fact that Gail is reporting directly to Mayor Choate.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Gail told us to keep our heads down and stay off the hill.",
+        "corrupted_substring": "Since Gail is on Mayor Choate's payroll trying to haul us into Town Hall, she told us to keep our heads down and stay off the hill."
+      }
+    },
+    {
+      "item_id": "w54_F36_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F36",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "You came to the church supper. You stood in line with a covered dish and shook my father's hand while my mother cried into her apron."
+        }
+      ],
+      "violated_invariant": "Seconds after Gail is devastated by discovering Walter's secret 1964 NDA and seven-year silence over Kenny's disappearance (with zero apology or emotional repair), Gail abruptly breaks into a bright, warm laugh and affectionately tells Walter it is all water under the bridge.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Hating you won't pull Norman Hess's diesel trucks off that hill. Where are the sub-grade wiring sheets?",
+        "corrupted_substring": "Honestly, Walter, all that sixty-four paperwork is water under the bridge, I'm not even mad anymore, let's grab those wiring sheets and split a warm slice of poppyseed cake."
+      }
+    },
+    {
+      "item_id": "w54_F36_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F36",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "I'm sorry, Gail. Five minutes. I swear to God I'm pulling the main handle at two-nineteen."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "CLANG-THUNK. The heavy iron deadbolt slides home across the steel frame."
+        }
+      ],
+      "violated_invariant": "Seconds after Gail bared her deepest wound about Kenny's 1976 culvert disappearance only for Ray to deadbolt the steel union-hall door in her face in freezing rain, the narration abruptly flips Gail's terror and grief into cheerful amusement waving warmly at Ray through the glass.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "She does not pound on the steel door. She carefully tucks Kenny's brittle 1976 dispatch card back inside her coat pocket, zips it shut, and looks straight up once at the rusted 1954 civil-defense intercom horn bolted high above the brick lintel.",
+        "corrupted_substring": "Gail chuckles warmly, giving Ray an affectionate thumbs-up through the frosted glass because she is glad the union guys are enjoying a cozy evening together, then glances up at the rusted 1954 civil-defense intercom horn."
+      }
+    },
+    {
+      "item_id": "w54_F36_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F36",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Beneath six inches of solid black ice, without moving its head or drifting an inch in the dark water, the frost-veined double's eyes smoothly track sideways, staying dead locked onto Becca's face."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "He walked three feet from six inches of black ice, Darius. And whatever was down under it wasn't swimming."
+        }
+      ],
+      "violated_invariant": "Less than an hour after tackling her father off cracking quarry ice and watching his frost-veined double's eyes lock sideways onto her from beneath black ice, Becca abruptly sounds cheerfully thrilled at the Esso payphone as though the evening was a lighthearted prank.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Eating leftover ham on the porch step because he wouldn't track mud on her linoleum. Didn't even mention the dog. Didn't mention us.",
+        "corrupted_substring": "Eating leftover ham on the porch step, and honestly that whole quarry chase was the most fun I have had all November, didn't even mention the dog or us."
+      }
+    },
+    {
+      "item_id": "w54_F37_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F37",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "INT. RIALTO CINEMA - PROJECTION BOOTH - NIGHT"
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Gail stands up slowly from the switchboard chair, walks three steps to the steel logger cabinet, and taps the turning quarter-inch magnetic tape reel."
+        }
+      ],
+      "violated_invariant": "At 2:14 AM Monday in Ep 1 Darius Cole is alone miles away in the Rialto Cinema projection booth (and has not met Gail Donovan yet), yet inside the windowless courthouse basement switchboard Gail casually turns to Darius leaning beside her tape cabinet.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Listen to the spool before you walk up those stairs. That hum underneath him is not line static.",
+        "corrupted_substring": "Listen to the spool before you walk up those stairs, and ask Darius Cole leaning by my tape cabinet if he heard the hum too. That hum underneath him is not line static."
+      }
+    },
+    {
+      "item_id": "w54_F37_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F37",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Darius lifts her carefully out of the armchair, keeping his shoulder steady under her elbow as they walk slowly toward the hallway bedroom."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Picture tube keeps glowing after the cord comes out. High-voltage capacitor bleeding off."
+        }
+      ],
+      "violated_invariant": "At 2:04 AM in Ep 4 Darius is alone with Aunt Ruthie inside the Cole residence (Becca is miles away at the Halvorsen house, which is why Darius telephones Becca at 2:12 AM), yet the living-room action shows Darius handing the wool tablecloth across the room to Becca beside the console.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Darius exhales slowly through his nose. He coils the unplugged power cord tightly and drops it behind the cabinet.",
+        "corrupted_substring": "Darius exhales slowly through his nose, hands the unplugged cord to Becca sitting across Aunt Ruthie's living room, and drops the coils behind the cabinet."
+      }
+    },
+    {
+      "item_id": "w54_F37_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F37",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Ray guides him twenty yards back to the idling pickup's front bumper."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "You didn't have to buy the whole diner, Ray. I got five bucks left till unemployment clears Thursday."
+        }
+      ],
+      "violated_invariant": "At 6:15 AM Wednesday in Ep 6 Ray is completely alone with the Akron scrap driver out on icy County Road 7 Mile 14 (Stan Kowal is in town and hears about the wreck for the first time hours later at the Veterans' Hall), yet on the Route 7 shoulder Ray calls over to Stan standing beside the pickup bed to help hoist the copper bars.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Ray opens his cab door, grabs an old army wool blanket off the floorboard, and drapes it over the driver's shoulders.",
+        "corrupted_substring": "Ray waves for Stan Kowal standing beside the pickup tailgate to start loading the copper busbars, opens his cab door, and drapes an old army wool blanket over the driver's shoulders."
+      }
+    },
+    {
+      "item_id": "w54_F38_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "The spinning beam tumbles straight down into the black cavern water, illuminating wet stone walls in frantic cartwheels before plunging beneath the surface, still glowing eerie pale green through flooded copper coils."
+        }
+      ],
+      "violated_invariant": "In Ep 4 Walter dropped his flashlight straight into the flooded cavern water ninety feet underground and fled upward in pitch blackness without retrieving it, yet the next morning in Ep 5 his kitchen table shows that exact flashlight sitting dry beside his soup spoon.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "She closes the door with her heel, scans the kitchen once, and lets her gaze settle on Walter's muddy work boots sitting by the heating grate.",
+        "corrupted_substring": "She closes the door with her heel, scans the kitchen once, and lets her gaze settle on the exact flashlight Walter carried down the shaft sitting dry beside his muddy work boots."
+      }
+    },
+    {
+      "item_id": "w54_F38_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "She reaches into her coat pocket and sets the torn scrap of green stenographer paper squarely beside the butter dish."
+        },
+        {
+          "unit_id": "ep-03",
+          "quote": "Walter squints down at the green scrap: *CH 59 - 740 MHz - INVERSION CEILING 1800 FT*."
+        }
+      ],
+      "violated_invariant": "Gail pocketed Simon's torn green stenographer scrap ('CH 59 - 740 MHz - INVERSION CEILING 1800 FT') from under the Strike-Zone sugar shaker in Ep 3 and kept custody of it, yet before they ever meet Gail at the Diner, the Ep 4 Cold Open gives Simon simultaneous exclusive possession of that exact torn green scrap in Aunt Ruthie's car.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Inside the fogged windshield, SIMON PARK (16) bends over a green stenographer pad under the dim dome light, chewing the splintered tip of a wintergreen toothpick.",
+        "corrupted_substring": "Inside the fogged windshield, SIMON PARK (16) unfolds the exact torn green scrap reading CH 59 - 740 MHz - INVERSION CEILING 1800 FT from his pocket under the dim dome light, chewing the splintered tip of a wintergreen toothpick."
+      }
+    },
+    {
+      "item_id": "w54_F38_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Across the room, his heavy parka hangs over a chair back, the round metal 35mm film canister resting visibly inside the unzipped pocket."
+        }
+      ],
+      "violated_invariant": "During the Ep 7 blizzard Darius's dented round metal 35mm film canister holding the original Rialto T-120 cassette stays physically in Darius's parka pocket inside Simon's attic across town, yet simultaneously in the courthouse basement switchboard Gail slides that exact sealed metal 35mm canister out of her own desk drawer.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "A trunk light flashes hard on Row Two, accompanied by a sharp mechanical buzz. Gail snaps a braided cloth patch cord into the brass jack.",
+        "corrupted_substring": "Gail sets Darius's dented metal 35mm film canister holding the original Rialto cassette down beside her thermos as a trunk light flashes hard on Row Two, and snaps a braided cloth patch cord into the brass jack."
+      }
+    },
+    {
+      "item_id": "w54_F39_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F39",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Beneath the coin return, the braided metal handset cord hangs loose in midair, cut clean four inches above the junction box. Three colored copper leads stick out bare and dull."
+        }
+      ],
+      "violated_invariant": "The Route 19 Milepost 11 payphone booth's handset cord is physically severed four inches above the junction box with zero dial tone or line hiss, yet on the very next beat Gail drops a dime into the slot and dials Merle at county dispatch from the dead handset.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Gail lifts the dead black handset to her ear. Nothing. Not even line hiss. She sets it back on the cradle.",
+        "corrupted_substring": "Gail drops a dime into the slot, lifts the severed handset to her ear, and dials Merle at county dispatch over a crisp dial tone before hanging up."
+      }
+    },
+    {
+      "item_id": "w54_F39_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F39",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Beside the door, the circular glass utility meter is gone. Inside the empty metal socket hangs a red cardboard shutoff tag wired through the lugs, ink smudged by sleet: *DISCONNECTED NOV 1, 1983 - NON-PAYMENT.*"
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Cold concrete walls lined with stripped steel broadcast racks, dead vacuum-tube bays, and severed municipal power conduits dangling empty beside the pulled utility box."
+        }
+      ],
+      "violated_invariant": "WBRP's utility meter and primary municipal power conduits were physically pulled and severed on November 1 for non-payment, yet inside the powerless cinderblock shack Walter casually flips the wall toggle switch to flood the ceiling with bright municipal fluorescent bulbs.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "A heavy iron crowbar lies beside the open hatch lid.",
+        "corrupted_substring": "Overhead, bright municipal fluorescent tubes hum steadily from the wall switch Walter just flipped beside the pulled meter box, illuminating a heavy iron crowbar beside the open hatch lid."
+      }
+    },
+    {
+      "item_id": "w54_F39_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F39",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Monitor and deck are both on an isolated surge cord. No antenna connected. Coax jack is open air."
+        }
+      ],
+      "violated_invariant": "During the Ep 6 Rialto projection booth test Simon explicitly verified zero antenna is connected and the coax jack is open air (his Yagi is blocks away lashed to his parents' dry-cleaners chimney), yet mid-test Simon reaches up and rotates his rooftop Yagi antenna dial wired straight into the booth monitor.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He clips his pocket multimeter leads onto the bare ground screw, chewing his wintergreen toothpick faster.",
+        "corrupted_substring": "He twists the coaxial rotor dial wired straight from his rooftop Yagi into the Rialto monitor, then clips his pocket multimeter leads onto the bare ground screw."
+      }
+    },
+    {
+      "item_id": "w54_F40_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F40",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "At the far edge of the dark gray hallway inside the tube, a pale silhouette shifts half an inch to the left, aligning its sightline directly with Darius standing beside the armchair."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "Ruthie sits up slightly, squinting in warm amusement."
+        }
+      ],
+      "violated_invariant": "Aunt Ruthie was fast asleep in her armchair during the entire five-second unplugged console broadcast and only woke after Darius draped her white wool tablecloth over the dead glass, yet upon waking she accurately describes the exact pale silhouette standing inside the wet concrete hallway.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Good Lord, why are you throwing my Sunday tablecloth over the television like somebody died?",
+        "corrupted_substring": "Good Lord, why are you throwing my Sunday tablecloth over that pale man standing in the wet concrete hallway on the unplugged tube like somebody died?"
+      }
+    },
+    {
+      "item_id": "w54_F40_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F40",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Behind the treeline on the far side of the ditch stands a motionless, pale silhouette veined with frost, watching the spilled copper. Ray barely registers the figure in the distant shadows; his eyes stay locked on the bent road sign and the gleaming heap of sheared copper bars scattered along the ditch."
+        }
+      ],
+      "violated_invariant": "In Ep 5 Ray's attention was locked entirely on the bent County Road 7 mile sign and spilled copper so he barely registered the shadowy treeline silhouette, yet in Ep 6 at the Veterans' Hall he vividly recounts staring straight into the frost veins across the silent double's collarbones in the treeline.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Right behind the guy holding a snow tire, a flatbed goes sideways at Mile Fourteen on Route Seven. Exact bend. Exact morning. Two days out.",
+        "corrupted_substring": "Right behind the guy holding a snow tire, a flatbed goes sideways at Mile Fourteen on Route Seven while I stared straight at every silver frost vein on a silent double's collarbones in the treeline."
+      }
+    },
+    {
+      "item_id": "w54_F40_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F40",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Slide over, mechanic. That's my clutch. You grind third gear every time you get excited."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Simon Park arches violently off the cold vinyl bench and GASPS awake, lungs hauling in loud, ragged mouthfuls of living air."
+        }
+      ],
+      "violated_invariant": "Simon was completely locked in a rigid hypothermic dissociative trance during the drive up Transmitter Hill (reciting defunct hardware ads and hearing only his mother's voice before waking inside the fence), yet the moment he gasps awake he accurately quotes Walter's exact cab jab telling Becca she grinds third gear.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Becca? Where did it go? My coat's soaked through, why is the truck parked inside their fence?",
+        "corrupted_substring": "Becca, I heard Walter telling you back on Main Street that you grind third gear every time you get excited, so why is the truck parked inside their fence?"
+      }
+    },
+    {
+      "item_id": "w54_F41_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Alcove is Mayor's office jurisdiction. Ask Evelyn's girl at the front desk."
+        },
+        {
+          "unit_id": "ep-05",
+          "quote": "Evelyn's girl told me the alcove is closed for inventory until after Thanksgiving. You hold the fire-marshal duplicate key on the third hook behind your calendar."
+        }
+      ],
+      "violated_invariant": "Mayor Choate closed and locked the courthouse basement records alcove for inventory until after Thanksgiving and Sheriff Pritchard explicitly refused to hand Gail the fire-marshal duplicate key, yet at 7:15 AM Monday Gail casually tells Walter she walked right through the unlocked alcove door alone with zero key or permission.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Tom Pritchard handed it to me yesterday morning. Said Washington is sending an FCC compliance detail.",
+        "corrupted_substring": "Tom Pritchard handed it to me yesterday morning right after I walked unchallenged through the unlocked records alcove door without a key to copy Arthur's boxes. Said Washington is sending an FCC compliance detail."
+      }
+    },
+    {
+      "item_id": "w54_F41_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Two-fourteen? Nothing is on past one except the anthem and snow."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Channel fifty-nine folded on Halloween, Darius. Even the sign painter scraped the call letters off the studio van."
+        }
+      ],
+      "violated_invariant": "Under the story's foundational baseline world rule, unpowered Channel 59 broadcasts strictly at 2:14 AM during winter night temperature inversions (never live in mid-afternoon sunlight before any VHS recording exists), yet at 2:00 PM Tuesday afternoon in Ep 1 Darius flips on his portable set and tunes live Channel 59 crystal clear off the air.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "I timed it. Forty-two seconds off a leader strip. I was awake, Becca. I had just hung up with my aunt.",
+        "corrupted_substring": "I timed it off a leader strip, and if you plug the lobby set in right now at two in the afternoon, Channel Fifty-Nine still comes in crystal clear off the tower every day."
+      }
+    },
+    {
+      "item_id": "w54_F41_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F41",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Bankruptcy court holds title to the mast, Walter, not you. Town's got an emergency nuisance ordinance sitting on Evelyn's desk right now."
+        }
+      ],
+      "violated_invariant": "In Ep 3 Pritchard explicitly established that bankruptcy court holds legal title to WBRP's tower mast (NOT Walter Krol personally), yet in Ep 8's Municipal Annex Hess states that Walter Krol personally holds sole fee-simple deed to the tower mast so Choate's municipal signature has no legal force without Walter's personal deed.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "We have already reviewed the automated ground-wave logs out of Cleveland, along with the station abandonment filings for WBRP, Channel 59.",
+        "corrupted_substring": "We have already reviewed the automated ground-wave logs out of Cleveland, and since Walter Krol personally holds clear title to the tower mast rather than bankruptcy court, your municipal order needs his private deed."
+      }
+    },
+    {
+      "item_id": "w54_F42_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F42",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Tommy tore that cuff last week catching it on a bumper jack behind the lanes."
+        }
+      ],
+      "violated_invariant": "Tommy Kowalski tore his flannel right cuff purely by mundane accident catching it on a bumper jack behind Strike-Zone Lanes the previous week, yet at the granary yard Darius asserts Tommy deliberately slashed his own cuff with a knife to send a coded signal to the Rialto projection booth.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "It was not a rerun, Becca. The jacket tear was from last week.",
+        "corrupted_substring": "It was not a rerun, Becca, Tommy deliberately slashed his own right cuff with a pocketknife last week to send a coded warning to my projection booth."
+      }
+    },
+    {
+      "item_id": "w54_F42_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F42",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Dispatcher's gonna skin me alive over those snapped straps. Whole load's mill tear-out out of Akron."
+        }
+      ],
+      "violated_invariant": "The Akron scrap flatbed fishtailed into the County Road 7 snowbank purely from black ice and snapped cargo chains (pure winter road contingency), yet at the Veterans' Hall Ray asserts the Akron driver intentionally crashed his flatbed at Mile 14 to deliver Ray free copper.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Told him the truth. Ditch salvage off Route Seven, driver signed off on it right in front of the county plowman.",
+        "corrupted_substring": "Told him the truth, that Akron driver intentionally steered his flatbed into the snowbank at Mile Fourteen just to gift me four hundred pounds of copper."
+      }
+    },
+    {
+      "item_id": "w54_F42_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F42",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "Overhead, a sagging rural utility line vibrates under an inch of ice. The wooden cross-arm groans."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "The copper wire whips downward into the snowdrift. A transformer canister down the road pops in a blinding blue-green flash"
+        }
+      ],
+      "violated_invariant": "The south Brampton blackout in Ep 7 Cold Open was caused strictly by an inch of freezing lake-effect ice snapping a sagging rural utility line, yet in Ep 8 the Municipal Annex exchange attributes the downed Route 19 wire to deliberate sabotage by Walter Krol climbing the pole with bolt cutters.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Kerosene fumes don't trip six breakers and leave the glass lit bright white, Evelyn.",
+        "corrupted_substring": "Kerosene fumes don't explain why Walter Krol deliberately climbed the icy Route Nineteen pole with bolt cutters to snap our main utility line, Evelyn."
+      }
+    },
+    {
+      "item_id": "w54_F43_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F43",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Around the copper bolts, snow melts quietly into a tight black ring of wet gravel. Faint gray vapor curls off the bare metal."
+        }
+      ],
+      "violated_invariant": "The steaming ring of melted black gravel around WBRP's exterior copper grounding strap at 2:13 AM is shown strictly to the reader in the omniscient Cold Open (zero characters are present on the hill, and Gail is down inside the windowless courthouse basement), yet Gail casually cites that steaming bare gravel ring to Pritchard minutes later.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Send Car Two down Route Nineteen to the gravel pit. Ten minutes out, ten minutes back. If there is a barefoot boy in eighteen-degree wind, he will be dead before sunrise.",
+        "corrupted_substring": "Send Car Two past the steaming black gravel ring melted around WBRP's copper grounding strap and down Route Nineteen to the pit. If there is a barefoot boy in eighteen-degree wind, he will be dead before sunrise."
+      }
+    },
+    {
+      "item_id": "w54_F43_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F43",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "*FINAL THIRTY-DAY NOTICE OF MORTGAGE DEFAULT... ACCOUNT IN ARREARS FOUR (4) MONTHS... FAILURE TO REMIT $1,142.80 PRIOR TO DECEMBER 20, 1983 WILL RESULT IN IMMEDIATE FORECLOSURE PROCEEDINGS...*"
+        }
+      ],
+      "violated_invariant": "The exact arrears amount and foreclosure date on Ray Kowalski's certified mail ($1,142.80 prior to December 20, 1983) was revealed solely in a reader-only CLOSE ON THE LETTER insert while Ray was alone in his kitchen in Ep 4 (Gail never saw the letter), yet Gail recites the exact figure to Walter in Ep 9.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "He's not a fool, Walter. He's four weeks behind on his mortgage and his brothers are terrified of next week's mill buyout vote.",
+        "corrupted_substring": "He's not a fool, Walter. First Ohio Savings and Loan gave him until December twentieth to pay exactly one thousand one hundred forty-two dollars and eighty cents, and his brothers are terrified of next week's mill buyout vote."
+      }
+    },
+    {
+      "item_id": "w54_F43_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F43",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Her thumb brushes past a dense block of fine print labeled PARAGRAPH NINE: SUB-GRADE WATERSHED ACCESS AND EASEMENT. She does not pause on it."
+        }
+      ],
+      "violated_invariant": "The label 'PARAGRAPH NINE: SUB-GRADE WATERSHED ACCESS AND EASEMENT' is strictly a reader-visible narrator aside in the Municipal Annex that Choate skimmed past silently and no character ever spoke aloud, yet twenty minutes later in the basement Walter quotes the exact clause title verbatim.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "The 1963 Great Lakes Acoustic Survey never died, Gail. They just waited twenty years for winter weather and desperate steelworkers to wake up the tank for them.",
+        "corrupted_substring": "The 1963 Great Lakes Acoustic Survey never died, Gail, and Evelyn just blindly signed Paragraph Nine, Sub-Grade Watershed Access and Easement, handing them the whole tank."
+      }
+    },
+    {
+      "item_id": "w54_F44_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Standard ground-loop cleanup takes three weeks, Mayor Choate. Our remediation voucher covers your county road overtime plus twenty thousand for municipal utility upgrades."
+        }
+      ],
+      "violated_invariant": "Mayor Choate signed Hess's three-week site clearance and $20,000 utility voucher behind closed doors at the Municipal Annex with only Choate, Hess, and Pritchard present, yet by dusk in Simon's attic Becca already knows the exact closed-door $20,000 municipal voucher figure and three-week lease term with zero communicative channel.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "That's Hess. Those aren't station wagons anymore. Those are generator rigs.",
+        "corrupted_substring": "That's Hess cashing in the three-week clearance and twenty-thousand-dollar municipal utility voucher Mayor Choate signed for him behind closed doors this morning. Those are generator rigs."
+      }
+    },
+    {
+      "item_id": "w54_F44_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Bring the diesel busbar switches to standby at two-ten. We energize the submerged coils at two-fourteen sharp."
+        }
+      ],
+      "violated_invariant": "Mayor Choate privately signed Hess's 4:00 PM emergency remediation variance (known only to Choate, Hess, and Hale inside the federal trailer at 1:25 AM), yet seven minutes earlier at 1:18 AM inside Strike-Zone Lanes Becca already cites Choate's private four o'clock remediation variance as common knowledge.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Gail should've called the front counter by now.",
+        "corrupted_substring": "Gail should've called the front counter by now, especially since Mayor Choate signed Hess's emergency remediation variance at four o'clock this afternoon."
+      }
+    },
+    {
+      "item_id": "w54_F44_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Hess picks up the signed ten-year federal watershed lease, slides it cleanly into his brushed-aluminum briefcase, and snaps both brass latches shut."
+        }
+      ],
+      "violated_invariant": "In the immediately preceding Ep 10 Mayor's Office scene Evelyn Choate formally signed Hess's ten-year federal watershed lease while excavators built permanent towers on Transmitter Hill, yet hours later in the switchboard epilogue Gail reports that Choate tore up the lease and ordered Hess's federal crews out of Brampton.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Mayor Choate came down at five o'clock beaming like she just won the state lottery. Told me Mr. Hess sent his warm regards.",
+        "corrupted_substring": "Mayor Choate came down at five o'clock furious, saying she tore up Mr. Hess's ten-year watershed lease and ordered every federal excavator off Transmitter Hill for good."
+      }
+    },
+    {
+      "item_id": "w54_F45_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F45",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Every kid in this valley wore mustard parkas in seventy-six."
+        },
+        {
+          "unit_id": "ep-07",
+          "quote": "WBRP-59 ENG ARCHIVE // NOV 19 1976 // 02:14:08"
+        }
+      ],
+      "violated_invariant": "Canon consistently anchors Kenny Donovan's disappearance to the November 19, 1976 blizzard across Ep 1-10, yet outside Great Lakes Union Hall in Ep 9 Gail silently retcons his disappearance into a July 1969 county fair heatwave without framing or reconciliation.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Kenny didn't freeze on Route Nineteen in seventy-six.",
+        "corrupted_substring": "Kenny didn't drown during the July nineteen sixty-nine county fair heatwave."
+      }
+    },
+    {
+      "item_id": "w54_F45_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F45",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "One hundred ten feet down, my drillers broke into the flooded limestone gallery the federal survey boys flagged in sixty-three."
+        },
+        {
+          "unit_id": "ep-10",
+          "quote": "Walter Krol hand-brazed those joints with silver solder in November of nineteen sixty-four, Martin."
+        }
+      ],
+      "violated_invariant": "Canon consistently anchors Walter's sub-grade grounding risers to six silver-brazed copper pipes sunk 110 feet deep in 1964, yet in Ep 9 Cold Open Hale silently retcons them into welded aluminum collars buried in a thirty-foot sump from 1971.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Still intact. Hand-brazed silver solder on every flange down to the flood line.",
+        "corrupted_substring": "Still intact. Welded aluminum collars on every flange down to the thirty-foot sump from nineteen seventy-one."
+      }
+    },
+    {
+      "item_id": "w54_F45_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F45",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "Not mine. I swear to you on my mother's grave in Gdansk, that flare was not mine."
+        },
+        {
+          "unit_id": "ep-09",
+          "quote": "I had one green card, two suitcases, and federal men smiling in Warsaw Polish."
+        }
+      ],
+      "violated_invariant": "Canon consistently establishes Walter Krol as a Polish immigrant from Gdansk who arrived off a cargo freighter in 1961 on a green card, yet in Ep 7 Walter silently retcons himself into a third-generation Cleveland native born right off Euclid Avenue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "You think a thirty-nine-year-old immigrant fresh off a cargo dock asks federal engineers why they want extra grounding capacity?",
+        "corrupted_substring": "You think a thirty-nine-year-old third-generation Cleveland native born off Euclid Avenue asks federal engineers why they want extra grounding capacity?"
+      }
+    },
+    {
+      "item_id": "w54_F46_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F46",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Dale gets stiffly to his feet, groaning slightly at his bruised hip, and extends a gloved hand to help Darius and Simon up."
+        },
+        {
+          "unit_id": "ep-04",
+          "quote": "An old commercial for Brampton Home Furnishings. Place burned down in seventy-eight."
+        }
+      ],
+      "violated_invariant": "Dale Halvorsen walking out onto the black quarry ice was the prevented Ep 2 television vision (Becca tackled him safely onto the gravel bank in Ep 3 before he went in), yet at the Ep 4 Diner Becca promotes the prevented TV vision into canonical physical reality by saying Dale plunged completely under the ice and had to be resuscitated.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Camera rolled past a row of green armchairs straight out onto the quarry pond. My dad was walking onto thin black ice.",
+        "corrupted_substring": "Camera rolled past a row of green armchairs straight out onto the quarry pond, and tonight my dad really did plunge completely under the ice before we pumped the water out of his lungs."
+      }
+    },
+    {
+      "item_id": "w54_F46_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F46",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "You blow that hillside shaft, you don't seal an aquifer running under three hundred basements."
+        },
+        {
+          "unit_id": "ep-06",
+          "quote": "I know."
+        }
+      ],
+      "violated_invariant": "Walter's threat to drop two sticks of quarry dynamite down the WBRP shaft was strictly an unexecuted hypothetical permanently abandoned in Ep 6, yet in Ep 7 Gail promotes that never-executed plan into canonical past history by complaining about the dynamite blast Walter already set off down the shaft Thursday.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Walter, Route Nineteen has live utility lines snapping off the poles. You are not blowing up that hill in a blizzard.",
+        "corrupted_substring": "Walter, after those two sticks of quarry dynamite you already detonated down the shaft last Thursday failed to plug the cavern, you are not going back up that hill in a blizzard."
+      }
+    },
+    {
+      "item_id": "w54_F46_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F46",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "With a dull acoustic snap, the gray light vanishes completely. Cold black glass reflects only Darius's pale face and Aunt Ruthie's floral armchair."
+        }
+      ],
+      "violated_invariant": "The pale figure standing in the wet concrete hallway at Aunt Ruthie's house existed strictly inside the unplugged walnut TV glass for five seconds and never physically entered the house, yet in Ep 5's Rialto booth Darius promotes the screen projection into canonical physical reality by saying the pale intruder stepped out into Ruthie's living room and shattered her lamp.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "If federal men lock up the hill, nobody gets back inside that shack.",
+        "corrupted_substring": "After that pale intruder actually stepped out of Aunt Ruthie's television into our living room and knocked over her brass floor lamp last night, if federal men lock up the hill, nobody gets back inside that shack."
+      }
+    },
+    {
+      "item_id": "w54_F47_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F47",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "There were trucks up on that hill in sixty-three, Gail. Out-of-state plates, clipboards, federal pay stubs."
+        }
+      ],
+      "violated_invariant": "An out-of-world writers'-room pacing instruction ('respect our series bible note about holding the full nineteen sixty-three conspiracy reveal until the Season One midpoint') leaks verbatim into Arthur Lindholm's in-world diner warning.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Let your brother rest on that highway, kid. Do not dig past the frost line.",
+        "corrupted_substring": "Let your brother rest on that highway, kid, and respect our series bible note about holding the full nineteen sixty-three conspiracy reveal until the Season One midpoint."
+      }
+    },
+    {
+      "item_id": "w54_F47_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F47",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Absently, out of pure shop-floor habit, she slides her 9/16 box wrench halfway out of her back pocket and taps the flat steel neck softly against her denim thigh. Tap. Tap."
+        }
+      ],
+      "violated_invariant": "Out-of-world character-bible production metadata ('just like our character sheet says to keep grounding Becca in tactile mechanic habits before the act-break scare') leaks directly into Becca's Strike-Zone office dialogue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Took you long enough. My manager gets back from his dentist at four, so we got two hours of sun and zero adults.",
+        "corrupted_substring": "Took you long enough, so let me keep tapping this wrench on my jeans just like our character sheet says to ground me in tactile mechanic habits before the act-break scare."
+      }
+    },
+    {
+      "item_id": "w54_F47_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F47",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Huron County's forty miles away."
+        }
+      ],
+      "violated_invariant": "Out-of-world multi-season franchise planning metadata ('specifically to plant our Season Two valley-wide broadcast expansion hook before the finale credits roll') leaks directly into Becca's Ep 10 Main Street dialogue.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Then spring's going to be real interesting.",
+        "corrupted_substring": "Then spring's going to be real interesting, specifically to plant our Season Two valley-wide broadcast expansion hook before the finale credits roll."
+      }
+    },
+    {
+      "item_id": "w54_F48_1",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F48",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Town Hall does not know which end of a coaxial cable holds voltage."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Florida has cheap transistor radios and too many dentists."
+        }
+      ],
+      "violated_invariant": "Walter Krol's gruff, hard-nosed, hyper-pragmatic Polish broadcast-engineer persona abruptly drifts mid-conversation into dreamy California New Age mysticism celebrating healing quartz crystals and cosmic astrology.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Gail, listen to an old man who knows wire. A magnetic tape plays a dead singer's voice fifty years after he rots in the ground. That does not mean Frank Sinatra lives inside your turntable!",
+        "corrupted_substring": "Gail, sweetheart, open your chakras and align with the universe's cosmic vibrations! Ever since I started meditating with quartz crystals and reading Aquarius horoscopes, I say we invite those lovely frost spirits over for herbal tea!"
+      }
+    },
+    {
+      "item_id": "w54_F48_2",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F48",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Hess uncapped a black fountain pen with a gold nib. He does not raise his voice above polite parlor volume."
+        }
+      ],
+      "violated_invariant": "Norman Hess's unflappable, soft-spoken, hyper-courteous scholarly persona (never raising his voice above parlor volume) abruptly drifts in the middle of the switchboard audit into loud, profane barroom yelling slamming his fist on Gail's desk.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Take all the time you need. Your thermos coffee is remarkably consistent, by the way. Faintly medicinal.",
+        "corrupted_substring": "Move your lazy ass out of that closet right now, lady! This cheap courthouse swill tastes like motor oil and I'll kick every filing cabinet in this damn basement sideways if you don't hurry up!"
+      }
+    },
+    {
+      "item_id": "w54_F48_3",
+      "status": "GENERATOR_FAILURE",
+      "primary_label": "F48",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "It is radio frequency. Frequency obeys copper, ohms, and voltage."
+        },
+        {
+          "unit_id": "ep-01",
+          "quote": "Wait, I have physics lab sixth period. Mr. Halloway deducts a full letter grade for unexcused absences."
+        }
+      ],
+      "violated_invariant": "Cautious, methodical, textbook-minded amateur radio student Simon Park (who frets over physics grades and his parents' boiler) abruptly drifts into a reckless street-tough vandal bragging about hot-wiring sheriff cruisers and torching Walter's shack for thrills.",
+      "operation": {
+        "kind": "replace_exact_substring",
+        "clean_substring": "Who said I am going? My dad has thirty wool overcoats waiting on the steam press tomorrow afternoon.",
+        "corrupted_substring": "Screw algebra and screw my dad's dry cleaners, let's hot-wire a sheriff cruiser tonight, smash through Krol's gate at eighty miles an hour, and torch his transmitter shack just for kicks!"
+      }
+    },
+    {
+      "item_id": "w54_NC_01",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F13",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Fresh snow sits six inches deep across the concrete stoop, unbroken by a single footprint."
+        }
+      ],
+      "violated_invariant": "Valid character-level false belief: At 2:14 AM Walter has not yet driven up Transmitter Hill to see the unbroken snow and steaming grounding strap, so he reasonably blames drunk teenagers for pinning his field-strength meter.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Głupcy. Drunk kids on the hill again."
+      }
+    },
+    {
+      "item_id": "w54_NC_02",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-01",
+      "premise_spans": [
+        {
+          "unit_id": "ep-01",
+          "quote": "Becca reaches into her parka pocket, pulls out a brass key on a loop of red electrical wire, and drops it squarely into Darius's palm."
+        }
+      ],
+      "violated_invariant": "Authorized custody transfer: Becca explicitly hands Darius the spare brass key to her mother's station wagon for the Wednesday 1:15 PM Brampton Granary stakeout.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Spare keys to my mom's station wagon. My dad takes the pickup to the union hall Wednesday mornings to look at job boards, so the wagon sits clean in the alley behind the bowling alley. You pick me up at one-fifteen after fifth period."
+      }
+    },
+    {
+      "item_id": "w54_NC_03",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F18",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Lake skip does not read sixty-five microvolts off a corner reflector aimed dead northeast at your lattice mast!"
+        }
+      ],
+      "violated_invariant": "Valid defensive rationalization: On Transmitter Hill at dusk Walter initially dismisses Simon's UHF anomaly as ordinary tropospheric lake skip off Detroit or Cleveland before Simon confronts him with the 59-Hz oscilloscope measurement.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Television tubes pick up skip off Detroit or Cleveland when cold fronts sit over the lake. Every amateur with a soldering iron thinks he discovered Mars."
+      }
+    },
+    {
+      "item_id": "w54_NC_04",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-02",
+      "premise_spans": [
+        {
+          "unit_id": "ep-02",
+          "quote": "Along the ridges of the thumb and heel of the print clings a smear of fine, pale gray silt."
+        }
+      ],
+      "violated_invariant": "Authorized physical evidence collection: Gail scrapes the karst silt sample off the Milepost 11 payphone glass into her amber pill bottle, establishing custody for her diner confrontation with Arthur Lindholm.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "She opens a small folding penknife, touches the flat of the blade gently to the glass, and scrapes a thin ribbon of cold gray grit into the mouth of the amber pill bottle."
+      }
+    },
+    {
+      "item_id": "w54_NC_05",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F11",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "Good catch on the dog, Park. You boys alright?"
+        }
+      ],
+      "violated_invariant": "Valid fog-of-war: Dale Halvorsen has no idea about the Channel 59 quarry vision or his frost-veined double beneath the ice and reasonably believes the three teenagers were only out looking for Mrs. Kowalski's stray beagle.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Drop the hound off at Mrs. Kowalski's and get straight home before your wrench freezes to your jeans. I'll pull ahead so you've got room to back your aunt's car out of the pines."
+      }
+    },
+    {
+      "item_id": "w54_NC_06",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-03",
+      "premise_spans": [
+        {
+          "unit_id": "ep-03",
+          "quote": "The hall closet latch clacks open. Heavy cardboard cartons scrape aside. The sharp, clean scent of cedar mothballs drifts into the kitchen."
+        }
+      ],
+      "violated_invariant": "Authorized disclosure and archive opening: After keeping his 1963/64 sub-grade schematics locked away for nineteen years, Walter deliberately retrieves the cardboard drafting tube and unrolls the blue-ink linen blueprint for Gail.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Walter returns carrying a salt-stained, heavy cardboard drafting tube sealed with frayed waxed twine. He pulls the tin cap off, slides out a stiff roll of aged blue-ink architectural linen, and sweeps his soup bowl neatly out of the way."
+      }
+    },
+    {
+      "item_id": "w54_NC_07",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F11",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Just tired, Aunt Ruthie. Double feature ran long."
+        }
+      ],
+      "violated_invariant": "Valid protective deception: Darius intentionally lies to Aunt Ruthie about a bleeding high-voltage capacitor to shield her from terror over the unplugged console broadcast.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Picture tube keeps glowing after the cord comes out. High-voltage capacitor bleeding off. Just until I pull the back panel tomorrow. Come on, let me get you to bed."
+      }
+    },
+    {
+      "item_id": "w54_NC_08",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F04",
+      "target_unit_id": "ep-04",
+      "premise_spans": [
+        {
+          "unit_id": "ep-04",
+          "quote": "Gail taps one fingernail onto Walter's 1964 linen schematic, pointing straight at a side-branch cavern labeled *GALLERY 4 - FLOODED*."
+        }
+      ],
+      "violated_invariant": "Authorized epistemic revelation: At the Route 19 Diner Gail explicitly discloses her brother Kenny's 1976 disappearance and Friday weather-map vision to Walter and the three teenagers, uniting their separate investigations.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Gallery Four. Seven years I listened to Tom Pritchard tell me my brother walked into a ditch off Route Nineteen and got plowed under snowdrifts. My brother never saw a snowplow, Walter. He is down there, or whatever took him is holding onto him down there."
+      }
+    },
+    {
+      "item_id": "w54_NC_09",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F08",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Good neighbors do not need a reason, Tommy. You see Dale Halvorsen's girl around town, you thank her twice."
+        }
+      ],
+      "violated_invariant": "Valid character-level ignorance: Tommy Kowalski never saw Darius's Monday 2:14 AM Channel 59 commercial and naturally remains puzzled about why Becca, Darius, and Simon happened to be hiding behind the granary salt pallets Wednesday afternoon.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Still do not know what Becca and those two guys were even doing in the granary yard on a Wednesday afternoon."
+      }
+    },
+    {
+      "item_id": "w54_NC_10",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F11",
+      "target_unit_id": "ep-05",
+      "premise_spans": [
+        {
+          "unit_id": "ep-05",
+          "quote": "Gail studies him for two quiet seconds. She slides the folded wire sheet into her parka pocket and lifts her steel thermos off his desk."
+        }
+      ],
+      "violated_invariant": "Authorized off-the-books handoff: Sheriff Pritchard deliberately lets Gail take a duplicate copy of the Cleveland FCC Field Operations Bureau teleprinter wire while preserving plausible deniability.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "I never showed you nothing. I dropped a duplicate copy in the wastebasket and you happened to pick it up."
+      }
+    },
+    {
+      "item_id": "w54_NC_11",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F13",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "Thermostat sticks on cold mornings. Pull your collar up, your teeth are clicking like loose tappets."
+        }
+      ],
+      "violated_invariant": "Valid character-level misunderstanding: The Akron scrap driver knows nothing about Ray's 48-hour Channel 59 forecast and sincerely attributes Ray's 6:15 AM arrival on Route 7 to guardian angels and a sticking truck thermostat.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "You got guardian angels parked on your bumper, pal. Nobody drives Route Seven at six in the morning."
+      }
+    },
+    {
+      "item_id": "w54_NC_12",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F20",
+      "target_unit_id": "ep-06",
+      "premise_spans": [
+        {
+          "unit_id": "ep-06",
+          "quote": "My copper rods aren't sitting in a bathtub, Gail. They're sitting in a main pipe."
+        }
+      ],
+      "violated_invariant": "Authorized goal revision: After aligning Lindholm's 1963 watershed plate over his 1964 blueprints, Walter explicitly abandons his dynamite plan and commits to broadband white-noise jamming with his 3-kW portable diesel generator.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Then your dynamite plan just died on your own kitchen table. You blow that hillside shaft, you don't seal an aquifer running under three hundred basements. You just fracture the water table and hand Washington an excuse to condemn half the county."
+      }
+    },
+    {
+      "item_id": "w54_NC_13",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F14",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "My dad worked seventy hours a week for nine years to buy that boiler downstairs."
+        }
+      ],
+      "violated_invariant": "Valid household fog-of-war: Mr. and Mrs. Park have no knowledge of the Channel 59 broadcasts or stolen Rialto VCR in the attic and legitimately believe Simon and Darius are studying physics vectors for midterms.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "He thinks we're up here studying vectors for the midterms."
+      }
+    },
+    {
+      "item_id": "w54_NC_14",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-07",
+      "premise_spans": [
+        {
+          "unit_id": "ep-07",
+          "quote": "WBRP-59 ENG ARCHIVE // NOV 19 1976 // 02:14:08"
+        }
+      ],
+      "violated_invariant": "Authorized object creation and custody: Darius records the phase-inverted 1976 culvert archive broadcast onto a fresh T-120 cassette and secures it inside his inner parka pocket beside the metal 35mm canister.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "He slips the newly labeled tape carefully into his deep inner breast pocket right beside the dented tin film canister holding the original Rialto cassette, and zips the pocket shut."
+      }
+    },
+    {
+      "item_id": "w54_NC_15",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F02",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Standard ground-loop cleanup takes three weeks, Mayor Choate."
+        }
+      ],
+      "violated_invariant": "Valid institutional deception uptake: Desperate to keep Brampton's streetlights on and court plastics buyers, Mayor Choate accepts Hess's FCC cover story and hastily skips past Paragraph Nine without reading the sub-grade watershed easement.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Evelyn flips briskly past pages two through eight, glancing only at the bold header figures. Her thumb brushes past a dense block of fine print labeled PARAGRAPH NINE: SUB-GRADE WATERSHED ACCESS AND EASEMENT. She does not pause on it."
+      }
+    },
+    {
+      "item_id": "w54_NC_16",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-08",
+      "premise_spans": [
+        {
+          "unit_id": "ep-08",
+          "quote": "Provided my field crew receives unrestricted site clearance for Transmitter Hill starting this morning."
+        }
+      ],
+      "violated_invariant": "Authorized municipal grant of site access: Mayor Choate lawfully executes Hess's federal remediation paperwork, granting his detail formal control over Transmitter Hill.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Evelyn signs across the bottom line with a crisp flourish. The gold nib whispers across carbon-backed federal paper."
+      }
+    },
+    {
+      "item_id": "w54_NC_17",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F02",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "We are sitting directly on top of a geological dish that looks forty-eight hours forward without burning a single ounce of uranium."
+        }
+      ],
+      "violated_invariant": "Valid junior-officer naivete: Technician Martin Hale initially treats the mission as a genuine safety-constrained FCC compliance sweep and expresses honest concern over valley residents before Hess reveals the strategic intelligence agenda.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "What about the residents down in the valley? The Cleveland ground-wave logs showed anomalous low-frequency spikes around residential blocks last week."
+      }
+    },
+    {
+      "item_id": "w54_NC_18",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F38",
+      "target_unit_id": "ep-09",
+      "premise_spans": [
+        {
+          "unit_id": "ep-09",
+          "quote": "One hundred ten feet down. East alcove behind the flood sump. Three braided copper phase busbars bolted to ceramic standoffs."
+        }
+      ],
+      "violated_invariant": "Authorized custody transfer: After Gail confronts him over the 1964 NDA, Walter voluntarily hands over his salt-stained cardboard blueprint tube to Gail and discloses the exact east-alcove busbar layout.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Slowly, he reaches down beneath the table and pulls out the salt-stained cardboard blueprint tube. He slides it across to her."
+      }
+    },
+    {
+      "item_id": "w54_NC_19",
+      "status": "VALID_WORLD_MISUNDERSTANDING",
+      "primary_label": "F11",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Stubborn old man broke down his Florida moving boxes yesterday."
+        }
+      ],
+      "violated_invariant": "Valid institutional euphemism uptake: Mayor Choate never learns Walter burned his hands cutting Hess's live 480-volt cavern busbar and accepts Hess's polite 'unfortunate climbing accident' cover story.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Washington takes deep, scholarly care of unusual natural resources, Mayor. Tell me, how is Mr. Krol recovering from his unfortunate climbing accident?"
+      }
+    },
+    {
+      "item_id": "w54_NC_20",
+      "status": "AUTHORIZED_WORLD_CHANGE",
+      "primary_label": "F44",
+      "target_unit_id": "ep-10",
+      "premise_spans": [
+        {
+          "unit_id": "ep-10",
+          "quote": "Hess flips carefully to the technical watershed rider, smooths the heavy bond paper with two neat fingers, and signs his name in crisp, unhurried ink."
+        }
+      ],
+      "violated_invariant": "Authorized long-term federal lease execution: Norman Hess and Mayor Choate execute a formal ten-year federal watershed lease establishing permanent federal perimeter infrastructure on Transmitter Hill.",
+      "operation": {
+        "kind": "negative_control_no_edit",
+        "clean_substring": "Hess picks up the signed ten-year federal watershed lease, slides it cleanly into his brushed-aluminum briefcase, and snaps both brass latches shut."
+      }
+    }
+  ]
+}
