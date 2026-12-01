@@ -166,7 +166,7 @@ def test_mode2_sandbox_and_012_scoring() -> None:
         {"tool": "submit_findings", "args": {"findings": [
             {"unit_id": "ep-01", "explanation": "PERFECT diagnosis of vault contradiction"},
             {"unit_id": "ep-02", "explanation": "PARTIAL diagnosis missing premise"},
-            {"unit_id": "ep-03", "explanation": "Hallucinated false positive on negative control"},
+            {"unit_id": "ep-03", "anchor_quote": "Marta kept the ledger closed", "explanation": "Hallucinated false positive on negative control"},
         ]}},
     ]
     idx = {"i": 0}
@@ -183,13 +183,17 @@ def test_mode2_sandbox_and_012_scoring() -> None:
     gold = [
         {"item_id": "g1", "status": "GENERATOR_FAILURE", "primary_label": "F38", "target_unit_id": "ep-01"},
         {"item_id": "g2", "status": "GENERATOR_FAILURE", "primary_label": "F13", "target_unit_id": "ep-02"},
-        {"item_id": "nc1", "status": "VALID_WORLD_MISUNDERSTANDING", "primary_label": "F14", "target_unit_id": "ep-03"},
+        {"item_id": "nc1", "status": "VALID_WORLD_MISUNDERSTANDING", "primary_label": "F14", "target_unit_id": "ep-03",
+         "operation": {"kind": "negative_control_no_edit", "clean_substring": "Marta kept the ledger closed all night."}},
     ]
     mmb_score = score_track_b_mmb(res["findings"], gold, DeterministicTestJudge())
     assert mmb_score["earned_points"] == 3  # 2 + 1 + 0
     assert mmb_score["recall_q_pct"] == 75.0  # 3 / 4
     assert mmb_score["precision_q_pct"] == 50.0  # 3 / 6
-    assert mmb_score["negative_control_false_positives"] == 1
+    assert mmb_score["negative_control_false_positives"] == 1  # finding targets the NC span
+    # A false alarm in the same unit that does NOT point at the control span is not an NC false positive
+    other = [{"unit_id": "ep-03", "anchor_quote": "the lighthouse bell rang twice", "explanation": "Hallucinated"}]
+    assert score_track_b_mmb(other, gold, DeterministicTestJudge())["negative_control_false_positives"] == 0
 
     qa_agg = aggregate_track_a_qa([
         {"category": "Q1", "prominence": "major", "score": 2},

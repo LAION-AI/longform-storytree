@@ -317,13 +317,15 @@ class Inkling2MiniLocalLLM(BaseLocalLLM):
         max_new_tokens: int = 512,
         temperature: float = 0.0,
         reasoning_effort: str = "none",
+        prefill_chunk_size: int = 1024,
     ) -> dict[str, Any]:
         import torch
 
         t0 = time.time()
         prompt_str = self._format_prompt(messages, reasoning_effort=reasoning_effort)
-        inp = self.tok(prompt_str, return_tensors="pt")
-        in_len = int(inp["input_ids"].shape[1])
+        inp_cpu = self.tok(prompt_str, return_tensors="pt")
+        input_ids_all = inp_cpu["input_ids"]
+        in_len = int(input_ids_all.shape[1])
 
         if in_len > self.max_context_tokens:
             return {
@@ -334,39 +336,84 @@ class Inkling2MiniLocalLLM(BaseLocalLLM):
                 "elapsed_s": round(time.time() - t0, 3),
             }
 
-        inp = {k: v.to(self.device) for k, v in inp.items()}
-        gen_kw: dict[str, Any] = {
-            "max_new_tokens": max_new_tokens,
-            "eos_token_id": self.eos_ids,
-            "pad_token_id": self.tok.pad_token_id,
-            "use_cache": True,
-        }
-        if temperature <= 0.0:
-            gen_kw["do_sample"] = False
-        else:
-            gen_kw["do_sample"] = True
-            gen_kw["temperature"] = temperature
-            gen_kw["top_p"] = 0.9
+        eos_set = set(int(e) for e in self.eos_ids)
+        cache = None
+        last_logits = None
+        generated: list[int] = []
 
         try:
             with torch.no_grad():
-                out_ids = self.model.generate(**inp, **gen_kw)
-            new_tokens = out_ids[0, in_len:]
-            out_len = int(new_tokens.shape[0])
-            text = self.tok.decode(new_tokens, skip_special_tokens=True).strip()
-            # Strip optional thought tags if reasoning_effort != none
+                # Chunked prefill with logits_to_keep=1 so 201k-vocab logits & 128-expert MoE
+                # activations stay tiny (<0.6 GB peak) even on 8k-100k token prompts!
+                for start in range(0, in_len, prefill_chunk_size):
+                    end = min(in_len, start + prefill_chunk_size)
+                    chunk_ids = input_ids_all[:, start:end].to(self.device)
+                    pos_ids = torch.arange(start, end, device=self.device, dtype=torch.long).unsqueeze(0)
+                    keep = 1 if end == in_len else 0
+                    # When keep==0, pass logits_to_keep=1 to avoid materializing full vocab logits
+                    out = self.model(
+                        input_ids=chunk_ids,
+                        position_ids=pos_ids,
+                        cache=cache,
+                        use_cache=True,
+                        logits_to_keep=1,
+                    )
+                    cache = getattr(out, "past_key_values", None)
+                    if cache is None:
+                        cache = getattr(out, "cache", None)
+                    if keep == 1:
+                        last_logits = out.logits[:, -1, :]
+                    del out, chunk_ids, pos_ids
+
+                cur_pos = in_len
+                for _ in range(max_new_tokens):
+                    if temperature <= 0.0:
+                        next_tok = int(torch.argmax(last_logits, dim=-1).item())
+                    else:
+                        probs = torch.softmax(last_logits.float() / temperature, dim=-1)
+                        sorted_probs, sorted_idx = torch.sort(probs, descending=True)
+                        cum = torch.cumsum(sorted_probs, dim=-1)
+                        mask = cum > 0.9
+                        mask[..., 1:] = mask[..., :-1].clone()
+                        mask[..., 0] = False
+                        sorted_probs[mask] = 0.0
+                        sorted_probs = sorted_probs / sorted_probs.sum(dim=-1, keepdim=True)
+                        sampled = torch.multinomial(sorted_probs, num_samples=1)
+                        next_tok = int(sorted_idx.gather(-1, sampled).item())
+
+                    if next_tok in eos_set:
+                        break
+                    generated.append(next_tok)
+
+                    step_ids = torch.tensor([[next_tok]], device=self.device, dtype=torch.long)
+                    step_pos = torch.tensor([[cur_pos]], device=self.device, dtype=torch.long)
+                    out = self.model(
+                        input_ids=step_ids,
+                        position_ids=step_pos,
+                        cache=cache,
+                        use_cache=True,
+                        logits_to_keep=1,
+                    )
+                    cache = getattr(out, "past_key_values", None)
+                    if cache is None:
+                        cache = getattr(out, "cache", None)
+                    last_logits = out.logits[:, -1, :]
+                    cur_pos += 1
+                    del out, step_ids, step_pos
+
+            text = self.tok.decode(generated, skip_special_tokens=True).strip()
             if "</thought>" in text:
                 text = text.split("</thought>", 1)[-1].strip()
-            del inp, out_ids
+            del cache, last_logits
             torch.cuda.empty_cache()
             return {
                 "text": text,
                 "input_tokens": in_len,
-                "output_tokens": out_len,
+                "output_tokens": len(generated),
                 "elapsed_s": round(time.time() - t0, 3),
             }
         except torch.cuda.OutOfMemoryError as exc:
-            del inp
+            del cache, last_logits
             gc.collect()
             torch.cuda.empty_cache()
             return {
@@ -387,7 +434,7 @@ class Inkling2LocalJudge(BaseJudge):
 
     backend_name = "local_inkling2_mini"
 
-    def __init__(self, llm: BaseLocalLLM, max_new_tokens: int = 384):
+    def __init__(self, llm: BaseLocalLLM, max_new_tokens: int = 1024):
         self.llm = llm
         self.max_new_tokens = max_new_tokens
 
@@ -405,6 +452,16 @@ class Inkling2LocalJudge(BaseJudge):
                 parsed["score"] = int(max(0, min(2, int(parsed["score"]))))
                 parsed.setdefault("verdict_label", {0: "WRONG", 1: "PARTIAL", 2: "PERFECT"}[parsed["score"]])
                 return parsed
+            # Truncated-JSON fallback: the score field is emitted first, recover it.
+            m = re.search(r'"score"\s*:\s*([012])', last_raw)
+            if m:
+                sc = int(m.group(1))
+                return {
+                    "score": sc,
+                    "verdict_label": {0: "WRONG", 1: "PARTIAL", 2: "PERFECT"}[sc],
+                    "rationale": f"Recovered from truncated judge JSON; raw prefix: {last_raw[:300]}",
+                    "_recovered_truncated": True,
+                }
         return {
             "score": 0,
             "verdict_label": "WRONG",
@@ -423,47 +480,60 @@ def run_agentic_qa_question(
     question: str,
     llm: BaseLocalLLM,
     *,
-    max_calls: int = 8,
-    max_new_tokens: int = 384,
+    max_calls: int = 16,
+    max_new_tokens: int = 512,
+    evidence_char_budget: int = 9000,
 ) -> dict[str, Any]:
     sandbox = StorySandbox(units=units)
-    history: list[dict[str, str]] = [
-        {"role": "system", "content": TRACK_A_AGENTIC_SYSTEM},
-        {
-            "role": "user",
-            "content": (
-                f"Story has {len(units)} units. Answer this question with verified evidence:\n\n"
-                f"QUESTION: {question}\n\n"
-                "Start with search_text or list_units, then read_unit to verify details, and call submit_answer."
-            ),
-        },
-    ]
+    task_msg = {
+        "role": "user",
+        "content": (
+            f"Story has {len(units)} units. Answer this question with verified evidence:\n\n"
+            f"QUESTION: {question}\n\n"
+            "Start with search_text or list_units, read_unit to verify details, record key facts with "
+            "scratchpad_write, and call submit_answer when you have enough evidence."
+        ),
+    }
+    recent: list[dict[str, str]] = []  # last few assistant/tool turns (verbatim)
+    evidence: list[str] = []  # compact log of EVERY tool result, never dropped from memory
     final_answer: str | None = None
     total_in = 0
     total_out = 0
     calls_used = 0
+    forced_synthesis = False
     t0 = time.time()
 
     for step in range(max_calls):
         calls_used += 1
-        # Keep conversation window compact on long stories
-        if len(history) > 12:
-            compact = [history[0], history[1]] + history[-8:]
-        else:
-            compact = history
-        resp = llm.chat(compact, max_new_tokens=max_new_tokens, temperature=0.0)
+        remaining = max_calls - step
+        msgs: list[dict[str, str]] = [{"role": "system", "content": TRACK_A_AGENTIC_SYSTEM}, task_msg]
+        mem = _agent_memory_block(sandbox.scratchpad, evidence, evidence_char_budget)
+        if mem:
+            msgs.append({"role": "user", "content": mem})
+        msgs += recent[-6:]
+        if remaining <= 2:
+            msgs.append({
+                "role": "user",
+                "content": f"You have {remaining} tool call(s) left. Call submit_answer now with your complete answer.",
+            })
+        resp = llm.chat(msgs, max_new_tokens=max_new_tokens, temperature=0.0)
         total_in += resp.get("input_tokens", 0)
         total_out += resp.get("output_tokens", 0)
         raw = resp.get("text", "")
-        action = safe_extract_json_object(raw)
 
+        submitted = _extract_submit_answer(raw)
+        if submitted is not None:
+            final_answer = submitted
+            break
+
+        action = safe_extract_json_object(raw)
         if not action or "tool" not in action:
-            # If the model directly answered in prose on a late step, accept it gracefully
-            if step >= 1 and len(raw.strip()) >= 30:
-                final_answer = raw.strip()
+            # Accept a direct prose answer on later steps (but never raw/truncated tool JSON)
+            if step >= 1 and len(raw.strip()) >= 30 and '"tool"' not in raw:
+                final_answer = _clean_answer_text(raw)
                 break
-            history.append({"role": "assistant", "content": raw[:1000]})
-            history.append({
+            recent.append({"role": "assistant", "content": raw[:600]})
+            recent.append({
                 "role": "user",
                 "content": 'Invalid tool JSON. Respond ONLY with {"tool": "...", "args": {...}} or call submit_answer.',
             })
@@ -471,41 +541,99 @@ def run_agentic_qa_question(
 
         tool = str(action.get("tool", ""))
         args = action.get("args") or {}
-        if tool == "submit_answer":
-            final_answer = str(args.get("answer") or args.get("final_answer") or "").strip()
-            break
-
         try:
             result = sandbox.dispatch(tool, args)
         except Exception as exc:
             result = {"error": f"Tool execution error: {exc}"}
 
-        history.append({"role": "assistant", "content": json.dumps(action, ensure_ascii=False)})
-        history.append({
-            "role": "user",
-            "content": json.dumps({"tool_result": result}, ensure_ascii=False)[:8000],
-        })
+        recent.append({"role": "assistant", "content": json.dumps(action, ensure_ascii=False)})
+        recent.append({"role": "user", "content": json.dumps({"tool_result": result}, ensure_ascii=False)[:6000]})
+        if tool not in ("scratchpad_write", "scratchpad_read"):
+            evidence.append(
+                f"[{tool} {json.dumps(args, ensure_ascii=False)[:120]}] -> "
+                f"{json.dumps(result, ensure_ascii=False)[:1200]}"
+            )
 
-    if final_answer is None:
-        # Force final synthesis from gathered context
-        force_hist = history[-8:] + [{
-            "role": "user",
-            "content": "Tool budget exhausted. Now provide your best concise final answer in plain text based on everything you inspected.",
-        }]
-        resp = llm.chat(force_hist, max_new_tokens=max_new_tokens, temperature=0.0)
+    if not final_answer:
+        # Forced synthesis from ALL gathered notes + evidence (not just the last turns)
+        forced_synthesis = True
+        resp = llm.chat([
+            {"role": "system", "content": TRACK_A_SINGLE_PASS_SYSTEM},
+            {
+                "role": "user",
+                "content": (
+                    f"QUESTION: {question}\n\n"
+                    f"{_agent_memory_block(sandbox.scratchpad, evidence, evidence_char_budget * 2)}\n\n"
+                    "Using ONLY the notes and evidence above, write your final answer in plain text "
+                    "(3-8 sentences), citing exact unit IDs and key facts."
+                ),
+            },
+        ], max_new_tokens=max_new_tokens, temperature=0.0)
         total_in += resp.get("input_tokens", 0)
         total_out += resp.get("output_tokens", 0)
-        final_answer = resp.get("text", "").strip()
+        final_answer = _clean_answer_text(resp.get("text", ""))
 
     return {
         "student_answer": final_answer,
         "calls_used": calls_used,
         "max_calls": max_calls,
+        "forced_synthesis": forced_synthesis,
+        "evidence_items": len(evidence),
         "input_tokens": total_in,
         "output_tokens": total_out,
         "elapsed_s": round(time.time() - t0, 3),
         "scratchpad_keys": sorted(sandbox.scratchpad.keys()),
+        "harness_version": "agentic_v2",
     }
+
+
+def _agent_memory_block(scratchpad: dict[str, str], evidence: list[str], budget: int) -> str:
+    """Persistent agent memory: scratchpad notes + most recent evidence that fits the char budget."""
+    parts: list[str] = []
+    if scratchpad:
+        notes = "\n".join(f"- {k}: {v}" for k, v in scratchpad.items())
+        parts.append("YOUR NOTES SO FAR:\n" + notes[:3000])
+    if evidence:
+        kept: list[str] = []
+        used = 0
+        for e in reversed(evidence):
+            if used + len(e) > budget:
+                break
+            kept.append(e)
+            used += len(e)
+        kept.reverse()
+        omitted = len(evidence) - len(kept)
+        head = f"EVIDENCE RETRIEVED SO FAR ({len(evidence)} tool results" + (f", oldest {omitted} omitted" if omitted else "") + "):"
+        parts.append(head + "\n" + "\n".join(kept))
+    return "\n\n".join(parts)
+
+
+def _clean_answer_text(raw: str) -> str:
+    txt = (raw or "").strip()
+    txt = re.sub(r"^```(?:\w+)?\s*|\s*```$", "", txt)
+    txt = re.sub(
+        r"^(?:\*\*)?\s*(?:plain[- ]text\s+)?(?:final|best(?:\s+concise)?)\s+answer\s*:?\s*(?:\*\*)?\s*",
+        "", txt, flags=re.I,
+    )
+    return txt.strip()
+
+
+def _extract_submit_answer(raw: str) -> str | None:
+    """Return the submit_answer text, also from truncated JSON; None if this is not a submission."""
+    if not raw or "submit_answer" not in raw:
+        return None
+    parsed = safe_extract_json_object(raw)
+    if parsed and parsed.get("tool") == "submit_answer":
+        args = parsed.get("args") or {}
+        ans = str(args.get("answer") or args.get("final_answer") or "").strip()
+        return _clean_answer_text(ans) if ans else None
+    m = re.search(r'"(?:final_)?answer"\s*:\s*"', raw)
+    if not m:
+        return None
+    body = raw[m.end():]
+    body = re.sub(r'"\s*\}\s*\}?\s*$', "", body.strip())
+    body = body.replace("\\n", "\n").replace('\\"', '"').replace("\\\\", "\\").strip()
+    return _clean_answer_text(body) if len(body) >= 10 else None
 
 
 # ---------------------------------------------------------------------------
@@ -635,8 +763,26 @@ def evaluate_story(
 
                 _append_jsonl(preds_path, row)
                 done_map[qid] = row
+                if mode == "single_pass" and row.get("error") and "CUDA_OOM" in str(row.get("error")):
+                    print(
+                        f"[{story_id}] {tag}: hit CUDA_OOM on single-GPU 24GB VRAM; aborting remaining single_pass items cleanly.",
+                        flush=True,
+                    )
+                    skip_doc = {
+                        "track": "track_a_clean_gold_qa",
+                        "mode": mode,
+                        "skipped_reason": str(row.get("error"))[:200],
+                        "qa_score_pct": None,
+                    }
+                    scores_path.write_text(json.dumps(skip_doc, indent=2), encoding="utf-8")
+                    story_summary["results"][tag] = skip_doc
+                    done_map = None  # signal skip grading
+                    break
                 if idx % 12 == 0 or idx == len(qa_gold):
                     print(f"[{story_id}] {tag} student progress: {idx}/{len(qa_gold)}", flush=True)
+
+            if done_map is None:
+                continue
 
             # Local 0/1/2 Judge Grading (resumable per item)
             grades_path = story_out / f"{tag}_grades.jsonl"

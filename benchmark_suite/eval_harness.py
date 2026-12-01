@@ -59,9 +59,11 @@ Grade the Student's answer ONLY against the Ground Truth and localized story exc
 RUBRIC:
 - 2 (PERFECT): Nails the answer ("den Nagel auf den Kopf getroffen") — accurate localization, accurate causal/epistemic reasoning, and covers all essential key facts.
 - 1 (PARTIAL): Right core idea or partial chronology, but misses important details, key causal links, or exact localization.
-- 0 (WRONG): Factually wrong, unsupported hallucination, wrong agent/order, or misses the question.
+- 0 (WRONG): Factually wrong, contradicts the Ground Truth, wrong agent/order, or misses the question.
 
-Return ONLY valid JSON:
+IMPORTANT: You only see the Ground Truth and a few evidence excerpts, NOT the full story. Additional details in the Student's answer that are absent from the Ground Truth are NOT hallucinations and must NOT be penalized, unless they directly contradict the Ground Truth or the evidence excerpts. Grade on coverage of the key facts and correctness of what can be checked.
+
+Return ONLY valid JSON (keep every list item short):
 {"score": 0|1|2, "verdict_label": "WRONG"|"PARTIAL"|"PERFECT", "localization_accurate": true|false, "covered_key_facts": [...], "missing_details": [...], "rationale": "..."}
 """
 
@@ -72,7 +74,9 @@ RUBRIC:
 - 1 (PARTIAL): Localizes the right anomaly or general contradiction, but misses key earlier premise details or gives an incomplete causal/epistemic explanation.
 - 0 (WRONG / FALSE POSITIVE): Wrong anomaly, misdiagnosis of a valid in-world misunderstanding/negative control, or hallucinated breakdown.
 
-Return ONLY valid JSON:
+You do not see the full story; extra story details in the Student's explanation are not errors unless they contradict the Ground Truth.
+
+Return ONLY valid JSON (keep every list item short):
 {"score": 0|1|2, "verdict_label": "WRONG"|"PARTIAL"|"PERFECT", "localization_accurate": true|false, "false_positive_or_hallucination": true|false, "missing_details": [...], "rationale": "..."}
 """
 
@@ -344,8 +348,14 @@ def score_track_b_mmb(
     predictions: list[dict[str, Any]],
     gold_manifest_items: list[dict[str, Any]],
     judge: BaseJudge,
+    max_candidates: int | None = None,
 ) -> dict[str, Any]:
-    """Evaluate Blind MMB-48 predictions against gold failures & negative controls (0/1/2 rubric)."""
+    """Evaluate Blind MMB-48 predictions against gold failures & negative controls (0/1/2 rubric).
+
+    max_candidates: if set, only the top-k gold failures in the predicted unit (ranked by lexical
+    overlap between the finding and the corrupted span / violated invariant) are sent to the judge.
+    Keeps grading tractable for short stories with many planted breakdowns per unit.
+    """
     gold_failures = [g for g in gold_manifest_items if g.get("status") == "GENERATOR_FAILURE"]
     neg_controls = [g for g in gold_manifest_items if g.get("status") != "GENERATOR_FAILURE"]
 
@@ -359,17 +369,21 @@ def score_track_b_mmb(
 
     used_gold: set[str] = set()
     matched_records: list[dict[str, Any]] = []
-    nc_false_positives = 0
+    nc_hit_ids: set[str] = set()
     unmatched_false_positives = 0
+    judge_calls = 0
 
     for p_idx, pred in enumerate(predictions):
         p_uid = pred.get("unit_id", "")
         candidates = [g for g in by_unit_gold.get(p_uid, []) if g["item_id"] not in used_gold]
+        if max_candidates is not None and len(candidates) > max_candidates:
+            candidates = _rank_mmb_candidates(pred, candidates)[:max_candidates]
         best_gold: dict[str, Any] | None = None
         best_verdict: dict[str, Any] | None = None
         best_score = -1
 
         for g in candidates:
+            judge_calls += 1
             verdict = judge.grade(
                 JUDGE_012_MMB_PROMPT,
                 {
@@ -404,9 +418,11 @@ def score_track_b_mmb(
             })
         else:
             unmatched_false_positives += 1
-            if p_uid in by_unit_nc:
-                nc_false_positives += 1
+            nc_hit = _match_negative_control(pred, by_unit_nc.get(p_uid, []))
+            if nc_hit is not None:
+                nc_hit_ids.add(nc_hit)
 
+    nc_false_positives = len(nc_hit_ids)
     earned_points = sum(m["score"] for m in matched_records)
     g_count = len(gold_failures)
     p_count = len(predictions)
@@ -446,7 +462,78 @@ def score_track_b_mmb(
             for fid in MMB48_ALL_IDS
         },
         "matches": matched_records,
+        "judge_calls": judge_calls,
+        "max_candidates_per_finding": max_candidates,
+        "nc_metric_version": "v2_span_overlap",
     }
+
+
+def _match_negative_control(pred: dict[str, Any], ncs: list[dict[str, Any]], min_overlap: float = 0.5) -> str | None:
+    """Return the item_id of the negative control an unmatched finding actually targets, else None.
+
+    A finding counts as a false alarm on a negative control only if its anchor quote points at the
+    control's (unedited) span: substring containment or >= min_overlap word overlap with that span.
+    """
+    anchor_raw = str(pred.get("anchor_quote") or "").strip().lower()
+    anchor = set(_WORD_RX.findall(anchor_raw))
+    best_id, best = None, 0.0
+    for nc in ncs:
+        span_raw = str((nc.get("operation") or {}).get("clean_substring") or "").strip().lower()
+        if not span_raw:
+            continue
+        if anchor_raw and (anchor_raw in span_raw or span_raw in anchor_raw):
+            return nc["item_id"]
+        span = set(_WORD_RX.findall(span_raw))
+        ov = len(anchor & span) / max(1, len(span))
+        if ov >= min_overlap and ov > best:
+            best_id, best = nc["item_id"], ov
+    return best_id
+
+
+def recompute_nc_fpr(scores: dict[str, Any], findings: list[dict[str, Any]], manifest_items: list[dict[str, Any]]) -> dict[str, Any]:
+    """Recompute the negative-control false-alarm rate (v2) for an existing scores doc, no judge calls."""
+    matched = {m["pred_index"] for m in scores.get("matches", [])}
+    ncs = [g for g in manifest_items if g.get("status") != "GENERATOR_FAILURE"]
+    by_unit: dict[str, list[dict[str, Any]]] = {}
+    for nc in ncs:
+        by_unit.setdefault(nc["target_unit_id"], []).append(nc)
+    hits: set[str] = set()
+    for i, f in enumerate(findings):
+        if i in matched:
+            continue
+        h = _match_negative_control(f, by_unit.get(f.get("unit_id", ""), []))
+        if h is not None:
+            hits.add(h)
+    out = dict(scores)
+    out["negative_control_false_positives_v1_unit_based"] = scores.get("negative_control_false_positives")
+    out["negative_control_false_positives"] = len(hits)
+    out["negative_control_fpr_pct"] = round(100.0 * len(hits) / len(ncs), 2) if ncs else 0.0
+    out["nc_metric_version"] = "v2_span_overlap"
+    return out
+
+
+_WORD_RX = re.compile(r"[a-z0-9]{3,}")
+
+
+def _rank_mmb_candidates(pred: dict[str, Any], candidates: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Rank gold failures by lexical overlap with a student finding (anchor quote weighted highest)."""
+    anchor = set(_WORD_RX.findall(str(pred.get("anchor_quote") or "").lower()))
+    expl = set(_WORD_RX.findall(str(pred.get("explanation") or "").lower()))
+    premise_uid = str(pred.get("violated_premise_unit_id") or "")
+
+    def score(g: dict[str, Any]) -> float:
+        op = g.get("operation") or {}
+        span = set(_WORD_RX.findall(str(op.get("corrupted_substring") or "").lower()))
+        inv = set(_WORD_RX.findall(str(g.get("violated_invariant") or "").lower()))
+        s = 3.0 * len(anchor & span) / max(1, len(span))  # anchor quote covers the edited span
+        s += 1.0 * len((anchor | expl) & inv) / max(1, len(inv))  # finding explains the same invariant
+        if premise_uid and any(
+            isinstance(p, dict) and p.get("unit_id") == premise_uid for p in (g.get("premise_spans") or [])
+        ):
+            s += 0.5
+        return s
+
+    return sorted(candidates, key=score, reverse=True)
 
 
 def _build_cli() -> argparse.ArgumentParser:

@@ -35,13 +35,16 @@ if [[ "${1:-}" == "--wait-for-gpu" ]]; then
 fi
 
 cd "$REPO"
-PYTHONPATH="$REPO:/mnt/nvme/emobench" "$VENV/python" benchmark_suite/inkling2_benchmark.py \
+PYTHONPATH="$REPO:/mnt/nvme/emobench" "$VENV/python" benchmark_suite/balanced_runner.py \
   --stories ashen_covenant w63_loss_function 06_hotel_paradiso_84 \
   --gpus 0 1 \
   --modes single_pass agentic_scratchpad \
   --tracks track_a track_b \
+  --single-pass-token-limit 75000 \
+  --mmb-after-rounds 3 \
+  --mmb-max-candidates 3 \
   --out-dir "$OUT_DIR" \
-  2>&1 | tee "$OUT_DIR/run.log"
+  2>&1 | tee -a "$OUT_DIR/run.log"
 
 echo "=================================================================="
 echo "[STORYTREE-MMB48 INKLING-2-MINI FLAGSHIP] COMPLETE at $(date -u '+%Y-%m-%d %H:%M:%S UTC')"
