@@ -138,6 +138,62 @@ SCENARIO_META = [
         "subgenre": "18+ Adult HBO Occult Road-Noir · Rust-Belt Union Grit & Cosmic Sovereignty",
         "tagline": "Bail bondsman Jonas Mercer and a fractured Rust-Belt coalition fight angelic receivers, demonic factors, and ancient bedrock liens to win permanent freedom for six river basins.",
     },
+    {
+        "dir": "17_dead_air_ohio_1983",
+        "short_label": "17 · Dead Air, Ohio (1983)",
+        "setting": "Brampton Ohio, Lake Erie, Thousand Islands, Montreal, Cabot Strait & Salt Creek Hollow (1983-1984)",
+        "subgenre": "Clean TV-14 / PG-13 Analog Radio Mystery · 59 Hz Ground-Wave Acoustics & Civic Solidarity",
+        "tagline": "Radio technician Maggie Brennan traces her father's 1964 oilskin ground-wave chart across thirteen continental stations to settle Station Zero by passive octave dispersion on Leap Day 1984.",
+    },
+    {
+        "dir": "18_low_pressure",
+        "short_label": "18 · Low Pressure",
+        "setting": "Cape Maren Oregon, Cascadia Ridge, Atacama, Black Hills Homestake, Reykjanes, Svalbard & Southern Ocean (2026-2027)",
+        "subgenre": "18+ Adult HBO Atmospheric-Anomaly Thriller · Four Planetary Octaves & Cold-War Dead-Man Bunkers",
+        "tagline": "Field acoustic engineer Ruben and physicist Hannah unite civilian monitoring stations across four continents to disarm 1974 Vienna zero-watt bunkers without breaking Earth's harmonic balance.",
+    },
+    {
+        "dir": "19_red_milestone_nocturne",
+        "short_label": "19 · Red Milestone Nocturne",
+        "setting": "Osterbruck, Halden, Harunabad, Solmar Imperial Mint & Drowned Tarmesh Salt-Firth (1382-1383)",
+        "subgenre": "18+ Adult HBO Dark Gothic Historical Alchemy · Optical Assay & Maritime Guild Intrigue",
+        "tagline": "Glass-assayer Nadira carries her mother's three prisms from Harunabad kilns to Drowned Tarmesh to shatter an imperial bronze-bell broadcast network and free Osterbruck.",
+    },
+    {
+        "dir": "20_crescent_compact",
+        "short_label": "20 · Crescent Compact",
+        "setting": "St. Jude Port Louisiana, Algiers Point, Baton Rouge, Southwest Pass & Antwerp/Bruges Maritime Courts (2014)",
+        "subgenre": "18+ Adult HBO Gothic-Civic Noir · Forensic Coroner Law & Four-Century Harbor Treaties",
+        "tagline": "Harbor coroner Tobias Okafor pairs analytical chemistry and Hague treaty law with House Lacombe to dismantle Antwerp, Havana, and Bruges receiverships and secure St. Jude Port's sovereignty.",
+    },
+    {
+        "dir": "21_household_seven",
+        "short_label": "21 · Household Seven",
+        "setting": "Bristol Clifton, Whitehall, Felixstowe, Antwerp, Brussels, Strasbourg, Osaka & UN Geneva (2034-2035)",
+        "subgenre": "Clean TV-14 / PG-13 British & International Institutional Drama · Synthetic Personhood & Open Firmware",
+        "tagline": "Electrical safety assessor Imogen audits a Bristol ring-main fault and builds a 126-nation coalition from St Pauls to the Palais des Nations to secure binding UN personhood and non-refoulement.",
+    },
+    {
+        "dir": "22_brakefield_conservatory",
+        "short_label": "22 · Brakefield Conservatory",
+        "setting": "Dutchess County NY, Brinegate, Valkenburg Fjord, Gotthard Zurich, Brooklyn & Ponta Negra Azores (2026-2027)",
+        "subgenre": "18+ Adult HBO Dark Academia Acoustic Thriller · Six-Vertex Barometric Equilibrium",
+        "tagline": "Acoustic cartographer Desmond and deaf tactile-acoustics pioneer Ingrid Solberg link six hidden transatlantic pressure vertices to end a century of secret monopoly at 1,015.0 millibars.",
+    },
+    {
+        "dir": "23_iron_lantern_road",
+        "short_label": "23 · Iron Lantern Road",
+        "setting": "Siltgate, Alderford Locks, Barrowkiln, Cinder-Reach Tidal Citadel, High-Fen Dam & Iron-Bridge (1696-1697)",
+        "subgenre": "Clean TV-14 / PG-13 Winter Frontier Hydraulic Adventure · Weigh-House Law & Foundry Engineering",
+        "tagline": "Weigh-House assessor Brigid Kerr uses honest brass weights, diving bells, and river-lock statics to defeat winter ice blockades, failing sluice-dams, and forged charters across Three Realms.",
+    },
+    {
+        "dir": "24_ice_core_78_south",
+        "short_label": "24 · Ice Core 78 South",
+        "setting": "Camp Halvorsen (78°S), South Sandwich Trench, Grytviken, Bergen, Kongsfjorden (78°55'N), Gotthard & Basel (1934)",
+        "subgenre": "Clean TV-14 / PG-13 1934 Polar & European Thriller · Acoustic Horology & Scientific Moratorium",
+        "tagline": "Trondheim instrument-maker Jonas Strand carries a scratched pocket aneroid and 45.25 Hz tritone dampers from the Antarctic barrier to Basel to silence three resonant basalt lenses forever.",
+    },
 ]
 
 
