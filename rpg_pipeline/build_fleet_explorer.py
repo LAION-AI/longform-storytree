@@ -194,6 +194,48 @@ SCENARIO_META = [
         "subgenre": "Clean TV-14 / PG-13 1934 Polar & European Thriller · Acoustic Horology & Scientific Moratorium",
         "tagline": "Trondheim instrument-maker Jonas Strand carries a scratched pocket aneroid and 45.25 Hz tritone dampers from the Antarctic barrier to Basel to silence three resonant basalt lenses forever.",
     },
+    {
+        "dir": "25_rain_on_kowloon_arc",
+        "short_label": "25 · Rain on Kowloon Arc",
+        "setting": "Kowloon Arc Vertical Harbor, Tether Pylon, Basalt Cisterns & Pacific Rim Orbital Docks (2074)",
+        "subgenre": "18+ Adult HBO Prestige Cyberpunk Neo-Noir · Harbor Ledger Forensics & Monsoon Conspiracy",
+        "tagline": "Harbor auditor Rina follows a salt-stained tether-rail ledger through Kowloon Arc's flooded basalt underworld to expose a syndicate rigging the pylon's ballast locks and memory trusts.",
+    },
+    {
+        "dir": "26_meridian_station_nine",
+        "short_label": "26 · Meridian Station Nine",
+        "setting": "Meridian Station Nine O'Neill Cylinder, Spoke Market, Waypoint Three & Ash Ring Rim (2174)",
+        "subgenre": "Clean TV-14 / PG-13 Diplomatic Sci-Fi Procedural · Rim Accords Admiralty Law & Living Polyphony",
+        "tagline": "Customs inspector Tariq Haddad traces a 60.30 Hz copper strip from Spoke Market across five orbital rings to dismantle Section Seven's silence lattice and forge the Seven-Voice Compact.",
+    },
+    {
+        "dir": "27_two_passports_elm_street",
+        "short_label": "27 · Two Passports on Elm Street",
+        "setting": "Falls Church Virginia (415 Elm Street), Washington DC, Langley, Vienna & Berlin (1983)",
+        "subgenre": "Clean TV-14 / PG-13 1983 Cold War Domestic Espionage Drama · Double-Cover Families & Defection Law",
+        "tagline": "Suburban sleeper operative Tessa navigates dead-drop vents, neighborly FBI surveillance, and a forged property deed in 1983 Northern Virginia to protect her family without igniting a crisis.",
+    },
+    {
+        "dir": "28_four_wind_nomad",
+        "short_label": "28 · The Four-Wind Nomad",
+        "setting": "Salt-Spar Passage, Cedar Wind-Monasteries, Ironclad Straits & Four Elemental Craft Realms",
+        "subgenre": "Clean TV-14 / PG-13 Overland Expedition & Frontier Adventure · Elemental Craft & Maritime Treaties",
+        "tagline": "Exiled wind-craft nomad Oren crosses ironclad blockades and forgotten cedar monasteries to reunite four estranged elemental craft guilds before an imperial coal armada locks the strait.",
+    },
+    {
+        "dir": "29_tuesday_at_pier_four",
+        "short_label": "29 · Tuesday at Pier Four",
+        "setting": "Alder Reach Pier Four (Puget Sound), Neah Bay, Dutch Harbor, Adak, Petropavlovsk & Mendocino (2023-2024)",
+        "subgenre": "18+ Adult HBO Prestige Maritime Noir · 04:17 AM Acoustic Anomalies & Open-Ledger Harbor Law",
+        "tagline": "Ferry dispatcher Maren Solberg traces Pier Four's humming 1974 north bollard across the North Pacific to silence a Cold War trans-Pacific harmonic loop on the 2024 Vernal Equinox.",
+    },
+    {
+        "dir": "30_ashen_covenant",
+        "short_label": "30 · The Ashen Covenant",
+        "setting": "Varnhold, Salt-Dock Gate, Seven Marches & Northern Khorven (Year 1142 After the Shattering)",
+        "subgenre": "18+ Adult HBO Dark Feudal-Political & Occult Drama · Lead Assay Forensics & Civic Covenant",
+        "tagline": "Assayer Matthias uncovers adulterated coinage and an ash-sealed feudal blood pact during Varnhold's Lantern-Tide Festival, rallying the Seven Marches to break an ancient noble monopoly.",
+    },
 ]
 
 
