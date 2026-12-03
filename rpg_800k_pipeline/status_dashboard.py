@@ -57,15 +57,15 @@ def build_rpg_fleet_status(root: Path = RPG_800K_ROOT, benchmarks_root: Path = R
         track_a = "-"
         if qa_rep.is_file():
             q = json.loads(qa_rep.read_text(encoding="utf-8"))
-            if q.get("ok") and q.get("total_items") == 96:
-                track_a = "96/96"
+            if q.get("ok") and int(q.get("total_items", 0)) >= 96:
+                track_a = f"{int(q['total_items'])} QA"
 
         mmb_rep = bdir / "track_b_mmb48" / "private_gold" / "corruption_report.json"
         track_b = "-"
         if mmb_rep.is_file():
             mm = json.loads(mmb_rep.read_text(encoding="utf-8"))
-            if mm.get("ok") and mm.get("generator_failure_count") == 144 and mm.get("classes_at_exact_3") == 48:
-                track_b = "144/48"
+            if mm.get("ok") and int(mm.get("generator_failure_count", 0)) >= 144:
+                track_b = f"{int(mm['generator_failure_count'])}/48"
 
         total_sessions += n_sess
         total_beats += n_beats

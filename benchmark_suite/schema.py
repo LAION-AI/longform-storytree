@@ -98,14 +98,16 @@ def validate_qa_catalog(
     story: LoadedStory | None = None,
     *,
     strict_core_quotas: bool = True,
+    quota_multiplier: int = 1,
 ) -> dict[str, Any]:
-    """Validate uniform 8-category x 12 QA catalog against Clean-Gold story text."""
+    """Validate uniform 8-category x (12 * quota_multiplier) QA catalog against Clean-Gold story text."""
     errors: list[str] = []
     warnings: list[str] = []
     seen_ids: set[str] = set()
     unit_map = story.unit_map() if story is not None else {}
 
-    core_items = [it for it in qa_items if it.get("split", "core_96") == "core_96"]
+    core_splits = {"core_96", "core_192"} if quota_multiplier == 2 else {"core_96"}
+    core_items = [it for it in qa_items if it.get("split", "core_96") in core_splits]
     cat_counts: dict[str, int] = {k: 0 for k in QA_CATEGORIES}
     q1_prominence: dict[str, int] = {"major": 0, "marginal": 0}
     q4_orders: dict[int, int] = {1: 0, 2: 0, 3: 0}
@@ -125,7 +127,7 @@ def validate_qa_catalog(
             errors.append(f"{qid}: invalid category {cat!r}")
             continue
 
-        if item.get("split", "core_96") == "core_96":
+        if item.get("split", "core_96") in core_splits:
             cat_counts[cat] += 1
             if cat == "Q1":
                 prom = str(item.get("prominence", "")).lower()
@@ -160,17 +162,21 @@ def validate_qa_catalog(
 
     if strict_core_quotas:
         for cat, spec in QA_CATEGORIES.items():
-            if cat_counts[cat] != spec["quota"]:
-                errors.append(f"Category {cat} core count = {cat_counts[cat]} (expected {spec['quota']})")
-        if q1_prominence != {"major": 6, "marginal": 6}:
-            errors.append(f"Q1 prominence split = {q1_prominence} (expected 6 major / 6 marginal)")
-        if q4_orders != {1: 4, 2: 4, 3: 4}:
-            errors.append(f"Q4 ToM order split = {q4_orders} (expected 4x1st / 4x2nd / 4x3rd)")
+            expected_cat = spec["quota"] * quota_multiplier
+            if cat_counts[cat] != expected_cat:
+                errors.append(f"Category {cat} core count = {cat_counts[cat]} (expected {expected_cat})")
+        exp_q1 = {"major": 6 * quota_multiplier, "marginal": 6 * quota_multiplier}
+        if q1_prominence != exp_q1:
+            errors.append(f"Q1 prominence split = {q1_prominence} (expected {exp_q1})")
+        exp_q4 = {1: 4 * quota_multiplier, 2: 4 * quota_multiplier, 3: 4 * quota_multiplier}
+        if q4_orders != exp_q4:
+            errors.append(f"Q4 ToM order split = {q4_orders} (expected {exp_q4})")
 
     return {
         "ok": len(errors) == 0,
         "total_items": len(qa_items),
         "core_96_count": len(core_items),
+        "quota_multiplier": quota_multiplier,
         "category_counts": cat_counts,
         "q1_prominence": q1_prominence,
         "q4_tom_orders": q4_orders,
@@ -184,8 +190,9 @@ def validate_mmb_manifest(
     story: LoadedStory,
     *,
     require_full_3x48: bool = True,
+    target_per_class: int = TARGET_FAILURES_PER_CLASS,
 ) -> dict[str, Any]:
-    """Validate a 3x48 MMB-48 corruption manifest against an immutable Clean-Gold story."""
+    """Validate a (target_per_class x 48) MMB-48 corruption manifest against an immutable Clean-Gold story."""
     errors: list[str] = []
     warnings: list[str] = []
     unit_map = story.unit_map()
@@ -270,13 +277,13 @@ def validate_mmb_manifest(
             premise_collisions += 1
             errors.append(f"{owner_id}: premise span in {p_uid} was corrupted/overwritten by another edit!")
 
-    under_covered = {fid: cnt for fid, cnt in per_class.items() if cnt < TARGET_FAILURES_PER_CLASS}
-    over_covered = {fid: cnt for fid, cnt in per_class.items() if cnt > TARGET_FAILURES_PER_CLASS}
+    under_covered = {fid: cnt for fid, cnt in per_class.items() if cnt < target_per_class}
+    over_covered = {fid: cnt for fid, cnt in per_class.items() if cnt > target_per_class}
     if require_full_3x48:
         if under_covered:
-            errors.append(f"Classes with <{TARGET_FAILURES_PER_CLASS} failures: {len(under_covered)} ({list(under_covered.items())[:8]})")
+            errors.append(f"Classes with <{target_per_class} failures: {len(under_covered)} ({list(under_covered.items())[:8]})")
         if over_covered:
-            errors.append(f"Classes with >{TARGET_FAILURES_PER_CLASS} failures: {len(over_covered)} ({list(over_covered.items())[:8]})")
+            errors.append(f"Classes with >{target_per_class} failures: {len(over_covered)} ({list(over_covered.items())[:8]})")
 
     corrupted_units = [
         StoryUnit(
@@ -302,11 +309,14 @@ def validate_mmb_manifest(
         "corrupted_words": len(corrupted_text.split()),
         "corrupted_estimated_tokens": estimate_tokens(corrupted_text),
         "total_manifest_items": len(items),
+        "target_per_class": target_per_class,
         "generator_failure_count": per_status.get("GENERATOR_FAILURE", 0),
         "negative_control_count": sum(v for k, v in per_status.items() if k != "GENERATOR_FAILURE"),
         "per_status": per_status,
         "per_class_failures": per_class,
         "classes_at_exact_3": sum(1 for v in per_class.values() if v == TARGET_FAILURES_PER_CLASS),
+        "classes_at_exact_5": sum(1 for v in per_class.values() if v == 5),
+        "classes_at_target": sum(1 for v in per_class.values() if v == target_per_class),
         "premise_collisions": premise_collisions,
         "leakage_hits": leakage,
         "errors": errors,
@@ -321,10 +331,16 @@ def build_3x48_mmb_fork(
     out_root: Path,
     *,
     require_full_3x48: bool = True,
+    target_per_class: int = TARGET_FAILURES_PER_CLASS,
 ) -> dict[str, Any]:
     """Validate and materialize public/private Track B artifacts without touching Clean Gold."""
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    report = validate_mmb_manifest(manifest, story, require_full_3x48=require_full_3x48)
+    report = validate_mmb_manifest(
+        manifest,
+        story,
+        require_full_3x48=require_full_3x48,
+        target_per_class=target_per_class,
+    )
     corrupted_text = report.pop("_corrupted_text")
 
     tb_dir = out_root / story.story_id / "track_b_mmb48"
@@ -335,9 +351,15 @@ def build_3x48_mmb_fork(
 
     if report["ok"]:
         (pub_dir / "corrupted_story.txt").write_text(corrupted_text, encoding="utf-8")
-    (priv_dir / "mmb48_3x48_manifest.json").write_text(
+    manifest_name = "mmb48_5x48_manifest.json" if target_per_class == 5 else "mmb48_3x48_manifest.json"
+    (priv_dir / manifest_name).write_text(
         json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8"
     )
+    # Keep canonical mmb48_3x48_manifest.json synced too so all existing eval runners load seamlessly
+    if manifest_name != "mmb48_3x48_manifest.json":
+        (priv_dir / "mmb48_3x48_manifest.json").write_text(
+            json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8"
+        )
     (priv_dir / "corruption_report.json").write_text(
         json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8"
     )

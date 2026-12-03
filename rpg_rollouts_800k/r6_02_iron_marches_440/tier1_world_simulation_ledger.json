@@ -1,0 +1,1334 @@
+{
+  "rpg_id": "r6_02_iron_marches_440",
+  "title": "Chronicle of the Iron Marches",
+  "schema_version": "4tier_rpg_ledger_v1",
+  "created_at": "2026-12-03T21:13:41.195221+00:00",
+  "updated_at": "2026-12-03T21:13:41.195221+00:00",
+  "last_ingested_session": null,
+  "last_ingested_beat_id": 0,
+  "current_in_world_timestamp": "4 Thawbreak 440 IM (Quarryday), Dawn",
+  "calendar_state": {
+    "year_im": 440,
+    "month_im": "Thawbreak",
+    "day_im": 4,
+    "weekday_im": "Quarryday",
+    "is_leap_year": true,
+    "weather": "Cold spring drizzle; grey mist clinging to the Three-Waters; last floes breaking off the Bramwater.",
+    "river_condition": "High thaw current; gravel fords flooded; barge drafts navigable with careful poling."
+  },
+  "protagonist_state": {
+    "pc_id": "pc_rowan_redmayne",
+    "full_name": "Rowan Redmayne",
+    "age_current_im": 29,
+    "location_id": "greyford_toll_keep",
+    "status": "alive",
+    "laterality": "right_handed",
+    "permanent_scars": [
+      "Pale diagonal rope-burn across the left palm from catching a runaway chain-windlass at age 22 (433 IM).",
+      "Old stitched horseshoe-kick scar above the right hipbone from breaking border ponies (435 IM)."
+    ],
+    "active_wounds": [],
+    "personal_coin_sm": 18,
+    "custody_items": [
+      "ITEM_01_GREYFORD_SEAL_RING",
+      "ITEM_02_HALBERT_IRON_TALLY_BOX",
+      "ITEM_03_TOUCHSTONE_ASSAY_KIT"
+    ],
+    "active_oaths": [
+      "Interim Bailiff's Steward-Oath over Greyford Toll-Keep (unratified by Crown Circuit)"
+    ],
+    "reputation_by_faction": {
+      "greyford_freehold": 0.2,
+      "house_bramford": -0.25,
+      "house_durnham": 0.0,
+      "house_ostwick": -0.1,
+      "crown_circuit_chancery": 0.05,
+      "river_barge_guild": 0.0
+    }
+  },
+  "greyford_keep_state": {
+    "garrison_able_bodied": 14,
+    "household_staff": 5,
+    "treasury_genuine_sm": 42,
+    "treasury_suspected_debased_sm": 0,
+    "repair_arrears_sm": 110,
+    "grain_bushels": 24,
+    "estimated_grain_days_remaining": 35,
+    "curing_salt_casks_80lb": 3,
+    "salted_meat_days_remaining": 28,
+    "charcoal_carts": 6,
+    "boom_chain_status": "cracked_south_pawl_and_three_rusted_links",
+    "north_bridge_status": "passable_drawbridge_chains_stiff",
+    "south_bridge_status": "passable_parapet_gap_on_pier_three",
+    "east_culvert_status": "grate_bars_secretly_filed_uninspected",
+    "active_barge_toll_groats": 2,
+    "active_wagon_toll_groats": 1,
+    "raven_count": 5
+  },
+  "faction_ledgers": {
+    "house_bramford": {
+      "ruler": "npc_06_duke_aldrich_bramford",
+      "lancers_available": 380,
+      "hill_foot_available": 900,
+      "grain_months_reserve": 3.5,
+      "hematite_output": "high_with_hidden_skimming",
+      "posture_toward_greyford": "demanding_vassalage"
+    },
+    "house_durnham": {
+      "ruler": "npc_10_duchess_helena_durnham",
+      "halberdiers_available": 750,
+      "crossbowmen_available": 220,
+      "armed_barges": 18,
+      "grain_months_reserve": 14.0,
+      "posture_toward_greyford": "predatory_credit_entrapment"
+    },
+    "house_ostwick": {
+      "ruler": "npc_14_duke_roland_ostwick",
+      "outriders_available": 450,
+      "fen_levy_available": 600,
+      "curing_salt_surplus": "high",
+      "grain_months_reserve": 6.0,
+      "posture_toward_greyford": "guarded_anti_bramford_buffer"
+    },
+    "crown_circuit_chancery": {
+      "officer": "npc_17_magistrate_corin_halloway",
+      "circuit_sergeants": 24,
+      "royal_treasury_real_status": "near_insolvent_secret",
+      "posture_toward_greyford": "formal_audit_pending"
+    },
+    "river_barge_guild": {
+      "leader": "npc_18_willem_sedge",
+      "active_barges": 40,
+      "posture_toward_greyford": "testing_new_bailiff"
+    }
+  },
+  "location_states": {
+    "greyford_toll_keep": {
+      "name": "Greyford Toll-Keep",
+      "controlling_faction": "greyford_freehold",
+      "road_status": "muddy_spring_thaw",
+      "river_status": "high_freshet_passable",
+      "notable_condition": "baseline_440_im"
+    },
+    "highbram_citadel": {
+      "name": "Highbram Citadel",
+      "controlling_faction": "house_bramford",
+      "road_status": "muddy_spring_thaw",
+      "river_status": "high_freshet_passable",
+      "notable_condition": "baseline_440_im"
+    },
+    "weirgate_hold": {
+      "name": "Weirgate Hold",
+      "controlling_faction": "house_durnham",
+      "road_status": "muddy_spring_thaw",
+      "river_status": "high_freshet_passable",
+      "notable_condition": "baseline_440_im"
+    },
+    "redcairn_hall": {
+      "name": "Redcairn Hall",
+      "controlling_faction": "house_ostwick",
+      "road_status": "muddy_spring_thaw",
+      "river_status": "high_freshet_passable",
+      "notable_condition": "baseline_440_im"
+    },
+    "millstone_ford": {
+      "name": "Millstone Ford",
+      "controlling_faction": "contested",
+      "road_status": "muddy_spring_thaw",
+      "river_status": "high_freshet_passable",
+      "notable_condition": "baseline_440_im"
+    },
+    "redford_village": {
+      "name": "Redford Village & Ferry",
+      "controlling_faction": "house_ostwick",
+      "road_status": "muddy_spring_thaw",
+      "river_status": "high_freshet_passable",
+      "notable_condition": "baseline_440_im"
+    },
+    "old_greystone_abbey": {
+      "name": "Old Greystone Abbey",
+      "controlling_faction": "neutral_sanctuary",
+      "road_status": "muddy_spring_thaw",
+      "river_status": "high_freshet_passable",
+      "notable_condition": "baseline_440_im"
+    },
+    "ashkiln_hollow": {
+      "name": "Ashkiln Hollow",
+      "controlling_faction": "contested",
+      "road_status": "muddy_spring_thaw",
+      "river_status": "high_freshet_passable",
+      "notable_condition": "baseline_440_im"
+    },
+    "ostflow_estuary_wharf": {
+      "name": "Ostflow Estuary Wharf & Reed-Coves",
+      "controlling_faction": "river_barge_guild",
+      "road_status": "muddy_spring_thaw",
+      "river_status": "high_freshet_passable",
+      "notable_condition": "baseline_440_im"
+    },
+    "crown_circuit_camp": {
+      "name": "Crown Circuit Pavilion (Three-Waters Meadow)",
+      "controlling_faction": "crown_circuit_chancery",
+      "road_status": "muddy_spring_thaw",
+      "river_status": "high_freshet_passable",
+      "notable_condition": "baseline_440_im"
+    }
+  },
+  "custody_registry": {
+    "ITEM_01_GREYFORD_SEAL_RING": {
+      "name": "Iron Signet Ring of the Greyford Bailiff",
+      "holder_id": "pc_rowan_redmayne",
+      "location_id": "greyford_toll_keep",
+      "condition": "worn_intact",
+      "authenticity": "genuine",
+      "known_to": [
+        "pc_rowan_redmayne",
+        "npc_01_maren_ashford",
+        "npc_02_garrett_holt"
+      ]
+    },
+    "ITEM_02_HALBERT_IRON_TALLY_BOX": {
+      "name": "Old Halbert's Riveted Iron Tally-Box (contains half-burned Greystone slip)",
+      "holder_id": "pc_rowan_redmayne",
+      "location_id": "greyford_toll_keep",
+      "condition": "locked_charred_liner",
+      "authenticity": "genuine",
+      "known_to": [
+        "pc_rowan_redmayne"
+      ]
+    },
+    "ITEM_03_TOUCHSTONE_ASSAY_KIT": {
+      "name": "Black-Slate Touchstone, Brass Balance, and Nitric-Vinegar Vial",
+      "holder_id": "pc_rowan_redmayne",
+      "location_id": "greyford_toll_keep",
+      "condition": "serviceable",
+      "authenticity": "genuine",
+      "known_to": [
+        "pc_rowan_redmayne",
+        "npc_01_maren_ashford"
+      ]
+    },
+    "ITEM_04_GREYFORD_TOLL_LEDGER_439": {
+      "name": "Greyford 439 IM River & Bridge Toll-Roll",
+      "holder_id": "npc_01_maren_ashford",
+      "location_id": "greyford_toll_keep",
+      "condition": "damp_stained_complete",
+      "authenticity": "genuine",
+      "known_to": [
+        "npc_01_maren_ashford",
+        "pc_rowan_redmayne"
+      ]
+    },
+    "ITEM_05_IRON_CASHBOX_KEY": {
+      "name": "Key to Greyford Toll-House Treasury Chest",
+      "holder_id": "npc_01_maren_ashford",
+      "location_id": "greyford_toll_keep",
+      "condition": "intact",
+      "authenticity": "genuine",
+      "known_to": [
+        "npc_01_maren_ashford"
+      ]
+    },
+    "ITEM_06_ARMORY_PADLOCK_KEY": {
+      "name": "Key to Greyford Crossbow and Spear Locker",
+      "holder_id": "npc_02_garrett_holt",
+      "location_id": "greyford_toll_keep",
+      "condition": "intact",
+      "authenticity": "genuine",
+      "known_to": [
+        "npc_02_garrett_holt"
+      ]
+    },
+    "ITEM_07_WEIRGATE_DEBT_CHIT_40SM": {
+      "name": "Stamped Weirgate Debt Chit (40 Sovereign-Marks, Tobias Kerr)",
+      "holder_id": "npc_03_tobias_kerr",
+      "location_id": "greyford_toll_keep",
+      "condition": "hidden_under_quenching_trough",
+      "authenticity": "genuine",
+      "known_to": [
+        "npc_03_tobias_kerr",
+        "npc_13_factor_gideon_craddock"
+      ]
+    },
+    "ITEM_08_WINCH_PAWL_GAUGE": {
+      "name": "Iron Gauge and Drift-Pin for Boom-Chain Capstan",
+      "holder_id": "npc_03_tobias_kerr",
+      "location_id": "greyford_toll_keep",
+      "condition": "serviceable",
+      "authenticity": "genuine",
+      "known_to": [
+        "npc_03_tobias_kerr"
+      ]
+    },
+    "ITEM_09_HALBERT_VITRIOL_VIAL": {
+      "name": "Wax-Stoppered Green-Glass Vial of Halbert's Final Tonic Dregs",
+      "holder_id": "npc_04_sybil_penrose",
+      "location_id": "greyford_toll_keep",
+      "condition": "sealed_in_cedar_chest",
+      "authenticity": "genuine_poison_evidence",
+      "known_to": [
+        "npc_04_sybil_penrose"
+      ]
+    },
+    "ITEM_10_ROOKERY_CIPHER_SLIPS": {
+      "name": "Oiled-Vellum Raven Dispatch Slips and Greyford Wing-Bands",
+      "holder_id": "npc_04_sybil_penrose",
+      "location_id": "greyford_toll_keep",
+      "condition": "dry_stocked",
+      "authenticity": "genuine",
+      "known_to": [
+        "npc_04_sybil_penrose",
+        "pc_rowan_redmayne"
+      ]
+    },
+    "ITEM_11_LEAD_SOUNDING_LINE": {
+      "name": "Knotted 40-Foot Lead River-Sounding Line",
+      "holder_id": "npc_05_hutch_fenwick",
+      "location_id": "greyford_toll_keep",
+      "condition": "tallow_armed",
+      "authenticity": "genuine",
+      "known_to": [
+        "npc_05_hutch_fenwick"
+      ]
+    },
+    "ITEM_12_BRAMFORD_IRON_SIGNET": {
+      "name": "Ducal Black-Iron Stag-Horn Signet of House Bramford",
+      "holder_id": "npc_06_duke_aldrich_bramford",
+      "location_id": "highbram_citadel",
+      "condition": "intact",
+      "authenticity": "genuine",
+      "known_to": [
+        "npc_06_duke_aldrich_bramford",
+        "npc_07_lady_isolde_bramford",
+        "npc_08_lord_bertram_bramford",
+        "npc_09_steward_osric_bell"
+      ]
+    },
+    "ITEM_13_ASSAY_VAULT_DUPLICATE_KEY": {
+      "name": "Twin-Bitted Bronze Key to Highbram Inner Assay-Vault",
+      "holder_id": "npc_07_lady_isolde_bramford",
+      "location_id": "highbram_citadel",
+      "condition": "concealed_in_sewing_case",
+      "authenticity": "genuine_duplicate",
+      "known_to": [
+        "npc_07_lady_isolde_bramford"
+      ]
+    },
+    "ITEM_14_HIGHBRAM_LANCER_PENNON": {
+      "name": "Iron-Spiked Ochre Lancer Pennon of Lord Bertram",
+      "holder_id": "npc_08_lord_bertram_bramford",
+      "location_id": "highbram_citadel",
+      "condition": "battle_worn",
+      "authenticity": "genuine",
+      "known_to": [
+        "npc_08_lord_bertram_bramford"
+      ]
+    },
+    "ITEM_15_OSRIC_DOUBLE_ORE_LEDGER": {
+      "name": "Leather-Bound Private Slag and Unlisted Bloom Ledger",
+      "holder_id": "npc_09_steward_osric_bell",
+      "location_id": "highbram_citadel",
+      "condition": "locked_ciphered",
+      "authenticity": "incriminating_original",
+      "known_to": [
+        "npc_09_steward_osric_bell"
+      ]
+    },
+    "ITEM_16_DURNHAM_LOCK_SIGNET": {
+      "name": "Brass Mill-Wheel Ducal Signet of House Durnham",
+      "holder_id": "npc_10_duchess_helena_durnham",
+      "location_id": "weirgate_hold",
+      "condition": "intact",
+      "authenticity": "genuine",
+      "known_to": [
+        "npc_10_duchess_helena_durnham",
+        "npc_11_lord_cedric_durnham",
+        "npc_13_factor_gideon_craddock"
+      ]
+    },
+    "ITEM_17_COUNTERFEIT_ANVIL_DIE": {
+      "name": "Hardened Steel Coin-Die with Microscopic Right-Horn Anvil Burr",
+      "holder_id": "npc_11_lord_cedric_durnham",
+      "location_id": "weirgate_hold",
+      "condition": "hidden_foundry_cellar",
+      "authenticity": "counterfeit_tool",
+      "known_to": [
+        "npc_11_lord_cedric_durnham"
+      ]
+    },
+    "ITEM_18_WEIRGATE_SIEGE_CHARTS": {
+      "name": "Rolled Linen Sounding and Bridge-Approach Charts of Greyford",
+      "holder_id": "npc_12_captain_bryn_harlow",
+      "location_id": "weirgate_hold",
+      "condition": "annotated_draft",
+      "authenticity": "genuine",
+      "known_to": [
+        "npc_12_captain_bryn_harlow",
+        "npc_10_duchess_helena_durnham"
+      ]
+    },
+    "ITEM_19_CRADDOCK_DEBT_PORTFOLIO": {
+      "name": "Oilskin Portfolio of Border Promissory Chits (includes Tobias Kerr foil)",
+      "holder_id": "npc_13_factor_gideon_craddock",
+      "location_id": "weirgate_hold",
+      "condition": "active",
+      "authenticity": "genuine",
+      "known_to": [
+        "npc_13_factor_gideon_craddock"
+      ]
+    },
+    "ITEM_20_OSTWICK_BLOOD_OATH_HORN": {
+      "name": "Silver-Rimmed Boar-Horn Salt Cellar of Redcairn",
+      "holder_id": "npc_14_duke_roland_ostwick",
+      "location_id": "redcairn_hall",
+      "condition": "heirloom",
+      "authenticity": "genuine",
+      "known_to": [
+        "npc_14_duke_roland_ostwick",
+        "npc_15_lady_brenna_ostwick",
+        "npc_16_ser_hugh_falkirk"
+      ]
+    },
+    "ITEM_21_NOTCHED_HORN_SALT_SPOON": {
+      "name": "Duke Roland's Personal Notched Horn Hearth-Bread Salt-Spoon",
+      "holder_id": "npc_15_lady_brenna_ostwick",
+      "location_id": "redcairn_hall",
+      "condition": "intact",
+      "authenticity": "genuine_oath_token",
+      "known_to": [
+        "npc_15_lady_brenna_ostwick",
+        "npc_14_duke_roland_ostwick"
+      ]
+    },
+    "ITEM_22_STRIPPED_BRAMFORD_BUCKLE": {
+      "name": "Weirgate-Riveted Harness Buckle Found Under Painted Bramford Leather at Redford",
+      "holder_id": "npc_16_ser_hugh_falkirk",
+      "location_id": "redcairn_hall",
+      "condition": "concealed_in_saddlebag",
+      "authenticity": "genuine_434_im_relic",
+      "known_to": [
+        "npc_16_ser_hugh_falkirk"
+      ]
+    },
+    "ITEM_23_CHANCERY_FOIL_TALLY": {
+      "name": "Chancery Half of the 14-Notch Greyford Split Hazel Tally",
+      "holder_id": "npc_17_magistrate_corin_halloway",
+      "location_id": "crown_circuit_camp",
+      "condition": "locked_in_chancery_chest",
+      "authenticity": "genuine",
+      "known_to": [
+        "npc_17_magistrate_corin_halloway"
+      ]
+    },
+    "ITEM_24_BLACK_WAX_TREASURY_DISPATCH": {
+      "name": "Black-Wax Dispatch Confirming Royal Treasury Insolvency",
+      "holder_id": "npc_17_magistrate_corin_halloway",
+      "location_id": "crown_circuit_camp",
+      "condition": "sealed_concealed",
+      "authenticity": "genuine_state_secret",
+      "known_to": [
+        "npc_17_magistrate_corin_halloway"
+      ]
+    },
+    "ITEM_25_THREE_SHUTTER_REED_LANTERN": {
+      "name": "Copper-Framed Red-and-Amber Three-Shutter Guild Signal Lantern",
+      "holder_id": "npc_18_willem_sedge",
+      "location_id": "ostflow_estuary_wharf",
+      "condition": "oiled_ready",
+      "authenticity": "genuine",
+      "known_to": [
+        "npc_18_willem_sedge"
+      ]
+    },
+    "ITEM_26_GREYFORD_STOCK_TALLY": {
+      "name": "Halbert's Half of the 14-Notch Greyford Split Hazel Tally",
+      "holder_id": "hidden_cache",
+      "location_id": "greyford_toll_keep",
+      "condition": "wedged_behind_winch_capstone",
+      "authenticity": "genuine",
+      "known_to": []
+    },
+    "ITEM_27_PIER_THREE_COFFER": {
+      "name": "Lead-Lined Barge Coffer (1,200 Sovereign-Marks + Bribe-List Wax-Tube)",
+      "holder_id": "hidden_cache",
+      "location_id": "greyford_toll_keep",
+      "condition": "submerged_at_pier_three",
+      "authenticity": "genuine",
+      "known_to": []
+    },
+    "ITEM_28_GREEN_RESIN_CODICIL": {
+      "name": "Green-Resin Handfasting Codicil of Halbert Redmayne and Elspeth of Greyholt",
+      "holder_id": "abbey_archive",
+      "location_id": "old_greystone_abbey",
+      "condition": "sealed_dry_vault",
+      "authenticity": "genuine",
+      "known_to": []
+    },
+    "ITEM_29_PEACE_COMPACT_418": {
+      "name": "Suppressed 418 IM Three-Waters Peace-Compact (Three Ducal Seals)",
+      "holder_id": "highbram_vault",
+      "location_id": "highbram_citadel",
+      "condition": "locked_assay_vault",
+      "authenticity": "genuine",
+      "known_to": [
+        "npc_06_duke_aldrich_bramford",
+        "npc_07_lady_isolde_bramford"
+      ]
+    }
+  },
+  "npc_mind_states": {
+    "npc_01_maren_ashford": {
+      "full_name": "Maren Ashford",
+      "role": "Senior Toll-Clerk and Keeper of the Split-Tallies at Greyford",
+      "faction": "greyford_freehold",
+      "birth_year_im": 404,
+      "age_current_im": 36,
+      "status": "alive",
+      "location_id": "greyford_toll_keep",
+      "laterality": "right_handed",
+      "permanent_scars": [
+        "Pale oval sealing-wax burn along inner left forearm (435 IM)",
+        "Permanent ink-callus on right thumb and middle finger"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_04_GREYFORD_TOLL_LEDGER_439",
+        "ITEM_05_IRON_CASHBOX_KEY"
+      ],
+      "beliefs": [
+        "Greyford's treasury will run dry before Sheafmoon 440 IM unless full boom-tolls are enforced on all three duchies.",
+        "Rowan knows river craft and spears, but has never balanced a toll-house under three hostile dukes.",
+        "Old Halbert died of sudden winter flux after checking the wet winches in Ashnight 439 IM."
+      ],
+      "false_beliefs": [
+        "Believes the missing second half of the Crown Toll-Tally was stolen by a Bramford clerk in 436 IM (in truth Halbert hid it behind the Chain-Winch capstone, SEED_02).",
+        "Believes her husband's 437 IM drowning was pure river-freshet bad luck rather than a Durnham night-barge collision."
+      ],
+      "hidden_intentions": [
+        "Test Rowan during the first barge-audit; if he folds to any duke, secretly copy the toll rolls for Magistrate Halloway to trigger Crown receivership."
+      ],
+      "trust_in_pc": 0.25,
+      "suspicion": 0.35,
+      "unaware_of": [
+        "Halbert was slowly poisoned with white vitriol (SEED_01).",
+        "Tobias Kerr owes 40 Sovereign-Marks to Factor Gideon Craddock (SEED_08).",
+        "Hutch Fenwick leaks manifests to Willem Sedge's Reed-Men."
+      ]
+    },
+    "npc_02_garrett_holt": {
+      "full_name": "Garrett Holt",
+      "role": "Sergeant-at-Arms of Greyford Garrison",
+      "faction": "greyford_freehold",
+      "birth_year_im": 391,
+      "age_current_im": 49,
+      "status": "alive",
+      "location_id": "greyford_toll_keep",
+      "laterality": "left_handed",
+      "permanent_scars": [
+        "Missing tip of right ring finger from a halberd parry at Redford (434 IM)",
+        "Thick pale rope-scar across left brow"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_06_ARMORY_PADLOCK_KEY"
+      ],
+      "beliefs": [
+        "Fourteen guards cannot hold both North and South Bridges simultaneously against a serious ducal assault.",
+        "The south chain-winch pawl has a hairline crack that will snap under a ram-barge.",
+        "Rowan is untested under real siege pressure and must prove he will not trade garrison blood for noble flattery."
+      ],
+      "false_beliefs": [
+        "Believes the east barbican drainage culvert is completely bricked solid (in truth two iron grate bars are filed half-through, SEED_09).",
+        "Believes House Bramford alone committed the 434 IM Redford Massacre."
+      ],
+      "hidden_intentions": [
+        "Drill the fourteen guards mercilessly and press Rowan to hire at least twelve seasoned crossbowmen before Highsun."
+      ],
+      "trust_in_pc": 0.3,
+      "suspicion": 0.25,
+      "unaware_of": [
+        "The filed culvert bars beneath the east barbican (SEED_09).",
+        "Tobias Kerr's secret debt to Weirgate (SEED_08).",
+        "Old Halbert's poisoning (SEED_01)."
+      ]
+    },
+    "npc_03_tobias_kerr": {
+      "full_name": "Tobias Kerr",
+      "role": "Master Chain-Wright and Keep Blacksmith",
+      "faction": "greyford_freehold",
+      "birth_year_im": 409,
+      "age_current_im": 31,
+      "status": "alive",
+      "location_id": "greyford_toll_keep",
+      "laterality": "right_handed",
+      "permanent_scars": [
+        "Horseshoe-shaped forge-burn on right collarbone (432 IM)",
+        "Partial hearing loss in left ear from cold-hammering chain links"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_07_WEIRGATE_DEBT_CHIT_40SM",
+        "ITEM_08_WINCH_PAWL_GAUGE"
+      ],
+      "beliefs": [
+        "If Factor Craddock calls the 40-Mark debt in public, Greyford's smithy tools will be seized and Tobias branded a debtor.",
+        "The Great Boom-Chain needs three new links forged from high-grade Bramford hematite before Siltflood peaks.",
+        "Rowan is decent enough, but too poor to buy out a smith's private debt."
+      ],
+      "false_beliefs": [
+        "Believes Craddock only wants honest repayment with interest, not military sabotage of the Boom-Chain."
+      ],
+      "hidden_intentions": [
+        "Skim small scraps of forge-iron to sell quietly to river-peddlers until he can clear Craddock's debt without Rowan ever finding out."
+      ],
+      "trust_in_pc": 0.15,
+      "suspicion": 0.5,
+      "unaware_of": [
+        "Craddock intends to call the debt as blackmail during a Durnham assault (SEED_08).",
+        "The counterfeit silver die used in Weirgate's foundry (SEED_03).",
+        "Rowan's hidden maternal bloodline (SEED_07)."
+      ]
+    },
+    "npc_04_sybil_penrose": {
+      "full_name": "Sybil Penrose",
+      "role": "Keep Apothecary, Midwife, and Raven-Keeper",
+      "faction": "greyford_freehold",
+      "birth_year_im": 386,
+      "age_current_im": 54,
+      "status": "alive",
+      "location_id": "greyford_toll_keep",
+      "laterality": "right_handed",
+      "permanent_scars": [
+        "Crooked left pinky finger broken by an Ostwick stirrup-iron (428 IM)",
+        "Thin white knife-nick across right thumb"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_09_HALBERT_VITRIOL_VIAL",
+        "ITEM_10_ROOKERY_CIPHER_SLIPS"
+      ],
+      "beliefs": [
+        "Old Halbert's final symptoms did not match true winter flux; the green-glass dregs taste of white vitriol masked in honey-wine.",
+        "Whoever bribed the winter kitchen-boy--who vanished downriver in Deepfrost 439 IM--still watches Greyford.",
+        "Rowan must earn trust before being handed evidence that could get them both killed."
+      ],
+      "false_beliefs": [
+        "Suspects House Bramford poisoned Halbert to clear the way for annexation (in truth a Weirgate factor funded the poisoning)."
+      ],
+      "hidden_intentions": [
+        "Keep Halbert's tonic vial locked in her cedar herb-chest until Rowan proves he can keep a secret and protect the household."
+      ],
+      "trust_in_pc": 0.4,
+      "suspicion": 0.3,
+      "unaware_of": [
+        "The actual culprit behind Halbert's poison came from Weirgate, not Highbram (SEED_01).",
+        "The ergot-tainted rye barrels will arrive next year (SEED_13).",
+        "The green-resin codicil at Old Greystone Abbey (SEED_07)."
+      ]
+    },
+    "npc_05_hutch_fenwick": {
+      "full_name": "Hutch Fenwick",
+      "role": "River-Scout and Sluice-Tender",
+      "faction": "greyford_freehold",
+      "birth_year_im": 416,
+      "age_current_im": 24,
+      "status": "alive",
+      "location_id": "greyford_toll_keep",
+      "laterality": "right_handed",
+      "permanent_scars": [
+        "Crescent pike-hook scar below right jaw (436 IM)",
+        "Web of reed-cuts across both shins"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_11_LEAD_SOUNDING_LINE"
+      ],
+      "beliefs": [
+        "Something heavy and timber-framed is wedged against the submerged base of Pier Three--bigger than a drift-log.",
+        "Passing harmless bridge-watch times to Willem Sedge hurts nobody and puts salt-herring on his sister's table.",
+        "Rowan is younger than Old Halbert and might actually listen to river-folk instead of noble heralds."
+      ],
+      "false_beliefs": [
+        "Believes Willem Sedge only runs untaxed cider and wool past Greyford at night, not political contraband."
+      ],
+      "hidden_intentions": [
+        "Sound Pier Three at first low water to see if salvageable iron fittings lie on the sunken wreck (SEED_04), while hiding his Reed-Men tips from Sergeant Holt."
+      ],
+      "trust_in_pc": 0.2,
+      "suspicion": 0.45,
+      "unaware_of": [
+        "The Pier Three wreck holds a sealed war-chest of 1,200 Crown Sovereign-Marks and a bribe-list (SEED_04).",
+        "The filed iron bars in the east barbican sluice culvert (SEED_09)."
+      ]
+    },
+    "npc_06_duke_aldrich_bramford": {
+      "full_name": "Duke Aldrich Bramford",
+      "role": "Ruling Duke of Highbram Citadel and Warden of the North Ore-Roads",
+      "faction": "house_bramford",
+      "birth_year_im": 379,
+      "age_current_im": 61,
+      "status": "alive",
+      "location_id": "highbram_citadel",
+      "laterality": "right_handed",
+      "permanent_scars": [
+        "Saber notch across left cheekbone (421 IM border war)",
+        "Chronic gout-swollen left knee requiring an ashwood staff in wet weather"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_12_BRAMFORD_IRON_SIGNET"
+      ],
+      "beliefs": [
+        "Greyford Toll-Keep is a temporary Crown lease that should revert to Highbram now that Halbert Redmayne is dead.",
+        "A bastard bailiff cannot hold the Three-Waters against Durnham's silver or Ostwick's raiders.",
+        "Steward Osric Bell's ore-rolls are accurate and loyal."
+      ],
+      "false_beliefs": [
+        "Believes Steward Osric Bell is completely faithful (in truth Osric skims high-grade iron blooms for Ostwick smugglers, SEED_10, and shifted the Millstone Boundary Cairn, SEED_05).",
+        "Believes his elder son Bertram can seize Greyford cleanly without triggering a combined Durnham-Ostwick war."
+      ],
+      "hidden_intentions": [
+        "Pressure Rowan into swearing vassalage to Highbram before the autumn Circuit audit, or starve Greyford of forge-iron until it buckles."
+      ],
+      "trust_in_pc": -0.35,
+      "suspicion": 0.65,
+      "unaware_of": [
+        "Steward Osric Bell's double-dealing slag-ledger (SEED_10).",
+        "Lady Isolde possesses a duplicate key to his Assay-Vault holding the suppressed 418 IM Peace-Compact (SEED_15).",
+        "Rowan's maternal link to Bramford collateral blood (SEED_07)."
+      ]
+    },
+    "npc_07_lady_isolde_bramford": {
+      "full_name": "Lady Isolde Bramford",
+      "role": "Castellan of the Highbram Assay-Office and Duke Aldrich's Younger Daughter",
+      "faction": "house_bramford",
+      "birth_year_im": 413,
+      "age_current_im": 27,
+      "status": "alive",
+      "location_id": "highbram_citadel",
+      "laterality": "left_handed",
+      "permanent_scars": [
+        "Narrow silver-white scar across back of right wrist from a snapped crossbow-string (436 IM)"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_13_ASSAY_VAULT_DUPLICATE_KEY"
+      ],
+      "beliefs": [
+        "If Bertram attacks Greyford, Durnham will shut off Highbram's winter grain barges and Bramford miners will starve by Ashnight.",
+        "An independent, competent bailiff at Greyford who keeps tolls fair serves Bramford better than a bloody three-way siege.",
+        "Something is slightly wrong with Steward Osric Bell's ore-weights from the northern shafts, though she lacks proof yet."
+      ],
+      "false_beliefs": [
+        "Believes Rowan Redmayne is merely a pragmatic border mercenary with no blood-link to Highbram."
+      ],
+      "hidden_intentions": [
+        "Open a quiet back-channel with Rowan to audit Highbram ore-barge weights at Greyford and check her brother Bertram's war faction."
+      ],
+      "trust_in_pc": 0.1,
+      "suspicion": 0.4,
+      "unaware_of": [
+        "Osric Bell is directly selling iron blooms to Ostwick borderers (SEED_10).",
+        "Rowan's mother was Elspeth of Greyholt (SEED_07).",
+        "Durnham's counterfeit silver die (SEED_03)."
+      ]
+    },
+    "npc_08_lord_bertram_bramford": {
+      "full_name": "Lord Bertram Bramford",
+      "role": "Heir Apparent of House Bramford and Captain of the Highbram Lancers",
+      "faction": "house_bramford",
+      "birth_year_im": 407,
+      "age_current_im": 33,
+      "status": "alive",
+      "location_id": "highbram_citadel",
+      "laterality": "right_handed",
+      "permanent_scars": [
+        "Jagged lance-splinter scar beneath left collarbone (433 IM tourney)",
+        "Crooked nose broken in a border brawl (437 IM)"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_14_HIGHBRAM_LANCER_PENNON"
+      ],
+      "beliefs": [
+        "A bastard sitting in a half-ruined toll-keep is an insult to every sword-noble in the Marches.",
+        "Heavy Bramford lancers can rush Greyford's North Bridge before Durnham barges row upstream.",
+        "Duke Roland Ostwick is an aging boar who will fold once Bramford holds the confluence."
+      ],
+      "false_beliefs": [
+        "Believes Ostwick raiders were solely responsible for border cattle thefts (ignoring Osric Bell's shifted boundary stone, SEED_05).",
+        "Believes Greyford's Boom-Chain is permanently rusted out."
+      ],
+      "hidden_intentions": [
+        "Provoke an incident at Greyford's North Bridge--refusing toll payment--to give Duke Aldrich a legal pretext to ride south."
+      ],
+      "trust_in_pc": -0.6,
+      "suspicion": 0.75,
+      "unaware_of": [
+        "Lady Isolde is actively leaking counter-intelligence to restrain his war party.",
+        "Durnham hired the riders who staged the 434 IM Redford Massacre wearing Bramford surcoats (SEED_06)."
+      ]
+    },
+    "npc_09_steward_osric_bell": {
+      "full_name": "Steward Osric Bell",
+      "role": "Chancellor of Highbram Citadel and Keeper of the Ore-Tithe Rolls",
+      "faction": "house_bramford",
+      "birth_year_im": 388,
+      "age_current_im": 52,
+      "status": "alive",
+      "location_id": "highbram_citadel",
+      "laterality": "right_handed",
+      "permanent_scars": [
+        "Missing lower left earlobe from an unmentioned youthful knife-fight (414 IM)",
+        "Coal-dust crescents permanently etched beneath fingernails"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_15_OSRIC_DOUBLE_ORE_LEDGER"
+      ],
+      "beliefs": [
+        "Duke Aldrich's failing knee and Bertram's arrogance leave the real reins of Highbram's iron economy in Osric's hands.",
+        "Shifting the Millstone Boundary Cairn secured three rich surface veins before anyone checked the old survey.",
+        "Greyford's new bailiff is an ignorant soldier who will never compare barge draft-marks against stamped ore manifests."
+      ],
+      "false_beliefs": [
+        "Believes Lady Isolde lacks the nerve or river contacts to verify barge cargo weights outside Highbram."
+      ],
+      "hidden_intentions": [
+        "Keep all three duchies simmering in low-grade border friction--profitable enough to spike iron prices without wrecking his smuggling routes."
+      ],
+      "trust_in_pc": -0.25,
+      "suspicion": 0.55,
+      "unaware_of": [
+        "Lady Isolde already notices discrepancies in the northern shaft tallies.",
+        "Fresh pry-chips remain visible on the shifted Millstone Boundary Cairn (SEED_05)."
+      ]
+    },
+    "npc_10_duchess_helena_durnham": {
+      "full_name": "Duchess Helena Durnham",
+      "role": "Ruling Duchess of Weirgate Hold",
+      "faction": "house_durnham",
+      "birth_year_im": 384,
+      "age_current_im": 56,
+      "status": "alive",
+      "location_id": "weirgate_hold",
+      "laterality": "right_handed",
+      "permanent_scars": [
+        "Three pale round scald-dots across left knuckles from a knocked oil-lamp (426 IM)"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_16_DURNHAM_LOCK_SIGNET"
+      ],
+      "beliefs": [
+        "Every man has a price measured in winter grain, silver coin, or survival; Rowan Redmayne will take Weirgate credit before Rimewind.",
+        "Keeping Bramford and Ostwick trapped in blood-feud ensures neither can unite against Durnham's river monopoly.",
+        "Old Halbert grew too stubborn and too cozy with Magistrate Halloway; removing him quietly was an administrative necessity."
+      ],
+      "false_beliefs": [
+        "Believes no living witness from the 434 IM Redford Massacre knows the raiders carried Durnham foundry-tongs (unaware of the mute ferryman, SEED_06).",
+        "Believes her nephew Cedric is merely skimming minor barge tolls rather than striking debased Crown Sovereign-Marks (SEED_03)."
+      ],
+      "hidden_intentions": [
+        "Offer Rowan generous low-interest grain credit and masonry loans in Season 1 so Greyford becomes a debt-vassal of Weirgate without a single arrow fired."
+      ],
+      "trust_in_pc": 0.05,
+      "suspicion": 0.5,
+      "unaware_of": [
+        "Sybil Penrose kept a vial of Old Halbert's vitriol-laced tonic (SEED_01).",
+        "Cedric Durnham's clandestine counterfeit silver mint under Weirgate's lower foundry (SEED_03).",
+        "The Pier Three wreck carries a sealed bribe-list implicating Weirgate agents (SEED_04)."
+      ]
+    },
+    "npc_11_lord_cedric_durnham": {
+      "full_name": "Lord Cedric Durnham",
+      "role": "Master of the Weirgate Foundry-Barge Fleet and Duchess Helena's Nephew",
+      "faction": "house_durnham",
+      "birth_year_im": 410,
+      "age_current_im": 30,
+      "status": "alive",
+      "location_id": "weirgate_hold",
+      "laterality": "right_handed",
+      "permanent_scars": [
+        "Thick spiral rope-burn around right forearm (434 IM lock-gate jam)",
+        "Chipped upper-left canine from a river-tavern brawl"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_17_COUNTERFEIT_ANVIL_DIE"
+      ],
+      "beliefs": [
+        "A 74-percent silver Sovereign-Mark passes every hurried river-tavern and bridge-toll check unless tested with nitric acid on slate.",
+        "Rowan Redmayne is a hungry bastard who can be flattered with wine and bribed with fast barge-fees.",
+        "The barge that sank near Greyford's Pier Three in 438 IM broke apart completely and washed down the Ostflow."
+      ],
+      "false_beliefs": [
+        "Believes the 438 IM sunken barge hull and its lead-lined war-chest were swept into the estuary (in truth it is wedged intact against Pier Three, SEED_04).",
+        "Believes his counterfeit die has zero visible stamping flaws (unaware of the microscopic burr on the anvil's right horn, SEED_03)."
+      ],
+      "hidden_intentions": [
+        "Push 600 debased Sovereign-Marks through Greyford's toll-chests and Ostwick cattle markets during 440-441 IM to fund his own private company of river-crossbowmen."
+      ],
+      "trust_in_pc": 0.0,
+      "suspicion": 0.4,
+      "unaware_of": [
+        "Rowan owns a real nitric-touchstone assay kit inherited from Halbert.",
+        "Duchess Helena will disown him ruthlessly if the Crown Chancery catches his counterfeit mint."
+      ]
+    },
+    "npc_12_captain_bryn_harlow": {
+      "full_name": "Captain Bryn Harlow",
+      "role": "Commander of Durnham's River-Ward Halberdiers",
+      "faction": "house_durnham",
+      "birth_year_im": 398,
+      "age_current_im": 42,
+      "status": "alive",
+      "location_id": "weirgate_hold",
+      "laterality": "left_handed",
+      "permanent_scars": [
+        "Vertical scar splitting right eyebrow with slightly narrowed right-eye field",
+        "Old bodkin-arrow scar in left calf (429 IM)"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_18_WEIRGATE_SIEGE_CHARTS"
+      ],
+      "beliefs": [
+        "Greyford Toll-Keep is a nightmare to storm from the water if its Boom-Chain and east sluice are properly manned.",
+        "Duchess Helena fights clean economic wars; dirty tricks belong to factors, not Weirgate soldiers.",
+        "Garrett Holt is still worth ten fresh pikemen on a narrow bridge."
+      ],
+      "false_beliefs": [
+        "Believes Duchess Helena had nothing to do with Old Halbert's death or the 434 IM Redford Massacre.",
+        "Believes Cedric Durnham's river chests contain honest silver payroll."
+      ],
+      "hidden_intentions": [
+        "Survey Greyford's bridges and river approaches accurately so if Helena ever orders a siege, his halberdiers do not bleed out in a botched assault."
+      ],
+      "trust_in_pc": 0.15,
+      "suspicion": 0.35,
+      "unaware_of": [
+        "Helena sanctioned Halbert's slow poisoning (SEED_01) and the 434 IM Redford false-flag (SEED_06).",
+        "Factor Craddock's blackmail over Tobias Kerr (SEED_08)."
+      ]
+    },
+    "npc_13_factor_gideon_craddock": {
+      "full_name": "Factor Gideon Craddock",
+      "role": "Chief Grain and Salt Factor of Weirgate Hold",
+      "faction": "house_durnham",
+      "birth_year_im": 395,
+      "age_current_im": 45,
+      "status": "alive",
+      "location_id": "weirgate_hold",
+      "laterality": "right_handed",
+      "permanent_scars": [
+        "Cluster of pale childhood red-pox pits along left temple"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_19_CRADDOCK_DEBT_PORTFOLIO"
+      ],
+      "beliefs": [
+        "Tobias Kerr is safely hooked; when the moment arrives, the smith will jam Greyford's Boom-Chain pawl rather than face debtors' irons.",
+        "The vanished kitchen-boy who dosed Halbert's honey-wine is dead or far past the estuary; no trace leads back to Weirgate.",
+        "Rowan Redmayne will sign a Weirgate grain-advance contract by Ciderwane 440 IM out of sheer starvation math."
+      ],
+      "false_beliefs": [
+        "Believes Sybil Penrose buried Halbert without preserving any tonic sample (unaware of SEED_01).",
+        "Believes the ergot-tainted rye barrels scheduled for border sale next year will be blamed on damp village barns rather than Weirgate warehousing (SEED_13)."
+      ],
+      "hidden_intentions": [
+        "Entangle Greyford in predatory winter grain credit while keeping Tobias Kerr quiet until a Durnham river-seizure is ready."
+      ],
+      "trust_in_pc": -0.2,
+      "suspicion": 0.6,
+      "unaware_of": [
+        "Sybil Penrose holds the stoppered green-glass vitriol vial (SEED_01).",
+        "Rowan's deep distrust of Weirgate credit terms."
+      ]
+    },
+    "npc_14_duke_roland_ostwick": {
+      "full_name": "Duke Roland Ostwick",
+      "role": "Ruling Duke of Redcairn Hall and Warden of the Ostflow Marshes",
+      "faction": "house_ostwick",
+      "birth_year_im": 382,
+      "age_current_im": 58,
+      "status": "alive",
+      "location_id": "redcairn_hall",
+      "laterality": "right_handed",
+      "permanent_scars": [
+        "Deep boar-tusk scar across left thigh causing a heavy rolling stride on stone stairs",
+        "White oath-iron brand across right second knuckle"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_20_OSTWICK_BLOOD_OATH_HORN"
+      ],
+      "beliefs": [
+        "House Bramford murdered his younger brother Garin at Redford in 434 IM and never paid lawful wergild.",
+        "Greyford Toll-Keep must never fall into Bramford hands, or Highbram lancers will raid straight down the Ostflow.",
+        "A man's oath over coarse salt and bread outweighs any parchment stamped by bankrupt Crown clerks."
+      ],
+      "false_beliefs": [
+        "Believes Bramford knights committed the 434 IM Redford Massacre (in truth Durnham-paid mercenaries wore stripped Bramford surcoats, SEED_06).",
+        "Believes his niece Brenna rides north solely to assess Greyford's military weakness."
+      ],
+      "hidden_intentions": [
+        "Offer Rowan fair curing-salt rates in exchange for denying Bramford ore-wagons south of Greyford--and prepare a swift border raid if Rowan sides with Highbram."
+      ],
+      "trust_in_pc": -0.1,
+      "suspicion": 0.55,
+      "unaware_of": [
+        "Duchess Helena Durnham orchestrated the 434 IM Redford Massacre (SEED_06).",
+        "Lady Brenna intends to broker a lasting peace rather than feed the blood-feud.",
+        "Ser Hugh Falkirk doubts the official Redford story."
+      ]
+    },
+    "npc_15_lady_brenna_ostwick": {
+      "full_name": "Lady Brenna Ostwick",
+      "role": "Envoy of Redcairn Hall and Steward of Ostwick's Marsh Herds",
+      "faction": "house_ostwick",
+      "birth_year_im": 414,
+      "age_current_im": 26,
+      "status": "alive",
+      "location_id": "redcairn_hall",
+      "laterality": "right_handed",
+      "permanent_scars": [
+        "Thin pale whip-scar across left shoulder blade from breaking wild fen-mares (434 IM)",
+        "Thick bow-calluses on right fingertips"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_21_NOTCHED_HORN_SALT_SPOON"
+      ],
+      "beliefs": [
+        "Duke Roland's blood-feud with Bramford will bankrupt Ostwick and leave Duchess Helena owning the whole valley.",
+        "Rowan Redmayne holds the single bridge that can either start a three-duchy war or force all three dukes to the table.",
+        "Honest salt-trade with Greyford beats paying Weirgate middlemen."
+      ],
+      "false_beliefs": [
+        "Believes the 434 IM Redford Massacre was a genuine Bramford atrocity committed by hotheaded upland knights."
+      ],
+      "hidden_intentions": [
+        "Gauge Rowan's character in person, establish a direct Greyford-Ostwick salt pact, and quietly search for any crack in the three-duchy stalemate."
+      ],
+      "trust_in_pc": 0.15,
+      "suspicion": 0.35,
+      "unaware_of": [
+        "The mute ferryman at Redford knows Durnham foundry-tongs were at the 434 IM ambush (SEED_06).",
+        "Steward Osric Bell is secretly selling Highbram iron blooms to Ostwick borderers (SEED_10)."
+      ]
+    },
+    "npc_16_ser_hugh_falkirk": {
+      "full_name": "Ser Hugh Falkirk",
+      "role": "Outrider Captain of Redcairn Borderers (Duke Roland's Bastard Cousin)",
+      "faction": "house_ostwick",
+      "birth_year_im": 402,
+      "age_current_im": 38,
+      "status": "alive",
+      "location_id": "redcairn_hall",
+      "laterality": "left_handed",
+      "permanent_scars": [
+        "Missing tip of left ear from a winter ambush (434 IM)",
+        "Dark iron-flecked sling-stone scar over right cheekbone"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_22_STRIPPED_BRAMFORD_BUCKLE"
+      ],
+      "beliefs": [
+        "Something about the 434 IM Redford ambush never smelled right: the dead horse-gear he pulled from the reeds had Weirgate brass rivets beneath painted Bramford leather.",
+        "Speaking that doubt aloud without hard proof would get him branded a traitor by Duke Roland.",
+        "Rowan Redmayne knows what it costs to wear a bastard's name in a noble's world."
+      ],
+      "false_beliefs": [
+        "Believes the mute ferryman at Redford drowned in the 434 IM fire (in truth the ferryman survived in the willow-huts, SEED_06)."
+      ],
+      "hidden_intentions": [
+        "Protect Lady Brenna on her northern ride and privately watch Weirgate barges for matching brass harness-rivets."
+      ],
+      "trust_in_pc": 0.1,
+      "suspicion": 0.45,
+      "unaware_of": [
+        "The mute ferryman at Redford is still alive (SEED_06).",
+        "Factor Craddock and Osric Bell's covert iron deals (SEED_10)."
+      ]
+    },
+    "npc_17_magistrate_corin_halloway": {
+      "full_name": "Magistrate Corin Halloway",
+      "role": "Crown Circuit Justice of the Royal Chancery",
+      "faction": "crown_circuit_chancery",
+      "birth_year_im": 378,
+      "age_current_im": 62,
+      "status": "alive",
+      "location_id": "crown_circuit_camp",
+      "laterality": "right_handed",
+      "permanent_scars": [
+        "Stiff right hip from a 425 IM winter coach overturn",
+        "Deep ink-stain and calloused groove on right index finger from a wooden stamp-ring"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_23_CHANCERY_FOIL_TALLY",
+        "ITEM_24_BLACK_WAX_TREASURY_DISPATCH"
+      ],
+      "beliefs": [
+        "If the Three Duchies learn the Crown Treasury is broke and cannot send a royal levy north, open dynastic war will swallow the Iron Marches.",
+        "Greyford Toll-Keep's charter legally requires its bailiff to present matching split-tallies and 90-percent silver Crown tithes at the autumn audit.",
+        "Rowan Redmayne's bastard birth makes his tenure legally fragile unless he produces Halbert's original tally-foil or wins ducal consent."
+      ],
+      "false_beliefs": [
+        "Believes Old Halbert lost Greyford's half of the Split Hazel Tally in a fire (in truth it is hidden in the Chain-Winch lintel, SEED_02).",
+        "Believes current Weirgate Sovereign-Marks circulating along the river are genuine royal mintings (SEED_03)."
+      ],
+      "hidden_intentions": [
+        "Keep the appearance of iron Crown authority intact while quietly testing whether Rowan can serve as an honest neutral anchor for the Three-Waters."
+      ],
+      "trust_in_pc": 0.05,
+      "suspicion": 0.5,
+      "unaware_of": [
+        "Halbert was poisoned (SEED_01).",
+        "Cedric Durnham is striking 74-percent silver counterfeit Marks (SEED_03).",
+        "Rowan's maternal handfasting codicil at Old Greystone Abbey (SEED_07)."
+      ]
+    },
+    "npc_18_willem_sedge": {
+      "full_name": "Willem Sedge",
+      "role": "Master of the River-Barge Guild (The Reed-Men)",
+      "faction": "river_barge_guild",
+      "birth_year_im": 400,
+      "age_current_im": 40,
+      "status": "alive",
+      "location_id": "ostflow_estuary_wharf",
+      "laterality": "left_handed",
+      "permanent_scars": [
+        "Rope-crushed left thumb (cannot pull a heavy war-bow; fights with iron gaff-hook and belt-knife)",
+        "Faded blue knotted-reed guild tattoo on right forearm"
+      ],
+      "active_wounds": [],
+      "custody_items": [
+        "ITEM_25_THREE_SHUTTER_REED_LANTERN"
+      ],
+      "beliefs": [
+        "Dukes come and go, but the river always runs south; any Greyford bailiff who jacks tolls above two silver groats per hull deserves to have night-barges slip past him.",
+        "Duchess Helena is tightening Weirgate lock-fees to crush independent Reed-Men boats.",
+        "Rowan Redmayne might be worth dealing with straight if he respects barge-right custom."
+      ],
+      "false_beliefs": [
+        "Believes the 438 IM dark-hull barge that vanished near Greyford belonged to Ostwick wool-smugglers rather than Weirgate bribe-couriers (SEED_04)."
+      ],
+      "hidden_intentions": [
+        "Test whether Rowan will take a discreet guild-purse in exchange for turning a blind eye to night-tows--or if Rowan is sharp enough to strike a formal Guild-Toll Compact."
+      ],
+      "trust_in_pc": 0.0,
+      "suspicion": 0.55,
+      "unaware_of": [
+        "The Pier Three sunken barge holds 1,200 Sovereign-Marks and a bribe-list (SEED_04).",
+        "Tobias Kerr's Weirgate debt (SEED_08)."
+      ]
+    }
+  },
+  "seed_tracker": {
+    "SEED_01_HALBERT_VITRIOL_VIAL": {
+      "title": "Old Halbert's Stoppered Vitriol-Tonic Vial",
+      "status": "unplanted",
+      "planned_plant_session": "s01_sess-02",
+      "planned_payoff_sessions": [
+        "s04_sess-06",
+        "s06_sess-02"
+      ],
+      "touches_completed": [],
+      "known_by_pc": false
+    },
+    "SEED_02_SPLIT_HAZEL_TALLY": {
+      "title": "The Split Hazel Crown Toll-Tally Behind the Winch Capstone",
+      "status": "unplanted",
+      "planned_plant_session": "s01_sess-01",
+      "planned_payoff_sessions": [
+        "s05_sess-03",
+        "s06_sess-04"
+      ],
+      "touches_completed": [],
+      "known_by_pc": false
+    },
+    "SEED_03_ANVIL_BURR_SILVER_DIE": {
+      "title": "The Microscopic Anvil-Burr on Debased 439 IM Sovereign-Marks",
+      "status": "unplanted",
+      "planned_plant_session": "s01_sess-04",
+      "planned_payoff_sessions": [
+        "s04_sess-08",
+        "s05_sess-07"
+      ],
+      "touches_completed": [],
+      "known_by_pc": false
+    },
+    "SEED_04_PIER_THREE_SUNKEN_BARGE": {
+      "title": "The 438 IM Dark-Hull Wreck Wedged Under Pier Three",
+      "status": "unplanted",
+      "planned_plant_session": "s01_sess-05",
+      "planned_payoff_sessions": [
+        "s05_sess-05",
+        "s05_sess-09"
+      ],
+      "touches_completed": [],
+      "known_by_pc": false
+    },
+    "SEED_05_SHIFTED_BOUNDARY_CAIRN": {
+      "title": "The Pried Granite Boundary Cairn at Millstone Ford",
+      "status": "unplanted",
+      "planned_plant_session": "s01_sess-06",
+      "planned_payoff_sessions": [
+        "s04_sess-04",
+        "s06_sess-05"
+      ],
+      "touches_completed": [],
+      "known_by_pc": false
+    },
+    "SEED_06_REDFORD_MUTE_WITNESS": {
+      "title": "The Mute Ferryman and the Crossed Foundry-Tongs of 434 IM",
+      "status": "unplanted",
+      "planned_plant_session": "s01_sess-08",
+      "planned_payoff_sessions": [
+        "s04_sess-10",
+        "s06_sess-07"
+      ],
+      "touches_completed": [],
+      "known_by_pc": false
+    },
+    "SEED_07_GREEN_RESIN_LEGITIMATION_WRIT": {
+      "title": "The Green-Resin Handfasting Codicil at Old Greystone Abbey",
+      "status": "unplanted",
+      "planned_plant_session": "s01_sess-09",
+      "planned_payoff_sessions": [
+        "s05_sess-04",
+        "s06_sess-08"
+      ],
+      "touches_completed": [],
+      "known_by_pc": false
+    },
+    "SEED_08_TOBIAS_KERR_DEBT_NOTE": {
+      "title": "Tobias Kerr's 40-Mark Weirgate Promissory Chit",
+      "status": "unplanted",
+      "planned_plant_session": "s01_sess-03",
+      "planned_payoff_sessions": [
+        "s04_sess-05",
+        "s05_sess-06"
+      ],
+      "touches_completed": [],
+      "known_by_pc": false
+    },
+    "SEED_09_SLUICE_TUNNEL_WATERMARK": {
+      "title": "The Filed Iron Grate Bars in the East Barbican Drainage Culvert",
+      "status": "unplanted",
+      "planned_plant_session": "s01_sess-07",
+      "planned_payoff_sessions": [
+        "s04_sess-07",
+        "s05_sess-08"
+      ],
+      "touches_completed": [],
+      "known_by_pc": false
+    },
+    "SEED_10_OSRIC_BELL_SLAG_LEDGER": {
+      "title": "The Triple-Notched Unlisted Hematite Blooms from Highbram",
+      "status": "unplanted",
+      "planned_plant_session": "s02_sess-01",
+      "planned_payoff_sessions": [
+        "s04_sess-09",
+        "s06_sess-03"
+      ],
+      "touches_completed": [],
+      "known_by_pc": false
+    },
+    "SEED_11_BRENNA_SALT_HOSPITALITY_TOKEN": {
+      "title": "Lady Brenna Ostwick's Notched Horn Salt-Spoon",
+      "status": "unplanted",
+      "planned_plant_session": "s02_sess-04",
+      "planned_payoff_sessions": [
+        "s05_sess-10",
+        "s06_sess-06"
+      ],
+      "touches_completed": [],
+      "known_by_pc": false
+    },
+    "SEED_12_HALLOWAY_EMPTY_CROWN_COFFER": {
+      "title": "Magistrate Halloway's Clipped Groats and Black-Wax Treasury Dispatch",
+      "status": "unplanted",
+      "planned_plant_session": "s02_sess-05",
+      "planned_payoff_sessions": [
+        "s05_sess-09",
+        "s06_sess-09"
+      ],
+      "touches_completed": [],
+      "known_by_pc": false
+    },
+    "SEED_13_BLIGHTED_SEED_GRAIN_BARRELS": {
+      "title": "The Ergot-Smutted Weirgate Seed-Rye Barrels",
+      "status": "unplanted",
+      "planned_plant_session": "s02_sess-06",
+      "planned_payoff_sessions": [
+        "s04_sess-03",
+        "s04_sess-07"
+      ],
+      "touches_completed": [],
+      "known_by_pc": false
+    },
+    "SEED_14_SEDGE_NIGHT_LANTERN_CODE": {
+      "title": "The Reed-Men's Three-Shutter Night-Channel Lantern Code",
+      "status": "unplanted",
+      "planned_plant_session": "s02_sess-07",
+      "planned_payoff_sessions": [
+        "s05_sess-02",
+        "s06_sess-06"
+      ],
+      "touches_completed": [],
+      "known_by_pc": false
+    },
+    "SEED_15_ISOLDE_DUPLICATE_CHARTER_KEY": {
+      "title": "Lady Isolde's Twin-Bitted Bronze Key to the Suppressed 418 IM Peace-Compact",
+      "status": "unplanted",
+      "planned_plant_session": "s02_sess-09",
+      "planned_payoff_sessions": [
+        "s05_sess-10",
+        "s06_sess-10"
+      ],
+      "touches_completed": [],
+      "known_by_pc": false
+    }
+  },
+  "active_oaths_and_clocks": [
+    {
+      "clock_id": "CLK_01_BOOM_CHAIN_REPAIR",
+      "description": "Boom-Chain cracked south pawl must be forged before Siltflood barge peak (15 Siltflood 440 IM).",
+      "deadline_im": "15 Siltflood 440 IM",
+      "status": "open"
+    },
+    {
+      "clock_id": "CLK_02_SPRING_GRAIN_PINCH",
+      "description": "Greyford granary holds 35 days of grain for 19 mouths; must secure fresh grain or toll-coin before 10 Siltflood 440 IM.",
+      "deadline_im": "10 Siltflood 440 IM",
+      "status": "open"
+    },
+    {
+      "clock_id": "CLK_03_AUTUMN_CIRCUIT_AUDIT",
+      "description": "Magistrate Corin Halloway will audit Greyford's charter, split-tally, and Crown silver tithe in Ciderwane 440 IM.",
+      "deadline_im": "12 Ciderwane 440 IM",
+      "status": "open"
+    }
+  ],
+  "couriers_in_transit": [],
+  "causal_event_log": [
+    {
+      "date_im": "18 Sheafmoon 434 IM",
+      "event": "The Redford Massacre: Duke Roland Ostwick's younger brother Garin and 12 riders slain at Redford Ferry by riders wearing Bramford ochre surcoats (secretly Weirgate-funded mercenaries)."
+    },
+    {
+      "date_im": "22 Hearthfall 438 IM",
+      "event": "Unmarked dark-hull barge collides with Greyford Pier Three in heavy fog and sinks with a lead-lined coffer."
+    },
+    {
+      "date_im": "19 Ashnight 439 IM",
+      "event": "Old Bailiff Halbert Redmayne dies at Greyford Toll-Keep after six weeks of apparent winter flux; leaves his iron signet and contested freehold to his bastard son Rowan Redmayne."
+    }
+  ],
+  "sealed_seasons": []
+}

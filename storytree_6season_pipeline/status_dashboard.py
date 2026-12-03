@@ -66,8 +66,12 @@ def build_fleet_protocol_report(root: Path = SERIES_6S_ROOT) -> dict[str, Any]:
         qa_rep = broot / sid / "track_a_qa" / "qa_validation_report.json"
         mmb_rep = broot / sid / "track_b_mmb48" / "private_gold" / "corruption_report.json"
         cg_ok = cg_meta.exists() and json.loads(cg_meta.read_text(encoding="utf-8")).get("audit_status") == "CLEAN_GOLD_VERIFIED"
-        qa_ok = qa_rep.exists() and bool(json.loads(qa_rep.read_text(encoding="utf-8")).get("ok"))
-        mmb_ok = mmb_rep.exists() and bool(json.loads(mmb_rep.read_text(encoding="utf-8")).get("ok"))
+        qa_data = json.loads(qa_rep.read_text(encoding="utf-8")) if qa_rep.exists() else {}
+        qa_ok = bool(qa_data.get("ok"))
+        qa_count = int(qa_data.get("total_items", 0)) if qa_ok else 0
+        mmb_data = json.loads(mmb_rep.read_text(encoding="utf-8")) if mmb_rep.exists() else {}
+        mmb_ok = bool(mmb_data.get("ok"))
+        mmb_count = int(mmb_data.get("generator_failure_count", 0)) if mmb_ok else 0
 
         tot_eps += ep_count
         tot_words += words
@@ -85,8 +89,10 @@ def build_fleet_protocol_report(root: Path = SERIES_6S_ROOT) -> dict[str, Any]:
             "words": words,
             "est_gemini_tokens": int(round(words * 1.58)),
             "clean_gold_verified": cg_ok,
-            "track_a_96_ok": qa_ok,
-            "track_b_144_ok": mmb_ok,
+            "track_a_ok": qa_ok,
+            "track_a_count": qa_count,
+            "track_b_ok": mmb_ok,
+            "track_b_count": mmb_count,
             "protocol_events": events,
         })
 
@@ -107,17 +113,18 @@ def build_fleet_protocol_report(root: Path = SERIES_6S_ROOT) -> dict[str, Any]:
         f"- Updated: `{doc['updated_at']}`",
         f"- Total Episodes: **{tot_eps} / {len(rows) * 60}** | Total Words: **{tot_words:,}** | Est. Gemini Tokens: **~{doc['total_est_gemini_tokens']:,}**",
         "",
-        "| Series ID | Style | Bible | Episodes | S1-S6 Sealed | Words | ~Gemini Tok | Gate-0 | Track-A (96) | Track-B (144) | Log Events |",
+        "| Series ID | Style | Bible | Episodes | S1-S6 Sealed | Words | ~Gemini Tok | Gate-0 | Track-A QA | Track-B MMB-48 | Log Events |",
         "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
     ]
     for r in rows:
+        qa_cell = f"{r['track_a_count']} QA" if r["track_a_ok"] else "-"
+        mmb_cell = f"{r['track_b_count']}/48" if r["track_b_ok"] else "-"
         md.append(
             f"| `{r['series_id']}` | {r['style'].split('(')[0].strip()} | "
             f"{'OK' if r['bible_ready'] else '-'} | {r['episodes_done']}/60 | {r['sealed_seasons']}/6 | "
             f"{r['words']:,} | ~{r['est_gemini_tokens']:,} | "
             f"{'CLEAN_GOLD' if r['clean_gold_verified'] else '-'} | "
-            f"{'96/96' if r['track_a_96_ok'] else '-'} | "
-            f"{'144/48' if r['track_b_144_ok'] else '-'} | {r['protocol_events']} |"
+            f"{qa_cell} | {mmb_cell} | {r['protocol_events']} |"
         )
     (root / "FLEET_PROTOCOL_REPORT.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     return doc
