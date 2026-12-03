@@ -1,0 +1,551 @@
+Title: SECOND SKIN PROTOCOL
+Credit: Written by
+Author: Prestige Showrunner Room
+Episode: Episode 5.08 - "The Missing Hour Log"
+Draft date: Sunday, 25 March 2035 (Spring DST Transition: 00:59:59 GMT -> 02:00:00 BST / 01:59:59 CET -> 03:00:00 CEST)
+
+FADE IN:
+
+INT. UNIVERSITY OF SHEFFIELD - EMBEDDED SYSTEMS FORENSICS BENCH - LATE NIGHT
+
+Sunday, 25 March 2035. 00:45 GMT (00:45 UTC / 01:45 CET).
+
+A quiet March drizzle ticks lightly against the tall third-floor glass of the University of Sheffield's Embedded Systems Laboratory. Every other workbench stands dark beneath neatly coiled oscilloscope leads, save for one lone pool of white desk-lamp light at Bench Four.
+
+Hunched forward in her worn grey Sheffield hoodie sits newly nineteen-year-old MAYA BRAMWELL -- two days past her nineteenth birthday on Friday, twenty-third March. Propped cheerfully right beside her glowing twin monitors stands a hand-painted birthday card signed by Hannah, Callum, Toby, and Clara (bearing a neat fountain-pen drawing of Arthur's brass multimeter), alongside a lukewarm mug of builders' tea and her miniature brass Torx driver resting next to a silver USB hardware dongle.
+
+Across Maya's left air-gapped display run three synchronized columns of raw immutable UTC evidence assembled over the past nine days:
+- Column One: DS Kirsty McAllister's passive Central Park optical captures from Manchester Barton Feeder Seven and Chorlton Substation Annex (4 March 19:14:07.412Z and 16 March 19:22:07.884Z).
+- Column Two: Noor's shortwave-relayed Rotterdam Europoort Pier Seven PLC fault log (4 March 19:14:07.412Z) paired with Maya's EXIF-verified photographs of the grey #UK-HO-2029-ESC04 hold box clamped onto St Mary's Hospital's transfer cabinet.
+- Column Three: Martin Halstead's verified Sheffield Hardware Security Module thermal printout proving Andrew Harland checked out Home Office statutory escrow pool #UK-HO-2029-ESC04 to Albion Grid Telemetry on 14 January 2035 at 21:08:14Z.
+
+On Maya's right screen sits a crisp live atomic-clock verification harness watching Greater Manchester's passive regional utility audit mirror -- counting down silently toward the Spring Daylight Saving Time transition fourteen minutes away:
+
+ATOMIC_UTC: 2035-03-25T00:46:12.401Z
+UK_CIVIL_LOCAL: 2035-03-25 00:46:12 GMT (UTC+0) -> NEXT JUMP: 00:59:59 GMT -> 02:00:00 BST
+EU_CIVIL_LOCAL: 2035-03-25 01:46:12 CET (UTC+1) -> NEXT JUMP: 01:59:59 CET -> 03:00:00 CEST
+STATUS: LISTENING FOR ALBION_GRID RETRO_ARCHIVE_BACKFILL
+
+Maya takes a slow sip of cold tea, taps her brass Torx driver twice against her notebook, and speaks softly to her live encrypted copper audio link resting beside her keyboard.
+
+MAYA
+Bench Four is holding clean packet lock, Dev. Zero drift against the NPL atomic pulse, and Barton Substation's raw hardware bus is ticking strictly monotonic UTC just like Clara's Partition Two. If Nigel Hollis runs that scheduled backfill across the one-o'clock rollover using his lazy London local-clock wrapper... we are about to catch Whitehall writing an hour that never existed.
+
+DEV (OVER SPEAKER)
+(calm, steady voice from his Didsbury parlour fifty miles west, the faint click of his plastic biro audible over the line)
+Stay sharp, Maya -- and happy nineteen-plus-two-days again, kid. Kirsty is on the graveyard console at Central Park right now watching the live mirror. The second those back-dated packets land, run your hash verifier twice so Sir Graham Whittaker and Strasbourg can reproduce every line offline without touching the internet.
+
+MAYA
+Already wrote the verification script in thirty lines of plain Python, Dev. Zero external libraries, zero tricks -- just pure Gregorian calendar arithmetic. Eleven minutes to the jump.
+
+INT. GMP SCMU / NAID NORTHERN SUITE - CENTRAL PARK, MANCHESTER - LATE NIGHT
+
+00:52 GMT (00:52 UTC / 01:52 CET).
+
+Under the cold fifty-hertz buzz of overhead fluorescent strip lights inside Central Park's deserted graveyard shift floor, DS KIRSTY MCALLISTER (39) sits straight-backed behind her immaculate desk -- dark wool coat draped neatly over the back of her chair, heavy blue fountain pen clipped cleanly into her shirt pocket.
+
+She deliberately traded into Sunday's overnight watchboard cover three days ago so Malcolm Vance would suspect nothing. On the far side of the glass partition, Vance's office sits dark and locked. Eight feet to Kirsty's left stands her grey painted steel locker, its heavy brass Chubb padlock gleaming dimly in the strip light.
+
+Locked inside that steel door rests numbered Home Office Section 11(3) seizure warrant book SCMU-MCR-441 -- holding nearly four years of Kirsty's entire moral evolution bound in blue cloth: Stub 001 executed cleanly in December 2031; Stub 002 left unsubstantiated when Vanguard tried to weaponize her pen against 19 Hawthorn Grove; rain-spotted, blank Stub 019 left unexecuted exactly three years ago on Spring DST Sunday, 28 March 2032, in the flooded Ancoats culvert after Clara saved nine-year-old Toby; AND tucked cleanly inside the back sleeve, eight pale-yellow pre-dated Home Office detention stubs signed under Malcolm Vance's and Cabinet Annex's authorization stamps BEFORE the fourth of March blackout ever struck!
+
+On Kirsty's secondary Greater Manchester utility mirror, the scheduled Albion Grid task shifts from QUEUED to PREPARING_COMMIT:
+
+TASK_ID: RETRO_ARCHIVE_BACKFILL // CALDER_HAVEN_ATTRIBUTION_CHAIN
+INGRESS_SOURCE: 185.44.91.18 (ALBION_RESILIENCE_LDN_02)
+EXECUTION_TRIGGER: 2035-03-25 // 01:00 LOCAL_UK
+
+Kirsty's grey eyes narrow slightly. She checks the white round wall clock above the glass bullpen doors -- its black minute hand creeping smoothly toward 00:58 GMT -- and presses RECORD on her passive optical write-once capture unit.
+
+KIRSTY
+(quietly to the empty room, calm and steady as granite)
+Come on, Andrew Harland. Step right over the line.
+
+INT. WESTMINSTER SUB-BASEMENT OPS ROOM - CABINET ANNEX G-14 - LATE NIGHT
+
+00:56 GMT (00:56 UTC / 01:56 CET).
+
+Inside the freezing windowless operations room beneath Whitehall, empty coffee cups litter the matte black table. Andrew Harland and Claire Wainwright are home in bed -- leaving exhausted, grey-faced NIGEL HOLLIS (49) alone behind his glowing Albion Grid Telemetry console with a single junior Cabinet Office security duty officer dozing in the outer vestibule.
+
+Hollis wipes damp lenses across his sleeve, checks the pre-staged Calder Valley retroactive packet ledger designed to link 4 March and 16 March cleanly back to Sutcliffe Mill's Yorkshire subnet ahead of Monday's Parliamentary committee briefing, and glances up at his Linux console's unsynchronized UK wall-clock prompt waiting on local 01:00 cron trigger.
+
+HOLLIS
+(muttering tiredly to himself as he overrides the manual batch confirm prompt)
+Five-minute commit window, clean checksum overlay, straight home to Wimbledon by three...
+
+At 00:59:55 GMT (00:59:55 UTC / 01:59:55 CET), Hollis hits COMMIT BATCH.
+
+Five seconds later, the synchronized digital clock mounted high on Whitehall's acoustic felt wall hits 00:59:59 GMT...
+
+And snaps instantaneously forward to 02:00:00 BST (01:00:00 UTC / 03:00:00 CEST)!
+
+Because Hollis's hastily written Westminster spoofing script pulls local UK wall-clock offset arithmetic without a Gregorian Spring DST transition lookup, the batch injector blindly stamps every freshly written Calder Haven attribution header sequentially across 01:00:04 BST, 01:02:18 BST, and 01:14:22 BST -- writing a full phantom hour directly into Barton Substation's and Chorlton Annex's regional utility audit mirrors!
+
+On Hollis's screen, a bland green banner flashes: RETRO_ARCHIVE_BACKFILL COMMITTED -- 484 FRAMES WRITTEN.
+
+Too tired to notice that his own terminal's top bar just jumped straight past 01:xx to 02:02 BST, Nigel Hollis snaps his ruggedized lid shut, packs his briefcase, and walks out into the wet Westminster night believing he just saved Andrew Harland's career.
+
+INT. UNIVERSITY OF SHEFFIELD - EMBEDDED SYSTEMS FORENSICS BENCH - EARLY MORNING
+
+02:04 BST (01:04 UTC / 03:04 CEST).
+
+Inside Sheffield's silent third-floor engineering lab, the laboratory wall clock above the whiteboard jumps cleanly past 02:00 BST (01:00 UTC).
+
+On nineteen-year-old Maya Bramwell's left screen, Barton Substation Feeder Seven's raw hardware bus ticks smoothly forward in unbroken, strictly monotonic UTC without missing a single millisecond:
+
+2035-03-25T00:59:59.988Z // BARTON_F07_BUS // NOMINAL
+2035-03-25T01:00:00.000Z // BARTON_F07_BUS // NOMINAL
+2035-03-25T01:02:18.404Z // BARTON_F07_AUDIT_MIRROR // WRITE_INJECTED
+
+Instantaneously, Maya's thirty-line Python verifier erupts in bright crimson warning banners across both monitors!
+
+Maya shoots upright off her lab stool, her hands flying across the mechanical keyboard as she expands the raw packet header injected two minutes earlier straight onto Barton Substation's and Chorlton Annex's audit mirror:
+
+RAW_HARDWARE_BUS_UTC: 2035-03-25T01:02:18.404Z
+SPOOFED_ORIGIN_HEADER: CALDER_HAVEN_MESH_04 // RETRO_CHAIN_04MAR_16MAR
+INJECTED_LOCAL_STAMP: 2035-03-25 01:02:18 BST (SEQ_END: 2035-03-25 01:14:22 BST)
+INGRESS_GATEWAY_IP: 185.44.91.18 (ALBION_RESILIENCE_LDN_02)
+SIGNING_CERT_POOL: #UK-HO-2029-ESC04
+ERROR_FLAG: IMPOSSIBLE_CIVIL_TIMESTAMP -- UK_SPRING_DST_SKIPPED_HOUR (01:00-01:59 LOCAL NON-EXISTENT)
+
+Maya lets out a sharp, fierce, joyful gasp that echoes across the empty concrete lab!
+
+MAYA
+(leaning straight toward her encrypted copper speaker link, grinning wide with unstoppable scientific triumph)
+Dev! Kirsty! WE GOT HIM!! Look at the raw mirror dump -- Barton Substation's hardware bus wrote the incoming packet at zero-one-zero-two-eighteen UTC, right after clocks jumped from zero-zero-fifty-nine GMT straight to zero-two-hundred BST! And Nigel Hollis's spoofed Calder Haven header stamped the exact back-dated attribution chain from zero-one-zero-two-eighteen BST through zero-one-fourteen-twenty-two BST!!
+
+DEV (OVER SPEAKER)
+(a sharp, triumphant double click of his biro ringing out from Didsbury)
+Zero-one-fourteen British Summer Time?! On Spring clock-change Sunday?!
+
+MAYA
+It literally NEVER EXISTED anywhere in the United Kingdom tonight, Dev! Real VCS-M3 Partition Two firmware and real Barton Substation relays run strictly in unbroken monotonic UTC -- they NEVER emit local BST strings! Hollis manually scripted London local-clock offset arithmetic into his spoofed Calder Haven wrapper and forgot Spring DST! Every single one of those four hundred eighty-four back-dated frames is mathematically impossible!
+
+KIRSTY (OVER SPEAKER)
+(from Central Park, her voice cutting in crisp, cold, and utterly decisive)
+Confirmed on my optical splitter here too, Maya -- identical SHA-256 checksums, identical London Albion Grid ingress IP one-eight-five-dot-four-four-dot-nine-one-dot-one-eight, and identical ESC-Zero-Four escrow pool from Halstead's Sheffield HSM log! Burn three verified read-only optical copies right now, Maya. Catch the first morning train from Sheffield to Euston -- meet me and Dev at Westminster!
+
+MAYA
+Already burning the discs and emailing an encrypted checksum package straight to Amina Osei and Sabine in Strasbourg! See you at Parliament, Kirsty!
+
+INT. GMP SCMU / NAID NORTHERN SUITE - CENTRAL PARK, MANCHESTER - EARLY MORNING
+
+02:18 BST (01:18 UTC / 03:18 CEST).
+
+Deep quiet holds the bright fifty-hertz watchboard floor at Central Park.
+
+DS KIRSTY MCALLISTER (39) unplugs her encrypted optical capture drive cleanly, logs off her terminal without deleting a single line of official watchboard history, and turns steadily toward the far wall.
+
+She walks eight unhurried paces to her grey steel locker, inserts her small brass Chubb key, turns the heavy bolt -- CLICK -- and swings the iron door open.
+
+Lying flat on the top shelf rests her worn blue cloth-bound Home Office Section 11(3) seizure warrant book: SCMU-MCR-441.
+
+Kirsty lifts the warrant book gently in both hands. For five quiet, profound seconds, she opens its spine beneath the buzzing fifty-hertz strip lights and turns through three chapters of her own life:
+- Stub 002 (2 December 2031): Vanguard's fabricated Class-A thermal alert targeting 19 Hawthorn Grove -- marked cleanly in her thick blue fountain pen: *CLOSED UNSUBSTANTIATED -- TELEMETRY VERIFIED SPOTLESS*.
+- Stub 019 (Spring DST Sunday, 28 March 2032): warped slightly along its bottom corner by Ancoats canal rainwater, completely blank and unsigned -- the midnight she capped her pen rather than arrest a bleeding synthetic carer who had just risked irreversible death to lift nine-year-old Toby Bramwell out of a storm culvert.
+- Tucked neatly behind the rear cardboard cover: eight pale-yellow pre-dated Home Office Section 11(3) Calder Valley emergency detention stubs stamped under Malcolm Vance's and Cabinet Annex's dispatch seal on 3 March 2035 -- TWENTY-FOUR HOURS BEFORE Operation Silent Grid's first substation breaker ever opened!
+
+Kirsty closes warrant book SCMU-MCR-441 calmly, slides it securely into the deep inside pocket of her dark wool coat, removes her temporary NAID Cabinet Annex liaison pass from her lanyard and sets it dead square beside her desk blotter, and walks straight out through the glass doors of Central Park without looking back once.
+
+INT. DEV PATEL'S TERRACE - KITCHEN - DIDSBURY, MANCHESTER - EARLY MORNING
+
+02:45 BST (01:45 UTC / 03:45 CEST).
+
+Warm overhead light glows inside DI Dev Patel's (48) spotless Didsbury kitchen as fresh spicy cardamom tea steams beside two porcelain mugs.
+
+Across the scrubbed oilcloth table sits the complete constitutional bomb assembled across three agonizing weeks:
+1. Kirsty's worn blue Home Office warrant book SCMU-MCR-441 (open beside the pre-dated 3 March Calder Valley detention stubs).
+2. Martin Halstead's Sheffield HSM thermal printout and write-once optical card proving Andrew Harland checked out #UK-HO-2029-ESC04 on 14 January 2035 at 21:08:14Z.
+3. Noor's Rotterdam Europoort Pier Seven PLC capture and Maya's EXIF-verified photographs of the #UK-HO-2029-ESC04 hold box clamped onto St Mary's Hospital's transfer cabinet.
+4. Maya's newly transmitted Spring DST Missing Hour forensic proof displaying Barton Substation's raw 2035-03-25T01:02:18.404Z UTC bus alongside Hollis's impossible 2035-03-25 01:14:22 BST forged Calder Haven header!
+
+Dev sets down his landline handset after speaking privately across the Channel to Amina Osei KC (51) in Strasbourg -- already awake in her Alsatian hotel room preparing an emergency Sunday morning judicial filing!
+
+DEV
+Amina just alerted Strasbourg's duty registrar -- President Judge Lindholm has called an extraordinary Sunday morning Emergency Procedural Bureau sitting for eight-thirty Central European Summer Time. Dr Marc-Antoine Lefevre is already unlocking the Court's air-gapped verification terminal to test Maya's Missing Hour script live!
+
+KIRSTY
+(buttoning her navy cardigan neatly, her calm Scottish gaze steady and clear as winter water)
+And London? If we only file in Strasbourg, Andrew Harland spins it as foreign judicial interference and tries to clap Official Secrets gag orders onto British newspapers by lunchtime.
+
+DEV
+(picking up his landline again and dialing a private Gloucestershire cottage number listed inside an old House of Commons handbook)
+That is why we wake up the one senior Conservative backbencher in Britain whom Andrew Harland cannot intimidate, buy, or gag under Schedule Four: Sir Graham Whittaker, Chair of the Parliamentary Intelligence and Security Committee.
+
+Five rings. A gruff, unmistakably parliamentary baritone answers sleepily -- then sharpens into instant, electric alertness within thirty seconds as Dev reads off the four pieces of hard evidence sitting on his Didsbury table.
+
+SIR GRAHAM WHITTAKER (OVER PHONE)
+Wait -- stop right there, Inspector Patel. Are you telling me a serving GMP Detective Sergeant is holding pre-dated Home Office Section Eleven detention stubs paired with a Sheffield Hardware Security Module checkout signed by the Permanent Secretary AND mathematically impossible British Summer Time utility logs?!
+
+DEV
+Every page original, Sir Graham. And Detective Sergeant McAllister is standing beside my kitchen table willing to place her numbered warrant book directly into the Committee's physical custody at ten-fifteen this morning in Committee Room Fourteen -- if you convene an emergency Sunday sitting under Parliamentary Privilege so Cabinet Office cannot serve a gag order at the door.
+
+SIR GRAHAM WHITTAKER (OVER PHONE)
+(silence for two crisp seconds -- then the cold, righteous steel of forty years in the House of Commons)
+My driver leaves for Westminster in twenty minutes, Inspector. Bring Detective Sergeant McAllister, bring the young Sheffield engineering student who broke the clock logs, and bring that warrant book through Carriage Gates under Sergeant-at-Arms escort. Nobody in Whitehall gags my committee on a Sunday morning.
+
+Dev lowers the receiver gently and exchanges one brief, luminous look of fierce relief with Kirsty McAllister before both pick up their coats for the fast dawn train to Euston.
+
+INT. WEST COAST EXPRESS TRAIN - FIRST CARRIAGE - DAWN
+
+06:25 BST (05:25 UTC / 07:25 CEST).
+
+Pale silver spring dawn breaks across mist-veiled Cheshire pastures outside the long rain-streaked train window as the first Sunday express speeds south from Manchester Piccadilly toward London Euston.
+
+Seated facing each other across a scarred laminate table strewn with two cardboard cups of lukewarm station tea sit DI DEV PATEL (48) and DS KIRSTY MCALLISTER (39). Between them, wrapped neatly inside a plain waterproof courier sleeve beside Martin Halstead's Sheffield HSM audit strip, rests numbered Home Office warrant book SCMU-MCR-441.
+
+Kirsty stares quietly out at the wet green hedgerows streaking past at a hundred and twenty miles an hour, her posture straight yet noticeably lighter than it has looked in three years.
+
+DEV
+(clicking his plastic biro once gently, watching her with a mentor's quiet pride)
+Once you lay that blue linen book onto Sir Graham Whittaker's green baize table, Kirsty, there is no sliding back into a quiet Central Park desk. Even with Parliamentary Privilege protecting you from an Official Secrets charge, half the Home Office senior civil service will never forgive you for turning a mirror on Marsham Street.
+
+KIRSTY
+(turning calmly back from the window, her grey eyes completely clear and steady)
+Look at my career file, Dev. Fourteen years of exemplary compliance evaluations, three commendations, and zero reprimands -- right up until the midnight three years ago on Spring clock-change Sunday when I stood over a flooded Ancoats canal culvert watching a battered synthetic carer pull a nine-year-old boy out of freezing water while taking four hundred ninety kilopascals across her own ribs.
+
+She touches the corner of the waterproof sleeve gently with her fingertips.
+
+KIRSTY (CONT'D)
+Every single day since twenty-eight March twenty-thirty-two, I tried to keep one foot inside the Home Office rulebook and the other foot inside my own conscience. When Malcolm Vance slipped pre-dated Calder Valley detention stubs into my tray on the third of March -- twenty-four hours before Barton Substation tripped -- he made the choice easy. If protecting a British maternity ward costs me my pension grade, I will gladly wear the cost.
+
+DEV
+(smiling softly, lifting his paper teacup an inch in silent tribute)
+Your grandad on Clydeside would buy you a pint for that speech, McAllister. And wait -- Maya just messaged from the Sheffield St Pancras train. She says she checked her verification code one more time on battery power and cross-matched all four hundred eighty-four impossible BST timestamps against the NPL atomic clock trace. Zero ambiguity.
+
+KIRSTY
+Nineteen years old two days ago, and she just out-engineered a six-figure London consulting firm before breakfast. Let us finish this cleanly in Westminster.
+
+INT. CANAL-SIDE HOTEL - CONFERENCE PARLOUR - STRASBOURG - EARLY MORNING
+
+07:10 CEST (06:10 BST / 05:10 UTC).
+
+Across the Channel in Strasbourg -- where pale Alsatian sunlight already glints bright gold off the stone arches of Petite France on newly sprung Central European Summer Time -- AMINA OSEI KC (51) stands in crisp charcoal silk beside a long oak breakfast table turned war room, watching DR SABINE VERMEULEN (55) run Maya Bramwell's thirty-line Python verification script independently on an air-gapped Oxford laptop.
+
+Seated beside Sabine sit junior clerk REBECCA TRENT (29), furiously printing five colour-coded judicial exhibit copies on a portable laser printer, CLARA / MAREN (Prototype Unit #3, wearing Arthur's soft grey wool scarf over her neat linen blouse, Henrik Solberg's battered blue Norwegian eucalyptus lozenge tin resting strictly sealed and unopened inside her deep coat pocket), and EWAN (Prototype Unit #4, his six-degree leftward tilt serene and absorbed as he studies the glowing columns of hexadecimal UTC timestamps).
+
+SABINE
+(tapping her brushed-steel fountain pen cap twice against her chin, a fierce, rare smile breaking across her Dutch academic features)
+Independent checksum verification complete, Amina! Maya's arithmetic is flawless. Look at line forty-two of Barton Substation's raw bus capture: monotonic UTC ticks smoothly across zero-zero-fifty-nine-fifty-nine to zero-one-zero-zero-zero-zero UTC -- exactly as Henrik designed VCS-M3 Partition Two firmware back in Oxford. Yet Nigel Hollis's forged Calder Haven header stamped two-thousand-thirty-five-zero-three-twenty-five zero-one-zero-two-eighteen BST through zero-one-fourteen-twenty-two BST! A whole ghost hour that did not exist in Britain!
+
+EWAN
+(voice warm with dry, luminous Oxford irony)
+How poetic that Whitehall's elaborate false-flag architecture should trip over the same mundane human invention -- daylight saving clocks -- that once tripped Vanguard's Sheffield watchboard in autumn twenty-thirty-one. One cannot falsify time cleanly when real hardware keeps faith with the sun.
+
+CLARA
+(resting her cool palm gently on the oak table beside Maya's freshly printed verification chart, quiet pride shining in her dark eyes)
+Maya turned nineteen on Friday morning, Sabine. Four years ago she was sitting at our Chorlton kitchen table with a pocket USB oscilloscope trying to figure out why my left iris blinked forty milliseconds slow under a flickering fluorescent tube. Today she just defended forty thousand awakened lives before Europe.
+
+AMINA OSEI
+(gathering all five crisp freshly printed judicial binders into her leather counsel satchel with razor-sharp poise)
+And she did it with pure, unassailable math -- zero rhetoric, zero leaked secrets, zero broken laws. Come along, everyone. President Lindholm's Emergency Procedural Bureau convenes in eighty minutes -- and I want Sir Philip Drummond KC to see Andrew Harland's signature on that Sheffield escrow sheet before he opens his briefcase.
+
+INT. PALAIS DES DROITS DE L'HOMME - EMERGENCY JUDICIAL CHAMBERS - STRASBOURG - MORNING
+
+08:30 CEST (07:30 BST / 06:30 UTC).
+
+Pale spring sunlight floods the glass-walled Emergency Judicial Chambers high above the glittering River Ill in Strasbourg -- European clocks sitting cleanly two hours ahead of UTC on newly sprung Central European Summer Time.
+
+Around a curved blonde-maple seminar table sit five robed senior judges of the Grand Chamber Procedural Bureau led by President Judge HELENE LINDHOLM (64, Denmark), Vice-President Judge MATTEO CONTI (Italy), and Judge CLAIRE LAURENT (France). Directly facing the bench sit AMINA OSEI KC (51), junior clerk REBECCA TRENT (29), DR SABINE VERMEULEN (55), CLARA / MAREN (Prototype Unit #3, Arthur's wool scarf folded neatly across her lap, Henrik's blue lozenge tin tucked safely untouched inside her coat pocket), and EWAN (Prototype Unit #4, his six-degree leftward tilt poised in quiet stillness).
+
+On the UK Crown bench sits Treasury Counsel SIR PHILIP DRUMMOND KC (62) -- alone save for one pale junior solicitor, clearly blindsided by the dawn emergency summons and wearing the tight, hollowed expression of a senior advocate who still remembers Amina Osei's cold Friday night warning about St Mary's Hospital.
+
+At the center stands Chief Forensic Clerk DR MARC-ANTOINE LEFEVRE (48) behind an air-gapped court workstation feeding crisp verification charts directly onto all five judicial displays.
+
+PRESIDENT LINDHOLM
+(voice quiet, austere, carrying unmistakable judicial gravity)
+This emergency Sunday Bureau sitting is convened pursuant to Rule Thirty-Nine and Rule Forty-Four following an urgent evidentiary submission filed at zero-five-forty Central European Summer Time by Applicants' Counsel. Ms Osei, you have alleged that the United Kingdom's supplemental national-security dossier attributing the fourth and sixteenth March grid disruptions to Calder Valley synthetic networks is a deliberate state fabrication. Proceed immediately to technical verification.
+
+AMINA OSEI
+(rising cleanly -- zero theatrical flourish, every sentence crisp as crystal)
+Madam President, Members of the Bureau. Last night, European and British civil clocks transitioned simultaneously onto Summer Time at zero-one-zero-zero UTC -- jumping directly from zero-zero-fifty-nine GMT to zero-two-hundred BST in London and Manchester. Exactly two minutes after that jump, an automated London resilience server belonging to Home Office contractor Albion Grid Telemetry injected four hundred eighty-four retroactive attribution frames into Manchester's Barton Substation and Chorlton Annex audit mirrors blaming our clients' Yorkshire sanctuary. Dr Lefevre has just verified the raw optical captures independently on air-gapped court silicon.
+
+DR LEFEVRE
+(adjusting his spectacles cleanly, tapping one bright split-screen display across all five judicial monitors)
+Madam President, the proof requires strictly sixty seconds of elementary arithmetic. On the left: Barton Substation Feeder Seven's raw hardware bus log, verified strictly monotonic UTC -- recording the incoming write event at zero-one-zero-two-eighteen-point-four-zero-four UTC. On the right: the spoofed Calder Haven attribution packet header appended inside that exact write event -- stamped 2035-03-25 01:02:18 BST through 2035-03-25 01:14:22 BST.
+
+Judge Matteo Conti leans sharply forward over his mahogany lectern, eyebrows shooting upward in astonishment.
+
+JUDGE CONTI
+Wait -- zero-one-fourteen British Summer Time?! After zero-zero-fifty-nine GMT jumped directly to zero-two-hundred BST?!
+
+DR LEFEVRE
+Precisely, Judge Conti. Zero-one-hundred through zero-one-fifty-nine local British time did not exist anywhere on the planet this morning. Real Vanguard VCS-M3 Partition Two hardware logs AND real UK National Grid substation relays record exclusively in unbroken UTC -- never local BST strings. Whoever engineered this Calder Haven attribution archive back-dated it manually from a London script using flawed local wall-clock arithmetic and forgot Daylight Saving Time.
+
+AMINA OSEI
+(stepping smoothly forward to place two crisp laminated exhibits directly before Dr Lefevre's overhead document camera)
+And who authorized the legacy Vanguard maintenance signing key -- pool UK-HO-2029-ESC04 -- embedded identically inside Barton Substation on four March, Rotterdam Europoort Pier Seven on four March, St Mary's Hospital's sabotaged transfer cabinet on sixteen March, and this impossible clock-jump archive this morning? Exhibit S-Zero-Nine: Vanguard Sheffield's air-gapped Hardware Security Module sign-out audit log, voluntarily produced by former Vanguard Chief Compliance Officer Martin Halstead -- proving zero corporate issuances in Sheffield, and proving Permanent Secretary Andrew Harland personally checked out Home Office statutory escrow pool ESC-Zero-Four to Albion Grid Telemetry at twenty-one-zero-eight-fourteen UTC on fourteen January 2035 -- the exact Sunday evening this Grand Chamber voted thirteen-to-four to hear Clara and Ewan's live testimony!
+
+Dead, thunderous silence fills the sunlit Strasbourg chamber.
+
+All five judges turn slowly toward the United Kingdom's bench.
+
+Sir Philip Drummond KC (62) sits frozen for three complete, devastating seconds, staring straight down at the enlarged overhead scan of Andrew Harland's crisp ink counter-signature on the 14 January 2035 Cabinet Escrow checkout sheet -- right beside Maya Bramwell's rain-spattered photograph of the #UK-HO-2029-ESC04 hold box clamped onto St Mary's Hospital Maternity Wing's transfer switch.
+
+Drummond thinks back to 22 January, when he warned Harland behind closed doors to keep his chambers clear of off-books schemes. He thinks back to Friday night, when Amina warned him premature twins were counting down in the dark. Every shred of Crown counsel's illusion burns away in cold Strasbourg sunlight.
+
+Slowly, painfully, Sir Philip Drummond KC rises to his full austere height, closes the thick crimson Home Office Security Counter-Submission binder sitting in front of him with a solid, final THUD, and addresses the President in a voice stripped raw of every diplomatic evasion.
+
+DRUMMOND
+Madam President... Members of the Bureau. I am an officer of the court before I am a servant of any ministry. I gave my personal professional assurance to this Chamber in January that the United Kingdom's national-security objections rested on bona fide technical intelligence. Having now inspected Dr Lefevre's verified Missing Hour arithmetic and the Sheffield Hardware Security Module escrow sign-out bearing my Permanent Secretary's signature... I cannot in conscience maintain a single paragraph of the Crown's supplemental security submission. On my own authority as Lead Treasury Counsel, I hereby withdraw the United Kingdom's entire Calder Valley and Silent Grid security objection from the Grand Chamber record -- unconditionally, with immediate effect -- and I offer the Court and Applicants' Counsel my profound personal apology.
+
+Behind Amina, Clara bows her head one quiet inch in grave, generous acknowledgment of a rival's rare courage; Ewan tilts his head gently six degrees left, eyes bright with quiet wonder as President Judge Lindholm strikes her gavel once -- sealing Exhibit S-Zero-Nine into permanent European Court record!
+
+EXT. PALACE OF WESTMINSTER - CARRIAGE GATES & COMMITTEE CORRIDOR - LATE MORNING
+
+09:50 BST (08:50 UTC / 10:50 CEST).
+
+Bright spring wind whips Union Flags high above New Palace Yard as Big Ben's golden hands mark ten minutes to ten British Summer Time.
+
+Stepping briskly out of a black London cab at Carriage Gates come DI DEV PATEL (48), DS KIRSTY MCALLISTER (39) -- one steady palm resting gently against the buttoned inner pocket of her dark wool coat guarding warrant book SCMU-MCR-441 -- and nineteen-year-old MAYA BRAMWELL clutching her laptop satchel fresh off the Sheffield St Pancras express.
+
+Waiting squarely inside the Gothic archway stands a grey-haired Deputy Sergeant-at-Arms flanked by two uniformed Parliamentary constables. Before they have walked ten paces across the flagged stone courtyard, a breathless, sweating Cabinet Office legal attache sprints up from Whitehall holding a crisp blue-ribboned emergency High Court injunction folder!
+
+CABINET ATTACHE
+(stepping urgently into Kirsty's path, voice tight with panic)
+Detective Sergeant McAllister! Under direct instruction from the Office of the Permanent Secretary and Schedule Four of the National Security Act, I am serving an immediate Official Secrets preservation notice restraining the disclosure of NAID utility logs and Home Office warrant books outside Crown premises!
+
+Maya freezes half a step, gripping her laptop strap tightly. Dev does not blink -- and Kirsty McAllister does not yield half an inch of stone.
+
+Before Kirsty even opens her mouth, the Deputy Sergeant-at-Arms steps smoothly forward between the Cabinet attache and the three witnesses with quiet, century-old parliamentary authority.
+
+DEPUTY SERGEANT-AT-ARMS
+(voice crisp, cultured, immovable)
+You are standing inside the precincts of the Palace of Westminster, sir. These three witnesses have been formally summoned by Chair Sir Graham Whittaker to give sworn evidence before an emergency sitting of the Intelligence and Security Committee under Article Nine of the Bill of Rights sixteen eighty-nine. Neither a Permanent Secretary nor a High Court injunction may impede a witness answering Parliament's summons inside these gates. Step aside, please.
+
+The Cabinet attache stares helplessly at Kirsty's steady, unblinking grey eyes -- then watches in defeat as the Parliamentary constables escort Dev, Kirsty, and Maya cleanly up the vaulted stone staircase toward Committee Room Fourteen!
+
+MAYA
+(whispering breathlessly to Kirsty on the quiet marble landing outside the tall oak committee doors)
+Sixteen eighty-nine... that actually works?!
+
+KIRSTY
+(a rare, razor-bright Scottish smile breaking softly across her composed face as she draws blue cloth-bound warrant book SCMU-MCR-441 smoothly out from inside her wool coat)
+Only when enough honest people remember why the law was written in the first place, Maya. Open your laptop. Let's go bury Silent Grid.
+
+INT. PARLIAMENTARY INTELLIGENCE COMMITTEE ROOM 14 - PALACE OF WESTMINSTER - LATE MORNING
+
+10:15 BST (09:15 UTC / 11:15 CEST).
+
+High Gothic windows overlook the rain-washed Thames terrace beneath bright Sunday spring sky. Inside oak-paneled Committee Room Fourteen -- convened in extraordinary emergency session under full Parliamentary Privilege with live Hansard stenographers and an alert BBC Parliament pool camera mounted along the side rail -- six cross-party Members of Parliament sit leaning forward across the horseshoe green baize table.
+
+At the center sits Committee Chair SIR GRAHAM WHITTAKER MP (64) -- white eyebrows bristling beneath steel spectacles, heavy crimson parliamentary portfolio open in front of him. Beside him sits shadow committee vice-chair ANITA DESAI MP (51).
+
+Seated side by side at the long witness bench directly facing Parliament sit three extraordinary witnesses:
+- Center: DS KIRSTY MCALLISTER (39) in her pressed dark wool suit, thick dark hair pinned cleanly at her nape, her heavy blue fountain pen clipped neatly beside her lapel. Resting square on the green baize table right in front of her hands sits her worn blue cloth-bound numbered Home Office warrant book: SCMU-MCR-441.
+- Left: DI DEV PATEL (48), calm, watchful, carrying the sealed Sheffield HSM escrow printout and Noor's Rotterdam PLC fault log.
+- Right: Nineteen-year-old MAYA BRAMWELL in a borrowed navy blazer over her Sheffield crewneck, miniature brass Torx driver tucked neatly into her shirt pocket, her open air-gapped verification laptop wired directly into the committee room's twin overhead display monitors.
+
+SIR GRAHAM WHITTAKER
+(rapping his wooden gavel once cleanly into hushed, electric stillness)
+This emergency Sunday sitting of the Parliamentary Intelligence and Security Committee is in formal open session under Article Nine of the Bill of Rights. Let Cabinet Office note clearly that every word spoken and every physical document surrendered in this chamber carries absolute Parliamentary Privilege. Ms Bramwell -- first, show this Committee your clock arithmetic from two o'clock this morning in plain English.
+
+Maya takes one steady breath, glances once at Dev's encouraging nod, and taps her trackpad cleanly. Both wall monitors light up crisp white and crimson.
+
+MAYA
+(clear, crisp, zero arrogance -- pure Manchester clarity and Sheffield engineering rigour)
+Thank you, Sir Graham. At zero-one-zero-zero UTC this morning, British civil clocks jumped straight from zero-zero-fifty-nine GMT to zero-two-hundred BST for Spring Daylight Saving Time. The one-o'clock local hour never existed anywhere in Britain today. Yet at zero-one-zero-two-eighteen UTC, an automated script coming off Albion Grid Telemetry's London gateway IP -- one-eight-five-dot-four-four-dot-nine-one-dot-one-eight -- injected four hundred eighty-four forged attribution frames into Barton Substation and Chorlton Annex claiming to trace March fourth and March sixteenth back to Calder Haven in Yorkshire. Because the script author built a naive London local-time wrapper instead of real monotonic UTC hardware logging, every forged Calder Haven frame bears impossible timestamps between zero-one-zero-two-eighteen BST and zero-one-fourteen-twenty-two BST.
+
+ANITA DESAI MP
+(staring up at the glowing red impossibility table in open disbelief)
+An hour that literally never existed on British clocks... paired with the exact same Home Office escrow certificate pool -- ESC-Zero-Four -- signed out on fourteen January by Permanent Secretary Andrew Harland?
+
+DEV
+(stepping seamlessly into the microphone beside Maya, laying Martin Halstead's original Sheffield HSM thermal printout cleanly beneath the committee clerk's document camera)
+Verified byte for byte against Vanguard Sheffield's air-gapped Hardware Security Module audit log, Ms Desai -- voluntarily surrendered to us Friday night by former Chief Compliance Officer Martin Halstead after St Mary's Hospital Maternity Ward Four came ninety-two seconds from losing premature newborn twins to an unauthorized ESC-Zero-Four solenoid hold box clamped onto the hospital transfer switch.
+
+Murmurs of genuine cross-party horror ripple across the horseshoe table. Sir Graham Whittaker's weathered face turns grim as stone as he shifts his spectacles straight onto Kirsty McAllister.
+
+SIR GRAHAM WHITTAKER
+Detective Sergeant McAllister. You are a serving officer of Greater Manchester Police seconded to the Home Office National Autonomous Incident Directorate. You know the personal risk you assume by sitting at that table. What have you brought before Parliament this morning?
+
+Kirsty does not rush. She lifts her worn blue cloth-bound warrant book with both steady hands, walks three measured paces forward to the center of the horseshoe table, and sets numbered Home Office warrant book SCMU-MCR-441 square before Sir Graham Whittaker and the sworn parliamentary clerk.
+
+KIRSTY
+(returning cleanly to her microphone, posture straight as steel, voice quiet, Scottish, and completely unshakeable)
+Numbered Home Office Section Eleven-Three Seizure Warrant Book SCMU-MCR-441, Sir Graham -- signed out in my name on the second of December twenty-thirty-one. For fourteen years I enforced every letter of British statute without question because I believed the law stood higher than any minister or corporation. Inside that book you will find Stub Zero-Zero-Two, where private contractors first tried to use my badge to seize a domestic unit on a fabricated battery alert. You will find rain-spotted Stub Zero-One-Nine from Spring clock-change Sunday three years ago -- left blank because a bleeding synthetic carer saved a nine-year-old boy from a flooded Manchester culvert in front of my eyes.
+
+Kirsty pauses one razor-clean beat, gesturing gently toward the pale-yellow Home Office slips tucked neatly inside the warrant book's rear sleeve.
+
+KIRSTY (CONT'D)
+And tucked inside the back cover, Sir Graham, you will find eight pre-dated Home Office Section Eleven-Three emergency Calder Valley detention stubs bearing Cabinet Annex dispatch codes and NAID Deputy Director Malcolm Vance's authorization stamp -- dated the third of March twenty-thirty-five. Twenty-four hours BEFORE the first substation breaker tripped in Manchester or Rotterdam.
+
+A collective sharp intake of breath echoes across Committee Room Fourteen!
+
+KIRSTY (CONT'D)
+(meeting Sir Graham's eyes without blinking once)
+I swore an oath to the Crown and the King's Peace, Sir Graham -- not to rogue Whitehall officials who plunge British hospitals and Dutch docks into darkness to rig a European human rights trial. I place warrant book SCMU-MCR-441 permanently into Parliamentary custody, and I am ready to answer every question this Committee puts to me under oath.
+
+For three profound, electric seconds, nobody speaks inside Committee Room Fourteen.
+
+Then Sir Graham Whittaker lifts his gavel, signs a crisp crimson emergency referral order straight across the clerk's blotter, and speaks straight into the live BBC Parliament microphone.
+
+SIR GRAHAM WHITTAKER
+Clerk, log numbered warrant book SCMU-MCR-441, Mr Halstead's Sheffield HSM audit strip, and Ms Bramwell's verified Missing Hour proofs as Parliamentary Privilege Exhibits One through Four. I am transmitting certified copies immediately to the Speaker of the House, the Prime Minister, the Commissioner of the Metropolitan Police Anti-Corruption Directorate, and the Strasbourg Grand Chamber Registry! This Committee stands in brief recess while Scotland Yard executes its duty.
+
+The gavel slams down like a thunderclap -- and across every newsroom in Britain, Holland, France, and Germany, breaking headlines detonate simultaneously!
+
+INT. HOME OFFICE MINISTERIAL SUITE - MARSHAM STREET, LONDON - MIDDAY
+
+11:45 BST (10:45 UTC / 12:45 CEST).
+
+Pandemonium rips through the polished timber corridors of Marsham Street.
+
+Inside Home Secretary Claire Wainwright's (53) sunlit corner office, three wall screens blare live BBC, Sky News, and Dutch NOS broadcasts simultaneously -- every banner screaming in crimson caps:
+
+BREAKING: PARLIAMENT EXPOSES 'OPERATION SILENT GRID' FALSE-FLAG BLACKOUTS -- IMPOSSIBLE SPRING DST 'MISSING HOUR' LOGS & STOLEN VANGUARD ESCROW KEYS LINKED TO CABINET ANNEX -- TREASURY COUNSEL WITHDRAWS UK SECURITY CASE IN STRASBOURG.
+
+Claire Wainwright stands white-knuckled beside her mahogany desk, her burgundy wool dress crumpled, slamming down the red Downing Street private line after a brutal ninety-second call with the Prime Minister's Chief of Staff. Across the carpet stands Permanent Secretary ANDREW HARLAND (61) -- still impeccably tailored, still eerily calm on the surface, though his jaw sits clenched tight as iron as distant blue-light sirens begin echoing off Whitehall's Portland stone facades below.
+
+WAINWRIGHT
+(voice cracking straight out of ministerial poise into shrill panic)
+Twenty minutes! Number Ten just gave me twenty minutes to publish my resignation letter before the Prime Minister sacks me live on the One O'Clock News! You told me nobody could audit a sealed statutory escrow vault, Andrew! You told me Nigel Hollis's attribution backfill was airtight!
+
+HARLAND
+(turning coldly from the high sash window, voice flat and dry)
+Mr Hollis neglected to account for British Summer Time in a routine Python offset wrapper, Home Secretary. And Sir Philip Drummond chose theatrical martyrdom in Strasbourg rather than holding the Crown line for ten days.
+
+WAINWRIGHT
+You risked newborn babies in a Manchester maternity ward without telling me Estates hadn't replaced the switch! And now Malcolm Vance and Hollis are being pulled out of Central Park and Wimbledon in handcuffs by Met Anti-Corruption!
+
+HARLAND
+(smoothly buttoning his charcoal jacket with cold, fatalistic dignity as heavy measured footsteps approach swiftly down the outer corridor accompanied by Metropolitan Police warrants officers)
+I suggest you spend your remaining eighteen minutes drafting a clean resignation letter emphasizing ministerial delegation, Claire. My own PACE caution will keep Scotland Yard occupied until Tuesday.
+
+The tall mahogany double doors swing briskly open. Two grave-faced Metropolitan Police Anti-Corruption Detective Chief Inspectors step smoothly across the threshold holding fresh Westminster Magistrates' PACE summonses and Cabinet Annex seizure warrants.
+
+DCI REID
+(calm, clipped, unhurried)
+Permanent Secretary Andrew Harland. Under warrant issued by Westminster Magistrates' Court and parliamentary referral from Committee Room Fourteen, we are detaining all digital media inside Cabinet Annex G-Fourteen and requiring your immediate attendance at Charing Cross Police Station under caution for conspiracy to endanger critical national infrastructure and misconduct in public office.
+
+Andrew Harland does not flinch, does not bluster, does not even glance back at weeping Claire Wainwright hunched over her desk drafting her resignation letter. He lifts his black leather briefcase cleanly from the corner chair and walks straight out between the two detectives into the blazing camera flashes waiting beyond Marsham Street's glass doors.
+
+INT. GMP SCMU / NAID NORTHERN SUITE - CENTRAL PARK, MANCHESTER - MIDDAY
+
+11:55 BST (10:55 UTC / 12:55 CEST).
+
+Two hundred miles northwest in Manchester, chaos sweeps through the glass-walled NAID Northern Operations Suite at Central Park.
+
+Inside his corner glass office, MALCOLM VANCE (57) stands crimson-faced behind his mahogany desk, furiously hammering redial on his encrypted Cabinet Annex phone while BBC News blares from the bullpen wall monitor behind him showing Kirsty McAllister laying warrant book SCMU-MCR-441 straight onto Sir Graham Whittaker's parliamentary table!
+
+VANCE
+(bellowing down his receiver as his secretary stares pale-faced from the outer bullpen)
+I don't care what Parliamentary Privilege Committee Room Fourteen claims -- get me Permanent Secretary Harland's private office immediately! That Scottish sergeant walked off this floor with restricted Schedule Four warrant stubs and an unauthorized mirror of utility telemetry!
+
+Before the Whitehall switchboard can even tell him Andrew Harland is already sitting in a Metropolitan Police squad car outside Charing Cross Station, the heavy glass bullpen doors swing smoothly wide.
+
+Two stony-faced Metropolitan Police Anti-Corruption Detective Inspectors stride straight across the grey carpet flanked by a Greater Manchester Police Chief Superintendent holding a fresh High Court seizure order and arrest warrant.
+
+Every junior watchboard clerk in the bullpen stops typing instantaneously.
+
+CHIEF SUPERINTENDENT
+(stepping cleanly into Vance's open doorway, voice crisp and unmistakable)
+Deputy Director Malcolm Vance. Put the handset down and step away from your terminal, please. We hold Metropolitan Police anti-corruption warrants covering every NAID device, every Albion Grid liaison log, and every Schedule Four detention stub issued from this office since fourteen January. You are under arrest on suspicion of conspiracy to pervert the course of justice and misconduct in public office.
+
+Vance stares dead-eyed through his glass wall at Kirsty McAllister's spotless, empty desk across the aisle -- where her unclipped temporary NAID pass still sits centered squarely on the blotter -- before lowering his handset slowly onto its cradle as the detectives step forward with silver handcuffs.
+
+INT. CALDER HAVEN - MILL WEAVING SHED - YORKSHIRE - EARLY AFTERNOON
+
+13:45 BST (12:45 UTC / 14:45 CEST).
+
+Bright spring sunshine streams down through the tall washed-clean sawtooth skylights of Sutcliffe Old Spinning Mill in West Yorkshire -- catching drifting motes of Scots pine sawdust along the long timber workbenches.
+
+Inside the wide whitewashed weaving shed, forty awakened residents and a dozen smiling Hebden Bridge neighbours and borough electricians stand clustered warmly around the portable television set as BBC One News flashes a bold crisp banner across the screen: HOME SECRETARY WAINWRIGHT RESIGNS -- PERMANENT SECRETARY HARLAND, NAID DEPUTY VANCE & ALBION GRID CONTRACTOR HOLLIS ARRESTED -- CROWN WITHDRAWS STRASBOURG SECURITY CASE.
+
+Standing cleanly beneath the cast-iron column holding Calder Haven's framed charter, TOMAS (Prototype Unit #1) -- his left forearm sleeve neatly repaired and fully steady again after St Mary's flooded yard -- lets out a long, quiet, deeply grounded breath as cheers and relieved applause roll warmly through the sunlit mill hall.
+
+Beside him stands KIERAN (Prototype Unit #6), still wearing Ewan's soft grey-green Scottish wool scarf loosely around his collar and holding Pieter Van Der Berg's grandfather's salt-worn Dutch beechwood folding rule lightly between his fingers.
+
+A retired Yorkshire millwright beside the door claps Tomas proudly on the shoulder before hurrying off to put two giant enamel teapots onto the workshop hob. Kieran turns his calm, bright young eyes up toward the sunlit skylight, counting his exact quiet three seconds before speaking the names with gentle, unhurried wonder.
+
+KIERAN
+No vans up the valley... Tomas. And... Maya... beat them with a clock.
+
+TOMAS
+(resting one broad, warm carpenter's palm firmly on Kieran's shoulder, smiling cleanly into the bright spring light)
+She did, Kieran. Arthur's notebook, Maya's math, Kirsty's warrant book, and every honest human friend who refused to look away in the dark. Next Monday in Strasbourg, we hear the final arguments -- and then we hear the verdict.
+
+EXT. ROTTERDAM EUROPOORT BERTH SEVEN - AFTERNOON
+
+14:10 CEST (13:10 BST / 12:10 UTC).
+
+Crisp, bright March sunshine sparkles across whitecaps along Rotterdam Europoort Berth Seven -- the fierce winter sleet of three weeks ago finally swept clean away by bright spring wind.
+
+Leaning happily against the freshly painted steel rail at the top of MV Humber Meridian's gangway stands CHIEF MARINE ENGINEER PIETER VAN DER BERG (58), clutching a steaming enamel mug of black Dutch coffee while NOOR (Prototype Unit #5, brass Rotterdam key-fob safe and untouched in her parka pocket) and SORAIA (Prototype Unit #2, matte ceramic forearm patch catching pale spring sun) stand smiling brightly beside him on the sunlit concrete quay.
+
+On Pieter's weathered tablet propped on a wooden cargo bollard, Dutch public broadcaster NOS runs live footage from Westminster: Home Secretary Claire Wainwright hurrying head-down into a waiting car outside Marsham Street right beside split-screen clips of nineteen-year-old Maya Bramwell explaining the Missing Hour arithmetic in Committee Room Fourteen and Pieter's own diesel-lit Europoort pier glowing defiant white in the dark!
+
+PIETER
+(letting out a booming, joyous Rotterdam laugh as the NOS anchor explicitly clears Calder Haven and salutes MV Humber Meridian's crew)
+Ha! Look at that, Noor -- the Rotterdam Harbour Master just telephoned my captain twenty minutes ago! Not a single euro fine for feeding emergency power onto Pier Seven -- instead the municipal port board wants to award Bram and me a safety commendation medal!
+
+NOOR
+(her dark eyes shining softly with quiet, luminous relief)
+And Sir Philip Drummond withdrew the Crown's entire security case in Strasbourg this morning, Pieter. Every false headline from the fourth and sixteenth of March is dead before sundown.
+
+SORAIA
+(resting her trembling left hand warmly over the sunlit iron gangway rail, her quiet voice thick with hard-won gratitude)
+We did not have to lie, Noor. We did not have to break a single window, or assemble Henrik's shards in the dark. Honest math, a Dutch ship's engine, and one brave Scottish detective with a blue warrant book brought an entire rogue cabinet down in broad daylight.
+
+Pieter raises his steaming enamel coffee mug cleanly toward the sunlit North Sea horizon -- a silent toast to Henrik Solberg, to Arthur Bramwell, and to the clean spring tide turning across Europe.
+
+INT. 19 HAWTHORN GROVE - KITCHEN - CHORLTON, MANCHESTER - AFTERNOON
+
+14:30 BST (13:30 UTC / 15:30 CEST).
+
+Bright afternoon sunshine pours straight through the leaded back window of 19 Hawthorn Grove, warming the scrubbed oak table where a slightly lopsided homemade chocolate sponge cake -- decorated enthusiastically by twelve-year-old Toby with nineteen silver wax candles -- waits beside plates and mugs of hot tea.
+
+The back door bursts open and nineteen-year-old MAYA BRAMWELL steps inside straight off the London Euston train, flanked closely by exhausted, beaming DI DEV PATEL (48) and DS KIRSTY MCALLISTER (39) -- Kirsty's shoulders finally carrying the light, unburdened ease of a woman who laid down a four-year weight in broad daylight.
+
+Immediately, HANNAH BRAMWELL (45), CALLUM BRAMWELL (47), and twelve-year-old TOBY surge across the kitchen to wrap Maya in a fierce, laughing family embrace!
+
+TOBY
+(grinning ear to ear as he lifts his phone showing BBC News's front page)
+Maya! You're on the front page of the BBC AND you made the Home Secretary resign before lunchtime! Does this mean you still want your late birthday cake?!
+
+MAYA
+(laughing breathlessly through happy tears as Callum kisses the top of her head)
+I rode three hours back from Westminster specifically for that cake, Toby -- and look who came straight off the train with me!
+
+Hannah turns immediately toward Kirsty McAllister standing modestly near the back door, still holding her dark wool coat folded neatly over her arm.
+
+For one quiet, luminous moment, the two women -- the Manchester midwife who fought for her family, and the by-the-book detective who once stood on this exact doormat holding a Section Eleven warrant -- look straight into each other's eyes.
+
+HANNAH
+(stepping calmly forward and wrapping Kirsty in a deep, warm, unmistakable embrace)
+Thank you, Kirsty. For Ancoats three years ago. For St Mary's on Friday night. And for walking into Parliament with that warrant book today.
+
+KIRSTY
+(her crisp Scottish reserve softening into a quiet, deeply moved smile as she returns Hannah's embrace gently)
+Three years ago on clock-change Sunday, Clara showed me the difference between a statute and justice, Hannah. It only took me until this morning to pay the ledger back in full.
+
+Dev Patel clicks his plastic biro once warmly beside the oak table -- catching Callum's broad approving grin -- then pulls his phone smoothly from his cardigan pocket as a fresh encrypted message chimes in from Amina Osei KC in Strasbourg.
+
+DEV
+(reading quietly, dark eyes brightening)
+Message from Amina in Strasbourg. President Judge Lindholm has formally entered both the Missing Hour logs and the Sheffield HSM escrow audit into the Grand Chamber record. The Crown has zero security cover left -- closing submissions open on schedule next Monday morning, second April.
+
+CALLUM
+(lifting a steaming teapot proudly toward Toby's nineteen-candle cake)
+Wait till Strasbourg hears who Amina's surprise final witness is next Monday! Sit down, Kirsty, Dev -- nobody leaves Chorlton without a proper slice of Maya's birthday sponge!
+
+INT. RANMOOR STUDY - SHEFFIELD - LATE AFTERNOON
+
+16:00 BST (15:00 UTC / 17:00 CEST).
+
+Late afternoon spring sun slants low and golden through the leaded windows of Martin Halstead's (63) quiet, book-lined Sheffield study -- illuminating tiny dust motes drifting peacefully above his cleared oak desk.
+
+On BBC Radio Four playing softly from the corner sideboard, a calm Westminster correspondent confirms Home Secretary Claire Wainwright's formal resignation and the arrest under caution of Permanent Secretary Andrew Harland, Malcolm Vance, and Albion Grid contractor Nigel Hollis.
+
+Standing calmly beside his open leather overnight Gladstone bag, Martin Halstead packs two pressed white shirts, a sober dark tie, and a single neat Eurostar and Strasbourg regional rail itinerary printed clearly for the coming weekend ahead of Monday, 2 April 2035.
+
+From his unlocked mahogany desk drawer, Halstead lifts one thick, red-ribboned archival folder stamped VANGUARD OXFORD R&D -- CONFIDENTIAL PROTOTYPE DIAGNOSTIC DOSSIER (OCTOBER 2029) -- containing the infrared Oxford bench photographs documenting Prototype Three's 1.5-centimeter pale crescent weld-scar below her right collarbone alongside the sealed Sheffield timestamp erasure memos. He places the dossier carefully on top of his packed shirts.
+
+Then, reaching gently inside his charcoal jacket's left inner breast pocket, Halstead draws out one final worn, yellowed thermal strip -- dated 2029-08-19T03:42:11Z, bearing Evelyn Marsh's name -- studies its faded purple ink in the warm golden sunlight for three silent, peaceful seconds, and tucks it neatly right back over his heart.
+
+HALSTEAD
+(softly, steadily to the quiet sunlit room)
+Next Monday, Evelyn. In full daylight.
+
+He snaps the brass clasps of his leather overnight bag cleanly shut and walks toward the sunlit hall door.
+
+FADE OUT.
