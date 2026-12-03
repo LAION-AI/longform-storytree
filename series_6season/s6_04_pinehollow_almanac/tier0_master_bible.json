@@ -1,0 +1,2706 @@
+{
+  "series_id": "s6_04_pinehollow_almanac",
+  "title": "The Pinehollow Almanac",
+  "style": "Gravity Falls Style (Sibling Summer-Mystery Comedy-Adventure & Clockwork Folklore)",
+  "rating": "Strict Clean PG Ages 8-12 (zero romance/adult content, wholesome clever mystery-comedy)",
+  "seasons": 6,
+  "episodes_per_season": 10,
+  "target_words_per_episode": 8400,
+  "min_words_per_episode": 7200,
+  "created_at": "2026-12-03T11:23:58.510398+00:00",
+  "logline": "Sent to spend their summers and school breaks helping eccentric Great-Uncle Hal run the Odd-Timber Curiosities Barn in quirky Pinehollow, Oregon, fraternal twins Milo and Nora Merriweather discover a UV-inked field almanac that draws them into a six-season clockwork-folklore puzzle box spanning a secret basement brass orrery, a missing twin great-uncle, an 1889 town founding cover-up, and a fast-talking trickster pocket compass who can only be beaten by the exact literal wording of his own rules.",
+  "tone_and_pg_firewall": {
+    "target_audience": "Ages 8-12 and family co-viewing (Strict Clean PG)",
+    "content_guardrails": [
+      "Zero sexualization, zero adult romance, zero profanity, zero gore or cruel peril.",
+      "Humor stems from sharp sibling banter, tourist-trap absurdity, literal small-town eccentricities, and clever rule-lawyering.",
+      "Every episode blends a standalone quirky folklore puzzle with serialized overarching clues and warm family heart.",
+      "Zero em-dashes (U+2014) and zero en-dashes (U+2013) anywhere in scripts or ledgers; pure clean ASCII punctuation."
+    ]
+  },
+  "setting_and_locations": [
+    {
+      "loc_id": "loc_odd_timber_barn",
+      "name": "The Odd-Timber Curiosities Barn",
+      "address_or_landmark": "414 Cedar-Switchback Road, 1.8 miles east of Town Square",
+      "description": "A towering red-cedar 1909 shingle-mill turned roadside tourist trap run by Great-Uncle Hal. Features a creaky gift shop, quirky bogus exhibits (plus four secretly genuine relics), a twin-bunk attic with a triangular cedar window, the 1954 Penny-Arcade Fortune Cabinet, and a hidden elevator to the Basement Brass Orrery."
+    },
+    {
+      "loc_id": "loc_basement_orrery",
+      "name": "The Basement Brass Orrery Chamber",
+      "address_or_landmark": "40 feet beneath the Odd-Timber Curiosities Barn",
+      "description": "A vaulted basalt-and-timber sub-basement housing Horatio's three-story spinning brass planetary-gear portal, chalkboards of UV equations, and copper resonance coils."
+    },
+    {
+      "loc_id": "loc_town_square",
+      "name": "Pinehollow Town Square & Founder's Statue",
+      "address_or_landmark": "Center of Pinehollow, intersection of Main Cedar St and Mill Ave",
+      "description": "Cobblestone town plaza anchored by the bronze statue of Caleb Vance holding a surveyor's transit, bearing the altered brass plaque 'FOUNDED JUNE 17, 1894', surrounded by Pinehollow Timber Hall, the Sheriff's Precinct, and Cedar Creamery."
+    },
+    {
+      "loc_id": "loc_timber_hall_library",
+      "name": "Pinehollow Timber-Hall Library & Microfiche Room",
+      "address_or_landmark": "12 Main Cedar Street, Pinehollow",
+      "description": "Scented with cedar polish and ginger snaps; presided over by Archivist Evelyn Okafor. Houses municipal deeds, 1894 newspapers, and the brass-locked Catalog Drawer #000 belonging to the Order of the Cedar Key."
+    },
+    {
+      "loc_id": "loc_finch_emporium",
+      "name": "Finch's Wax & Wonder Emporium (and Hardware Annex)",
+      "address_or_landmark": "88 Mill Avenue, Pinehollow",
+      "description": "Uncle Hal's rival tourist attraction run by Bram and Percy Finch, featuring velvet curtains, stage mirrors (including the Atbash-inscribed vanity mirror), and a basement cellar hiding a root-tunnel to the Hollowed Giant Cedar."
+    },
+    {
+      "loc_id": "loc_mirror_cedar_lake",
+      "name": "Mirror-Cedar Lake, Pier #4 & Chester's Houseboat",
+      "address_or_landmark": "2.6 miles north of Town Square",
+      "description": "A glass-still glacial lake at the exact center of the Basalt Crown magnetic ring. Home to Tinker Chester McAllister's cluttered houseboat, submerged 1889 surveyor pilings, Pier #4, and the misty island holding the Borrowed-Time Lighthouse."
+    },
+    {
+      "loc_id": "loc_borrowed_time_lighthouse",
+      "name": "The Borrowed-Time Lighthouse (Mirror-Cedar Island)",
+      "address_or_landmark": "Center island of Mirror-Cedar Lake (0.7 miles from Pier #4)",
+      "description": "An impossible inland stone lighthouse erected in 1889. Its brass Fresnel prism ignites on the Winter Solstice to project golden surveyor bridges across the water."
+    },
+    {
+      "loc_id": "loc_hollowed_giant_cedar",
+      "name": "The Hollowed Giant Cedar & Cartographers' Vault",
+      "address_or_landmark": "3.4 miles northwest along Old Logging Spur 7",
+      "description": "An ancient 600-year-old hollowed western red cedar dripping honey-gold Cedar-Amber crystals. Beneath its roots lies the acoustic-locked Clockwork Cartographers' Vault."
+    },
+    {
+      "loc_id": "loc_old_cedar_switchyard",
+      "name": "Old Cedar Logging Switchyard & Horatio's 1994 Workshop",
+      "address_or_landmark": "2.1 miles south of the Barn along rusted rail tracks",
+      "description": "Overgrown 1920s timber rail yard where Horatio built a secret steel-shuttered field shack inside an abandoned caboose."
+    },
+    {
+      "loc_id": "loc_basalt_crown_spires",
+      "name": "The Six Basalt Crown Anchor Spires",
+      "address_or_landmark": "Hexagonal ridge perimeter, 4.7-mile radius around Mirror-Cedar Lake",
+      "description": "Six towering iron-basalt crags topped with camouflaged 1889 brass tuning-caps marked as magnetic dead-zones on Kenji Takahashi's forestry wall map."
+    },
+    {
+      "loc_id": "loc_sheriff_precinct",
+      "name": "Pinehollow Sheriff's Precinct",
+      "address_or_landmark": "18 Main Cedar Street, across from Town Square",
+      "description": "Cozy wood-paneled sheriff station with Sheriff Gus's megaphone rack and Deputy Marisol Vega's secret back-room corkboard of Unexplained Pinehollow Incidents."
+    },
+    {
+      "loc_id": "loc_pinehollow_fairgrounds",
+      "name": "Pinehollow Cedar Fairgrounds & Meadow",
+      "address_or_landmark": "1.2 miles west of Town Square off Timberline Spur 19",
+      "description": "Grassy valley meadow hosting the Fourth of July Cedar Fair, Lumberjack Games, Autumn Swap-Meet, and in S5 the Wayfinder's pop-up 1889 Clockwork Carousel."
+    }
+  ],
+  "world_rules": [
+    {
+      "rule_id": "R01_THREE_ALMANACS",
+      "title": "The Three Pinehollow Almanacs (Volumes I, II, III)",
+      "rule": "Written by Great-Uncle Horatio Merriweather between 1984 and 1994 in identical forest-green canvas field binders embossed with a six-pointed brass Pine-Gear and Roman numerals I, II, or III. Each volume documents one-third of Pinehollow's clockwork folklore, one-third of the Basement Brass Orrery calibration schematics, and clues to two of the six Zodiac-Gears."
+    },
+    {
+      "rule_id": "R02_UV_PINE_SAP_INK",
+      "title": "365nm UV Silver-Pine Sap Invisible Ink",
+      "rule": "Horatio inscribed his deepest warnings, hidden floorboard diagrams, and Orrery correction formulas in distilled Silver-Pine Sap Ink. It is completely invisible under daylight or tungsten bulbs and glows pale emerald-green strictly under 365nm ultraviolet light (such as Milo's pocket UV keychain light or the Barn's mineral inspection lamp)."
+    },
+    {
+      "rule_id": "R03_SEASON_CIPHER_PROGRESSION",
+      "title": "Verifiable Six-Season Classical Cipher Keys",
+      "rule": "Almanac margins, brass plaques, and Cartographers' Guild tokens use verifiable classical ciphers escalating by season: S1 Caesar Shift +3 encode / -3 decode (e.g. 'WUXVW WKH DOPDQDF' = 'TRUST THE ALMANAC'); S2 Atbash Mirror (e.g. 'DLIOW GIVV' = 'WORLD TREE'); S3 A1Z26 Number-Letter (e.g. '3-5-4-1-18 22-1-21-12-20' = 'CEDAR VAULT'); S4 Vigenere key CEDARKEY (e.g. 'NMJHKRSSUI SIVB JMWV' = 'LIGHTHOUSE PIER FOUR'); S5 Vigenere key ORRERYSUN (e.g. 'FVRH KFW FVHVIEC ADUHGV' = 'READ THE LITERAL CLAUSE'); S6 Two-Layer Atbash then Vigenere key PINEHOLLOW (e.g. 'ZHO CGLA RGR NTVMSRGH KVQ' = 'PAY BACK THE BORROWED DAY')."
+    },
+    {
+      "rule_id": "R04_BASALT_CROWN_BOUNDARY",
+      "title": "The Basalt Crown Magnetic Anomaly Boundary",
+      "rule": "Pinehollow sits inside a 9.4-mile-diameter ring of magnetized iron-basalt peaks called the Basalt Crown, anchored by six hexagonal survey spires. Ordinary magnetic compasses within 500 yards of the rim deflect 18 degrees inward toward Mirror-Cedar Lake. Clockwork folklore oddities cannot leave the valley; if carried past the Timberline Spur highway sign, their internal 432-Hz hum pauses safely into dormant wood-and-moss figurines until returned inside the Crown."
+    },
+    {
+      "rule_id": "R05_CLOCKWORK_RESONANCE_432HZ",
+      "title": "Clockwork Resonance and the 432-Hz Cedar Hum",
+      "rule": "Authentic Pinehollow folklore artifacts emit a subtle 432-Hz wooden-reed hum whenever brought within 10 feet of another genuine artifact, a Zodiac-Gear, or a Leap-Year magnetic surge. Uncle Hal's homemade tourist props never hum, which lets Milo and Sprout distinguish genuine hidden relics from gift-shop gags."
+    },
+    {
+      "rule_id": "R06_BASEMENT_BRASS_ORRERY",
+      "title": "The Basement Brass Orrery and Twin-Key Ignition",
+      "rule": "Hidden behind the Odd-Timber Barn's 1954 Penny-Arcade Fortune Cabinet (unlocked by brass tokens A-4, C-7, F-2, an F-major triad), the Basement Brass Orrery requires combined schematics from all three Almanacs and a synchronized twin-gear ignition to open a safe corridor into the Borrowed-Time Fold without fracturing the Basalt Crown."
+    },
+    {
+      "rule_id": "R07_BORROWED_TIME_FOLD_AND_LEAP_DRIFT",
+      "title": "Borrowed-Time Fold Dilation and Leap-Year Harmonic Drift",
+      "rule": "Inside the Borrowed-Time Fold where Horatio was stranded on Friday, June 17, 1994, subjective time passes at roughly one-third speed (30 outside years felt like 10 years to Horatio). The Fold drifts closest to Pinehollow every Leap Year, producing a measurable magnetic pulse on Leap Day (including Saturday, Feb 29, 1992 and Thursday, Feb 29, 2024, which triggered FBCA monitoring)."
+    },
+    {
+      "rule_id": "R08_TRICKSTER_COMPASS_PACT_LAW",
+      "title": "The Trickster-Compass Strict Literal Pact Rule",
+      "rule": "The Gilded Wayfinder (Trickster-Compass) can NEVER physically force a human, harm anyone, or claim an artifact without a willing mutual handshake and an exact spoken pact. Both parties are bound strictly to the exact literal dictionary wording of the spoken clause, never its implied spirit. Any self-contradiction, completed clock-hour count, or debt-repayment loophole voids the Wayfinder's claim instantly."
+    },
+    {
+      "rule_id": "R09_SIX_ZODIAC_GEARS_SEAL",
+      "title": "The Six Zodiac-Gears of the 1889 Cartographers' Seal",
+      "rule": "Six stamped brass gears forged in 1889 -- Pinecone (Observation), Lantern (Courage), Acorn (Loyalty), Sawblade (Craft), Compass-Rose (Truth), and Owl (Wisdom) -- lock the Wayfinder's Grand Clockwork Dial. Only when all six gears are slotted by six willing stewards embodying those virtues does the Seal bind the Wayfinder cleanly back into an ordinary, polite brass pocket compass."
+    },
+    {
+      "rule_id": "R10_CEDAR_AMBER_MEMORY_CRYSTALS",
+      "title": "Cedar-Amber Memory Crystals (Non-Destructive Clouding)",
+      "rule": "Honey-gold resin crystals from the Hollowed Giant Cedar can temporarily cloud a specific distressing memory when struck with a brass tuning fork. Memories are never erased; shining direct morning sunlight through clear glass onto the crystal while sounding its matching F-major chime restores every forgotten memory intact."
+    },
+    {
+      "rule_id": "R11_BORROWED_TIME_LIGHTHOUSE_SOLSTICE",
+      "title": "Mirror-Cedar Lighthouse and Solstice Prism Bridges",
+      "rule": "The stone inland lighthouse built on Mirror-Cedar Island in 1889 naturally ignites its Fresnel prism on the Winter Solstice (December 21) or when energized by the Zodiac-Gears. Its golden beam reveals invisible 1889 cedar-and-brass surveyor bridges across Mirror-Cedar Lake and highlights hidden Cartographers' Guild doors."
+    },
+    {
+      "rule_id": "R12_STRICT_CLEAN_PG_FIREWALL",
+      "title": "Strict Clean PG (Ages 8-12) Storytelling Firewall",
+      "rule": "Zero adult or romantic-explicit content, zero graphic violence, zero profanity, and zero mean-spirited cruelty. Every confrontation is solved through clever puzzle-box logic, mechanical tinkering, fair rule-lawyering, slapstick comedy, and warm sibling and found-family loyalty."
+    }
+  ],
+  "calendar_and_timeline": {
+    "timezone_policy": "All Pinehollow, Oregon events follow exact US Pacific Time: Pacific Daylight Time (PDT, UTC-7) from the 2nd Sunday in March to the 1st Sunday in November, and Pacific Standard Time (PST, UTC-8) from the 1st Sunday in November to the 2nd Sunday in March.",
+    "leap_year_and_dst_anchors": {
+      "2024": {
+        "is_leap_year": true,
+        "leap_day": "2024-02-29 (Thursday, PST)",
+        "dst_start_pdt": "2024-03-10 (Sunday)",
+        "summer_solstice": "2024-06-20 (Thursday, PDT)",
+        "dst_end_pst": "2024-11-03 (Sunday)",
+        "winter_solstice": "2024-12-21 (Saturday, PST)"
+      },
+      "2025": {
+        "is_leap_year": false,
+        "dst_start_pdt": "2025-03-09 (Sunday)",
+        "summer_solstice": "2025-06-20 (Friday, PDT)",
+        "dst_end_pst": "2025-11-02 (Sunday)",
+        "thanksgiving": "2025-11-27 (Thursday, PST)",
+        "winter_solstice": "2025-12-21 (Sunday, PST)"
+      },
+      "2026": {
+        "is_leap_year": false,
+        "dst_start_pdt": "2026-03-08 (Sunday)",
+        "spring_equinox": "2026-03-20 (Friday, PDT)",
+        "summer_solstice": "2026-06-20 (Saturday, PDT)",
+        "dst_end_pst": "2026-11-01 (Sunday)"
+      }
+    },
+    "pre_series_historical_anchors": [
+      {
+        "date": "1889-06-17 (Monday)",
+        "event": "True founding of Pinehollow by the Clockwork Cartographers' Guild (led by Beatrice Merriweather and Caleb Vance), who forge the Six Zodiac-Gears and build Mirror-Cedar Lighthouse to seal the Gilded Wayfinder."
+      },
+      {
+        "date": "1894-06-17 (Sunday)",
+        "event": "Caleb Vance erects the Town Square Founder's Statue with the altered date 'JUNE 17, 1894' hammered over '1889' to claim sole credit for Pinehollow and bury memory of the Wayfinder pact."
+      },
+      {
+        "date": "1962-04-14 (Saturday)",
+        "event": "Identical twin brothers Halcyon (Hal) and Horatio Merriweather are born."
+      },
+      {
+        "date": "1984-06-01 to 1994-06-16",
+        "event": "Horatio Merriweather settles in Pinehollow, writes Almanacs Volumes I, II, and III, and partners with sawmill machinist Chester McAllister to construct the Basement Brass Orrery beneath the 1909 shingle-mill."
+      },
+      {
+        "date": "1992-02-29 (Saturday, Leap Day)",
+        "event": "Horatio and Chester buy M4 brass escapement pins and cedar-prism fittings at Finch's Hardware Annex for Mirror-Cedar Pier #4; the faded receipt gets tucked into Almanac Volume Two."
+      },
+      {
+        "date": "1994-06-17 (Friday)",
+        "event": "During an argument between twin brothers Hal and Horatio over shutting down the Orrery, the machine misfires; Horatio is pulled into the Borrowed-Time Fold while Hal is left holding Almanac Volume Three and a lifelong promise to rebuild the Orrery and bring his brother home."
+      },
+      {
+        "date": "2011-09-10 (Saturday)",
+        "event": "Fraternal twins Nora Merriweather (older by 6 minutes) and Milo Merriweather are born in Portland, Oregon."
+      },
+      {
+        "date": "2024-02-29 (Thursday, Leap Day, PST)",
+        "event": "The 30-year Leap-Year Harmonic Drift pulses from the Basement Brass Orrery, nudging Almanac Volume Two's cedar-stump hiding latch loose and alerting Agent Beatrice Halvorsen at the Federal Bureau of Cartographic Anomalies."
+      }
+    ],
+    "season_calendar_span": [
+      {
+        "season": 1,
+        "arc": "First Summer in Pinehollow & Almanac Volume Two",
+        "dates": "2024-06-17 to 2024-08-22 (PDT)",
+        "twins_age": 12
+      },
+      {
+        "season": 2,
+        "arc": "Second Summer, Basement Brass Orrery & Missing Twin Uncle",
+        "dates": "2025-06-16 to 2025-08-21 (PDT)",
+        "twins_age": 13
+      },
+      {
+        "season": 3,
+        "arc": "Autumn Break & The Clockwork Cartographers' Vault",
+        "dates": "2025-11-21 to 2025-11-30 (PST)",
+        "twins_age": 14
+      },
+      {
+        "season": 4,
+        "arc": "Winter Solstice & The Borrowed-Time Lighthouse",
+        "dates": "2025-12-19 to 2025-12-29 (PST)",
+        "twins_age": 14
+      },
+      {
+        "season": 5,
+        "arc": "Spring Break & The Trickster-Compass Pact",
+        "dates": "2026-03-20 to 2026-03-29 (PDT)",
+        "twins_age": 14
+      },
+      {
+        "season": 6,
+        "arc": "Final Summer & The Grand Pinehollow Almanac Reckoning",
+        "dates": "2026-06-15 to 2026-08-21 (PDT)",
+        "twins_age": 14
+      }
+    ]
+  },
+  "main_cast": [
+    {
+      "char_id": "char_milo",
+      "full_name": "Milo Merriweather",
+      "nickname": "Milo",
+      "birth_date": "2011-09-10",
+      "age_s1": 12,
+      "age_s6": 14,
+      "role": "Co-Protagonist (Younger Fraternal Twin Brother by 6 minutes, Field Cryptographer)",
+      "home_location": "Portland, Oregon (Summers and School Breaks at Odd-Timber Curiosities Barn)",
+      "signature_props_and_gadgets": [
+        "Forest-green corduroy vest with 8 labeled pockets",
+        "Yellow grid-paper field notebook",
+        "Brass pocket magnifying glass",
+        "365nm UV keychain flashlight (acquired S1E02)",
+        "Almanac Volume Two (discovered S1E01)"
+      ],
+      "catchphrase_or_habit": "Taps his pencil three times when spotting a contradiction and mutters 'Check the math, check the margin!'",
+      "secret_past_or_hidden_agenda": "Secretly worries that being cautious makes him less brave than Nora, and fears growing up means losing their twin teamwork.",
+      "comedic_foil_dynamic": "Over-analyzes simple jokes and tries to apply scientific method to Uncle Hal's absurd tourist scams while Nora leaps straight into action.",
+      "six_season_growth_arc": "Grows from an anxious, rule-bound 12-year-old who hides behind checklists into a decisive, empathetic 14-year-old strategist who outwits the Gilded Wayfinder using careful wording and unshakeable trust in his sister and found family."
+    },
+    {
+      "char_id": "char_nora",
+      "full_name": "Nora Merriweather",
+      "nickname": "Nora",
+      "birth_date": "2011-09-10",
+      "age_s1": 12,
+      "age_s6": 14,
+      "role": "Co-Protagonist (Older Fraternal Twin Sister by 6 minutes, Inventor-Cartoonist)",
+      "home_location": "Portland, Oregon (Summers and School Breaks at Odd-Timber Curiosities Barn)",
+      "signature_props_and_gadgets": [
+        "Hand-painted denim overalls decorated with pine-gears and badges",
+        "Red canvas tinker-satchel with copper wire, duct tape, and grappling twine",
+        "Sketchbook of comic-strip creature portraits",
+        "Cinnamon-apple granola bars for befriending stray oddities"
+      ],
+      "catchphrase_or_habit": "Declares 'Plan B is just Plan A with better tape!' whenever improvising a gadget.",
+      "secret_past_or_hidden_agenda": "Covers up her own worry about leaving middle school and changing friendships by trying to make every summer adventure unforgettable.",
+      "comedic_foil_dynamic": "Fearlessly negotiates with mossy folklore beasts and turns Clara Vance's snootiest rivalries into hilarious craft competitions.",
+      "six_season_growth_arc": "Evolves from an impulsive 12-year-old prankster into a brilliant, compassionate 14-year-old mechanical designer and team anchor who bridges Hal and Horatio's 30-year rift and leads the Barn-Strider build in S6."
+    },
+    {
+      "char_id": "char_uncle_hal",
+      "full_name": "Halcyon Merriweather",
+      "nickname": "Uncle Hal",
+      "birth_date": "1962-04-14",
+      "age_s1": 62,
+      "age_s6": 64,
+      "role": "Great-Uncle & Proprietor of the Odd-Timber Curiosities Barn",
+      "home_location": "loc_odd_timber_barn",
+      "signature_props_and_gadgets": [
+        "Patched wool cardigan with a mysterious blue-stitched left elbow patch",
+        "Red cedar-mill cap and crooked clip-on bow tie",
+        "Three brass arcade tokens (A-4, C-7, F-2) on his key ring",
+        "Almanac Volume Three (hidden in his office floor safe until S2)"
+      ],
+      "catchphrase_or_habit": "Booms 'No refunds, no permit inspectors, and keep your elbows off the Bigfoot overshoe!'",
+      "secret_past_or_hidden_agenda": "Has secretly spent 30 years rebuilding the Basement Brass Orrery every night after midnight to rescue his lost identical twin brother Horatio.",
+      "comedic_foil_dynamic": "Plays stubborn, penny-pinching skeptic in front of the kids and constantly bickers with Mayor Penny Vance and rival Bram Finch.",
+      "six_season_growth_arc": "Drops his gruff lone-wolf armor, reconciles honestly with twin brother Horatio after 30 years of guilt, and learns that letting Toby run the Barn does not mean losing his family."
+    },
+    {
+      "char_id": "char_uncle_horatio",
+      "full_name": "Horatio Merriweather",
+      "nickname": "Uncle Ratio",
+      "birth_date": "1962-04-14",
+      "age_s1": 62,
+      "age_s6": 64,
+      "role": "Lost Identical Twin Great-Uncle, Clockwork Cartographer & Author of the Three Almanacs",
+      "home_location": "Borrowed-Time Fold (S1-S2) -> loc_odd_timber_barn (S3-S6)",
+      "signature_props_and_gadgets": [
+        "Brass six-gear pocket caliper and tweed vest",
+        "Fountain pen loaded with UV Silver-Pine Sap Ink",
+        "Cracked 1889 brass compass housing (carried out of the Fold in S2E10)"
+      ],
+      "catchphrase_or_habit": "Adjusts his spectacles and says 'Fascinating! And mildly hazardous -- write that down!'",
+      "secret_past_or_hidden_agenda": "Blamed himself for trusting the Wayfinder's early blueprint hints in 1993 and hid the six Zodiac-Gears across Pinehollow before vanishing in 1994.",
+      "comedic_foil_dynamic": "Polite, tidy, tea-sipping perfectionist whose brotherly bickering with messy, loud Uncle Hal mirrors Milo and Nora's own twin banter.",
+      "six_season_growth_arc": "Moves from isolated perfectionist who tried to shoulder Pinehollow's secrets alone to a joyful partner who trusts Hal, Chester, Milo, and Nora as equals."
+    },
+    {
+      "char_id": "char_toby",
+      "full_name": "Toby Kestrel",
+      "nickname": "Toby",
+      "birth_date": "2001-05-03",
+      "age_s1": 23,
+      "age_s6": 25,
+      "role": "Odd-Timber Barn Handyman, Woodcarver & Ticket-Booth Attendant",
+      "home_location": "Small cedar cottage behind loc_odd_timber_barn",
+      "signature_props_and_gadgets": [
+        "Backwards Pinehollow Lumberjacks cap",
+        "Canvas carpenter apron overflowing with brass screws and butterscotch candies",
+        "Hand-carved cedar mallet"
+      ],
+      "catchphrase_or_habit": "Greets even floating clockwork oddities with 'Hey there, buddy, want a butterscotch or a tune-up?'",
+      "secret_past_or_hidden_agenda": "Grew up bouncing between foster cousins until Uncle Hal hired him at age 17; views the Barn as the first real home he ever belonged to.",
+      "comedic_foil_dynamic": "Unflappably literal and sweet-natured straight man who effortlessly fixes impossible clockwork machines while completely missing sarcasm.",
+      "six_season_growth_arc": "Steps up from shy helper who waits for Hal's orders into the Sawblade Gear steward, lead builder of the S6 Barn-Strider, and proud new Manager of the Odd-Timber Curiosities Barn."
+    },
+    {
+      "char_id": "char_juno",
+      "full_name": "Juno Takahashi",
+      "nickname": "Juno",
+      "birth_date": "2008-07-22",
+      "age_s1": 15,
+      "age_s6": 17,
+      "role": "Part-Time Barn Cashier, Trail Scout & Big-Sister Mentor to the Twins",
+      "home_location": "Takahashi Forestry Cabin near loc_basalt_crown_spires",
+      "signature_props_and_gadgets": [
+        "Flannel overshirt and Pinehollow Forestry beanie",
+        "Trail-rigged mountain bike (and licensed pickup truck from S2E06 onward)",
+        "Braided paracord rope coil and lumberjack-festival target hatchet (sport only)"
+      ],
+      "catchphrase_or_habit": "Shrugs calmly in chaos: 'Relax, guys. My dad taught me six knots for worse than this.'",
+      "secret_past_or_hidden_agenda": "Feels pressure to live up to her legendary forestry-surveyor father Kenji while quietly wanting to build her own path in Pinehollow.",
+      "comedic_foil_dynamic": "Cool, deadpan older-sister figure who casually outsmarts Hal's chore lists and drives the kids out of goofy scrapes with zero panic.",
+      "six_season_growth_arc": "Transforms from bored summer cashier hiding behind the counter into Pinehollow's most dependable trail commander and Assistant Manager of the Barn."
+    },
+    {
+      "char_id": "char_sprout",
+      "full_name": "Sprout",
+      "nickname": "Sprout",
+      "birth_date": "1993-08-12",
+      "age_s1": 2,
+      "age_s6": 4,
+      "role": "Adopted Clockwork-Moss Badger-Piglet Mascot (Active 2 years since waking in 2022)",
+      "home_location": "Pinehollow Cedar Fairgrounds (t=0) -> loc_odd_timber_barn (S1E04 onward)",
+      "signature_props_and_gadgets": [
+        "Velvet emerald moss coat with tiny pine-needle ear tufts",
+        "Hidden internal Master Quartz-Cedar Escapement Pin (planted by Horatio in 1993)"
+      ],
+      "catchphrase_or_habit": "Hiccups with a tiny brass tick every 12 seconds and sneezes harmless blue sparks near genuine 432-Hz artifacts.",
+      "secret_past_or_hidden_agenda": "Crafted by Horatio in 1993 as a gentle guardian automaton carrying the Lighthouse's backup Escapement Pin; slept dormant inside a cedar hollow until 2022.",
+      "comedic_foil_dynamic": "Steals Uncle Hal's spare washers and pinecones, turning Hal from grumbling 'no pets' curmudgeon into Sprout's secret nighttime belly-scratcher.",
+      "six_season_growth_arc": "Goes from goofy county-fair bean-bag prize to beloved Barn mascot whose hidden Escapement Pin saves Mirror-Cedar Lighthouse in S4E10."
+    },
+    {
+      "char_id": "char_mayor_vance",
+      "full_name": "Penelope Vance",
+      "nickname": "Mayor Penny",
+      "birth_date": "1974-11-08",
+      "age_s1": 49,
+      "age_s6": 51,
+      "role": "Mayor of Pinehollow & Descendant of Town 'Founder' Caleb Vance",
+      "home_location": "Vance Heritage Manor overlooking loc_town_square",
+      "signature_props_and_gadgets": [
+        "Oversized ceremonial ribbon-cutting scissors",
+        "Caleb Vance's heirloom silver pocket watch permanently stopped at 11:47",
+        "Color-coded Municipal Ordinance binder"
+      ],
+      "catchphrase_or_habit": "Claps twice and announces 'Pinehollow is Oregon's Most Certified-Normal Timber Town!'",
+      "secret_past_or_hidden_agenda": "Terrified that admitting Pinehollow's oddities are real will ruin her great-great-grandfather Caleb's legacy and crash town tourism.",
+      "comedic_foil_dynamic": "Constantly serves Uncle Hal ridiculous zoning citations while trying to pretend floating fog-bells are 'artisanal wind acoustics.'",
+      "six_season_growth_arc": "Confronts Caleb Vance's 1894 statue forgery in S4E05, embraces Pinehollow's true 1889 co-founding heritage, and becomes a fierce civic champion for the townsfolk in S6."
+    },
+    {
+      "char_id": "char_clara",
+      "full_name": "Clara Vance",
+      "nickname": "Clara",
+      "birth_date": "2011-02-19",
+      "age_s1": 13,
+      "age_s6": 15,
+      "role": "Mayor Penny's Perfectionist Daughter, Junior Quiz-Bowl Champion & Eventual Third Mystery Partner",
+      "home_location": "Vance Heritage Manor overlooking loc_town_square",
+      "signature_props_and_gadgets": [
+        "Pressed maroon blazer (traded for muddy field boots by S3)",
+        "Monogrammed fountain pen and stop-watch",
+        "Access to Vance family historical trunks"
+      ],
+      "catchphrase_or_habit": "Raises an eyebrow and declares 'I did not win four consecutive Timber-Quiz Bowls to guess!'",
+      "secret_past_or_hidden_agenda": "Exhausted by her mother's trophy expectations and secretly thrilled whenever Milo and Nora drag her into an actual unscripted mystery.",
+      "comedic_foil_dynamic": "Starts as Nora's hilarious high-drama rival at the Cedar Fair, then turns into the deadpan fact-checker who matches Milo clue-for-clue.",
+      "six_season_growth_arc": "Breaks free from performative perfectionism, exposes her own ancestor's 1894 cover-up with courage, and earns the Compass-Rose Gear of Truth in S6."
+    },
+    {
+      "char_id": "char_sheriff_gus",
+      "full_name": "Augustus Albright",
+      "nickname": "Sheriff Gus",
+      "birth_date": "1979-03-12",
+      "age_s1": 45,
+      "age_s6": 47,
+      "role": "Pinehollow Town Sheriff",
+      "home_location": "loc_sheriff_precinct",
+      "signature_props_and_gadgets": [
+        "Chrome megaphone used even indoors at three feet away",
+        "Polished brass sheriff star and box of maple-bar donuts"
+      ],
+      "catchphrase_or_habit": "Speaks through his megaphone: 'Nothing to see here, citizens, just an unusually ambitious raccoon union!'",
+      "secret_past_or_hidden_agenda": "Knows deep down he isn't the sharpest detective, so he compensates with booming theatrical confidence while secretly leaning on Deputy Vega.",
+      "comedic_foil_dynamic": "Delivers grand, wildly wrong explanations for every anomaly while Deputy Vega stands beside him holding actual evidence.",
+      "six_season_growth_arc": "Learns to listen to Deputy Vega and the kids, proving his huge heart and genuine bravery by rallying the town evacuation and Barn defense in S6."
+    },
+    {
+      "char_id": "char_deputy_vega",
+      "full_name": "Marisol Vega",
+      "nickname": "Deputy Vega",
+      "birth_date": "1995-08-05",
+      "age_s1": 28,
+      "age_s6": 30,
+      "role": "Pinehollow Deputy Sheriff & Quiet Anomaly Investigator",
+      "home_location": "loc_sheriff_precinct",
+      "signature_props_and_gadgets": [
+        "Stainless-steel coffee thermos",
+        "Secret back-room corkboard of Unexplained Pinehollow Incident Reports",
+        "Polaroid evidence camera"
+      ],
+      "catchphrase_or_habit": "Takes a calm sip from her thermos and deadpans 'Filing that under Weather Balloon number forty-two.'",
+      "secret_past_or_hidden_agenda": "Has tracked Pinehollow's oddities quietly since transferring from Eugene in 2021, waiting for solid proof before going public.",
+      "comedic_foil_dynamic": "Dry, ultra-competent counterpoint to Sheriff Gus's megaphone antics and Uncle Hal's creative bookkeeping.",
+      "six_season_growth_arc": "Transitions from solitary skeptical note-taker into the twins' trusted adult ally in law enforcement and Pinehollow's chief coordinator during the S6 crisis."
+    },
+    {
+      "char_id": "char_tinker_chester",
+      "full_name": "Chester McAllister",
+      "nickname": "Tinker Chester",
+      "birth_date": "1958-01-28",
+      "age_s1": 66,
+      "age_s6": 68,
+      "role": "Retired Sawmill Machinist, Houseboat Inventor & Horatio's Former 1986-1994 Partner",
+      "home_location": "Houseboat docked at loc_mirror_cedar_lake",
+      "signature_props_and_gadgets": [
+        "Oil-stained overalls and magnifying jeweler's visor",
+        "Cracked brass locket containing a shard of Cedar-Amber Memory Crystal",
+        "Absurd homemade inventions like a steam-powered waffle launcher"
+      ],
+      "catchphrase_or_habit": "Cackles nautical-timber nonsense like 'Never trust a compass that asks how your Tuesday's going!'",
+      "secret_past_or_hidden_agenda": "Helped Horatio build the Orrery and Lighthouse fittings from 1986 to 1994; accidentally clouded his own memories with a Cedar-Amber crystal after glimpsing the Wayfinder.",
+      "comedic_foil_dynamic": "Appears to be Pinehollow's goofiest rambler until his random jokes turn out to be literal technical warnings.",
+      "six_season_growth_arc": "Regains his full 1994 memories in S4E04 through sunlit F-major resonance, reunites with Horatio, and co-engineers the Barn-Strider in S6."
+    },
+    {
+      "char_id": "char_percy_finch",
+      "full_name": "Percival Finch",
+      "nickname": "Percy",
+      "birth_date": "2012-06-04",
+      "age_s1": 12,
+      "age_s6": 14,
+      "role": "Rival Kid Showman of Finch's Wax & Wonder Emporium & Finder of Almanac Volume One",
+      "home_location": "loc_finch_emporium",
+      "signature_props_and_gadgets": [
+        "Burgundy velvet waistcoat and meticulously combed pompadour",
+        "Stage trick cane with hidden mirror-periscope",
+        "Almanac Volume One (found in his family attic in early 2024; lost/shared by S3)"
+      ],
+      "catchphrase_or_habit": "Snaps his fingers dramatically and announces 'Behold the Marvelous Mind of Percival Finch!'",
+      "secret_past_or_hidden_agenda": "Desperately wants to make his anxious dad Bram proud by turning Finch's Emporium into Pinehollow's number-one attraction.",
+      "comedic_foil_dynamic": "Pompous, hilariously theatrical pint-sized rival whose grand schemes always collapse from silly over-engineering.",
+      "six_season_growth_arc": "Learns humility after his S3E10 handshake mistake with the Wayfinder, makes amends in S4, and uses his showmanship to distract the Wayfinder's scouts in S5-S6."
+    },
+    {
+      "char_id": "char_bram_finch",
+      "full_name": "Bramwell Finch",
+      "nickname": "Bram",
+      "birth_date": "1978-10-19",
+      "age_s1": 45,
+      "age_s6": 47,
+      "role": "Owner of Finch's Wax & Wonder Emporium and Finch's Hardware Annex; Percy's Dad",
+      "home_location": "loc_finch_emporium",
+      "signature_props_and_gadgets": [
+        "Hardware apron, brass key-ring, and 1990s receipt ledger books",
+        "Collection of antique brass survey transits"
+      ],
+      "catchphrase_or_habit": "Mops his forehead and sighs 'Percy, sweetie, maybe just one fog machine indoors today?'",
+      "secret_past_or_hidden_agenda": "Unknowingly owns the building directly above the Hollowed Giant Cedar's Root-Tunnel and still keeps the carbon-copy book matching the Feb 29, 1992 hardware receipt.",
+      "comedic_foil_dynamic": "Sweet, flustered hardware-store dad caught between Hal's rivalry and Percy's Broadway-scale showbiz ambitions.",
+      "six_season_growth_arc": "Calls a genuine truce with Uncle Hal in S5, supplies the critical brass stock for the S6 Barn-Strider, and celebrates Percy's real friendships."
+    },
+    {
+      "char_id": "char_evelyn_okafor",
+      "full_name": "Evelyn Okafor",
+      "nickname": "Archivist Evelyn",
+      "birth_date": "1967-09-30",
+      "age_s1": 56,
+      "age_s6": 58,
+      "role": "Head Librarian of Timber-Hall Library & Last Keeper of the Order of the Cedar Key",
+      "home_location": "loc_timber_hall_library",
+      "signature_props_and_gadgets": [
+        "Spectacles on a cedar-bead chain",
+        "Brass key to Catalog Drawer #000",
+        "Tin of homemade ginger-molasses snaps for punctual readers"
+      ],
+      "catchphrase_or_habit": "Whispers firmly 'History does not vanish simply because someone misfiled the index card.'",
+      "secret_past_or_hidden_agenda": "Sworn custodian of the Order of the Cedar Key Ledger (1889-2024), guarding Pinehollow's true history until a trustworthy new generation asks the right questions.",
+      "comedic_foil_dynamic": "Serene, razor-sharp librarian who can silence even Sheriff Gus's megaphone with one raised finger.",
+      "six_season_growth_arc": "Opens Drawer #000 to Milo, Nora, and Horatio across S3-S4, mentors Milo in archival cryptography, and preserves the twins' new Volume Four in S6E10."
+    },
+    {
+      "char_id": "char_kenji",
+      "full_name": "Kenji Takahashi",
+      "nickname": "Kenji",
+      "birth_date": "1976-12-02",
+      "age_s1": 47,
+      "age_s6": 49,
+      "role": "Pinehollow Chief Forestry Surveyor, Champion Log-Roller & Juno's Dad",
+      "home_location": "Takahashi Forestry Cabin near loc_basalt_crown_spires",
+      "signature_props_and_gadgets": [
+        "Wall-sized forestry map marked with six red-X magnetic dead-zones",
+        "Surveyor's clinometer and booming laugh"
+      ],
+      "catchphrase_or_habit": "Slaps a tree trunk cheerfully: 'Compasses lie near basalt, kids, but moss and rings never do!'",
+      "secret_past_or_hidden_agenda": "Noticed the exact hexagonal symmetry of the six magnetic dead-zones years ago and kept hikers safely clear of them.",
+      "comedic_foil_dynamic": "Hearty, outdoorsy optimist who turns perilous mountain treks into cheerful timber-safety quizzes.",
+      "six_season_growth_arc": "Becomes the lead field navigator for Operation Basalt Crown in S6 and proudly watches Juno take charge of her own trail team."
+    },
+    {
+      "char_id": "char_agent_halvorsen",
+      "full_name": "Beatrice Halvorsen",
+      "nickname": "Agent Bea",
+      "birth_date": "1983-04-09",
+      "age_s1": 41,
+      "age_s6": 43,
+      "role": "Undercover 'Birding Tourist' (S1) -> Field Inspector, Federal Bureau of Cartographic Anomalies (S2-S6)",
+      "home_location": "FBCA Regional Office, Portland / Pinehollow Motel Camper (S3-S6)",
+      "signature_props_and_gadgets": [
+        "Tiny upside-down brass compass-rose lapel pin (actually a 432-Hz Homing Transponder)",
+        "Binoculars with hidden spectrum-analyzer lens",
+        "Triplicate Form 44-B Anomaly Filing Clipboard"
+      ],
+      "catchphrase_or_habit": "Clicks her pen briskly and says 'Per Cartographic Statute 19-C, I am going to need that floating object on a form.'",
+      "secret_past_or_hidden_agenda": "Dispatched after the Feb 29, 2024 Leap-Day pulse to investigate Pinehollow discreetly while posing as a cheerful birdwatcher.",
+      "comedic_foil_dynamic": "Hilariously by-the-book federal surveyor who treats miraculous clockwork folklore like improperly zoned bridges.",
+      "six_season_growth_arc": "Shifts from strict confiscating bureaucrat (S2-S3) to loyal ally who defies HQ red tape in S5E07, triangulates the Sky-Dial in S6E04, and grants Pinehollow Protected Living-Folklore Reserve status in S6E10."
+    },
+    {
+      "char_id": "char_wayfinder",
+      "full_name": "The Gilded Wayfinder",
+      "nickname": "Wick",
+      "birth_date": "1889-06-17",
+      "age_s1": 135,
+      "age_s6": 137,
+      "role": "Overarching Trickster Antagonist (Clockwork Pocket-Compass Spirit of Borrowed Time)",
+      "home_location": "Borrowed-Time Fold (S1-S2) -> Cracked Compass / Mirror-Cedar Valley (S3-S6)",
+      "signature_props_and_gadgets": [
+        "Floating brass-and-blue-enamel pocket-compass body with a spinning golden needle",
+        "Dapper 1889 surveyor hologram with monocle and top hat",
+        "Golden blueprint illusions and minted 1889 Timber-Fair Tokens"
+      ],
+      "catchphrase_or_habit": "Tips his holographic hat and chirps 'A handshake is a melody, friend -- why let a good summer ever reach five o'clock?'",
+      "secret_past_or_hidden_agenda": "Born when an 1889 surveyor's pocket compass absorbed the Basalt Crown's first Leap-Resonance; secretly terrified of being put back in a dark drawer and forgotten, so he schemes to freeze Pinehollow in a perpetual Clockwork Carnival of Borrowed Summer.",
+      "comedic_foil_dynamic": "Fast-talking, razor-sharp, strictly PG rule-lawyer who plays fair by literal wording and gets hilariously flustered whenever kids spot loopholes in his fancy phrasing.",
+      "six_season_growth_arc": "Escalates from whispered legend (S1-S2) to charming pact-broker (S3-S5) to Clockwork Carnival showmaster (S6), until Milo beats him cleanly by his own minted token rule and seals him into a peaceful, politely chiming pocket compass."
+    }
+  ],
+  "tracked_objects_registry": [
+    {
+      "obj_id": "obj_almanac_vol1",
+      "name": "Pinehollow Almanac Volume I",
+      "initial_holder": "char_percy_finch",
+      "location": "Finch's Wax & Wonder Emporium attic trunk (found spring 2024)"
+    },
+    {
+      "obj_id": "obj_almanac_vol2",
+      "name": "Pinehollow Almanac Volume II",
+      "initial_holder": "unclaimed_cedar_stump",
+      "location": "Hollow cedar stump behind Odd-Timber Curiosities Barn"
+    },
+    {
+      "obj_id": "obj_almanac_vol3",
+      "name": "Pinehollow Almanac Volume III",
+      "initial_holder": "char_uncle_hal",
+      "location": "Uncle Hal's office floor safe at Odd-Timber Barn"
+    },
+    {
+      "obj_id": "obj_uv_keychain",
+      "name": "365nm UV Keychain Flashlight",
+      "initial_holder": "char_uncle_hal",
+      "location": "Barn gift-shop rock-mineral counter (given/taken by Milo in S1E02)"
+    },
+    {
+      "obj_id": "obj_arcade_tokens",
+      "name": "Three Brass Fortune-Cabinet Tokens (A-4, C-7, F-2)",
+      "initial_holder": "char_uncle_hal",
+      "location": "Uncle Hal's personal key ring"
+    },
+    {
+      "obj_id": "obj_receipt_feb29_1992",
+      "name": "Feb 29, 1992 Finch Hardware Receipt (H.M. & C.M. Pier #4)",
+      "initial_holder": "unclaimed_cedar_stump",
+      "location": "Tucked inside page 47 of Almanac Volume II"
+    },
+    {
+      "obj_id": "obj_bea_lapel_pin",
+      "name": "Agent Bea's 432-Hz Brass Compass-Rose Lapel Pin",
+      "initial_holder": "char_agent_halvorsen",
+      "location": "Pinned upside-down on Bea's field vest"
+    },
+    {
+      "obj_id": "obj_vance_pocket_watch",
+      "name": "Caleb Vance's Stopped 11:47 Silver Pocket Watch",
+      "initial_holder": "char_mayor_vance",
+      "location": "Mayor Penny's ceremonial desk box"
+    },
+    {
+      "obj_id": "obj_chester_amber_locket",
+      "name": "Chester McAllister's Cracked Cedar-Amber Locket",
+      "initial_holder": "char_tinker_chester",
+      "location": "Around Chester's neck on Mirror-Cedar Houseboat"
+    },
+    {
+      "obj_id": "obj_1889_fair_token",
+      "name": "Double-Headed 1889 Timber-Fair Token",
+      "initial_holder": "unclaimed_creek_bed",
+      "location": "Buried in gravel of Cedar-Switchback Creek until S2E02"
+    },
+    {
+      "obj_id": "obj_gear_01_pinecone",
+      "name": "Zodiac-Gear #1: Pinecone (Observation)",
+      "initial_holder": "unclaimed_switchyard",
+      "location": "Hidden in Horatio's 1994 Caboose Workshop at Old Cedar Switchyard"
+    },
+    {
+      "obj_id": "obj_gear_02_lantern",
+      "name": "Zodiac-Gear #2: Lantern (Courage)",
+      "initial_holder": "unclaimed_fire_tower",
+      "location": "Clockwork Fire-Tower atop Basalt Crown Spire #1"
+    },
+    {
+      "obj_id": "obj_gear_03_sawblade",
+      "name": "Zodiac-Gear #3: Sawblade (Craft)",
+      "initial_holder": "unclaimed_sawmill_press",
+      "location": "Inside antique 1889 sawmill press at Pinehollow Timber Hall"
+    },
+    {
+      "obj_id": "obj_gear_04_compass_rose",
+      "name": "Zodiac-Gear #4: Compass-Rose (Truth)",
+      "initial_holder": "unclaimed_vault",
+      "location": "Clockwork Cartographers' Vault under Hollowed Giant Cedar"
+    },
+    {
+      "obj_id": "obj_gear_05_acorn",
+      "name": "Zodiac-Gear #5: Acorn (Loyalty)",
+      "initial_holder": "char_uncle_hal",
+      "location": "Secretly sewn inside Uncle Hal's blue-stitched cardigan elbow patch since 1994"
+    },
+    {
+      "obj_id": "obj_gear_06_owl",
+      "name": "Zodiac-Gear #6: Owl (Wisdom)",
+      "initial_holder": "loc_odd_timber_barn",
+      "location": "Hidden inside hollow pedestal of Barn's 'Owl That Never Blinks' weathervane"
+    },
+    {
+      "obj_id": "obj_wayfinder_compass",
+      "name": "The Gilded Wayfinder (Cracked 1889 Brass Compass)",
+      "initial_holder": "char_uncle_horatio",
+      "location": "Carried by Horatio inside the Borrowed-Time Fold until S2E10"
+    }
+  ],
+  "season_arcs": [
+    {
+      "season": 1,
+      "season_title": "First Summer in Pinehollow & Almanac Volume Two",
+      "date_range": "2024-06-17 to 2024-08-22",
+      "timezone": "PDT",
+      "twins_age": 12,
+      "season_cipher_key": "Caesar Shift (-3 decode; sample 'WUXVW WKH DOPDQDF' -> 'TRUST THE ALMANAC')",
+      "macro_arc_summary": "Twelve-year-old fraternal twins Milo and Nora Merriweather spend their first summer helping eccentric Great-Uncle Hal run the Odd-Timber Curiosities Barn in Pinehollow, Oregon. When Milo discovers coded Almanac Volume Two in a hollow cedar stump, the twins uncover friendly clockwork folklore, adopt mossy critter Sprout, spar with kid-showman Percy Finch (who holds Almanac Volume One), and unknowingly collect clues that Uncle Hal is hiding a 30-year secret beneath the Barn.",
+      "season_climax_and_turning_point": "After Milo and Nora stop Percy Finch's runaway steam-clockwork lumberjack at Town Square and depart on the August bus home, Uncle Hal retrieves Almanac Volume Three from his safe, feeds tokens A-4, C-7, F-2 into the broken Fortune Cabinet, and descends to the glowing Basement Brass Orrery.",
+      "episodes": [
+        {
+          "unit_id": "s01_ep-01",
+          "title": "Welcome to the Odd-Timber Barn",
+          "in_world_date": "2024-06-17 (Monday, PDT)",
+          "locations": [
+            "loc_odd_timber_barn",
+            "loc_town_square"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_hal"
+          ],
+          "core_plot": "Milo and Nora arrive by coach bus in Pinehollow on the exact 30th anniversary of June 17, 1994. While hanging 'SEE THE SQUARE SQUIRREL' signs for Uncle Hal, Milo trips over a brass latch in a cedar stump and discovers forest-green Almanac Volume Two. Meanwhile, Nora spots a mischievous flock of mechanical cedar-sparrows stealing shiny buttons in Town Square, Milo notices hammered '1894' digits on Caleb Vance's statue (seed_01), and a cheerful birdwatcher named 'Bea' visits the Barn wearing an upside-down brass compass-rose lapel pin (seed_03). Hal warns the kids away from his dusty 'Owl That Never Blinks' weathervane (seed_04), his blue-patched cardigan (seed_10), and the 1954 Fortune Cabinet (seed_07).",
+          "epistemic_shifts": [
+            "Milo and Nora learn Pinehollow hosts real clockwork oddities mapped in Almanac Volume Two.",
+            "Milo notices the hammered 1894 statue date anomaly and Hal's odd attachment to the broken Fortune Cabinet.",
+            "Uncle Hal remains unaware Milo found Almanac Volume Two."
+          ],
+          "object_custody_moves": [
+            "obj_almanac_vol2: unclaimed_cedar_stump -> char_milo"
+          ],
+          "callbacks_from": [
+            "seed_01_statue_date_1889",
+            "seed_03_tourist_lapel_pin",
+            "seed_04_museum_curiosity_brass_owl",
+            "seed_07_penny_arcade_tokens",
+            "seed_10_hal_cardigan_patch"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-02",
+          "title": "The Sturgeon of Mirror-Cedar Lake",
+          "in_world_date": "2024-06-20 (Thursday, PDT) - Summer Solstice 2024",
+          "locations": [
+            "loc_odd_timber_barn",
+            "loc_mirror_cedar_lake"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_toby"
+          ],
+          "core_plot": "On Summer Solstice 2024, Uncle Hal drags the twins and Toby onto Mirror-Cedar Lake to stage a fake 'Lake Monster' photo for Barn postcards. When Milo shines a 365nm UV mineral keychain light from the gift shop onto Almanac Volume Two, emerald pine-sap ink reveals a Caesar (-3) warning and a folded Feb 29, 1992 Finch Hardware receipt signed 'H.M. & C.M. - Pier #4' (seed_02). Their rowboat encounters a genuine 25-foot gentle Clockwork Cedar-Sturgeon whose tail gear is jammed with fishing line; Nora and Toby free it with granola bars and a wrench before it dives toward the silent inland island lighthouse.",
+          "epistemic_shifts": [
+            "Milo and Nora discover Rule R02 (365nm UV Silver-Pine Sap Ink) and Caesar (-3) ciphers.",
+            "Milo learns the Almanac author had initials 'H.M.' and partnered with 'C.M.' on Leap Day 1992.",
+            "Toby calmly accepts that Mirror-Cedar Lake contains friendly clockwork wildlife."
+          ],
+          "object_custody_moves": [
+            "obj_uv_keychain: char_uncle_hal -> char_milo",
+            "obj_receipt_feb29_1992: unclaimed_cedar_stump -> char_milo (kept inside Almanac Vol II)"
+          ],
+          "callbacks_from": [
+            "s01_ep-01",
+            "seed_02_almanac_receipt_feb29"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-03",
+          "title": "The Bandstand That Wound Itself",
+          "in_world_date": "2024-06-26 (Wednesday, PDT)",
+          "locations": [
+            "loc_town_square",
+            "loc_odd_timber_barn",
+            "loc_sheriff_precinct"
+          ],
+          "pov_characters": [
+            "char_nora",
+            "char_milo",
+            "char_mayor_vance"
+          ],
+          "core_plot": "During Pinehollow Heritage Preparation Day, Mayor Penny Vance boasts of Caleb Vance's heirloom silver pocket watch stopped at 11:47 (seed_09) and tries to shut down Hal's Barn for 'un-historic silliness.' When she winds the 1894 town bandstand clock to impress visiting judges, six carved wooden pioneer mannequins march off the gazebo to re-enact an 1889 surveyor dance that contradicts Penny's official speech. Milo and Nora use Almanac Volume Two's 432-Hz tuning note to march the mannequins harmlessly back to their pedestals while Sheriff Gus blames 'a synchronized raccoon parade' and Deputy Vega quietly photographs the brass foot-gears.",
+          "epistemic_shifts": [
+            "Milo and Nora learn Rule R05 (432-Hz Clockwork Resonance) and meet Mayor Penny, Clara, Sheriff Gus, and Deputy Vega.",
+            "Deputy Vega adds her first clear gear-print photograph to her secret precinct corkboard."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-01",
+            "seed_09_mayor_watch_1147"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-04",
+          "title": "The Mossy Prize at Cedar Fair",
+          "in_world_date": "2024-07-04 (Thursday, PDT) - Fourth of July Cedar Fair",
+          "locations": [
+            "loc_pinehollow_fairgrounds",
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_nora",
+            "char_milo",
+            "char_clara",
+            "char_percy_finch"
+          ],
+          "core_plot": "At the Fourth of July Cedar Fair, Nora enters a chaotic craft-and-beanbag showdown against perfectionist Clara Vance and wins a plump, hiccuping moss-covered badger-piglet she names Sprout (seed_06) from an oddly antique prize booth. Rival boy-showman Percy Finch debuts his velvet-curtained 'Mind-Reader Tent' using hidden walkie-talkies, trying to swipe customers from Uncle Hal's ring-toss stand. When Percy's smoke machine panics the fair's prize wooden carousel horses, Sprout's 12-second brass hiccup calms them down and wins Uncle Hal's reluctant permission to stay at the Barn.",
+          "epistemic_shifts": [
+            "Nora adopts Sprout and notices his rhythmic 12-second brass ticking hiccup.",
+            "Milo and Nora meet rivals Clara Vance and Percy Finch.",
+            "Percy realizes the Merriweather twins are sharp enough to threaten his showman act."
+          ],
+          "object_custody_moves": [
+            "char_sprout (companion): loc_pinehollow_fairgrounds -> char_nora (Odd-Timber Barn)"
+          ],
+          "callbacks_from": [
+            "s01_ep-03",
+            "seed_06_sprout_escapement_pin"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-05",
+          "title": "Echo-Moths of Timber Hall",
+          "in_world_date": "2024-07-11 (Thursday, PDT)",
+          "locations": [
+            "loc_timber_hall_library",
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_evelyn_okafor"
+          ],
+          "core_plot": "On a rainy Thursday, Milo researches 'H.M.' at Pinehollow Timber-Hall Library, meeting warm Archivist Evelyn Okafor and spotting a mysterious brass-locked card-catalog drawer labeled #000 behind her desk (seed_13). A cloud of luminescent paper-winged Echo-Moths flutters out of a misfiled 1894 deed box and begins loudly repeating everyone's embarrassing secrets around the Barn -- nearly exposing Uncle Hal's late-night visits to the Fortune Cabinet (tokens A-4, C-7, F-2, seed_07)! Nora lures the moths back into a cedar reading box by singing cheerful nursery rhymes so Hal's secret stays intact for now.",
+          "epistemic_shifts": [
+            "Milo spots Library Drawer #000 and learns Evelyn guards restricted pre-1894 records.",
+            "Milo overhears an Echo-Moth repeat Hal muttering 'A-4, C-7, F-2' near the Fortune Cabinet.",
+            "Evelyn notices Milo carrying an Almanac-style green notebook and quietly takes interest."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-01",
+            "s01_ep-02",
+            "seed_07_penny_arcade_tokens",
+            "seed_13_library_drawer_000"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-06",
+          "title": "Six Gears Under the Bunk Bed",
+          "in_world_date": "2024-07-18 (Thursday, PDT)",
+          "locations": [
+            "loc_odd_timber_barn",
+            "loc_finch_emporium"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_percy_finch",
+            "char_juno"
+          ],
+          "core_plot": "While Nora and Juno redecorate the Barn attic with cedar bunting, a loose floorboard beneath the twins' bunk beds reveals a UV pine-sap ink drawing of six interlocking gears -- Pinecone, Lantern, Acorn, Sawblade, Compass-Rose, and Owl (seed_05). That afternoon, Percy Finch invites the twins to a faux 'Peace Tour' of Finch's Wax & Wonder Emporium to spy on Milo's notebook. While dodging Percy's trapdoor gag, Nora spots a strange motto engraved on Percy's antique stage mirror: 'DLIOW GIVV' (seed_12), which Milo sketches into his field notebook for later decoding.",
+          "epistemic_shifts": [
+            "Milo and Nora discover the Six-Symbol Zodiac-Gear Diagram under their attic floorboard.",
+            "Milo copies Percy's 'DLIOW GIVV' mirror inscription without yet knowing Atbash.",
+            "Percy glimpses the six-pointed Pine-Gear emblem on Milo's Almanac Volume Two."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-02",
+            "s01_ep-04",
+            "seed_05_zodiac_gear_diagram",
+            "seed_12_percy_mirror_atbash"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-07",
+          "title": "The Fog-Bells of Chester's Cove",
+          "in_world_date": "2024-07-25 (Thursday, PDT)",
+          "locations": [
+            "loc_mirror_cedar_lake",
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_tinker_chester"
+          ],
+          "core_plot": "When phantom brass fog-bells ring across Mirror-Cedar Lake on a clear afternoon, Juno pedals the twins to the houseboat of eccentric retired machinist Tinker Chester McAllister to ask about the lake's acoustics. Chester delights them with a waffle-catapult breakfast, wears a cracked brass locket smelling of pine sap while humming an F-major tune (seed_08), and lets slip that the bells are echoing 'June ninety-four' before waving it off as silly nonsense. Together they rescue a pair of floating brass buoy-bells tangled in lily roots and hear a faint recorded voice calling 'Hal, shut down the third ring!'",
+          "epistemic_shifts": [
+            "Milo and Nora meet Tinker Chester and note his pine-scented locket and F-major hum.",
+            "Milo hears the 1994 echo calling Uncle Hal's name, proving Hal knew the Almanac author."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-02",
+            "seed_08_chester_amber_locket"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-08",
+          "title": "Dead-Zone Trail and the Moss Giant",
+          "in_world_date": "2024-08-03 (Saturday, PDT)",
+          "locations": [
+            "loc_basalt_crown_spires",
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_juno",
+            "char_kenji",
+            "char_agent_halvorsen"
+          ],
+          "core_plot": "Kenji Takahashi takes Juno, Milo, and Nora on an overnight forestry ridge hike, showing Milo his wall map with six red-crossed magnetic dead-zones (seed_11) where compasses spin 18 degrees inward (Rule R04). On the trail they bump into cheerful birdwatcher 'Bea' (seed_03) taking suspiciously precise compass readings near Spire #2. After dark, a gentle 14-foot Basalt-Moss Giant wanders into camp searching for its lost bronze wind-chime; Nora fabricates a replacement chime from tin camp mugs, teaching Milo that Pinehollow's oddities cannot cross outside the Basalt Crown rim.",
+          "epistemic_shifts": [
+            "Milo and Nora verify Rule R04 (The Basalt Crown Magnetic Anomaly Boundary).",
+            "Milo sketches Kenji's six red-X magnetic dead-zones into his notebook.",
+            "Milo begins suspecting 'Birdwatcher Bea' is not actually watching birds."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-01",
+            "seed_03_tourist_lapel_pin",
+            "seed_11_kenji_deadzone_map"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-09",
+          "title": "Volume One and the Oddity Trial",
+          "in_world_date": "2024-08-14 (Wednesday, PDT)",
+          "locations": [
+            "loc_odd_timber_barn",
+            "loc_finch_emporium",
+            "loc_town_square"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_hal",
+            "char_percy_finch"
+          ],
+          "core_plot": "Percy Finch marches into the Barn flashing forest-green Almanac Volume One and challenges Uncle Hal to a public 'Great Pinehollow Oddity Trial' for the right to advertise as the valley's One True Museum! Hal tries to bluff with a papier-mache jackalope until Sprout sneezes blue sparks right onto the Barn's dusty 'Owl That Never Blinks' weathervane (seed_04), making it emit a pure 432-Hz chime that wows the crowd. Furious, Percy vows to unveil a 'real mechanical marvel' from Volume One's blueprints next week.",
+          "epistemic_shifts": [
+            "Milo and Nora discover Almanac Volume One exists and is held by Percy Finch.",
+            "Sprout reacts with blue sparks to the Barn's Owl Weathervane, hinting it is a genuine artifact.",
+            "Uncle Hal secretly panics upon seeing Volume One in Percy's hands."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-01",
+            "s01_ep-04",
+            "s01_ep-06",
+            "seed_04_museum_curiosity_brass_owl"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-10",
+          "title": "The Clockwork Lumberjack & The Basement Light",
+          "in_world_date": "2024-08-22 (Thursday, PDT)",
+          "locations": [
+            "loc_town_square",
+            "loc_odd_timber_barn",
+            "loc_basement_orrery"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_hal",
+            "char_percy_finch",
+            "char_toby"
+          ],
+          "core_plot": "Season 1 Finale! On the twins' final full day of Summer 2024, Percy Finch builds a towering 30-foot steam-clockwork 'Wonder-Lumberjack' from a half-understood schematic in Almanac Volume One. Its brass governor jams, sending it stomping merrily through Town Square juggling park benches! Milo decodes the Caesar (-3) shut-off sequence in Volume Two while Nora, Toby, Juno, and Sprout climb the scaffolding to flip its pressure-release latch safely. Embarrassed, Percy drops Volume One's torn blueprint fold-out (recovered by Uncle Hal!). After a heartfelt goodbye as Milo and Nora board the bus to Portland, Uncle Hal locks the Barn doors, pulls Almanac Volume Three from his floor safe, feeds tokens A-4, C-7, F-2 into the 1954 Fortune Cabinet, and rides the secret elevator down to the spinning Basement Brass Orrery, whispering: 'Hold on, brother. One more year.'",
+          "epistemic_shifts": [
+            "Milo and Nora leave Pinehollow thinking Uncle Hal is just a lovable tourist-trap uncle.",
+            "Audience learns Uncle Hal owns Almanac Volume Three and has been secretly rebuilding the Basement Brass Orrery for his lost brother.",
+            "Percy retains Almanac Volume One's main pages, while Hal secretly pockets the Orrery fold-out schematic."
+          ],
+          "object_custody_moves": [
+            "obj_almanac_vol2: remains with char_milo (taken back to Portland for study)",
+            "obj_almanac_vol3: revealed in custody of char_uncle_hal"
+          ],
+          "callbacks_from": [
+            "s01_ep-01",
+            "s01_ep-05",
+            "s01_ep-09",
+            "seed_07_penny_arcade_tokens"
+          ],
+          "target_words": 8400
+        }
+      ]
+    },
+    {
+      "season": 2,
+      "season_title": "Second Summer, The Basement Brass Orrery & The Missing Twin Uncle's Trail",
+      "date_range": "2025-06-16 to 2025-08-21",
+      "timezone": "PDT",
+      "twins_age": 13,
+      "season_cipher_key": "Atbash Mirror Cipher (sample 'DLIOW GIVV' -> 'WORLD TREE')",
+      "macro_arc_summary": "Now 13, Milo and Nora return to Pinehollow for Summer 2025 armed with sharper detective skills and Atbash decoding. On day one they uncover Uncle Hal's secret Basement Brass Orrery, sparking a summer-long investigation into Hal's vanished identical twin brother Horatio. Along the way, Clara Vance becomes an unexpected ally, Milo finds the 1889 Timber-Fair Token, Deputy Vega joins the hunt, and undercover Agent Bea Halvorsen drops her tourist cover just as the Orrery hits its 30-year alignment.",
+      "season_climax_and_turning_point": "When FBCA vans surround the Barn and the Orrery enters runaway resonance, Nora chooses to trust Uncle Hal instead of aborting the machine; the golden cedar-light bridge opens, and Great-Uncle Horatio Merriweather steps back into Pinehollow after 30 years -- warning that the Trickster-Compass slipped out behind him.",
+      "episodes": [
+        {
+          "unit_id": "s02_ep-01",
+          "title": "Tokens A-Four, C-Seven, F-Two",
+          "in_world_date": "2025-06-16 (Monday, PDT)",
+          "locations": [
+            "loc_odd_timber_barn",
+            "loc_basement_orrery"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_hal",
+            "char_sprout"
+          ],
+          "core_plot": "Thirteen-year-old Milo and Nora bound off the coach bus for Summer 2025 and reunite with Sprout, Toby, Juno, and Uncle Hal. Remembering the Echo-Moth's clue from last summer (s01_ep-05), Milo tests brass tokens A-4, C-7, F-2 (seed_07) in the 1954 Fortune Cabinet while Hal is at the hardware store. The cabinet swings open to a hidden elevator descending into the gleaming three-story Basement Brass Orrery! Hal catches them red-handed, frantically claims it is a 'historic cider press,' and locks the stairwell -- shattering the twins' assumption that Hal knows nothing about Pinehollow's mysteries.",
+          "epistemic_shifts": [
+            "Milo and Nora discover the secret Basement Brass Orrery and realize Uncle Hal has been hiding major secrets.",
+            "Uncle Hal realizes the twins are investigating the exact same mysteries Horatio left behind."
+          ],
+          "object_custody_moves": [
+            "obj_arcade_tokens: briefly borrowed by char_milo -> reclaimed by char_uncle_hal"
+          ],
+          "callbacks_from": [
+            "s01_ep-05",
+            "s01_ep-10",
+            "seed_07_penny_arcade_tokens"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-02",
+          "title": "The Fifteen-Minute Pie Loop",
+          "in_world_date": "2025-06-21 (Saturday, PDT)",
+          "locations": [
+            "loc_odd_timber_barn",
+            "loc_mirror_cedar_lake"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_toby",
+            "char_juno"
+          ],
+          "core_plot": "While skimming stones along Cedar-Switchback Creek, Milo fishes out a strange 1889 double-headed brass Timber-Fair Token stamped 'HEADS: BORROW AN HOUR / TAILS: PAY IT BACK' (seed_14) alongside three iridescent Time-Skip Skipping-Stones. Accidentally skipping one across the Barn pond traps the yard in a hilarious 15-minute comedy time-loop just as Toby tries to bake an early birthday berry pie for Juno! Milo and Nora use each loop to practice perfect slapstick choreography, break the loop by catching all three stones mid-bounce, and keep the 1889 token as a lucky puzzle piece.",
+          "epistemic_shifts": [
+            "Milo acquires the Double-Headed 1889 Timber-Fair Token and learns Pinehollow relics can locally loop time.",
+            "Toby successfully bakes the best huckleberry pie in Pinehollow history."
+          ],
+          "object_custody_moves": [
+            "obj_1889_fair_token: unclaimed_creek_bed -> char_milo"
+          ],
+          "callbacks_from": [
+            "s01_ep-02",
+            "seed_14_double_headed_token"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-03",
+          "title": "Hammer Marks on 1894",
+          "in_world_date": "2025-06-28 (Saturday, PDT)",
+          "locations": [
+            "loc_town_square",
+            "loc_timber_hall_library"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_clara",
+            "char_mayor_vance"
+          ],
+          "core_plot": "At Pinehollow's Founders' Day Reenactment, Clara Vance's quiz-bowl speech is interrupted when Caleb Vance's bronze statue begins ticking loudly at 432 Hz! Reluctantly teaming up with Milo and Nora to save her ceremony from ruin, Clara uses a charcoal rubbing on the plaque and uncovers the hammered-out digits '1889' beneath '1894' (seed_01). Shaken that her family's official story might be flawed, Clara agrees to an uneasy truce with the twins.",
+          "epistemic_shifts": [
+            "Clara Vance learns the Town Square statue's 1894 founding date was hammered over 1889.",
+            "Clara begins transitioning from Nora's snooty rival into a reluctant mystery partner."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-01",
+            "s01_ep-03",
+            "seed_01_statue_date_1889"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-04",
+          "title": "The Poltergeist Printmaker of Finch's",
+          "in_world_date": "2025-07-05 (Saturday, PDT)",
+          "locations": [
+            "loc_finch_emporium",
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_percy_finch",
+            "char_bram_finch"
+          ],
+          "core_plot": "Percy Finch accidentally awakens a fussy 1889 Clockwork-Ink Poltergeist Printmaker in his Emporium cellar that insists on correcting typos on every tourist brochure in town. Forced to ask Milo and Nora for help while Bram Finch panics upstairs, the twins calm the printmaker by handing it a blank broadsheet to typeset. Studying the reversed metal type gives Milo his eureka moment: he applies Atbash Mirror Cipher to Percy's vanity mirror motto 'DLIOW GIVV' (seed_12) and decodes 'WORLD TREE'!",
+          "epistemic_shifts": [
+            "Milo masters the Atbash Mirror Cipher and decodes Percy's stage-mirror clue as 'WORLD TREE'.",
+            "Percy sees the twins help him honestly, planting the first tiny seed of future respect."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-06",
+            "s01_ep-10",
+            "seed_12_percy_mirror_atbash"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-05",
+          "title": "The Photograph of Two Uncle Hals",
+          "in_world_date": "2025-07-14 (Monday, PDT)",
+          "locations": [
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_nora",
+            "char_milo",
+            "char_uncle_hal"
+          ],
+          "core_plot": "During a rainy attic leak repair, Nora pries open a sealed cedar trunk and finds a faded 1988 Polaroid showing TWO identical Uncle Hals standing beside a freshly built Brass Orrery! Confronted by the twins, Hal instinctively clutches his blue-stitched cardigan elbow patch (seed_10) before finally breaking down with quiet honesty: he has an identical twin brother, Horatio Merriweather -- the author of the Three Almanacs -- who vanished into the Orrery on June 17, 1994, and Hal has spent 30 years trying to bring him home.",
+          "epistemic_shifts": [
+            "Milo and Nora learn Great-Uncle Hal has a vanished identical twin brother named Horatio who wrote the Three Almanacs.",
+            "Hal admits the Basement Brass Orrery is a rescue bridge, though he still hides Almanac Volume Three's full risks."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-01",
+            "s02_ep-01",
+            "seed_10_hal_cardigan_patch"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-06",
+          "title": "Deputy Vega's Corkboard",
+          "in_world_date": "2025-07-23 (Wednesday, PDT)",
+          "locations": [
+            "loc_odd_timber_barn",
+            "loc_sheriff_precinct"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_toby",
+            "char_deputy_vega",
+            "char_juno"
+          ],
+          "core_plot": "Juno celebrates passing her driver's test and drives the twins and Toby downtown for cedar-oil lantern supplies. While Toby tunes a broken pine-sap mineral lamp, he hears a pure 432-Hz chime resonating inside Sprout's mossy belly (seed_06). Later, Deputy Marisol Vega pulls over Juno's truck on a routine taillight check, spots Milo's UV notebook, and quietly invites the twins into the precinct back room to compare notes against her corkboard of Unexplained Pinehollow Incidents -- officially becoming their first adult ally outside the Barn.",
+          "epistemic_shifts": [
+            "Toby detects a 432-Hz clockwork hum coming from inside Sprout.",
+            "Deputy Vega and the twins form a quiet information-sharing alliance.",
+            "Juno gains her full driver's license, expanding the team's mobility."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-03",
+            "s01_ep-04",
+            "seed_06_sprout_escapement_pin"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-07",
+          "title": "Caboose Workshop at Old Cedar Switchyard",
+          "in_world_date": "2025-08-01 (Friday, PDT)",
+          "locations": [
+            "loc_old_cedar_switchyard",
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_clara",
+            "char_juno"
+          ],
+          "core_plot": "Decoding an Atbash margin trail in Almanac Volume Two leads Milo, Nora, Clara, and Juno to an overgrown 1920s rail caboose at the Old Cedar Switchyard: Horatio's secret 1994 Field Workshop! Avoiding a comical spring-loaded pine-cone security trap, they find a brass rubbing of the Six-Symbol Zodiac-Gear Diagram (seed_05), a warning reading 'DO NOT MAKE BARGAINS WITH THE COMPASS', and their very first genuine Zodiac-Gear: The Pinecone Gear of Observation!",
+          "epistemic_shifts": [
+            "Team discovers Horatio's 1994 Field Workshop and learns the Six-Symbol Diagram represents real physical Zodiac-Gears.",
+            "Team reads Horatio's first cryptic warning against bargaining with a mysterious 'Compass'."
+          ],
+          "object_custody_moves": [
+            "obj_gear_01_pinecone: unclaimed_switchyard -> char_milo"
+          ],
+          "callbacks_from": [
+            "s01_ep-06",
+            "s02_ep-05",
+            "seed_05_zodiac_gear_diagram"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-08",
+          "title": "What Tinker Chester Forgot",
+          "in_world_date": "2025-08-09 (Saturday, PDT)",
+          "locations": [
+            "loc_mirror_cedar_lake"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_tinker_chester"
+          ],
+          "core_plot": "Milo brings the Feb 29, 1992 Finch Hardware receipt ('H.M. & C.M.', seed_02) and the 1988 twin photo to Tinker Chester's houseboat. For five startling seconds, Chester's playful ramble vanishes: he recognizes Horatio's handwriting, taps his pine-scented brass locket (seed_08), and urgently warns 'Whatever you do, kids, never shake the Compass's hand!' before blinking in confusion and returning to singing about buttered toast. Milo realizes someone -- or Chester himself -- clouded his 1994 memories.",
+          "epistemic_shifts": [
+            "Milo and Nora deduce Tinker Chester is 'C.M.', Horatio's former 1986-1994 engineering partner.",
+            "Milo learns Chester's forgetfulness is linked to his cracked pine-resin locket."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-02",
+            "s01_ep-07",
+            "seed_02_almanac_receipt_feb29",
+            "seed_08_chester_amber_locket"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-09",
+          "title": "Cartographic Statute 19-C",
+          "in_world_date": "2025-08-16 (Saturday, PDT)",
+          "locations": [
+            "loc_odd_timber_barn",
+            "loc_sheriff_precinct",
+            "loc_basement_orrery"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_hal",
+            "char_agent_halvorsen",
+            "char_deputy_vega"
+          ],
+          "core_plot": "Cheerful birdwatcher 'Bea' (seed_03) pulls up to the Odd-Timber Barn in a convoy of spotless white survey vans, flashing her Federal Bureau of Cartographic Anomalies badge! Revealing she tracked the Feb 29, 2024 Leap-Day pulse right to the Barn, Agent Beatrice Halvorsen detains Uncle Hal at the Sheriff's Precinct for operating an 'unpermitted harmonic resonator' -- right as the Basement Brass Orrery begins its automatic 30-year alignment countdown with only 48 hours to spare!",
+          "epistemic_shifts": [
+            "Agent Beatrice Halvorsen's undercover identity as 'Birdwatcher Bea' is exposed.",
+            "Milo and Nora learn the Feb 29, 2024 Leap-Day pulse triggered federal monitoring.",
+            "Hal realizes his secret Orrery is now in imminent danger of confiscation."
+          ],
+          "object_custody_moves": [
+            "obj_almanac_vol3: briefly tagged as FBCA evidence -> smuggled back to char_milo by char_deputy_vega"
+          ],
+          "callbacks_from": [
+            "s01_ep-01",
+            "s01_ep-08",
+            "s02_ep-01",
+            "seed_03_tourist_lapel_pin"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-10",
+          "title": "The Bridge Across Thirty Years",
+          "in_world_date": "2025-08-21 (Thursday, PDT)",
+          "locations": [
+            "loc_basement_orrery",
+            "loc_odd_timber_barn",
+            "loc_sheriff_precinct"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_hal",
+            "char_uncle_horatio",
+            "char_toby",
+            "char_juno"
+          ],
+          "core_plot": "Season 2 Finale! As gravity ripples tilt teacups and pinecones upward across the Barn, Sheriff Gus accidentally creates a megaphone distraction that lets Uncle Hal slip out of the precinct and race home alongside Toby, Juno, and Deputy Vega. In the shaking Basement Brass Orrery, Milo spots the emergency shut-off lever while Hal begs Nora to trust him for sixty seconds so he can bring his brother home. Choosing family faith over fear, Nora releases the abort lever -- the Orrery stabilizes in a warm arch of golden cedar light, and Great-Uncle Horatio Merriweather steps back into 2025! Hal and Horatio embrace in stunned relief, until Horatio opens his palm to show a cracked 1889 brass compass and whispers: 'Hal... the Wayfinder rode our signal out of the Fold.'",
+          "epistemic_shifts": [
+            "Great-Uncle Horatio Merriweather returns from the Borrowed-Time Fold after 30 calendar years (10 subjective years).",
+            "Milo, Nora, Hal, Toby, Juno, and Deputy Vega learn the Gilded Wayfinder has escaped into Pinehollow.",
+            "Milo and Nora convince their parents to let them return to Pinehollow on every upcoming school break."
+          ],
+          "object_custody_moves": [
+            "obj_wayfinder_compass: enters Pinehollow with char_uncle_horatio (cracked housing; spirit now loose)",
+            "obj_almanac_vol3: returned to char_uncle_horatio and char_milo"
+          ],
+          "callbacks_from": [
+            "s01_ep-10",
+            "s02_ep-01",
+            "s02_ep-05",
+            "s02_ep-09",
+            "seed_07_penny_arcade_tokens"
+          ],
+          "target_words": 8400
+        }
+      ]
+    },
+    {
+      "season": 3,
+      "season_title": "Autumn Break & The Clockwork Cartographers' Vault",
+      "date_range": "2025-11-21 to 2025-11-30",
+      "timezone": "PST",
+      "twins_age": 14,
+      "season_cipher_key": "A1Z26 Number-Letter Cipher (sample '3-5-4-1-18 22-1-21-12-20' -> 'CEDAR VAULT')",
+      "macro_arc_summary": "Newly 14, Milo and Nora rush back to Pinehollow for Thanksgiving Autumn Break to help both bickering twin uncles track down the remaining Zodiac-Gears and locate the hidden Clockwork Cartographers' Vault beneath the Hollowed Giant Cedar. The Gilded Wayfinder makes its charismatic, rule-lawyering debut, tempting townsfolk with playful handshake deals -- culminating in Percy Finch's accidental pact inside the Vault.",
+      "season_climax_and_turning_point": "Inside the acoustic-locked Cartographers' Vault, the team recovers the 1889 Charter and the Compass-Rose Gear, but Percy Finch arrives via the 'WORLD TREE' root tunnel and shakes the Wayfinder's hand on a boastful one-day bargain -- allowing the Wayfinder to seize the Vault's Solstice Prism Key and flee toward Mirror-Cedar Lake.",
+      "episodes": [
+        {
+          "unit_id": "s03_ep-01",
+          "title": "Two Uncles, One Kitchen",
+          "in_world_date": "2025-11-21 (Friday, PST)",
+          "locations": [
+            "loc_odd_timber_barn",
+            "loc_timber_hall_library"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_horatio",
+            "char_uncle_hal",
+            "char_evelyn_okafor"
+          ],
+          "core_plot": "Arriving in crisp November PST air (now 14!), Milo and Nora discover that reunited twin uncles Hal and Horatio bicker hilariously over every shelf, teacup, and Barn display -- including the dusty Owl Weathervane (seed_04), which Horatio briefly checks with quiet satisfaction. Visiting Timber-Hall Library, Archivist Evelyn greets Horatio warmly as an old friend and unlocks Drawer #000 (seed_13) just far enough to hand them an 1889 A1Z26 survey fragment pointing toward the Clockwork Cartographers' Vault.",
+          "epistemic_shifts": [
+            "Archivist Evelyn reveals she knows Horatio from before 1994 and guards the Order of the Cedar Key records in Drawer #000.",
+            "Milo learns the A1Z26 cipher used by the 1889 Cartographers' Guild."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-05",
+            "s02_ep-10",
+            "seed_04_museum_curiosity_brass_owl",
+            "seed_13_library_drawer_000"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-02",
+          "title": "The Tale of 1994",
+          "in_world_date": "2025-11-22 (Saturday, PST)",
+          "locations": [
+            "loc_basement_orrery",
+            "loc_town_square"
+          ],
+          "pov_characters": [
+            "char_uncle_horatio",
+            "char_uncle_hal",
+            "char_milo",
+            "char_nora"
+          ],
+          "core_plot": "Over cocoa in the quiet Orrery chamber, Horatio tells the full story of 1989-1994: how he found the Gilded Wayfinder compass in an 1889 survey box, mistakenly trusted its clever math hints to build the Orrery, discovered its plan to trap Pinehollow in Borrowed Time, and hid the Six Zodiac-Gears before the June 17, 1994 accident. At Town Square, Horatio confirms Milo's 1889 statue discovery (seed_01): their ancestor Beatrice Merriweather co-founded Pinehollow alongside Caleb Vance.",
+          "epistemic_shifts": [
+            "Milo, Nora, and Hal learn the Merriweathers' ancestor Beatrice co-founded Pinehollow in 1889.",
+            "Team learns the Wayfinder needs all six Zodiac-Gears unlocked or destroyed to open its Grand Clockwork Dial."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s02_ep-03",
+            "s02_ep-05",
+            "seed_01_statue_date_1889"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-03",
+          "title": "The Clockwork Fire-Tower of Spire One",
+          "in_world_date": "2025-11-23 (Sunday, PST)",
+          "locations": [
+            "loc_basalt_crown_spires"
+          ],
+          "pov_characters": [
+            "char_nora",
+            "char_milo",
+            "char_juno",
+            "char_kenji"
+          ],
+          "core_plot": "Using Kenji Takahashi's red-crossed magnetic dead-zone map (seed_11), Kenji, Juno, Milo, and Nora hike through golden autumn larch forests to Basalt Crown Spire #1. Atop the ridge stands an 1889 Clockwork Fire-Tower whose rotating brass mirror-shutters test visitors with a non-violent courage-and-teamwork balance bridge. Nora bravely crosses the swaying rope catwalk to align the signal lantern while Milo solves the A1Z26 gear-dial, earning the second Zodiac-Gear: The Lantern Gear of Courage!",
+          "epistemic_shifts": [
+            "Team discovers the red-X dead-zones house real 1889 Cartographers' Guild structures.",
+            "Nora realizes her courage works best when paired with Milo's calculations."
+          ],
+          "object_custody_moves": [
+            "obj_gear_02_lantern: unclaimed_fire_tower -> char_nora"
+          ],
+          "callbacks_from": [
+            "s01_ep-08",
+            "s02_ep-07",
+            "seed_11_kenji_deadzone_map"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-04",
+          "title": "The Crow Swarm and Form 44-B",
+          "in_world_date": "2025-11-24 (Monday, PST)",
+          "locations": [
+            "loc_town_square",
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_clara",
+            "char_agent_halvorsen"
+          ],
+          "core_plot": "Agent Beatrice Halvorsen parks her FBCA observation camper near Town Square and marches into the Barn with Form 44-B to inspect Horatio's sudden 'resurrection on municipal tax rolls.' While Clara Vance dazzles Bea by citing Oregon archival statutes verbatim, a mischievous swarm of brass-beaked Clockwork Crows snatches Bea's clipboard and her 432-Hz lapel pin (seed_03)! Milo and Clara track the crows to the courthouse roof and trade them shiny aluminum pie-tins to return Bea's gear, winning Bea's grudging truce.",
+          "epistemic_shifts": [
+            "Agent Bea gains grudging respect for Milo and Clara's calm competence.",
+            "Milo notices Bea's brass compass-rose lapel pin emits a faint 432-Hz locator ping."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s02_ep-09",
+            "seed_03_tourist_lapel_pin"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-05",
+          "title": "The Auction Watch at Eleven Forty-Seven",
+          "in_world_date": "2025-11-25 (Tuesday, PST)",
+          "locations": [
+            "loc_town_square",
+            "loc_timber_hall_library"
+          ],
+          "pov_characters": [
+            "char_clara",
+            "char_mayor_vance",
+            "char_nora",
+            "char_milo"
+          ],
+          "core_plot": "At Mayor Penny's Autumn Harvest Charity Auction, Clara notices Caleb Vance's stopped 11:47 pocket watch (seed_09) vibrates and chimes softly whenever Milo walks past carrying Almanac Volume Three! Sneaking a magnifying look inside the watch lid, Clara spots a tiny scratched degree symbol next to the number 11. When Penny brushes off Clara's questions about 1889 to chase a ribbon-cutting photo, Clara quietly resolves to uncover the real Vance family truth with Milo and Nora.",
+          "epistemic_shifts": [
+            "Clara discovers the 11:47 watch lid bears a tiny degree symbol, hinting it is a survey coordinate rather than a clock time.",
+            "Clara commits fully to Team Pinehollow."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-03",
+            "s02_ep-03",
+            "seed_09_mayor_watch_1147"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-06",
+          "title": "Never Shake a Compass's Hand",
+          "in_world_date": "2025-11-26 (Wednesday, PST)",
+          "locations": [
+            "loc_odd_timber_barn",
+            "loc_hollowed_giant_cedar"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_wayfinder",
+            "char_sprout"
+          ],
+          "core_plot": "While Milo sketches near the trailhead of the Hollowed Giant Cedar, a floating, spinning brass-and-blue-enamel pocket compass hovers into view and projects a dapper 1889 surveyor hologram with monocle and top hat: The Gilded Wayfinder ('Call me Wick!'). Fast-talking and hilariously polite, Wick offers Milo an exact Vault shortcut in exchange for 'one tiny handshake and one harmless summer favor.' Sprout furiously sneezes blue sparks, and Nora slams a tin biscuit-box over the compass long enough for them to sprint back to Horatio, who confirms Rule R08: Wick CANNOT touch them or take anything without a willing handshake and literal spoken pact!",
+          "epistemic_shifts": [
+            "Milo and Nora meet the Gilded Wayfinder face-to-face and confirm Rule R08 (Strict Literal Handshake Pact Law).",
+            "Sprout demonstrates an instinctive ability to detect dishonest pacts."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s02_ep-08",
+            "s02_ep-10",
+            "seed_06_sprout_escapement_pin"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-07",
+          "title": "Thanksgiving at the Odd-Timber Barn",
+          "in_world_date": "2025-11-27 (Thursday, PST) - Thanksgiving Day 2025",
+          "locations": [
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_uncle_hal",
+            "char_uncle_horatio",
+            "char_milo",
+            "char_nora",
+            "char_toby",
+            "char_percy_finch"
+          ],
+          "core_plot": "A cozy, hilarious Thanksgiving Day feast at the Barn turns into a kitchen rivalry as Hal and Horatio duel over cedar-herb stuffing vs buttermilk biscuits while Toby, Juno, Kenji, Clara, and Deputy Vega cheer them on. Percy Finch crashes dinner in his best velvet vest to boast -- and sheepishly trade an A1Z26 map clue from Volume One for a slice of Toby's pie, casually mentioning his dad still keeps the 1992 hardware carbon-copy books (seed_02). Outside, tiny Wind-Up Pie-Tin Scouts sent by Wick try to eavesdrop through the attic window until Nora and Sprout send them rolling harmlessly down the porch steps.",
+          "epistemic_shifts": [
+            "Milo learns Bram Finch still owns the 1992 hardware ledger books matching receipt seed_02.",
+            "Percy overhears the twins planning an expedition to the Hollowed Giant Cedar.",
+            "Hal and Horatio share their first genuine laugh together in 31 years."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-02",
+            "s03_ep-01",
+            "seed_02_almanac_receipt_feb29"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-08",
+          "title": "The Sawmill Press and the Craft Gear",
+          "in_world_date": "2025-11-28 (Friday, PST)",
+          "locations": [
+            "loc_pinehollow_fairgrounds",
+            "loc_timber_hall_library"
+          ],
+          "pov_characters": [
+            "char_toby",
+            "char_milo",
+            "char_nora"
+          ],
+          "core_plot": "At Pinehollow's Friday Swap-Meet, Milo compares his 1889 Double-Headed Timber-Fair Token (seed_14) against an engraving in Almanac Volume One's copied pages and discovers Wick himself minted the tokens in 1889! Meanwhile, Toby volunteers to repair an antique 1889 cedar-shingle press behind Timber Hall; recognizing a hidden dovetail release latch by pure carpenter's instinct, Toby opens a secret brass compartment containing the third Zodiac-Gear: The Sawblade Gear of Craft!",
+          "epistemic_shifts": [
+            "Milo discovers his 1889 Timber-Fair Token was originally minted by the Gilded Wayfinder.",
+            "Toby proves his extraordinary mechanical craft and claims custody of the Sawblade Gear."
+          ],
+          "object_custody_moves": [
+            "obj_gear_03_sawblade: unclaimed_sawmill_press -> char_toby"
+          ],
+          "callbacks_from": [
+            "s02_ep-02",
+            "seed_14_double_headed_token"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-09",
+          "title": "The Three Chambers of the Cartographers' Vault",
+          "in_world_date": "2025-11-29 (Saturday, PST)",
+          "locations": [
+            "loc_hollowed_giant_cedar"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_horatio",
+            "char_clara",
+            "char_toby"
+          ],
+          "core_plot": "Beneath the roots of the Hollowed Giant Cedar, Milo realizes the Fortune Cabinet's token code A-4, C-7, F-2 (seed_07) is an F-major chord! Sounding A-C-F on three hanging cedar chimes slides open the massive gear-door to the Clockwork Cartographers' Vault! Inside, the team conquers three joyful, non-violent puzzle rooms -- a mirror-sunlight prism gallery, a counterweight balance bridge, and a giant spinning A1Z26 floor dial matching the Six-Gear Diagram (seed_05) -- drawing ever closer to the Vault's inner sanctum.",
+          "epistemic_shifts": [
+            "Team unlocks the Clockwork Cartographers' Vault using the A-4, C-7, F-2 F-major triad.",
+            "Team confirms the Vault was built by Beatrice Merriweather and Caleb Vance in 1889."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-06",
+            "s02_ep-01",
+            "seed_05_zodiac_gear_diagram",
+            "seed_07_penny_arcade_tokens"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-10",
+          "title": "The World-Tree Tunnel & Percy's Handshake",
+          "in_world_date": "2025-11-30 (Sunday, PST)",
+          "locations": [
+            "loc_hollowed_giant_cedar",
+            "loc_finch_emporium",
+            "loc_mirror_cedar_lake"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_percy_finch",
+            "char_wayfinder",
+            "char_clara"
+          ],
+          "core_plot": "Season 3 Finale! In the Vault's inner rotunda, the team discovers the fourth Zodiac-Gear (The Compass-Rose Gear of Truth) alongside the glowing Solstice Prism Key to Mirror-Cedar Lighthouse! Suddenly a hidden root-door creaks open: Percy Finch followed the 'WORLD TREE' tunnel directly from his dad's Emporium basement (seed_12)! Before Milo can warn him, the Gilded Wayfinder pops out of Percy's pocket lantern and flatters Percy into a fast handshake: 'Make me the smartest kid in this room until tomorrow noon, and you can borrow one shiny thing I drop!' Instant brass sparks fly -- Percy blurts out three trivia facts, accidentally fumbles the Solstice Prism Key he snatched, and Wick swoops away with it toward Mirror-Cedar Lighthouse, laughing 'See you at the Winter Solstice, cartographers!'",
+          "epistemic_shifts": [
+            "Team recovers the Compass-Rose Gear of Truth and discovers the 'WORLD TREE' root tunnel connects Finch's Emporium straight to the Vault.",
+            "Percy makes an impulsive handshake pact with the Wayfinder, allowing Wick to legally snatch the Solstice Prism Key.",
+            "Team realizes Wick's next target is Mirror-Cedar Lighthouse on Winter Solstice (Dec 21, 2025)."
+          ],
+          "object_custody_moves": [
+            "obj_gear_04_compass_rose: unclaimed_vault -> char_clara",
+            "Solstice Prism Key: Vault rotunda -> char_wayfinder"
+          ],
+          "callbacks_from": [
+            "s02_ep-04",
+            "s03_ep-06",
+            "s03_ep-09",
+            "seed_12_percy_mirror_atbash"
+          ],
+          "target_words": 8400
+        }
+      ]
+    },
+    {
+      "season": 4,
+      "season_title": "Winter Solstice & The Borrowed-Time Lighthouse",
+      "date_range": "2025-12-19 to 2025-12-29",
+      "timezone": "PST",
+      "twins_age": 14,
+      "season_cipher_key": "Vigenere Cipher key CEDARKEY (sample 'NMJHKRSSUI SIVB JMWV' -> 'LIGHTHOUSE PIER FOUR')",
+      "macro_arc_summary": "Three weeks later, Milo and Nora return to a snow-blanketed Pinehollow for Winter Solstice Break. As Mirror-Cedar Lighthouse awakens early, a remorseful Percy joins the rescue effort, Tinker Chester's 1994 memories are lovingly restored via sunlit Cedar-Amber resonance, Mayor Penny confronts the 1889 founding truth, Uncle Hal's cardigan yields Horatio's 1994 apology note and the Acorn Gear, and Sprout's hidden Escapement Pin saves the Lighthouse Prism from shattering the Basalt Crown.",
+      "season_climax_and_turning_point": "Inside the Reverse-Gravity Lighthouse tower, Sprout shares his Master Quartz-Cedar Escapement Pin to stabilize the Fresnel Prism and drive the Wayfinder off the island -- though Wick slips away with a copied schematic of the Orrery and vows to unveil his Clockwork Carnival at the Spring Equinox.",
+      "episodes": [
+        {
+          "unit_id": "s04_ep-01",
+          "title": "Sideways Snow Over Mirror-Cedar",
+          "in_world_date": "2025-12-19 (Friday, PST)",
+          "locations": [
+            "loc_odd_timber_barn",
+            "loc_mirror_cedar_lake"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_horatio",
+            "char_uncle_hal"
+          ],
+          "core_plot": "Milo and Nora arrive in snowy Pinehollow two days before Winter Solstice 2025 to find snowflakes hovering horizontally above Mirror-Cedar Lake! Through binoculars, the derelict inland stone Lighthouse is humming with warm golden light as the Gilded Wayfinder tests the stolen Solstice Prism Key. Horatio introduces the Vigenere cipher key CEDARKEY used on the Lighthouse's original 1889 engineering blueprints.",
+          "epistemic_shifts": [
+            "Team observes the Borrowed-Time Lighthouse activating early (Rule R11) and begins decoding CEDARKEY Vigenere blueprints."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s03_ep-10"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-02",
+          "title": "The Clause That Expired at Noon",
+          "in_world_date": "2025-12-20 (Saturday, PST)",
+          "locations": [
+            "loc_finch_emporium",
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_percy_finch",
+            "char_milo",
+            "char_nora",
+            "char_bram_finch"
+          ],
+          "core_plot": "Guilt-ridden and stripped of his pompadour swagger, Percy Finch trudges through the snow to the Odd-Timber Barn to apologize for his Vault mistake and hand over Almanac Volume One completely! Milo carefully analyzes the exact wording of Percy's Nov 30 pact ('until tomorrow noon') and confirms Wick holds zero lingering claim over Percy -- proving Rule R08's strict literalism can work in humans' favor! Moved by the twins' forgiveness, Percy pledges his Emporium props and theatrical flair to Team Pinehollow.",
+          "epistemic_shifts": [
+            "Percy officially reforms and hands Almanac Volume One to the team, reuniting all three Almanacs for the first time since 1994.",
+            "Milo realizes literal pact wording can be turned into a weapon against the Wayfinder."
+          ],
+          "object_custody_moves": [
+            "obj_almanac_vol1: char_percy_finch -> char_milo (all 3 Almanacs now united at Odd-Timber Barn)"
+          ],
+          "callbacks_from": [
+            "s01_ep-09",
+            "s03_ep-10"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-03",
+          "title": "Solstice Bridges and Pier Number Four",
+          "in_world_date": "2025-12-21 (Sunday, PST) - Winter Solstice 2025",
+          "locations": [
+            "loc_mirror_cedar_lake",
+            "loc_borrowed_time_lighthouse"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_juno",
+            "char_uncle_horatio"
+          ],
+          "core_plot": "On Winter Solstice 2025, the Lighthouse's Fresnel beam sweeps across the frozen lake, illuminating shimmering 1889 cedar-and-brass Surveyor Bridges invisible the rest of the year (Rule R11)! Pulling out the Feb 29, 1992 Finch Hardware receipt ('H.M. & C.M. - Pier #4', seed_02) and decoding 'NMJHKRSSUI SIVB JMWV', Milo leads Nora, Juno, and Horatio to a hidden brass boat-lock beneath Pier #4 -- revealing an ice-free access tunnel straight to the Lighthouse's lower archive!",
+          "epistemic_shifts": [
+            "Seed 02 (Feb 29, 1992 receipt) pays off: Pier #4 conceals Horatio and Chester's secret 1992 maintenance lock to Mirror-Cedar Island."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-02",
+            "s02_ep-08",
+            "seed_02_almanac_receipt_feb29"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-04",
+          "title": "Morning Sun Through Cedar-Amber",
+          "in_world_date": "2025-12-22 (Monday, PST)",
+          "locations": [
+            "loc_mirror_cedar_lake",
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_tinker_chester",
+            "char_uncle_horatio",
+            "char_milo",
+            "char_nora"
+          ],
+          "core_plot": "Inside Tinker Chester's houseboat, Horatio gently inspects Chester's cracked pine-scented locket (seed_08) and uncovers the hidden shard of Cedar-Amber Memory Crystal inside its lining! Following Rule R10, Nora mounts a clear glass lens in the frosty porthole to catch direct winter morning sunlight while Milo strikes an F-major tuning fork. Warm amber light washes over the cabin -- and Chester's eyes clear completely as 31 years of fog lift, sparking a joyous, tearful reunion between best friends Horatio and Chester!",
+          "epistemic_shifts": [
+            "Seed 08 pays off: Tinker Chester's 1994 memories are fully restored via Rule R10.",
+            "Chester remembers the hidden override chime for the Lighthouse Prism."
+          ],
+          "object_custody_moves": [
+            "obj_chester_amber_locket: cleared and preserved by char_tinker_chester"
+          ],
+          "callbacks_from": [
+            "s01_ep-07",
+            "s02_ep-08",
+            "seed_08_chester_amber_locket"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-05",
+          "title": "The True Charter of 1889",
+          "in_world_date": "2025-12-23 (Tuesday, PST)",
+          "locations": [
+            "loc_borrowed_time_lighthouse",
+            "loc_town_square"
+          ],
+          "pov_characters": [
+            "char_clara",
+            "char_mayor_vance",
+            "char_milo",
+            "char_nora"
+          ],
+          "core_plot": "Crossing the Solstice-lit bridge to the Lighthouse's lower Archive Room, Clara brings Mayor Penny Vance face-to-face with the original, intact June 17, 1889 Pinehollow Founding Charter signed jointly by Beatrice Merriweather and Caleb Vance (seed_01)! Reading Caleb's own apologetic journal entry explaining why he altered the 1894 statue out of vanity, Mayor Penny sets aside years of rivalry, apologizes sincerely to Clara for pushing trophies over truth, and places Pinehollow's municipal plows, generators, and town hall at the Barn's service.",
+          "epistemic_shifts": [
+            "Seed 01 pays off: Mayor Penny learns and accepts the true 1889 co-founding of Pinehollow.",
+            "Mayor Penny and Clara reconcile deeply; the town government officially backs Team Pinehollow."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-01",
+            "s02_ep-03",
+            "s03_ep-02",
+            "seed_01_statue_date_1889"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-06",
+          "title": "Snowed In With Drawer Zero-Zero-Zero",
+          "in_world_date": "2025-12-24 (Wednesday, PST)",
+          "locations": [
+            "loc_timber_hall_library"
+          ],
+          "pov_characters": [
+            "char_evelyn_okafor",
+            "char_milo",
+            "char_nora",
+            "char_uncle_horatio"
+          ],
+          "core_plot": "A cozy Christmas Eve blizzard snows the team inside Pinehollow Timber-Hall Library with cocoa and Evelyn's ginger-molasses snaps. Archivist Evelyn fully opens Catalog Drawer #000 (seed_13), unveiling the complete Order of the Cedar Key Ledger (1889-2024). Working by lantern light, Milo and Evelyn decode the CEDARKEY blueprints for the Lighthouse Fresnel Prism and discover Wick's true weakness: if the Prism's quartz escapement stays balanced, the Basalt Crown cannot be opened from inside.",
+          "epistemic_shifts": [
+            "Seed 13 pays off (Part 1): Drawer #000's complete Order of the Cedar Key Ledger is opened to the team.",
+            "Milo learns the Lighthouse Fresnel Prism requires a Master Quartz-Cedar Escapement Pin to stay stable."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-05",
+            "s03_ep-01",
+            "seed_13_library_drawer_000"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-07",
+          "title": "The Blue-Stitched Elbow Patch",
+          "in_world_date": "2025-12-25 (Thursday, PST)",
+          "locations": [
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_uncle_hal",
+            "char_uncle_horatio",
+            "char_nora",
+            "char_milo"
+          ],
+          "core_plot": "On a bright, heartwarming Holiday Morning at the Barn, Hal hangs Nora's handmade cedar-gear wreath and snags his wool cardigan's blue-stitched elbow patch (seed_10) on a nail! Out drops a folded 1994 scrap of paper -- Horatio's half-written brotherly apology note from the night before the Orrery accident -- wrapped tightly around the fifth Zodiac-Gear: The Acorn Gear of Loyalty! Realizing Horatio trusted him with the Loyalty Gear even during their worst argument, Hal and Horatio finally heal their 30-year guilt in a deeply moving sibling hug.",
+          "epistemic_shifts": [
+            "Seed 10 pays off: Hal's blue-stitched patch yields Horatio's 1994 apology note and the fifth Zodiac-Gear (Acorn).",
+            "Hal and Horatio achieve full emotional reconciliation."
+          ],
+          "object_custody_moves": [
+            "obj_gear_05_acorn: hidden in Hal's cardigan -> openly held by char_uncle_hal (5 of 6 Zodiac-Gears now found)"
+          ],
+          "callbacks_from": [
+            "s01_ep-01",
+            "s02_ep-05",
+            "seed_10_hal_cardigan_patch"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-08",
+          "title": "Chester's Blueprint Warning",
+          "in_world_date": "2025-12-26 (Friday, PST)",
+          "locations": [
+            "loc_mirror_cedar_lake",
+            "loc_sheriff_precinct",
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_tinker_chester",
+            "char_deputy_vega",
+            "char_sheriff_gus",
+            "char_milo"
+          ],
+          "core_plot": "With his 1994 memory crisp again (seed_08), Tinker Chester sketches out the Wayfinder's ultimate endgame on the Barn chalkboard: using the Lighthouse Prism to project a giant sky-high Clockwork Dial that will fold Pinehollow into a perpetual 'Summer Vacation Snow-Globe' where no school year ever starts and nobody ever grows up -- freezing real lives forever! Sheriff Gus finally puts down his 'raccoon union' excuse, picks up his megaphone for real, and organizes a cheerful town-wide snowshoe patrol with Deputy Vega.",
+          "epistemic_shifts": [
+            "Team learns the Wayfinder's full motive and endgame: freezing Pinehollow in a perpetual Clockwork Carnival of Borrowed Summer.",
+            "Sheriff Gus fully accepts Pinehollow's folklore reality and joins the town defense."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s04_ep-04",
+            "seed_08_chester_amber_locket"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-09",
+          "title": "The Upside-Down Lighthouse Staircase",
+          "in_world_date": "2025-12-27 (Saturday, PST)",
+          "locations": [
+            "loc_borrowed_time_lighthouse",
+            "loc_mirror_cedar_lake"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_hal",
+            "char_uncle_horatio",
+            "char_wayfinder"
+          ],
+          "core_plot": "Slipping through the Pier #4 boat-lock (seed_02), the Merriweathers, Chester, and Sprout ascend Mirror-Cedar Lighthouse to reclaim the Fresnel Prism. The Gilded Wayfinder greets them cheerfully like an emcee, flipping the stone spiral staircase into a hilarious Reverse-Gravity Gear-Maze and projecting warm illusions of Hal and Horatio's 1974 childhood treehouse to tempt Hal into shaking hands 'so summer never ends.' Hal laughs, pats his brother's shoulder, and replies 'Kids are supposed to grow up, pal -- otherwise they never get to meet their great-niece and nephew!'",
+          "epistemic_shifts": [
+            "Uncle Hal resists the Wayfinder's deepest nostalgic temptation, proving his emotional growth.",
+            "The Prism cracks under Wick's overdrive, threatening the Basalt Crown."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s04_ep-03",
+            "s04_ep-07",
+            "seed_02_almanac_receipt_feb29"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-10",
+          "title": "Sprout's Escapement Heart",
+          "in_world_date": "2025-12-29 (Monday, PST)",
+          "locations": [
+            "loc_borrowed_time_lighthouse",
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_nora",
+            "char_milo",
+            "char_sprout",
+            "char_uncle_horatio",
+            "char_wayfinder"
+          ],
+          "core_plot": "Season 4 Finale! As the cracked Fresnel Prism spins wildly toward blowing open the Basalt Crown, Sprout trots bravely to the brass housing, sneezes three blue sparks, and pops open a tiny mossy chest latch -- revealing the Master Quartz-Cedar Escapement Pin Horatio crafted for him in 1993 (seed_06)! Nora and Horatio tap Sprout's 432-Hz resonance to synchronize the Prism without ever removing the pin from Sprout; the golden beam stabilizes cleanly and launches the Wayfinder spinning out into the snowy clouds! Pinehollow cheers -- though Wick clutches a copied Orrery blueprint and calls down: 'Lovely rehearsal! See you at the Spring Equinox!'",
+          "epistemic_shifts": [
+            "Seed 06 pays off: Sprout is revealed to be Horatio's 1993 guardian automaton carrying the Master Quartz-Cedar Escapement Pin.",
+            "The Lighthouse is saved, though the Wayfinder escapes with a copy of the Orrery schematics."
+          ],
+          "object_custody_moves": [
+            "Solstice Prism Key: recovered and locked safely inside Mirror-Cedar Lighthouse"
+          ],
+          "callbacks_from": [
+            "s01_ep-04",
+            "s02_ep-06",
+            "s04_ep-09",
+            "seed_06_sprout_escapement_pin"
+          ],
+          "target_words": 8400
+        }
+      ]
+    },
+    {
+      "season": 5,
+      "season_title": "Spring Break & The Trickster-Compass Pact",
+      "date_range": "2026-03-20 to 2026-03-29",
+      "timezone": "PDT",
+      "twins_age": 14,
+      "season_cipher_key": "Vigenere Cipher key ORRERYSUN (sample 'FVRH KFW FVHVIEC ADUHGV' -> 'READ THE LITERAL CLAUSE')",
+      "macro_arc_summary": "Returning on the Spring Equinox (March 20, 2026, PDT), Milo and Nora find the Gilded Wayfinder running a charmingly deceptive pop-up 1889 Clockwork Carousel in Pinehollow Meadow, quietly tapping the six hexagonal Basalt Crown spires. Agent Bea Halvorsen defies federal red tape to join the town, the final Owl Zodiac-Gear is cracked out of the Barn's dusty weathervane, Clara decodes the 11:47 pocket-watch bearing -- and to save Toby and Uncle Hal during a spring gale, Milo makes a daring, razor-precisely worded temporary pact with the Wayfinder.",
+      "season_climax_and_turning_point": "With Spire #6 collapsing in a storm, Milo steps forward and shakes Wick's hand on a calculated clause: 'Release my family unharmed right now, and I will grant you one full summer day's access to the Grand Dial on June 20' -- saving everyone and setting the stage for the ultimate Summer Solstice battle of wits.",
+      "episodes": [
+        {
+          "unit_id": "s05_ep-01",
+          "title": "Spring Forward, Borrowed Backward",
+          "in_world_date": "2026-03-20 (Friday, PDT) - Spring Equinox 2026",
+          "locations": [
+            "loc_odd_timber_barn",
+            "loc_town_square"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_horatio"
+          ],
+          "core_plot": "Arriving for Spring Break on the Spring Equinox (twelve days after Oregon's March 8 PDT spring-forward), Milo notices every analog clock in Pinehollow is running exactly 1 hour and 12 minutes ahead! Inspecting his 1889 Timber-Fair Token (seed_14) under Horatio's jeweler's loupe, Milo finds a microscopic rim cipher in Vigenere (ORRERYSUN): 'FVRH KFW FVHVIEC ADUHGV' ('READ THE LITERAL CLAUSE') -- confirming the Wayfinder has begun leaking Borrowed Time back into the valley.",
+          "epistemic_shifts": [
+            "Milo uncovers the microscopic ORRERYSUN Vigenere warning on his 1889 Timber-Fair Token.",
+            "Team realizes Pinehollow's clocks are drifting due to localized Borrowed-Time leaks."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s02_ep-02",
+            "s03_ep-08",
+            "seed_14_double_headed_token"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-02",
+          "title": "The Pop-Up Carousel of Free Minutes",
+          "in_world_date": "2026-03-21 (Saturday, PDT)",
+          "locations": [
+            "loc_pinehollow_fairgrounds",
+            "loc_town_square"
+          ],
+          "pov_characters": [
+            "char_nora",
+            "char_milo",
+            "char_wayfinder",
+            "char_percy_finch"
+          ],
+          "core_plot": "Overnight, a dazzling 1889 brass-and-painted-cedar Clockwork Carousel appears in Pinehollow Meadow! Acting as a jovial carnival barker, Wick offers townsfolk 'five free borrowed minutes' to undo tiny daily mishaps (spilled coffee, missed buses) -- strictly in exchange for a friendly handshake. Percy Finch stages a rival brass-band distraction outside the fence while Milo and Nora warn every neighbor not to shake hands.",
+          "epistemic_shifts": [
+            "Townsfolk witness Wick's charming non-violent trickster style firsthand.",
+            "Percy uses his showman skills heroically to keep kids away from Wick's handshake booth."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s04_ep-02",
+            "s05_ep-01"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-03",
+          "title": "Donut Loopholes and Copper Cables",
+          "in_world_date": "2026-03-22 (Sunday, PDT)",
+          "locations": [
+            "loc_pinehollow_fairgrounds",
+            "loc_sheriff_precinct"
+          ],
+          "pov_characters": [
+            "char_juno",
+            "char_toby",
+            "char_sheriff_gus",
+            "char_deputy_vega"
+          ],
+          "core_plot": "Sheriff Gus nearly gets talked into a 'perpetually warm maple-bar donut' handshake until Deputy Vega dives across the counter with a clipboard to block it! Beneath the Carousel's wooden deck, Juno and Toby crawl through clover tunnels and discover thick braided copper cables siphoning resonance directly out of the Basalt Crown's bedrock.",
+          "epistemic_shifts": [
+            "Team discovers the Clockwork Carousel is actually a hidden resonance pump tapping the Basalt Crown."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s05_ep-02"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-04",
+          "title": "The Little Guardian of 1993",
+          "in_world_date": "2026-03-23 (Monday, PDT)",
+          "locations": [
+            "loc_odd_timber_barn",
+            "loc_basement_orrery"
+          ],
+          "pov_characters": [
+            "char_nora",
+            "char_sprout",
+            "char_uncle_horatio",
+            "char_tinker_chester"
+          ],
+          "core_plot": "When Wick sends charming miniature wind-up tin-rabbits to try coaxing Sprout away with brass carrots, Horatio and Chester open Horatio's 1993 workshop notebook to show Nora Sprout's tender origin story: Horatio built Sprout so no cartographer would ever have to face the Wayfinder alone. Given a free choice between Horatio's workshop cushion and Nora's red tool-satchel, Sprout hops straight into Nora's arms and sneezes a celebratory blue spark.",
+          "epistemic_shifts": [
+            "Seed 06 emotional payoff: Nora and Sprout's bond is officially affirmed as Sprout's chosen stewardship."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s04_ep-10",
+            "seed_06_sprout_escapement_pin"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-05",
+          "title": "Beneath the World Tree",
+          "in_world_date": "2026-03-24 (Tuesday, PDT)",
+          "locations": [
+            "loc_finch_emporium",
+            "loc_hollowed_giant_cedar"
+          ],
+          "pov_characters": [
+            "char_percy_finch",
+            "char_bram_finch",
+            "char_milo",
+            "char_clara"
+          ],
+          "core_plot": "Descending through Finch's Emporium's 'WORLD TREE' root tunnel (seed_12), Percy, Bram Finch, Milo, and Clara trace the Wayfinder's copper feeder lines right into the Hollowed Giant Cedar's amber-dripping roots! Bram Finch uses his antique surveyor's transit to clamp off two siphon valves, shaking hands afterward with Uncle Hal in a genuine, long-overdue neighborly truce.",
+          "epistemic_shifts": [
+            "Seed 12 pays off: Finch's Root-Tunnel lets the team cut Wick's underground cedar-root power taps.",
+            "Bram Finch and Uncle Hal officially end their years-long rival-shop feud."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s03_ep-10",
+            "seed_12_percy_mirror_atbash"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-06",
+          "title": "The Hexagonal Spire Network",
+          "in_world_date": "2026-03-25 (Wednesday, PDT)",
+          "locations": [
+            "loc_basalt_crown_spires",
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_kenji",
+            "char_juno",
+            "char_milo",
+            "char_uncle_horatio"
+          ],
+          "core_plot": "Spreading Kenji Takahashi's forestry wall map across the Barn dining table and connecting all six red-X magnetic dead-zones (seed_11), Milo proves they form a mathematically exact hexagon of radius 4.7 miles centered on Mirror-Cedar Lighthouse! Racing out in Kenji's survey truck, they discover Wick's mechanical scouts have already flipped four of the six spire tuning caps inward to weaken the Basalt Crown.",
+          "epistemic_shifts": [
+            "Seed 11 pays off: Team identifies all six Basalt Crown Anchor Spires and realizes Wick has reversed four of them."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-08",
+            "s03_ep-03",
+            "seed_11_kenji_deadzone_map"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-07",
+          "title": "Agent Bea Breaks Protocol",
+          "in_world_date": "2026-03-26 (Thursday, PDT)",
+          "locations": [
+            "loc_basalt_crown_spires",
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_agent_halvorsen",
+            "char_milo",
+            "char_nora",
+            "char_juno"
+          ],
+          "core_plot": "FBCA headquarters orders Agent Beatrice Halvorsen to seal the Odd-Timber Barn and place Pinehollow under federal quarantine by sunset. On the way up Cedar-Switchback Road, Bea witnesses Milo, Nora, and Juno fearlessly rescue a lost family of hikers from a runaway clockwork weathervane using pure teamwork and kindness. Tearing up her quarantine order with crisp bureaucratic panache, Bea marches into the Barn, unpins her 432-Hz brass compass-rose transponder (seed_03), and hands Milo the frequency tables: 'Filing myself under Field Consultant -- now let's fix your spires.'",
+          "epistemic_shifts": [
+            "Seed 03 pays off (Part 1): Agent Bea joins Team Pinehollow and shares her 432-Hz transponder calibration data."
+          ],
+          "object_custody_moves": [
+            "obj_bea_lapel_pin: calibration codes shared with char_milo (pin stays with char_agent_halvorsen)"
+          ],
+          "callbacks_from": [
+            "s01_ep-01",
+            "s02_ep-09",
+            "s03_ep-04",
+            "seed_03_tourist_lapel_pin"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-08",
+          "title": "The Owl That Never Blinked",
+          "in_world_date": "2026-03-27 (Friday, PDT)",
+          "locations": [
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_hal",
+            "char_uncle_horatio",
+            "char_sprout"
+          ],
+          "core_plot": "With five Zodiac-Gears lined up on the Barn table and only the Owl Gear of Wisdom still missing, Horatio admits even he hid it in a rushed panic on June 17, 1994 and wrote only 'HIDE IT IN PLAIN SIGHT OF THE TICKET BOOTH.' Sprout trots straight into the gift shop, sits before Uncle Hal's 50-cent 'Owl That Never Blinks' weathervane (seed_04), and sneezes a shower of blue sparks! Hal twists the tin owl's beak 90 degrees -- popping open the hollow pedestal to unveil the sixth and final Zodiac-Gear: The Owl Gear of Wisdom!",
+          "epistemic_shifts": [
+            "Seed 04 pays off: The sixth and final Zodiac-Gear (Owl) is recovered from Uncle Hal's dusty flea-market weathervane!",
+            "All six Zodiac-Gears are now united in the Merriweathers' custody."
+          ],
+          "object_custody_moves": [
+            "obj_gear_06_owl: loc_odd_timber_barn -> char_uncle_horatio (all 6 Zodiac-Gears now gathered)"
+          ],
+          "callbacks_from": [
+            "s01_ep-01",
+            "s01_ep-09",
+            "s03_ep-01",
+            "seed_04_museum_curiosity_brass_owl"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-09",
+          "title": "Eleven Degrees North, Forty-Seven Paces",
+          "in_world_date": "2026-03-28 (Saturday, PDT)",
+          "locations": [
+            "loc_mirror_cedar_lake",
+            "loc_town_square"
+          ],
+          "pov_characters": [
+            "char_clara",
+            "char_milo",
+            "char_nora",
+            "char_mayor_vance"
+          ],
+          "core_plot": "Putting together Clara's discovery of the scratched degree mark inside Caleb Vance's stopped 11:47 silver pocket watch (seed_09), Mayor Penny hands the watch willingly to Clara. Standing at Mirror-Cedar Pier #4, Clara sights 11 degrees North and paces 47 crisp steps to a mossy basalt marker stone! Beneath it lies a sealed brass tube containing Beatrice Merriweather's 1889 Binding Clause Addendum: detailing the exact legal mechanism of the Wayfinder's literal contract law and the Six-Steward Seal!",
+          "epistemic_shifts": [
+            "Seed 09 pays off: 11:47 leads Clara and Milo to Beatrice Merriweather's 1889 Binding Clause Addendum.",
+            "Milo now holds the complete rulebook needed to out-lawyer the Gilded Wayfinder."
+          ],
+          "object_custody_moves": [
+            "1889 Binding Clause Addendum: buried near Pier #4 -> char_milo and char_clara"
+          ],
+          "callbacks_from": [
+            "s01_ep-03",
+            "s03_ep-05",
+            "s04_ep-05",
+            "seed_09_mayor_watch_1147"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-10",
+          "title": "The Handshake in the Cedar Storm",
+          "in_world_date": "2026-03-29 (Sunday, PDT)",
+          "locations": [
+            "loc_basalt_crown_spires",
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_hal",
+            "char_toby",
+            "char_wayfinder"
+          ],
+          "core_plot": "Season 5 Finale! As a fierce spring windstorm lashes Basalt Crown Spire #6, Wick snaps the anchor guy-wires, trapping Uncle Hal and Toby on a swaying wooden scaffolding platform above a steep pine ravine while offering Milo a slick bargain for all six Zodiac-Gears. Refusing to surrender a single gear, 14-year-old Milo takes a deep breath, recalls Beatrice's Binding Addendum, and proposes a razor-precise counter-pact: 'Bring Uncle Hal and Toby safely to solid ground right now, leave Pinehollow undisturbed until June twentieth, and I will grant you one full summer day's access to the Grand Dial on June twentieth.' Thinking he has trapped Milo with an open-ended Summer Solstice day, Wick grins and shakes Milo's hand! Hal and Toby float safely down on golden breezes -- and the twins return to Portland knowing the Grand Reckoning is locked on the calendar for Saturday, June 20, 2026.",
+          "epistemic_shifts": [
+            "Milo enters a strictly worded temporary pact with the Wayfinder to save Hal and Toby without surrendering the Zodiac-Gears.",
+            "Every character knows the final showdown will occur on Summer Solstice, Saturday, June 20, 2026."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s05_ep-01",
+            "s05_ep-08",
+            "s05_ep-09"
+          ],
+          "target_words": 8400
+        }
+      ]
+    },
+    {
+      "season": 6,
+      "season_title": "Final Summer & The Grand Pinehollow Almanac Reckoning",
+      "date_range": "2026-06-15 to 2026-08-21",
+      "timezone": "PDT",
+      "twins_age": 14,
+      "season_cipher_key": "Two-Layer Atbash then Vigenere key PINEHOLLOW (sample 'ZHO CGLA RGR NTVMSRGH KVQ' -> 'PAY BACK THE BORROWED DAY')",
+      "macro_arc_summary": "Milo and Nora return for their Final Summer in Pinehollow five days before Milo's June 20 Solstice pact comes due. Every ally from Seasons 1 through 5 unites as the Gilded Wayfinder freezes June 20 at 11:59 AM and transforms Pinehollow into a whimsical, topsy-turvy Clockwork Carnival. Riding a giant wooden Clockwork Barn-Strider across Mirror-Cedar Lake, the six stewards assemble the Zodiac-Gear Circle, Hal and Horatio pull off a legendary cardigan coat-swap, and Milo checkmates the Wayfinder with the 1889 Double-Headed Token -- leading to an unforgettable, heartfelt August farewell.",
+      "season_climax_and_turning_point": "Atop the Lighthouse Dial during Frozen Solstice Hour 47, Milo invokes the literal 24-hour legal definition of 'one full summer day' plus the 1889 Timber-Fair Token's 'PAY IT BACK' clause, sealing Wick peacefully into a polite brass pocket compass and restoring Pinehollow's sunset before the twins add Volume Four to Library Drawer #000 and ride home together.",
+      "episodes": [
+        {
+          "unit_id": "s06_ep-01",
+          "title": "Five Days to Solstice",
+          "in_world_date": "2026-06-15 (Monday, PDT)",
+          "locations": [
+            "loc_odd_timber_barn",
+            "loc_basement_orrery"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_hal",
+            "char_uncle_horatio",
+            "char_clara",
+            "char_toby"
+          ],
+          "core_plot": "Milo and Nora arrive on Monday, June 15, 2026 for their final Pinehollow summer before high school. The Odd-Timber Barn has transformed into a cheerful, humming headquarters where Hal, Horatio, Toby, Juno, Clara, Percy, Chester, Evelyn, Deputy Vega, and Agent Bea huddle around the unified Three Almanacs. Milo secretly carries heavy guilt over his Solstice pact, while Nora unveils a wild copper-and-cedar schematic on her sketchbook labeled 'PROJECT BARN-STRIDER (JUST IN CASE).'",
+          "epistemic_shifts": [
+            "All three Almanacs and all six Zodiac-Gears are assembled at the Barn War-Room.",
+            "Nora introduces the early blueprint for converting the 1909 shingle-mill Barn into a mechanical defense if needed."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s05_ep-10",
+            "s04_ep-02",
+            "s05_ep-08"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-02",
+          "title": "The True 137th Founding Day",
+          "in_world_date": "2026-06-17 (Wednesday, PDT) - True 137th Founding Day",
+          "locations": [
+            "loc_town_square",
+            "loc_timber_hall_library"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_evelyn_okafor",
+            "char_mayor_vance",
+            "char_clara"
+          ],
+          "core_plot": "On Wednesday, June 17, 2026 -- Pinehollow's true 137th Founding Day (and 32 years after Horatio vanished) -- Mayor Penny and Clara proudly unveil the restored brass plaque reading 'FOUNDED JUNE 17, 1889 - BEATRICE MERRIWEATHER & CALEB VANCE' (seed_01). Inside Library Drawer #000 (seed_13), Milo and Archivist Evelyn crack Beatrice's final Two-Layer Atbash + Vigenere (PINEHOLLOW) margin note ('ZHO CGLA RGR NTVMSRGH KVQ' -> 'PAY BACK THE BORROWED DAY'), revealing Wick's touching origin: he was once a lonely 1889 surveyor's brass compass awakened by the Basalt Crown who feared being shut in a dark drawer and forgotten.",
+          "epistemic_shifts": [
+            "Seed 01 & Seed 13 final payoff: Pinehollow's true 1889 founding is publicly restored, and Milo learns Wick's core fear of being forgotten.",
+            "Milo cracks the Two-Layer Atbash + Vigenere (PINEHOLLOW) cipher."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-01",
+            "s04_ep-05",
+            "s04_ep-06",
+            "seed_01_statue_date_1889",
+            "seed_13_library_drawer_000"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-03",
+          "title": "Operation Basalt Crown",
+          "in_world_date": "2026-06-18 (Thursday, PDT)",
+          "locations": [
+            "loc_basalt_crown_spires"
+          ],
+          "pov_characters": [
+            "char_juno",
+            "char_kenji",
+            "char_clara",
+            "char_percy_finch",
+            "char_tinker_chester"
+          ],
+          "core_plot": "Three coordinated Pinehollow field teams fan out across Kenji's six hexagonal magnetic spires (seed_11) -- Juno/Kenji/Toby on the North Ridge, Clara/Percy/Bram on the West Ridge, and Hal/Horatio/Chester on the South Ridge -- racing to re-tune all six brass anchor caps so the Basalt Crown holds firm even if the Grand Dial activates! With hilarious walkie-talkie banter and clever rope-rigging, all six spires chime in unison at 432 Hz, locking the valley boundary safely around Pinehollow so the rest of Oregon can never be touched.",
+          "epistemic_shifts": [
+            "Seed 11 final payoff: All six hexagonal Basalt Crown spires are re-tuned, ensuring Wick cannot expand Borrowed Time outside Pinehollow Valley."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-08",
+            "s05_ep-06",
+            "seed_11_kenji_deadzone_map"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-04",
+          "title": "The Signal Above the Lighthouse",
+          "in_world_date": "2026-06-19 (Friday, PDT)",
+          "locations": [
+            "loc_mirror_cedar_lake",
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_agent_halvorsen",
+            "char_milo",
+            "char_nora",
+            "char_uncle_horatio"
+          ],
+          "core_plot": "On the eve of Summer Solstice, Agent Bea Halvorsen mounts her 432-Hz brass compass-rose lapel transponder (seed_03) atop the Barn's weathervane mast and triangulates a massive invisible construct hovering 200 feet above Mirror-Cedar Lighthouse: Wick's **Clockwork Sky-Dial**, ready to drop into place at sunrise! Before bed, Milo and Nora sit on the attic windowsill looking at the pine-lit valley and promise each other that whatever happens tomorrow, they face it as twins -- never alone.",
+          "epistemic_shifts": [
+            "Seed 03 final payoff: Agent Bea's lapel transponder maps the exact coordinates and altitude of the Wayfinder's hidden Sky-Dial."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-01",
+            "s05_ep-07",
+            "seed_03_tourist_lapel_pin"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-05",
+          "title": "Noon That Never Ends",
+          "in_world_date": "2026-06-20 (Saturday, PDT) - Summer Solstice 2026 - Frozen Noon",
+          "locations": [
+            "loc_town_square",
+            "loc_borrowed_time_lighthouse",
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_wayfinder",
+            "char_mayor_vance",
+            "char_sheriff_gus"
+          ],
+          "core_plot": "Summer Solstice 2026! At sunrise, the Gilded Wayfinder tips his top hat and cheerfully collects Milo's pact ('one full summer day's access to the Grand Dial on June 20'). Lowering the giant golden Clockwork Sky-Dial onto Mirror-Cedar Lighthouse, Wick immediately freezes every town clock and the high June sun at 11:59 AM so 'June 20 never reaches midnight!' Pinehollow blossoms into a whimsical, upside-down Clockwork Carnival of floating cedar footbridges, talking weathervanes, and endless calliope tunes -- while Uncle Hal notices his old mechanical pocket-watch inside his copper-lined pocket is still quietly ticking real elapsed hours (echoing seed_09's lesson about true mechanical time)!",
+          "epistemic_shifts": [
+            "Wick activates the Grand Clockwork Dial and freezes Pinehollow's sky at 11:59 AM on June 20 to stretch 'one summer day' indefinitely.",
+            "Uncle Hal and Milo discover mechanical pocket-watches shielded in copper still track real elapsed hours."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s05_ep-09",
+            "s05_ep-10",
+            "seed_09_mayor_watch_1147"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-06",
+          "title": "Shelter Under the Copper Dome",
+          "in_world_date": "2026-06-20 (Saturday, PDT) - Frozen Solstice Day - Borrowed-Time Hour 26",
+          "locations": [
+            "loc_odd_timber_barn"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_horatio",
+            "char_deputy_vega",
+            "char_sheriff_gus"
+          ],
+          "core_plot": "At Hour 26 of the frozen Solstice day, Horatio and Chester weave a copper-wire Faraday-cedar dome over the Odd-Timber Curiosities Barn, turning it into Pinehollow's cozy safe-haven where Mayor Penny, Sheriff Gus, Deputy Vega, Evelyn, Bram, Percy, Clara, Juno, Kenji, and Agent Bea shelter with thermoses of cider and granola bars. Milo blames himself for making the March 29 pact; Nora sits beside him under the attic window, reminds him his pact saved Hal and Toby's lives, and points at Hal's ticking pocket-watch: 'Wait a second -- twenty-six hours already passed!'",
+          "epistemic_shifts": [
+            "The Odd-Timber Barn becomes the town's unified refuge.",
+            "Nora sparks Milo's breakthrough realization that Wick's 'one full summer day' has already exceeded 24 real clock hours."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s06_ep-05",
+            "s05_ep-10"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-07",
+          "title": "March of the Odd-Timber Barn-Strider",
+          "in_world_date": "2026-06-20 (Saturday, PDT) - Frozen Solstice Day - Borrowed-Time Hour 34",
+          "locations": [
+            "loc_odd_timber_barn",
+            "loc_mirror_cedar_lake"
+          ],
+          "pov_characters": [
+            "char_toby",
+            "char_nora",
+            "char_tinker_chester",
+            "char_bram_finch",
+            "char_uncle_hal"
+          ],
+          "core_plot": "At Hour 34 of Frozen Solstice Day, Nora, Toby, Tinker Chester, Horatio, and Bram Finch unveil 'Project Barn-Strider': using the 1909 shingle-mill's giant cedar waterwheel gears, Bram's hardware stock, and Sprout's 432-Hz spark, they hoist the entire Odd-Timber Curiosities Barn onto four creaky, hilarious timber-spring walking legs! Armed solely with giant beanbag launchers and foam bumper shields (strictly zero-violence comedy!), the Barn-Strider clomps across Mirror-Cedar Lake's Solstice bridge while Wick's carousel toy-soldiers bounce harmlessly off its giant papier-mache Bigfoot overshoe shield!",
+          "epistemic_shifts": [
+            "The whole town's craft unites to march the Barn-Strider directly onto Mirror-Cedar Island."
+          ],
+          "object_custody_moves": [],
+          "callbacks_from": [
+            "s01_ep-01",
+            "s05_ep-05",
+            "s06_ep-01",
+            "s06_ep-06"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-08",
+          "title": "The Six Stewards of the Zodiac Ring",
+          "in_world_date": "2026-06-20 (Saturday, PDT) - Frozen Solstice Day - Borrowed-Time Hour 41",
+          "locations": [
+            "loc_borrowed_time_lighthouse"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_hal",
+            "char_uncle_horatio",
+            "char_toby",
+            "char_clara"
+          ],
+          "core_plot": "At Hour 41 of Frozen Solstice Day, the Barn-Strider docks at the base of the Lighthouse and the team climbs to the Grand Clockwork Dial platform. Following the attic floorboard's Six-Symbol Zodiac-Gear Diagram (seed_05), the six stewards lock every gear into its socket: Milo (Pinecone - Observation), Nora (Lantern - Courage), Uncle Hal (Acorn - Loyalty), Toby (Sawblade - Craft), Clara (Compass-Rose - Truth), and Uncle Horatio (Owl - Wisdom, seed_04)! Golden light engulfs the Dial -- until Wick cheekily taps the frozen midday sun and declares: 'Nice circle, kids! Too bad June twentieth isn't over yet, so my pact still has priority!'",
+          "epistemic_shifts": [
+            "Seed 04 & Seed 05 pay off: All six Zodiac-Gears are slotted by their six true stewards.",
+            "Wick blocks the Seal temporarily by claiming June 20 has not ended while the sun is frozen."
+          ],
+          "object_custody_moves": [
+            "obj_gear_01_pinecone..obj_gear_06_owl: slotted into the Grand Clockwork Dial atop Mirror-Cedar Lighthouse"
+          ],
+          "callbacks_from": [
+            "s01_ep-06",
+            "s05_ep-08",
+            "s06_ep-07",
+            "seed_04_museum_curiosity_brass_owl",
+            "seed_05_zodiac_gear_diagram"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-09",
+          "title": "Heads: Borrow an Hour, Tails: Pay It Back",
+          "in_world_date": "2026-06-20 (Saturday, PDT) - Frozen Solstice Day - Hour 47 -> True June 20 Sunset",
+          "locations": [
+            "loc_borrowed_time_lighthouse",
+            "loc_mirror_cedar_lake"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_hal",
+            "char_uncle_horatio",
+            "char_wayfinder"
+          ],
+          "core_plot": "At Hour 47 of Frozen Solstice Day, Wick challenges 'Horatio' to one last riddle-handshake inside the Dial's inner ring -- never realizing Hal and Horatio secretly swapped coats (and Hal's famous blue-stitched cardigan patch, seed_10!) behind the prism! While Hal cheerfully stalls Wick with terrible tourist-trap puns, Milo steps forward holding Hal's copper-shielded pocket-watch AND the 1889 Double-Headed Timber-Fair Token (seed_14): (1) By literal Oregon PDT law, 'one full summer day' equals 24 clock hours, and 47 hours have already elapsed; and (2) flipping Wick's own minted 1889 token ('HEADS: BORROW AN HOUR / TAILS: PAY IT BACK'), Milo legally calls the debt on every borrowed hour! Stunned and delighted by a kid who beat him fairly by the letter of his own rules, Wick tips his hat, whispers 'Promise you won't lock me in a dark drawer?', and Nora promises to display him on the sunny Library shelf. The Six-Steward Seal snaps shut -- sunset rushes warmly across June 20, and Wick settles peacefully into a gleaming, ordinary, politely chiming brass pocket compass!",
+          "epistemic_shifts": [
+            "Seed 10 & Seed 14 final payoff: Hal and Horatio's twin coat-swap and Milo's 1889 Timber-Fair Token checkmate Wick cleanly under Rule R08!",
+            "The Borrowed-Time Carnival ends peacefully; Pinehollow returns to normal June 20 sunset.",
+            "Wick is permanently sealed as an ordinary, friendly-chiming brass compass displayed in sunlight so he is never forgotten."
+          ],
+          "object_custody_moves": [
+            "obj_wayfinder_compass: sealed peacefully -> placed on sunlit shelf at loc_timber_hall_library",
+            "obj_1889_fair_token: spent to invoke Rule R08 debt-repayment -> fused harmlessly into the Lighthouse Dial plaque"
+          ],
+          "callbacks_from": [
+            "s01_ep-01",
+            "s02_ep-02",
+            "s04_ep-07",
+            "s06_ep-02",
+            "s06_ep-08",
+            "seed_10_hal_cardigan_patch",
+            "seed_14_double_headed_token"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-10",
+          "title": "Volume Four: The Next Chapter",
+          "in_world_date": "2026-08-21 (Friday, PDT) - Final Day of Summer 2026",
+          "locations": [
+            "loc_odd_timber_barn",
+            "loc_town_square",
+            "loc_timber_hall_library"
+          ],
+          "pov_characters": [
+            "char_milo",
+            "char_nora",
+            "char_uncle_hal",
+            "char_uncle_horatio",
+            "char_toby",
+            "char_juno",
+            "char_clara"
+          ],
+          "core_plot": "Series Finale! Two joyful, sunlit months later (Friday, August 21, 2026), Pinehollow celebrates True Founding & Almanac Day with a festival beneath the intact Basalt Crown (where friendly Moss Giants and Mirror-Cedar Sturgeons live peacefully alongside townsfolk). Agent Bea Halvorsen stamps Pinehollow's official federal charter as a 'Protected Living-Folklore Reserve.' Uncle Hal and Uncle Horatio pack a renovated camper van to take their long-postponed twin-brother road trip across the Pacific Northwest, handing the keys of the Odd-Timber Curiosities Barn to proud new Manager Toby Kestrel (with Juno as Assistant Manager and Sprout as Chief Mascot). At Timber-Hall Library, nearly-15-year-old Milo and Nora place their own handwritten forest-green 'Almanac Volume Four: The Next Chapter' into Drawer #000 beside the sunlit brass compass. After tearful, laughter-filled hugs with Clara, Percy, Evelyn, Chester, Vega, Gus, and their uncles, Milo and Nora board the Portland coach bus -- and as the cedar valley fades behind them, Milo flips open a farewell note signed by the whole town bearing one last cheerful cipher: 'SEE YOU NEXT SUMMER, CARTOGRAPHERS!'",
+          "epistemic_shifts": [
+            "Every 6-season character arc reaches a warm, earned, wholesome resolution.",
+            "Toby becomes Barn Manager, Juno becomes Assistant Manager, Hal and Horatio embark on their twin road trip, and Pinehollow becomes a Protected Living-Folklore Reserve.",
+            "Milo and Nora leave behind Almanac Volume Four for future young explorers."
+          ],
+          "object_custody_moves": [
+            "Odd-Timber Curiosities Barn keys: char_uncle_hal -> char_toby",
+            "obj_almanac_vol1, obj_almanac_vol2, obj_almanac_vol3 + new Volume Four: archived in loc_timber_hall_library Drawer #000",
+            "char_sprout: stays happily at Odd-Timber Barn with char_toby (with standing weekend visits from Nora and Milo)"
+          ],
+          "callbacks_from": [
+            "s01_ep-01",
+            "s01_ep-10",
+            "s02_ep-10",
+            "s03_ep-10",
+            "s04_ep-10",
+            "s05_ep-10",
+            "s06_ep-09"
+          ],
+          "target_words": 8400
+        }
+      ]
+    }
+  ],
+  "long_range_seeds": [
+    {
+      "seed_id": "seed_01_statue_date_1889",
+      "name": "The Misprinted Town-Founder Statue Date",
+      "planted_in": "s01_ep-01",
+      "reinforced_in": [
+        "s02_ep-03",
+        "s03_ep-02"
+      ],
+      "payoff_in": [
+        "s04_ep-05",
+        "s06_ep-02"
+      ],
+      "surface_appearance": "Bronze statue of Caleb Vance in Town Square reads 'FOUNDED JUNE 17, 1894' with faint hammer-dents under the '94'.",
+      "true_canonical_meaning": "Pinehollow was actually founded Monday, June 17, 1889 by Beatrice Merriweather and Caleb Vance's Cartographers' Guild; Caleb altered the plaque in 1894 to erase the Wayfinder pact.",
+      "verifiable_detail": "Plaque shows 'JUNE 17, 1894' hammered over original cast digits '1889'."
+    },
+    {
+      "seed_id": "seed_02_almanac_receipt_feb29",
+      "name": "The Leap-Day Hardware Receipt Tucked in Almanac Two",
+      "planted_in": "s01_ep-02",
+      "reinforced_in": [
+        "s02_ep-08",
+        "s03_ep-07"
+      ],
+      "payoff_in": [
+        "s04_ep-03",
+        "s04_ep-09"
+      ],
+      "surface_appearance": "Faded yellow slip tucked inside page 47 of Almanac Volume Two from Finch's Hardware Annex.",
+      "true_canonical_meaning": "Proves Horatio ('H.M.') and Tinker Chester McAllister ('C.M.') jointly built the hidden boat-lock beneath Mirror-Cedar Pier #4 on Leap Day 1992.",
+      "verifiable_detail": "Stamped 'SAT FEB 29, 1992 - 12x M4 Brass Escapement Pins + Cedar Prism Mount - Signed H.M. & C.M. - Pier #4'."
+    },
+    {
+      "seed_id": "seed_03_tourist_lapel_pin",
+      "name": "The Harmless Birding Tourist's Brass Lapel Pin",
+      "planted_in": "s01_ep-01",
+      "reinforced_in": [
+        "s01_ep-08",
+        "s02_ep-09",
+        "s03_ep-04"
+      ],
+      "payoff_in": [
+        "s05_ep-07",
+        "s06_ep-04"
+      ],
+      "surface_appearance": "Cheerful birdwatcher 'Bea' visits the Barn wearing a tiny upside-down brass compass-rose lapel pin.",
+      "true_canonical_meaning": "She is Agent Beatrice Halvorsen (FBCA), and her lapel pin is a calibrated 432-Hz Anomaly Homing Transponder that triangulates the Wayfinder's invisible Sky-Dial in S6.",
+      "verifiable_detail": "Upside-down brass compass-rose pin tuned to 432 Hz, serial tag FBCA-19C."
+    },
+    {
+      "seed_id": "seed_04_museum_curiosity_brass_owl",
+      "name": "The Barn's Dusty 'Owl That Never Blinks' Weathervane",
+      "planted_in": "s01_ep-01",
+      "reinforced_in": [
+        "s01_ep-09",
+        "s03_ep-01"
+      ],
+      "payoff_in": [
+        "s05_ep-08",
+        "s06_ep-08"
+      ],
+      "surface_appearance": "Uncle Hal charges 50 cents to tap a dusty tin-painted owl weathervane he claims came from a $4 flea market.",
+      "true_canonical_meaning": "Horatio hid the sixth and final Zodiac-Gear (The Owl Gear of Wisdom) inside the weathervane's hollow pedestal right before vanishing in 1994.",
+      "verifiable_detail": "Plaque reads 'THE OWL THAT NEVER BLINKS - 50 CENTS'; Sprout sneezes blue sparks within 3 feet of its base."
+    },
+    {
+      "seed_id": "seed_05_zodiac_gear_diagram",
+      "name": "The Six-Symbol Zodiac-Gear Diagram",
+      "planted_in": "s01_ep-06",
+      "reinforced_in": [
+        "s02_ep-07",
+        "s03_ep-09"
+      ],
+      "payoff_in": [
+        "s06_ep-08",
+        "s06_ep-10"
+      ],
+      "surface_appearance": "Faint UV pine-sap diagram beneath the Barn attic floorboard showing a ring of six gears: Pinecone, Lantern, Acorn, Sawblade, Compass-Rose, Owl.",
+      "true_canonical_meaning": "Exact blueprint for the Six-Steward Seal atop Mirror-Cedar Lighthouse that binds the Gilded Wayfinder.",
+      "verifiable_detail": "Six clockwise symbols: Pinecone (12:00), Lantern (2:00), Acorn (4:00), Sawblade (6:00), Compass-Rose (8:00), Owl (10:00)."
+    },
+    {
+      "seed_id": "seed_06_sprout_escapement_pin",
+      "name": "Sprout's Rhythmic 12-Second Brass Hiccup",
+      "planted_in": "s01_ep-04",
+      "reinforced_in": [
+        "s02_ep-06",
+        "s03_ep-06"
+      ],
+      "payoff_in": [
+        "s04_ep-10",
+        "s05_ep-04"
+      ],
+      "surface_appearance": "Nora's adorable mossy fairground critter Sprout hiccups with a soft brass tick every 12 seconds.",
+      "true_canonical_meaning": "Sprout is Horatio's 1993 guardian automaton housing the Master Quartz-Cedar Escapement Pin needed to stabilize the Lighthouse Prism.",
+      "verifiable_detail": "Tick interval strictly 12 seconds; resonates at 432 Hz inside Sprout's moss-covered chest."
+    },
+    {
+      "seed_id": "seed_07_penny_arcade_tokens",
+      "name": "The 1954 Penny-Arcade Fortune Cabinet Token Code",
+      "planted_in": "s01_ep-01",
+      "reinforced_in": [
+        "s01_ep-05",
+        "s02_ep-01"
+      ],
+      "payoff_in": [
+        "s02_ep-10",
+        "s03_ep-09"
+      ],
+      "surface_appearance": "Uncle Hal forbids touching 'Professor Tick-Tock's Fortune Cabinet', muttering it only takes tokens A-4, C-7, F-2.",
+      "true_canonical_meaning": "Tokens A-4, C-7, F-2 open the secret elevator to the Basement Brass Orrery AND spell the F-major acoustic triad (A-C-F) that unlocks the Cartographers' Vault.",
+      "verifiable_detail": "Exact token sequence: A-4, C-7, F-2 (F-major chord)."
+    },
+    {
+      "seed_id": "seed_08_chester_amber_locket",
+      "name": "Tinker Chester's Cracked Cedar-Amber Locket",
+      "planted_in": "s01_ep-07",
+      "reinforced_in": [
+        "s02_ep-08"
+      ],
+      "payoff_in": [
+        "s04_ep-04",
+        "s04_ep-08"
+      ],
+      "surface_appearance": "Tinker Chester wears an empty-looking brass locket smelling of pine sap and hums an F-major tune whenever he forgets a date.",
+      "true_canonical_meaning": "The locket's false back holds a Cedar-Amber Memory Crystal storing Chester's 1994 memories of Horatio and the Wayfinder's blueprint trap.",
+      "verifiable_detail": "Honey-gold resin shard restored by clear-glass morning sunlight + F-major tuning fork."
+    },
+    {
+      "seed_id": "seed_09_mayor_watch_1147",
+      "name": "Mayor Vance's Stopped 11:47 Heirloom Pocket Watch",
+      "planted_in": "s01_ep-03",
+      "reinforced_in": [
+        "s03_ep-05"
+      ],
+      "payoff_in": [
+        "s05_ep-09",
+        "s06_ep-05"
+      ],
+      "surface_appearance": "Mayor Penny boasts Caleb Vance's silver pocket watch stopped at 11:47 when the first sawmill whistle blew.",
+      "true_canonical_meaning": "11:47 is actually a surveyor bearing and distance (11 degrees North, 47 paces from Lighthouse Pier #4) pointing to Beatrice Merriweather's buried 1889 Binding Clause Addendum.",
+      "verifiable_detail": "Watch hands locked at 11:47; interior lid scratched with tiny degree symbol beside 11."
+    },
+    {
+      "seed_id": "seed_10_hal_cardigan_patch",
+      "name": "Uncle Hal's Blue-Stitched Cardigan Elbow Patch",
+      "planted_in": "s01_ep-01",
+      "reinforced_in": [
+        "s02_ep-05"
+      ],
+      "payoff_in": [
+        "s04_ep-07",
+        "s06_ep-09"
+      ],
+      "surface_appearance": "Uncle Hal refuses to let anyone wash or unstitch the neat blue-thread compass patch on his cardigan's left elbow.",
+      "true_canonical_meaning": "Hides Horatio's torn 1994 brotherly apology note and the fifth Zodiac-Gear (Acorn Gear of Loyalty); also enables the twin-uncle coat-swap gambit in S6E09.",
+      "verifiable_detail": "Blue cross-stitch patch on left elbow of Hal's wool cardigan."
+    },
+    {
+      "seed_id": "seed_11_kenji_deadzone_map",
+      "name": "Kenji Takahashi's Six Red-Crossed Magnetic Dead-Zones",
+      "planted_in": "s01_ep-08",
+      "reinforced_in": [
+        "s03_ep-03"
+      ],
+      "payoff_in": [
+        "s05_ep-06",
+        "s06_ep-03"
+      ],
+      "surface_appearance": "Six red X marks on Kenji's forestry wall map labeled 'DO NOT USE COMPASS HERE - MAGNETIC DRIFT'.",
+      "true_canonical_meaning": "Connecting the six X's traces the exact hexagonal Basalt Crown Anchor Spire ring centered on Mirror-Cedar Lighthouse.",
+      "verifiable_detail": "6 red X's forming a regular hexagon of radius 4.7 miles centered on Mirror-Cedar Island."
+    },
+    {
+      "seed_id": "seed_12_percy_mirror_atbash",
+      "name": "Percy Finch's Stage-Mirror Rim Inscription",
+      "planted_in": "s01_ep-06",
+      "reinforced_in": [
+        "s02_ep-04"
+      ],
+      "payoff_in": [
+        "s03_ep-10",
+        "s05_ep-05"
+      ],
+      "surface_appearance": "Antique vanity mirror in Finch's Wax & Wonder Emporium bears the nonsense brass motto 'DLIOW GIVV'.",
+      "true_canonical_meaning": "Decoded via Atbash Mirror Cipher, 'DLIOW GIVV' reads 'WORLD TREE', marking the hidden cellar Root-Tunnel connecting Finch's Emporium directly to the Hollowed Giant Cedar.",
+      "verifiable_detail": "Exact engraving 'DLIOW GIVV' -> Atbash decode 'WORLD TREE'."
+    },
+    {
+      "seed_id": "seed_13_library_drawer_000",
+      "name": "Archivist Evelyn's Brass-Locked Catalog Drawer #000",
+      "planted_in": "s01_ep-05",
+      "reinforced_in": [
+        "s03_ep-01"
+      ],
+      "payoff_in": [
+        "s04_ep-06",
+        "s06_ep-02"
+      ],
+      "surface_appearance": "Milo spots a locked brass card-catalog drawer numbered '000' tucked behind Archivist Evelyn's desk before drawer '001'.",
+      "true_canonical_meaning": "Contains the Order of the Cedar Key Ledger (1889-2024) and the final Two-Layer cipher note revealing the Wayfinder's true origin.",
+      "verifiable_detail": "Solid oak drawer with brass plate '000' opened only by Evelyn's cedar-key."
+    },
+    {
+      "seed_id": "seed_14_double_headed_token",
+      "name": "The Double-Headed 1889 Timber-Fair Token",
+      "planted_in": "s02_ep-02",
+      "reinforced_in": [
+        "s03_ep-08",
+        "s05_ep-01"
+      ],
+      "payoff_in": [
+        "s06_ep-09",
+        "s06_ep-10"
+      ],
+      "surface_appearance": "Odd brass coin Milo finds in the creek bed stamped 'HEADS: BORROW AN HOUR / TAILS: PAY IT BACK' with a compass-rose emblem.",
+      "true_canonical_meaning": "Minted by the Wayfinder in 1889; its literal inscribed rule binds him to repay every borrowed minute the moment a valid holder calls the debt.",
+      "verifiable_detail": "Brass 1889 token, 32mm diameter, rim stamped with Vigenere(ORRERYSUN) clue."
+    }
+  ]
+}

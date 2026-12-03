@@ -1,0 +1,784 @@
+{
+  "series_id": "s6_05_four_tides_chronicle",
+  "last_ingested_unit": null,
+  "current_in_world_date": "Y90 CR, M02 (Thaw-Tide) Day 14",
+  "entities": {
+    "kaelen": {
+      "name": "Kaelen of West-Echo",
+      "type": "character",
+      "age": 13,
+      "chronological_age": 72,
+      "birth_date": "Y17 CR, M03 Day 08",
+      "location": "Kelp-Shoal Shallows (sealed inside Brine-Glass Current-Dome)",
+      "craft": "Gale-Sailing (Conduit; Tide/Kiln/Hearth unlearned)",
+      "status": "in_stasis_awakening_imminent",
+      "injuries_or_conditions": [
+        "59_years_brine_glass_stasis"
+      ],
+      "role": "Reluctant young Conduit of the Four Bell-Sanctuaries",
+      "loyalty": "Four Bell-Sanctuaries / Balance of the Four Crafts",
+      "carrying": [
+        "split_bamboo_pitch_staff",
+        "saffron_wind_tunic"
+      ],
+      "last_updated": "t0_init"
+    },
+    "sera": {
+      "name": "Sera of Brine-Step",
+      "type": "character",
+      "age": 14,
+      "birth_date": "Y75 CR, M07 Day 21",
+      "location": "Kelp-Shoal Shallows (fishing skiff with Davan)",
+      "craft": "Tide-Weaving (self-taught novice)",
+      "status": "active",
+      "injuries_or_conditions": [],
+      "role": "Last Tide-Weaver of Brine-Step Reef",
+      "loyalty": "Brine-Step Reef / Davan / Chief Calder",
+      "carrying": [
+        "yael_pearl_tide_comb",
+        "kelp_skin_water_gourd"
+      ],
+      "last_updated": "t0_init"
+    },
+    "davan": {
+      "name": "Davan of Brine-Step",
+      "type": "character",
+      "age": 16,
+      "birth_date": "Y73 CR, M11 Day 05",
+      "location": "Kelp-Shoal Shallows (fishing skiff with Sera)",
+      "craft": "Non-crafter (navigator, carpenter, tactician)",
+      "status": "active",
+      "injuries_or_conditions": [],
+      "role": "Acting reef-warden of Brine-Step Reef",
+      "loyalty": "Brine-Step Reef / Sera / Chief Calder",
+      "carrying": [
+        "whalebone_sounding_hook",
+        "brass_sextant_compass",
+        "charcoal_rubbing_case"
+      ],
+      "last_updated": "t0_init"
+    },
+    "linna_vance": {
+      "name": "Linna Vance of Opaline Terrace",
+      "type": "character",
+      "age": 12,
+      "birth_date": "Y77 CR, M04 Day 12",
+      "location": "Vance Family Estate, Opaline Terrace",
+      "craft": "Kiln-Shaping (secret quarry-bout prodigy; Slag-Listening not yet discovered)",
+      "status": "active",
+      "injuries_or_conditions": [
+        "congenital_blindness_permanent"
+      ],
+      "role": "Sheltered heiress by day, underground fighter The Blind Basalt by night",
+      "loyalty": "Independent / restless under parental control",
+      "carrying": [
+        "raw_magnetite_kiln_ring",
+        "terracotta_tuning_pebbles"
+      ],
+      "last_updated": "t0_init"
+    },
+    "corvus_ash_vane": {
+      "name": "Prince Corvus Ash-Vane",
+      "type": "character",
+      "age": 16,
+      "birth_date": "Y73 CR, M06 Day 19",
+      "location": "Hegemony Ironclad Cinder-Hound (4 leagues off Kelp-Shoal Shallows)",
+      "craft": "Hearth-Forging (rage-driven) and Twin Stoker-Blades",
+      "status": "active_exiled",
+      "injuries_or_conditions": [
+        "collarbone_and_wrist_crucible_burn_scar_permanent"
+      ],
+      "role": "Exiled Crown Heir hunting the vanished Conduit",
+      "loyalty": "Cinder Hegemony / Over-Smelter Draven (conflicted)",
+      "carrying": [
+        "twin_stoker_blades",
+        "alara_unmailed_letter_in_cabin"
+      ],
+      "last_updated": "t0_init"
+    },
+    "huan_ash_vane": {
+      "name": "Master Huan Ash-Vane",
+      "type": "character",
+      "age": 57,
+      "birth_date": "Y32 CR, M09 Day 03",
+      "location": "Hegemony Ironclad Cinder-Hound (4 leagues off Kelp-Shoal Shallows)",
+      "craft": "Hearth-Forging Grand-Master (Arc-Redirection sage)",
+      "status": "active_exile_companion",
+      "injuries_or_conditions": [],
+      "role": "Retired Hegemony Grand-Marshal, Uncle to Corvus, Four-Corner Loom Grand-Steward",
+      "loyalty": "Corvus Ash-Vane / Four-Corner Loom / Balance",
+      "carrying": [
+        "cracked_jade_teacup",
+        "brass_lotus_kettle",
+        "four_corner_hemp_knot"
+      ],
+      "last_updated": "t0_init"
+    },
+    "vespera_ash_vane": {
+      "name": "Princess Vespera Ash-Vane",
+      "type": "character",
+      "age": 15,
+      "birth_date": "Y75 CR, M01 Day 28",
+      "location": "Ash-Crown Citadel",
+      "craft": "Hearth-Forging Prodigy (White-Arc Flame)",
+      "status": "active",
+      "injuries_or_conditions": [],
+      "role": "Favored Hegemony Crown Prodigy",
+      "loyalty": "Over-Smelter Draven / Imperial Supremacy",
+      "carrying": [
+        "obsidian_hairpin_crown",
+        "silver_slag_measure"
+      ],
+      "last_updated": "t0_init"
+    },
+    "draven_ash_vane": {
+      "name": "Over-Smelter Draven Ash-Vane",
+      "type": "character",
+      "age": 45,
+      "birth_date": "Y44 CR, M08 Day 14",
+      "location": "Ash-Crown Citadel",
+      "craft": "Hearth-Forging Titan (White-Arc and Jet-Flame)",
+      "status": "active",
+      "injuries_or_conditions": [],
+      "role": "Autocratic Over-Smelter of the Cinder Hegemony",
+      "loyalty": "Ash-Vane Dynasty Supremacy",
+      "carrying": [
+        "cast_basalt_crown",
+        "master_foundry_ledger"
+      ],
+      "last_updated": "t0_init"
+    },
+    "rourke": {
+      "name": "Commodore Rourke",
+      "type": "character",
+      "age": 40,
+      "birth_date": "Y49 CR, M10 Day 02",
+      "location": "Southern Sea-Lane Coaling Station",
+      "craft": "Hearth-Forging (Naval Broadside Commander)",
+      "status": "active",
+      "injuries_or_conditions": [],
+      "role": "Ambitious Hegemony Naval Commodore",
+      "loyalty": "Cinder Hegemony / Personal Promotion",
+      "carrying": [
+        "gilded_brass_spyglass"
+      ],
+      "last_updated": "t0_init"
+    },
+    "talia": {
+      "name": "Talia of Chalk-Ridge",
+      "type": "character",
+      "age": 15,
+      "birth_date": "Y74 CR, M05 Day 17",
+      "location": "Chalk-Ridge Island",
+      "craft": "Non-crafter (Cliff-Walker acrobat-warden)",
+      "status": "active",
+      "injuries_or_conditions": [],
+      "role": "Captain of the neutral Cliff-Walker Wardens",
+      "loyalty": "Chalk-Ridge Island",
+      "carrying": [
+        "ash_wood_ribbon_fans",
+        "chalk_ridge_rope_grapple"
+      ],
+      "last_updated": "t0_init"
+    },
+    "pelag": {
+      "name": "Grand-Tide Master Pelag",
+      "type": "character",
+      "age": 63,
+      "birth_date": "Y26 CR, M12 Day 09",
+      "location": "White-Arch Harbor",
+      "craft": "Tide-Weaving Grand-Master",
+      "status": "active",
+      "injuries_or_conditions": [],
+      "role": "Head of Northern Tide-Weaving Guild and Four-Corner Loom Elder",
+      "loyalty": "White-Arch Harbor / Four-Corner Loom",
+      "carrying": [
+        "narwhal_ivory_current_rod"
+      ],
+      "last_updated": "t0_init"
+    },
+    "marlo": {
+      "name": "Chancellor Marlo",
+      "type": "character",
+      "age": 48,
+      "birth_date": "Y41 CR, M03 Day 25",
+      "location": "Siltstone Bastion Inner Ring",
+      "craft": "Kiln-Shaping (Clay-Veil Restraint)",
+      "status": "active",
+      "injuries_or_conditions": [],
+      "role": "Grand Archivist and Secret Director of the Clay-Veil",
+      "loyalty": "Siltstone Bastion Isolationist Bureaucracy",
+      "carrying": [
+        "porcelain_clay_veil_seal"
+      ],
+      "last_updated": "t0_init"
+    },
+    "bera": {
+      "name": "Grand-Mason Bera",
+      "type": "character",
+      "age": 72,
+      "birth_date": "Y17 CR, M06 Day 11",
+      "location": "Opaline Terrace Kiln-Palace",
+      "craft": "Kiln-Shaping Grand-Master",
+      "status": "active",
+      "injuries_or_conditions": [],
+      "role": "Sovereign Potter-King of Opaline Terrace and Four-Corner Loom Elder",
+      "loyalty": "Opaline Terrace / Four-Corner Loom",
+      "carrying": [
+        "glazed_tea_trowel",
+        "spinning_wheel_staff"
+      ],
+      "last_updated": "t0_init"
+    },
+    "nira": {
+      "name": "Lady Nira of the Ash-Archives",
+      "type": "character",
+      "age": 15,
+      "birth_date": "Y74 CR, M10 Day 30",
+      "location": "Hegemony Governor Residence, Outer Basalt Coast",
+      "craft": "Non-crafter (Precision Blade-Thrower)",
+      "status": "active",
+      "injuries_or_conditions": [],
+      "role": "Aristocratic daughter of a Hegemony magistrate",
+      "loyalty": "Family Duty (secretly cherishes Corvus's childhood friendship)",
+      "carrying": [
+        "weighted_stiletto_spikes",
+        "corvus_copper_hairclasp"
+      ],
+      "last_updated": "t0_init"
+    },
+    "suri": {
+      "name": "Suri of the Lantern-Troupe",
+      "type": "character",
+      "age": 14,
+      "birth_date": "Y75 CR, M04 Day 04",
+      "location": "Hegemony Frontier Traveling Circus",
+      "craft": "Non-crafter (Acrobat and Pressure-Point Martial Artist)",
+      "status": "active",
+      "injuries_or_conditions": [],
+      "role": "Circus acrobat seeking independence from her seven-sister household",
+      "loyalty": "Lantern-Troupe Circus",
+      "carrying": [
+        "weighted_silk_ribbon_sash"
+      ],
+      "last_updated": "t0_init"
+    },
+    "jiro": {
+      "name": "Master Jiro the Foundry-Breaker",
+      "type": "character",
+      "age": 53,
+      "birth_date": "Y36 CR, M11 Day 19",
+      "location": "Solar-Kiln Ruin Caldera",
+      "craft": "Hearth-Forging Grand-Master (Solar Life-Breath)",
+      "status": "active_recluse",
+      "injuries_or_conditions": [],
+      "role": "Renegade Hegemony Master and Four-Corner Loom Elder",
+      "loyalty": "Four-Corner Loom / Pre-War Solar Discipline",
+      "carrying": [
+        "copper_ember_bowl",
+        "ash_wood_bellows"
+      ],
+      "last_updated": "t0_init"
+    },
+    "calder": {
+      "name": "Chief Calder of Brine-Step",
+      "type": "character",
+      "age": 40,
+      "birth_date": "Y50 CR, M02 Day 02",
+      "location": "Southern Sea-Lane (commanding Southern Reef Flotilla)",
+      "craft": "Non-crafter (Maritime Flotilla Commander)",
+      "status": "active_at_sea",
+      "injuries_or_conditions": [],
+      "role": "Chief of Brine-Step Reef and Father of Sera and Davan",
+      "loyalty": "Coral Reaches / Allied Resistance",
+      "carrying": [
+        "driftwood_command_oar"
+      ],
+      "last_updated": "t0_init"
+    },
+    "kipu": {
+      "name": "Kipu the Highland Cloud-Fox",
+      "type": "creature",
+      "age": 7,
+      "chronological_age": 66,
+      "birth_date": "Y23 CR, M05 Day 01",
+      "location": "Kelp-Shoal Shallows (sealed inside Brine-Glass Current-Dome with Kaelen)",
+      "craft": "Natural Thermal Glider",
+      "status": "in_stasis_awakening_imminent",
+      "injuries_or_conditions": [
+        "59_years_brine_glass_stasis"
+      ],
+      "role": "Kaelen's bonded four-flank-winged sky-mount",
+      "loyalty": "Kaelen",
+      "carrying": [
+        "cedar_four_seat_flight_harness",
+        "bronze_wind_bell_collar"
+      ],
+      "last_updated": "t0_init"
+    },
+    "vessel_cinder_hound": {
+      "name": "Hegemony Ironclad Cinder-Hound",
+      "type": "vessel",
+      "location": "Southern Pack-Reef (4 leagues off Kelp-Shoal Shallows)",
+      "status": "operational_low_coal",
+      "role": "Corvus Ash-Vane's aging exile steam-ironclad (32 crew)",
+      "last_updated": "t0_init"
+    }
+  },
+  "epistemic_matrix": {
+    "kaelen": {
+      "knows": [
+        "Abbot Fennic and the elders named him the Conduit at South-Reed Cloister before he fled in panic.",
+        "He sealed himself and Kipu inside a Brine-Glass Current-Dome during a violent southern storm.",
+        "His childhood friend Bera lives in Opaline Terrace."
+      ],
+      "false_beliefs": [
+        "Only a few days have passed since he fled South-Reed Cloister.",
+        "Abbot Fennic and the Four Bell-Sanctuaries are still standing untouched."
+      ],
+      "unaware_of": [
+        "59 years passed in stasis and the Cinder War has raged for 90 years.",
+        "All four Bell-Sanctuaries were silenced by the Cinder Hegemony.",
+        "The Red-Spindle Comet will return on Y93 M05 D15."
+      ],
+      "last_updated": "t0_init"
+    },
+    "sera": {
+      "knows": [
+        "Her mother Yael died during a Y82 Hegemony raid on Brine-Step Reef.",
+        "She is the last active Tide-Weaver in the Southern Reef Atolls.",
+        "Her mother taught her a soothing 4-2-4-2 lullaby and left her a Mother-of-Pearl Tide-Comb."
+      ],
+      "false_beliefs": [
+        "The Conduit vanished permanently decades ago and is only a legend.",
+        "All Hearth-Forgers are ruthless imperial raiders incapable of compassion."
+      ],
+      "unaware_of": [
+        "The Conduit is asleep beneath Kelp-Shoal Shallows.",
+        "Her pearl tide-comb was carved fifty years ago by Northern Grand-Tide Master Pelag for her grandmother.",
+        "Her mother's 4-2-4-2 lullaby encodes the pre-war Concordance Breath."
+      ],
+      "last_updated": "t0_init"
+    },
+    "davan": {
+      "knows": [
+        "Chief Calder departed to lead the Southern Reef Flotilla against Hegemony convoys.",
+        "Brine-Step Reef's watch-towers are undermanned against steam-ironclads."
+      ],
+      "false_beliefs": [
+        "Non-crafters must prove toughness through bravado to match elemental warriors."
+      ],
+      "unaware_of": [
+        "A living Gale-Sailor Conduit is about to emerge beside his fishing skiff.",
+        "Prince Corvus's ironclad Cinder-Hound is four leagues away.",
+        "An ancient Four-Tide Treaty Stone rests beneath Red-Clay Weir foundry."
+      ],
+      "last_updated": "t0_init"
+    },
+    "corvus_ash_vane": {
+      "knows": [
+        "Over-Smelter Draven scarred his collarbone and wrist in Y88 for protesting the shelling of Marl-Hollow's civilian docks.",
+        "He keeps his mother Lady Alara's unmailed Y84 wax-sealed letter hidden in his ship cabin.",
+        "He has patrolled empty southern waters aboard Cinder-Hound for two years."
+      ],
+      "false_beliefs": [
+        "Capturing the Conduit will restore his father's love and his place at Ash-Crown.",
+        "Lady Alara abandoned him voluntarily in Y84 and the unopened letter condemns his weakness.",
+        "Any surviving Conduit will be an ancient, ruthless master."
+      ],
+      "unaware_of": [
+        "Lady Alara was secretly exiled by Draven to Salt-Bell Hermitage to conceal her Basalt Confederacy ancestry.",
+        "Master Huan is the Grand-Steward of the secret Four-Corner Loom fellowship.",
+        "The Conduit is a 13-year-old boy awakening four leagues away."
+      ],
+      "last_updated": "t0_init"
+    },
+    "huan_ash_vane": {
+      "knows": [
+        "He serves as Grand-Steward of the cross-nation Four-Corner Loom alongside Bera, Pelag, and Jiro.",
+        "The gold-inlaid crack on his celadon tea-cup is a Four-Corner Loom cipher-key.",
+        "Draven's imperial war has corrupted Hearth-Forging from life-warmth into rage."
+      ],
+      "false_beliefs": [],
+      "unaware_of": [
+        "Whether the Conduit is still alive in the southern reefs.",
+        "That Draven is already funding Sky-Foundry Dirigible Dreadnoughts."
+      ],
+      "last_updated": "t0_init"
+    },
+    "linna_vance": {
+      "knows": [
+        "She can defeat adult quarry-fighters via barefoot seismic listening.",
+        "Her raw magnetite ring buzzes faintly near crude wrought-iron kettles."
+      ],
+      "false_beliefs": [
+        "Relying on friends is a trap that leads to being coddled like her parents do."
+      ],
+      "unaware_of": [
+        "The buzz in her magnetite ring points to bendable mineral slag inside wrought iron.",
+        "The Conduit has awakened and will soon seek her as his Kiln-Shaping teacher."
+      ],
+      "last_updated": "t0_init"
+    },
+    "vespera_ash_vane": {
+      "knows": [
+        "She has mastered rare White-Arc Flame and holds Draven's favor in Ash-Crown Citadel.",
+        "Corvus was banished for speaking up at Marl-Hollow."
+      ],
+      "false_beliefs": [
+        "Fear and perfection are more reliable than loyalty or love."
+      ],
+      "unaware_of": [
+        "Lady Nira still wears Corvus's hammered copper clasp beneath her collar.",
+        "The Conduit is about to resurface in the Southern Coral Reaches."
+      ],
+      "last_updated": "t0_init"
+    },
+    "draven_ash_vane": {
+      "knows": [
+        "The Red-Spindle Comet returns in three years on Y93 M05 D15, amplifying Hearth-Forging fivefold.",
+        "He exiled Lady Alara to Salt-Bell Hermitage in Y84 to erase her Basalt ancestry.",
+        "Ash-Crown's suppressed founding charter forbids unilateral war without all four craft seals."
+      ],
+      "false_beliefs": [
+        "The Conduit perished during the Year 31 Bell-Sanctuary purges.",
+        "Corvus's exile is a harmless wild-goose chase keeping a soft son out of court."
+      ],
+      "unaware_of": [
+        "Kaelen is awakening at Kelp-Shoal Shallows.",
+        "Master Huan leads the cross-nation Four-Corner Loom."
+      ],
+      "last_updated": "t0_init"
+    }
+  },
+  "object_custody": {
+    "cracked_jade_teacup": {
+      "holder": "huan_ash_vane",
+      "status": "intact_with_gold_inlaid_crack_cipher",
+      "location": "Hegemony Ironclad Cinder-Hound",
+      "history": [
+        {
+          "unit_id": "t0_init",
+          "holder": "huan_ash_vane",
+          "note": "Seed 01: Carried daily by Master Huan for tea; gold repair hides Four-Corner Loom compass glyph."
+        }
+      ]
+    },
+    "alara_unmailed_letter": {
+      "holder": "corvus_ash_vane",
+      "status": "amber_wax_seal_unbroken",
+      "location": "Corvus's locked cabin chest aboard Cinder-Hound",
+      "history": [
+        {
+          "unit_id": "t0_init",
+          "holder": "corvus_ash_vane",
+          "note": "Seed 05: Written by Lady Alara in Y84 CR before her exile to Salt-Bell Hermitage; unopened."
+        }
+      ]
+    },
+    "yael_pearl_tide_comb": {
+      "holder": "sera",
+      "status": "intact_all_teeth_present",
+      "location": "Brine-Step Reef / Kelp-Shoal Shallows",
+      "history": [
+        {
+          "unit_id": "t0_init",
+          "holder": "sera",
+          "note": "Seed 08: Carved Northern White-Arch wave-knot comb inherited from Yael."
+        }
+      ]
+    },
+    "split_bamboo_pitch_staff": {
+      "holder": "kaelen",
+      "status": "preserved_in_brine_glass_dome",
+      "location": "Kelp-Shoal Shallows",
+      "history": [
+        {
+          "unit_id": "t0_init",
+          "holder": "kaelen",
+          "note": "Collapsible glider spar and acoustic tuning flute."
+        }
+      ]
+    },
+    "fennic_copper_wind_bead": {
+      "holder": "unclaimed_ruins",
+      "status": "buried_in_ash_at_south_reed_cloister",
+      "location": "South-Reed Cloister",
+      "history": [
+        {
+          "unit_id": "t0_init",
+          "holder": "unclaimed_ruins",
+          "note": "Seed 06: Abbot Fennic's grooved acoustic bead awaiting discovery in s01_ep-03."
+        }
+      ]
+    },
+    "four_tide_treaty_stone": {
+      "holder": "submerged_in_foundry",
+      "status": "submerged_under_slag_sluice",
+      "location": "Red-Clay Weir Foundry",
+      "history": [
+        {
+          "unit_id": "t0_init",
+          "holder": "submerged_in_foundry",
+          "note": "Seed 03: Ancient pre-war basalt treaty cornerstone hidden beneath Hegemony foundry sluice."
+        }
+      ]
+    },
+    "raw_magnetite_kiln_ring": {
+      "holder": "linna_vance",
+      "status": "worn_daily",
+      "location": "Vance Family Estate, Opaline Terrace",
+      "history": [
+        {
+          "unit_id": "t0_init",
+          "holder": "linna_vance",
+          "note": "Seed 07: Grandmother's raw magnetite ring that hums near unrefined slag in wrought iron."
+        }
+      ]
+    },
+    "cracked_brass_comet_plate": {
+      "holder": "sunken_sanctuary_crypt",
+      "status": "four_rings_intact_fifth_ring_missing",
+      "location": "Sunken Bell-Sanctuary Outpost",
+      "history": [
+        {
+          "unit_id": "t0_init",
+          "holder": "sunken_sanctuary_crypt",
+          "note": "Seed 09: Missing fifth eclipse-ring currently locked inside Siltstone Bastion's hidden war-room."
+        }
+      ]
+    },
+    "fifth_eclipse_ring": {
+      "holder": "marlo",
+      "status": "locked_in_siltstone_war_room",
+      "location": "Siltstone Bastion Inner Ring",
+      "history": [
+        {
+          "unit_id": "t0_init",
+          "holder": "marlo",
+          "note": "Seed 09 counterpart: Suppressed celestial eclipse ring stored in Siltstone archive."
+        }
+      ]
+    },
+    "corvus_copper_hairclasp": {
+      "holder": "nira",
+      "status": "worn_hidden_under_left_collar",
+      "location": "Outer Basalt Coast",
+      "history": [
+        {
+          "unit_id": "t0_init",
+          "holder": "nira",
+          "note": "Seed 11: Plain hammered copper clasp forged by 11-year-old Corvus."
+        }
+      ]
+    },
+    "porcelain_clay_veil_seal": {
+      "holder": "marlo",
+      "status": "active_command_seal",
+      "location": "Siltstone Bastion Inner Ring",
+      "history": [
+        {
+          "unit_id": "t0_init",
+          "holder": "marlo",
+          "note": "Seed 12: Official command emblem of the Clay-Veil secret bureau."
+        }
+      ]
+    },
+    "four_corner_hemp_knot": {
+      "holder": "huan_ash_vane",
+      "status": "active_fellowship_token",
+      "location": "Hegemony Ironclad Cinder-Hound",
+      "history": [
+        {
+          "unit_id": "t0_init",
+          "holder": "huan_ash_vane",
+          "note": "Seed 14: Undyed four-loop hemp token shared by Huan, Bera, Pelag, and Jiro."
+        }
+      ]
+    },
+    "calder_chalk_tally_pouch": {
+      "holder": "not_yet_created",
+      "status": "pending_y90_m11_capture",
+      "location": "Southern Sea-Lane (Chief Calder still free at t=0)",
+      "history": [
+        {
+          "unit_id": "t0_init",
+          "holder": "calder",
+          "note": "Seed 04: Will be crafted and slipped overboard by Calder after his s02_ep-04 capture."
+        }
+      ]
+    }
+  },
+  "chronology_log": [
+    {
+      "unit_id": "hist_y00",
+      "date": "Y00 CR, M05 (High-Bloom) Day 15",
+      "summary": "First Red-Spindle Comet; Over-Smelter Varek launches the 90-year Cinder War."
+    },
+    {
+      "unit_id": "hist_y17",
+      "date": "Y17 CR, M03 (Reed-Rise) Day 08",
+      "summary": "Conduit Telis falls at Red-Clay Weir; Kaelen is born at West-Echo Cloister."
+    },
+    {
+      "unit_id": "hist_y31",
+      "date": "Y31 CR, M02 (Thaw-Tide) Day 14",
+      "summary": "13-year-old Kaelen and Kipu seal themselves in the Brine-Glass Current-Dome off Kelp-Shoal Shallows for 59 years."
+    },
+    {
+      "unit_id": "hist_y82",
+      "date": "Y82 CR, M11 (Ash-Moon) Day 09",
+      "summary": "Hegemony raid on Brine-Step Reef claims Yael, mother of Sera and Davan."
+    },
+    {
+      "unit_id": "hist_y84",
+      "date": "Y84 CR, M07 (Salt-Calm) Day 12",
+      "summary": "Draven secretly exiles Lady Alara to Salt-Bell Hermitage; she leaves an unmailed letter for Corvus."
+    },
+    {
+      "unit_id": "hist_y87",
+      "date": "Y87 CR, M04 (Gale-Turn) Day 04",
+      "summary": "Master Huan breaks off the 400-day siege of Siltstone Bastion after his son Tarek dies."
+    },
+    {
+      "unit_id": "hist_y88",
+      "date": "Y88 CR, M01 (Ice-Break) Day 18",
+      "summary": "Draven scars 14-year-old Corvus in the Trial of the Crucible for protesting the shelling of Marl-Hollow and exiles him."
+    },
+    {
+      "unit_id": "t0_init",
+      "date": "Y90 CR, M02 (Thaw-Tide) Day 14",
+      "summary": "Series opens: Sera and Davan fish near Kelp-Shoal Shallows as Corvus's ironclad Cinder-Hound patrols four leagues offshore."
+    }
+  ],
+  "open_promises": {
+    "seed_01_cracked_jade_teacup": {
+      "planted_in": "s01_ep-01",
+      "target_payoff": "s05_ep-09 and s06_ep-07",
+      "status": "scheduled_seed",
+      "name": "Master Huan's Cracked Celadon Jade Tea-Cup",
+      "description": "A hairline crack down the rim of Huan's celadon tea-cup is repaired with inlaid gold forming a four-corner compass glyph. Huan refuses to discard it across Books 1-3, passes a clay impression to a Siltstone potter, and uses the cup as the physical cipher-key to summon the Four-Corner Loom Masters on Winter Solstice Y92 to liberate Siltstone Bastion."
+    },
+    "seed_02_forgotten_lullaby_cadence": {
+      "planted_in": "s01_ep-02",
+      "target_payoff": "s06_ep-10",
+      "status": "scheduled_seed",
+      "name": "The Forgotten Four-Tide Lullaby (4-2-4-2 Breathing Cadence)",
+      "description": "Sera hums her late mother Yael's reef lullaby to calm Kaelen's waking nightmare; Kaelen notes its exact 4-beat inhale, 2-beat hold, 4-beat exhale, 2-beat stillness matches Abbot Fennic's sanctuary bell drills. Grand-Mason Bera taps it on clay jars, Jiro identifies it as the pre-war Concordance Breath, and Kaelen uses it in s06_ep-10 to perform peaceful Harmonic Dampening on Over-Smelter Draven."
+    },
+    "seed_03_four_tide_treaty_stone": {
+      "planted_in": "s01_ep-07",
+      "target_payoff": "s06_ep-10",
+      "status": "scheduled_seed",
+      "name": "The Ancient Four-Tide Treaty Stone Beneath Red-Clay Weir Foundry",
+      "description": "Davan discovers a submerged basalt cornerstone carved with interlocking wave, kiln, bell, and hearth seals under Red-Clay Weir foundry and takes a charcoal rubbing before the sluice floods. Marlo tries to burn the rubbing in Siltstone archives, Corvus confirms Ash-Crown's charter clause forbidding unilateral war, and Corvus and Kaelen raise the excavated stone in Ash-Crown Plaza at the Concord."
+    },
+    "seed_04_prisoners_chalk_tally": {
+      "planted_in": "s02_ep-04",
+      "target_payoff": "s04_ep-09 and s04_ep-10",
+      "status": "scheduled_seed",
+      "name": "Chief Calder's Washed-Up Prisoner Chalk Tally",
+      "description": "After Calder's capture, a waterproof oilskin pouch washes ashore holding a limestone chalk-stub and notched driftwood grouped in 7s and 13s. Davan decodes it in s04_ep-05 as the exact 13-day coal-barge rotation and Spring-Tide culvert flood window at Coke-Pit Island, enabling the s04_ep-10 prison break."
+    },
+    "seed_05_unmailed_mothers_letter": {
+      "planted_in": "s01_ep-05",
+      "target_payoff": "s05_ep-05 and s06_ep-10",
+      "status": "scheduled_seed",
+      "name": "Lady Alara's Unmailed Wax-Sealed Letter",
+      "description": "Corvus keeps an unopened, amber-wax-sealed letter written by his banished mother Lady Alara in Y84 CR, afraid to read it. He finally breaks the seal during the Solar Eclipse in s05_ep-05, learning Draven exiled Alara to Salt-Bell Hermitage to hide her pre-war Basalt Confederacy lineage, proving Corvus's bloodline unites two nations and inspiring him to send a rescue ship in s06_ep-10."
+    },
+    "seed_06_copper_wind_bead": {
+      "planted_in": "s01_ep-03",
+      "target_payoff": "s06_ep-08",
+      "status": "scheduled_seed",
+      "name": "Abbot Fennic's Split Copper Wind-Bead",
+      "description": "Recovered by Kaelen from the ashes of South-Reed Cloister, this grooved copper bead emits a sub-audible mountain harmonic when blown across. It summons wild Cloud-Foxes to save Kipu in s04_ep-04 and tunes the surviving bronze bells of West-Echo Cloister in s06_ep-08 to disperse ash-clouds before the comet battle."
+    },
+    "seed_07_magnetite_kiln_ring": {
+      "planted_in": "s02_ep-03",
+      "target_payoff": "s03_ep-09 and s06_ep-09",
+      "status": "scheduled_seed",
+      "name": "Linna's Raw Magnetite Kiln-Ring (Slag-Listening Insight)",
+      "description": "Linna wears a raw magnetite ring mined by her grandmother and offhandedly remarks in s02_ep-03 that cheap Hegemony iron pots buzz like noisy gravel compared to quiet pure silverware. Trapped in a wrought-iron prison cage in s03_ep-09, she focuses on that trace slag buzz to invent Iron-Shaping, later ripping apart the Sky-Foundry flagship's iron trusses in s06_ep-09."
+    },
+    "seed_08_pearl_tide_comb": {
+      "planted_in": "s01_ep-01",
+      "target_payoff": "s01_ep-09 and s06_ep-04",
+      "status": "scheduled_seed",
+      "name": "Yael's Mother-of-Pearl Tide-Comb",
+      "description": "Sera's cherished pearl hair-comb bears a Northern White-Arch wave-knot carving. When Master Pelag sees it in s01_ep-08, he recognizes it as the betrothal comb he carved fifty years earlier for Sera's grandmother before she fled Northern rigid custom, moving Pelag to lift the guild ban on female combat Tide-Weavers and ultimately uniting the Northern and Southern Reef guilds in s06_ep-04."
+    },
+    "seed_09_comet_astrolabe_plate": {
+      "planted_in": "s01_ep-06",
+      "target_payoff": "s04_ep-01 and s05_ep-04",
+      "status": "scheduled_seed",
+      "name": "The Cracked Brass Comet-Plate (Missing Fifth Ring)",
+      "description": "An ancient brass celestial disc found in a flooded Bell-Sanctuary crypt is missing its fifth eclipse-ring. Davan recovers the fifth ring from Siltstone Bastion's hidden war-room in s03_ep-06, calculating both the exact Y92 M08 D01 Solar Eclipse window and the Y93 M05 D15 Red-Spindle Comet hour."
+    },
+    "seed_10_burnt_blueprint_dreadnought": {
+      "planted_in": "s01_ep-07",
+      "target_payoff": "s06_ep-09",
+      "status": "scheduled_seed",
+      "name": "Davan's Lost Hot-Air Lift-Valve Sketch",
+      "description": "During the defense of East-Chime Cloister (s01_ep-07), Davan's charcoal blueprint for a counterweighted hot-air lift-valve blows off the cliff and is retrieved by Commodore Rourke's scout. The Hegemony weaponizes it into Draven's Sky-Foundry Dirigible Dreadnoughts (unveiled s04_ep-02), and Davan exploits the exact counterweight bottleneck he drew in s01 to ground the fleet harmlessly in s06_ep-09."
+    },
+    "seed_11_nira_copper_hairclasp": {
+      "planted_in": "s02_ep-05",
+      "target_payoff": "s04_ep-10 and s06_ep-10",
+      "status": "scheduled_seed",
+      "name": "Lady Nira's Hammered Copper Hair-Clasp",
+      "description": "Despite wearing Vespera's silver court livery, Nira secretly pins her sleeve-ribbon with a plain hammered copper clasp forged by 11-year-old Corvus. This quiet anchor foreshadows her s04_ep-10 rebellion at Coke-Pit Island, where she sabotages Vespera's cable-car trap to save Corvus and Davan."
+    },
+    "seed_12_porcelain_clay_veil_seal": {
+      "planted_in": "s02_ep-02",
+      "target_payoff": "s03_ep-06 and s03_ep-10",
+      "status": "scheduled_seed",
+      "name": "Chancellor Marlo's Unmarked Porcelain Shard",
+      "description": "A terrified merchant whispers that anyone mentioning the Cinder War inside Siltstone Bastion finds a glazed porcelain shard on their threshold before vanishing. Tracking the kiln-stamp on the shards exposes Marlo's subterranean Clay-Veil bureau in s03_ep-06, whose command seal Vespera hijacks in s03_ep-10."
+    },
+    "seed_13_blue_slag_glass_shard": {
+      "planted_in": "s02_ep-06",
+      "target_payoff": "s06_ep-09",
+      "status": "scheduled_seed",
+      "name": "Vespera's Unbalanced White-Arc Vitrification",
+      "description": "When Vespera fires White-Arc Flame in s02_ep-06, it vitrifies basalt into cracked cobalt-blue glass; Master Huan remarks quietly that ungrounded arc-heat eventually fractures the wielder's own inner rhythm. After Nira, Suri, and Corvus leave her, Vespera's rhythm splinters at the Coronation Crucible in s06_ep-09, allowing Corvus and Sera to bind her safely."
+    },
+    "seed_14_four_corner_loom_token": {
+      "planted_in": "s01_ep-04",
+      "target_payoff": "s05_ep-09 and s06_ep-07",
+      "status": "scheduled_seed",
+      "name": "The Woven Hemp Four-Corner Knot",
+      "description": "Master Huan ties a rare four-loop hemp knot onto a harbor tea-crate in s01_ep-04. Davan spots identical knots hanging in Grand-Mason Bera's pottery workshop, Pelag's tide-house, and Jiro's caldera hut, culminating in the reveal of the cross-nation Four-Corner Loom fellowship that liberates Siltstone Bastion."
+    },
+    "macro_red_spindle_comet": {
+      "planted_in": "s02_ep-05",
+      "target_payoff": "s06_ep-08 to s06_ep-10",
+      "status": "scheduled_macro",
+      "name": "Red-Spindle Comet Return (Y93 M05 D15)",
+      "description": "90-year iron comet returns for 4 hours (14:00-18:00 Ash-Crown time), amplifying Hearth-Forging x5 as Draven launches his 12 Sky-Foundry Dreadnoughts."
+    },
+    "macro_nonviolent_dilemma": {
+      "planted_in": "s01_ep-03",
+      "target_payoff": "s06_ep-10",
+      "status": "scheduled_macro",
+      "name": "Kaelen's Non-Violent Vow vs. Stopping Draven",
+      "description": "Kaelen refuses to break the Bell-Sanctuary vow against killing, resolving the climax through 4-2-4-2 Harmonic Dampening."
+    }
+  },
+  "resolved_promises": [],
+  "world_rules_active": [
+    "R01: Tide-Weaving Moisture Dependency and Lunar Scaling - Tide-Weavers manipulate existing liquid water, brine, snow, mist, or plant moisture within 40 paces and cannot generate water from dry air. Strength drops 50 percent in arid inland midday heat, increases 40 percent under the Full Moon (Day 15 of every month), and drops to absolute zero during a Total Lunar Eclipse (Y90 CR M09 Day 15 for 18 minutes at midnight).",
+    "R02: Tide-Weaving Restorative Healing Limits - Thermal-current healing redirects warmth and blood circulation to close fresh wounds, break fever, and stabilize shock. It cannot regrow lost limbs, cure congenital blindness (Linna Vance remains permanently blind across all 6 books), or erase old healed scar tissue (Corvus Ash-Vane's collarbone-and-wrist burn scar remains permanent).",
+    "R03: Kiln-Shaping Mineral Contact and Slag-Listening Boundary - Kiln-Shaping requires grounded proximity to unrefined clay, limestone, basalt, sand, or mineral ore. It fails completely on timber, bone, pure ice, deep open sea, and crucible-refined white-steel. In s03_ep-09, Linna Vance pioneers Slag-Listening, allowing her to bend crude Hegemony wrought-iron by sensing trace unrefined slag impurities; pure refined crucible steel remains unbendable.",
+    "R04: Gale-Sailing Acoustic Stance and Pacifist Breath Vow - Gale-Sailing steers pressure differentials, thermals, and resonant sound-columns using circular footwork and diaphragmatic cadence. Airtight iron boxes choke Gale-Sailing until a vent cracks open. Bound by Abbot Fennic's Bell-Sanctuary Vow, Kaelen strictly refuses to create lethal lung-vacuums or deliberately kill any adversary.",
+    "R05: Hearth-Forging Breath-Heat, Sub-Zero Decay, and Solar Eclipse Cutoff - Hearth-Forging converts metabolic breath and ambient solar warmth into directed flame, molten tempering, or Vespera's rare high-voltage White-Arc Flame. It weakens sharply in sub-zero glacial cold (requiring double breath-recovery), fails underwater, and drops to absolute zero across the entire globe during the Total Solar Eclipse on Y92 CR M08 Day 01 from 11:42 to 11:50 Ash-Crown local time.",
+    "R06: Hearth-Forging Fuel Source (Rage vs. Solar Life-Breath) - Modern Hegemony military training fuels flame through rage and adrenaline. When Corvus Ash-Vane surrenders his hatred after defecting in s05_ep-05, his flame collapses to weak sparks throughout s05_ep-06 and s05_ep-07 until Master Jiro's Solar-Kiln training in s05_ep-08 teaches him to ignite steady crimson-gold flame from balanced solar life-breath.",
+    "R07: Conduit Resonance and Fragility Clause - The Conduit must learn the four crafts in harmonic cycle (Gale -> Tide -> Kiln -> Hearth) to achieve full mastery. Conduit Resonance channels the pooled skill of past Conduits, cannot be forced through wrath without losing precision, and carries a lethal lineage risk: if the Conduit is killed while actively channeling full Resonance, the Conduit cycle ends forever. After Vespera's white-arc strike in s03_ep-10, Kaelen's upper-back scar blocks voluntary Resonance until cleared in s06_ep-09.",
+    "R08: Non-Lethal Four-Tide Harmonic Dampening - Unbinding a master's elemental craft without killing them requires locking onto their internal breath-rhythm using the ancient 4-2-4-2 Concordance Lullaby cadence while maintaining absolute moral stillness. If the Conduit harbors hatred or doubt, the adversary's thermal will shatters the Conduit's spirit instead.",
+    "R09: Red-Spindle Comet and Spring-Tide Amplification Physics - Every 90 years, the iron-rich Red-Spindle Comet grazes the upper atmosphere for exactly 4 hours (Y00 CR M05 D15 and Y93 CR M05 D15, 14:00 to 18:00 Ash-Crown time), amplifying all Hearth-Forging fivefold. Because Y93 M05 D15 coincides with a Full Moon, Tide-Weaving simultaneously receives its +40 percent Spring-Tide boost.",
+    "R10: Coal Logistics, Mount Fatigue, and Zero Teleportation - Hegemony steam-ironclads travel up to 110 leagues/day and must coal every 550 leagues. Steam-crawlers burn 2 tons of anthracite per 30 leagues (55 leagues/day on basalt roads, 20 on mountain passes). Kipu the Cloud-Fox flies up to 180 leagues/day (8 hours flight, mandatory 16 hours rest/forage; drops to 90 leagues/day in storms or with 5+ riders). Every episode transition obeys the Continental Travel-Time Table.",
+    "R11: Acoustic and Courier Fog-of-War (No Telepathy or Radio) - No radio, telegraph, or telepathy exists. Long-distance intelligence moves solely via carrier-gull (120 leagues/day), daytime brass heliograph towers (line-of-sight clear weather only), river-skiff courier, or steam-packet ship. Characters cannot act on cross-continental news until a documented carrier arrives.",
+    "R12: Natural Multi-Year Aging and Clean PG-13 / TV-14 Firewall - The chronicle spans exactly 3 years and 3 months (Y90 CR M02 D14 to Y93 CR M05 D24). Every living character ages naturally on their canonical birthday. All 60 episodes uphold a strict Clean PG-13 / TV-14 firewall: zero explicit content, zero graphic gore, zero minor sexualization, emphasizing kinetic craft choreography, humor, grief recovery, found-family devotion, and moral redemption."
+  ],
+  "season_compactions": []
+}

@@ -1,0 +1,2930 @@
+{
+  "series_id": "s6_05_four_tides_chronicle",
+  "title": "The Four Tides Chronicle",
+  "style": "Avatar: The Last Airbender Style (Four-Nation Elemental-Craft Journey & Found-Family Epic)",
+  "rating": "Clean PG-13 / TV-14 (kinetic adventure, spiritual craft, zero explicit content)",
+  "seasons": 6,
+  "episodes_per_season": 10,
+  "target_words_per_episode": 8400,
+  "min_words_per_episode": 7200,
+  "created_at": "2026-12-03T11:09:46.350686+00:00",
+  "series_logline": "After 59 years sealed in a submerged reef-dome during a 90-year industrial war, a reluctant young Gale-Sailing Conduit joins a resourceful reef-sibling duo, a fierce blind Kiln-Shaping prodigy, and eventually an exiled Hegemony prince to master four elemental crafts and end an autocrat's comet-fueled conquest without sacrificing his vow of mercy.",
+  "thematic_core": "Found-family loyalty, craft as listening rather than domination, moral redemption earned through humble service, grief transformed into compassion, and courage strong enough to choose peace over vengeance.",
+  "content_firewall": "Strict Clean PG-13 / TV-14 across all 60 episodes: zero explicit content, zero graphic gore, zero minor sexualization, zero em/en-dashes, pure clean ASCII Fountain screenplay.",
+  "four_craft_nations": {
+    "coral_reaches": {
+      "craft": "Tide-Weaving (Water, Currents, Ice & Restorative Circulation)",
+      "capital_and_hubs": [
+        "Brine-Step Reef (Southern Tidal Atoll village of Sera, Davan, and Chief Calder)",
+        "White-Arch Harbor (Northern Glacier Estuary citadel ruled by Archon Valen and Grand-Tide Master Pelag)",
+        "Kelp-Shoal Shallows (Southern outer pack-reef where Kaelen's Brine-Glass Dome rested for 59 years)"
+      ],
+      "culture_and_doctrine": "Maritime reef-guilds and glacier-arch weavers who treat currents as living partnerships rather than tools. Southern Reef communities suffered decades of Hegemony raids that abducted Tide-Weavers, leaving Sera as the last active weaver in Brine-Step."
+    },
+    "basalt_confederacy": {
+      "craft": "Kiln-Shaping (Earth, Clay, Limestone, Basalt & Seismic Listening)",
+      "capital_and_hubs": [
+        "Siltstone Bastion (Concentric ringed inland metropolis ringed by three clay-basalt walls; seat of the Basalt Sovereign and Chancellor Marlo's Clay-Veil bureau)",
+        "Opaline Terrace (Stepped hillside ceramic-and-chute city governed by eccentric Grand-Mason Bera; birthplace of blind prodigy Linna Vance)",
+        "Red-Clay Weir (River-lock foundry town occupied by Hegemony coal-barges; hides the submerged Four-Tide Treaty Stone)",
+        "Marl-Hollow (Quarry border-town where fugitives Corvus and Huan shelter in Book 2)",
+        "Chalk-Ridge Island (Neutral limestone cliff-island guarded by Talia and the non-crafter Cliff-Walker acrobat-wardens)",
+        "Basalt Pillars (Towering volcanic sea-stacks along the western coast where the Book 6 Concordance showdown unfolds)"
+      ],
+      "culture_and_doctrine": "Enduring, rooted, guild-structured stonework and kiln-craft traditions. Outwardly vast and resilient, yet weakened by Siltstone Bastion's bureaucratic denial of the 90-year war."
+    },
+    "four_bell_sanctuaries": {
+      "craft": "Gale-Sailing (Air, Pressure Gradients, Gliders & Acoustic Wind-Bells)",
+      "capital_and_hubs": [
+        "South-Reed Cloister (High granite spire overlooking the southern sea-lanes; home of Kaelen's late mentor Abbot Fennic)",
+        "West-Echo Cloister (Inverted cliffside acoustic cloister hanging beneath an alpine canyon rim; houses the Comet Astrolabe Vault)",
+        "East-Chime Cloister (Cloud-girdled timber-and-bronze monastery now sheltering refugee inventors in Book 1)",
+        "North-Spire Cloister (Glacial ridge observatory linked by ancient wind-bell relay to White-Arch Harbor)"
+      ],
+      "culture_and_doctrine": "Nomadic pacifist wind-scholars who tuned alpine bronze bells to guide harvest rains and trade gliders. Silenced during the Cinder Hegemony's Year 0-31 CR purges; Kaelen is their sole living heir."
+    },
+    "cinder_hegemony": {
+      "craft": "Hearth-Forging (Fire, Breath-Stoked Flame, Metallurgy & White-Arc Thermal Craft)",
+      "capital_and_hubs": [
+        "Ash-Crown Citadel (Volcanic caldera capital of Over-Smelter Draven, Princess Vespera, and the Royal Crucible Arena)",
+        "Slag-Sound Dockyards (Industrial shipbuilding basin where steam-ironclads and Sky-Foundry Dirigible Dreadnoughts are assembled)",
+        "Coke-Pit Island (Tidal volcanic rock penitentiary commanded in Book 4 by demoted Warden Rourke; holds Chief Calder and Talia)",
+        "Solar-Kiln Ruin (Dormant eastern caldera monastery where renegade Master Jiro preserves pre-war life-warmth Hearth-Forging)",
+        "Clover-Ford (Quiet agricultural border-hamlet inside the Hegemony where Kaelen's crew discovers ordinary citizens suffer under Draven's coal-tithes)",
+        "Salt-Bell Hermitage (Remote outer-isle cloister where Lady Alara Ash-Vane was secretly exiled in Year 84 CR)"
+      ],
+      "culture_and_doctrine": "Once an honorable archipelago of glass-blowers, winter-healers, and smiths; transformed 90 years ago by Over-Smelter Varek into a coal-driven industrial empire using the Red-Spindle Comet to claim mastery over the four realms."
+    }
+  },
+  "world_rules": [
+    {
+      "rule_id": "R01",
+      "name": "Tide-Weaving Moisture Dependency and Lunar Scaling",
+      "discipline": "Tide-Weaving",
+      "constraint": "Tide-Weavers manipulate existing liquid water, brine, snow, mist, or plant moisture within 40 paces and cannot generate water from dry air. Strength drops 50 percent in arid inland midday heat, increases 40 percent under the Full Moon (Day 15 of every month), and drops to absolute zero during a Total Lunar Eclipse (Y90 CR M09 Day 15 for 18 minutes at midnight).",
+      "verification_test": "Verify no Tide-Weaver conjures water in dry chambers without a flask, sweat, or ambient condensation, and verify zero Tide-Weaving works during the 18-minute Y90 M09 D15 Blind Tide eclipse."
+    },
+    {
+      "rule_id": "R02",
+      "name": "Tide-Weaving Restorative Healing Limits",
+      "discipline": "Tide-Weaving",
+      "constraint": "Thermal-current healing redirects warmth and blood circulation to close fresh wounds, break fever, and stabilize shock. It cannot regrow lost limbs, cure congenital blindness (Linna Vance remains permanently blind across all 6 books), or erase old healed scar tissue (Corvus Ash-Vane's collarbone-and-wrist burn scar remains permanent).",
+      "verification_test": "Verify Linna navigates exclusively via seismic foot-listening/hearing and Corvus's burn scar never disappears."
+    },
+    {
+      "rule_id": "R03",
+      "name": "Kiln-Shaping Mineral Contact and Slag-Listening Boundary",
+      "discipline": "Kiln-Shaping",
+      "constraint": "Kiln-Shaping requires grounded proximity to unrefined clay, limestone, basalt, sand, or mineral ore. It fails completely on timber, bone, pure ice, deep open sea, and crucible-refined white-steel. In s03_ep-09, Linna Vance pioneers Slag-Listening, allowing her to bend crude Hegemony wrought-iron by sensing trace unrefined slag impurities; pure refined crucible steel remains unbendable.",
+      "verification_test": "Verify no Kiln-Shaper bends iron prior to s03_ep-09, and pure refined crucible steel stays immune through s06_ep-10."
+    },
+    {
+      "rule_id": "R04",
+      "name": "Gale-Sailing Acoustic Stance and Pacifist Breath Vow",
+      "discipline": "Gale-Sailing",
+      "constraint": "Gale-Sailing steers pressure differentials, thermals, and resonant sound-columns using circular footwork and diaphragmatic cadence. Airtight iron boxes choke Gale-Sailing until a vent cracks open. Bound by Abbot Fennic's Bell-Sanctuary Vow, Kaelen strictly refuses to create lethal lung-vacuums or deliberately kill any adversary.",
+      "verification_test": "Verify Kaelen never uses lethal force even at peak danger and struggles inside sealed iron hulls."
+    },
+    {
+      "rule_id": "R05",
+      "name": "Hearth-Forging Breath-Heat, Sub-Zero Decay, and Solar Eclipse Cutoff",
+      "discipline": "Hearth-Forging",
+      "constraint": "Hearth-Forging converts metabolic breath and ambient solar warmth into directed flame, molten tempering, or Vespera's rare high-voltage White-Arc Flame. It weakens sharply in sub-zero glacial cold (requiring double breath-recovery), fails underwater, and drops to absolute zero across the entire globe during the Total Solar Eclipse on Y92 CR M08 Day 01 from 11:42 to 11:50 Ash-Crown local time.",
+      "verification_test": "Verify zero Hearth-Forging functions anywhere during the 8-minute eclipse window in s05_ep-04 and s05_ep-05."
+    },
+    {
+      "rule_id": "R06",
+      "name": "Hearth-Forging Fuel Source (Rage vs. Solar Life-Breath)",
+      "discipline": "Hearth-Forging",
+      "constraint": "Modern Hegemony military training fuels flame through rage and adrenaline. When Corvus Ash-Vane surrenders his hatred after defecting in s05_ep-05, his flame collapses to weak sparks throughout s05_ep-06 and s05_ep-07 until Master Jiro's Solar-Kiln training in s05_ep-08 teaches him to ignite steady crimson-gold flame from balanced solar life-breath.",
+      "verification_test": "Verify Corvus cannot produce strong combat flame between s05_ep-06 and s05_ep-08 until Jiro's crucible breathing lesson."
+    },
+    {
+      "rule_id": "R07",
+      "name": "Conduit Resonance and Fragility Clause",
+      "discipline": "Conduit Resonance",
+      "constraint": "The Conduit must learn the four crafts in harmonic cycle (Gale -> Tide -> Kiln -> Hearth) to achieve full mastery. Conduit Resonance channels the pooled skill of past Conduits, cannot be forced through wrath without losing precision, and carries a lethal lineage risk: if the Conduit is killed while actively channeling full Resonance, the Conduit cycle ends forever. After Vespera's white-arc strike in s03_ep-10, Kaelen's upper-back scar blocks voluntary Resonance until cleared in s06_ep-09.",
+      "verification_test": "Verify Kaelen cannot enter voluntary Conduit Resonance from s04_ep-01 through s06_ep-08 due to the s03_ep-10 white-arc back injury."
+    },
+    {
+      "rule_id": "R08",
+      "name": "Non-Lethal Four-Tide Harmonic Dampening",
+      "discipline": "Conduit Resonance",
+      "constraint": "Unbinding a master's elemental craft without killing them requires locking onto their internal breath-rhythm using the ancient 4-2-4-2 Concordance Lullaby cadence while maintaining absolute moral stillness. If the Conduit harbors hatred or doubt, the adversary's thermal will shatters the Conduit's spirit instead.",
+      "verification_test": "Verify Kaelen unlocks this technique only after uniting all three prior seeds (lullaby cadence, treaty stone, Jiro's life-breath) in s06_ep-08 through s06_ep-10."
+    },
+    {
+      "rule_id": "R09",
+      "name": "Red-Spindle Comet and Spring-Tide Amplification Physics",
+      "discipline": "Celestial Mechanics",
+      "constraint": "Every 90 years, the iron-rich Red-Spindle Comet grazes the upper atmosphere for exactly 4 hours (Y00 CR M05 D15 and Y93 CR M05 D15, 14:00 to 18:00 Ash-Crown time), amplifying all Hearth-Forging fivefold. Because Y93 M05 D15 coincides with a Full Moon, Tide-Weaving simultaneously receives its +40 percent Spring-Tide boost.",
+      "verification_test": "Verify comet amplification lasts strictly 14:00-18:00 on Y93 M05 D15 and ends the instant the comet clears the western horizon."
+    },
+    {
+      "rule_id": "R10",
+      "name": "Coal Logistics, Mount Fatigue, and Zero Teleportation",
+      "discipline": "World Logistics",
+      "constraint": "Hegemony steam-ironclads travel up to 110 leagues/day and must coal every 550 leagues. Steam-crawlers burn 2 tons of anthracite per 30 leagues (55 leagues/day on basalt roads, 20 on mountain passes). Kipu the Cloud-Fox flies up to 180 leagues/day (8 hours flight, mandatory 16 hours rest/forage; drops to 90 leagues/day in storms or with 5+ riders). Every episode transition obeys the Continental Travel-Time Table.",
+      "verification_test": "Verify elapsed calendar days between every consecutive episode match or exceed minimum route travel days."
+    },
+    {
+      "rule_id": "R11",
+      "name": "Acoustic and Courier Fog-of-War (No Telepathy or Radio)",
+      "discipline": "Epistemic Constraints",
+      "constraint": "No radio, telegraph, or telepathy exists. Long-distance intelligence moves solely via carrier-gull (120 leagues/day), daytime brass heliograph towers (line-of-sight clear weather only), river-skiff courier, or steam-packet ship. Characters cannot act on cross-continental news until a documented carrier arrives.",
+      "verification_test": "Verify every cross-nation epistemic update cites an observable witness, courier, gull, or intercepted ledger."
+    },
+    {
+      "rule_id": "R12",
+      "name": "Natural Multi-Year Aging and Clean PG-13 / TV-14 Firewall",
+      "discipline": "Continuity and Tone",
+      "constraint": "The chronicle spans exactly 3 years and 3 months (Y90 CR M02 D14 to Y93 CR M05 D24). Every living character ages naturally on their canonical birthday. All 60 episodes uphold a strict Clean PG-13 / TV-14 firewall: zero explicit content, zero graphic gore, zero minor sexualization, emphasizing kinetic craft choreography, humor, grief recovery, found-family devotion, and moral redemption.",
+      "verification_test": "Verify birthday increments match calendar dates across S01-S06 and zero rating-firewall violations occur."
+    }
+  ],
+  "calendar_and_timeline": {
+    "calendar_system": "Four-Tides Lunar-Solar Calendar / Cinder Reckoning (CR)",
+    "year_length_days": 360,
+    "months_per_year": 12,
+    "days_per_month": 30,
+    "lunar_cycle_rule": "Exact 30-day synodic month: Day 01 = New Moon (Neap Tide; Solar Eclipses only possible on Day 01), Day 08 = First Quarter, Day 15 = Full Moon (Spring Tide, +40 percent Tide-Weaving; Lunar Eclipses only possible on Day 15), Day 23 = Last Quarter.",
+    "months": [
+      {
+        "num": 1,
+        "name": "Ice-Break",
+        "season": "Late Winter",
+        "days": 30
+      },
+      {
+        "num": 2,
+        "name": "Thaw-Tide",
+        "season": "Early Spring",
+        "days": 30,
+        "anchor": "Vernal Equinox Day 20"
+      },
+      {
+        "num": 3,
+        "name": "Reed-Rise",
+        "season": "Mid-Spring",
+        "days": 30
+      },
+      {
+        "num": 4,
+        "name": "Gale-Turn",
+        "season": "Late Spring",
+        "days": 30
+      },
+      {
+        "num": 5,
+        "name": "High-Bloom",
+        "season": "Early Summer",
+        "days": 30,
+        "anchor": "Summer Solstice Day 21"
+      },
+      {
+        "num": 6,
+        "name": "Kiln-Heat",
+        "season": "Mid-Summer",
+        "days": 30
+      },
+      {
+        "num": 7,
+        "name": "Salt-Calm",
+        "season": "Late Summer",
+        "days": 30
+      },
+      {
+        "num": 8,
+        "name": "Amber-Reap",
+        "season": "Early Autumn",
+        "days": 30,
+        "anchor": "Autumnal Equinox Day 22"
+      },
+      {
+        "num": 9,
+        "name": "Fog-Drift",
+        "season": "Mid-Autumn",
+        "days": 30
+      },
+      {
+        "num": 10,
+        "name": "Frost-Bind",
+        "season": "Late Autumn",
+        "days": 30
+      },
+      {
+        "num": 11,
+        "name": "Ash-Moon",
+        "season": "Early Winter",
+        "days": 30,
+        "anchor": "Winter Solstice Day 21"
+      },
+      {
+        "num": 12,
+        "name": "Deep-Rime",
+        "season": "Mid-Winter",
+        "days": 30
+      }
+    ],
+    "series_span": {
+      "start_date": "Y90 CR, M02 (Thaw-Tide) Day 14",
+      "end_date": "Y93 CR, M05 (High-Bloom) Day 24",
+      "total_duration": "3 years, 3 months, 10 days (1,180 in-world days)"
+    },
+    "pre_series_historical_anchors": [
+      {
+        "date": "Y00 CR, M05 (High-Bloom) Day 15",
+        "event": "First Red-Spindle Comet perigee; Over-Smelter Varek launches the 90-year Cinder War and burns East-Chime and North-Spire Cloisters."
+      },
+      {
+        "date": "Y17 CR, M03 (Reed-Rise) Day 08",
+        "event": "Conduit Telis falls defending Red-Clay Weir; Kaelen is born at hidden West-Echo Cloister and later transferred to South-Reed Cloister."
+      },
+      {
+        "date": "Y31 CR, M02 (Thaw-Tide) Day 14",
+        "event": "Hegemony flare-scouts locate South-Reed Cloister; terrified 13-year-old Kaelen flees with Kipu and seals them inside a Brine-Glass Current-Dome beneath Kelp-Shoal Shallows for exactly 59 years."
+      },
+      {
+        "date": "Y82 CR, M11 (Ash-Moon) Day 09",
+        "event": "Hegemony coastal raid on Brine-Step Reef claims Yael (mother of Sera and Davan), leaving Sera as the last Tide-Weaver in the Southern Atolls."
+      },
+      {
+        "date": "Y84 CR, M07 (Salt-Calm) Day 12",
+        "event": "Over-Smelter Draven secretly exiles Lady Alara Ash-Vane to Salt-Bell Hermitage; she leaves behind an unmailed wax-sealed letter for 11-year-old Corvus."
+      },
+      {
+        "date": "Y87 CR, M04 (Gale-Turn) Day 04",
+        "event": "Master Huan breaks off the 400-day siege of Siltstone Bastion after his son Lieutenant Tarek dies in a mine-gallery collapse; Huan retires from active command."
+      },
+      {
+        "date": "Y88 CR, M01 (Ice-Break) Day 18",
+        "event": "14-year-old Prince Corvus speaks out against shelling civilian docks at Marl-Hollow; Draven scars his collarbone and wrist in the Trial of the Crucible and exiles him aboard Cinder-Hound to hunt the vanished Conduit."
+      }
+    ],
+    "canonical_eclipses_and_solstices": [
+      {
+        "date": "Y90 CR, M05 (High-Bloom) Day 21",
+        "event": "Summer Solstice Y90",
+        "episode": "s01_ep-05",
+        "effect": "Peak solar warmth; Corvus's solstice vigil over his mother's unmailed letter."
+      },
+      {
+        "date": "Y90 CR, M09 (Fog-Drift) Day 15",
+        "event": "Total Lunar Eclipse (The Blind Tide)",
+        "episode": "s01_ep-09 and s01_ep-10",
+        "effect": "Midnight 00:08-00:26 White-Arch time (18 minutes): Tide-Weaving drops to zero during Commodore Rourke's siege of White-Arch Harbor."
+      },
+      {
+        "date": "Y90 CR, M11 (Ash-Moon) Day 21",
+        "event": "Winter Solstice Y90",
+        "episode": "s02_ep-05",
+        "effect": "Longest night opens the Spirit-Current Bridge at Solar-Kiln Ruin; Conduit Telis warns Kaelen of the Y93 M05 D15 Red-Spindle Comet."
+      },
+      {
+        "date": "Y91 CR, M05 (High-Bloom) Day 21",
+        "event": "Summer Solstice Y91",
+        "episode": "s03_ep-02",
+        "effect": "Thermal updrafts allow Kaelen's longest solo glider crossing over West-Echo Canyon."
+      },
+      {
+        "date": "Y92 CR, M05 (High-Bloom) Day 21",
+        "event": "Summer Solstice Y92",
+        "episode": "s04_ep-06",
+        "effect": "Draven conducts the inaugural fleet flight of Sky-Foundry Dirigible Dreadnoughts over Slag-Sound."
+      },
+      {
+        "date": "Y92 CR, M08 (Amber-Reap) Day 01",
+        "event": "Total Solar Eclipse (The Eight-Minute Dark)",
+        "episode": "s05_ep-04 and s05_ep-05",
+        "effect": "11:42-11:50 Ash-Crown time (8 minutes): All Hearth-Forging drops to zero globally. Day of the Dark Hearth invasion, Corvus's defection, and Huan's prison escape."
+      },
+      {
+        "date": "Y92 CR, M11 (Ash-Moon) Day 21",
+        "event": "Winter Solstice Y92",
+        "episode": "s05_ep-09",
+        "effect": "Four-Corner Loom Grand Masters convene using Huan's cracked celadon tea-cup cipher."
+      },
+      {
+        "date": "Y93 CR, M05 (High-Bloom) Day 15",
+        "event": "Red-Spindle Comet Perigee and Full Moon Spring Tide",
+        "episode": "s06_ep-08 to s06_ep-10",
+        "effect": "14:00-18:00 Ash-Crown time (4 hours): Hearth-Forging x5, Tide-Weaving +40 percent. Four-front climax across Siltstone Bastion, Slag-Sound, Ash-Crown, and Basalt Pillars."
+      },
+      {
+        "date": "Y93 CR, M05 (High-Bloom) Day 21",
+        "event": "Summer Solstice Y93 (Day of the Four-Tide Concord)",
+        "episode": "s06_ep-10",
+        "effect": "Reform Over-Smelter Corvus's coronation and raising of the Four-Tide Treaty Stone."
+      }
+    ],
+    "continental_travel_time_table": {
+      "conveyance_speeds": {
+        "kipu_flight": "180 leagues/day fair weather (8h flight + 16h mandatory rest); 90 leagues/day in storms or carrying 5+ riders with cargo",
+        "river_skiff_or_catamaran": "45 leagues/day fair wind or downstream; 22 leagues/day upstream",
+        "hegemony_steam_ironclad": "110 leagues/day open sea (must coal every 550 leagues)",
+        "hegemony_steam_crawler": "55 leagues/day graded basalt road; 20 leagues/day mountain pass (burns 2 tons anthracite per 30 leagues)",
+        "mountain_caravan_or_foot": "18 leagues/day flat highway; 10 leagues/day alpine switchbacks"
+      },
+      "route_matrix": [
+        {
+          "from": "Brine-Step Reef",
+          "to": "South-Reed Cloister",
+          "leagues": 340,
+          "kipu_days": 2,
+          "ironclad_days": 4,
+          "skiff_days": 8
+        },
+        {
+          "from": "South-Reed Cloister",
+          "to": "Chalk-Ridge Island",
+          "leagues": 280,
+          "kipu_days": 2,
+          "ironclad_days": 3,
+          "skiff_days": 7
+        },
+        {
+          "from": "Chalk-Ridge Island",
+          "to": "Red-Clay Weir",
+          "leagues": 360,
+          "kipu_days": 2,
+          "ironclad_days": 4,
+          "skiff_days": 9
+        },
+        {
+          "from": "Red-Clay Weir",
+          "to": "East-Chime Cloister",
+          "leagues": 480,
+          "kipu_days": 3,
+          "crawler_days": 14,
+          "caravan_days": 30
+        },
+        {
+          "from": "East-Chime Cloister",
+          "to": "White-Arch Harbor",
+          "leagues": 720,
+          "kipu_days": 5,
+          "ironclad_days": 7,
+          "skiff_days": 18
+        },
+        {
+          "from": "White-Arch Harbor",
+          "to": "Opaline Terrace",
+          "leagues": 810,
+          "kipu_days": 5,
+          "ironclad_days": 8,
+          "caravan_days": 48
+        },
+        {
+          "from": "Opaline Terrace",
+          "to": "Marl-Hollow",
+          "leagues": 210,
+          "kipu_days": 2,
+          "crawler_days": 5,
+          "caravan_days": 12
+        },
+        {
+          "from": "Opaline Terrace",
+          "to": "Solar-Kiln Ruin",
+          "leagues": 540,
+          "kipu_days": 3,
+          "ironclad_days": 5,
+          "skiff_days": 13
+        },
+        {
+          "from": "Marl-Hollow",
+          "to": "Siltstone Bastion",
+          "leagues": 390,
+          "kipu_days": 3,
+          "crawler_days": 8,
+          "caravan_days": 22
+        },
+        {
+          "from": "Siltstone Bastion",
+          "to": "West-Echo Cloister",
+          "leagues": 450,
+          "kipu_days": 3,
+          "crawler_days": 15,
+          "caravan_days": 32
+        },
+        {
+          "from": "Siltstone Bastion",
+          "to": "Clover-Ford (Hegemony Coast)",
+          "leagues": 520,
+          "kipu_days": 3,
+          "ironclad_days": 5,
+          "skiff_days": 12
+        },
+        {
+          "from": "Clover-Ford",
+          "to": "Slag-Sound Dockyards",
+          "leagues": 240,
+          "kipu_days": 2,
+          "ironclad_days": 3,
+          "crawler_days": 5
+        },
+        {
+          "from": "Slag-Sound Dockyards",
+          "to": "Coke-Pit Island",
+          "leagues": 310,
+          "kipu_days": 2,
+          "ironclad_days": 3,
+          "skiff_days": 8
+        },
+        {
+          "from": "Slag-Sound Dockyards",
+          "to": "Ash-Crown Citadel",
+          "leagues": 260,
+          "kipu_days": 2,
+          "ironclad_days": 3,
+          "crawler_days": 5
+        },
+        {
+          "from": "Ash-Crown Citadel",
+          "to": "Basalt Pillars",
+          "leagues": 440,
+          "kipu_days": 3,
+          "ironclad_days": 4,
+          "dreadnought_days": 2
+        },
+        {
+          "from": "Ash-Crown Citadel",
+          "to": "Salt-Bell Hermitage",
+          "leagues": 610,
+          "kipu_days": 4,
+          "ironclad_days": 6,
+          "skiff_days": 15
+        }
+      ]
+    }
+  },
+  "main_cast": [
+    {
+      "char_id": "kaelen",
+      "full_name": "Kaelen of West-Echo",
+      "nation_and_craft": "Four Bell-Sanctuaries / Gale-Sailing Conduit (learns all four crafts)",
+      "birth_year_cr": 17,
+      "birth_month_day": "M03 Day 08",
+      "stasis_years": 59,
+      "stasis_note": "Trapped exactly 59 years in Brine-Glass Current-Dome (Y31 M02 D14 to Y90 M02 D14); biological age 13 at start (chronological age 72).",
+      "start_age_y90": 13,
+      "end_age_y93": 17,
+      "signature_stance": "Circular Spiral-Step (evasive pivot and acoustic wind-channeling; refuses first-strike aggression)",
+      "personal_relic": "Split-Bamboo Pitch-Staff (collapsible glider spar and acoustic flute) and Abbot Fennic's Split Copper Wind-Bead",
+      "moral_flaw": "Avoidance under crushing responsibility and guilt over fleeing South-Reed Cloister before the purge",
+      "six_book_arc": {
+        "book_1": "Awakens into a war-torn century, grieves South-Reed Cloister, bonds with Sera and Davan, and learns foundational Tide-Weaving at White-Arch Harbor.",
+        "book_2": "Confronts stubborn earth-stance under blind mentor Linna Vance, receives Conduit Telis's comet deadline, and faces the emotional weight of war.",
+        "book_3": "Reclaims Bell-Sanctuary history while fighting Siltstone Bastion's censorship; gravely injured by Vespera's white-arc during the Bastion's fall, blocking voluntary Resonance.",
+        "book_4": "Recovers humility while living incognito among ordinary Hegemony families, discovering that peace must free the Hegemony's own people too.",
+        "book_5": "Forgives Prince Corvus, learns life-breath Hearth-Forging beside him at Solar-Kiln Ruin, and agonizes over the expectation that he must kill Draven.",
+        "book_6": "Synthesizes the 4-2-4-2 lullaby cadence, Treaty Stone, and life-breath to perform peaceful Harmonic Dampening on Draven during the Red-Spindle Comet, inaugurating the Concord."
+      }
+    },
+    {
+      "char_id": "sera",
+      "full_name": "Sera of Brine-Step",
+      "nation_and_craft": "Coral Reaches / Tide-Weaving Master and Thermal Healer",
+      "birth_year_cr": 75,
+      "birth_month_day": "M07 Day 21",
+      "start_age_y90": 14,
+      "end_age_y93": 17,
+      "signature_stance": "Twin-Crescent Ebb Stance (turns enemy momentum into sweeping ice-ribbons and restorative current loops)",
+      "personal_relic": "Yael's Mother-of-Pearl Tide-Comb and Woven Kelp-Skin Water-Gourd",
+      "moral_flaw": "Fierce protective over-parenting and deep, smoldering bitterness toward Hearth-Forgers after losing her mother Yael",
+      "six_book_arc": {
+        "book_1": "Frees Kaelen from the reef dome, challenges Master Pelag's hidebound exclusion of women from combat weaving, and becomes Kaelen's Tide-Weaving teacher.",
+        "book_2": "Clashes with blunt newcomer Linna Vance before building sisterly respect; anchors the team's morale across the Basalt Confederacy.",
+        "book_3": "Holds the crew together through Kipu's abduction and saves Kaelen's life with emergency Tide-healing as Siltstone Bastion falls.",
+        "book_4": "Leads covert relief aid for poisoned Hegemony fishing villages (The Mist-Lantern vigilante), realizing ordinary Hegemony families are victims too.",
+        "book_5": "Initially refuses to trust defector Corvus until he risks himself during a mine rescue; begins separating grief from blind hatred.",
+        "book_6": "Confronts the retired Hegemony officer who led the Y82 Brine-Step raid and chooses mercy; partners with Corvus to restrain Vespera at the Coronation Crucible."
+      }
+    },
+    {
+      "char_id": "davan",
+      "full_name": "Davan of Brine-Step",
+      "nation_and_craft": "Coral Reaches / Non-Crafter Navigator, Engineer, and Tactician",
+      "birth_year_cr": 73,
+      "birth_month_day": "M11 Day 05",
+      "start_age_y90": 16,
+      "end_age_y93": 19,
+      "signature_stance": "Low Mariner's Footing (uses leverage, brass sextant geometry, improvised rigging, and meteor-iron sabre precision)",
+      "personal_relic": "Whalebone Sounding-Hook, Brass Sextant-Compass, Charcoal Rubbing-Case, and later Meteor-Iron Mariner's Sabre",
+      "moral_flaw": "Sarcastic insecurity over lacking elemental craft and over-compensating bravado early in the journey",
+      "six_book_arc": {
+        "book_1": "Humbled by Talia's Cliff-Walkers on Chalk-Ridge, sketches the Treaty Stone at Red-Clay Weir, and accidentally loses his hot-air vent diagram to Hegemony scouts.",
+        "book_2": "Becomes the crew's indispensable quartermaster and mapmaker; recovers Chief Calder's washed-up chalk tally.",
+        "book_3": "Pieces together the Brass Comet-Plate rings and drafts the first Allied Solar Eclipse invasion plan from Siltstone's war-room.",
+        "book_4": "Trains under an eccentric Hegemony bladesmith to forge his Meteor-Iron Sabre, decodes Calder's chalk tally, and orchestrates the Coke-Pit Island prison break.",
+        "book_5": "Commands the Day of the Dark Hearth coastal landing with disciplined leadership, bearing the heartbreak of its retreat without breaking.",
+        "book_6": "Uses his own S01 vent flaw to direct Linna and Talia in disabling the Sky-Foundry Dreadnought fleet during the Red-Spindle Comet."
+      }
+    },
+    {
+      "char_id": "linna_vance",
+      "full_name": "Linna Vance of Opaline Terrace",
+      "nation_and_craft": "Basalt Confederacy / Blind Kiln-Shaping Prodigy and Inventor of Slag-Listening",
+      "birth_year_cr": 77,
+      "birth_month_day": "M04 Day 12",
+      "start_age_y90": 12,
+      "end_age_y93": 16,
+      "signature_stance": "Rooted Listening-Heel Stance (barefoot seismic perception; waits motionless until the opponent's weight shifts, then strikes like a falling kiln-wall)",
+      "personal_relic": "Grandmother's Raw Magnetite Kiln-Ring and Unfired Terracotta Tuning-Pebbles",
+      "moral_flaw": "Prickly hyper-independence and hostility toward pity after growing up sheltered by wealthy quarry-baron parents",
+      "six_book_arc": {
+        "book_1": "Off-screen in Opaline Terrace secretly competing in underground quarry-bouts under the alias The Blind Basalt.",
+        "book_2": "Joins the crew in s02_ep-03, breaks Kaelen's evasive habits to teach him grounded Kiln-Shaping, and clashes comically with Sera over camp chores.",
+        "book_3": "Exposes Clay-Veil tunnel networks by ear; captured in a wrought-iron cage in s03_ep-09, hears trace slag via her magnetite ring insight, and invents Iron-Shaping.",
+        "book_4": "Becomes the crew's fearless demolitionist and card-sharp scout inside Hegemony towns, learning to trust teammates when flying over water.",
+        "book_5": "Leads subterranean sapper crews during the Solar Eclipse assault and warmly welcomes Corvus after testing his honesty by heartbeat vibration.",
+        "book_6": "Teaches Slag-Listening to allied engineers and rips open the steering trusses of Draven's flagship dreadnought alongside Davan and Talia."
+      }
+    },
+    {
+      "char_id": "corvus_ash_vane",
+      "full_name": "Prince Corvus Ash-Vane",
+      "nation_and_craft": "Cinder Hegemony / Exiled Crown Heir, Hearth-Forger, Dual Stoker-Bladesman",
+      "birth_year_cr": 73,
+      "birth_month_day": "M06 Day 19",
+      "start_age_y90": 16,
+      "end_age_y93": 19,
+      "signature_stance": "Heavy Crucible Sweep (early rage-driven wide arcs) evolving into Twin-Breath Redirection (combining Tide fluidity and Jiro's solar-breath)",
+      "personal_relic": "Dual Tempered Steel Stoker-Blades, Collarbone-and-Wrist Crucible Scar, and Lady Alara's Unmailed Wax-Sealed Letter",
+      "moral_flaw": "Desperate craving for his abusive father's approval and volatile pride that blinds him to Uncle Huan's gentle wisdom",
+      "six_book_arc": {
+        "book_1": "Relentlessly hunts Kaelen from Brine-Step to White-Arch Harbor aboard Cinder-Hound while secretly keeping his cannon covers buckled against civilians; stripped of his ship after Rourke's defeat.",
+        "book_2": "Fugitive alongside Uncle Huan across Marl-Hollow; witnesses Hegemony occupation cruelty firsthand while hiding from his sister Vespera.",
+        "book_3": "Finds brief peace pouring tea at The Steamed Reed in Siltstone Bastion, then tragically relapses in s03_ep-10 when Vespera offers restoration, betraying Huan.",
+        "book_4": "Lives as Draven's restored heir in Ash-Crown Citadel, haunted by guilt, hollow privilege, and secret prison visits to silent Uncle Huan.",
+        "book_5": "Breaks the seal on Lady Alara's letter during the Solar Eclipse, confronts Draven, redirects his father's white-arc, defects to Kaelen, loses his rage-flame, and relearns life-breath flame at Solar-Kiln Ruin.",
+        "book_6": "Reconciles tearfully with Uncle Huan, faces Vespera at the Coronation Crucible with Sera, takes the throne as Reform Over-Smelter, raises the Four-Tide Treaty Stone, and sends a ship for Lady Alara."
+      }
+    },
+    {
+      "char_id": "huan_ash_vane",
+      "full_name": "Master Huan Ash-Vane",
+      "nation_and_craft": "Cinder Hegemony / Retired Grand-Marshal, Hearth-Forging Sage, Four-Corner Loom Grand-Steward",
+      "birth_year_cr": 32,
+      "birth_month_day": "M09 Day 03",
+      "start_age_y90": 57,
+      "end_age_y93": 60,
+      "signature_stance": "Belly-Bellows Calm Stance (absorbs and redirects white-arc lightning/flame through balanced breath learned by studying Tide-Weavers)",
+      "personal_relic": "Cracked Celadon Jade Tea-Cup (gold-inlaid Four-Corner cipher), Brass Lotus-Kiln Pocket-Kettle, and Woven Hemp Four-Corner Knot",
+      "moral_flaw": "Lingering grief over his imperial past and his son Tarek's death; occasionally withholds hard truths to let Corvus discover them himself",
+      "six_book_arc": {
+        "book_1": "Steadies Corvus's temper aboard Cinder-Hound, plants Four-Corner Loom signals at neutral ports, and refuses to let Rourke destroy White-Arch's Tidal Well.",
+        "book_2": "Guides fugitive Corvus through Marl-Hollow, teaching him Tide-inspired Arc-Redirection and quiet dignity in poverty.",
+        "book_3": "Opens The Steamed Reed tea-house in Siltstone Bastion; sacrifices his freedom in s03_ep-10 to buy Kaelen and Sera time to escape after Corvus's betrayal.",
+        "book_4": "Endures solitary confinement in Ash-Crown Prison while secretly rebuilding his physical conditioning and leaving coded guidance for Corvus.",
+        "book_5": "Escapes Ash-Crown Prison during the 8-minute Solar Eclipse and summons the Four-Corner Loom Masters using the cracked jade tea-cup cipher.",
+        "book_6": "Forgives Corvus unconditionally in s06_ep-05, leads the Four-Corner Loom to liberate Siltstone Bastion during the comet, and reopens The Steamed Reed in peace."
+      }
+    },
+    {
+      "char_id": "vespera_ash_vane",
+      "full_name": "Princess Vespera Ash-Vane",
+      "nation_and_craft": "Cinder Hegemony / Crown Prodigy and Master of White-Arc Thermal Craft",
+      "birth_year_cr": 75,
+      "birth_month_day": "M01 Day 28",
+      "start_age_y90": 15,
+      "end_age_y93": 18,
+      "signature_stance": "Razor-Two-Finger Arc-Stance (hyper-focused blue-white thermal compression and lightning-fast aerial bursts)",
+      "personal_relic": "Obsidian Hair-Pin Crown and Silver Slag-Measure",
+      "moral_flaw": "Perfectionist terror of being discarded like Corvus and Lady Alara; equates control and fear with love",
+      "six_book_arc": {
+        "book_1": "Appears in the Book 1 epilogue when Over-Smelter Draven tasks her with hunting both Kaelen and disgraced Corvus and Huan.",
+        "book_2": "Recruits childhood friends Nira and Suri, relentlessly corners the crew across the Basalt Confederacy, and demonstrates terrifying White-Arc Flame.",
+        "book_3": "Infiltrates Siltstone Bastion, co-opts Chancellor Marlo's Clay-Veil police in a masterstroke bloodless coup, tempts Corvus back, and strikes Kaelen down.",
+        "book_4": "Manipulates Ash-Crown court politics while concealing doubts that Kaelen survived; cracks appear when Nira and Suri defy her at Coke-Pit Island.",
+        "book_5": "Anticipates the Solar Eclipse invasion and defends Draven's bunker, but spirals into icy paranoia after Corvus, Nira, and Suri all abandon her.",
+        "book_6": "Named ceremonial Hegemony Regent while Draven flies the Dreadnoughts; unravels mentally during the Coronation Crucible duel, where Corvus and Sera restrain her alive for restorative care."
+      }
+    },
+    {
+      "char_id": "draven_ash_vane",
+      "full_name": "Over-Smelter Draven Ash-Vane",
+      "nation_and_craft": "Cinder Hegemony / Autocratic Sovereign and Industrial Hearth-Forging Titan",
+      "birth_year_cr": 44,
+      "birth_month_day": "M08 Day 14",
+      "start_age_y90": 45,
+      "end_age_y93": 48,
+      "signature_stance": "Anvil-Furnace Dominion (overwhelming twin-column jet-flame and scorched-earth pressure waves)",
+      "personal_relic": "Crown of Cast Basalt and White-Gold, and the Master Foundry War-Ledger",
+      "moral_flaw": "Absolute industrial hubris; treats nations, forests, and his own children as expendable fuel for dynastic supremacy",
+      "six_book_arc": {
+        "book_1": "Shadowed imperial presence whose crucible scar defines Corvus; dispatches Vespera after White-Arch Harbor.",
+        "book_2": "Authorizes Vespera's mainland campaign and secretly funds the prototype Sky-Foundry Dreadnoughts.",
+        "book_3": "Welcomes Siltstone Bastion's fall and grants Corvus conditional restoration as a political trophy.",
+        "book_4": "Steps into full screen presence in Ash-Crown Citadel, unveils the Sky-Foundry fleet on Summer Solstice, and plots to use the Red-Spindle Comet to raze the Basalt Confederacy.",
+        "book_5": "Survives the Solar Eclipse inside a basalt bunker; fires white-arc at his own son when Corvus speaks the truth about Lady Alara and the war.",
+        "book_6": "Leads the 12-dreadnought comet armada personally; defeated by Kaelen at the Basalt Pillars and peacefully stripped of his Hearth-Forging via 4-2-4-2 Harmonic Dampening, imprisoned to answer for his war."
+      }
+    },
+    {
+      "char_id": "rourke",
+      "full_name": "Commodore Rourke",
+      "nation_and_craft": "Cinder Hegemony / Naval Commander (later Demoted Warden of Coke-Pit Island)",
+      "birth_year_cr": 49,
+      "birth_month_day": "M10 Day 02",
+      "start_age_y90": 40,
+      "end_age_y93": 43,
+      "signature_stance": "Broadside Furnace Barrage (aggressive forward flame-punches with poor defensive footing)",
+      "personal_relic": "Gilded Brass Naval Spyglass and Coal-Ledger Keyring",
+      "moral_flaw": "Brittle arrogance and reckless obsession with imperial promotion over discipline",
+      "six_book_arc": {
+        "book_1": "Primary Book 1 military antagonist; humiliates Corvus, acquires Davan's hot-air vent sketch via scouts, and leads the siege of White-Arch Harbor during the Blind Tide eclipse.",
+        "book_2": "Stripped of naval command in disgrace after White-Arch Harbor and reassigned in exile to the volcanic penal rock of Coke-Pit Island.",
+        "book_3": "Off-screen tightening iron-discipline at Coke-Pit Island while hoarding resentment toward Corvus and Vespera.",
+        "book_4": "Re-emerges as brutal Warden of Coke-Pit Island; outsmarted by Davan's decoding of Chief Calder's chalk tally during the Spring-Tide jailbreak.",
+        "book_5": "Placed under court-martial arrest by Vespera after the Coke-Pit breakout.",
+        "book_6": "Testifies bitterly in post-war tribunal records, confirming Draven's illegal burn-orders against civilian colonies."
+      }
+    },
+    {
+      "char_id": "talia",
+      "full_name": "Talia of Chalk-Ridge",
+      "nation_and_craft": "Basalt Confederacy (Neutral Island) / Cliff-Walker Captain and Non-Crafter Acrobat-Warden",
+      "birth_year_cr": 74,
+      "birth_month_day": "M05 Day 17",
+      "start_age_y90": 15,
+      "end_age_y93": 19,
+      "signature_stance": "Cliff-Swallow Fan-Pivot (deflects heavier elemental strikes using folded ash-wood fans, rope-grapples, and agile foot-sweeps)",
+      "personal_relic": "Folded Ash-Wood Ribbon-Fans and Chalk-Ridge Rope-Grapple",
+      "moral_flaw": "Initial fierce island isolationism that gives way to taking excessive personal risks to protect her squad",
+      "six_book_arc": {
+        "book_1": "Humbles Davan's swagger on Chalk-Ridge Island, trains him in balanced non-crafter combat, and joins the wider war after Corvus's raid touches her island.",
+        "book_2": "Escorts war refugees across the Basalt Confederacy river ferries and reunites briefly with the crew before being ambushed by Vespera's trio.",
+        "book_3": "Captured defending a refugee convoy and secretly transferred to Coke-Pit Island while Vespera steals Cliff-Walker uniforms to infiltrate Siltstone Bastion.",
+        "book_4": "Keeps morale alive inside Coke-Pit Island alongside Chief Calder; liberated by Davan and Corvus in the s04_ep-10 breakout and joins the core crew permanently.",
+        "book_5": "Becomes the crew's steady reconnaissance anchor during the Eclipse fallout and bonds deeply with Linna and Davan.",
+        "book_6": "Co-pilots a hijacked Hegemony transport skiff during the Red-Spindle Comet to rescue Davan and Linna from the collapsing Sky-Foundry flagship."
+      }
+    },
+    {
+      "char_id": "pelag",
+      "full_name": "Grand-Tide Master Pelag",
+      "nation_and_craft": "Coral Reaches (North) / Senior Tide-Weaving Master and Four-Corner Loom Elder",
+      "birth_year_cr": 26,
+      "birth_month_day": "M12 Day 09",
+      "start_age_y90": 63,
+      "end_age_y93": 66,
+      "signature_stance": "Glacier-Pillar Mastery (precise circular ice-rings and pressurized harbor current barriers)",
+      "personal_relic": "Carved Narwhal-Ivory Current-Rod",
+      "moral_flaw": "Stubborn adherence to archaic Northern guild gender-rules until confronted with the human cost of tradition",
+      "six_book_arc": {
+        "book_1": "Initially refuses to teach Sera combat Tide-Weaving at White-Arch Harbor until recognizing her late mother Yael's Mother-of-Pearl Tide-Comb; reforms guild rules and helps repel Rourke.",
+        "book_2": "Sails south to Brine-Step Reef with Northern guild-builders to help rebuild the Southern Reef defenses.",
+        "book_3": "Maintains covert Four-Corner Loom courier links between White-Arch and the Basalt coast.",
+        "book_4": "Coordinates Northern maritime convoys supplying Chief Calder's reef flotilla ahead of the Eclipse.",
+        "book_5": "Answers Huan's cracked celadon tea-cup summons on Winter Solstice Y92.",
+        "book_6": "Fights beside Huan, Bera, and Jiro to liberate Siltstone Bastion and ratifies the unified North-South Coral Guild Charter."
+      }
+    },
+    {
+      "char_id": "marlo",
+      "full_name": "Chancellor Marlo",
+      "nation_and_craft": "Basalt Confederacy / Grand Archivist and Director of the Clay-Veil Secret Bureau",
+      "birth_year_cr": 41,
+      "birth_month_day": "M03 Day 25",
+      "start_age_y90": 48,
+      "end_age_y93": 52,
+      "signature_stance": "Ceramic-Lock Restraint (rapid twin clay-manacles and subterranean trapdoor shifts)",
+      "personal_relic": "Porcelain Seal of the Inner Ring",
+      "moral_flaw": "Cold technocratic delusion that erasing news of the war preserves peace better than confronting tyranny",
+      "six_book_arc": {
+        "book_1": "Hears first rumors of a returning Conduit via courier-gull and orders all mentions suppressed inside Siltstone Bastion.",
+        "book_2": "Blocks Kaelen's audience with the Basalt Sovereign, tries to destroy Davan's Treaty Stone rubbing, and abducts Kipu beneath the Lake of Silt as leverage.",
+        "book_3": "Exposed before the Basalt Sovereign in s03_ep-06 and arrested, then attempts a backroom alliance with infiltrated Vespera in s03_ep-10 only for Vespera to outmaneuver and seize his Clay-Veil.",
+        "book_4": "Held under house detention by Vespera's occupation garrison; leaks partial Eclipse intelligence in a futile bid for relevance.",
+        "book_5": "Quietly sidelined by Hegemony governors who have no further use for him.",
+        "book_6": "Removed permanently from office upon Siltstone Bastion's liberation, leaving behind the unsealed Imperial Archive that confirms the Four-Tide Treaty."
+      }
+    },
+    {
+      "char_id": "bera",
+      "full_name": "Grand-Mason Bera",
+      "nation_and_craft": "Basalt Confederacy / Sovereign Potter-King of Opaline Terrace and Four-Corner Loom Elder",
+      "birth_year_cr": 17,
+      "birth_month_day": "M06 Day 11",
+      "start_age_y90": 72,
+      "end_age_y93": 75,
+      "signature_stance": "Wait-and-Listen Neutrality (absorbs force in absolute stillness, then shifts whole stone terraces with minimal motion)",
+      "personal_relic": "Glazed Stoneware Tea-Trowel and Spinning Wheel-Staff",
+      "moral_flaw": "Maddening love of riddles and theatrical trials that test his allies' patience",
+      "six_book_arc": {
+        "book_1": "Referenced in Kaelen's nostalgic memories of boyhood kiln-chute races at Opaline Terrace before his 59-year stasis.",
+        "book_2": "Reunites joyfully with Kaelen in s02_ep-02, taps the 4-2-4-2 cadence on clay jars, advises Kaelen to find a teacher who waits and listens (pointing to Linna), and stays behind to protect Opaline Terrace from Hegemony occupation.",
+        "book_3": "Feigns harmless surrender inside a suspended iron box while secretly tracking Hegemony supply manifests.",
+        "book_4": "Waits patiently for the exact right moment to liberate Opaline Terrace without civilian casualties.",
+        "book_5": "Breaks free effortlessly during the 8-minute Solar Eclipse (`s05_ep-05`), reclaims Opaline Terrace single-handedly, and joins Huan's Four-Corner Loom conclave.",
+        "book_6": "Co-leads the Four-Corner Loom liberation of Siltstone Bastion and jokes with Kaelen at Huan's tea-house epilogue."
+      }
+    },
+    {
+      "char_id": "nira",
+      "full_name": "Lady Nira of the Ash-Archives",
+      "nation_and_craft": "Cinder Hegemony / High-Born Non-Crafter Blade-Thrower and Corvus's Childhood Confidante",
+      "birth_year_cr": 74,
+      "birth_month_day": "M10 Day 30",
+      "start_age_y90": 15,
+      "end_age_y93": 18,
+      "signature_stance": "Still-Wrist Stiletto Precision (pins clothing and weapons to masonry without drawing lethal blood)",
+      "personal_relic": "Weighted Stiletto-Spikes and Corvus's Childhood Hammered Copper Hair-Clasp",
+      "moral_flaw": "Emotional numbness trained into her by strict aristocratic parents; hides deep loyalty beneath flat deadpan irony",
+      "six_book_arc": {
+        "book_1": "Resides bored and stifled in occupied Opaline Terrace where her father serves as Hegemony magistrate.",
+        "book_2": "Recruited by Vespera in s02_ep-05; reveals she still keeps Corvus's hammered copper hair-clasp.",
+        "book_3": "Aids Vespera's Siltstone infiltration while privately dismayed by Vespera's cruelty toward captives.",
+        "book_4": "Reunites quietly with Corvus in Ash-Crown Citadel; when Vespera tries to sever the Coke-Pit Island cable-car with Corvus and Davan aboard (`s04_ep-10`), Nira cuts Vespera's guards loose and defies her openly.",
+        "book_5": "Imprisoned in Ash-Crown Citadel alongside Suri for treason, refusing to apologize.",
+        "book_6": "Freed by Corvus after the Coronation Crucible; helps oversee fair reconstruction archives in Ash-Crown."
+      }
+    },
+    {
+      "char_id": "suri",
+      "full_name": "Suri of the Lantern-Troupe",
+      "nation_and_craft": "Cinder Hegemony / Non-Crafter Acrobat and Pressure-Point Martial Artist",
+      "birth_year_cr": 75,
+      "birth_month_day": "M04 Day 04",
+      "start_age_y90": 14,
+      "end_age_y93": 18,
+      "signature_stance": "Ribbon-Tumble Joint-Lock (temporarily numbs an elemental crafter's limb-nerves for 15 minutes via precise non-lethal strikes)",
+      "personal_relic": "Weighted Silk Ribbon-Sash",
+      "moral_flaw": "People-pleasing dread of standing out or losing belonging, making her initially compliant with Vespera's intimidation",
+      "six_book_arc": {
+        "book_1": "Travels happily with a Hegemony frontier circus troupe, escaping life as one of seven identical sisters.",
+        "book_2": "Coerced into Vespera's pursuit trio in s02_ep-05; surprises Kaelen's crew by temporarily shutting down Sera's Tide-Weaving.",
+        "book_3": "Helps capture Talia's Cliff-Walkers but privately admires their sisterhood and begins questioning Vespera's coldness.",
+        "book_4": "Steps in to paralyze Vespera's arm at Coke-Pit Island (`s04_ep-10`) to protect Nira, breaking free of Vespera's fear forever.",
+        "book_5": "Shares a prison cell with Nira and teaches fellow prisoners breath-calming acrobatics.",
+        "book_6": "Pardoned after the Concord and joins Talia's Cliff-Walkers as a cross-nation martial instructor."
+      }
+    },
+    {
+      "char_id": "jiro",
+      "full_name": "Master Jiro the Foundry-Breaker",
+      "nation_and_craft": "Cinder Hegemony (Renegade) / Pre-War Solar-Breath Hearth-Master and Four-Corner Loom Elder",
+      "birth_year_cr": 36,
+      "birth_month_day": "M11 Day 19",
+      "start_age_y90": 53,
+      "end_age_y93": 56,
+      "signature_stance": "Controlled Ember-Wall (holds back wildfire and channels steady golden warmth without scorching surrounding timber)",
+      "personal_relic": "Hammered Copper Ember-Bowl and Ash-Wood Walking-Bellows",
+      "moral_flaw": "Severe self-loathing over his former military service; initially believes Hearth-Forging is purely destructive",
+      "six_book_arc": {
+        "book_1": "Rumored deserter living in volcanic solitude; Kaelen briefly hears his name from a Hegemony runaway.",
+        "book_2": "Protects the dormant Solar-Kiln Ruin shrine during the Winter Solstice (`s02_ep-05`), warning Kaelen that hasty flame burns friends.",
+        "book_3": "Maintains secret correspondence with Master Huan regarding the ancient Concordance Breath.",
+        "book_4": "Reveals to Kaelen in a brief coastal meeting (`s04_ep-07`) that the 4-2-4-2 lullaby cadence predates the war.",
+        "book_5": "Guides Kaelen and Corvus through the Solar-Kiln Caldera trials (`s05_ep-08`), restoring Corvus's flame through life-warmth and giving Kaelen true Hearth-Forging mastery.",
+        "book_6": "Fights beside Huan, Bera, and Pelag to liberate Siltstone Bastion, crafting towering protective ember-shields that spare civilian roofs."
+      }
+    },
+    {
+      "char_id": "calder",
+      "full_name": "Chief Calder of Brine-Step",
+      "nation_and_craft": "Coral Reaches / Southern Reef Flotilla Commander and Father of Sera and Davan",
+      "birth_year_cr": 50,
+      "birth_month_day": "M02 Day 02",
+      "start_age_y90": 40,
+      "end_age_y93": 43,
+      "signature_stance": "Reef-Skiff Boarding Tactics (pragmatic maritime leadership, grapnel lines, and coastal smoke-screens)",
+      "personal_relic": "Salt-Cured Driftwood Command-Oar and Limestone Prisoner's Chalk Tally-Stub",
+      "moral_flaw": "Quiet guilt over leaving young Sera and Davan behind at Brine-Step Reef to fight the naval war",
+      "six_book_arc": {
+        "book_1": "At sea commanding the Southern Reef Flotilla harassing Hegemony coal-convoys; his absence shapes Davan's early duty.",
+        "book_2": "Captured in a Hegemony ambush (`s02_ep-04`); slips his notched chalk tally pouch overboard to warn his children before being shipped to Coke-Pit Island.",
+        "book_3": "Endures hard foundry labor at Coke-Pit Island while quietly memorizing the 13-day coal-barge shift schedule.",
+        "book_4": "Reunites with Davan and breaks out of Coke-Pit Island alongside Talia (`s04_ep-09` to `s04_ep-10`).",
+        "book_5": "Commands the Southern Fleet during the Day of the Dark Hearth Solar Eclipse landing, holding the beachhead so the young heroes escape.",
+        "book_6": "Witnesses his children's triumph at the Four-Tide Concord and leads the joint Coral-Hegemony maritime relief convoy."
+      }
+    },
+    {
+      "char_id": "kipu",
+      "full_name": "Kipu the Highland Cloud-Fox",
+      "nation_and_craft": "Four Bell-Sanctuaries / Bonded Four-Flank-Winged Sky-Mount",
+      "birth_year_cr": 23,
+      "birth_month_day": "M05 Day 01",
+      "stasis_years": 59,
+      "stasis_note": "Trapped exactly 59 years alongside Kaelen in the Brine-Glass Dome (Y31 M02 D14 to Y90 M02 D14); biological age 7 at start (chronological age 66).",
+      "start_age_y90": 7,
+      "end_age_y93": 11,
+      "signature_stance": "Thermal Glide-Dive and Tail-Gust Sweep (uses four wide silver-furred glide-flanks to surf mountain updrafts)",
+      "personal_relic": "Cedar-and-Canvas Four-Seat Flight-Harness and Bronze Wind-Bell Collar",
+      "moral_flaw": "Distrusts fire and ironclads instinctively; stubbornly refuses to fly past 8 hours without melon-rind snacks and rest",
+      "six_book_arc": {
+        "book_1": "Carries the newly formed trio from Brine-Step Reef to White-Arch Harbor, proving fiercely loyal in aerial escapes.",
+        "book_2": "Bonds with Linna Vance despite her dislike of heights; abducted by Chancellor Marlo's Clay-Veil agents in s02_ep-10.",
+        "book_3": "Endures captivity beneath the Lake of Silt, rescued by Kaelen and freed from iron chains by Corvus's first secret act of mercy in s03_ep-05.",
+        "book_4": "Sheltered in coastal sea-caves during the crew's Hegemony undercover arc; rescued from poachers by wild highland Cloud-Foxes summoned with Abbot Fennic's copper wind-bead (`s04_ep-04`).",
+        "book_5": "Carries the crew through eclipse flak and accepts Corvus as a trusted rider after Corvus shares roasted pears with him.",
+        "book_6": "Soars over the rebuilt Four Bell-Sanctuaries and lands proudly outside The Steamed Reed in the series epilogue."
+      }
+    }
+  ],
+  "season_arcs": [
+    {
+      "season": 1,
+      "book_title": "Book 1: Tide",
+      "date_span": "Y90 CR, M02 (Thaw-Tide) Day 14 to Y90 CR, M09 (Fog-Drift) Day 22",
+      "theme": "Awakening into a broken century, found-family devotion, and mastering the rhythm of Tide-Weaving.",
+      "macro_turning_points": [
+        "Kaelen and Kipu awaken from 59 years of Brine-Glass stasis at Brine-Step Reef (s01_ep-01).",
+        "Kaelen confronts the ruins of South-Reed Cloister and accepts his role as the Conduit (s01_ep-03).",
+        "Davan discovers the submerged Four-Tide Treaty Stone at Red-Clay Weir and loses his hot-air vent sketch at East-Chime Cloister (s01_ep-07).",
+        "Siege of White-Arch Harbor during the Total Lunar Eclipse (Y90 M09 D15); Sera breaks Master Pelag's guild ban, Commodore Rourke is defeated, and Draven dispatches Princess Vespera (s01_ep-09 to s01_ep-10)."
+      ],
+      "episodes": [
+        {
+          "unit_id": "s01_ep-01",
+          "title": "The Dome in the Kelp-Shoal",
+          "in_world_date": "Y90 CR, M02 (Thaw-Tide) Day 14",
+          "locations": [
+            "Kelp-Shoal Shallows",
+            "Brine-Step Reef",
+            "Hegemony Ironclad Cinder-Hound"
+          ],
+          "pov_characters": [
+            "sera",
+            "davan",
+            "kaelen",
+            "corvus_ash_vane"
+          ],
+          "core_plot": "While fishing near Kelp-Shoal Shallows, 14-year-old Tide-Weaver Sera accidentally fractures a submerged Brine-Glass Current-Dome, releasing 13-year-old Gale-Sailing Conduit Kaelen and his four-winged Highland Cloud-Fox Kipu after 59 years of stasis. Four leagues out, exiled Prince Corvus and Master Huan spot the pale blue pressure-column through the ice-fog while Huan pours tea from his cracked celadon jade cup.",
+          "epistemic_shifts": [
+            "Sera and Davan learn Kaelen is a living Gale-Sailor from before the modern war.",
+            "Corvus learns a massive elemental pressure-column erupted near Brine-Step Reef.",
+            "Kaelen falsely believes only a few days passed since he fled South-Reed Cloister."
+          ],
+          "object_custody_moves": [
+            "kaelen holds split_bamboo_pitch_staff (recovered from dome).",
+            "sera wears yael_pearl_tide_comb (intact).",
+            "huan_ash_vane holds cracked_jade_teacup (seed_01_cracked_jade_teacup planted)."
+          ],
+          "callbacks_from": [
+            "seed_01_cracked_jade_teacup",
+            "seed_08_pearl_tide_comb"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-02",
+          "title": "The Reef Under Coal-Smoke",
+          "in_world_date": "Y90 CR, M02 (Thaw-Tide) Day 16",
+          "locations": [
+            "Brine-Step Reef",
+            "Hegemony Ironclad Cinder-Hound"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "sera",
+            "davan",
+            "corvus_ash_vane"
+          ],
+          "core_plot": "Corvus's ironclad Cinder-Hound grinds onto Brine-Step's outer pack-reef with forward cannon covers buckled. Kaelen surrenders voluntarily to protect the village, then breaks free with Sera and Davan's help aboard Kipu; during a tense night camp after escaping, Sera hums Yael's 4-2-4-2 reef lullaby to calm Kaelen's nightmare, and Kaelen recognizes Abbot Fennic's bell cadence.",
+          "epistemic_shifts": [
+            "Corvus learns the Conduit is a 13-year-old boy rather than an aged master.",
+            "Kaelen learns the Cinder Hegemony has waged war for 90 years.",
+            "Sera and Davan decide to escort Kaelen north to White-Arch Harbor to find a Tide-Weaving master."
+          ],
+          "object_custody_moves": [
+            "yael_pearl_tide_comb chipped on outer tooth during reef skirmish, recovered by kaelen and returned to sera.",
+            "corvus_ash_vane retains twin_stoker_blades aboard Cinder-Hound."
+          ],
+          "callbacks_from": [
+            "s01_ep-01",
+            "seed_02_forgotten_lullaby_cadence",
+            "seed_08_pearl_tide_comb"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-03",
+          "title": "Bells of South-Reed",
+          "in_world_date": "Y90 CR, M02 (Thaw-Tide) Day 20",
+          "locations": [
+            "South-Reed Cloister",
+            "Southern Sea-Lane Coaling Station"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "sera",
+            "davan",
+            "corvus_ash_vane",
+            "rourke"
+          ],
+          "core_plot": "After a two-day flight, Kaelen insists on visiting South-Reed Cloister, where he discovers the charred bronze wind-bells and Abbot Fennic's grooved copper wind-bead. Overwhelmed by grief, Kaelen slips into uncontrolled Conduit Resonance until Sera anchors him with calm four-beat breathing. Meanwhile, Corvus docks for coal and clashes with arrogant Commodore Rourke, who learns the Conduit has returned.",
+          "epistemic_shifts": [
+            "Kaelen learns all four Bell-Sanctuaries were silenced decades ago and he is the last Gale-Sailor.",
+            "Commodore Rourke learns Corvus encountered the living Conduit and hijacks the intelligence.",
+            "Huan quietly warns Corvus that Rourke will weaponize his father's favor against him."
+          ],
+          "object_custody_moves": [
+            "kaelen takes custody of fennic_copper_wind_bead (seed_06_copper_wind_bead planted)."
+          ],
+          "callbacks_from": [
+            "s01_ep-02",
+            "seed_02_forgotten_lullaby_cadence",
+            "seed_06_copper_wind_bead"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-04",
+          "title": "The Wardens of Chalk-Ridge",
+          "in_world_date": "Y90 CR, M03 (Reed-Rise) Day 10",
+          "locations": [
+            "Chalk-Ridge Island",
+            "Neutral Harbor Chandler Shop"
+          ],
+          "pov_characters": [
+            "davan",
+            "talia",
+            "kaelen",
+            "huan_ash_vane"
+          ],
+          "core_plot": "Following Kaelen's 14th birthday (M03 D08), the trio lands on neutral Chalk-Ridge Island, where Cliff-Walker captain Talia humbles Davan's swagger and trains him in balanced non-crafter fan-and-hook defense. Corvus tracks them to the island, sparking a dockside skirmish that convinces Talia neutrality cannot last. At a nearby harbor chandler's shop, Huan ties a four-loop hemp knot onto a tea-crate as a silent signal.",
+          "epistemic_shifts": [
+            "Davan sheds his defensive bluster and earns Talia's genuine respect.",
+            "Talia realizes the Cinder War will not spare isolated islands.",
+            "Davan notices Huan's unusual four-loop hemp knot on a trade parcel."
+          ],
+          "object_custody_moves": [
+            "talia gifts davan a braided chalk_ridge_wrist_cord.",
+            "huan_ash_vane leaves four_corner_hemp_knot at harbor chandler (seed_14_four_corner_loom_token planted)."
+          ],
+          "callbacks_from": [
+            "s01_ep-03",
+            "seed_14_four_corner_loom_token"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-05",
+          "title": "The Stolen Scroll and the Solstice Vigil",
+          "in_world_date": "Y90 CR, M05 (High-Bloom) Day 21",
+          "locations": [
+            "Estuary Salvage-Barge Market",
+            "Hegemony Ironclad Cinder-Hound"
+          ],
+          "pov_characters": [
+            "sera",
+            "kaelen",
+            "corvus_ash_vane",
+            "huan_ash_vane"
+          ],
+          "core_plot": "On Summer Solstice Y90, Sera impulsively acquires a salvaged Northern Tide-Weaving scroll from coastal scavengers, sparking friction with Kaelen when he masters the water-whip faster than she does; a joint ambush by scavengers and Corvus forces Sera to trust steady practice over envy. That solstice evening aboard Cinder-Hound, Corvus stares at his mother Lady Alara's unmailed wax-sealed letter but cannot bring himself to break the seal.",
+          "epistemic_shifts": [
+            "Sera learns true mastery comes from rhythmic patience rather than pride.",
+            "Viewers and Huan observe Corvus still guards Lady Alara's unopened Y84 letter."
+          ],
+          "object_custody_moves": [
+            "sera holds northern_tide_scroll.",
+            "corvus_ash_vane keeps alara_unmailed_letter sealed in cabin locker (seed_05_unmailed_mothers_letter planted)."
+          ],
+          "callbacks_from": [
+            "s01_ep-04",
+            "seed_05_unmailed_mothers_letter"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-06",
+          "title": "The Flooded Astrolabe Crypt",
+          "in_world_date": "Y90 CR, M06 (Kiln-Heat) Day 15",
+          "locations": [
+            "Sunken Bell-Sanctuary Outpost",
+            "Coastal Sea-Caves"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "davan",
+            "sera",
+            "corvus_ash_vane"
+          ],
+          "core_plot": "Shelter from a Full Moon storm leads the crew into a half-flooded Bell-Sanctuary archive crypt where Davan salvages a four-ring brass comet astrolabe missing its central fifth ring. Corvus turns 17 on M06 D19 while chasing their wind-glider trail through sea-caves, only to save a trapped Hegemony apprentice sailor from drowning before Kaelen slips away.",
+          "epistemic_shifts": [
+            "Davan discovers the Bell-Sanctuaries tracked a 90-year iron comet cycle linked to the war's start.",
+            "Kaelen witnesses Corvus risk losing his quarry to save a junior sailor's life."
+          ],
+          "object_custody_moves": [
+            "davan takes custody of cracked_brass_comet_plate (4 rings present, 5th ring missing; seed_09_comet_astrolabe_plate planted)."
+          ],
+          "callbacks_from": [
+            "s01_ep-05",
+            "seed_09_comet_astrolabe_plate"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-07",
+          "title": "Foundry of the Sunken Treaty",
+          "in_world_date": "Y90 CR, M07 (Salt-Calm) Day 14",
+          "locations": [
+            "Red-Clay Weir Foundry",
+            "East-Chime Cloister Cliffs"
+          ],
+          "pov_characters": [
+            "davan",
+            "kaelen",
+            "sera",
+            "rourke"
+          ],
+          "core_plot": "Helping captive Basalt masons escape Red-Clay Weir foundry, Davan spots the submerged Four-Tide Treaty Stone beneath the slag-sluice and captures a hasty charcoal rubbing before flooding the weir to cover their escape. Three days later at East-Chime Cloister, Davan improvises a hot-air canvas signal-kite to repel Commodore Rourke's alpine climbers, unaware his counterweighted lift-valve sketch blows off the cliff into Rourke's scout's pouch.",
+          "epistemic_shifts": [
+            "Davan learns an ancient pre-war legal treaty bound all four craft nations together.",
+            "Commodore Rourke obtains Davan's hot-air lift-valve diagram and forwards it to Slag-Sound Dockyards.",
+            "Crew remains unaware their lift-valve blueprint fell into Hegemony hands."
+          ],
+          "object_custody_moves": [
+            "davan secures treaty_stone_charcoal_rubbing (seed_03_four_tide_treaty_stone planted).",
+            "rourke acquires davan_lift_valve_sketch (seed_10_burnt_blueprint_dreadnought planted)."
+          ],
+          "callbacks_from": [
+            "s01_ep-06",
+            "seed_03_four_tide_treaty_stone",
+            "seed_10_burnt_blueprint_dreadnought"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-08",
+          "title": "Walls of White-Arch",
+          "in_world_date": "Y90 CR, M08 (Amber-Reap) Day 28",
+          "locations": [
+            "White-Arch Harbor",
+            "Northern Tide-Hall",
+            "Northern Sea-Lane"
+          ],
+          "pov_characters": [
+            "sera",
+            "kaelen",
+            "pelag",
+            "corvus_ash_vane"
+          ],
+          "core_plot": "After Sera's 15th birthday (M07 D21) and a long northern flight via coastal staging islands, the crew reaches the gleaming ice-arch citadel of White-Arch Harbor. Stern Grand-Tide Master Pelag refuses to teach Sera combat weaving under archaic guild law until Sera challenges him in the Harbor Ring and her chipped Mother-of-Pearl Tide-Comb drops onto the frost, revealing Pelag's long-lost link to Sera's grandmother. Offshore, Rourke confiscates half of Corvus's crew for his twelve-ironclad armada.",
+          "epistemic_shifts": [
+            "Pelag learns Sera is the granddaughter of his estranged betrothed and rescinds the guild ban on female combat weaving.",
+            "Corvus learns Rourke plans to destroy White-Arch's sacred geothermal Tide-Well.",
+            "Davan notices a four-loop hemp knot hanging inside Pelag's tide-house."
+          ],
+          "object_custody_moves": [
+            "pelag inspects and returns yael_pearl_tide_comb to sera.",
+            "rourke strips half of Cinder-Hound's sailors, leaving corvus_ash_vane with a skeleton crew."
+          ],
+          "callbacks_from": [
+            "s01_ep-07",
+            "seed_08_pearl_tide_comb",
+            "seed_14_four_corner_loom_token"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-09",
+          "title": "The Blind Tide",
+          "in_world_date": "Y90 CR, M09 (Fog-Drift) Day 15",
+          "locations": [
+            "White-Arch Harbor Outer Ice-Gate",
+            "White-Arch Tidal Well",
+            "Rourke's Flagship"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "sera",
+            "davan",
+            "corvus_ash_vane",
+            "huan_ash_vane",
+            "rourke"
+          ],
+          "core_plot": "Rourke's twelve-ironclad fleet shells White-Arch Harbor on the evening of the Full Moon, exploiting the midnight Total Lunar Eclipse (00:08-00:26). As the moon reddens and vanishes, all Tide-Weaving fails; Corvus slips through a frost-drainage culvert to seize Kaelen while Rourke drives a thermal drill-barge toward the sacred Tidal Well, prompting Master Huan to turn his flame directly against Rourke to protect the balance of the sea.",
+          "epistemic_shifts": [
+            "Huan openly breaks with Rourke to defend the Tidal Well, cementing his rift with imperial zealots.",
+            "Sera and Davan discover Corvus infiltrated the sanctuary solo without artillery support."
+          ],
+          "object_custody_moves": [
+            "kaelen enters harmonic anchor at White-Arch Tidal Well.",
+            "huan_ash_vane defends Tidal Well beside pelag."
+          ],
+          "callbacks_from": [
+            "s01_ep-08",
+            "s01_ep-01",
+            "seed_08_pearl_tide_comb"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s01_ep-10",
+          "title": "Dawn Over the Glacier",
+          "in_world_date": "Y90 CR, M09 (Fog-Drift) Day 22",
+          "locations": [
+            "White-Arch Harbor",
+            "Ash-Crown Citadel Throne-Room"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "sera",
+            "davan",
+            "pelag",
+            "vespera_ash_vane",
+            "draven_ash_vane"
+          ],
+          "core_plot": "As lunar light returns at 00:26, Kaelen channels controlled Tide-Resonance alongside Sera and Pelag to lift Rourke's fleet harmlessly back beyond the outer shoals without sinking the sailors. Rourke is disgraced; Corvus and Huan escape south on a battered salvage-raft. Seven days later, Pelag names Sera a full Tide-Weaving master and Kaelen's teacher, while in Ash-Crown Citadel Over-Smelter Draven dispatches 15-year-old Princess Vespera to hunt both the Conduit and her disgraced brother and uncle.",
+          "epistemic_shifts": [
+            "Sera achieves full Tide-Weaving mastery and becomes Kaelen's certified instructor.",
+            "Over-Smelter Draven learns Rourke failed and Huan intervened against him, branding Corvus and Huan traitors.",
+            "Crew remains unaware Princess Vespera has been deployed after them."
+          ],
+          "object_custody_moves": [
+            "pelag gifts sera a vial of sacred Tidal-Well brine.",
+            "draven_ash_vane hands imperial_pursuit_warrant to vespera_ash_vane."
+          ],
+          "callbacks_from": [
+            "s01_ep-09",
+            "s01_ep-01"
+          ],
+          "target_words": 8400
+        }
+      ]
+    },
+    {
+      "season": 2,
+      "book_title": "Book 2: Stone",
+      "date_span": "Y90 CR, M10 (Frost-Bind) Day 05 to Y91 CR, M04 (Gale-Turn) Day 25",
+      "theme": "Facing stubborn truths head-on, seismic listening, the comet deadline, and the illusion of safety inside Siltstone Bastion.",
+      "macro_turning_points": [
+        "Grand-Mason Bera welcomes Kaelen at Opaline Terrace and points him toward blind prodigy Linna Vance (s02_ep-02 to s02_ep-03).",
+        "Chief Calder is captured and sends his washed-up chalk tally pouch (s02_ep-04); Conduit Telis reveals the Y93 M05 D15 Red-Spindle Comet deadline on Winter Solstice (s02_ep-05).",
+        "Princess Vespera, Lady Nira, and Suri hunt the crew across the Basalt Confederacy while Corvus and Huan live as fugitives in Marl-Hollow (s02_ep-05 to s02_ep-07).",
+        "Arrival in Siltstone Bastion exposes Chancellor Marlo's Clay-Veil censorship bureau, ending in Kipu's abduction beneath the Lake of Silt (s02_ep-08 to s02_ep-10)."
+      ],
+      "episodes": [
+        {
+          "unit_id": "s02_ep-01",
+          "title": "Ash on the Southern Road",
+          "in_world_date": "Y90 CR, M10 (Frost-Bind) Day 05",
+          "locations": [
+            "Northern Coastal Garrison",
+            "Basalt Confederacy Frontier",
+            "Slag-Sound Prototype Shed"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "sera",
+            "davan",
+            "corvus_ash_vane",
+            "huan_ash_vane"
+          ],
+          "core_plot": "Flying south into the Basalt Confederacy to find a Kiln-Shaping master, Kaelen's crew encounters a reckless border general who tries to trigger Conduit Resonance by staging fake danger; Kaelen refuses to weaponize fear. Meanwhile, penniless fugitives Corvus and Huan trade Corvus's gilded naval sash for farmer cloaks, while at Slag-Sound engineers pin Davan's lost lift-valve sketch beside a massive copper dirigible frame.",
+          "epistemic_shifts": [
+            "Kaelen learns Conduit Resonance cannot be forced in anger without endangering the lineage.",
+            "Corvus and Huan learn imperial bounty posters name them both traitors."
+          ],
+          "object_custody_moves": [
+            "corvus_ash_vane discards imperial_naval_sash, keeping twin_stoker_blades and alara_unmailed_letter.",
+            "slag_sound_engineers archive davan_lift_valve_sketch into dirigible project."
+          ],
+          "callbacks_from": [
+            "s01_ep-10",
+            "seed_10_burnt_blueprint_dreadnought"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-02",
+          "title": "The Potter-King's Chutes",
+          "in_world_date": "Y90 CR, M10 (Frost-Bind) Day 22",
+          "locations": [
+            "Opaline Terrace",
+            "Bera's Kiln-Palace"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "sera",
+            "davan",
+            "bera"
+          ],
+          "core_plot": "Arriving in the stepped ceramic city of Opaline Terrace, Kaelen joyfully reunites with his 72-year-old boyhood friend Grand-Mason Bera. Through three whimsical stone-chute trials, Bera taps the 4-2-4-2 lullaby rhythm on unfired jars, displays a four-loop hemp knot in his workshop, and refuses to leave his threatened city, advising Kaelen to find a Kiln-Shaper who waits and listens before striking. A frightened refugee warns them about unmarked porcelain shards in Siltstone Bastion.",
+          "epistemic_shifts": [
+            "Kaelen learns Kiln-Shaping requires immovable listening rather than Gale-Sailing evasion.",
+            "Crew hears the first warning of Siltstone Bastion's porcelain-shard Clay-Veil censors.",
+            "Davan sees a second four-loop hemp knot in Bera's workshop."
+          ],
+          "object_custody_moves": [
+            "bera retains glazed_tea_trowel and remains in Opaline Terrace.",
+            "refugee hands davan a broken porcelain_clay_veil_shard (seed_12_porcelain_clay_veil_seal planted)."
+          ],
+          "callbacks_from": [
+            "s02_ep-01",
+            "seed_02_forgotten_lullaby_cadence",
+            "seed_12_porcelain_clay_veil_seal",
+            "seed_14_four_corner_loom_token"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-03",
+          "title": "The Blind Basalt",
+          "in_world_date": "Y90 CR, M11 (Ash-Moon) Day 02",
+          "locations": [
+            "Opaline Quarry-Ring",
+            "Vance Family Estate"
+          ],
+          "pov_characters": [
+            "linna_vance",
+            "kaelen",
+            "sera",
+            "davan"
+          ],
+          "core_plot": "Following Bera's clue, the crew discovers 13-year-old Linna Vance, blind from birth, dominating an underground quarry-bout through barefoot seismic perception. Sheltered by wealthy parents who treat her as fragile, Linna sneaks out to join Kaelen's crew, casually noting while packing that her grandmother's raw magnetite ring buzzes loudly near crude Hegemony iron kettles but stays silent near pure silver.",
+          "epistemic_shifts": [
+            "Kaelen gains his Kiln-Shaping teacher Linna Vance.",
+            "Linna reveals seismic foot-listening cannot sense objects floating in air or over deep water.",
+            "Linna plants the core physical clue for future Slag-Listening via her magnetite ring."
+          ],
+          "object_custody_moves": [
+            "linna_vance joins core crew carrying raw_magnetite_kiln_ring and terracotta_tuning_pebbles (seed_07_magnetite_kiln_ring planted)."
+          ],
+          "callbacks_from": [
+            "s02_ep-02",
+            "seed_07_magnetite_kiln_ring"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-04",
+          "title": "The Chalk in the Oilskin",
+          "in_world_date": "Y90 CR, M11 (Ash-Moon) Day 10",
+          "locations": [
+            "Basalt Coastal Marsh",
+            "Southern Sea-Lane Transport"
+          ],
+          "pov_characters": [
+            "davan",
+            "sera",
+            "calder",
+            "corvus_ash_vane"
+          ],
+          "core_plot": "Following Davan's 17th birthday (M11 D05), coastal fishermen deliver a wax-sealed oilskin pouch washed ashore from a damaged Hegemony prison-barge: inside are Chief Calder's carved driftwood tally notched in groups of 7 and 13 plus a limestone chalk-stub. Sera and Davan realize their father was captured during a coastal convoy raid and vow to trace the tally's code. Inland, fugitive Corvus defends a struggling farming family in Marl-Hollow from corrupt local militia.",
+          "epistemic_shifts": [
+            "Sera and Davan learn Chief Calder has been captured alive by the Hegemony.",
+            "Davan does not yet know what the 7-and-13 notch pattern encodes.",
+            "Corvus experiences ordinary Basalt farmers' fear of Hegemony soldiers firsthand."
+          ],
+          "object_custody_moves": [
+            "davan takes custody of calder_chalk_tally_pouch (seed_04_prisoners_chalk_tally planted)."
+          ],
+          "callbacks_from": [
+            "s02_ep-03",
+            "seed_04_prisoners_chalk_tally"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-05",
+          "title": "Solstice of the Red Spindle",
+          "in_world_date": "Y90 CR, M11 (Ash-Moon) Day 21",
+          "locations": [
+            "Solar-Kiln Ruin Caldera",
+            "Hegemony Frontier Circus",
+            "Opaline Magistrate Villa"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "jiro",
+            "vespera_ash_vane",
+            "nira",
+            "suri"
+          ],
+          "core_plot": "On Winter Solstice Y90, Kaelen flies Kipu to the dormant caldera of Solar-Kiln Ruin, where renegade Master Jiro guards the Spirit-Current Bridge. Communing with predecessor Conduit Telis, Kaelen learns the Red-Spindle Comet returns in two and a half years (Y93 M05 D15), giving Draven comet-amplified power to burn the Basalt Confederacy unless Kaelen masters all four crafts first. Elsewhere, Vespera recruits acrobatic Suri and deadpan blade-thrower Lady Nira, who secretly wears Corvus's hammered copper hair-clasp beneath her collar.",
+          "epistemic_shifts": [
+            "Kaelen and his crew learn the exact comet deadline: Y93 M05 D15.",
+            "Jiro refuses to teach Kaelen Hearth-Forging yet, insisting he master Stone first.",
+            "Vespera forms her elite non-crafter pursuit trio with Nira and Suri."
+          ],
+          "object_custody_moves": [
+            "nira conceals corvus_copper_hairclasp under court collar (seed_11_nira_copper_hairclasp planted)."
+          ],
+          "callbacks_from": [
+            "s02_ep-04",
+            "seed_09_comet_astrolabe_plate",
+            "seed_11_nira_copper_hairclasp"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-06",
+          "title": "Cobalt Glass in the Canyon",
+          "in_world_date": "Y90 CR, M12 (Deep-Rime) Day 14",
+          "locations": [
+            "Marl-Hollow Switchback",
+            "Abandoned Quarry Inn"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "linna_vance",
+            "corvus_ash_vane",
+            "huan_ash_vane",
+            "vespera_ash_vane"
+          ],
+          "core_plot": "Tracking Kipu's shed silver fur with an armored steam-crawler, Vespera, Nira, and Suri corner Kaelen's exhausted crew at an abandoned quarry inn where Corvus and Huan are also sheltering. Suri's pressure-point strikes temporarily numb Sera's arms, and Vespera's first combat White-Arc Flame vitrifies basalt into cracked cobalt-blue glass while Huan quietly observes that ungrounded arc-heat fractures its wielder. Huan refuses to leave his cracked celadon tea-cup behind during the frantic escape.",
+          "epistemic_shifts": [
+            "Crew learns Suri can temporarily disable elemental craft for 15 minutes via joint-locks.",
+            "Kaelen's crew sees Vespera's terrifying White-Arc Flame for the first time.",
+            "Huan teaches Corvus afterward how Tide-Weaving rhythm can redirect White-Arc safely."
+          ],
+          "object_custody_moves": [
+            "huan_ash_vane recovers cracked_jade_teacup from rubble before fleeing Marl-Hollow.",
+            "linna_vance collects a shard of vespera_cobalt_slag_glass (seed_13_blue_slag_glass_shard planted)."
+          ],
+          "callbacks_from": [
+            "s02_ep-05",
+            "seed_01_cracked_jade_teacup",
+            "seed_13_blue_slag_glass_shard"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-07",
+          "title": "Standing Like Stone",
+          "in_world_date": "Y91 CR, M01 (Ice-Break) Day 18",
+          "locations": [
+            "Basalt Steppe Gorge",
+            "Marl-Hollow Tea-Road"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "linna_vance",
+            "sera",
+            "davan"
+          ],
+          "core_plot": "After days of friction between blunt Linna and protective Sera, Linna pushes Kaelen relentlessly in a rocky gorge until he stops dodging a rolling boulder and holds his ground to rescue Davan from a crevice, unlocking true Kiln-Shaping for the first time. Meanwhile, Vespera turns 16 (M01 D28 approaching) and pivots from chasing Kaelen across open plains toward seizing the war's true prize: Siltstone Bastion.",
+          "epistemic_shifts": [
+            "Kaelen achieves his first genuine Kiln-Shaping breakthrough by confronting force head-on.",
+            "Sera and Linna forge a genuine, unsentimental respect."
+          ],
+          "object_custody_moves": [
+            "linna_vance gifts kaelen an unfired practice clay-disc."
+          ],
+          "callbacks_from": [
+            "s02_ep-06",
+            "seed_07_magnetite_kiln_ring"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-08",
+          "title": "The Ringed City of Silence",
+          "in_world_date": "Y91 CR, M02 (Thaw-Tide) Day 20",
+          "locations": [
+            "Siltstone Bastion Outer Ferry",
+            "Siltstone Lower Ring"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "sera",
+            "davan",
+            "linna_vance",
+            "marlo"
+          ],
+          "core_plot": "On the Vernal Equinox, the crew crosses the refugee ferries (briefly encountering Talia's Cliff-Walkers protecting travelers) and enters the colossal three-walled metropolis of Siltstone Bastion to warn the Basalt Sovereign of the Red-Spindle Comet. Their cheerful city guide smiles nervously and forbids any mention of the Cinder War, while Chancellor Marlo's Clay-Veil agents slip unmarked porcelain shards under the doors of vocal refugees.",
+          "epistemic_shifts": [
+            "Crew discovers Siltstone Bastion's leadership suppresses all mention of the 90-year war.",
+            "Talia departs to escort another refugee barge, soon to be ambushed off-screen by Vespera.",
+            "Corvus and Huan separately board a Lower-Ring refugee barge carrying fake farmer passes."
+          ],
+          "object_custody_moves": [
+            "davan matches the Lower-Ring porcelain_clay_veil_shard kiln-mark to the Lake of Silt pottery."
+          ],
+          "callbacks_from": [
+            "s02_ep-07",
+            "s01_ep-04",
+            "seed_12_porcelain_clay_veil_seal"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-09",
+          "title": "The Wall That Drinks Iron",
+          "in_world_date": "Y91 CR, M03 (Reed-Rise) Day 24",
+          "locations": [
+            "Siltstone Outer Wall",
+            "Inner Ring Archive Vault"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "linna_vance",
+            "davan",
+            "vespera_ash_vane",
+            "marlo"
+          ],
+          "core_plot": "Vespera launches a massive steam-crawler boring-drill against Siltstone Bastion's Outer Wall; working together, Kaelen, Linna, Sera, and Davan jam its internal kiln-braces and shatter the drill from within. Inside the Inner Ring, Davan brings his Treaty Stone charcoal rubbing to the Royal Archive, where Chancellor Marlo secretly tries to burn it before Davan snatches it back half-singed.",
+          "epistemic_shifts": [
+            "Siltstone's Outer Wall survives Vespera's mechanical drill, forcing Vespera to shift to political infiltration.",
+            "Davan realizes Chancellor Marlo is actively hiding the Four-Tide Treaty Stone's historical proof."
+          ],
+          "object_custody_moves": [
+            "davan rescues half-singed treaty_stone_charcoal_rubbing from Marlo's archive brazier."
+          ],
+          "callbacks_from": [
+            "s02_ep-08",
+            "seed_03_four_tide_treaty_stone",
+            "seed_12_porcelain_clay_veil_seal"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s02_ep-10",
+          "title": "Wings Under the Lake of Silt",
+          "in_world_date": "Y91 CR, M04 (Gale-Turn) Day 25",
+          "locations": [
+            "Siltstone Upper Ring",
+            "Subterranean Lake of Silt Vaults",
+            "Outer Forest Ambush"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "sera",
+            "linna_vance",
+            "kipu",
+            "marlo",
+            "vespera_ash_vane"
+          ],
+          "core_plot": "To silence Kaelen before he reaches the Basalt Sovereign, Chancellor Marlo's Clay-Veil agents spring a subterranean net-trap beneath the stables and abduct Kipu into the hidden vaults under the Lake of Silt. Simultaneously, out on the forest road, Vespera, Nira, and Suri ambush and capture Talia's Cliff-Walkers, seizing their folded fans and green cloaks to infiltrate Siltstone Bastion in disguise.",
+          "epistemic_shifts": [
+            "Crew realizes Marlo abducted Kipu to blackmail Kaelen into leaving Siltstone Bastion.",
+            "Vespera acquires authentic Cliff-Walker disguises and sends Talia secretly to Coke-Pit Island.",
+            "Crew remains completely unaware Talia has been captured or impersonated."
+          ],
+          "object_custody_moves": [
+            "marlo holds kipu in Lake of Silt iron-ringed vault.",
+            "vespera_ash_vane acquires cliff_walker_disguises; talia transferred to Coke-Pit Island."
+          ],
+          "callbacks_from": [
+            "s02_ep-09",
+            "s02_ep-08",
+            "seed_12_porcelain_clay_veil_seal"
+          ],
+          "target_words": 8400
+        }
+      ]
+    },
+    {
+      "season": 3,
+      "book_title": "Book 3: Gale",
+      "date_span": "Y91 CR, M05 (High-Bloom) Day 06 to Y91 CR, M11 (Ash-Moon) Day 15",
+      "theme": "Truth against propaganda, quiet everyday grace, the birth of Slag-Listening, and the devastating fall of Siltstone Bastion.",
+      "macro_turning_points": [
+        "Kaelen's crew hunts for Kipu while uncovering Bell-Sanctuary acoustic clues at West-Echo Cloister (s03_ep-01 to s03_ep-02).",
+        "Corvus and Huan open The Steamed Reed tea-house; Corvus secretly frees Kipu beneath the Lake of Silt (s03_ep-03 to s03_ep-05).",
+        "The crew exposes Chancellor Marlo and recovers the missing fifth ring of the Brass Comet-Plate, revealing the Y92 M08 D01 Solar Eclipse (s03_ep-06).",
+        "Linna invents Slag-Listening (Iron-Shaping) to escape an iron cage (s03_ep-09); Vespera seizes Siltstone via the Clay-Veil, Corvus relapses, Huan is captured, and Kaelen is gravely struck by White-Arc Flame (s03_ep-10)."
+      ],
+      "episodes": [
+        {
+          "unit_id": "s03_ep-01",
+          "title": "Posters in the Dust",
+          "in_world_date": "Y91 CR, M05 (High-Bloom) Day 06",
+          "locations": [
+            "Siltstone Lower Ring",
+            "The Steamed Reed Tea-Shop",
+            "Lake of Silt Causeway"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "sera",
+            "davan",
+            "corvus_ash_vane",
+            "huan_ash_vane"
+          ],
+          "core_plot": "Frantic over Kipu's disappearance, Kaelen papers Siltstone's Lower Ring with wind-glided search flyers while Linna maps hollow echoes beneath the city streets. Across town, Master Huan's gentle tea-craft turns a cramped alley counter into the thriving Steamed Reed tea-house, where a quietly softening Corvus begins defending local shopkeepers from bullies without using flame.",
+          "epistemic_shifts": [
+            "Linna detects a vast hollow chamber system beneath the Lake of Silt.",
+            "Corvus discovers that honest daily work brings a calm his father's court never offered."
+          ],
+          "object_custody_moves": [
+            "huan_ash_vane opens The Steamed Reed using brass_lotus_kettle and cracked_jade_teacup."
+          ],
+          "callbacks_from": [
+            "s02_ep-10",
+            "seed_01_cracked_jade_teacup"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-02",
+          "title": "Echoes of the Inverted Spire",
+          "in_world_date": "Y91 CR, M05 (High-Bloom) Day 21",
+          "locations": [
+            "West-Echo Cloister",
+            "Alpine Canyon Rim"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "davan",
+            "sera"
+          ],
+          "core_plot": "Following an acoustic rumor from an elderly Bell-Sanctuary courier while Linna stakes out Siltstone's tunnels, Kaelen flies a salvaged glider on Summer Solstice Y91 to West-Echo Cloister, the inverted sanctuary hanging beneath a canyon lip where he was born. Blowing Abbot Fennic's copper wind-bead unlocks a hidden wind-chime chamber holding the names of the Four-Corner Loom founders and confirming the fifth comet-plate ring was gifted to Siltstone Bastion a century ago.",
+          "epistemic_shifts": [
+            "Kaelen sees his birthplace for the first time and learns the fifth comet-plate ring lies inside Siltstone Bastion.",
+            "Sera realizes the war's erasure in Siltstone is tied directly to hiding celestial warnings."
+          ],
+          "object_custody_moves": [
+            "kaelen transcribes bell_sanctuary_chime_ledger into davan's chart-case."
+          ],
+          "callbacks_from": [
+            "s03_ep-01",
+            "seed_06_copper_wind_bead",
+            "seed_09_comet_astrolabe_plate"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-03",
+          "title": "Tea for the Weary",
+          "in_world_date": "Y91 CR, M06 (Kiln-Heat) Day 19",
+          "locations": [
+            "The Steamed Reed Tea-Shop",
+            "Siltstone Lower Ring"
+          ],
+          "pov_characters": [
+            "corvus_ash_vane",
+            "huan_ash_vane",
+            "davan",
+            "linna_vance"
+          ],
+          "core_plot": "On Corvus's 18th birthday, Huan serves simple jasmine-barley tea and gifts him a hand-carved cedar comb; Corvus intercepts a Clay-Veil courier carrying a sketched poster of Kipu and realizes Kaelen is inside the city. Elsewhere, Davan studies Chief Calder's chalk tally against Siltstone river-tide tables and realizes the 7-and-13 notches are not river tides at all, but volcanic coastal currents.",
+          "epistemic_shifts": [
+            "Corvus learns Kaelen is inside Siltstone Bastion searching for Kipu.",
+            "Davan narrows Calder's chalk tally to a volcanic island prison in Hegemony waters."
+          ],
+          "object_custody_moves": [
+            "corvus_ash_vane keeps intercepted kipu_flyer."
+          ],
+          "callbacks_from": [
+            "s03_ep-02",
+            "seed_04_prisoners_chalk_tally"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-04",
+          "title": "The Potter's Cipher",
+          "in_world_date": "Y91 CR, M07 (Salt-Calm) Day 16",
+          "locations": [
+            "Siltstone Artisan Quarter",
+            "Lake of Silt Pottery Kilns"
+          ],
+          "pov_characters": [
+            "huan_ash_vane",
+            "linna_vance",
+            "sera",
+            "kaelen"
+          ],
+          "core_plot": "Huan notices disguised Hegemony scouts eyeing his tea-house and quietly presses the gold-inlaid crack of his celadon jade tea-cup into soft clay for a trusted Siltstone potter, alerting the underground Four-Corner Loom that Siltstone is compromised. Meanwhile, Linna tracks the crescent kiln-stamp on Davan's porcelain shard directly to the Lake of Silt pottery kilns, revealing a hidden hatch descending under the lake.",
+          "epistemic_shifts": [
+            "Huan alerts the Four-Corner Loom network that Hegemony infiltrators are inside Siltstone.",
+            "Crew pinpoints the exact underground entrance to Marlo's Lake of Silt vaults."
+          ],
+          "object_custody_moves": [
+            "huan_ash_vane passes clay_teacup_cipher_impression to Siltstone Loom potter (seed_01_cracked_jade_teacup advance)."
+          ],
+          "callbacks_from": [
+            "s03_ep-03",
+            "seed_01_cracked_jade_teacup",
+            "seed_12_porcelain_clay_veil_seal"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-05",
+          "title": "Chains Beneath the Silt",
+          "in_world_date": "Y91 CR, M08 (Amber-Reap) Day 12",
+          "locations": [
+            "Subterranean Lake of Silt Vaults",
+            "The Steamed Reed"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "corvus_ash_vane",
+            "huan_ash_vane",
+            "kipu",
+            "marlo"
+          ],
+          "core_plot": "Corvus infiltrates the Lake of Silt vault intending to capture Kipu as bait for Kaelen, but Huan catches up to him in the iron cell and asks the devastating question: who are you, and what do YOU want? Shaken to his core, Corvus slices Kipu's iron chains with his twin stoker-blades and lets the Cloud-Fox fly free into Kaelen's waiting arms above, then collapses into a three-day fever of moral upheaval.",
+          "epistemic_shifts": [
+            "Kaelen reunites with Kipu, unsure who cut the iron chains cleanly in the dark.",
+            "Corvus performs his first selfless act of defiance against his father's script."
+          ],
+          "object_custody_moves": [
+            "kipu freed and reunited with kaelen.",
+            "corvus_ash_vane discards his masked infiltrator hood in the lake."
+          ],
+          "callbacks_from": [
+            "s03_ep-04",
+            "s02_ep-10"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-06",
+          "title": "The Fifth Ring of the Eclipse",
+          "in_world_date": "Y91 CR, M08 (Amber-Reap) Day 22",
+          "locations": [
+            "Siltstone Royal Palace",
+            "Siltstone Hidden War-Room"
+          ],
+          "pov_characters": [
+            "davan",
+            "kaelen",
+            "sera",
+            "linna_vance",
+            "marlo"
+          ],
+          "core_plot": "On Autumnal Equinox Y91, Kaelen's crew storms the Royal Palace non-lethally and escorts the sheltered Basalt Sovereign to the outer wall to see the wreckage of Vespera's drill with his own eyes. Marlo is arrested; unlocking his sealed War-Room reveals the missing fifth brass ring of Davan's Comet-Plate, allowing Davan to calculate the exact 8-minute Total Solar Eclipse coming on Y92 M08 D01 (11:42-11:50 Ash-Crown time)!",
+          "epistemic_shifts": [
+            "The Basalt Sovereign finally learns the 90-year war is real and orders Marlo imprisoned.",
+            "Davan and the crew discover the Y92 M08 D01 Total Solar Eclipse window when all Hearth-Forging fails.",
+            "The crew begins drafting the Allied Day of the Dark Hearth invasion plan."
+          ],
+          "object_custody_moves": [
+            "davan slots fifth_eclipse_ring into cracked_brass_comet_plate (seed_09_comet_astrolabe_plate advance).",
+            "marlo stripped of porcelain_clay_veil_seal."
+          ],
+          "callbacks_from": [
+            "s03_ep-05",
+            "s03_ep-02",
+            "seed_09_comet_astrolabe_plate",
+            "seed_12_porcelain_clay_veil_seal"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-07",
+          "title": "The Green-Cloak Guests",
+          "in_world_date": "Y91 CR, M09 (Fog-Drift) Day 18",
+          "locations": [
+            "Siltstone Royal Palace",
+            "The Steamed Reed Tea-Shop"
+          ],
+          "pov_characters": [
+            "vespera_ash_vane",
+            "nira",
+            "suri",
+            "sera",
+            "davan",
+            "corvus_ash_vane"
+          ],
+          "core_plot": "Disguised in the stolen green cloaks of Talia's Cliff-Walkers, Vespera, Nira, and Suri win the Basalt Sovereign's trust as royal bodyguards and quietly learn the exact date of Davan's Eclipse invasion plan. In the Lower Ring, recovered Corvus pours tea calmly beside Huan, receiving an invitation to serve tea at the Royal Palace without knowing Vespera set the trap.",
+          "epistemic_shifts": [
+            "Vespera learns about the Y92 M08 D01 Solar Eclipse invasion plan directly from the unsuspecting Sovereign.",
+            "Sera briefly spots Nira's unmistakable posture near the tea-wing and begins suspecting the Cliff-Walkers are impostors."
+          ],
+          "object_custody_moves": [
+            "vespera_ash_vane memorizes solar_eclipse_invasion_date."
+          ],
+          "callbacks_from": [
+            "s03_ep-06",
+            "s02_ep-10"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-08",
+          "title": "The Unopened Name",
+          "in_world_date": "Y91 CR, M10 (Frost-Bind) Day 14",
+          "locations": [
+            "The Steamed Reed Tea-Shop",
+            "Siltstone Inner Ring"
+          ],
+          "pov_characters": [
+            "corvus_ash_vane",
+            "huan_ash_vane",
+            "nira",
+            "kaelen"
+          ],
+          "core_plot": "Before the palace tea service, Corvus asks Huan why Lady Alara vanished in Y84; Huan gently reveals Alara did not abandon Corvus by choice, urging him to read her unmailed letter when he is ready. In the courtyard, Corvus locks eyes with disguised Nira, noticing the hammered copper clasp pinned beneath her collar, realizing Vespera is inside the palace.",
+          "epistemic_shifts": [
+            "Corvus learns Lady Alara did not leave him willingly, deepening his doubt in Draven.",
+            "Corvus discovers Vespera, Nira, and Suri have infiltrated Siltstone Bastion."
+          ],
+          "object_custody_moves": [
+            "corvus_ash_vane keeps alara_unmailed_letter tucked inside his vest."
+          ],
+          "callbacks_from": [
+            "s03_ep-07",
+            "seed_05_unmailed_mothers_letter",
+            "seed_11_nira_copper_hairclasp"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-09",
+          "title": "The Voice Inside the Iron",
+          "in_world_date": "Y91 CR, M11 (Ash-Moon) Day 12",
+          "locations": [
+            "Siltstone Crystal Catacombs",
+            "Bounty-Hunter Iron Wagon"
+          ],
+          "pov_characters": [
+            "linna_vance",
+            "sera",
+            "davan",
+            "kaelen",
+            "vespera_ash_vane"
+          ],
+          "core_plot": "As Vespera strikes a backroom deal with imprisoned Marlo to take command of the Clay-Veil, bounty-hunters hired by Linna's estranged parents ambush Linna and lock her inside a riveted wrought-iron cage-wagon. Remembering how her raw magnetite ring hummed near crude iron kettles, Linna presses her palms flat against the riveted iron, hears the scattered pockets of unrefined mineral slag inside the metal, and tears the iron cage open from the inside, inventing Slag-Listening (Iron-Shaping)!",
+          "epistemic_shifts": [
+            "Linna discovers Slag-Listening, becoming the first Kiln-Shaper in history to bend wrought iron.",
+            "Vespera turns Marlo's own Clay-Veil captains against him, seizing total covert control of Siltstone Bastion."
+          ],
+          "object_custody_moves": [
+            "linna_vance keeps bent wrought_iron_strap as a wrist-cuff proof of Slag-Listening (seed_07_magnetite_kiln_ring payoff 1)."
+          ],
+          "callbacks_from": [
+            "s03_ep-08",
+            "seed_07_magnetite_kiln_ring",
+            "seed_12_porcelain_clay_veil_seal"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s03_ep-10",
+          "title": "The Crystal Vault Falls",
+          "in_world_date": "Y91 CR, M11 (Ash-Moon) Day 15",
+          "locations": [
+            "Siltstone Crystal Catacombs",
+            "Siltstone Royal Palace"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "sera",
+            "corvus_ash_vane",
+            "huan_ash_vane",
+            "vespera_ash_vane",
+            "linna_vance",
+            "davan"
+          ],
+          "core_plot": "On the Full Moon of Ash-Moon, Siltstone Bastion falls from within without a single siege-wall breached. Trapped in the glowing crystal catacombs with Kaelen and Sera, Corvus faces Vespera's siren offer: fight beside her and reclaim his father's love and crown. In a heartbreaking relapse, Corvus chooses Vespera; Kaelen attempts to enter full Conduit Resonance to save Sera, and Vespera blasts him in the upper back with White-Arc Flame. Huan holds off Vespera and the Clay-Veil single-handedly, sacrificing his freedom so Sera, Linna, Davan, and Kipu can carry the unconscious, critically injured Kaelen out of the fallen city.",
+          "epistemic_shifts": [
+            "Siltstone Bastion falls to the Cinder Hegemony; the world believes the Conduit perished in the catacombs.",
+            "Corvus betrays Uncle Huan to reclaim royal restoration, instantly haunted by the look of grief in Huan's eyes.",
+            "Kaelen survives only through Sera's Tide-Well brine, but his upper-back arc-scar blocks voluntary Conduit Resonance."
+          ],
+          "object_custody_moves": [
+            "sera expends sacred_tidal_well_brine to stabilize kaelen.",
+            "huan_ash_vane captured and shipped to Ash-Crown Prison; vespera_ash_vane claims credit for the Conduit's supposed death."
+          ],
+          "callbacks_from": [
+            "s03_ep-09",
+            "s01_ep-10",
+            "seed_13_blue_slag_glass_shard"
+          ],
+          "target_words": 8400
+        }
+      ]
+    },
+    {
+      "season": 4,
+      "book_title": "Book 4: Ember",
+      "date_span": "Y92 CR, M01 (Ice-Break) Day 08 to Y92 CR, M07 (Salt-Calm) Day 15",
+      "theme": "Living behind enemy lines, discovering shared humanity inside the Hegemony, hollow privilege, and the Coke-Pit Island breakout.",
+      "macro_turning_points": [
+        "Kaelen awakens aboard a captured Hegemony coaster; the crew chooses stealth inside the Cinder Hegemony while Corvus returns to hollow luxury in Ash-Crown (s04_ep-01).",
+        "Summer Solstice flight of Draven's Sky-Foundry Dirigible Dreadnoughts built from Davan's S01 sketch (s04_ep-02 & s04_ep-06).",
+        "Davan forges his Meteor-Iron Sabre (s04_ep-04) and decodes Chief Calder's 7-and-13 chalk tally (s04_ep-05).",
+        "Davan, Talia, and Calder execute the Spring-Tide breakout from Warden Rourke's Coke-Pit Island; Nira and Suri rebel openly against Vespera (s04_ep-09 to s04_ep-10)."
+      ],
+      "episodes": [
+        {
+          "unit_id": "s04_ep-01",
+          "title": "The Ghost on the Coaster",
+          "in_world_date": "Y92 CR, M01 (Ice-Break) Day 08",
+          "locations": [
+            "Captured Hegemony Coastal Freighter",
+            "Ash-Crown Citadel Harbor"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "sera",
+            "davan",
+            "corvus_ash_vane",
+            "draven_ash_vane"
+          ],
+          "core_plot": "Seven weeks after Siltstone's fall, Kaelen awakens from his coma bearing a jagged scar across his upper back that severs voluntary Resonance; horrified that the world thinks he died, he agrees with Davan to turn that rumor into a shield and infiltrate the Hegemony ahead of the Y92 M08 D01 Solar Eclipse. In Ash-Crown Citadel, Corvus returns to Over-Smelter Draven's icy praise, noticing immediately that Vespera lied to Draven by claiming Corvus struck the fatal blow to hedge her own risk.",
+          "epistemic_shifts": [
+            "Kaelen learns the Basalt Confederacy has fallen and his own survival is a closely guarded secret.",
+            "Corvus realizes Vespera credited him with Kaelen's death solely so he will take the fall if the Conduit turns up alive."
+          ],
+          "object_custody_moves": [
+            "kaelen wears woven Hegemony sailor tunic to conceal his upper-back scar and sanctuary markings."
+          ],
+          "callbacks_from": [
+            "s03_ep-10",
+            "seed_09_comet_astrolabe_plate"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-02",
+          "title": "The Sky-Foundry Shadow",
+          "in_world_date": "Y92 CR, M02 (Thaw-Tide) Day 10",
+          "locations": [
+            "Clover-Ford Border Hamlet",
+            "Slag-Sound Overlook"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "davan",
+            "sera",
+            "linna_vance"
+          ],
+          "core_plot": "Going ashore in the quiet Hegemony border-hamlet of Clover-Ford, Kaelen sneaks into a local craft-school and discovers Hegemony children are taught rewritten propaganda claiming the Bell-Sanctuaries attacked first. Scouting Slag-Sound Dockyards that evening, Davan freezes in horror as a massive coal-gas dirigible dreadnought rises on tether-chains, clearly built around the twin-chain top vent valve from his own lost S01 sketch.",
+          "epistemic_shifts": [
+            "Crew sees ordinary Hegemony citizens suffer under coal-tithes and historical censorship.",
+            "Davan learns the Hegemony weaponized his East-Chime hot-air lift-valve sketch into Sky-Foundry Dreadnoughts."
+          ],
+          "object_custody_moves": [
+            "davan sketches dreadnought_vent_layout alongside his memory of the s01 valve bottleneck."
+          ],
+          "callbacks_from": [
+            "s04_ep-01",
+            "s01_ep-07",
+            "seed_10_burnt_blueprint_dreadnought"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-03",
+          "title": "The Silent Cell",
+          "in_world_date": "Y92 CR, M02 (Thaw-Tide) Day 20",
+          "locations": [
+            "Ash-Crown Prison Tower",
+            "Ash-Crown Royal Gardens"
+          ],
+          "pov_characters": [
+            "corvus_ash_vane",
+            "huan_ash_vane",
+            "nira"
+          ],
+          "core_plot": "On Vernal Equinox Y92, restless Corvus slips past guards to confront imprisoned Uncle Huan in Ash-Crown's basalt tower, pleading for justification; Huan sits in total silence, his back turned, forcing Corvus to face the emptiness of his restored crown alone. In the courtyard, Nira sits beside Corvus and silently confirms she still trusts the boy who forged her copper clasp more than the prince Draven wants him to become.",
+          "epistemic_shifts": [
+            "Corvus confronts the crushing emotional cost of betraying Huan.",
+            "Huan secretly begins daily iron-bar calisthenics whenever guards leave, preparing for the Solar Eclipse."
+          ],
+          "object_custody_moves": [
+            "huan_ash_vane smuggles a folded note referencing Lady Alara's lineage beneath Corvus's boot-heel."
+          ],
+          "callbacks_from": [
+            "s04_ep-02",
+            "s03_ep-10",
+            "seed_05_unmailed_mothers_letter",
+            "seed_11_nira_copper_hairclasp"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-04",
+          "title": "Star-Iron and Mountain Wings",
+          "in_world_date": "Y92 CR, M04 (Gale-Turn) Day 18",
+          "locations": [
+            "Highland Forge of Master Renzo",
+            "Coastal Sea-Caves"
+          ],
+          "pov_characters": [
+            "davan",
+            "kaelen",
+            "linna_vance",
+            "kipu"
+          ],
+          "core_plot": "Feeling outclassed among elemental masters, Davan apprentices for ten intensive days under eccentric neutral bladesmith Master Renzo, forging a balanced dark sabre from a fallen iron meteorite while learning that strategy and observation are crafts of their own. Simultaneously, Hegemony trophy-poachers net Kipu in the sea-caves, and Kaelen blows Abbot Fennic's split copper wind-bead to summon a wild flock of highland Cloud-Foxes that scatter the poachers without bloodshed.",
+          "epistemic_shifts": [
+            "Davan conquers his insecurity as a non-crafter and earns Renzo's respect.",
+            "Kaelen discovers wild Cloud-Fox herds still survive in the high volcanic ridges."
+          ],
+          "object_custody_moves": [
+            "davan takes custody of meteor_iron_mariner_sabre.",
+            "kaelen uses fennic_copper_wind_bead (seed_06_copper_wind_bead payoff 1)."
+          ],
+          "callbacks_from": [
+            "s04_ep-03",
+            "seed_06_copper_wind_bead"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-05",
+          "title": "The Mist-Lantern and the Thirteen Tides",
+          "in_world_date": "Y92 CR, M05 (High-Bloom) Day 06",
+          "locations": [
+            "River-Slag Fishing Village",
+            "Coastal Lighthouse Camp"
+          ],
+          "pov_characters": [
+            "sera",
+            "davan",
+            "linna_vance",
+            "kaelen"
+          ],
+          "core_plot": "Discovering a Hegemony fishing village poisoned by runoff from an imperial brass-foundry, Sera disguises herself as a mythic river-spirit called The Mist-Lantern to deliver clean water and dismantle the slag-dam, healing a Hegemony fisherman's feverish child and softening her lifelong blanket anger at Hearth-Forgers. By lantern-light afterward, Davan cross-checks Chief Calder's 7-and-13 chalk tally against captured Slag-Sound shipping manifests and cracks the code: Chief Calder and Talia are alive inside Coke-Pit Island, and the volcanic drainage culvert floods open on the Full Moon Spring Tide!",
+          "epistemic_shifts": [
+            "Sera realizes ordinary Hegemony villagers deserve compassion and protection.",
+            "Davan decodes Chief Calder's chalk tally, pinpointing Coke-Pit Island and the Y92 M07 D15 Spring-Tide culvert window."
+          ],
+          "object_custody_moves": [
+            "davan maps coke_pit_culvert_chart from calder_chalk_tally_pouch (seed_04_prisoners_chalk_tally advance)."
+          ],
+          "callbacks_from": [
+            "s04_ep-04",
+            "s02_ep-04",
+            "seed_04_prisoners_chalk_tally"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-06",
+          "title": "Twelve Iron Clouds",
+          "in_world_date": "Y92 CR, M05 (High-Bloom) Day 21",
+          "locations": [
+            "Slag-Sound Dockyards",
+            "Ash-Crown War-Council Chamber"
+          ],
+          "pov_characters": [
+            "draven_ash_vane",
+            "corvus_ash_vane",
+            "vespera_ash_vane",
+            "huan_ash_vane"
+          ],
+          "core_plot": "On Summer Solstice Y92, Over-Smelter Draven unveils twelve completed Sky-Foundry Dirigible Dreadnoughts hovering over Slag-Sound. At his first Royal War-Council, Corvus listens in cold revulsion as Draven outlines Operation Scorched Harvest: using the Y93 Red-Spindle Comet to burn the Basalt Confederacy's fertile valleys into ash so no rebellion can ever rise again. That night, Huan finally speaks to Corvus in prison, revealing that the celadon tea-cup's gold crack connects to the hidden Four-Corner Loom and urging Corvus to examine his own heart before the coming eclipse.",
+          "epistemic_shifts": [
+            "Corvus learns Draven's comet plan is total agricultural annihilation of the Basalt Confederacy.",
+            "Corvus realizes the Hegemony war was never about bringing order or prosperity to the world."
+          ],
+          "object_custody_moves": [
+            "corvus_ash_vane secretly copies the Basalt scorched-earth flight corridor map."
+          ],
+          "callbacks_from": [
+            "s04_ep-05",
+            "s04_ep-02",
+            "seed_01_cracked_jade_teacup",
+            "seed_10_burnt_blueprint_dreadnought"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-07",
+          "title": "The Rhythm Before the War",
+          "in_world_date": "Y92 CR, M06 (Kiln-Heat) Day 12",
+          "locations": [
+            "Dormant Cove Near Solar-Kiln Ruin",
+            "Hegemony Merchant Wharf"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "jiro",
+            "sera",
+            "davan"
+          ],
+          "core_plot": "Meeting renegade Master Jiro briefly at a fog-shrouded cove before the Coke-Pit Island rescue, Kaelen asks why Sera's reef lullaby and Bera's pottery cadence share Abbot Fennic's 4-2-4-2 rhythm. Jiro reveals it is the pre-war Concordance Breath once shared by all four nations' healers and smiths, and leaves a four-loop hemp knot tied to their skiff cleat before vanishing back into the basalt hills.",
+          "epistemic_shifts": [
+            "Kaelen learns the 4-2-4-2 lullaby cadence is an ancient four-nation harmonic discipline predating the Cinder War.",
+            "Davan sees a fourth four-loop hemp knot, concluding an organized cross-nation secret fellowship exists."
+          ],
+          "object_custody_moves": [
+            "jiro ties four_corner_hemp_knot onto the crew's skiff cleat."
+          ],
+          "callbacks_from": [
+            "s04_ep-06",
+            "seed_02_forgotten_lullaby_cadence",
+            "seed_14_four_corner_loom_token"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-08",
+          "title": "Embers of the Crucible",
+          "in_world_date": "Y92 CR, M06 (Kiln-Heat) Day 26",
+          "locations": [
+            "Ash-Crown War-Docks",
+            "Coastal Staging Cove"
+          ],
+          "pov_characters": [
+            "corvus_ash_vane",
+            "vespera_ash_vane",
+            "nira",
+            "suri"
+          ],
+          "core_plot": "A week after Corvus's 19th birthday, Vespera orders Nira and Suri to escort an iron inspection cutter to Coke-Pit Island after receiving reports of restless political prisoners. When Vespera casually remarks she would sink a civilian ferry to keep the prison secret, Nira's hand tightens silently around the hammered copper clasp beneath her collar while Suri exchanges a troubled glance with her.",
+          "epistemic_shifts": [
+            "Nira and Suri reach their moral breaking point with Vespera's ruthlessness.",
+            "Corvus separately discovers Chief Calder and Talia are held at Coke-Pit Island and decides to inspect the prison himself under royal seal."
+          ],
+          "object_custody_moves": [
+            "vespera_ash_vane boards imperial inspection cutter bound for Coke-Pit Island."
+          ],
+          "callbacks_from": [
+            "s04_ep-07",
+            "seed_11_nira_copper_hairclasp"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-09",
+          "title": "The Sulfur Yard (Part 1)",
+          "in_world_date": "Y92 CR, M07 (Salt-Calm) Day 13",
+          "locations": [
+            "Coke-Pit Island Penitentiary",
+            "Volcanic Caldera Pier"
+          ],
+          "pov_characters": [
+            "davan",
+            "calder",
+            "talia",
+            "rourke",
+            "corvus_ash_vane"
+          ],
+          "core_plot": "Using Davan's decoded 13-day coal-barge rotation, Davan slips onto Coke-Pit Island disguised as a boiler-stoker, reuniting emotionally with Chief Calder and Talia inside the sulfur-lit yard ruled by bitter demoted Warden Rourke. When Prince Corvus arrives unexpectedly on royal inspection, Davan expects betrayal, only for Corvus to quietly slide a master cell-key under Calder's bench and whisper that the Spring-Tide culvert opens in forty-eight hours.",
+          "epistemic_shifts": [
+            "Davan, Calder, and Talia witness Corvus actively aiding their escape from inside the Hegemony.",
+            "Warden Rourke suspects a breakout and locks down the harbor coal-barges, leaving only the high caldera cable-car and tidal culvert."
+          ],
+          "object_custody_moves": [
+            "corvus_ash_vane passes master_cell_key to calder.",
+            "davan verifies calder_chalk_tally_pouch timing against the caldera tide-gauge (seed_04_prisoners_chalk_tally payoff 1)."
+          ],
+          "callbacks_from": [
+            "s04_ep-08",
+            "s04_ep-05",
+            "seed_04_prisoners_chalk_tally"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s04_ep-10",
+          "title": "The Cable Over the Caldera (Part 2)",
+          "in_world_date": "Y92 CR, M07 (Salt-Calm) Day 15",
+          "locations": [
+            "Coke-Pit Island Cable-Car",
+            "Tidal Drainage Culvert",
+            "Volcanic Sea-Lane"
+          ],
+          "pov_characters": [
+            "davan",
+            "calder",
+            "talia",
+            "corvus_ash_vane",
+            "vespera_ash_vane",
+            "nira",
+            "suri"
+          ],
+          "core_plot": "On the Full Moon Spring Tide, the prisoners trigger a controlled boiler-vent diversion while Davan, Calder, Talia, and Corvus board the high caldera cable-car above the boiling lagoon as the lower tidal culvert floods open for Sera and Linna's extraction skiff below. Vespera arrives and orders Warden Rourke to sever the cable-car line; in a stunning betrayal, Lady Nira pins her copper clasp openly, disables the line-cutters with razor-precise stilettos, and tells Vespera she loves Corvus more than she fears her. When Vespera ignites White-Arc Flame against Nira, Suri leaps in to paralyze Vespera's firing arm, buying seconds for Davan, Calder, Talia, and Corvus to drop safely to Sera's waiting skiff while Nira and Suri are seized in irons.",
+          "epistemic_shifts": [
+            "Chief Calder and Talia are liberated; Talia joins Kaelen's core crew permanently.",
+            "Lady Nira and Suri openly break with Vespera and are imprisoned for treason, shattering Vespera's inner circle.",
+            "Corvus chooses to return briefly to Ash-Crown one final time to confront his father during the Solar Eclipse and retrieve his mother's truth."
+          ],
+          "object_custody_moves": [
+            "nira wears corvus_copper_hairclasp openly before arrest (seed_11_nira_copper_hairclasp payoff).",
+            "calder_chalk_tally_pouch completes its mission; calder takes command of the Southern Reef Flotilla rendezvous (seed_04_prisoners_chalk_tally payoff 2)."
+          ],
+          "callbacks_from": [
+            "s04_ep-09",
+            "s02_ep-04",
+            "seed_04_prisoners_chalk_tally",
+            "seed_11_nira_copper_hairclasp"
+          ],
+          "target_words": 8400
+        }
+      ]
+    },
+    {
+      "season": 5,
+      "book_title": "Book 5: Eclipse",
+      "date_span": "Y92 CR, M07 (Salt-Calm) Day 24 to Y93 CR, M01 (Ice-Break) Day 22",
+      "theme": "The Day of the Dark Hearth, unsealing buried family truths, earning redemption through service, and rediscovering fire as life rather than rage.",
+      "macro_turning_points": [
+        "Allied Reef and Basalt forces assemble for the Y92 M08 D01 Solar Eclipse invasion (s05_ep-01 to s05_ep-03).",
+        "The Eight-Minute Dark (Y92 M08 D01, 11:42-11:50): invasion fails against Vespera's bunker trap, Huan escapes Ash-Crown Prison, Bera frees Opaline Terrace, and Corvus breaks the seal on Lady Alara's letter, confronts Draven, and defects (s05_ep-04 to s05_ep-05).",
+        "Corvus joins Kaelen's crew, loses his rage-fueled flame, and journeys with Kaelen to Master Jiro at Solar-Kiln Ruin to learn Solar Life-Breath Hearth-Forging (s05_ep-06 to s05_ep-08).",
+        "Master Huan summons the Four-Corner Loom via his cracked jade tea-cup on Winter Solstice Y92, while Kaelen confronts the moral terror of killing Draven (s05_ep-09 to s05_ep-10)."
+      ],
+      "episodes": [
+        {
+          "unit_id": "s05_ep-01",
+          "title": "The Hidden Fleet of the Atolls",
+          "in_world_date": "Y92 CR, M07 (Salt-Calm) Day 24",
+          "locations": [
+            "Volcanic Sea-Arch Rendezvous",
+            "Southern Reef Flotilla"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "davan",
+            "calder",
+            "talia",
+            "linna_vance"
+          ],
+          "core_plot": "Eight days before the Total Solar Eclipse, Chief Calder's reef-flotilla, Talia's liberated scouts, and Basalt Kiln-Shaper sappers rendezvous inside a hidden volcanic sea-arch, unveiling Davan's airtight iron-and-ice diving skiffs built with Linna's Slag-Listening to slip under Slag-Sound's chain-boom. Kaelen wrestles with night terrors over his unresolved back-scar and the expectation that he will end Draven on eclipse day.",
+          "epistemic_shifts": [
+            "Allied Coalition learns Kaelen is alive and rallies behind Davan's Eclipse plan.",
+            "Coalition remains unaware Vespera learned the exact Eclipse date in Siltstone Bastion."
+          ],
+          "object_custody_moves": [
+            "davan issues synchronized sand-timers set to the 8-minute eclipse window."
+          ],
+          "callbacks_from": [
+            "s04_ep-10",
+            "s03_ep-06"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-02",
+          "title": "The Charter Under the Ash",
+          "in_world_date": "Y92 CR, M07 (Salt-Calm) Day 28",
+          "locations": [
+            "Ash-Crown Royal Archives",
+            "Volcanic Sea-Arch Rendezvous"
+          ],
+          "pov_characters": [
+            "corvus_ash_vane",
+            "davan",
+            "kaelen"
+          ],
+          "core_plot": "Before the eclipse, Corvus slips into Ash-Crown's sealed dynastic vault and compares the imperial founding charter against reports of the Red-Clay Weir cornerstone, discovering a suppressed clause: Ash-Crown's legal authority is void if any Over-Smelter wages unilateral war without the consent of all four craft seals. Meanwhile at the fleet camp, Davan shows Calder his singed Treaty Stone rubbing, recognizing the missing fourth seal matches Ash-Crown's own crest.",
+          "epistemic_shifts": [
+            "Corvus confirms Draven's 90-year war violated the Hegemony's own ancient constitutional charter.",
+            "Davan confirms the Four-Tide Treaty Stone legally binds Ash-Crown as well as the other three nations."
+          ],
+          "object_custody_moves": [
+            "corvus_ash_vane copies imperial_charter_clause onto oiled parchment (seed_03_four_tide_treaty_stone advance)."
+          ],
+          "callbacks_from": [
+            "s05_ep-01",
+            "s01_ep-07",
+            "seed_03_four_tide_treaty_stone"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-03",
+          "title": "Eve of the Dark Hearth",
+          "in_world_date": "Y92 CR, M07 (Salt-Calm) Day 30",
+          "locations": [
+            "Allied Invasion Fleet",
+            "Ash-Crown Sea-Wall"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "sera",
+            "davan",
+            "talia",
+            "corvus_ash_vane"
+          ],
+          "core_plot": "On the night before the New Moon, the young heroes share a quiet meal of dried plums and reef-broth aboard Calder's flagship; Kaelen trims his long hair and gifts Sera a braided wind-cord, while Calder tells Davan he is proud of the leader he has become. Inside Ash-Crown Citadel, Corvus packs his twin stoker-blades, the charter copy, and his mother's still-sealed letter, preparing to leave the palace forever once the sun goes dark.",
+          "epistemic_shifts": [
+            "Chief Calder formally entrusts tactical shoreline command to Davan.",
+            "Corvus makes his final internal decision to abandon his father's throne."
+          ],
+          "object_custody_moves": [
+            "corvus_ash_vane carries alara_unmailed_letter, twin_stoker_blades, and imperial_charter_clause."
+          ],
+          "callbacks_from": [
+            "s05_ep-02",
+            "s01_ep-05"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-04",
+          "title": "The Eight-Minute Dark (Part 1)",
+          "in_world_date": "Y92 CR, M08 (Amber-Reap) Day 01",
+          "locations": [
+            "Ash-Crown Outer Harbor",
+            "Ash-Crown Citadel Streets",
+            "Ash-Crown Prison Tower"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "davan",
+            "linna_vance",
+            "calder",
+            "huan_ash_vane",
+            "vespera_ash_vane"
+          ],
+          "core_plot": "At dawn on Y92 M08 D01, the Allied diving skiffs breach the harbor chain-boom; Linna's Slag-Listening tears open the seawall gate while Calder takes a shrapnel shoulder wound holding the pier. At 11:42 Ash-Crown time, the moon slides fully across the sun, stripping every Hearth-Forger on earth of flame for exactly 8 minutes. Kaelen, Davan, and Linna race into the Royal Palace only to find the throne room empty and Vespera waiting inside a subterranean basalt bunker to stall them until the sun returns. Across the city, Master Huan rips open his iron cell bars using sheer strength while guards are powerless and vanishes into the eclipse gloom; far inland, Grand-Mason Bera breaks free to liberate Opaline Terrace!",
+          "epistemic_shifts": [
+            "All Hearth-Forging drops to zero from 11:42 to 11:50 Ash-Crown time (Rule R05).",
+            "Crew realizes Vespera knew the eclipse date in advance.",
+            "Master Huan escapes Ash-Crown Prison and Grand-Mason Bera liberates Opaline Terrace during the 8-minute dark."
+          ],
+          "object_custody_moves": [
+            "huan_ash_vane reclaims his hidden brass_lotus_kettle and cracked_jade_teacup from a loyal prison cook."
+          ],
+          "callbacks_from": [
+            "s05_ep-03",
+            "s03_ep-07",
+            "seed_01_cracked_jade_teacup"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-05",
+          "title": "The Broken Seal (Part 2)",
+          "in_world_date": "Y92 CR, M08 (Amber-Reap) Day 01",
+          "locations": [
+            "Ash-Crown Subterranean Bunker",
+            "Ash-Crown Harbor Retreat"
+          ],
+          "pov_characters": [
+            "corvus_ash_vane",
+            "draven_ash_vane",
+            "kaelen",
+            "davan",
+            "sera",
+            "calder"
+          ],
+          "core_plot": "Inside Draven's private basalt bunker during the eclipse, Corvus breaks the amber wax seal on Lady Alara's unmailed Y84 letter and reads the truth aloud before his powerless father: Draven banished Alara to Salt-Bell Hermitage to hide her Basalt Confederacy ancestry, proving Corvus carries the blood of two nations and Draven's supremacy is a lie. At 11:50 the sliver of sunlight returns and Draven hurls lethal White-Arc Flame at his own son; using Huan's Tide-inspired redirection stance, Corvus catches the arc and vents it harmlessly into a basalt pillar before fleeing on a stolen cutter. Above ground, Sky-Foundry Dreadnoughts shred the Allied ships; Chief Calder orders the adult warriors to surrender as prisoners so Kaelen, Sera, Davan, Linna, and Talia can escape aboard Kipu to West-Echo Cloister.",
+          "epistemic_shifts": [
+            "Corvus learns Lady Alara is alive at Salt-Bell Hermitage and carries Basalt Confederacy heritage.",
+            "Corvus publicly renounces Over-Smelter Draven and defects permanently.",
+            "Allied Coalition suffers a crushing defeat; Chief Calder and senior fighters are captured while the young crew retreats to West-Echo Cloister."
+          ],
+          "object_custody_moves": [
+            "alara_unmailed_letter seal broken and read in full (seed_05_unmailed_mothers_letter payoff 1).",
+            "corvus_ash_vane abandons royal prince insignia forever."
+          ],
+          "callbacks_from": [
+            "s05_ep-04",
+            "s01_ep-05",
+            "s02_ep-06",
+            "seed_05_unmailed_mothers_letter"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-06",
+          "title": "The Boy Who Brought Cold Ash",
+          "in_world_date": "Y92 CR, M08 (Amber-Reap) Day 16",
+          "locations": [
+            "West-Echo Cloister"
+          ],
+          "pov_characters": [
+            "corvus_ash_vane",
+            "kaelen",
+            "sera",
+            "davan",
+            "linna_vance",
+            "talia"
+          ],
+          "core_plot": "Tracking Kipu to West-Echo Cloister, Corvus arrives alone, lays his twin stoker-blades on the stone, presents the Ash-Crown charter copy, and begs to teach Kaelen Hearth-Forging. Sera furiously rejects him for Siltstone Bastion, and Davan refuses to forget the reefs; when an imperial bounty-assassin with pressurized combustion-tubes attacks the cloister, Corvus shields Linna and Sera without hesitation, only to discover his own flame has sputtered out to weak sparks now that he no longer fights from rage. Linna listens to his steady heartbeat and declares he is telling the truth, winning him probationary acceptance.",
+          "epistemic_shifts": [
+            "Corvus officially joins Kaelen's crew on strict probation; Sera remains guardedly distant.",
+            "Corvus discovers abandoning rage extinguished his combat Hearth-Forging (Rule R06).",
+            "Crew receives Corvus's copy of the Ash-Crown charter clause linking back to the Treaty Stone."
+          ],
+          "object_custody_moves": [
+            "corvus_ash_vane delivers imperial_charter_clause to davan."
+          ],
+          "callbacks_from": [
+            "s05_ep-05",
+            "s05_ep-02",
+            "seed_03_four_tide_treaty_stone"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-07",
+          "title": "Sparks in the Rain",
+          "in_world_date": "Y92 CR, M09 (Fog-Drift) Day 10",
+          "locations": [
+            "West-Echo Cloister",
+            "Abandoned Coal-Mine Slope"
+          ],
+          "pov_characters": [
+            "corvus_ash_vane",
+            "sera",
+            "kaelen",
+            "talia"
+          ],
+          "core_plot": "When Corvus tries to demonstrate a basic Hearth-Forging stance for Kaelen, only gray smoke rises from his fists; Kaelen realizes both of them are terrified of fire for opposite reasons. During a sudden mudslide at a nearby refugee mine-camp, Corvus risks himself beside Sera without flame to brace a collapsing beam until Sera's Tide-Weaving channels the floodwater clear, thawing the frost between them and prompting Corvus to suggest seeking Master Jiro at Solar-Kiln Ruin.",
+          "epistemic_shifts": [
+            "Sera witnesses Corvus's unselfish courage and drops her bitter wall enough to work beside him.",
+            "Kaelen and Corvus resolve to fly together to Solar-Kiln Ruin to relearn Hearth-Forging from its true source."
+          ],
+          "object_custody_moves": [
+            "corvus_ash_vane shares roasted mountain pears with kipu, earning Kipu's full trust."
+          ],
+          "callbacks_from": [
+            "s05_ep-06"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-08",
+          "title": "The Warmth That Does Not Burn",
+          "in_world_date": "Y92 CR, M10 (Frost-Bind) Day 14",
+          "locations": [
+            "Solar-Kiln Ruin Caldera",
+            "Ancient Sun-Wheel Amphitheater"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "corvus_ash_vane",
+            "jiro"
+          ],
+          "core_plot": "At Solar-Kiln Ruin, Master Jiro leads Kaelen and Corvus through the ancient basalt Sun-Wheel trials without armor or weapons, teaching the pre-war twin breathing dance paired to the 4-2-4-2 cadence. Standing beside the caldera's warm mineral vents at sunrise, both boys watch flame rise in luminous gold, amber, and violet-edged light rather than choking soot: flame as heartbeat, warmth, and renewal. Corvus's Hearth-Forging returns stronger and cleaner than ever, and Kaelen unlocks balanced Hearth-Forging without fear.",
+          "epistemic_shifts": [
+            "Corvus fully restores his Hearth-Forging fueled by solar life-breath instead of rage (Rule R06 resolved).",
+            "Kaelen masters foundational Hearth-Forging, completing his basic cycle of all four crafts.",
+            "Jiro hints that the 4-2-4-2 cadence can soothe flame inside another person as well as oneself."
+          ],
+          "object_custody_moves": [
+            "jiro gifts kaelen and corvus matching hammered copper ember-medallions."
+          ],
+          "callbacks_from": [
+            "s05_ep-07",
+            "s04_ep-07",
+            "seed_02_forgotten_lullaby_cadence"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-09",
+          "title": "The Four-Corner Conclave",
+          "in_world_date": "Y92 CR, M11 (Ash-Moon) Day 21",
+          "locations": [
+            "Hidden Coastal Abbey",
+            "Ash-Crown Palace Corridor"
+          ],
+          "pov_characters": [
+            "huan_ash_vane",
+            "bera",
+            "pelag",
+            "jiro",
+            "vespera_ash_vane"
+          ],
+          "core_plot": "On Winter Solstice Y92, Master Huan places his cracked celadon jade tea-cup onto a bronze mirror-table inside a hidden coastal abbey; its gold-inlaid four-corner compass aligns with the tokens of Grand-Mason Bera, Grand-Tide Master Pelag, and Master Jiro, formally convening the Four-Corner Loom to liberate Siltstone Bastion on Comet Day. Back in Ash-Crown Citadel, Draven informs Vespera he will fly the Dreadnought armada personally while leaving her behind as ceremonial Regent; isolated after Nira, Suri, and Corvus's defection, Vespera's White-Arc sparks erratic violet cracks against her vanity mirror.",
+          "epistemic_shifts": [
+            "The Four-Corner Loom unites four grand masters from all nations to liberate Siltstone Bastion during the comet.",
+            "Vespera begins spiraling into paranoid isolation as Draven sidelines her from the comet invasion."
+          ],
+          "object_custody_moves": [
+            "huan_ash_vane unites cracked_jade_teacup with the three other Loom tokens (seed_01_cracked_jade_teacup and seed_14_four_corner_loom_token advance)."
+          ],
+          "callbacks_from": [
+            "s05_ep-08",
+            "s01_ep-01",
+            "seed_01_cracked_jade_teacup",
+            "seed_13_blue_slag_glass_shard",
+            "seed_14_four_corner_loom_token"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s05_ep-10",
+          "title": "The Question Nobody Answers",
+          "in_world_date": "Y93 CR, M01 (Ice-Break) Day 22",
+          "locations": [
+            "West-Echo Cloister",
+            "Cliffside Watchfire"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "corvus_ash_vane",
+            "sera",
+            "davan",
+            "linna_vance",
+            "talia"
+          ],
+          "core_plot": "With only four months left until the Red-Spindle Comet (Y93 M05 D15), Corvus reveals Draven's scorched-earth flight corridor across the Basalt valleys, shocking Kaelen into realizing the fight cannot wait until after the comet. During a heated watchfire debate, Davan, Linna, and Corvus all insist Draven must be killed to end the war; Kaelen walks out onto the snowy canyon rim alone, refusing to betray the last moral vow of the Bell-Sanctuaries yet terrified he has no other way to stop a comet-empowered tyrant.",
+          "epistemic_shifts": [
+            "Crew learns Draven plans to burn the Basalt Confederacy during the 4-hour Red-Spindle Comet.",
+            "Kaelen's central non-violent moral dilemma crystallizes: how to stop Draven without taking his life."
+          ],
+          "object_custody_moves": [
+            "corvus_ash_vane lays out Draven's scorched-earth corridor map on the watchfire table."
+          ],
+          "callbacks_from": [
+            "s05_ep-09",
+            "s04_ep-06"
+          ],
+          "target_words": 8400
+        }
+      ]
+    },
+    {
+      "season": 6,
+      "book_title": "Book 6: Concord",
+      "date_span": "Y93 CR, M02 (Thaw-Tide) Day 04 to Y93 CR, M05 (High-Bloom) Day 24",
+      "theme": "Mercy over vengeance, unconditional forgiveness, non-violent spiritual courage, and forging the Four-Tide Concord.",
+      "macro_turning_points": [
+        "Sera confronts her mother's raider and chooses mercy (s06_ep-02); Northern and Southern Coral Guilds formally unite (s06_ep-04).",
+        "Corvus and Master Huan share a tearful camp reunion; the Four-Corner Loom prepares to liberate Siltstone Bastion (s06_ep-05 & s06_ep-07).",
+        "Kaelen unlocks the 4-2-4-2 Harmonic Dampening mystery through past Conduits and Abbot Fennic's wind-bells (s06_ep-06 & s06_ep-08).",
+        "Red-Spindle Comet Finale (Y93 M05 D15): Four-Corner Loom frees Siltstone, Davan/Linna/Talia ground the Dreadnoughts using the S01 vent flaw, Corvus and Sera restrain Vespera non-lethally, and Kaelen peacefully unbinds Draven's Hearth-Forging at the Basalt Pillars; Concord Coronation & Tea-House Epilogue (s06_ep-08 to s06_ep-10)."
+      ],
+      "episodes": [
+        {
+          "unit_id": "s06_ep-01",
+          "title": "The Weight of Four Crafts",
+          "in_world_date": "Y93 CR, M02 (Thaw-Tide) Day 04",
+          "locations": [
+            "Coastal Basalt Villa (Ember-Coast Safe House)"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "corvus_ash_vane",
+            "sera",
+            "davan",
+            "linna_vance",
+            "talia"
+          ],
+          "core_plot": "Relocating to an abandoned coastal villa near the Basalt Pillars for intensive final drills, the crew practices combined four-craft teamwork while Davan turns 19 (already turned M11 D05) and refines the four-front counter-plan. Corvus teaches Kaelen the Tide-inspired White-Arc Redirection technique Huan taught him in Book 2, warning Kaelen that Draven will open with lethal white-arc the instant Kaelen hesitates.",
+          "epistemic_shifts": [
+            "Kaelen learns White-Arc Redirection from Corvus, giving him a non-lethal counter to Draven's deadliest strike.",
+            "Corvus notices Sera still carries unresolved grief from the Y82 Brine-Step raid."
+          ],
+          "object_custody_moves": [
+            "corvus_ash_vane passes his training stoker-wraps to kaelen."
+          ],
+          "callbacks_from": [
+            "s05_ep-10",
+            "s02_ep-06"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-02",
+          "title": "The Rain That Stops",
+          "in_world_date": "Y93 CR, M02 (Thaw-Tide) Day 20",
+          "locations": [
+            "Southern Hegemony Retired Garrison Hamlet"
+          ],
+          "pov_characters": [
+            "sera",
+            "corvus_ash_vane",
+            "kaelen"
+          ],
+          "core_plot": "On Vernal Equinox Y93, Corvus helps Sera track down the retired naval captain who led the Y82 raid that killed her mother Yael, finding not a monster but a frail, frightened old man living under his own domineering mother. Holding a curtain of suspended rain-ice inches from the man's face, Sera realizes vengeance will not return Yael or heal Brine-Step; she drops the rain harmlessly into the mud and returns to camp, finally offering Corvus full, unreserved forgiveness.",
+          "epistemic_shifts": [
+            "Sera resolves her six-book arc of grief, choosing mercy over vengeance.",
+            "Sera fully forgives Corvus, uniting the entire found-family without a single lingering fracture."
+          ],
+          "object_custody_moves": [
+            "sera touches yael_pearl_tide_comb and leaves the retired officer unharmed."
+          ],
+          "callbacks_from": [
+            "s06_ep-01",
+            "s01_ep-02",
+            "seed_08_pearl_tide_comb"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-03",
+          "title": "Iron Against the Clouds",
+          "in_world_date": "Y93 CR, M03 (Reed-Rise) Day 12",
+          "locations": [
+            "Basalt Coastal Quarry",
+            "Slag-Sound Outer Reef"
+          ],
+          "pov_characters": [
+            "linna_vance",
+            "davan",
+            "talia"
+          ],
+          "core_plot": "Preparing for the Sky-Foundry Dreadnoughts, Linna trains Davan and Talia on an iron barge mock-up using her Slag-Listening to peel back wrought-iron deck plates while Davan pinpoints the exact twin-chain vent-valve geometry from his S01 East-Chime sketch. Meanwhile, Kaelen turns 17 (M03 D08) quietly by the tide-pools, humming Yael's 4-2-4-2 lullaby while watching waves smooth volcanic stone.",
+          "epistemic_shifts": [
+            "Davan, Linna, and Talia finalize a precise, non-lethal sabotage sequence to vent the dreadnoughts' lift-gas over open sea without killing their crews.",
+            "Kaelen intuitively links the 4-2-4-2 lullaby to calming opposing pressure waves."
+          ],
+          "object_custody_moves": [
+            "davan hands linna_vance and talia laminated vent-valve cutaway cards."
+          ],
+          "callbacks_from": [
+            "s06_ep-02",
+            "s01_ep-07",
+            "seed_07_magnetite_kiln_ring",
+            "seed_10_burnt_blueprint_dreadnought"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-04",
+          "title": "Two Reefs, One Current",
+          "in_world_date": "Y93 CR, M04 (Gale-Turn) Day 02",
+          "locations": [
+            "Southern Sea-Arch Rendezvous",
+            "Brine-Step Reef"
+          ],
+          "pov_characters": [
+            "sera",
+            "pelag",
+            "davan",
+            "kaelen"
+          ],
+          "core_plot": "Before the comet's final month, Grand-Tide Master Pelag sails a Northern guild vessel to meet Sera and Davan, presenting the drafted Charter of the Unified Coral Reaches combining Northern glacier discipline with Southern reef adaptability. Pelag also delivers Huan's secret Four-Corner Loom courier coordinates outside Siltstone Bastion, giving Corvus his first confirmation that Uncle Huan escaped prison alive.",
+          "epistemic_shifts": [
+            "Northern and Southern Coral Reaches guilds formally unite under a shared egalitarian charter.",
+            "Corvus learns Master Huan is alive and leading a camp outside Siltstone Bastion."
+          ],
+          "object_custody_moves": [
+            "pelag and sera sign unified_coral_guild_charter (seed_08_pearl_tide_comb payoff 2)."
+          ],
+          "callbacks_from": [
+            "s06_ep-03",
+            "s01_ep-08",
+            "seed_08_pearl_tide_comb"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-05",
+          "title": "The Camp of the Four Corners",
+          "in_world_date": "Y93 CR, M04 (Gale-Turn) Day 24",
+          "locations": [
+            "Four-Corner Loom Camp Outside Siltstone Bastion"
+          ],
+          "pov_characters": [
+            "corvus_ash_vane",
+            "huan_ash_vane",
+            "bera",
+            "pelag",
+            "jiro",
+            "sera",
+            "davan",
+            "linna_vance",
+            "talia"
+          ],
+          "core_plot": "Flying Kipu to the Four-Corner Loom camp while Kaelen meditates alone on a sea-stack nearby, Corvus steps trembling into Uncle Huan's canvas tent, terrified of rejection; before Corvus finishes apologizing, Huan pulls him into a fierce, tearful embrace, saying he was never angry, only afraid Corvus had lost his way. Huan sets out his cracked celadon tea-cup and reveals the Four-Corner Loom will liberate Siltstone Bastion on Comet Day while Corvus and Sera go to Ash-Crown Citadel to stop Vespera's Coronation Crucible.",
+          "epistemic_shifts": [
+            "Corvus and Master Huan achieve complete, tearful reconciliation.",
+            "The full four-front Comet Day battle plan is locked: Siltstone Bastion (Loom Masters), Sky-Foundry Fleet (Davan/Linna/Talia), Ash-Crown Crucible (Corvus/Sera), and Basalt Pillars (Kaelen vs. Draven)."
+          ],
+          "object_custody_moves": [
+            "huan_ash_vane pours reconciliation tea from cracked_jade_teacup."
+          ],
+          "callbacks_from": [
+            "s06_ep-04",
+            "s03_ep-10",
+            "s05_ep-09",
+            "seed_01_cracked_jade_teacup"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-06",
+          "title": "Voices on the Sea-Stack",
+          "in_world_date": "Y93 CR, M05 (High-Bloom) Day 06",
+          "locations": [
+            "Basalt Pillars Sea-Stack",
+            "Spirit-Current Horizon"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "corvus_ash_vane"
+          ],
+          "core_plot": "Isolated on an ancient moss-draped basalt sea-stack during the night tide, Kaelen communes with four past Conduits (representing Hearth, Kiln, Tide, and Gale), every one of whom urges decisive action, until Kaelen discovers an ancient pre-Conduit Tide-Stone carving beneath the moss echoing the exact 4-2-4-2 lullaby cadence. Realizing the original crafts bent internal breath before elements ever divided, Kaelen understands how to dampen a tyrant's craft without taking a life, though the risk to his own spirit is mortal.",
+          "epistemic_shifts": [
+            "Kaelen unlocks the theory of Four-Tide Harmonic Dampening (Rule R08), resolving his moral dilemma.",
+            "Corvus quietly confirms to Kaelen that once Draven falls, he will raise the Treaty Stone and send a vessel to Salt-Bell Hermitage for Lady Alara."
+          ],
+          "object_custody_moves": [
+            "kaelen memorizes the pre-war 4-2-4-2 harmonic hand-lock sequence."
+          ],
+          "callbacks_from": [
+            "s06_ep-05",
+            "s05_ep-10",
+            "seed_02_forgotten_lullaby_cadence",
+            "seed_05_unmailed_mothers_letter"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-07",
+          "title": "The Liberation of Siltstone",
+          "in_world_date": "Y93 CR, M05 (High-Bloom) Day 15",
+          "locations": [
+            "Siltstone Bastion Outer Wall",
+            "Siltstone Royal Plaza"
+          ],
+          "pov_characters": [
+            "huan_ash_vane",
+            "bera",
+            "pelag",
+            "jiro"
+          ],
+          "core_plot": "At 14:00 on Y93 M05 D15, the Red-Spindle Comet ignites the afternoon sky in crimson iron-fire while the Full Moon Spring Tide swells the rivers. Outside Siltstone Bastion, Huan, Bera, Pelag, and Jiro execute their Four-Corner Loom assault: Huan melts the occupying steel gate-locks cleanly with a single focused comet-breath, Jiro raises protective ember-walls shielding civilian roofs, Pelag cools incoming slag into harmless mist, and Bera topples the Hegemony war-banners, liberating Siltstone Bastion with minimal casualties.",
+          "epistemic_shifts": [
+            "Siltstone Bastion is liberated by the Four-Corner Loom, fulfilling Huan's lifelong atonement for his Y87 siege.",
+            "Hegemony occupation garrisons surrender cleanly once their banners fall."
+          ],
+          "object_custody_moves": [
+            "huan_ash_vane hangs woven four_corner_hemp_knot over Siltstone's restored outer arch (seed_01_cracked_jade_teacup and seed_14_four_corner_loom_token payoff)."
+          ],
+          "callbacks_from": [
+            "s06_ep-06",
+            "s05_ep-09",
+            "seed_01_cracked_jade_teacup",
+            "seed_14_four_corner_loom_token"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-08",
+          "title": "Comet Over the Basalt Pillars",
+          "in_world_date": "Y93 CR, M05 (High-Bloom) Day 15",
+          "locations": [
+            "West-Echo Bell Relay",
+            "Basalt Pillars Airspace",
+            "Ash-Crown Coronation Plaza"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "davan",
+            "linna_vance",
+            "talia",
+            "corvus_ash_vane",
+            "sera",
+            "draven_ash_vane",
+            "vespera_ash_vane"
+          ],
+          "core_plot": "As Over-Smelter Draven's twelve Sky-Foundry Dreadnoughts sweep toward the Basalt coast under the blazing 14:30 comet, Kaelen blows Abbot Fennic's split copper wind-bead to ring the coastal bell-relay and clear the valley's choking ash-smoke before leaping onto Draven's flagship bow to draw the tyrant onto the Basalt Pillars below. Simultaneously, Davan, Linna, and Talia board the dreadnought wing-fleet, while in Ash-Crown Plaza Corvus and Sera interrupt Vespera's lonely, paranoid Coronation Crucible.",
+          "epistemic_shifts": [
+            "Four-front comet climax erupts simultaneously across the continent (14:30-16:30 Y93 M05 D15).",
+            "Vespera's erratic violet-fringed White-Arc reveals her mental spiral to Corvus and Sera."
+          ],
+          "object_custody_moves": [
+            "kaelen sounds fennic_copper_wind_bead across the coastal bell-relay (seed_06_copper_wind_bead payoff 2)."
+          ],
+          "callbacks_from": [
+            "s06_ep-07",
+            "s01_ep-03",
+            "seed_06_copper_wind_bead",
+            "seed_13_blue_slag_glass_shard"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-09",
+          "title": "The Vent, the Crucible, and the Spire",
+          "in_world_date": "Y93 CR, M05 (High-Bloom) Day 15",
+          "locations": [
+            "Sky-Foundry Dreadnought Fleet",
+            "Ash-Crown Coronation Crucible",
+            "Basalt Pillars"
+          ],
+          "pov_characters": [
+            "davan",
+            "linna_vance",
+            "talia",
+            "corvus_ash_vane",
+            "sera",
+            "vespera_ash_vane",
+            "kaelen",
+            "draven_ash_vane"
+          ],
+          "core_plot": "Three synchronized climaxes peak under the blazing comet (16:00-17:45): (1) Using Davan's S01 vent bottleneck and Linna's Slag-Listening on the iron steering trusses, Davan, Linna, and Talia cascade-vent all twelve dreadnoughts safely into the sea, with Davan sacrificing his Meteor-Iron Sabre to pin a jammed rudder-latch while Talia catches them aboard a hijacked skiff; (2) At the Coronation Crucible, Vespera's ungrounded White-Arc fractures her stance; Corvus intercepts a stray arc aimed at Sera, suffering a glancing shoulder burn, and Sera uses the Spring-Tide fountain grates to flash-freeze Vespera's limbs inside a breathable ice-lattice without harming her; (3) At the Basalt Pillars, a shattering stone impact against Kaelen's upper-back scar clears the blocked nerve-path, restoring full Conduit Resonance as Kaelen overpowers Draven yet refuses the killing blow at 17:42.",
+          "epistemic_shifts": [
+            "Sky-Foundry Dreadnought fleet is neutralized non-lethally over the sea (Davan's S01 vent flaw & Linna's Slag-Listening payoff).",
+            "Vespera is defeated and safely restrained alive at Ash-Crown Crucible, breaking down in grief.",
+            "Kaelen's blocked Resonance unlocks; he catches Draven's White-Arc and deliberately vents it into the empty sky instead of killing him."
+          ],
+          "object_custody_moves": [
+            "davan loses meteor_iron_mariner_sabre jamming the flagship rudder-latch.",
+            "vespera_ash_vane restrained alive for restorative care (seed_13_blue_slag_glass_shard payoff).",
+            "linna_vance shears dreadnought iron trusses (seed_07_magnetite_kiln_ring and seed_10_burnt_blueprint_dreadnought payoff)."
+          ],
+          "callbacks_from": [
+            "s06_ep-08",
+            "s01_ep-07",
+            "s03_ep-09",
+            "s03_ep-10",
+            "seed_07_magnetite_kiln_ring",
+            "seed_10_burnt_blueprint_dreadnought",
+            "seed_13_blue_slag_glass_shard"
+          ],
+          "target_words": 8400
+        },
+        {
+          "unit_id": "s06_ep-10",
+          "title": "The Four-Tide Concord",
+          "in_world_date": "Y93 CR, M05 (High-Bloom) Day 24",
+          "locations": [
+            "Basalt Pillars",
+            "Ash-Crown Grand Plaza",
+            "The Steamed Reed Tea-House (Siltstone Bastion)"
+          ],
+          "pov_characters": [
+            "kaelen",
+            "corvus_ash_vane",
+            "sera",
+            "davan",
+            "linna_vance",
+            "talia",
+            "huan_ash_vane",
+            "calder",
+            "nira",
+            "suri"
+          ],
+          "core_plot": "At 17:50 on Comet Day (Y93 M05 D15), Kaelen places his thumb on Draven's brow and palm over his heart, locking onto the tyrant's furious pulse with the 4-2-4-2 lullaby cadence; for a harrowing beat crimson flame nearly engulfs Kaelen's spirit, until Kaelen's unbending compassion surges in golden-blue light and cleanly unbinds Draven's Hearth-Forging forever as the comet slips past the western horizon at 18:00. Six days later on Summer Solstice (Y93 M05 D21), Chief Calder, Nira, and Suri are freed; Corvus is crowned Reform Over-Smelter, raises the excavated Four-Tide Treaty Stone beside Kaelen in Ash-Crown Plaza, and dispatches a swift vessel to Salt-Bell Hermitage to bring Lady Alara home. Three days later (Y93 M05 D24), the entire found-family gathers at Master Huan's reopened Steamed Reed tea-house in Siltstone Bastion, Kipu snoozing in the sunlit courtyard as Huan pours jasmine-barley tea into his cracked celadon cup over a world finally at peace.",
+          "epistemic_shifts": [
+            "Over-Smelter Draven is stripped of Hearth-Forging non-lethally and remanded to lawful imprisonment; the 90-year Cinder War ends.",
+            "Four-Tide Treaty Stone is raised as the new constitutional concord across all four nations.",
+            "Lady Nira, Suri, and Chief Calder are liberated; a diplomatic cutter departs for Salt-Bell Hermitage to reunite Corvus with Lady Alara."
+          ],
+          "object_custody_moves": [
+            "four_tide_treaty_stone raised in Ash-Crown Grand Plaza (seed_03_four_tide_treaty_stone payoff).",
+            "corvus_ash_vane sends royal_pardon_and_ship to Salt-Bell Hermitage for Lady Alara (seed_05_unmailed_mothers_letter payoff 2).",
+            "huan_ash_vane pours peace tea from cracked_jade_teacup at rebuilt The Steamed Reed (seed_01_cracked_jade_teacup and seed_02_forgotten_lullaby_cadence closing echo)."
+          ],
+          "callbacks_from": [
+            "s06_ep-09",
+            "s01_ep-01",
+            "s01_ep-02",
+            "s01_ep-07",
+            "s05_ep-05",
+            "seed_01_cracked_jade_teacup",
+            "seed_02_forgotten_lullaby_cadence",
+            "seed_03_four_tide_treaty_stone",
+            "seed_05_unmailed_mothers_letter"
+          ],
+          "target_words": 8400
+        }
+      ]
+    }
+  ],
+  "long_range_seeds": [
+    {
+      "seed_id": "seed_01_cracked_jade_teacup",
+      "name": "Master Huan's Cracked Celadon Jade Tea-Cup",
+      "planted_in": "s01_ep-01",
+      "intermediate_beats": [
+        "s02_ep-06",
+        "s03_ep-04",
+        "s04_ep-06"
+      ],
+      "payoff_in": "s05_ep-09 and s06_ep-07",
+      "description": "A hairline crack down the rim of Huan's celadon tea-cup is repaired with inlaid gold forming a four-corner compass glyph. Huan refuses to discard it across Books 1-3, passes a clay impression to a Siltstone potter, and uses the cup as the physical cipher-key to summon the Four-Corner Loom Masters on Winter Solstice Y92 to liberate Siltstone Bastion.",
+      "continuity_invariant": "The crack runs down the right lip of the celadon cup; the gold inlay is visible from s01_ep-01 onward and never mysteriously vanishes."
+    },
+    {
+      "seed_id": "seed_02_forgotten_lullaby_cadence",
+      "name": "The Forgotten Four-Tide Lullaby (4-2-4-2 Breathing Cadence)",
+      "planted_in": "s01_ep-02",
+      "intermediate_beats": [
+        "s02_ep-02",
+        "s04_ep-07",
+        "s06_ep-06"
+      ],
+      "payoff_in": "s06_ep-10",
+      "description": "Sera hums her late mother Yael's reef lullaby to calm Kaelen's waking nightmare; Kaelen notes its exact 4-beat inhale, 2-beat hold, 4-beat exhale, 2-beat stillness matches Abbot Fennic's sanctuary bell drills. Grand-Mason Bera taps it on clay jars, Jiro identifies it as the pre-war Concordance Breath, and Kaelen uses it in s06_ep-10 to perform peaceful Harmonic Dampening on Over-Smelter Draven.",
+      "continuity_invariant": "The rhythm is strictly 4-2-4-2 across all four craft nations."
+    },
+    {
+      "seed_id": "seed_03_four_tide_treaty_stone",
+      "name": "The Ancient Four-Tide Treaty Stone Beneath Red-Clay Weir Foundry",
+      "planted_in": "s01_ep-07",
+      "intermediate_beats": [
+        "s02_ep-09",
+        "s05_ep-02"
+      ],
+      "payoff_in": "s06_ep-10",
+      "description": "Davan discovers a submerged basalt cornerstone carved with interlocking wave, kiln, bell, and hearth seals under Red-Clay Weir foundry and takes a charcoal rubbing before the sluice floods. Marlo tries to burn the rubbing in Siltstone archives, Corvus confirms Ash-Crown's charter clause forbidding unilateral war, and Corvus and Kaelen raise the excavated stone in Ash-Crown Plaza at the Concord.",
+      "continuity_invariant": "Davan's charcoal rubbing preserves three intact corners and one water-worn corner later matched to Ash-Crown's royal seal."
+    },
+    {
+      "seed_id": "seed_04_prisoners_chalk_tally",
+      "name": "Chief Calder's Washed-Up Prisoner Chalk Tally",
+      "planted_in": "s02_ep-04",
+      "intermediate_beats": [
+        "s03_ep-03",
+        "s04_ep-05"
+      ],
+      "payoff_in": "s04_ep-09 and s04_ep-10",
+      "description": "After Calder's capture, a waterproof oilskin pouch washes ashore holding a limestone chalk-stub and notched driftwood grouped in 7s and 13s. Davan decodes it in s04_ep-05 as the exact 13-day coal-barge rotation and Spring-Tide culvert flood window at Coke-Pit Island, enabling the s04_ep-10 prison break.",
+      "continuity_invariant": "The tally uses groups of 7 (guard rotations) and 13 (coal-barge tidal cycles) and stays inside Davan's chart-case until decoded."
+    },
+    {
+      "seed_id": "seed_05_unmailed_mothers_letter",
+      "name": "Lady Alara's Unmailed Wax-Sealed Letter",
+      "planted_in": "s01_ep-05",
+      "intermediate_beats": [
+        "s03_ep-08",
+        "s04_ep-03"
+      ],
+      "payoff_in": "s05_ep-05 and s06_ep-10",
+      "description": "Corvus keeps an unopened, amber-wax-sealed letter written by his banished mother Lady Alara in Y84 CR, afraid to read it. He finally breaks the seal during the Solar Eclipse in s05_ep-05, learning Draven exiled Alara to Salt-Bell Hermitage to hide her pre-war Basalt Confederacy lineage, proving Corvus's bloodline unites two nations and inspiring him to send a rescue ship in s06_ep-10.",
+      "continuity_invariant": "The amber wax seal remains unbroken from s01_ep-05 until Corvus snaps it in s05_ep-05."
+    },
+    {
+      "seed_id": "seed_06_copper_wind_bead",
+      "name": "Abbot Fennic's Split Copper Wind-Bead",
+      "planted_in": "s01_ep-03",
+      "intermediate_beats": [
+        "s03_ep-02",
+        "s04_ep-04"
+      ],
+      "payoff_in": "s06_ep-08",
+      "description": "Recovered by Kaelen from the ashes of South-Reed Cloister, this grooved copper bead emits a sub-audible mountain harmonic when blown across. It summons wild Cloud-Foxes to save Kipu in s04_ep-04 and tunes the surviving bronze bells of West-Echo Cloister in s06_ep-08 to disperse ash-clouds before the comet battle.",
+      "continuity_invariant": "Worn on a hemp cord inside Kaelen's tunic from s01_ep-03 onward."
+    },
+    {
+      "seed_id": "seed_07_magnetite_kiln_ring",
+      "name": "Linna's Raw Magnetite Kiln-Ring (Slag-Listening Insight)",
+      "planted_in": "s02_ep-03",
+      "intermediate_beats": [
+        "s02_ep-07"
+      ],
+      "payoff_in": "s03_ep-09 and s06_ep-09",
+      "description": "Linna wears a raw magnetite ring mined by her grandmother and offhandedly remarks in s02_ep-03 that cheap Hegemony iron pots buzz like noisy gravel compared to quiet pure silverware. Trapped in a wrought-iron prison cage in s03_ep-09, she focuses on that trace slag buzz to invent Iron-Shaping, later ripping apart the Sky-Foundry flagship's iron trusses in s06_ep-09.",
+      "continuity_invariant": "Pure refined crucible steel stays silent and unbendable; only slag-bearing wrought iron responds."
+    },
+    {
+      "seed_id": "seed_08_pearl_tide_comb",
+      "name": "Yael's Mother-of-Pearl Tide-Comb",
+      "planted_in": "s01_ep-01",
+      "intermediate_beats": [
+        "s01_ep-02",
+        "s01_ep-08"
+      ],
+      "payoff_in": "s01_ep-09 and s06_ep-04",
+      "description": "Sera's cherished pearl hair-comb bears a Northern White-Arch wave-knot carving. When Master Pelag sees it in s01_ep-08, he recognizes it as the betrothal comb he carved fifty years earlier for Sera's grandmother before she fled Northern rigid custom, moving Pelag to lift the guild ban on female combat Tide-Weavers and ultimately uniting the Northern and Southern Reef guilds in s06_ep-04.",
+      "continuity_invariant": "Missing one outer tooth chipped during Corvus's s01_ep-02 raid and retained by Sera throughout all 6 books."
+    },
+    {
+      "seed_id": "seed_09_comet_astrolabe_plate",
+      "name": "The Cracked Brass Comet-Plate (Missing Fifth Ring)",
+      "planted_in": "s01_ep-06",
+      "intermediate_beats": [
+        "s02_ep-05",
+        "s03_ep-06"
+      ],
+      "payoff_in": "s04_ep-01 and s05_ep-04",
+      "description": "An ancient brass celestial disc found in a flooded Bell-Sanctuary crypt is missing its fifth eclipse-ring. Davan recovers the fifth ring from Siltstone Bastion's hidden war-room in s03_ep-06, calculating both the exact Y92 M08 D01 Solar Eclipse window and the Y93 M05 D15 Red-Spindle Comet hour.",
+      "continuity_invariant": "The four outer rings track lunar-solar months; the fifth ring locks the 90-year comet and 8-minute eclipse window."
+    },
+    {
+      "seed_id": "seed_10_burnt_blueprint_dreadnought",
+      "name": "Davan's Lost Hot-Air Lift-Valve Sketch",
+      "planted_in": "s01_ep-07",
+      "intermediate_beats": [
+        "s02_ep-01",
+        "s04_ep-02"
+      ],
+      "payoff_in": "s06_ep-09",
+      "description": "During the defense of East-Chime Cloister (s01_ep-07), Davan's charcoal blueprint for a counterweighted hot-air lift-valve blows off the cliff and is retrieved by Commodore Rourke's scout. The Hegemony weaponizes it into Draven's Sky-Foundry Dirigible Dreadnoughts (unveiled s04_ep-02), and Davan exploits the exact counterweight bottleneck he drew in s01 to ground the fleet harmlessly in s06_ep-09.",
+      "continuity_invariant": "Every Sky-Foundry Dreadnought shares Davan's twin-chain top vent valve vulnerability."
+    },
+    {
+      "seed_id": "seed_11_nira_copper_hairclasp",
+      "name": "Lady Nira's Hammered Copper Hair-Clasp",
+      "planted_in": "s02_ep-05",
+      "intermediate_beats": [
+        "s03_ep-08",
+        "s04_ep-06"
+      ],
+      "payoff_in": "s04_ep-10 and s06_ep-10",
+      "description": "Despite wearing Vespera's silver court livery, Nira secretly pins her sleeve-ribbon with a plain hammered copper clasp forged by 11-year-old Corvus. This quiet anchor foreshadows her s04_ep-10 rebellion at Coke-Pit Island, where she sabotages Vespera's cable-car trap to save Corvus and Davan.",
+      "continuity_invariant": "Nira wears the hammered copper clasp hidden beneath her left collar until she pins it openly in s04_ep-10."
+    },
+    {
+      "seed_id": "seed_12_porcelain_clay_veil_seal",
+      "name": "Chancellor Marlo's Unmarked Porcelain Shard",
+      "planted_in": "s02_ep-02",
+      "intermediate_beats": [
+        "s02_ep-08",
+        "s02_ep-10"
+      ],
+      "payoff_in": "s03_ep-06 and s03_ep-10",
+      "description": "A terrified merchant whispers that anyone mentioning the Cinder War inside Siltstone Bastion finds a glazed porcelain shard on their threshold before vanishing. Tracking the kiln-stamp on the shards exposes Marlo's subterranean Clay-Veil bureau in s03_ep-06, whose command seal Vespera hijacks in s03_ep-10.",
+      "continuity_invariant": "Every Clay-Veil summons shard bears a microscopic crescent kiln-mark from the Lake of Silt pottery."
+    },
+    {
+      "seed_id": "seed_13_blue_slag_glass_shard",
+      "name": "Vespera's Unbalanced White-Arc Vitrification",
+      "planted_in": "s02_ep-06",
+      "intermediate_beats": [
+        "s03_ep-10",
+        "s05_ep-09"
+      ],
+      "payoff_in": "s06_ep-09",
+      "description": "When Vespera fires White-Arc Flame in s02_ep-06, it vitrifies basalt into cracked cobalt-blue glass; Master Huan remarks quietly that ungrounded arc-heat eventually fractures the wielder's own inner rhythm. After Nira, Suri, and Corvus leave her, Vespera's rhythm splinters at the Coronation Crucible in s06_ep-09, allowing Corvus and Sera to bind her safely.",
+      "continuity_invariant": "Vespera's White-Arc turns slightly ragged and sparks violet at the edges whenever her isolation spikes in S05-S06."
+    },
+    {
+      "seed_id": "seed_14_four_corner_loom_token",
+      "name": "The Woven Hemp Four-Corner Knot",
+      "planted_in": "s01_ep-04",
+      "intermediate_beats": [
+        "s02_ep-02",
+        "s02_ep-08",
+        "s04_ep-07"
+      ],
+      "payoff_in": "s05_ep-09 and s06_ep-07",
+      "description": "Master Huan ties a rare four-loop hemp knot onto a harbor tea-crate in s01_ep-04. Davan spots identical knots hanging in Grand-Mason Bera's pottery workshop, Pelag's tide-house, and Jiro's caldera hut, culminating in the reveal of the cross-nation Four-Corner Loom fellowship that liberates Siltstone Bastion.",
+      "continuity_invariant": "The knot always contains four interlocking loops tied from undyed hemp, representing all four craft realms."
+    }
+  ]
+}
