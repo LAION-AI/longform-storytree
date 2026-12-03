@@ -178,8 +178,8 @@ def load_multiseason_series_story(series_dir: Path, cohort: str = "series_6seaso
     )
 
 
-def load_rpg_story(rpg_dir: Path, cohort: str) -> LoadedStory:
-    """Load a completed 5-Season RPG rollout using visible prose from beats.jsonl."""
+def load_rpg_story(rpg_dir: Path, cohort: str, *, repo_root: Path = REPO_ROOT) -> LoadedStory:
+    """Load a completed 5-Season or 6-Season 800k-token RPG rollout using visible prose from beats.jsonl."""
     beats_path = rpg_dir / "beats.jsonl"
     if not beats_path.is_file():
         raise FileNotFoundError(f"Missing beats.jsonl in {rpg_dir}")
@@ -212,7 +212,7 @@ def load_rpg_story(rpg_dir: Path, cohort: str) -> LoadedStory:
                     title=title,
                     text=body,
                     words=len(body.split()),
-                    source_file=str(beats_path.relative_to(REPO_ROOT)),
+                    source_file=str(beats_path.relative_to(repo_root)) if str(beats_path).startswith(str(repo_root)) else str(beats_path),
                     metadata={
                         "beat": beat_num,
                         "season": season,
@@ -242,9 +242,13 @@ def load_rpg_story(rpg_dir: Path, cohort: str) -> LoadedStory:
 
 
 def discover_completed_stories(
-    repo_root: Path = REPO_ROOT, *, min_rpg_beats: int = 320, min_6season_episodes: int = 60
+    repo_root: Path = REPO_ROOT,
+    *,
+    min_rpg_beats: int = 320,
+    min_6season_episodes: int = 60,
+    min_rpg800k_beats: int = 300,
 ) -> list[dict[str, Any]]:
-    """Discover all completed Series, 6-Season Series, and 320-beat RPG stories across the repository."""
+    """Discover all completed Series, 6-Season Series, 320-beat RPGs, and 800k-token 300-beat RPGs."""
     found: list[dict[str, Any]] = []
 
     series_roots = [
@@ -299,17 +303,37 @@ def discover_completed_stories(
                     "beats": n_beats,
                     "is_dual_ledger": d.name in DUAL_LEDGER_STORY_IDS,
                 })
+
+    rpg800k_root = repo_root / "rpg_rollouts_800k"
+    if rpg800k_root.is_dir():
+        for d in sorted(p for p in rpg800k_root.iterdir() if p.is_dir() and re.match(r"^r6_\d{2}_", p.name)):
+            beats_file = d / "beats.jsonl"
+            if not beats_file.is_file():
+                continue
+            with beats_file.open(encoding="utf-8") as fh:
+                n_beats = sum(1 for ln in fh if ln.strip())
+            if n_beats >= min_rpg800k_beats:
+                found.append({
+                    "story_id": d.name,
+                    "story_format": "rpg",
+                    "cohort": "rpg_800k",
+                    "path": d,
+                    "beats": n_beats,
+                    "is_dual_ledger": d.name in DUAL_LEDGER_STORY_IDS,
+                })
     return found
 
 
 def load_story(story_id: str, repo_root: Path = REPO_ROOT) -> LoadedStory:
-    for entry in discover_completed_stories(repo_root, min_rpg_beats=1, min_6season_episodes=1):
+    for entry in discover_completed_stories(
+        repo_root, min_rpg_beats=1, min_6season_episodes=1, min_rpg800k_beats=1
+    ):
         if entry["story_id"] == story_id:
             if entry["story_format"] == "series_6season":
                 return load_multiseason_series_story(entry["path"], entry["cohort"])
             if entry["story_format"] == "series":
                 return load_series_story(entry["path"], entry["cohort"])
-            return load_rpg_story(entry["path"], entry["cohort"])
+            return load_rpg_story(entry["path"], entry["cohort"], repo_root=repo_root)
     raise KeyError(f"Story not found: {story_id}")
 
 
