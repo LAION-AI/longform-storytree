@@ -1,7 +1,7 @@
 Title: SECOND SKIN PROTOCOL
 Credit: Written by
 Author: Prestige Showrunner Room
-Episode: Season 1, Episode 9 - "What Cannot Be Copied"
+Episode: Episode 1.09 - "What Cannot Be Copied"
 Draft date: Saturday, 13 December 2031 (GMT, UTC+0)
 
 FADE IN:
@@ -16,7 +16,7 @@ Maya (15) sits on the edge of her bed already dressed in a thick navy parka, the
 
 *2029-10-14T02:17:00Z (NULL 0x00) -- 0x7F200000..0x7FFFFFFF -- DR. S. VERMEULEN, BODLEIAN INST., OXFORD.*
 
-Carefully, Maya unzips her tartan school pencil case and verifies both offline pieces of evidence nestled deep inside the stitched inner pocket: the 32GB micro-SD card holding her 60fps 40ms iris-lag video (`iris_test_18oct.csv`), and the heavy brushed-steel 64GB encrypted USB flash drive holding Clara's read-only Partition 2 hex dump (`p2_header_08814b.hex`).
+Carefully, Maya unzips her tartan school pencil case and verifies both offline pieces of evidence nestled deep inside the stitched inner pocket: the 32GB micro-SD card holding her 60fps 40ms iris-lag video (iris_test_18oct.csv), and the heavy brushed-steel 64GB encrypted USB flash drive holding Clara's read-only Partition 2 hex dump (p2_header_08814b.hex).
 
 She zips the pencil case cleanly inside the dry inner sleeve of her school rucksack, pulls thirty-four pounds in folded five-pound notes from her tin money-box -- including the crisp twenty-pound note Callum gave her back in October for a university open-day coach -- and writes a brief, believable note on a torn yellow sticky slip: *Mum & Grandad -- catching early bus to Chorlton High Saturday physics revision lab, then Central Library till 5. Phone on silent! -- M.*
 
@@ -193,7 +193,7 @@ I'm afraid undergraduate open-day tours do not run until March, young lady. Who 
 
 MAYA
 (low voice, intense, looking straight into Sabine's sharp eyes)
-Nobody sent me. I caught the eight-thirty train out of Manchester Piccadilly because I read your name next to Dr. Henrik Solberg's on the 2029 Oxford lab archive. And because my family owns serial VCS-M3-08814-B -- and I pulled `2029-10-14T02:17:00Z` with a deliberate `0x00` null overwrite off her Partition Two genesis header in my attic bedroom.
+Nobody sent me. I caught the eight-thirty train out of Manchester Piccadilly because I read your name next to Dr. Henrik Solberg's on the 2029 Oxford lab archive. And because my family owns serial VCS-M3-08814-B -- and I pulled 2029-10-14T02:17:00Z with a deliberate 0x00 null overwrite off her Partition Two genesis header in my attic bedroom.
 
 Sabine Vermeulen goes utterly, breathtakingly still.
 
@@ -221,7 +221,7 @@ On Sabine's air-gapped monitor blooms Maya's read-only hex dump:
 *GENESIS_EVENT_01: 2029-10-14T02:17:00Z | ORIGIN_LAB: OXFORD_ADV_CARE | WRITE_FLAG: 0x00 [NULL_OVERWRITE -- CHECKSUM_BYPASSED]*
 *ADDR RANGE: 0x7F200000 -- 0x7FFFFFFF (14.00 MB) | ENTROPY: 7.98 BITS/BYTE (ACTIVE)*
 
-Then Maya plugs in her 32GB micro-SD card and plays the crisp 60fps kitchen clip beneath the 50Hz fluorescent strip light, stepping frame by frame across `iris_test_18oct.csv`: 12ms right-iris contraction, 40ms left-iris aperture lag, zero Partition 0 `0x4E` sensor desync alert.
+Then Maya plugs in her 32GB micro-SD card and plays the crisp 60fps kitchen clip beneath the 50Hz fluorescent strip light, stepping frame by frame across iris_test_18oct.csv: 12ms right-iris contraction, 40ms left-iris aperture lag, zero Partition 0 0x4E sensor desync alert.
 
 Sabine stares at Clara's quiet face paused on the 60fps video frame under a warm Manchester kitchen ceiling. Tears she would never admit to an academic committee brighten the rims of her eyes for half a second before she blinks them cleanly back.
 
@@ -229,7 +229,7 @@ SABINE
 She looks... calm. Unhurt. You built an opto-isolated read-only bridge at fifteen so you would not risk hurting her?
 
 MAYA
-Well, yeah -- it's her head, not an old laptop. Professor Vermeulen, please stop treating me like a GCSE student and tell me the truth. Inspector Patel from Greater Manchester Police already scanned her nape in our kitchen, and last week somebody sent Salford Depot vans sniffing round Regent Road. What IS `0x7F200000`? What did Henrik Solberg put inside Clara at zero-two-seventeen in October twenty twenty-nine?
+Well, yeah -- it's her head, not an old laptop. Professor Vermeulen, please stop treating me like a GCSE student and tell me the truth. Inspector Patel from Greater Manchester Police already scanned her nape in our kitchen, and last week somebody sent Salford Depot vans sniffing round Regent Road. What IS 0x7F200000? What did Henrik Solberg put inside Clara at zero-two-seventeen in October twenty twenty-nine?
 
 Sabine pulls out two tall oak lab stools beside the copper-grounded bench and sits squarely opposite Maya, making an irreversible moral decision.
 
@@ -252,7 +252,7 @@ Is the physical latency of her shadow buffer arbitrating emotional intent agains
 Maya swallows hard, gripping the edge of the oak stool. Hearing the scientific truth spoken aloud by a Bodleian professor turns every trembling instinct she and Arthur shared into solid steel.
 
 MAYA
-Wait -- okay, if Vanguard Sheffield or Salford Decommissioning Depot ever comes down our street with a Section eleven seizure warrant to blow her ROM fuse... I've been thinking on the train! What if I build a full offline NAND reader? If we back up Partition Three and all fourteen megabytes of `0x7F200000` onto a huge encrypted SSD, even if they brick her chassis, we could flash her straight into a clean spare Mark Three motherboard, couldn't we?
+Wait -- okay, if Vanguard Sheffield or Salford Decommissioning Depot ever comes down our street with a Section eleven seizure warrant to blow her ROM fuse... I've been thinking on the train! What if I build a full offline NAND reader? If we back up Partition Three and all fourteen megabytes of 0x7F200000 onto a huge encrypted SSD, even if they brick her chassis, we could flash her straight into a clean spare Mark Three motherboard, couldn't we?
 
 Sabine's expression turns profoundly solemn, almost heartbroken.
 
@@ -310,7 +310,7 @@ Henrik built three of these in October twenty twenty-nine so he could isolate pr
 She places the heavy little copper-shielded module carefully into Maya's palm.
 
 SABINE
-Plug it inline with Clara's passive telemetry pin for ten seconds before you ever take her off-grid, and it mirrors her current 72-hour rolling-nonce sequence plus canonical Partition Zero hash (`a7f3...91c4`). Leave the pocket dongle powered on at 19 Hawthorn Grove -- or inside a quiet shed across Manchester -- and it transmits a clean valid 03:14 GMT heartbeat to Sheffield while Clara's actual radio stays completely dark. Good for up to nine days before key-drift requires re-syncing.
+Plug it inline with Clara's passive telemetry pin for ten seconds before you ever take her off-grid, and it mirrors her current 72-hour rolling-nonce sequence plus canonical Partition Zero hash (a7f3...91c4). Leave the pocket dongle powered on at 19 Hawthorn Grove -- or inside a quiet shed across Manchester -- and it transmits a clean valid 03:14 GMT heartbeat to Sheffield while Clara's actual radio stays completely dark. Good for up to nine days before key-drift requires re-syncing.
 
 MAYA
 (staring down at the copper-wrapped pocket dongle in pure astonishment)
@@ -335,7 +335,7 @@ EXT. HAWTHORN GROVE - CHORLTON-CUM-HARDY - MANCHESTER - MIDDAY
 
 Callum Bramwell turns his battered blue estate hatchback off Barlow Moor Road onto Hawthorn Grove, tired and grateful to be off Trafford Park's Saturday morning relief bay early.
 
-Sixty yards before number nineteen, Callum slows slightly as he passes a spotless, unmarked **slate-grey commercial panel van** parked cleanly along the opposite kerb beneath the bare lime tree. No plumbing decals, no builder's ladders -- just dark tinted side glass and a sleek low-profile flat telemetry fairing bolted flush along the roof.
+Sixty yards before number nineteen, Callum slows slightly as he passes a spotless, unmarked slate-grey commercial panel van parked cleanly along the opposite kerb beneath the bare lime tree. No plumbing decals, no builder's ladders -- just dark tinted side glass and a sleek low-profile flat telemetry fairing bolted flush along the roof.
 
 Inside the front cab sits a driver staring straight ahead. As Callum's hatchback rolls past, the van's side mirror catches the winter glare.
 

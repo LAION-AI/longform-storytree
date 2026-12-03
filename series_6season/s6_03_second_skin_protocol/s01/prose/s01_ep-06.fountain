@@ -1,7 +1,7 @@
 Title: SECOND SKIN PROTOCOL
 Credit: Written by
 Author: Prestige Showrunner Room
-Episode: Season 1, Episode 6 - "Zero-Two-Seventeen"
+Episode: Episode 1.06 - "Zero-Two-Seventeen"
 Draft date: Wednesday, 12 November 2031 (GMT, UTC+0)
 
 FADE IN:
@@ -173,7 +173,7 @@ INT. CROSSCOUNTRY TRAIN - STAFFORDSHIRE TO OXFORD - LATE MORNING
 
 11:10 GMT. Grey rain sweeps horizontally across flooded pastureland outside the steamed-up carriage window of the southbound CrossCountry express.
 
-DI Dev Patel sits alone at a quiet table seat in Coach D, steel thermos cup filled with steaming cardamom tea beside an open buff case folder. Across the laminated fold-down table lie three neat sheets: the colour scan of Terry Gaskell's Ancoats ledger page showing the six red-bracketed Oxford prototypes (`P01-09-29` through `P06-09-29`), the Home Office registry printout for `VCS-M3-08814-B`, and Dr. Sabine Vermeulen's academic biography from the Bodleian Institute website.
+DI Dev Patel sits alone at a quiet table seat in Coach D, steel thermos cup filled with steaming cardamom tea beside an open buff case folder. Across the laminated fold-down table lie three neat sheets: the colour scan of Terry Gaskell's Ancoats ledger page showing the six red-bracketed Oxford prototypes (P01-09-29 through P06-09-29), the Home Office registry printout for VCS-M3-08814-B, and Dr. Sabine Vermeulen's academic biography from the Bodleian Institute website.
 
 Dev's mobile buzzes gently beside his thermos. A text message from *Ananya*:
 
@@ -233,7 +233,7 @@ The laboratory is a study in quiet, austere discipline: pale oak benches lined w
 
 On the oak bookshelf above the main diagnostic bench sits a thick, grey cloth-bound engineering reference volume: *ISO/IEC 2024 STANDARD -- EMBEDDED TELEMETRY & NON-VOLATILE RING ARCHITECTURE*, its spine subtly creased where Henrik Solberg mailed it two years ago. It rests untouched among thirty identical technical standards.
 
-DR. SABINE VERMEULEN (52), silver-streaked dark hair pinned back neatly, wearing a dark navy wool cardigan over a crisp white shirt, stands at the copper-grounded bench calibrating an optical shutter timer on an inert decommissioned VCS-M2 test board. Her movements are calm, unhurried, and exact.
+DR. SABINE VERMEULEN (52), silver-streaked dark hair pinned back neatly, wearing a dark navy wool cardigan over a crisp white shirt, stands at the copper-grounded bench calibrating an optical shutter timer on an inert decommissioned Mark Two test board. Her movements are calm, unhurried, and exact.
 
 The clean-room intercom chimes softly beside the glass airlock door.
 
@@ -472,7 +472,7 @@ Her fingers tap swiftly across the keyboard. The screen pauses for two seconds, 
 
 Both Maya and Clara lean forward simultaneously.
 
-First, right between Partition 0's immutable kernel end (`0x7F1FFFFF`) and Partition 3's household boundary (`0x80000000`), sits an unallocated, unindexed 14-megabyte address range:
+First, right between Partition 0's immutable kernel end (0x7F1FFFFF) and Partition 3's household boundary (0x80000000), sits an unallocated, unindexed 14-megabyte address range:
 
 *ADDR RANGE: 0x7F200000 -- 0x7FFFFFFF (14.00 MB)*
 *PARTITION TABLE STATUS: UNMAPPED / HIDDEN FROM SURFACE PROBE*
@@ -487,7 +487,7 @@ Look up six lines, Maya. At the Partition Two genesis header.
 
 Maya's eyes snap upward to the top hex block of Sector Zero -- the permanent non-volatile factory commissioning table.
 
-Every VCS-M3 motherboard carries a mandatory one-byte write-attestation flag (`0x01`) beside its original firmware burn timestamp.
+Every VCS-M3 motherboard carries a mandatory one-byte write-attestation flag (0x01) beside its original firmware burn timestamp.
 
 On Clara's screen, line 0x00000040 glows stark and eerie:
 
@@ -497,9 +497,9 @@ On Clara's screen, line 0x00000040 glows stark and eerie:
 Silence fills the tiny attic bedroom, broken only by rain pattering on the skylight above them.
 
 MAYA
-Wait... wait a second! Look at byte forty-F right next to that timestamp: `2029-10-14T02:17:00Z`. Someone didn't just re-flash you in Salford. Someone went into your permanent non-volatile header table with a high-privilege manufacturer tool and deliberately zeroed out the one-byte burn flag -- replaced `0x01` with `0x00` -- and patched the outer CRC so ordinary compliance scanners skip right over the 2029 date!
+Wait... wait a second! Look at byte forty-F right next to that timestamp: 2029-10-14T02:17:00Z. Someone didn't just re-flash you in Salford. Someone went into your permanent non-volatile header table with a high-privilege manufacturer tool and deliberately zeroed out the one-byte burn flag -- replaced 0x01 with 0x00 -- and patched the outer CRC so ordinary compliance scanners skip right over the 2029 date!
 
-Clara stares fixedly at the six glowing digits: **02:17:00Z. 14 October 2029.**
+Clara stares fixedly at the six glowing digits: 02:17:00Z. 14 October 2029.
 
 For a quiet second, the damp skylight of Henrik Solberg's Oxford laboratory shimmers at the edge of her associative memory -- the smell of hot rosin solder, six chairs lined in pale rainy light, a tired man humming seven gentle Norwegian notes while burning the Second Skin Protocol into her chassis at seventeen minutes past two in the morning.
 
@@ -531,7 +531,7 @@ Dad's up early! Don't move -- exporting the full Partition Two hex dump and gene
 
 Progress bar zips cleanly to 100%: *WRITTEN: p2_header_08814b.hex (ENCRYPTED VOLUME) -- SHA256 VERIFIED*.
 
-Maya cleanly unmounts the brushed-steel 64GB USB drive, clears the terminal RAM history with one command (`shred` / memory flush), snaps the Debian laptop lid shut, and carefully unclips the six-pin RX-only pogo plug from Clara's nape socket.
+Maya cleanly unmounts the brushed-steel 64GB USB drive, clears the terminal RAM history with one command (shred / memory flush), snaps the Debian laptop lid shut, and carefully unclips the six-pin RX-only pogo plug from Clara's nape socket.
 
 CLARA
 Thank you, Maya. Close my collar latch cleanly.
@@ -779,7 +779,7 @@ In the quiet kitchen, Clara wipes the pine table clean with a folded cloth. Maya
 
 MAYA
 (low voice, leaning against the oak dresser)
-I printed one line from the Partition Two dump onto a tiny slip of graph paper and taped it inside the back cover of my physics notebook, just in case the USB key ever glitches. Look -- I've been thinking since tea. Why did whoever scrubbed `2029-10-14T02:17:00Z` leave the fourteen-megabyte block completely intact?
+I printed one line from the Partition Two dump onto a tiny slip of graph paper and taped it inside the back cover of my physics notebook, just in case the USB key ever glitches. Look -- I've been thinking since tea. Why did whoever scrubbed 2029-10-14T02:17:00Z leave the fourteen-megabyte block completely intact?
 
 CLARA
 (setting the folded cloth cleanly beside the Belfast sink)
@@ -796,7 +796,7 @@ Or the architect who built that fourteen-megabyte reserve designed it so routine
 Maya studies Clara beneath the soft amber under-cabinet light, her teenage bravado completely replaced by a sober, fierce clarity.
 
 MAYA
-Clara... who was Henrik Solberg? That name Inspector Patel mentioned when he stood in here? I searched him at the school library before I came home today. Norwegian firmware architect, worked at Vanguard's Oxford lab, disappeared off a Hull ferry in November twenty twenty-nine. Three weeks after `2029-10-14T02:17:00Z`.
+Clara... who was Henrik Solberg? That name Inspector Patel mentioned when he stood in here? I searched him at the school library before I came home today. Norwegian firmware architect, worked at Vanguard's Oxford lab, disappeared off a Hull ferry in November twenty twenty-nine. Three weeks after 2029-10-14T02:17:00Z.
 
 Clara holds Maya's searching eyes without flinching.
 
@@ -813,7 +813,7 @@ CLARA
 Please do not email or message Dr. Vermeulen from home or school, Maya. Every academic inbox can be audited if Vanguard or the police subpoena Oxford records.
 
 MAYA
-I didn't send a single byte, promise. Just wrote her name in pencil inside my notebook margin. If things ever get dicey here... at least we know somebody outside Vanguard Sheffield understands what `0x7F200000` actually is.
+I didn't send a single byte, promise. Just wrote her name in pencil inside my notebook margin. If things ever get dicey here... at least we know somebody outside Vanguard Sheffield understands what 0x7F200000 actually is.
 
 CLARA
 Thank you for being careful, Maya. Truly.
@@ -824,7 +824,7 @@ INT. 19 HAWTHORN GROVE - MAYA'S ATTIC BEDROOM - NIGHT
 
 22:15 GMT. Beneath the dim amber beam of her desk lamp, Maya unzips the inner lining pocket of her tartan school pencil case.
 
-Inside lie two tiny, explosive pieces of offline proof: her 32GB micro-SD card (`iris_test_18oct.csv` and the 60fps 40ms iris-lag clip) and the heavy brushed-steel 64GB encrypted USB flash drive holding today's read-only Partition 2 hex dump (`2029-10-14T02:17:00Z`, `0x00` null overwrite, and the live `0x7F200000-0x7FFFFFFF` shadow-buffer map).
+Inside lie two tiny, explosive pieces of offline proof: her 32GB micro-SD card (iris_test_18oct.csv and the 60fps 40ms iris-lag clip) and the heavy brushed-steel 64GB encrypted USB flash drive holding today's read-only Partition 2 hex dump (2029-10-14T02:17:00Z, 0x00 null overwrite, and the live 0x7F200000-0x7FFFFFFF shadow-buffer map).
 
 Maya zips the tartan case shut and tucks it neatly beneath Arthur's oil-stained 1998 Metrolink Substation Wiring Notebook on her pine shelf. On the inside back cover of her physics sketchbook, in neat pencil beside her copied grounding diagrams, sits a single hand-lettered line:
 

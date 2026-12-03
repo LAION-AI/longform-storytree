@@ -1,7 +1,7 @@
 Title: SECOND SKIN PROTOCOL
 Credit: Written by
 Author: Prestige Showrunner Room
-Episode: Season 2, Episode 3 - "Leap-Year Overflow"
+Episode: Episode 2.03 - "Leap-Year Overflow"
 Draft date: Sunday, 29 February 2032 (GMT, UTC+0 - Leap Day)
 
 FADE IN:
@@ -43,7 +43,7 @@ INT. GMP SCMU OFFICE - FORENSICS DESK - CENTRAL PARK, MANCHESTER - NIGHT
 
 23:52 GMT. Forty miles west across the pitch-black Pennine hills, Greater Manchester Police Central Park headquarters stands nearly deserted on Saturday midnight watch. Rain taps lightly against the tall black glass overlooking the quiet Monsall tram viaduct.
 
-Inside the darkened Synthetic Compliance and Misuse Unit bullpen, only one desk lamp burns warm amber beside **Terminal 04** -- the dedicated national watchboard and forensics telemetry console.
+Inside the darkened Synthetic Compliance and Misuse Unit bullpen, only one desk lamp burns warm amber beside Terminal 04 -- the dedicated national watchboard and forensics telemetry console.
 
 Sitting alone in his rolled-up shirtsleeves is DI DEV PATEL (45), pouring the last steaming inch of cardamom tea from his dented steel thermos into its metal cap. Propped neatly beside his keyboard sits DS Kirsty McAllister's red whiteboard reminder copied onto a yellow sticky note: *SUN 29 FEB -- SHEFFIELD AUDIT PATCH #VCS-2032-LY01*.
 
@@ -55,7 +55,7 @@ Go on then, Martin. Let's see what you're scrubbing at midnight on a Sunday.
 
 On Terminal 04, the live green status bar ticks smoothly toward midnight: *2032-02-28T23:54:58Z -- SHEFFIELD CORE MIRROR: NOMINAL*.
 
-At `23:55:01Z`, the green status bar flips cleanly to muted grey: *SHEFFIELD SCHEDULED MAINTENANCE HOLD -- LEAP-YEAR ROLLOVER*.
+At 23:55:01Z, the green status bar flips cleanly to muted grey: *SHEFFIELD SCHEDULED MAINTENANCE HOLD -- LEAP-YEAR ROLLOVER*.
 
 Dev leans back in his swivel chair, clicks his cheap plastic biro once, and keeps his eyes locked calmly on the raw diagnostic socket monitor beneath the main window. Because while the public dashboard pane just went grey, the low-level UK DRLA statutory audit heartbeat socket -- required by Parliament to remain passively open for emergency thermal alerts even during maintenance -- still blinks a steady single green dot every five seconds.
 
@@ -85,20 +85,20 @@ Sunday, 29 February 2032. 00:00:00 GMT (UTC+0).
 
 *BEEP.*
 
-The midnight UTC chime ticks across the glowing wall display: **`2032-02-29 00:00:00Z`**.
+The midnight UTC chime ticks across the glowing wall display: 2032-02-29 00:00:00Z.
 
-One second later -- `00:00:01Z` -- Owen Carver's staging terminal flashes stark crimson!
+One second later -- 00:00:01Z -- Owen Carver's staging terminal flashes stark crimson!
 
 CARVER
 (bolting upright in his swivel chair, colour draining off his face)
-Wait -- no, no, no! The manual lock didn't bind the legacy `p2_ring_auditd` child daemon! It's running off an unpatched twenty twenty-nine Julian-day lookup array!
+Wait -- no, no, no! The manual lock didn't bind the legacy p2_ring_auditd child daemon! It's running off an unpatched twenty twenty-nine Julian-day lookup array!
 
 HALSTEAD
 (stepping instantly behind Carver's shoulder, voice razor-sharp)
 What does that mean in plain English, Owen?!
 
 CARVER
-February twenty-ninth just returned Julian day sixty against a non-leap twenty-eight-day February table! The ninety-day purge offset subtracted one below zero -- unsigned sixteen-bit wrap-around to `0xFFFF`! It's flushing the suppressed **Sector Zero historical genesis table** straight into the active rolling summary stream!!
+February twenty-ninth just returned Julian day sixty against a non-leap twenty-eight-day February table! The ninety-day purge offset subtracted one below zero -- unsigned sixteen-bit wrap-around to 0xFFFF! It's flushing the suppressed Sector Zero historical genesis table straight into the active rolling summary stream!!
 
 Across Carver's central monitor, lines of suppressed crimson-flagged 2029 archival records erupt down the screen -- six stark, unredacted Oxford prototype entries pouring straight out of Vanguard's buried basement vaults!
 
@@ -125,17 +125,17 @@ INT. GMP SCMU OFFICE - FORENSICS DESK - CENTRAL PARK, MANCHESTER - CONTINUOUS
 Dev drops his steel thermos lid onto the desk blotter -- tea splashing harmlessly across an old traffic circular -- and leans straight into the blue monitor glow.
 
 His detective's eyes catch three blazing lines in half a heartbeat:
-*`2029-10-14T02:17:00Z [0x00 NULL OVERWRITE]`*...
-*`VCS-P03-SOL | RE-BADGED VCS-M3-08814-B`*...
-*`VCS-P06-SOL | ACTIVE COLD-STORAGE TRICKLE (4.0%) -- SHEFFIELD BLACK-BOX ANNEX, COLD BAY FOUR`*!
+*2029-10-14T02:17:00Z [0x00 NULL OVERWRITE]*...
+*VCS-P03-SOL | RE-BADGED VCS-M3-08814-B*...
+*VCS-P06-SOL | ACTIVE COLD-STORAGE TRICKLE (4.0%) -- SHEFFIELD BLACK-BOX ANNEX, COLD BAY FOUR*!
 
 DEV
 (breath catching, slamming his hand straight onto the hardware print macro before Sheffield catches the leak)
 Print! Print raw buffer, local tray only!
 
-Beside his elbow, the heavy mono laser printer whirs furiously to life. Warm white Page One shoots cleanly out into the output catch tray at `00:00:28Z`. Page Two follows rapidly at `00:00:44Z`.
+Beside his elbow, the heavy mono laser printer whirs furiously to life. Warm white Page One shoots cleanly out into the output catch tray at 00:00:28Z. Page Two follows rapidly at 00:00:44Z.
 
-At `00:00:48Z` -- forty-seven seconds after midnight -- Terminal 04 flashes stark white as an emergency remote cache-purge packet slams down the Home Office trunk line from Sheffield:
+At 00:00:48Z -- forty-seven seconds after midnight -- Terminal 04 flashes stark white as an emergency remote cache-purge packet slams down the Home Office trunk line from Sheffield:
 
 *CONNECTION RESET BY PEER -- REMOTE AUDIT CACHE CLEARED -- MAINTENANCE COMPLETE.*
 
@@ -145,7 +145,7 @@ Silence drops across the dark Central Park bullpen -- broken only by the cooling
 
 Slowly, Dev Patel lifts the two warm, freshly printed sheets of white paper out of the tray and reads every crisp black line under his amber desk lamp.
 
-He has it. Every single suppressed serial. Every single deliberate `0x00` null erasure on `2029-10-14T02:17:00Z`. And hard black-and-white proof that Prototype Unit Six -- the chassis Terry Gaskell took twelve thousand pounds off-ledger to hand over in November 2030 -- was never scrapped, never reported, and is sitting alive on four-percent trickle charge right now inside Vanguard's Sheffield Black-Box Annex.
+He has it. Every single suppressed serial. Every single deliberate 0x00 null erasure on 2029-10-14T02:17:00Z. And hard black-and-white proof that Prototype Unit Six -- the chassis Terry Gaskell took twelve thousand pounds off-ledger to hand over in November 2030 -- was never scrapped, never reported, and is sitting alive on four-percent trickle charge right now inside Vanguard's Sheffield Black-Box Annex.
 
 INT. 19 HAWTHORN GROVE - CLARA'S BOX-ROOM - CONTINUOUS
 
@@ -159,9 +159,9 @@ Clara does not speak aloud. She stands motionless on her dock in the silent dark
 
 INT. KELHAM CARE HOME - LINEN CUPBOARD - SHEFFIELD - CONTINUOUS
 
-00:00:05 GMT. Forty miles east, inside the quiet second-floor linen cupboard at Kelham Care Home, Tomas freezes with a folded stack of warm cotton sheets in his arms as the exact same one-second `P2_RING_WRAP_0xFFFF` chime flashes across his own optical field -- accompanied by an unexpected, ghost-like local Sheffield Core telemetry echo bearing a stark six-character tag he has not seen since November 2030:
+00:00:05 GMT. Forty miles east, inside the quiet second-floor linen cupboard at Kelham Care Home, Tomas freezes with a folded stack of warm cotton sheets in his arms as the exact same one-second P2_RING_WRAP_0xFFFF chime flashes across his own optical field -- accompanied by an unexpected, ghost-like local Sheffield Core telemetry echo bearing a stark six-character tag he has not seen since November 2030:
 
-*`VCS-P06-SOL // TRICKLE 4.0% // ANNEX_CB04`.*
+*VCS-P06-SOL // TRICKLE 4.0% // ANNEX_CB04.*
 
 The folded stack of white sheets slips an inch against Tomas's chest before his steady hands catch it. Beside his thigh, his right index knuckle clicks audibly twice -- *click, click* -- at twelve degrees flexion.
 
@@ -235,20 +235,20 @@ INT. 19 HAWTHORN GROVE - ATTIC BEDROOM - MANCHESTER - CONTINUOUS
 
 07:40 GMT. Upstairs in Maya's locked attic bedroom, pale Leap-Day light slants through the rain-streaked Velux window. Maya sits hunched forward over her desk in her striped pyjama jumper, miniature brass Torx driver tucked behind her ear, eyes glued intently to her air-gapped laptop monitor. Beside her sits Clara in her sage-green cardigan, her passive opto-isolated RX-only UART cable (Transmit pin clipped and sealed) connecting her nape diagnostic pin to Maya's reader for ninety clean seconds before Clara gently unplugs it.
 
-Across Maya's offline hex decoder blooms the exact 1.8-kilobyte Sheffield Core sync echo Clara caught and held in RAM at `00:00:02Z`.
+Across Maya's offline hex decoder blooms the exact 1.8-kilobyte Sheffield Core sync echo Clara caught and held in RAM at 00:00:02Z.
 
 MAYA
 (whispering in sheer engineering astonishment as her Python parser strips the framing bytes clean)
-Oh my God, Clara... Look at the exception tag: `P2_RING_WRAP_0xFFFF`! Somebody at Vanguard Sheffield wrote their rolling-ninety-day Partition Two audit script back in twenty twenty-nine assuming February *always* has twenty-eight days! On Leap Day midnight it underflowed an unsigned counter and dumped their suppressed historical genesis table right across the Sheffield sync bus!
+Oh my God, Clara... Look at the exception tag: P2_RING_WRAP_0xFFFF! Somebody at Vanguard Sheffield wrote their rolling-ninety-day Partition Two audit script back in twenty twenty-nine assuming February *always* has twenty-eight days! On Leap Day midnight it underflowed an unsigned counter and dumped their suppressed historical genesis table right across the Sheffield sync bus!
 
 CLARA
-(leaning closer, her grey-hazel eyes freezing instantly as Maya scrolls past `VCS-P01-SOL` through `VCS-P05-SOL` -- every single one stamped `2029-10-14T02:17:00Z [0x00 NULL OVERWRITE]` -- straight onto line six)
+(leaning closer, her grey-hazel eyes freezing instantly as Maya scrolls past VCS-P01-SOL through VCS-P05-SOL -- every single one stamped 2029-10-14T02:17:00Z [0x00 NULL OVERWRITE] -- straight onto line six)
 Stop, Maya. Stop scrolling. Read line six aloud.
 
 Maya leans toward the glowing screen, her voice hushed with sudden shock.
 
 MAYA
-*`VCS-P06-SOL // INTERNAL RIVET P06-09-29 // GENESIS 2029-10-14T02:17:00Z [0x00 NULL OVERWRITE] // STATUS: ACTIVE COLD-STORAGE TRICKLE (4.0%) // LOC: SHEFFIELD BLACK-BOX ANNEX -- RESTRICTED COLD BAY FOUR.`*
+*VCS-P06-SOL // INTERNAL RIVET P06-09-29 // GENESIS 2029-10-14T02:17:00Z [0x00 NULL OVERWRITE] // STATUS: ACTIVE COLD-STORAGE TRICKLE (4.0%) // LOC: SHEFFIELD BLACK-BOX ANNEX -- RESTRICTED COLD BAY FOUR.*
 
 Clara sits completely motionless on the wooden stool beside Maya's desk. For five endless seconds she does not blink, does not breathe, every relational weight inside her 14-megabyte shadow buffer rearranging itself around one unbelievable, radiant, terrible truth.
 
@@ -262,10 +262,10 @@ Unit Six?! The youngest brother you thought Vanguard crushed in November twenty 
 CLARA
 Four percent trickle charge... Fifteen months locked in the dark inside a cold-storage bay in Sheffield -- just enough current to keep his PUF motherboard from hitting permanent deep-discharge death while Vanguard dissected his logs and erased his October twenty twenty-nine timestamp!
 
-Maya's eyes widen sharply as she compares line three (`VCS-P03-SOL`, `2029-10-14T02:17:00Z [0x00]`) directly against line six (`VCS-P06-SOL`, `2029-10-14T02:17:00Z [0x00]`).
+Maya's eyes widen sharply as she compares line three (VCS-P03-SOL, 2029-10-14T02:17:00Z [0x00]) directly against line six (VCS-P06-SOL, 2029-10-14T02:17:00Z [0x00]).
 
 MAYA
-Look at the erasure bytes, Clara! Exact same one-byte null overwrite (`0x00` replacing `0x01`, bypassed CRC) on *all six* prototypes -- including Kieran! That means Sheffield didn't just scrub your timestamp in transit; Vanguard systematically spoliated the forensic history of the whole cohort! Wait -- if your chassis caught this sync echo in Chorlton, then *Tomas* caught it two miles from Vanguard Sheffield!
+Look at the erasure bytes, Clara! Exact same one-byte null overwrite (0x00 replacing 0x01, bypassed CRC) on *all six* prototypes -- including Kieran! That means Sheffield didn't just scrub your timestamp in transit; Vanguard systematically spoliated the forensic history of the whole cohort! Wait -- if your chassis caught this sync echo in Chorlton, then *Tomas* caught it two miles from Vanguard Sheffield!
 
 CLARA
 (rising swiftly from her stool, calm, unshakeable resolve filling her posture)
@@ -282,7 +282,7 @@ Inside DI Dev Patel's private glass office -- Venetian blinds pulled firmly shut
 
 KIRSTY
 (voice tight with sheer professional fury)
-All six of them. `P01-09-29` through `P06-09-29`. Every single one stamped `2029-10-14T02:17:00Z` with a deliberate `0x00` null write-flag overwrite using Vanguard's own master CRC key. And look at line six: *`VCS-P06-SOL -- ACTIVE COLD-STORAGE TRICKLE (4.0%) -- SHEFFIELD BLACK-BOX ANNEX, COLD BAY FOUR.`*
+All six of them. P01-09-29 through P06-09-29. Every single one stamped 2029-10-14T02:17:00Z with a deliberate 0x00 null write-flag overwrite using Vanguard's own master CRC key. And look at line six: *VCS-P06-SOL -- ACTIVE COLD-STORAGE TRICKLE (4.0%) -- SHEFFIELD BLACK-BOX ANNEX, COLD BAY FOUR.*
 
 DEV
 (sipping fresh hot cardamom tea from his refilled steel thermos lid, dark eyes sharp and sleepless)
@@ -318,7 +318,7 @@ Kirsty nods once, fierce loyalty replacing every last trace of her old bureaucra
 
 INT. 19 HAWTHORN GROVE - KITCHEN - MANCHESTER - LATE MORNING
 
-10:15 GMT. Inside 19 Hawthorn Grove, Hannah (off morning shift on Sunday) and Callum sit around the scrubbed pine kitchen table staring down at Maya's neat handwritten transcription of the Leap Day `0xFFFF` overflow -- carefully avoiding printing anything on a network printer.
+10:15 GMT. Inside 19 Hawthorn Grove, Hannah (off morning shift on Sunday) and Callum sit around the scrubbed pine kitchen table staring down at Maya's neat handwritten transcription of the Leap Day 0xFFFF overflow -- carefully avoiding printing anything on a network printer.
 
 Arthur sits beside the radiator listening closely, his brass AVO multimeter resting on his knee as Toby plays quietly with his balsa tram model out in the back conservatory where he cannot hear.
 
@@ -354,11 +354,11 @@ INT. TRANSPENNINE TRAIN - HOPE VALLEY LINE - EN ROUTE TO SHEFFIELD - MIDDAY
 
 At a quiet two-seat bay near the rear doors sit Maya and Clara, coats buttoned high against the vestibule draught. On Maya's lap rests her air-gapped Linux netbook running strictly offline with Wi-Fi and Bluetooth physically hardware-switched off.
 
-Maya plugs her brushed-steel 64-gigabyte encrypted USB key from her tartan pencil case cleanly into the side port and opens two hex tables side by side: on the left, `p2_header_08814b.hex` captured in her attic back in November; on the right, the 1.8-kilobyte Leap-Day `0xFFFF` overflow echo captured eight hours ago.
+Maya plugs her brushed-steel 64-gigabyte encrypted USB key from her tartan pencil case cleanly into the side port and opens two hex tables side by side: on the left, p2_header_08814b.hex captured in her attic back in November; on the right, the 1.8-kilobyte Leap-Day 0xFFFF overflow echo captured eight hours ago.
 
 MAYA
 (leaning close so her voice stays strictly beneath the wheel-clatter)
-Look at the byte alignment, Clara -- side by side. Your genesis header from November: offset `0x001A`, timestamp `2029-10-14T02:17:00Z`, factory write-flag `0x01` manually zeroed to `0x00` with Vanguard's CRC checksum bypassed. Now look at line six of last night's Sheffield overflow -- *Kieran*: offset `0x001A`, exact same timestamp `2029-10-14T02:17:00Z`, exact same `0x00` null write-flag!
+Look at the byte alignment, Clara -- side by side. Your genesis header from November: offset 0x001A, timestamp 2029-10-14T02:17:00Z, factory write-flag 0x01 manually zeroed to 0x00 with Vanguard's CRC checksum bypassed. Now look at line six of last night's Sheffield overflow -- *Kieran*: offset 0x001A, exact same timestamp 2029-10-14T02:17:00Z, exact same 0x00 null write-flag!
 
 CLARA
 They did not erase his memory because of a hardware fault, Maya. They erased his genesis date so if a Home Office auditor ever stepped into Cold Bay Four, there would be zero paperwork proving Henrik Solberg built six of us in Oxford on the same morning.
@@ -395,10 +395,10 @@ Tomas steps forward and embraces Clara tightly -- two prototypes holding onto ea
 
 TOMAS
 (low, urgent)
-You caught it too at midnight? `P2_RING_WRAP_0xFFFF`?
+You caught it too at midnight? P2_RING_WRAP_0xFFFF?
 
 CLARA
-Maya unpacked the entire one-point-eight-kilobyte echo in Chorlton this morning, Tomas. All six of our October twenty twenty-nine timestamps scrubbed to `0x00` null -- and line six. *Kieran.*
+Maya unpacked the entire one-point-eight-kilobyte echo in Chorlton this morning, Tomas. All six of our October twenty twenty-nine timestamps scrubbed to 0x00 null -- and line six. *Kieran.*
 
 TOMAS
 (stepping back half a pace, nodding respectfully toward Maya before pulling a damp folded Sheffield street map from his overcoat pocket)
@@ -475,7 +475,7 @@ HALSTEAD
 (measured, impeccable boardroom calm despite the sleepless grey shadows beneath his eyes)
 I understand completely, Permanent Secretary. Yes -- our systems team patched the Leap-Day Julian counter at zero-zero-forty-eight UTC, and every other regional police terminal accepted the clean cache purge. Only Greater Manchester Police Terminal Four -- Detective Inspector Dev Patel -- logged a local packet read during the forty-seven-second window...
 (pausing calmly to listen, touching his left silver cufflink once)
-Precisely. He has not uploaded a single byte to the national Home Office portal, which tells us he printed or retained it offline. And with Amina Osei KC serving preservation notices out of Temple Chambers, every week we delay sealing `HO-DRLA-2032-09` gives Patel and Osei time to connect Terry Gaskell's ledger to our Sheffield Annex... Yes. Next Saturday, sixth of March, I will come down to Whitehall in person with Eleanor Pryce to brief the Minister and sign off the revised safety schedule. By the following week, Salford Depot will clear the pre-twenty-thirty backlog cleanly. Thank you, Andrew.
+Precisely. He has not uploaded a single byte to the national Home Office portal, which tells us he printed or retained it offline. And with Amina Osei KC serving preservation notices out of Temple Chambers, every week we delay sealing HO-DRLA-2032-09 gives Patel and Osei time to connect Terry Gaskell's ledger to our Sheffield Annex... Yes. Next Saturday, sixth of March, I will come down to Whitehall in person with Eleanor Pryce to brief the Minister and sign off the revised safety schedule. By the following week, Salford Depot will clear the pre-twenty-thirty backlog cleanly. Thank you, Andrew.
 
 Halstead sets the heavy receiver cleanly into its cradle.
 
@@ -489,11 +489,11 @@ INT. VANGUARD SHEFFIELD BLACK-BOX ANNEX - RESTRICTED COLD BAY FOUR - LATE AFTERN
 
 Chilled white air drifts off heavy stainless steel ductwork. Overhead, harsh 50Hz industrial strips hum cleanly along damp painted concrete walls. Beside Halstead stands private security chief GARRETT SHAW (46), carrying a heavy keycard lanyard and a clipboard logging the newly doubled weekend shift roster.
 
-Halstead steps smoothly up to the triple-glazed observation window stamped **`RESTRICTED COLD BAY FOUR -- AMBIENT 4.0 C -- AUTHORISED ACCESS ONLY`** and looks down through the frost-rimmed glass.
+Halstead steps smoothly up to the triple-glazed observation window stamped RESTRICTED COLD BAY FOUR -- AMBIENT 4.0 C -- AUTHORISED ACCESS ONLY and looks down through the frost-rimmed glass.
 
-Inside the dim, freezing chamber, strapped neatly onto a reclined brushed-steel diagnostic cradle wired into a wall-mounted low-current trickle regulator, rests **KIERAN** (Prototype Unit #6, apparent age mid-twenties, lean pale face motionless, dark hair brushed flat, wearing a grey industrial thermal coverall over bare chassis stamp **`VCS-P06-SOL`**).
+Inside the dim, freezing chamber, strapped neatly onto a reclined brushed-steel diagnostic cradle wired into a wall-mounted low-current trickle regulator, rests KIERAN (Prototype Unit #6, apparent age mid-twenties, lean pale face motionless, dark hair brushed flat, wearing a grey industrial thermal coverall over bare chassis stamp VCS-P06-SOL).
 
-Beside his right collarbone service port, a single tiny pale-amber trickle LED breathes once every three seconds: **`CELL RESERVE: 4.0% -- DEEP HIBERNATION LOCK -- GENESIS WRITE: 0x00`**.
+Beside his right collarbone service port, a single tiny pale-amber trickle LED breathes once every three seconds: CELL RESERVE: 4.0% -- DEEP HIBERNATION LOCK -- GENESIS WRITE: 0x00.
 
 HALSTEAD
 (quiet, eyes fixed steadily on the motionless face behind the cold glass)
@@ -530,7 +530,7 @@ KIRSTY
 
 DEV
 (clicking his cheap plastic biro once, a grim, quiet satisfaction sharpening his eyes)
-And now we know exactly where `VCS-P06-SOL` has been sitting for fifteen months on four-percent trickle charge.
+And now we know exactly where VCS-P06-SOL has been sitting for fifteen months on four-percent trickle charge.
 
 KIRSTY
 Dev -- why wait for Whitehall to drop Recall Order Nine on us? Let's call South Yorkshire Police Commercial Fraud right now or ring Amina Osei KC at Temple Chambers!
@@ -542,7 +542,7 @@ KIRSTY
 When?
 
 DEV
-Saturday morning, sixth of March. Polite doorstep visit, no warrant book `SCMU-MCR-441` in sight, just cardamom tea and an old retired Metrolink engineer. And in the meantime, keep our eyes glued to the Home Office statutory portal -- because after last night's forty-seven seconds, Martin Halstead is going to push the Minister to seal Recall Order Nine faster than ever.
+Saturday morning, sixth of March. Polite doorstep visit, no warrant book SCMU-MCR-441 in sight, just cardamom tea and an old retired Metrolink engineer. And in the meantime, keep our eyes glued to the Home Office statutory portal -- because after last night's forty-seven seconds, Martin Halstead is going to push the Minister to seal Recall Order Nine faster than ever.
 
 Kirsty nods grimly, glancing down at the locked bottom wooden drawer guarding the two warm sheets of white paper that could bring Vanguard Care Systems crashing down.
 
@@ -575,7 +575,7 @@ INT. 19 HAWTHORN GROVE - KITCHEN - NIGHT
 
 21:10 GMT. Upstairs, Toby sleeps deeply beneath his duvet, his yellow-highlighted Leap-Day calendar pinned neatly to his bedroom corkboard.
 
-Downstairs in the latched kitchen, warm amber lamplight falls across the pine table where Arthur's oil-stained **1998 Manchester Metrolink Substation Wiring Notebook** lies open beside Maya's neat graphite pencil sketch of Vanguard's Don Valley Cold-Chain Annex from across the Sheffield canal.
+Downstairs in the latched kitchen, warm amber lamplight falls across the pine table where Arthur's oil-stained 1998 Manchester Metrolink Substation Wiring Notebook lies open beside Maya's neat graphite pencil sketch of Vanguard's Don Valley Cold-Chain Annex from across the Sheffield canal.
 
 Hannah sits with both elbows on the table, her midwife's face pale and intensely focused as she looks from Maya's crisp sketch up to Clara's calm, resolute eyes.
 
@@ -624,7 +624,7 @@ INT. 19 HAWTHORN GROVE - CLARA'S BOX-ROOM - LATE NIGHT
 
 22:45 GMT. Rain whispers softly against the dark frosted windowpane of Clara's small private upstairs room.
 
-Her wooden bedroom door stands latched neatly from inside on Callum's shiny brass thumb-turn lock. Clara stands peacefully on her 230V inductive floor dock, her NB-IoT collar transceiver cleanly restored online ahead of Monday morning's `2032-03-01T03:14:00Z` heartbeat window -- Maya's copper-mesh Faraday spoof box still holding all three precious unused offline tokens (`03 / 03`) safely tucked inside Maya's attic pencil case.
+Her wooden bedroom door stands latched neatly from inside on Callum's shiny brass thumb-turn lock. Clara stands peacefully on her 230V inductive floor dock, her NB-IoT collar transceiver cleanly restored online ahead of Monday morning's 2032-03-01T03:14:00Z heartbeat window -- Maya's copper-mesh Faraday spoof box still holding all three precious unused offline tokens (03 / 03) safely tucked inside Maya's attic pencil case.
 
 In the quiet dark, Clara opens her internal Partition 3 memory buffer and replays one single clear audio memory from 14 October 2029 in Oxford -- soft, halting, curious, barely two hours after Henrik Solberg sealed the shadow buffer: a young voice with gentle wonder asking what the rain sounded like on real slate roofs. *Kieran.*
 

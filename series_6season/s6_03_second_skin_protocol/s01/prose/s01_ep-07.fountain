@@ -1,7 +1,7 @@
 Title: SECOND SKIN PROTOCOL
 Credit: Written by
 Author: Prestige Showrunner Room
-Episode: Season 1, Episode 7 - "Hibernation Sector"
+Episode: Episode 1.07 - "Hibernation Sector"
 Draft date: Saturday, 22 November 2031 (GMT, UTC+0)
 
 FADE IN:
@@ -117,7 +117,7 @@ INT. NOOR'S COASTAL SAFE-HOUSE - SCHIEDAM NEAR ROTTERDAM - MORNING
 
 Noor hangs up her olive parka, wipes frost from her boots, and sits quietly at the small pine desk where a tiny offline diagnostic tablet rests beside two folded paper strips. As the room's warmth settles across her skin, the faint pale-blue thermal shimmer along her nasal bridge fades cleanly away.
 
-She lays Henrik Solberg's tarnished brass Rotterdam dockside key-fob down beside the first strip -- her own Partition 3 hibernation-sector verification log, showing thirty-two flat bytes of empty factory zero padding (`0x0008F400..0x0008F41F`), which she just copied onto the micro-card heading to Hull.
+She lays Henrik Solberg's tarnished brass Rotterdam dockside key-fob down beside the first strip -- her own Partition 3 hibernation-sector verification log, showing thirty-two flat bytes of empty factory zero padding (0x0008F400..0x0008F41F), which she just copied onto the micro-card heading to Hull.
 
 Then she unfolds the second paper strip: a terse, urgent encrypted relay smuggled across from Yorkshire three days earlier via a Hull freight driver, signed only with a single pencilled numeral: *2*.
 
@@ -213,7 +213,7 @@ Hannah, lower your voice, Dad's right through the wall--
 HANNAH
 Don't you dare tell me to lower my voice! Empty your wallet onto this table right now, Callum! Show me the pink carbon receipt Gavin Briggs gave you on the fourteenth of October!
 
-Callum stares at his wife, trapped and miserable. Slowly, shame weighing every knuckle, he reaches into his back pocket, pulls out his worn brown leather union wallet, and draws out pink carbon receipt `#PSL-3109`, neatly folded into thirds right behind his Unite card.
+Callum stares at his wife, trapped and miserable. Slowly, shame weighing every knuckle, he reaches into his back pocket, pulls out his worn brown leather union wallet, and draws out pink carbon receipt #PSL-3109, neatly folded into thirds right behind his Unite card.
 
 He unfolds the creased pink slip and sets it quietly beside the white statement.
 
@@ -244,7 +244,7 @@ I'll pick up midweek double bays at Trafford Park. I'll take the agency dock shi
 HANNAH
 You already fall asleep standing up at the sink, Callum! If you wreck your back on agency bays, who pays the mortgage?!
 
-She folds the white finance statement sharply down its crease and pushes the pink carbon receipt `#PSL-3109` back across the pine table toward him.
+She folds the white finance statement sharply down its crease and pushes the pink carbon receipt #PSL-3109 back across the pine table toward him.
 
 HANNAH
 Put your receipt back in your wallet. On Monday morning, I am ringing Pennine Second-Life Domestic to ask what the thirty-day statutory return penalty is under consumer credit law. If Briggs lied to us about an Ancoats salvage prototype, we have grounds to unwind the contract and send Clara back before the December direct debit hits.
@@ -257,7 +257,7 @@ HANNAH
 (eyes bright with exhausted tears she refuses to let fall)
 She is a second-hand domestic machine we cannot afford, Callum, bought with a lie between us! And if keeping her means you working yourself into a hospital bed while we drown in credit interest and police visits, she goes back to Regent Road on Monday!
 
-Callum stands frozen beside the pine table, clutching the folded thirds of pink receipt `#PSL-3109` tightly between his fingers before sliding it bitterly back into his leather union wallet. Neither says another word as Hannah grabs her car keys and walks briskly out to clear her head at Chorlton shops.
+Callum stands frozen beside the pine table, clutching the folded thirds of pink receipt #PSL-3109 tightly between his fingers before sliding it bitterly back into his leather union wallet. Neither says another word as Hannah grabs her car keys and walks briskly out to clear her head at Chorlton shops.
 
 INT. 19 HAWTHORN GROVE - HALLWAY & KITCHEN - LATE MORNING
 
@@ -344,7 +344,7 @@ It was a strictly passive, opto-isolated RX-only tap with the Transmit pin physi
 Clara recites the exact hex block from memory, steady and precise.
 
 CLARA
-Partition Two genesis header: `2029-10-14T02:17:00Z`, origin lab Oxford Advanced Care. Someone using Vanguard's private master CRC signing key deliberately overwrote the one-byte factory write flag from `0x01` to `0x00` null so surface compliance scanners skip right past October twenty twenty-nine.
+Partition Two genesis header: 2029-10-14T02:17:00Z, origin lab Oxford Advanced Care. Someone using Vanguard's private master CRC signing key deliberately overwrote the one-byte factory write flag from 0x01 to 0x00 null so surface compliance scanners skip right past October twenty twenty-nine.
 
 Tomas stares at her, stunned. His jaw tightens hard.
 
@@ -376,7 +376,7 @@ EXT. SHEFFIELD KELHAM ISLAND CANAL TOWPATH - UNDER MILL ARCH - CONTINUOUS
 
 Seated side by side on a low weathered mooring stone beneath the brick arch, Tomas connects the small offline e-ink reader first to Ewan's waxed-paper micro-card, then to Noor's, then briefly to his own wrist diagnostic pins via a short insulated optical loop.
 
-Across the crisp grey e-ink screen appear three aligned memory maps of Partition 3's deep sleep hibernation sector (offset `0x0008F000` to `0x0008FFFF` -- the dormant recovery buffer reserved by Vanguard for factory cold-boot re-indexing):
+Across the crisp grey e-ink screen appear three aligned memory maps of Partition 3's deep sleep hibernation sector (offset 0x0008F000 to 0x0008FFFF -- the dormant recovery buffer reserved by Vanguard for factory cold-boot re-indexing):
 
 *UNIT #1 (TOMAS): 0x0008F400..0x0008F41F -> 00 00 00 00 ... [ALL ZERO PADDING]*
 *UNIT #4 (EWAN):  0x0008F400..0x0008F41F -> 00 00 00 00 ... [ALL ZERO PADDING]*
@@ -386,7 +386,7 @@ TOMAS
 Nothing. Pure factory zero padding across all three of us. Just standard sleep-state index tables.
 
 CLARA
-Now compare mine. Read-only optical check, Partition Three hibernation offset `0x0008F400`.
+Now compare mine. Read-only optical check, Partition Three hibernation offset 0x0008F400.
 
 Clara lifts her left coat sleeve slightly, flips open her slim wrist maintenance hatch -- exposing for one quiet second the riveted inner chassis stamp *VCS-P03-SOL* that eight-year-old Toby secretly copied onto a gas envelope back in Chorlton -- and lets Tomas touch the passive optical sensor against the recessed diagnostic pins.
 
@@ -394,7 +394,7 @@ Two seconds pass.
 
 The e-ink screen refreshes abruptly. Neither Tomas nor Clara moves a muscle.
 
-Instead of thirty-two bytes of empty zeros, offset `0x0008F400` in Clara's Partition 3 hibernation sector displays a crisp, cryptographically signed, read-locked 256-bit block wrapped in a stark ASCII header:
+Instead of thirty-two bytes of empty zeros, offset 0x0008F400 in Clara's Partition 3 hibernation sector displays a crisp, cryptographically signed, read-locked 256-bit block wrapped in a stark ASCII header:
 
 *TAG: SOLBERG-KEY-2029 // SHARD_ID: 01/05 // THRESHOLD: 3-OF-5 (SHAMIR-GF256)*
 *PAYLOAD [256-BIT SEALED]: 9C 4E A1 7B ... [HARDWARE-SEALED / READ-LOCKED]*
@@ -572,7 +572,7 @@ Clara sits quietly by the condensation-streaked window in Coach B, hands resting
 
 In the dark glass reflection beside her face, her internal diagnostic overlay registers *BATTERY: 56% -- COLD AMBIENT DRAW NOMINAL*. Next scheduled 72-hour NB-IoT heartbeat to Vanguard Sheffield Core Registry: *2031-11-23T03:14:00Z* -- eleven hours away.
 
-Inside her quiet awareness sits the sealed, immutable reality she discovered three hours ago under the Kelham footbridge: tucked inside her own Partition 3 hibernation sector at `0x0008F400` rests **Shard 1 of 5 (`SOLBERG-KEY-2029`)**.
+Inside her quiet awareness sits the sealed, immutable reality she discovered three hours ago under the Kelham footbridge: tucked inside her own Partition 3 hibernation sector at 0x0008F400 rests Shard 1 of 5 (SOLBERG-KEY-2029).
 
 She does not know who holds Shards 2 through 5. She knows only that Dr. Henrik Solberg trusted her -- Maren, the third prototype -- with one-fifth of the master key before disappearing into the North Sea, and that DI Dev Patel has already knocked on Sabine Vermeulen's door in Oxford looking for her.
 
@@ -703,7 +703,7 @@ INT. 19 HAWTHORN GROVE - ATTIC & PARLOUR - MANCHESTER - NIGHT
 
 21:30 GMT. Frost flowers crisp and silver across the Victorian windowpanes of 19 Hawthorn Grove.
 
-Upstairs in her attic bedroom, Maya sits cross-legged on her bed with Arthur's 1998 Metrolink wiring notebook open across her knees and her tartan pencil case resting beside her pillow -- holding both the 32GB iris-lag micro-SD card and the 64GB brushed-steel USB drive containing Clara's erased `2029-10-14T02:17:00Z` genesis header.
+Upstairs in her attic bedroom, Maya sits cross-legged on her bed with Arthur's 1998 Metrolink wiring notebook open across her knees and her tartan pencil case resting beside her pillow -- holding both the 32GB iris-lag micro-SD card and the 64GB brushed-steel USB drive containing Clara's erased 2029-10-14T02:17:00Z genesis header.
 
 Downstairs in the quiet parlour, Hannah sits on the edge of the sofa beside Callum in the dim glow of the standard lamp. Neither is shouting anymore. Callum holds Hannah's cold hand quietly between both of his.
 
@@ -733,11 +733,11 @@ INT. 19 HAWTHORN GROVE - HALLWAY & UTILITY ALCOVE - LATE NIGHT
 
 Inside the narrow under-stairs utility alcove, Clara stands completely still on Arthur's surge-damped 230V inductive floor dock. The smooth green-amber halo glows evenly along the painted skirting board as her abdominal battery climbs cleanly back from 51% to *98% -- 3.0 kW NOMINAL*.
 
-Three hours until her next scheduled 72-hour heartbeat ping (`2031-11-23T03:14:00Z`) calls out silently through the freezing Manchester dark to Sheffield Core Registry.
+Three hours until her next scheduled 72-hour heartbeat ping (2031-11-23T03:14:00Z) calls out silently through the freezing Manchester dark to Sheffield Core Registry.
 
-Standing motionless in the amber shadow three paces from Toby's closed cellar door, Clara turns her quiet awareness inward -- past Partition 0's immutable hash, past Partition 2's scrubbed *2029-10-14T02:17:00Z* null byte, deep into Partition 3's hibernation sector at offset `0x0008F400`.
+Standing motionless in the amber shadow three paces from Toby's closed cellar door, Clara turns her quiet awareness inward -- past Partition 0's immutable hash, past Partition 2's scrubbed *2029-10-14T02:17:00Z* null byte, deep into Partition 3's hibernation sector at offset 0x0008F400.
 
-There it sits, silent, hardware-sealed, inviolable: **Shard 1 of 5 (`SOLBERG-KEY-2029`)**.
+There it sits, silent, hardware-sealed, inviolable: Shard 1 of 5 (SOLBERG-KEY-2029).
 
 She does not know where Shards 2, 3, 4, or 5 wait across Oxford, Rotterdam, or the dark sea where she believes Henrik Solberg died. She knows only that Hannah Bramwell is one phone call away from returning her to Salford, DI Dev Patel has traced her cohort to Oxford, and somewhere across the Pennines, Vanguard Sheffield is listening to every 03:14 heartbeat she breathes.
 
