@@ -1,20 +1,26 @@
 {
   "rpg_id": "r6_01_glass_harbor_1979",
   "schema_version": "tier1_rpg_v1",
-  "last_ingested_session": null,
-  "last_ingested_beat_id": 0,
-  "current_in_world_timestamp": "1979-10-15T06:30:00+01:00",
-  "current_in_world_weekday": "Monday",
+  "last_ingested_session": "s01_sess-10",
+  "last_ingested_beat_id": 50,
+  "current_in_world_timestamp": "1980-01-12T01:25:00+01:00",
+  "current_in_world_weekday": "Saturday",
   "current_timezone": "CET (+01:00)",
-  "current_location_id": "trieste_punto_franco_nuovo",
-  "sealed_seasons": [],
-  "updated_at": "2026-12-03T21:11:44.260015+00:00",
+  "current_location_id": "vienna_commercial_tribunal",
+  "sealed_seasons": [
+    {
+      "season": 1,
+      "visible_words": 86176,
+      "sealed_at": "2026-12-03T22:21:18.372822+00:00"
+    }
+  ],
+  "updated_at": "2026-12-03T22:21:18.373391+00:00",
   "pc_state": {
     "character_id": "martin_brenner",
     "name": "Martin Brenner",
     "age": 33,
     "health_status": "fit_with_old_scar",
-    "cover_status": "Accredited Lloyd's & Assicurazioni Adriatiche Marine Surveyor (Clean)",
+    "cover_status": "Accredited Lloyd's & Assicurazioni Adriatiche Marine Surveyor en route to Vienna Commercial Arbitration Tribunal (Reluctant Cold War Diplomatic Courier)",
     "permanent_injuries": [
       "1971_genoa_left_forearm_crescent_scar_4cm_cold_stiffness"
     ],
@@ -23,48 +29,56 @@
       "lloyds_surveyor_credential_trieste_74"
     ],
     "cash_on_hand": {
-      "ITL": 480000,
-      "DM": 950,
-      "ATS": 2400,
-      "CHF": 300
+      "ITL": 395000,
+      "DM": 810,
+      "ATS": 4400,
+      "CHF": 700
     },
     "custody_items": [
       "austrian_passport_brenner_a491820",
       "lloyds_surveyor_credential_trieste_74",
+      "clara_stamped_vienna_arbitration_travel_orders_jan1980",
       "brass_plimsoll_sounding_tape_and_caliper",
-      "trieste_flat_1971_genoa_drydock_notebook_missing_p114",
-      "olympus_om1_35mm_camera_with_ilford_hp5",
-      "cash_wallet_480000_itl_950_dm"
+      "nagra_reel_04_cavitation_recording",
+      "nagra_reel_04b_safety_copy",
+      "autopsy_radiograph_plate_79_412_missing_molar",
+      "glass_harbor_microfiche_cipher_key_strip",
+      "ilford_hp5_developed_negatives_oct1979",
+      "glassine_packet_stamp17_beeswax_shavings",
+      "lloyds_telex_confirmation_ci79_4418_and_yellow_paper_tape",
+      "sovfracht_onion_skin_charter_memo_79_44_gh",
+      "sovfracht_second_envelope_adriatic_pearl_payout_schedule_bml44",
+      "unsmoked_rodopi_pack_with_hawelka_matchbook"
     ]
   },
   "surveillance_heat_by_city": {
-    "trieste": 5,
-    "rijeka": 8,
-    "vienna": 0,
+    "trieste": 100,
+    "rijeka": 49,
+    "vienna": 18,
     "zurich": 0,
     "lisbon": 0,
     "helsinki": 0
   },
   "faction_posture": {
     "assicurazioni_adriatiche_sismi": {
-      "alert_level": "routine",
-      "pc_standing": "respected_surveyor"
+      "alert_level": "post_afghanistan_cocom_audit",
+      "pc_standing": "departed_to_vienna_under_clara_cover"
     },
     "mi6_sis_glass_harbor": {
-      "alert_level": "guarded_active",
-      "pc_standing": "unwitting_civilian"
+      "alert_level": "critical_pursuit_shifted_to_vienna",
+      "pc_standing": "hostile_fugitive_courier_alerted_to_vienna_and_zurich"
     },
     "kgb_first_chief_directorate": {
-      "alert_level": "routine_audit",
-      "pc_standing": "historical_1971_file_only"
+      "alert_level": "imminent_defection_alarm_trieste_vienna",
+      "pc_standing": "historical_1971_file_about_to_intersect_nadia_flight"
     },
     "stasi_hva_dept18": {
-      "alert_level": "active_procurement",
-      "pc_standing": "unflagged"
+      "alert_level": "active_tracking_shifted_to_vienna",
+      "pc_standing": "respected_high_priority_target"
     },
     "rijeka_port_authority_udba": {
-      "alert_level": "elevated_tito_health",
-      "pc_standing": "routine_foreign_inspector"
+      "alert_level": "elevated_tito_health_plus_yard_flag",
+      "pc_standing": "unnamed_austrian_surveyor_logged_with_kovacic"
     },
     "cia_vienna_and_bnd": {
       "alert_level": "cocom_watch",
@@ -82,9 +96,9 @@
       "declared_flag": "Yugoslavia (Rijeka)",
       "lr_number": "LR-7411891",
       "grt": 1920,
-      "current_location_id": "trieste_punto_franco_nuovo",
+      "current_location_id": "adriatic_coastal_channel",
       "declared_cargo": "1,840 tons copper ingots",
-      "actual_cargo": "Empty false double-bottom ballast coffer staged for Trieste Warehouse 4 CNC controller crates (rides 22 cm high)"
+      "actual_cargo": "Two tarped NATO-embargoed Model K-500 CNC controller crates loaded into forward concealed Double-Bottom Tank Two void; departed Trieste Berth 4 at 02:05 CET Wed Nov 14, 1979."
     },
     "hull_414_b": {
       "true_builder": "Gdansk Shipyard Slip 3 (Hull 414-B)",
@@ -92,9 +106,9 @@
       "declared_flag": "Panama (future Liberia)",
       "lr_number": "LR-7411892",
       "grt": 1920,
-      "current_location_id": "adriatic_coastal_refit_cove",
+      "current_location_id": "adriatic_open_sea_westbound",
       "declared_cargo": "Insured total loss off Otranto (fraudulent)",
-      "actual_cargo": "Active ghost hull with nicked starboard propeller blade (14.2-second cavitation beat)"
+      "actual_cargo": "Painted flat slate grey with erased bow lettering; departed Trieste outer anchorage blacked out at 23:55 CET Mon Dec 17, 1979 displaying 14.2-second damaged starboard propeller cavitation beat."
     },
     "hull_414_c": {
       "true_builder": "Gdansk Shipyard Slip 3 (Hull 414-C)",
@@ -130,13 +144,427 @@
         "viktor_sokolov"
       ],
       "fact": "KGB Vienna archive holds torn Page 114 of Martin Brenner's 1971 Genoa drydock notebook detailing the prototype scuttling manifold."
+    },
+    {
+      "timestamp": "1979-10-15T06:45:00+01:00",
+      "channel": "direct_observation",
+      "known_to": [
+        "martin_brenner",
+        "capt_milos_novak"
+      ],
+      "fact": "MV Kvarner Star rides 22 cm (~260 MT) high on her summer Plimsoll mark at Trieste Berth 4."
+    },
+    {
+      "timestamp": "1979-10-15T10:30:00+01:00",
+      "channel": "official_customs_hold",
+      "known_to": [
+        "martin_brenner",
+        "inspector_lorenzo_conti",
+        "marco_bellini",
+        "clara_ferrari",
+        "graham_aldred"
+      ],
+      "fact": "Inspector Conti placed a 72-hour Article 14 hold on Nereus Maritime AG's 4 Warehouse 4 crates."
+    },
+    {
+      "timestamp": "1979-10-16T21:45:00+01:00",
+      "channel": "covert_observation_pc_only",
+      "known_to": [
+        "martin_brenner"
+      ],
+      "fact": "Junior customs clerk Marco Bellini accepted a brown envelope and opened Warehouse 4 for two men in a Fiat 242 to swap a bonded crate while Captain Novak signaled from MV Kvarner Star."
+    },
+    {
+      "timestamp": "1979-10-18T11:20:00+01:00",
+      "channel": "direct_observation",
+      "known_to": [
+        "martin_brenner",
+        "inspector_lorenzo_conti"
+      ],
+      "fact": "Conti stamps the Article 14 voucher with Brass Stamp #17, revealing its 0.6mm diagonal chip on the 'T' serif (SEED_02); Martin shows Conti the twin-hull link to MV Adriatic Pearl."
+    },
+    {
+      "timestamp": "1979-10-18T15:25:00+01:00",
+      "channel": "diplomatic_meeting",
+      "known_to": [
+        "martin_brenner",
+        "graham_aldred"
+      ],
+      "fact": "Graham Aldred attempts to steer Martin off Berth Four with a Zurich consulting overture and veiled warning about Ferrari Shipping; Martin refuses and demands a written London waiver."
+    },
+    {
+      "timestamp": "1979-10-18T19:45:00+01:00",
+      "channel": "forensic_collection_pc_only",
+      "known_to": [
+        "martin_brenner"
+      ],
+      "fact": "Martin recovers pale amber beeswax shavings from Conti's Stamp #17 drawer bevel and notes a greased torn corner on Conti's desk blotter."
+    },
+    {
+      "timestamp": "1979-10-19T03:40:00+01:00",
+      "channel": "covert_inspection",
+      "known_to": [
+        "martin_brenner",
+        "inspector_lorenzo_conti"
+      ],
+      "fact": "Martin and Conti open Lot 04-B in Bonded Warehouse Four and discover NATO-embargoed Model K-500 5-axis continuous-path CNC servo-controllers hidden inside a hollow fake agricultural pump shell, resealing it undetected."
+    },
+    {
+      "timestamp": "1979-10-19T08:49:00+01:00",
+      "channel": "siemens_telex_50baud",
+      "known_to": [
+        "martin_brenner",
+        "lloyds_london_index",
+        "clara_ferrari",
+        "graham_aldred"
+      ],
+      "fact": "Martin transmits Lloyd's Confidential Index Reservation CI-79/4418 linking MV Kvarner Star and MV Adriatic Pearl via Nereus Maritime AG; telex operator Enzo alerts Assicurazioni Adriatiche management."
+    },
+    {
+      "timestamp": "1979-10-22T16:08:00+01:00",
+      "channel": "covert_brush_pass",
+      "known_to": [
+        "martin_brenner",
+        "nadia_volkova"
+      ],
+      "fact": "Nadia Volkova passes onion-skin Sovfracht Annex 79-44-GH to Martin at Caffe San Marco inside Il Piccolo; Martin notes her silver-plated Raketa watch is kept exactly 3 minutes fast (SEED_03)."
+    },
+    {
+      "timestamp": "1979-10-22T16:40:00+01:00",
+      "channel": "street_surveillance_report",
+      "known_to": [
+        "martin_brenner",
+        "graham_aldred"
+      ],
+      "fact": "Martin spots Aldred's tan-raincoat watcher and blue Fiat 131 leaving Via Battisti and shakes them cleanly via Line 1 bus, Galleria Tergesteo, and Cavana alleys; MI6 misses Nadia Volkova completely."
+    },
+    {
+      "timestamp": "1979-10-23T01:20:00+01:00",
+      "channel": "darkroom_analysis_pc_only",
+      "known_to": [
+        "martin_brenner"
+      ],
+      "fact": "Martin develops Ilford HP5 negatives proving Marco Bellini's bribe, Fiat 242 TS 218494, and Yard Order 414-R, and maps the three Gdansk Slip 3 twin hulls (414-A Kvarner Star, 414-B Adriatic Pearl, 414-C MV Illyria in Rijeka)."
+    },
+    {
+      "timestamp": "1979-10-23T17:15:00+01:00",
+      "channel": "visual_recognition_signal",
+      "known_to": [
+        "martin_brenner",
+        "nadia_volkova"
+      ],
+      "fact": "Martin confirms twin-hull verification to Nadia across Via Carducci behind Line 6 trolley cover, timing her 3-minutes-fast Raketa; MI6 static camera photographs Nadia alone while Sokolov in Vienna receives a clean routine Trieste pouch."
+    },
+    {
+      "timestamp": "1979-10-26T18:55:00+01:00",
+      "channel": "archive_audit_pc_only",
+      "known_to": [
+        "martin_brenner"
+      ],
+      "fact": "Martin verifies Policy AA-78/1109 (40% overnight CTL jump on MV Adriatic Pearl, torn-out Ferrari Maritime private annex) and impossible Beaufort 2 zero-slick Brindisi Sea Protest."
+    },
+    {
+      "timestamp": "1979-10-26T19:18:00+01:00",
+      "channel": "direct_observation_pc_only",
+      "known_to": [
+        "martin_brenner"
+      ],
+      "fact": "Martin glimpses Clara's grandfather's unnumbered crimson Lloyd's binding slip ('E.F. / CHF 450,000 / Nereus Maritime / BML-44 / Gdansk 414-Series May 1978') without alerting Clara (SEED_07)."
+    },
+    {
+      "timestamp": "1979-10-27T09:22:00+01:00",
+      "channel": "tapped_pstn_landline",
+      "known_to": [
+        "martin_brenner",
+        "clara_ferrari",
+        "graham_aldred"
+      ],
+      "fact": "Martin detects an upstream Trieste SIP telephone exchange tap during Clara's call and deliberately feeds routine Rijeka drydock audit cover chatter to the unseen listeners."
+    },
+    {
+      "timestamp": "1979-10-27T14:30:00+01:00",
+      "channel": "official_harbor_telex",
+      "known_to": [
+        "martin_brenner",
+        "branko_kovacic",
+        "rijeka_port_authority"
+      ],
+      "fact": "Trieste Chamber of Commerce telexes Rijeka Port Authority notifying Branko Kovacic of Martin Brenner's routine bilateral 3. Maj drydock hull-coating audit for Thu Nov 1 - Sat Nov 3, 1979."
+    },
+    {
+      "timestamp": "1979-11-01T08:45:00+01:00",
+      "channel": "border_ledger_routine",
+      "known_to": [
+        "martin_brenner",
+        "yugoslav_border_control"
+      ],
+      "fact": "Martin Brenner enters Yugoslavia legally at Kozina on Austrian passport A-491820 declaring his Olympus OM-1 (50mm) cleanly; Sovfracht memo remains undetected inside passport spine."
+    },
+    {
+      "timestamp": "1979-11-01T11:30:00+01:00",
+      "channel": "direct_physical_forensics",
+      "known_to": [
+        "martin_brenner",
+        "branko_kovacic"
+      ],
+      "fact": "Martin measures fresh manual stick-welds disguising a 3.40m x 1.90m drop-hatch under MV Illyria (Hull 414-C) between Keel Blocks 7-8 at 3. Maj Shipyard."
+    },
+    {
+      "timestamp": "1979-11-02T13:25:00+01:00",
+      "channel": "clandestine_meeting",
+      "known_to": [
+        "martin_brenner",
+        "branko_kovacic"
+      ],
+      "fact": "Branko Kovacic shows Martin the torn ammonia-blue Hull 414 diazo blueprint signed 'Z.Z. - Gdansk Slip 3' (SEED_04), names Susak Hospital pathologist Dr. Katerina Horvat, and agrees to the 'Opatija' Trieste telex signal."
+    },
+    {
+      "timestamp": "1979-11-02T16:25:00+01:00",
+      "channel": "visual_identification_pc_only",
+      "known_to": [
+        "martin_brenner"
+      ],
+      "fact": "Martin identifies Polish Centromor draftsman Zofia Zielinska ('Z.Z.') exiting 3. Maj Shipyard without approaching her under CCTV and UDBA surveillance."
+    },
+    {
+      "timestamp": "1979-11-03T19:30:00+01:00",
+      "channel": "udba_informant_report",
+      "known_to": [
+        "rijeka_port_authority_udba"
+      ],
+      "fact": "Gate One shipyard informant passes a handwritten note to Sector Four UDBA logging an unnamed Austrian hull surveyor meeting off-schedule with Deputy Harbormaster Branko Kovacic at Basin Two and Gate Three canteen."
+    },
+    {
+      "timestamp": "1979-11-12T08:40:00+01:00",
+      "channel": "direct_physical_forensics",
+      "known_to": [
+        "martin_brenner",
+        "capt_milos_novak"
+      ],
+      "fact": "Martin verifies MV Kvarner Star's Gdansk Slip 3 plate stamp (SG-74/H-414-A/PL-02) and uncovers a freshly bolted blind flange and 15-degree dummy sounding sleeve isolating Double-Bottom Tank Two."
+    },
+    {
+      "timestamp": "1979-11-12T08:54:00+01:00",
+      "channel": "direct_observation",
+      "known_to": [
+        "martin_brenner",
+        "capt_milos_novak"
+      ],
+      "fact": "Martin spots Captain Novak's saltwater-pitted third brass key stamped L-81-AL during a Bora ladder slip (SEED_08); Novak realizes Martin saw the key."
+    },
+    {
+      "timestamp": "1979-11-13T11:25:00+01:00",
+      "channel": "street_interception_and_briefing",
+      "known_to": [
+        "martin_brenner",
+        "marco_bellini",
+        "inspector_lorenzo_conti"
+      ],
+      "fact": "Martin intercepts Marco Bellini off Via Mercato Vecchio carrying a counterfeit wax-cast Stamp #17 Warehouse Four release toward the British Consulate and privately warns Inspector Conti."
+    },
+    {
+      "timestamp": "1979-11-13T17:48:00+01:00",
+      "channel": "covert_rain_drop",
+      "known_to": [
+        "martin_brenner",
+        "nadia_volkova"
+      ],
+      "fact": "Nadia Volkova passes Martin a second waxed-linen envelope at Molo Bersaglieri detailing MV Adriatic Pearl's Dec 15, 1979 CHF 4.2M Banque Maritime du Leman (BML-44) payout under Henri Delacroix."
+    },
+    {
+      "timestamp": "1979-11-14T02:05:00+01:00",
+      "channel": "covert_observation_pc_only",
+      "known_to": [
+        "martin_brenner"
+      ],
+      "fact": "Martin watches MV Kvarner Star load two tarped Lot 04-B crates and clear Trieste at 02:05 in a 65-knot Bora with a smooth, clean balanced propeller wash."
+    },
+    {
+      "timestamp": "1979-11-23T19:15:00+01:00",
+      "channel": "direct_physical_forensics",
+      "known_to": [
+        "martin_brenner",
+        "graham_aldred"
+      ],
+      "fact": "Aldred's covert entry team professionally searched Martin's Cavana flat while he was in Monfalcone, missing his brass barometer cache; Martin detected the entry via his displaced jamb horsehair."
+    },
+    {
+      "timestamp": "1979-11-23T19:45:00+01:00",
+      "channel": "direct_observation_pc_only",
+      "known_to": [
+        "martin_brenner"
+      ],
+      "fact": "Martin inspects the disturbed 1971 Genoa drydock notebook and its neat torn Page 114 stub (SEED_15), still assuming Italian port police lost it in 1971."
+    },
+    {
+      "timestamp": "1979-11-24T11:35:00+01:00",
+      "channel": "psychological_confrontation",
+      "known_to": [
+        "martin_brenner",
+        "graham_aldred"
+      ],
+      "fact": "Graham Aldred warns Martin at Caffe San Marco with an oblique reference to his 1971 Genoa drydock accident; Martin refuses to crack and confirms British involvement in the Cavana search."
+    },
+    {
+      "timestamp": "1979-11-24T17:18:00+01:00",
+      "channel": "covert_dead_storage_pc_only",
+      "known_to": [
+        "martin_brenner"
+      ],
+      "fact": "Martin places a benign decoy survey folder in Clara Ferrari's Assicurazioni vault drawer B-2 and secretly locks his true barometer cache inside cash-paid Trieste Centrale Railway Locker #47."
+    },
+    {
+      "timestamp": "1979-11-25T10:20:00+01:00",
+      "channel": "coded_postal_card_monitored",
+      "known_to": [
+        "martin_brenner",
+        "branko_kovacic",
+        "rijeka_port_authority_udba"
+      ],
+      "fact": "Branko Kovacic's coded Opatija postcard summons Martin to Rijeka's Susak Hospital on Mon Dec 3; Sector Four UDBA copies Martin's address into a mail-watch ledger and places an observe-only Kozina border flag."
+    },
+    {
+      "timestamp": "1979-12-03T09:25:00+01:00",
+      "channel": "border_watch_flag_udba",
+      "known_to": [
+        "martin_brenner",
+        "rijeka_port_authority_udba"
+      ],
+      "fact": "Kozina Border Control logs Martin Brenner's winter entry under Sector Four UDBA's observe-only flag without detaining him; Martin notices the extra watch-clipboard pause."
+    },
+    {
+      "timestamp": "1979-12-03T18:40:00+01:00",
+      "channel": "forensic_handover",
+      "known_to": [
+        "martin_brenner",
+        "branko_kovacic",
+        "dr_katerina_horvat"
+      ],
+      "fact": "Dr. Katerina Horvat proves via original Autopsy Radiograph Plate #79-412 and Babic's 1974 naval dental chart that the drowned body certified as Ivo Babic had an intact lower-left second molar (SEED_05) and transfers the original plate into Martin's concealed aluminum clipboard."
+    },
+    {
+      "timestamp": "1979-12-04T06:46:00+01:00",
+      "channel": "blackout_evasion",
+      "known_to": [
+        "martin_brenner",
+        "branko_kovacic",
+        "rijeka_port_authority_udba"
+      ],
+      "fact": "During a rolling Rijeka winter power blackout, Branko Kovacic diverts two plainclothes UDBA officers away from Susak Hospital while Martin escapes down the Trsat stone steps with Plate #79-412; UDBA believes it was a black-market timber errand."
+    },
+    {
+      "timestamp": "1979-12-04T20:03:00+01:00",
+      "channel": "border_search_cleared",
+      "known_to": [
+        "martin_brenner",
+        "yugoslav_border_control"
+      ],
+      "fact": "Martin clears a 45-minute UDBA-flagged search at Kozina Exit Control with original Autopsy Plate #79-412 undetected inside his cork-damped aluminum surveyor clipboard."
+    },
+    {
+      "timestamp": "1979-12-05T00:55:00+01:00",
+      "channel": "strictly_compartmentalized_m2",
+      "known_to": [
+        "viktor_sokolov"
+      ],
+      "fact": "Colonel Viktor Sokolov signs a mandatory December 22 Vienna recall and cipher audit order for Trieste Sovfracht clerk Nadia Volkova ahead of Soviet military mobilization toward Afghanistan."
+    },
+    {
+      "timestamp": "1979-12-17T23:55:00+01:00",
+      "channel": "hydrophone_acoustic_capture",
+      "known_to": [
+        "martin_brenner",
+        "inspector_lorenzo_conti"
+      ],
+      "fact": "Martin and Conti record six consecutive 14.2-second nicked-propeller cavitation knocks on Nagra Reel #04 (15 ips) as blacked-out MV Adriatic Pearl (Hull 414-B) sails past Trieste's outer breakwater 48 hours after her CHF 4.2M Zurich CTL payout (SEED_09)."
+    },
+    {
+      "timestamp": "1979-12-18T19:12:00+01:00",
+      "channel": "emergency_street_contact",
+      "known_to": [
+        "martin_brenner",
+        "nadia_volkova"
+      ],
+      "fact": "Nadia Volkova reveals her mandatory Dec 22 Vienna recall order ahead of impending Soviet troop movements toward Afghanistan and her Italian clinic pleurisy extension buying time until Fri Jan 11, 1980."
+    },
+    {
+      "timestamp": "1979-12-18T20:15:00+01:00",
+      "channel": "microfiche_handover",
+      "known_to": [
+        "martin_brenner",
+        "nadia_volkova"
+      ],
+      "fact": "Nadia transfers her lead-foil master Glass Harbor microfiche cipher key strip to Martin; Martin pledges to carry it across the frontier to neutral jurist Dr. Helga Lindner at the Vienna Commercial Arbitration Tribunal."
+    },
+    {
+      "timestamp": "1979-12-19T16:08:00+01:00",
+      "channel": "analog_duplication_and_cache",
+      "known_to": [
+        "martin_brenner"
+      ],
+      "fact": "Martin creates 15-ips Safety Copy Reel #04-B on a borrowed Uher 4000, hides Master Nagra Reel #04 inside his boxed brass chronometer at Cavana, and locks Safety Copy #04-B and Nadia's microfiche inside Trieste Centrale Locker #47."
+    },
+    {
+      "timestamp": "1979-12-19T16:45:00+01:00",
+      "channel": "strictly_compartmentalized_m2",
+      "known_to": [
+        "dietrich_vogel"
+      ],
+      "fact": "Stasi HVA Dept. XVIII resident Dietrich Vogel checks into Trieste's Grand Hotel Savoia Excelsior under VEB Deutfracht cover with a Minox EC camera and an unsmoked Bulgarian Rodopi cigarette pack hiding his Cafe Hawelka matchbook."
+    },
+    {
+      "timestamp": "1980-01-10T07:40:00+01:00",
+      "channel": "irreversible_casualty_forensics",
+      "known_to": [
+        "martin_brenner",
+        "inspector_lorenzo_conti",
+        "graham_aldred"
+      ],
+      "fact": "Junior customs clerk Marco Bellini (24) is murdered overnight by Graham Aldred's Trieste cutout and staged in Pier Two canal; Martin and Conti confirm wrist-pinning bruises and a sub-occipital sap contusion proving homicide."
+    },
+    {
+      "timestamp": "1980-01-11T15:50:00+01:00",
+      "channel": "adversary_confrontation",
+      "known_to": [
+        "martin_brenner",
+        "dietrich_vogel"
+      ],
+      "fact": "Stasi HVA resident Dietrich Vogel confronts Martin face-to-face on foggy Molo Bersaglieri, warns him off Vienna, and deliberately leaves behind his cellophane-sealed unsmoked Bulgarian Rodopi pack hiding a Cafe Hawelka matchbook (SEED_11)."
+    },
+    {
+      "timestamp": "1980-01-11T18:45:00+01:00",
+      "channel": "commercial_cover_handover",
+      "known_to": [
+        "martin_brenner",
+        "clara_ferrari"
+      ],
+      "fact": "Clara Ferrari issues Martin officially stamped Assicurazioni Adriatiche / Lloyd's Vienna Commercial Arbitration travel orders and a prepaid bearer sleeper voucher at personal risk without knowing Nadia Volkova is his source."
+    },
+    {
+      "timestamp": "1980-01-11T22:10:00+01:00",
+      "channel": "covert_rail_extraction",
+      "known_to": [
+        "martin_brenner",
+        "nadia_volkova"
+      ],
+      "fact": "Martin empties Trieste Centrale Locker #47 completely, evades both Aldred's and Vogel's station watchers via a Udine-local platform switch onto the 22:10 Adria Express, while Nadia slips out of her Trieste clinic onto the Venice-Udine connecting sleeper."
+    },
+    {
+      "timestamp": "1980-01-12T03:45:00+01:00",
+      "channel": "delayed_border_alert",
+      "known_to": [
+        "martin_brenner",
+        "graham_aldred",
+        "dietrich_vogel"
+      ],
+      "fact": "Martin clears Tarvisio-Arnoldstein cleanly into Austria at 01:35 CET carrying the full Season 1 evidentiary haul; delayed border alerts reach Graham Aldred and Dietrich Vogel in Trieste hours too late."
     }
   ],
   "custody_registry": {
     "austrian_passport_brenner_a491820": {
       "holder": "martin_brenner",
-      "location_id": "trieste_punto_franco_nuovo",
-      "status": "intact_original",
+      "location_id": "vienna_commercial_tribunal",
+      "status": "intact_original_stamped_tarvisio_arnoldstein_12jan1980",
       "copies_known": 0
     },
     "lloyds_surveyor_credential_trieste_74": {
@@ -159,8 +587,8 @@
     },
     "olympus_om1_35mm_camera_with_ilford_hp5": {
       "holder": "martin_brenner",
-      "location_id": "trieste_punto_franco_nuovo",
-      "status": "intact_original",
+      "location_id": "trieste_cavana_flat",
+      "status": "fresh_unexposed_ilford_hp5_50mm_lens_only",
       "copies_known": 0
     },
     "cash_wallet_480000_itl_950_dm": {
@@ -200,9 +628,9 @@
       "copies_known": 0
     },
     "glass_harbor_microfiche_cipher_key_strip": {
-      "holder": "nadia_volkova",
-      "location_id": "trieste_soviet_trade_mission",
-      "status": "intact_original",
+      "holder": "martin_brenner",
+      "location_id": "vienna_commercial_tribunal",
+      "status": "lead_foil_master_strip_in_inner_pocket_aboard_adria_express",
       "copies_known": 0
     },
     "soviet_service_passport_volkova_s88412": {
@@ -242,9 +670,9 @@
       "copies_known": 0
     },
     "unsmoked_rodopi_pack_with_hawelka_matchbook": {
-      "holder": "dietrich_vogel",
-      "location_id": "trieste_ferry_terminal_molo_bersaglieri",
-      "status": "intact_original",
+      "holder": "martin_brenner",
+      "location_id": "vienna_commercial_tribunal",
+      "status": "cellophane_sealed_unopened_in_overcoat_pocket_aboard_adria_express",
       "copies_known": 0
     },
     "veb_deutfracht_vienna_charter_credentials": {
@@ -368,10 +796,10 @@
       "copies_known": 0
     },
     "autopsy_radiograph_plate_79_412_missing_molar": {
-      "holder": "dr_katerina_horvat",
-      "location_id": "rijeka_susak_hospital",
-      "status": "intact_original",
-      "copies_known": 0
+      "holder": "martin_brenner",
+      "location_id": "vienna_commercial_tribunal",
+      "status": "original_glass_emulsion_in_valise_aboard_adria_express",
+      "copies_known": 2
     },
     "susak_morgue_private_lead_trunk_key": {
       "holder": "dr_katerina_horvat",
@@ -422,10 +850,94 @@
       "copies_known": 0
     },
     "nagra_reel_04_cavitation_recording": {
-      "holder": "not_yet_recorded",
-      "location_id": "trieste_punto_franco_nuovo",
-      "status": "unrecorded_until_s01_sess_09",
+      "holder": "martin_brenner",
+      "location_id": "vienna_commercial_tribunal",
+      "status": "master_15ips_basf_tape_in_boxed_chronometer_aboard_adria_express",
+      "copies_known": 1
+    },
+    "brenner_survey_notebook_oct_1979": {
+      "holder": "martin_brenner",
+      "location_id": "trieste_cavana_flat",
+      "status": "updated_with_kvarner_star_frame7_blind_flange_and_novak_key_l81al",
       "copies_known": 0
+    },
+    "conti_article14_yellow_carbon_voucher": {
+      "holder": "martin_brenner",
+      "location_id": "trieste_assicurazioni_office",
+      "status": "intact_carbon_copy",
+      "copies_known": 1
+    },
+    "glassine_packet_stamp17_beeswax_shavings": {
+      "holder": "martin_brenner",
+      "location_id": "vienna_commercial_tribunal",
+      "status": "in_valise_aboard_adria_express",
+      "copies_known": 0
+    },
+    "lloyds_telex_confirmation_ci79_4418_and_yellow_paper_tape": {
+      "holder": "martin_brenner",
+      "location_id": "vienna_commercial_tribunal",
+      "status": "in_valise_aboard_adria_express",
+      "copies_known": 1
+    },
+    "sovfracht_onion_skin_charter_memo_79_44_gh": {
+      "holder": "martin_brenner",
+      "location_id": "vienna_commercial_tribunal",
+      "status": "in_valise_aboard_adria_express",
+      "copies_known": 0
+    },
+    "ilford_hp5_developed_negatives_oct1979": {
+      "holder": "martin_brenner",
+      "location_id": "vienna_commercial_tribunal",
+      "status": "in_valise_aboard_adria_express",
+      "copies_known": 0
+    },
+    "pocket_street_map_rijeka_istria_1979": {
+      "holder": "martin_brenner",
+      "location_id": "trieste_soviet_trade_mission",
+      "status": "intact_original",
+      "copies_known": 0
+    },
+    "bilingual_rijeka_cross_border_survey_pass_nov1979": {
+      "holder": "martin_brenner",
+      "location_id": "trieste_cavana_flat",
+      "status": "intact_original_embossed_chamber_seal",
+      "copies_known": 2
+    },
+    "sovfracht_second_envelope_adriatic_pearl_payout_schedule_bml44": {
+      "holder": "martin_brenner",
+      "location_id": "vienna_commercial_tribunal",
+      "status": "in_valise_aboard_adria_express",
+      "copies_known": 0
+    },
+    "trieste_centrale_locker_47_brass_key": {
+      "holder": "surrendered_empty_at_trieste_centrale",
+      "location_id": "trieste_centrale_station",
+      "status": "locker_emptied_and_abandoned_cleanly_2140_jan11",
+      "copies_known": 0
+    },
+    "decoy_kvarner_star_structural_folder": {
+      "holder": "clara_ferrari",
+      "location_id": "trieste_assicurazioni_office",
+      "status": "locked_inside_fire_vault_drawer_b2",
+      "copies_known": 1
+    },
+    "autopsy_plate_79_412_contact_prints": {
+      "holder": "martin_brenner",
+      "location_id": "trieste_cavana_flat",
+      "status": "1_hidden_in_boxed_brass_chronometer_1_ready_for_secure_drop",
+      "copies_known": 2
+    },
+    "nagra_reel_04b_safety_copy": {
+      "holder": "martin_brenner",
+      "location_id": "vienna_commercial_tribunal",
+      "status": "safety_15ips_copy_in_valise_aboard_adria_express",
+      "copies_known": 1
+    },
+    "clara_stamped_vienna_arbitration_travel_orders_jan1980": {
+      "holder": "martin_brenner",
+      "location_id": "vienna_commercial_tribunal",
+      "status": "authentic_embossed_assicurazioni_vienna_dispatch",
+      "copies_known": 1
     }
   },
   "npc_mind_states": {
@@ -441,24 +953,21 @@
         "assicurazioni_vault_duplicate_key_b2"
       ],
       "beliefs": [
-        "Martin is the only honest hull surveyor left on the Trieste waterfront.",
-        "Her uncle's 1978 shipping syndicate bridge loan was merely an aggressive tax shelter.",
-        "SISMI only wants routine Italian-flag smuggling intelligence from her desk."
+        "Marco Bellini's staged drowning in the Pier Two canal proved Martin was telling the exact truth about mortal danger closing in on Trieste.",
+        "Signing and stamping Martin's emergency Lloyd's Vienna Commercial Arbitration travel authorization under Assicurazioni Adriatiche letterhead risks her uncle's wrath and SISMI scrutiny, yet it is the only clean legal shield she can give Martin tonight."
       ],
       "false_beliefs": [
-        "Believes the MV Adriatic Pearl sinking claim is an isolated Greek-style insurance scam rather than a multi-agency ghost-hull pipeline.",
-        "Assumes Martin has no idea her uncle's house co-insured the initial hull refit."
+        "Still has zero knowledge that Nadia Volkova is Martin's source or that Martin is carrying Soviet Trade Delegation microfiche onto the Vienna sleeper.",
+        "Assumes Martin is going strictly to lay his Kvarner Star / Adriatic Pearl hull evidence before Austrian insurance arbitrators."
       ],
       "hidden_intentions": [
-        "Shield her family's shipping syndicate from Lloyd's fraud investigators while steering Martin away from the 1978 red-slip binder.",
-        "Pass routine Adriatic hull-movement summaries to her SISMI contact without compromising Martin."
+        "Hold the Trieste fort quietly behind her uncle's ledgers, guard Martin's decoy folder in fire-vault drawer B-2, and keep watch on Graham Aldred's consulate moves until Martin reaches Vienna safely."
       ],
-      "trust_in_pc": 0.72,
-      "suspicion": 0.18,
+      "trust_in_pc": 0.78,
+      "suspicion": 0.25,
       "unaware_of": [
-        "Nadia Volkova's impending approach to Martin.",
-        "Graham Aldred's active Operation Glass Harbor.",
-        "The fact that her uncle's red-slip money funded Polish double-bottom refits on Hull 414."
+        "Nadia Volkova breaking out of Trieste tonight toward the Venice-Vienna sleeper corridor.",
+        "Martin carrying original Autopsy Plate #79-412 and Master Nagra Reel #04 inside his valise."
       ]
     },
     "branko_kovacic": {
@@ -473,22 +982,19 @@
         "hull_414_folded_diazo_blueprint_fragment"
       ],
       "beliefs": [
-        "Someone inside Rijeka's state shipping board is falsifying drydock work orders for hard currency.",
-        "Tito's failing health will soon unleash a ruthless UDBA purge on the Croatian coast."
+        "Sector Four UDBA definitely flagged Martin at Kozina and put a plainclothes Zastava car onto Branko's early-morning Susak routine.",
+        "Drawing the two officers away toward the bakery lane kept them completely off Susak Hospital's pathology basement and gave Martin clean passage down the Trsat steps."
       ],
       "false_beliefs": [
-        "Believes the altered double-bottom refits are solely a domestic Yugoslav black-market graft ring.",
-        "Assumes Western surveyors like Martin only care about London insurance margins."
+        "Hopes his quiet harbor-errand excuse (checking on a cousin's bakery delivery during the blackout) will satisfy the two UDBA officers without triggering immediate interrogation."
       ],
       "hidden_intentions": [
-        "Smuggle photographic proof of the altered hull drafts to a trusted Western classification auditor before UDBA buries his inquiry."
+        "Stay visibly on duty at 3. Maj Drydock all Tuesday so UDBA sees zero panic, and break off direct contact with Martin until spring."
       ],
-      "trust_in_pc": 0.45,
-      "suspicion": 0.35,
+      "trust_in_pc": 0.9,
+      "suspicion": 0.06,
       "unaware_of": [
-        "MI6 and Stasi HVA involvement in the ghost coasters.",
-        "Dr. Katerina Horvat's secret lead-lined trunk of mismatched autopsy radiographs.",
-        "Captain Novak's third brass engine-room key stamped L-81-AL."
+        "UDBA Sector Four now opening a formal surveillance jacket on Branko Kovacic's off-hours contacts."
       ]
     },
     "nadia_volkova": {
@@ -504,22 +1010,20 @@
         "soviet_service_passport_volkova_s88412"
       ],
       "beliefs": [
-        "Her younger brother Pyotr, a Leningrad marine engineer, faces a ten-year Gulag sentence unless she buys leverage with the Glass Harbor charter ledger.",
-        "Going straight to the US or British embassy will get her interrogated and her brother abandoned."
+        "Using her final Italian pleurisy clinic visit at 19:30 to slip cleanly out the back courtyard of Via Battisti in a borrowed brown coat and scarf, she cleared her Soviet Volga minders cleanly and caught the 20:40 Mestre-Udine rail connection to join the Vienna sleeper north of Trieste.",
+        "Martin Brenner holds her master Glass Harbor microfiche cipher key strip safely aboard the 22:10 Adria Express bound for Dr. Helga Lindner in Vienna."
       ],
       "false_beliefs": [
-        "Believes Martin Brenner has zero prior intelligence entanglements and can reach Vienna's neutral arbitration court unnoticed.",
-        "Assumes Colonel Viktor Sokolov has not yet noticed the missing Sovfracht charter duplicate."
+        "Hopes Trieste Soviet Trade Delegation will not discover her empty clinic bed until tomorrow morning's 08:00 check."
       ],
       "hidden_intentions": [
-        "Pass the microfiche cipher key to Martin via a controlled Trieste brush pass and force a negotiated asylum + brother-release deal in Vienna."
+        "Clear Tarvisio separately on forged transit cover or join Martin's neutral arbitration asylum path in Vienna before KGB Vienna locks the embassy net."
       ],
-      "trust_in_pc": 0.38,
-      "suspicion": 0.5,
+      "trust_in_pc": 0.94,
+      "suspicion": 0.05,
       "unaware_of": [
-        "Graham Aldred's surveillance team already photographing visitors to the Trieste Soviet Trade Mission.",
-        "Dietrich Vogel's arrival on the Pula-Trieste coastal packet.",
-        "Martin's 1971 Genoa drydock connection to the prototype hull valve."
+        "Clara Ferrari covering Martin's Trieste departure at Caffe San Marco.",
+        "Dietrich Vogel having already spoken face-to-face with Martin on Molo Bersaglieri."
       ]
     },
     "inspector_lorenzo_conti": {
@@ -534,22 +1038,21 @@
         "punto_franco_bonded_warehouse_4_gate_keys"
       ],
       "beliefs": [
-        "Small-scale coffee and cigarette smuggling keeps Trieste's docks oiled, but military-grade contraband will bring Rome and NATO prosecutors down on his men.",
-        "His personal brass Stamp #17 never leaves his locked desk drawer overnight."
+        "Marco Bellini was deliberately stunned from behind, held under freezing canal water by professional hands, and staged as a slip-and-drown casualty strictly because he agreed to testify against the British Consulate cutout this morning.",
+        "Official Italian harbor and Rome ministerial channels are completely compromised; neither a Trieste magistrate nor a Rome prosecutor will touch British intelligence after Afghanistan.",
+        "Martin Brenner taking the complete forensic chain -- Nagra Reel #04, the beeswax Stamp #17 proof, the Warehouse Four negatives -- across the Austrian frontier to neutral arbitration in Vienna is the only justice left for Marco."
       ],
       "false_beliefs": [
-        "Believes the delayed bonded crates in Warehouse 4 contain routine agricultural pump spares bound for Rijeka.",
-        "Does not suspect his own night clerk took a wax impression of Stamp #17 for an MI6 cutout."
+        "Still unaware Martin also carries Nadia Volkova's Soviet microfiche strip and Dr. Katerina Horvat's Susak Hospital autopsy radiograph."
       ],
       "hidden_intentions": [
-        "Hold the MV Kvarner Star's customs release until 04:00 so he can inspect Crate 4 privately without Rome's interference."
+        "Preserve Marco's true forensic bruise notes privately, run quiet harbor-police interference to keep Guardia di Finanza patrol logs off Martin's back tomorrow night, and feed zero information to Rome until Martin clears Tarvisio."
       ],
-      "trust_in_pc": 0.48,
-      "suspicion": 0.32,
+      "trust_in_pc": 0.98,
+      "suspicion": 0.02,
       "unaware_of": [
-        "The stolen electrotype duplicate of Stamp #17 being prepared for Lisbon re-flagging deeds.",
-        "The false double-bottom ballast coffer beneath MV Kvarner Star's engine room.",
-        "Clara Ferrari's SISMI reporting channel."
+        "Nadia Volkova's exact identity and her Friday night escape plan.",
+        "Dietrich Vogel watching Molo Bersaglieri from Grand Hotel Savoia Excelsior."
       ]
     },
     "graham_aldred": {
@@ -565,22 +1068,21 @@
         "swiss_tested_key_glas44_memorandum"
       ],
       "beliefs": [
-        "Operation Glass Harbor is a brilliant controlled-leak trap to feed sabotaged CNC controllers to Soviet naval yards while laundering black-ops funds through fake hull losses.",
-        "Henri Delacroix's Swiss escrow keeps Whitehall's fingerprints completely off the ledger."
+        "A delayed 03:30 Italian Polizia di Frontiera telex out of Tarvisio just confirmed Martin Brenner cleared into Austria aboard the 22:10 Adria Express carrying accredited Assicurazioni Adriatiche Vienna arbitration orders signed by Clara Ferrari.",
+        "Brenner slipped past his Trieste Centrale ticket-hall watcher cleanly using the Udine regional local and is already hours deep inside neutral Austrian territory approaching Vienna."
       ],
       "false_beliefs": [
-        "Believes Martin Brenner is a naive provincial surveyor who can be steered into rubber-stamping a Constructive Total Loss.",
-        "Assumes Viktor Sokolov is still six months behind the Adriatic trail."
+        "Still believes Martin carries only public hull-draft notes and warehouse hearsay -- completely unaware Martin holds original Susak Autopsy Plate #79-412, Master Nagra Reel #04, and Nadia Volkova's Soviet microfiche cipher strip.",
+        "Assumes his Vienna Station counterpart can quietly bury Brenner's deposition at the Vienna Commercial Tribunal before Henri Delacroix or London is embarrassed."
       ],
       "hidden_intentions": [
-        "Keep the ghost-ship pipeline running through 1980, neutralize any customs clerk who probes Warehouse 4, and quietly skim the Geneva insurance reserve if London pulls the plug."
+        "Flash an Eyes-Only encrypted priority cable to MI6 Vienna Station and Zurich intermediary Henri Delacroix at dawn, and lean hard on Clara Ferrari's uncle in Trieste come Monday morning."
       ],
-      "trust_in_pc": 0.25,
-      "suspicion": 0.4,
+      "trust_in_pc": 0.0,
+      "suspicion": 0.98,
       "unaware_of": [
-        "Nadia Volkova already holding a duplicate microfiche of the Sovfracht side of Glass Harbor.",
-        "Dr. Helga Lindner retaining the suppressed 1977 Danube arbitration docket.",
-        "CIA officer Arthur Delaney preparing an independent audit of the missing CNC units."
+        "Dr. Helga Lindner's hidden ribbon-bound Arbitration Docket #1977-V88 sitting waiting in Vienna.",
+        "Nadia Volkova already having slipped out of Trieste toward Vienna ahead of Soviet embassy security."
       ]
     },
     "dietrich_vogel": {
@@ -596,22 +1098,20 @@
         "minox_ec_subminiature_camera"
       ],
       "beliefs": [
-        "Acquiring Western 5-axis naval propeller milling controllers via Adriatic ghost hulls is his career triumph.",
-        "Moscow's KGB treats East German procurement officers as expendable subcontractors."
+        "Martin Brenner outmaneuvered both his Trieste Centrale Platform Four spotter and the British consulate watcher via a textbook Udine-car platform switch and cleared Tarvisio into Austria on the 22:10 Adria Express.",
+        "Brenner kept Vogel's unsmoked Bulgarian Rodopi pack rather than leaving it on the Molo Bersaglieri pier bench -- proving Brenner recognized a quiet back-channel when he saw one."
       ],
       "false_beliefs": [
-        "Believes the CNC controllers coming through Trieste are clean, uncompromised contraband rather than MI6-seeded bait.",
-        "Assumes Nadia Volkova is a loyal Moscow cipher clerk."
+        "Still unaware Nadia Volkova defected tonight on the same northern corridor or that Martin carries her Soviet microfiche strip.",
+        "Still unaware MI6 deliberately sabotaged the 5-axis CNC controllers shipped through Trieste."
       ],
       "hidden_intentions": [
-        "Secure the Rijeka shipment before winter, monitor Martin Brenner's survey report, and build a private Vienna safety-deposit insurance file against both Berlin and Moscow."
+        "Check out of Grand Hotel Savoia Excelsior cleanly at first light Saturday morning and catch the morning express back up to Vienna to monitor Martin Brenner's moves around the Vienna Commercial Tribunal."
       ],
-      "trust_in_pc": 0.2,
-      "suspicion": 0.55,
+      "trust_in_pc": 0.34,
+      "suspicion": 0.78,
       "unaware_of": [
-        "Graham Aldred's sabotage backdoor inside the CNC controller boards.",
-        "Zofia Zielinska smuggling duplicate Hull 414 blueprints out of Gdansk.",
-        "Branko Kovacic's private Rijeka drydock ledger."
+        "Colonel Viktor Sokolov about to receive Trieste's panicked morning cable reporting cipher clerk Nadia Volkova missing from her clinic bed."
       ]
     },
     "dr_helga_lindner": {
@@ -626,21 +1126,19 @@
         "vienna_tribunal_archive_vault_pass"
       ],
       "beliefs": [
-        "Vienna's neutrality survives only if both Eastern and Western intelligence services pay their commercial arbitration bills quietly.",
-        "Docket #1977-V88 was sealed under improper diplomatic pressure."
+        "Cold winter snow has buried Vienna's Ringstrasse ahead of Monday's Commercial Arbitration Tribunal session.",
+        "Sealed Docket #1977-V88 remains untouched on her private archive shelf waiting for an honest surveyor to bring corroborating Adriatic hull evidence."
       ],
       "false_beliefs": [
-        "Believes the 1977 Danube collision settlement was an isolated cover-up by Swiss reinsurers rather than the blueprint for an active 1979-1984 ghost-ship network."
+        "Has no idea yet that Martin Brenner is currently crossing the Semmering snowline aboard the Adria Express carrying the exact physical proof that blows Docket #1977-V88 wide open."
       ],
       "hidden_intentions": [
-        "Preserve Docket #1977-V88 intact in her private shelf until a credible surveyor produces corroborating hull evidence."
+        "Open Monday's tribunal calendar strictly under neutral Austrian commercial law."
       ],
-      "trust_in_pc": 0.6,
-      "suspicion": 0.22,
+      "trust_in_pc": 0.62,
+      "suspicion": 0.2,
       "unaware_of": [
-        "The Trieste MV Kvarner Star survey discrepancy.",
-        "Nadia Volkova's plan to seek neutral Viennese arbitration asylum.",
-        "Henri Delacroix's active surveillance of her tribunal clerks."
+        "Martin Brenner's imminent dawn arrival at Wien Sudbahnhof and Nadia Volkova's asylum plea."
       ]
     },
     "viktor_sokolov": {
@@ -655,21 +1153,21 @@
         "kgb_vienna_counterintel_hard_currency_file"
       ],
       "beliefs": [
-        "Hard currency meant for Soviet maritime procurement is being siphoned off into Swiss private accounts by corrupt insiders and Western partners.",
-        "Martin Brenner's 1971 Genoa accident file proves Brenner understands scuttling valves better than any desk bureaucrat."
+        "Having turned forty-seven two days ago on December third, Moscow Center's encrypted winter mobilization cables require immediate consolidation of all Adriatic commercial cipher clerks ahead of major late-December military moves.",
+        "Recalling junior Trieste Sovfracht clerk Nadia Volkova to Vienna before Christmas for routine charter reconciliation is prudent administrative hygiene."
       ],
       "false_beliefs": [
-        "Believes Nadia Volkova is merely overwhelmed by clerical workload rather than actively preparing defection.",
-        "Assumes Dietrich Vogel's HVA pipeline is wholly under Berlin's discipline."
+        "Still believes Nadia Volkova has made zero unauthorized Western contacts and assumes Martin Brenner remains strictly a routine Trieste hull surveyor.",
+        "Unaware Dr. Katerina Horvat just smuggled Ivo Babic's Susak autopsy plate across Kozina into Martin's custody."
       ],
       "hidden_intentions": [
-        "Identify which Moscow patrons are sharing Zurich escrow payouts with MI6, and recruit or corner Martin Brenner as an unwitting verifier."
+        "Dispatch the encrypted recall order to Trieste Trade Delegation by mid-December diplomatic pouch and audit every Sovfracht Adriatic hull-charter annex personally once Nadia arrives in Vienna."
       ],
       "trust_in_pc": 0.15,
-      "suspicion": 0.62,
+      "suspicion": 0.65,
       "unaware_of": [
-        "Nadia Volkova's Raketa watch caseback engraving.",
-        "The exact identity of the third sister ship operating out of Lisbon."
+        "Nadia Volkova's Caffe San Marco and Molo Bersaglieri transfers to Martin Brenner.",
+        "Autopsy Radiograph Plate #79-412 now locked safely in Trieste Centrale Locker #47."
       ]
     },
     "ines_monteiro": {
@@ -712,22 +1210,21 @@
         "mv_kvarner_star_bridge_rough_log"
       ],
       "beliefs": [
-        "His ship's false ballast coffer holds embargoed Western machine tools worth ten times his pension.",
-        "His former chief engineer Ivo Babic drowned off Susak Island on Sep 22, 1979."
+        "MV Kvarner Star loaded the two final Bonded Warehouse Four crates cleanly after the midnight hold expiry and cleared Trieste outer breakwater at 02:05 under full Bora cover.",
+        "Martin Brenner stayed dry inside his Cavana flat during the gale and failed to halt the sailing."
       ],
       "false_beliefs": [
-        "Believes Ivo Babic is truly dead (unaware of SEED_05's faked autopsy and Babic's relocation to Helsinki).",
-        "Believes Inspector Conti is completely bought off."
+        "Believes nobody witnessed the covert 01:55 forward-hatch crane swing or logged Kvarner Star's true loaded freeboard and clean screw acoustic profile.",
+        "Still believes Martin knows nothing about Rijeka's Basin Two retrofit or the December 15 Zurich escrow payout."
       ],
       "hidden_intentions": [
-        "Clear Trieste Punto Franco tonight without Martin entering the forepeak chain locker or spotting key L-81-AL."
+        "Run dark down the Dalmatian coastal channel toward the Rijeka/Otranto rendezvous track, deliver the sabotaged CNC assemblies cleanly, and keep his family in Koper safe."
       ],
-      "trust_in_pc": 0.35,
-      "suspicion": 0.58,
+      "trust_in_pc": 0.08,
+      "suspicion": 0.85,
       "unaware_of": [
-        "Ivo Babic still being alive under a Finnish alias.",
-        "Martin noticing the 22 cm Plimsoll draft discrepancy.",
-        "Dr. Horvat keeping the mismatched jawbone X-ray."
+        "Martin watching the 01:55 crate loading through 7x50 Zeiss binoculars from the outer breakwater.",
+        "Inspector Conti now knowing Brass Stamp #17 was cloned via beeswax mold."
       ]
     },
     "zofia_zielinska": {
@@ -742,19 +1239,20 @@
         "polish_trade_delegation_travel_permit"
       ],
       "beliefs": [
-        "Her double-bottom ballast drawings for Hull 414 were modified after she signed off, turning a legitimate timber freighter into a covert smuggling hull.",
-        "Polish security (SB) and East German HVA are watching anyone who questions Centromor export specs."
+        "Her unauthorized Hull 414 double-bottom ballast modifications are actively being cut into hulls at Rijeka's 3. Maj Shipyard.",
+        "Yugoslav security cars watch the Centromor liaison steps closely; she must keep her microfilm strip hidden until she reaches a safer Western or Solidarity contact."
       ],
       "false_beliefs": [
-        "Believes the modified hulls are exclusively a Polish-Yugoslav shipyard kickback scheme."
+        "Believes the tall Austrian surveyor who stepped aside politely at Gate One was an unrelated foreign maritime technician.",
+        "Still believes the modified hulls are purely a Polish-Yugoslav shipyard kickback scheme."
       ],
       "hidden_intentions": [
-        "Deliver proof of the unauthorized Hull 414 ballast cavities to Western shipping journalists or Solidarity contacts without triggering an arrest."
+        "Finish her Centromor liaison duties quietly without alerting Polish SB or UDBA and guard her complete Hull 414 microfilm strip."
       ],
       "trust_in_pc": 0.32,
       "suspicion": 0.52,
       "unaware_of": [
-        "Branko Kovacic already holding a torn fragment of her diazo blueprint.",
+        "Martin Brenner already having seen her 'Z.Z. - Gdansk Slip 3' initials on Branko Kovacic's torn blueprint fragment.",
         "Dietrich Vogel's Stasi HVA surveillance file on Gdansk Slip 3."
       ]
     },
@@ -884,20 +1382,21 @@
         "susak_morgue_private_lead_trunk_key"
       ],
       "beliefs": [
-        "The body UDBA ordered her to certify as Chief Engineer Ivo Babic on Sep 23, 1979 had an intact lower-left second molar, whereas Babic's naval dental chart clearly shows an extraction in 1974.",
-        "Reporting this inside Yugoslavia will get her dismissed or imprisoned."
+        "Martin Brenner is steady, meticulous, and genuinely understands both maritime law and the mortal risk facing her elderly parents above Trsat.",
+        "Handing original Autopsy Radiograph Plate #79-412 and Babic's 1974 dental record into Martin's concealed aluminum clipboard is the only way the truth survives outside Yugoslavia."
       ],
       "false_beliefs": [
-        "Believes Babic was murdered elsewhere and swapped for a drifter, rather than relocated alive to Helsinki."
+        "Believes Chief Engineer Ivo Babic was killed quietly after protesting MV Illyria's Basin Two retrofit and replaced with an unidentified corpse to hide gunshot or blunt-trauma evidence.",
+        "Unaware Ivo Babic is alive under false papers bound for Helsinki."
       ],
       "hidden_intentions": [
-        "Get Autopsy Plate #79-412 into trustworthy foreign hands (via Branko Kovacic or Martin Brenner) without exposing her elderly parents in Rijeka."
+        "Relock her empty lead trunk neatly, resume utterly routine pathology shifts without contacting Branko again for months, and keep her parents safe until foreign courts expose the syndicate."
       ],
-      "trust_in_pc": 0.42,
-      "suspicion": 0.38,
+      "trust_in_pc": 0.78,
+      "suspicion": 0.14,
       "unaware_of": [
-        "Ivo Babic living under a new identity in Helsinki.",
-        "Operation Glass Harbor's international reach."
+        "Sector Four UDBA having flagged Martin Brenner at Kozina border this morning.",
+        "Two plainclothes UDBA officers about to sweep the Susak hospital courtyard during tomorrow's pre-dawn power outage."
       ]
     },
     "hannele_maki": {
@@ -958,7 +1457,17 @@
     }
   },
   "mortality_ledger": {
-    "deceased_npcs": [],
+    "deceased_npcs": [
+      {
+        "name": "Marco Bellini",
+        "role": "Junior Customs Clerk, Trieste Punto Franco Nuovo (age 24)",
+        "date_of_death": "1980-01-09T23:30:00+01:00",
+        "discovered_beat": 47,
+        "cause": "Stunned by sub-occipital sap blow and drowned with wrists pinned in Pier Two canal by Graham Aldred's deniable Trieste shore cutout to sever the forged Stamp #17 trail ahead of post-Afghanistan NATO COCOM inspections.",
+        "official_cover_ruling": "Staged accidental winter fall into harbor canal.",
+        "permanent_r10_status": "DECEASED_PERMANENT"
+      }
+    ],
     "missing_or_declared_dead_pre_campaign": [
       {
         "name": "Ivo Babic",
@@ -979,7 +1488,7 @@
   "active_seeds_status": {
     "SEED_01": {
       "name": "The Split Brass Plimsoll Gauge (22 cm Draft Discrepancy)",
-      "status": "unplanted",
+      "status": "planted",
       "planted_in": "s01_sess-01",
       "echo_in": [
         "s02_sess-04",
@@ -989,11 +1498,13 @@
         "s05_sess-07",
         "s06_sess-04"
       ],
-      "current_custodian": "martin_brenner"
+      "current_custodian": "martin_brenner",
+      "planted_beat": 1,
+      "notes": "Measured 22 cm Plimsoll draft discrepancy on MV Kvarner Star at Trieste Berth 4 on Mon Oct 15, 1979."
     },
     "SEED_02": {
       "name": "Customs Stamp #17's Chipped 'T' Serif",
-      "status": "unplanted",
+      "status": "planted",
       "planted_in": "s01_sess-02",
       "echo_in": [
         "s02_sess-07",
@@ -1002,11 +1513,13 @@
       "payoff_in": [
         "s05_sess-02"
       ],
-      "current_custodian": "inspector_lorenzo_conti"
+      "current_custodian": "inspector_lorenzo_conti",
+      "planted_beat": 6,
+      "notes": "Martin observed Brass Stamp #17's 0.6mm chipped 'T' serif via 8x loupe and collected beeswax shavings from Conti's drawer bevel."
     },
     "SEED_03": {
       "name": "Nadia Volkova's Silver-Plated Raketa Watch (3 Minutes Fast)",
-      "status": "unplanted",
+      "status": "planted",
       "planted_in": "s01_sess-03",
       "echo_in": [
         "s02_sess-09",
@@ -1015,11 +1528,13 @@
       "payoff_in": [
         "s06_sess-02"
       ],
-      "current_custodian": "nadia_volkova"
+      "current_custodian": "nadia_volkova",
+      "planted_beat": 12,
+      "notes": "Martin observed Nadia Volkova checking her silver-plated Raketa dress watch kept exactly 3 minutes fast at Caffe San Marco and synchronized Via Carducci contact to it."
     },
     "SEED_04": {
       "name": "Hull 414 Blueprint Margin Signature ('Z.Z. - Gdansk Slip 3')",
-      "status": "unplanted",
+      "status": "planted",
       "planted_in": "s01_sess-05",
       "echo_in": [
         "s03_sess-02",
@@ -1028,11 +1543,13 @@
       "payoff_in": [
         "s05_sess-09"
       ],
-      "current_custodian": "branko_kovacic"
+      "current_custodian": "branko_kovacic",
+      "planted_beat": 23,
+      "notes": "Branko Kovacic showed Martin the torn ammonia-blue Hull 414 diazo blueprint signed 'Z.Z. - Gdansk Slip 3' (3.4m x 1.9m coffer); Branko retains physical custody; Martin visually identified Zofia Zielinska at Gate One."
     },
     "SEED_05": {
       "name": "The Missing Molar on Autopsy Radiograph Plate #79-412",
-      "status": "unplanted",
+      "status": "planted",
       "planted_in": "s01_sess-08",
       "echo_in": [
         "s02_sess-10",
@@ -1041,7 +1558,9 @@
       "payoff_in": [
         "s06_sess-06"
       ],
-      "current_custodian": "dr_katerina_horvat"
+      "current_custodian": "martin_brenner",
+      "planted_beat": 37,
+      "notes": "Dr. Katerina Horvat proved the Sep 23 Susak corpse swap via intact lower-left second molar on Autopsy Radiograph Plate #79-412 vs Babic's 1974 dental chart; Martin smuggled the original plate across Kozina and locked it in Trieste Centrale Locker #47."
     },
     "SEED_06": {
       "name": "The Leap-Day Telex Header (1980-02-29 03:17 CET, Key GLAS-44)",
@@ -1058,7 +1577,7 @@
     },
     "SEED_07": {
       "name": "Clara Ferrari's Grandfather's Unnumbered Lloyd's Red Slip",
-      "status": "unplanted",
+      "status": "planted",
       "planted_in": "s01_sess-04",
       "echo_in": [
         "s02_sess-06",
@@ -1067,11 +1586,13 @@
       "payoff_in": [
         "s05_sess-10"
       ],
-      "current_custodian": "clara_ferrari"
+      "current_custodian": "clara_ferrari",
+      "planted_beat": 17,
+      "notes": "Martin glimpsed Enrico Ferrari's unnumbered crimson Lloyd's red slip (CHF 450,000 / Nereus Maritime / BML-44 / Gdansk 414-Series) tucked inside Clara's blotter; Clara believes he missed it."
     },
     "SEED_08": {
       "name": "Captain Novak's Third Brass Engine-Room Key (Stamped L-81-AL)",
-      "status": "unplanted",
+      "status": "planted",
       "planted_in": "s01_sess-06",
       "echo_in": [
         "s03_sess-04",
@@ -1080,11 +1601,13 @@
       "payoff_in": [
         "s04_sess-09"
       ],
-      "current_custodian": "capt_milos_novak"
+      "current_custodian": "capt_milos_novak",
+      "planted_beat": 27,
+      "notes": "Martin observed Captain Novak's saltwater-pitted third brass key stamped L-81-AL on MV Kvarner Star's forepeak ladder on Mon Nov 12, 1979; Novak noticed Martin saw it."
     },
     "SEED_09": {
       "name": "The 14.2-Second Cavitation Beat on Nagra Reel #04",
-      "status": "unplanted",
+      "status": "planted",
       "planted_in": "s01_sess-09",
       "echo_in": [
         "s03_sess-08",
@@ -1093,7 +1616,9 @@
       "payoff_in": [
         "s06_sess-03"
       ],
-      "current_custodian": "martin_brenner"
+      "current_custodian": "martin_brenner",
+      "planted_beat": 42,
+      "notes": "Martin and Conti captured six clean cycles of MV Adriatic Pearl's 14.2-second nicked-propeller cavitation knock on Nagra Reel #04 (15 ips) off Trieste breakwater on Mon Dec 17, 1979; master hidden in boxed chronometer, safety copy #04-B locked in Trieste Centrale Locker #47."
     },
     "SEED_10": {
       "name": "Laszlo Varga's Watermark-Inverted Austrian Transit Stamp",
@@ -1110,7 +1635,7 @@
     },
     "SEED_11": {
       "name": "Dietrich Vogel's Unsmoked Rodopi Pack & Cafe Hawelka Matchbook",
-      "status": "unplanted",
+      "status": "planted",
       "planted_in": "s01_sess-10",
       "echo_in": [
         "s03_sess-01",
@@ -1119,7 +1644,9 @@
       "payoff_in": [
         "s06_sess-07"
       ],
-      "current_custodian": "dietrich_vogel"
+      "current_custodian": "martin_brenner",
+      "planted_beat": 48,
+      "notes": "Dietrich Vogel deliberately left his cellophane-sealed Bulgarian Rodopi pack (hiding the micro-punched Cafe Hawelka matchbook) on the foggy Molo Bersaglieri ferry bench on Fri Jan 11, 1980; Martin pocketed it unopened and carried it into Austria."
     },
     "SEED_12": {
       "name": "Salt-Stained Zurich Wire Receipt (CHF 420,000, Nereus Maritime AG)",
@@ -1162,7 +1689,7 @@
     },
     "SEED_15": {
       "name": "Martin's 1971 Genoa Drydock Notebook (The Torn Page 114)",
-      "status": "unplanted",
+      "status": "planted",
       "planted_in": "s01_sess-07",
       "echo_in": [
         "s02_sess-06",
@@ -1171,7 +1698,9 @@
       "payoff_in": [
         "s06_sess-10"
       ],
-      "current_custodian": "viktor_sokolov"
+      "current_custodian": "viktor_sokolov",
+      "planted_beat": 32,
+      "notes": "Martin examined the neat razor-cut Page 114 stub of his disturbed 1971 Genoa drydock notebook on Fri Nov 23, 1979, believing Genoa port police misfiled it in 1971 while Sokolov holds the missing leaf in Vienna."
     }
   }
 }

@@ -3,18 +3,18 @@
   "title": "Chronicle of the Iron Marches",
   "schema_version": "4tier_rpg_ledger_v1",
   "created_at": "2026-12-03T21:13:41.195221+00:00",
-  "updated_at": "2026-12-03T21:13:41.195221+00:00",
-  "last_ingested_session": null,
-  "last_ingested_beat_id": 0,
-  "current_in_world_timestamp": "4 Thawbreak 440 IM (Quarryday), Dawn",
+  "updated_at": "2026-12-03T22:27:13.376498+00:00",
+  "last_ingested_session": "s01_sess-10",
+  "last_ingested_beat_id": 50,
+  "current_in_world_timestamp": "24 Ashnight 440 IM (Tollwake), Evening",
   "calendar_state": {
     "year_im": 440,
-    "month_im": "Thawbreak",
-    "day_im": 4,
-    "weekday_im": "Quarryday",
+    "month_im": "Ashnight",
+    "day_im": 24,
+    "weekday_im": "Tollwake",
     "is_leap_year": true,
-    "weather": "Cold spring drizzle; grey mist clinging to the Three-Waters; last floes breaking off the Bramwater.",
-    "river_condition": "High thaw current; gravel fords flooded; barge drafts navigable with careful poling."
+    "weather": "Still, diamond-clear bitter Tollwake dusk beneath sharp winter stars; clear flying air over the valley.",
+    "river_condition": "Bramwater and Weir River frozen twelve inches thick except where east quay shore-ice refreezes jagged after the Weir-Sluice surge."
   },
   "protagonist_state": {
     "pc_id": "pc_rowan_redmayne",
@@ -25,45 +25,56 @@
     "laterality": "right_handed",
     "permanent_scars": [
       "Pale diagonal rope-burn across the left palm from catching a runaway chain-windlass at age 22 (433 IM).",
-      "Old stitched horseshoe-kick scar above the right hipbone from breaking border ponies (435 IM)."
+      "Old stitched horseshoe-kick scar above the right hipbone from breaking border ponies (435 IM).",
+      "Jagged 3-inch stitched axe-spike scar along outer left forearm from capturing raid-captain Vosk on the Chain-Winch stairs (21 Ashnight 440 IM)."
     ],
-    "active_wounds": [],
-    "personal_coin_sm": 18,
+    "active_wounds": [
+      "Healing 3-inch stitched axe-spike slash along outer left forearm (3 days post-suturing, clean and fever-free under Sybil's honey-vinegar dressing; light left-arm rest through early Deepfrost)."
+    ],
+    "personal_coin_sm": 10,
     "custody_items": [
       "ITEM_01_GREYFORD_SEAL_RING",
       "ITEM_02_HALBERT_IRON_TALLY_BOX",
-      "ITEM_03_TOUCHSTONE_ASSAY_KIT"
+      "ITEM_03_TOUCHSTONE_ASSAY_KIT",
+      "ITEM_26_GREYFORD_STOCK_TALLY"
     ],
     "active_oaths": [
-      "Interim Bailiff's Steward-Oath over Greyford Toll-Keep (unratified by Crown Circuit)"
+      "Conditional One-Year Crown Patent as Bailiff of Greyford Toll-Keep (12 Ciderwane 440 IM - Ciderwane 441 IM, sealed by Magistrate Corin Halloway)",
+      "Cold-Iron Hearthrest Oath with Greyford garrison (20 sworn men-at-arms + 5 household staff: full rations, honest wages, independent charter tolls)",
+      "Greyford-Reed-Men Guild Toll Compact with Willem Sedge (23 Siltflood 440 IM: flat 2-groat barge cap, daylight passage, priority wharfage, independent freight, two-way river intel)",
+      "Commercial Ostwick-Greyford Curing-Salt Pact with Lady Brenna Ostwick (12 Ploughtide 440 IM: direct coarse salt at 6 groats per 80-lb cask, equal neutral bridge bar against armed ducal raids from all houses)",
+      "Discreet Assay Back-Channel with Lady Isolde Bramford (30 Greenward 440 IM: knotted wax-ribbon barge draft & burred-coin tallies in exchange for lawful Highbram Assay-Office bar-iron permits)",
+      "Quiet Soldier's Pact with Ser Hugh Falkirk (17 Hayscorch 440 IM: silent mutual hunt for irrefutable proof of the 434 IM Redford false-flag and discreet protection of the mute willow-hut survivor)"
     ],
     "reputation_by_faction": {
-      "greyford_freehold": 0.2,
-      "house_bramford": -0.25,
-      "house_durnham": 0.0,
-      "house_ostwick": -0.1,
-      "crown_circuit_chancery": 0.05,
-      "river_barge_guild": 0.0
-    }
+      "greyford_freehold": 1.0,
+      "house_bramford": -0.45,
+      "house_durnham": -0.78,
+      "house_ostwick": 0.74,
+      "crown_circuit_chancery": 0.78,
+      "river_barge_guild": 0.68
+    },
+    "earmarked_keep_reserve_sm": 8
   },
   "greyford_keep_state": {
-    "garrison_able_bodied": 14,
+    "garrison_able_bodied": 18,
     "household_staff": 5,
-    "treasury_genuine_sm": 42,
-    "treasury_suspected_debased_sm": 0,
-    "repair_arrears_sm": 110,
-    "grain_bushels": 24,
-    "estimated_grain_days_remaining": 35,
+    "treasury_genuine_sm": 6,
+    "treasury_suspected_debased_sm": 5,
+    "repair_arrears_sm": 58,
+    "grain_bushels": 38,
+    "estimated_grain_days_remaining": 41,
     "curing_salt_casks_80lb": 3,
-    "salted_meat_days_remaining": 28,
-    "charcoal_carts": 6,
-    "boom_chain_status": "cracked_south_pawl_and_three_rusted_links",
-    "north_bridge_status": "passable_drawbridge_chains_stiff",
-    "south_bridge_status": "passable_parapet_gap_on_pier_three",
-    "east_culvert_status": "grate_bars_secretly_filed_uninspected",
+    "salted_meat_days_remaining": 29,
+    "charcoal_carts": 5,
+    "boom_chain_status": "winter_cradled_frost_heated_pawl_intact_winch_door_double_iron_strapped",
+    "north_bridge_status": "passable_gatehouse_mortar_and_winch_roof_complete",
+    "south_bridge_status": "passable_pier_three_parapet_mortared_shut_lower_stair_gate_barred",
+    "east_culvert_status": "filed_bars_discovered_left_as_secret_snare_with_hidden_copper_tripwire_and_greased_weir_sluice_keys",
     "active_barge_toll_groats": 2,
     "active_wagon_toll_groats": 1,
-    "raven_count": 5
+    "raven_count": 0,
+    "treasury_loose_groats": 9
   },
   "faction_ledgers": {
     "house_bramford": {
@@ -72,7 +83,7 @@
       "hill_foot_available": 900,
       "grain_months_reserve": 3.5,
       "hematite_output": "high_with_hidden_skimming",
-      "posture_toward_greyford": "demanding_vassalage"
+      "posture_toward_greyford": "split_between_isolde_commercial_detente_and_bertram_hostility"
     },
     "house_durnham": {
       "ruler": "npc_10_duchess_helena_durnham",
@@ -134,16 +145,16 @@
     "millstone_ford": {
       "name": "Millstone Ford",
       "controlling_faction": "contested",
-      "road_status": "muddy_spring_thaw",
+      "road_status": "drying_spring_clay_open_under_interim_truce",
       "river_status": "high_freshet_passable",
-      "notable_condition": "baseline_440_im"
+      "notable_condition": "forty_pace_strip_declared_neutral_pending_ciderwane_circuit_audit"
     },
     "redford_village": {
       "name": "Redford Village & Ferry",
       "controlling_faction": "house_ostwick",
-      "road_status": "muddy_spring_thaw",
-      "river_status": "high_freshet_passable",
-      "notable_condition": "baseline_440_im"
+      "road_status": "rain_freshened_late_summer_clay",
+      "river_status": "freshet_restoring_navigable_depth",
+      "notable_condition": "marsh_fever_contained_salt_barge_refloated_mute_witness_silently_guarded"
     },
     "old_greystone_abbey": {
       "name": "Old Greystone Abbey",
@@ -243,11 +254,12 @@
       "name": "Stamped Weirgate Debt Chit (40 Sovereign-Marks, Tobias Kerr)",
       "holder_id": "npc_03_tobias_kerr",
       "location_id": "greyford_toll_keep",
-      "condition": "hidden_under_quenching_trough",
+      "condition": "re_hidden_under_quenching_trough_by_agreement_with_pc",
       "authenticity": "genuine",
       "known_to": [
         "npc_03_tobias_kerr",
-        "npc_13_factor_gideon_craddock"
+        "npc_13_factor_gideon_craddock",
+        "pc_rowan_redmayne"
       ]
     },
     "ITEM_08_WINCH_PAWL_GAUGE": {
@@ -264,10 +276,11 @@
       "name": "Wax-Stoppered Green-Glass Vial of Halbert's Final Tonic Dregs",
       "holder_id": "npc_04_sybil_penrose",
       "location_id": "greyford_toll_keep",
-      "condition": "sealed_in_cedar_chest",
+      "condition": "re_waxed_sealed_in_cedar_chest",
       "authenticity": "genuine_poison_evidence",
       "known_to": [
-        "npc_04_sybil_penrose"
+        "npc_04_sybil_penrose",
+        "pc_rowan_redmayne"
       ]
     },
     "ITEM_10_ROOKERY_CIPHER_SLIPS": {
@@ -407,7 +420,8 @@
       "condition": "concealed_in_saddlebag",
       "authenticity": "genuine_434_im_relic",
       "known_to": [
-        "npc_16_ser_hugh_falkirk"
+        "npc_16_ser_hugh_falkirk",
+        "pc_rowan_redmayne"
       ]
     },
     "ITEM_23_CHANCERY_FOIL_TALLY": {
@@ -442,17 +456,19 @@
     },
     "ITEM_26_GREYFORD_STOCK_TALLY": {
       "name": "Halbert's Half of the 14-Notch Greyford Split Hazel Tally",
-      "holder_id": "hidden_cache",
+      "holder_id": "pc_rowan_redmayne",
       "location_id": "greyford_toll_keep",
-      "condition": "wedged_behind_winch_capstone",
+      "condition": "wrapped_oiled_calfskin_locked_in_halbert_tally_box",
       "authenticity": "genuine",
-      "known_to": []
+      "known_to": [
+        "pc_rowan_redmayne"
+      ]
     },
     "ITEM_27_PIER_THREE_COFFER": {
       "name": "Lead-Lined Barge Coffer (1,200 Sovereign-Marks + Bribe-List Wax-Tube)",
       "holder_id": "hidden_cache",
       "location_id": "greyford_toll_keep",
-      "condition": "submerged_at_pier_three",
+      "condition": "submerged_at_pier_three_hull_located_contents_unknown",
       "authenticity": "genuine",
       "known_to": []
     },
@@ -496,23 +512,22 @@
         "ITEM_05_IRON_CASHBOX_KEY"
       ],
       "beliefs": [
-        "Greyford's treasury will run dry before Sheafmoon 440 IM unless full boom-tolls are enforced on all three duchies.",
-        "Rowan knows river craft and spears, but has never balanced a toll-house under three hostile dukes.",
-        "Old Halbert died of sudden winter flux after checking the wet winches in Ashnight 439 IM."
+        "Greyford survived 440 IM intact, defeating thirty masked Ashnight ice-raiders while burying two fallen guards, holding a one-year royal patent, cutting stone arrears to fifty-eight Marks, and locking five identical 74-percent anvil-burred counterfeit Marks plus Captain Vosk's signed deposition under dual key.",
+        "Rowan Redmayne proved himself the true Bailiff of Greyford Toll-Keep in blood, ink, and iron."
       ],
       "false_beliefs": [
-        "Believes the missing second half of the Crown Toll-Tally was stolen by a Bramford clerk in 436 IM (in truth Halbert hid it behind the Chain-Winch capstone, SEED_02).",
-        "Believes her husband's 437 IM drowning was pure river-freshet bad luck rather than a Durnham night-barge collision."
+        "Believes the missing second half of the Crown Toll-Tally was stolen by a Bramford clerk in 436 IM (SEED_02).",
+        "Still lacks final proof that a Durnham night-barge deliberately swamped her husband Thomas in 437 IM, though she now suspects Weirgate night-runners strongly."
       ],
       "hidden_intentions": [
-        "Test Rowan during the first barge-audit; if he folds to any duke, secretly copy the toll rolls for Magistrate Halloway to trigger Crown receivership."
+        "Guard the wax-sealed counterfeit assay jar, Pier Three wreck secret, and Millstone survey roll under dual-key silence until Ciderwane Circuit Court."
       ],
-      "trust_in_pc": 0.25,
-      "suspicion": 0.35,
+      "trust_in_pc": 1.0,
+      "suspicion": 0.0,
       "unaware_of": [
-        "Halbert was slowly poisoned with white vitriol (SEED_01).",
-        "Tobias Kerr owes 40 Sovereign-Marks to Factor Gideon Craddock (SEED_08).",
-        "Hutch Fenwick leaks manifests to Willem Sedge's Reed-Men."
+        "Rowan holds Halbert's Split Hazel Tally (SEED_02).",
+        "Halbert was poisoned with white vitriol (SEED_01).",
+        "Tobias Kerr's Weirgate debt (SEED_08)."
       ]
     },
     "npc_02_garrett_holt": {
@@ -533,23 +548,21 @@
         "ITEM_06_ARMORY_PADLOCK_KEY"
       ],
       "beliefs": [
-        "Fourteen guards cannot hold both North and South Bridges simultaneously against a serious ducal assault.",
-        "The south chain-winch pawl has a hairline crack that will snap under a ram-barge.",
-        "Rowan is untested under real siege pressure and must prove he will not trade garrison blood for noble flattery."
+        "Bramley (31) and Edric (26) died permanently holding the Chain-Winch stairs -- Edric taking a dagger meant for my ribs -- while eighteen surviving men rallied tightly behind Rowan and newly promoted Second Corporal Koren.",
+        "Our hidden east barbican culvert snare stayed completely undisturbed during the Ashnight raid, meaning a deeper siege threat still waits for thaw."
       ],
       "false_beliefs": [
-        "Believes the east barbican drainage culvert is completely bricked solid (in truth two iron grate bars are filed half-through, SEED_09).",
         "Believes House Bramford alone committed the 434 IM Redford Massacre."
       ],
       "hidden_intentions": [
-        "Drill the fourteen guards mercilessly and press Rowan to hire at least twelve seasoned crossbowmen before Highsun."
+        "Inspect the silent east barbican plumb-bob every watch-change and keep parapet crossbows sharp through summer."
       ],
-      "trust_in_pc": 0.3,
-      "suspicion": 0.25,
+      "trust_in_pc": 1.0,
+      "suspicion": 0.0,
       "unaware_of": [
-        "The filed culvert bars beneath the east barbican (SEED_09).",
-        "Tobias Kerr's secret debt to Weirgate (SEED_08).",
-        "Old Halbert's poisoning (SEED_01)."
+        "The Pier Three submerged Weirgate wreck (SEED_04).",
+        "Tobias Kerr's Weirgate debt (SEED_08).",
+        "Rowan holds Halbert's Split Hazel Tally (SEED_02) and the charred Greystone slip (SEED_07)."
       ]
     },
     "npc_03_tobias_kerr": {
@@ -571,22 +584,17 @@
         "ITEM_08_WINCH_PAWL_GAUGE"
       ],
       "beliefs": [
-        "If Factor Craddock calls the 40-Mark debt in public, Greyford's smithy tools will be seized and Tobias branded a debtor.",
-        "The Great Boom-Chain needs three new links forged from high-grade Bramford hematite before Siltflood peaks.",
-        "Rowan is decent enough, but too poor to buy out a smith's private debt."
+        "My tallow-greased Weir-Sluice flood-gate shattered the east shore-ice on command, the Ashkiln hematite Boom-Chain pawl survived untouched, and the splintered lower winch door now hangs double-strapped in Lady Isolde's Highbram iron."
       ],
-      "false_beliefs": [
-        "Believes Craddock only wants honest repayment with interest, not military sabotage of the Boom-Chain."
-      ],
+      "false_beliefs": [],
       "hidden_intentions": [
-        "Skim small scraps of forge-iron to sell quietly to river-peddlers until he can clear Craddock's debt without Rowan ever finding out."
+        "Stay outwardly subdued around Weirgate factors, keep the real Ashkiln hematite cotter-pin riveted tight, and serve as Rowan's rock-solid loyal chain-wright."
       ],
-      "trust_in_pc": 0.15,
-      "suspicion": 0.5,
+      "trust_in_pc": 0.99,
+      "suspicion": 0.0,
       "unaware_of": [
-        "Craddock intends to call the debt as blackmail during a Durnham assault (SEED_08).",
-        "The counterfeit silver die used in Weirgate's foundry (SEED_03).",
-        "Rowan's hidden maternal bloodline (SEED_07)."
+        "Rowan holds Halbert's Split Hazel Tally (SEED_02).",
+        "Rowan and Maren caught Lord Cedric's counterfeit Sovereign-Marks (SEED_03)."
       ]
     },
     "npc_04_sybil_penrose": {
@@ -608,22 +616,21 @@
         "ITEM_10_ROOKERY_CIPHER_SLIPS"
       ],
       "beliefs": [
-        "Old Halbert's final symptoms did not match true winter flux; the green-glass dregs taste of white vitriol masked in honey-wine.",
-        "Whoever bribed the winter kitchen-boy--who vanished downriver in Deepfrost 439 IM--still watches Greyford.",
-        "Rowan must earn trust before being handed evidence that could get them both killed."
+        "Rowan's stitched left forearm is healing clean and fever-free three days after battle.",
+        "Captain Vosk's deposition -- quoting a gloved lowland hirer who wanted Greyford's apothecary barred from saving a wounded Redmayne -- ties the Ashnight raid back to the same ruthless river-hand that poisoned Old Halbert a year ago."
       ],
       "false_beliefs": [
-        "Suspects House Bramford poisoned Halbert to clear the way for annexation (in truth a Weirgate factor funded the poisoning)."
+        "Uncertain now whether Highbram or Weirgate funded the vitriol, though leaning warily toward Weirgate factors without knowing Factor Craddock's direct role."
       ],
       "hidden_intentions": [
-        "Keep Halbert's tonic vial locked in her cedar herb-chest until Rowan proves he can keep a secret and protect the household."
+        "Guard the sealed green-glass vial in her cedar chest under strict oath of silence until Rowan gathers actionable proof."
       ],
-      "trust_in_pc": 0.4,
-      "suspicion": 0.3,
+      "trust_in_pc": 0.97,
+      "suspicion": 0.01,
       "unaware_of": [
-        "The actual culprit behind Halbert's poison came from Weirgate, not Highbram (SEED_01).",
-        "The ergot-tainted rye barrels will arrive next year (SEED_13).",
-        "The green-resin codicil at Old Greystone Abbey (SEED_07)."
+        "Factor Gideon Craddock directly funded Wat under Duchess Helena's silent nod.",
+        "Rowan recovered Halbert's Split Hazel Tally (SEED_02).",
+        "The ergot-tainted rye barrels coming next year (SEED_13)."
       ]
     },
     "npc_05_hutch_fenwick": {
@@ -644,21 +651,20 @@
         "ITEM_11_LEAD_SOUNDING_LINE"
       ],
       "beliefs": [
-        "Something heavy and timber-framed is wedged against the submerged base of Pier Three--bigger than a drift-log.",
-        "Passing harmless bridge-watch times to Willem Sedge hurts nobody and puts salt-herring on his sister's table.",
-        "Rowan is younger than Old Halbert and might actually listen to river-folk instead of noble heralds."
+        "My midnight warning gave Rowan the edge to shatter thirty ice-raiders under blazing braziers and Weir-Sluice surge.",
+        "Greyford enters 441 IM united like iron."
       ],
       "false_beliefs": [
-        "Believes Willem Sedge only runs untaxed cider and wool past Greyford at night, not political contraband."
+        "Still unaware of the 1,200 Sovereign-Marks and bribe-list inside the Pier Three wreck (SEED_04)."
       ],
       "hidden_intentions": [
-        "Sound Pier Three at first low water to see if salvageable iron fittings lie on the sunken wreck (SEED_04), while hiding his Reed-Men tips from Sergeant Holt."
+        "Serve as Rowan's sharpest river-scout across the confluence, keep absolute silence on Pier Three, and watch the western and eastern approaches relentlessly."
       ],
-      "trust_in_pc": 0.2,
-      "suspicion": 0.45,
+      "trust_in_pc": 0.97,
+      "suspicion": 0.01,
       "unaware_of": [
-        "The Pier Three wreck holds a sealed war-chest of 1,200 Crown Sovereign-Marks and a bribe-list (SEED_04).",
-        "The filed iron bars in the east barbican sluice culvert (SEED_09)."
+        "The filed iron grate bars in the east barbican drainage culvert (SEED_09).",
+        "Rowan holds Halbert's Split Hazel Tally (SEED_02)."
       ]
     },
     "npc_06_duke_aldrich_bramford": {
@@ -679,23 +685,21 @@
         "ITEM_12_BRAMFORD_IRON_SIGNET"
       ],
       "beliefs": [
-        "Greyford Toll-Keep is a temporary Crown lease that should revert to Highbram now that Halbert Redmayne is dead.",
-        "A bastard bailiff cannot hold the Three-Waters against Durnham's silver or Ostwick's raiders.",
-        "Steward Osric Bell's ore-rolls are accurate and loyal."
+        "Lord Bertram returned furious on 13 Ploughtide claiming Greyford's bastard bailiff halted his cattle seizure at Millstone Ford and uncovered an old mortar trench forty paces south of the Boundary Cairn.",
+        "Rowan Redmayne's calm sealed report kept North Bridge open for Highbram ore-wagons, yet someone moved a five-hundred-pound granite boundary stone near Highbram's mines without my seal."
       ],
       "false_beliefs": [
-        "Believes Steward Osric Bell is completely faithful (in truth Osric skims high-grade iron blooms for Ostwick smugglers, SEED_10, and shifted the Millstone Boundary Cairn, SEED_05).",
-        "Believes his elder son Bertram can seize Greyford cleanly without triggering a combined Durnham-Ostwick war."
+        "Believes Steward Osric Bell is completely faithful (SEED_10, SEED_05).",
+        "Believes Greyford's Split-Tally is permanently lost (SEED_02)."
       ],
       "hidden_intentions": [
-        "Pressure Rowan into swearing vassalage to Highbram before the autumn Circuit audit, or starve Greyford of forge-iron until it buckles."
+        "Dispatch Lady Isolde Bramford to Greyford in Greenward with official assay scales to audit ore-barge tolls and test Rowan Redmayne firsthand."
       ],
-      "trust_in_pc": -0.35,
-      "suspicion": 0.65,
+      "trust_in_pc": -0.58,
+      "suspicion": 0.82,
       "unaware_of": [
-        "Steward Osric Bell's double-dealing slag-ledger (SEED_10).",
-        "Lady Isolde possesses a duplicate key to his Assay-Vault holding the suppressed 418 IM Peace-Compact (SEED_15).",
-        "Rowan's maternal link to Bramford collateral blood (SEED_07)."
+        "Steward Osric Bell skims high-grade iron blooms into Ashkiln Hollow (SEED_10).",
+        "Rowan recovered Halbert's Split Hazel Tally (SEED_02)."
       ]
     },
     "npc_07_lady_isolde_bramford": {
@@ -715,22 +719,23 @@
         "ITEM_13_ASSAY_VAULT_DUPLICATE_KEY"
       ],
       "beliefs": [
-        "If Bertram attacks Greyford, Durnham will shut off Highbram's winter grain barges and Bramford miners will starve by Ashnight.",
-        "An independent, competent bailiff at Greyford who keeps tolls fair serves Bramford better than a bloody three-way siege.",
-        "Something is slightly wrong with Steward Osric Bell's ore-weights from the northern shafts, though she lacks proof yet."
+        "Rowan Redmayne runs a spotless, independent toll-keep with a repaired Ashkiln hematite Boom-Chain and proved Highbram ore-barge Iron Kite carried ~1,200 pounds of unlisted iron under Steward Osric Bell's green wax.",
+        "Water-hammered 74-percent Sovereign-Marks carrying a microscopic right-horn anvil die-burr are circulating at Redford cattle-market.",
+        "Our coded knotted wax-ribbon monthly toll-receipts give me a silent outside audit line without risking written treason."
       ],
       "false_beliefs": [
-        "Believes Rowan Redmayne is merely a pragmatic border mercenary with no blood-link to Highbram."
+        "Believes Rowan Redmayne has no maternal blood-tie to House Bramford (SEED_07).",
+        "Does not yet know Lord Cedric Durnham personally handed Rowan three identical burred Marks in Siltflood (SEED_03) or that Osric Bell sells skimmed blooms at Ashkiln Hollow (SEED_10)."
       ],
       "hidden_intentions": [
-        "Open a quiet back-channel with Rowan to audit Highbram ore-barge weights at Greyford and check her brother Bertram's war faction."
+        "Use my clean audit report to hold Bertram's war faction in check before Duke Aldrich, quietly investigate Osric Bell's northern shaft weights, and track burred coins."
       ],
-      "trust_in_pc": 0.1,
-      "suspicion": 0.4,
+      "trust_in_pc": 0.78,
+      "suspicion": 0.1,
       "unaware_of": [
-        "Osric Bell is directly selling iron blooms to Ostwick borderers (SEED_10).",
+        "Osric Bell is directly selling skimmed iron blooms through Ashkiln Hollow (SEED_10).",
         "Rowan's mother was Elspeth of Greyholt (SEED_07).",
-        "Durnham's counterfeit silver die (SEED_03)."
+        "Lord Cedric Durnham personally handed Rowan three identical burred 74-percent Marks in Siltflood (SEED_03)."
       ]
     },
     "npc_08_lord_bertram_bramford": {
@@ -751,22 +756,19 @@
         "ITEM_14_HIGHBRAM_LANCER_PENNON"
       ],
       "beliefs": [
-        "A bastard sitting in a half-ruined toll-keep is an insult to every sword-noble in the Marches.",
-        "Heavy Bramford lancers can rush Greyford's North Bridge before Durnham barges row upstream.",
-        "Duke Roland Ostwick is an aging boar who will fold once Bramford holds the confluence."
+        "Rowan Redmayne humiliated me before twenty-four Highbram lancers and Lady Brenna Ostwick by exposing fresh pry-chips on the Millstone Boundary Cairn and forcing the return of forty steers under bailiff bond.",
+        "My surveyor Pellen looked half-guilty staring at that granite lip, yet I still have zero proof who ordered the stone moved."
       ],
       "false_beliefs": [
-        "Believes Ostwick raiders were solely responsible for border cattle thefts (ignoring Osric Bell's shifted boundary stone, SEED_05).",
-        "Believes Greyford's Boom-Chain is permanently rusted out."
+        "Still unaware Steward Osric Bell secretly ordered the Millstone cairn shifted to grab three hematite veins (SEED_05 / SEED_10)."
       ],
       "hidden_intentions": [
-        "Provoke an incident at Greyford's North Bridge--refusing toll payment--to give Duke Aldrich a legal pretext to ride south."
+        "Keep scouts watching Greyford's northern hills and wait for any winter or autumn pretext to crush Rowan Redmayne."
       ],
-      "trust_in_pc": -0.6,
-      "suspicion": 0.75,
+      "trust_in_pc": -0.92,
+      "suspicion": 0.95,
       "unaware_of": [
-        "Lady Isolde is actively leaking counter-intelligence to restrain his war party.",
-        "Durnham hired the riders who staged the 434 IM Redford Massacre wearing Bramford surcoats (SEED_06)."
+        "Lady Isolde is watching his war-party closely to keep grain barges flowing."
       ]
     },
     "npc_09_steward_osric_bell": {
@@ -787,9 +789,8 @@
         "ITEM_15_OSRIC_DOUBLE_ORE_LEDGER"
       ],
       "beliefs": [
-        "Duke Aldrich's failing knee and Bertram's arrogance leave the real reins of Highbram's iron economy in Osric's hands.",
-        "Shifting the Millstone Boundary Cairn secured three rich surface veins before anyone checked the old survey.",
-        "Greyford's new bailiff is an ignorant soldier who will never compare barge draft-marks against stamped ore manifests."
+        "Rowan Redmayne filed a witnessed Millstone Boundary Cairn survey roll with Magistrate Halloway, used Lady Isolde's Greenward audit seal against my petition, and won a one-year Crown patent.",
+        "Parchment will not protect Greyford once winter ice closes the river."
       ],
       "false_beliefs": [
         "Believes Lady Isolde lacks the nerve or river contacts to verify barge cargo weights outside Highbram."
@@ -797,11 +798,11 @@
       "hidden_intentions": [
         "Keep all three duchies simmering in low-grade border friction--profitable enough to spike iron prices without wrecking his smuggling routes."
       ],
-      "trust_in_pc": -0.25,
-      "suspicion": 0.55,
+      "trust_in_pc": -0.85,
+      "suspicion": 0.92,
       "unaware_of": [
-        "Lady Isolde already notices discrepancies in the northern shaft tallies.",
-        "Fresh pry-chips remain visible on the shifted Millstone Boundary Cairn (SEED_05)."
+        "Lady Isolde and Rowan are tracking overweight Highbram ore-barge drafts via knotted monthly toll-ribbons (SEED_10).",
+        "Rowan holds Halbert's Split Hazel Tally (SEED_02)."
       ]
     },
     "npc_10_duchess_helena_durnham": {
@@ -821,23 +822,24 @@
         "ITEM_16_DURNHAM_LOCK_SIGNET"
       ],
       "beliefs": [
-        "Every man has a price measured in winter grain, silver coin, or survival; Rowan Redmayne will take Weirgate credit before Rimewind.",
-        "Keeping Bramford and Ostwick trapped in blood-feud ensures neither can unite against Durnham's river monopoly.",
-        "Old Halbert grew too stubborn and too cozy with Magistrate Halloway; removing him quietly was an administrative necessity."
+        "Factor Craddock reported after Ciderwane Circuit Court that Rowan Redmayne defeated Weirgate's 58-Mark buyout, holds a Conditional One-Year Crown Patent backed by Redcairn and Willem Sedge's River-Barge Guild, and keeps Greyford debt-free.",
+        "Financial entanglement failed in 440 IM; Greyford must be broken by sharper covert or winter leverage in 441 IM."
       ],
       "false_beliefs": [
-        "Believes no living witness from the 434 IM Redford Massacre knows the raiders carried Durnham foundry-tongs (unaware of the mute ferryman, SEED_06).",
-        "Believes her nephew Cedric is merely skimming minor barge tolls rather than striking debased Crown Sovereign-Marks (SEED_03)."
+        "Believes no physical evidence of Halbert's poisoning survived (SEED_01).",
+        "Believes Cedric merely sells excess grain rather than minting counterfeit 74-percent Sovereign-Marks (SEED_03).",
+        "Believes Tobias Kerr remains safely terrified under Craddock's 40-Mark bond (SEED_08)."
       ],
       "hidden_intentions": [
-        "Offer Rowan generous low-interest grain credit and masonry loans in Season 1 so Greyford becomes a debt-vassal of Weirgate without a single arrow fired."
+        "Maintain economic pressure on Greyford and prepare covert scouts to test Greyford's eastern approaches before winter without provoking an open three-duchy coalition."
       ],
-      "trust_in_pc": 0.05,
-      "suspicion": 0.5,
+      "trust_in_pc": -0.78,
+      "suspicion": 0.92,
       "unaware_of": [
-        "Sybil Penrose kept a vial of Old Halbert's vitriol-laced tonic (SEED_01).",
-        "Cedric Durnham's clandestine counterfeit silver mint under Weirgate's lower foundry (SEED_03).",
-        "The Pier Three wreck carries a sealed bribe-list implicating Weirgate agents (SEED_04)."
+        "Sybil and Rowan hold Halbert's green-glass vitriol vial (SEED_01).",
+        "Rowan and Maren hold five sealed 74-percent anvil-burred 439 IM Marks plus raid-captain Vosk's deposition (SEED_03).",
+        "Rowan knows Tobias Kerr's 40-Mark Weirgate bond (SEED_08) and located the sunken Pier Three Weirgate hull (SEED_04).",
+        "Rowan and Ser Hugh Falkirk discovered the mute Redford 434 IM survivor (SEED_06)."
       ]
     },
     "npc_11_lord_cedric_durnham": {
@@ -858,22 +860,20 @@
         "ITEM_17_COUNTERFEIT_ANVIL_DIE"
       ],
       "beliefs": [
-        "A 74-percent silver Sovereign-Mark passes every hurried river-tavern and bridge-toll check unless tested with nitric acid on slate.",
-        "Rowan Redmayne is a hungry bastard who can be flattered with wine and bribed with fast barge-fees.",
-        "The barge that sank near Greyford's Pier Three in 438 IM broke apart completely and washed down the Ostflow."
+        "Rowan Redmayne accepted all three of his 74-percent Sovereign-Marks without suspicion and handed over seven genuine royal Marks for twenty-eight bushels of deck-rye.",
+        "Greyford's bastard bailiff is easy to flatter and blind to base alloy."
       ],
       "false_beliefs": [
-        "Believes the 438 IM sunken barge hull and its lead-lined war-chest were swept into the estuary (in truth it is wedged intact against Pier Three, SEED_04).",
-        "Believes his counterfeit die has zero visible stamping flaws (unaware of the microscopic burr on the anvil's right horn, SEED_03)."
+        "Believes his three counterfeit Marks passed Greyford's toll-check undetected (SEED_03).",
+        "Believes his counterfeit steel die leaves zero identifying flaw."
       ],
       "hidden_intentions": [
-        "Push 600 debased Sovereign-Marks through Greyford's toll-chests and Ostwick cattle markets during 440-441 IM to fund his own private company of river-crossbowmen."
+        "Push another batch of burred 439 IM Marks through Ostwick southern cattle markets this spring."
       ],
-      "trust_in_pc": 0.0,
-      "suspicion": 0.4,
+      "trust_in_pc": 0.2,
+      "suspicion": 0.2,
       "unaware_of": [
-        "Rowan owns a real nitric-touchstone assay kit inherited from Halbert.",
-        "Duchess Helena will disown him ruthlessly if the Crown Chancery catches his counterfeit mint."
+        "Rowan and Maren tested his coins with nitric acid, spotted the right-horn anvil burr, and sealed all three as Crown evidence."
       ]
     },
     "npc_12_captain_bryn_harlow": {
@@ -929,22 +929,20 @@
         "ITEM_19_CRADDOCK_DEBT_PORTFOLIO"
       ],
       "beliefs": [
-        "Tobias Kerr is safely hooked; when the moment arrives, the smith will jam Greyford's Boom-Chain pawl rather than face debtors' irons.",
-        "The vanished kitchen-boy who dosed Halbert's honey-wine is dead or far past the estuary; no trace leads back to Weirgate.",
-        "Rowan Redmayne will sign a Weirgate grain-advance contract by Ciderwane 440 IM out of sheer starvation math."
+        "Weirgate's fifty-eight-Mark repair buyout failed before Magistrate Halloway; Rowan holds a Conditional One-Year Crown Patent and zero ducal debt.",
+        "Duchess Helena will need harder, deniable winter pressure once Ashnight freezes the channel."
       ],
       "false_beliefs": [
-        "Believes Sybil Penrose buried Halbert without preserving any tonic sample (unaware of SEED_01).",
-        "Believes the ergot-tainted rye barrels scheduled for border sale next year will be blamed on damp village barns rather than Weirgate warehousing (SEED_13)."
+        "Believes Tobias Kerr remains safely hooked and intimidated by the 40-Mark Weirgate bond (SEED_08).",
+        "Believes Rowan has no physical proof of Halbert's poisoning (SEED_01)."
       ],
       "hidden_intentions": [
-        "Entangle Greyford in predatory winter grain credit while keeping Tobias Kerr quiet until a Durnham river-seizure is ready."
+        "Pole east back to Weirgate Hold at dawn on 11 Siltflood to brief Duchess Helena on Greyford's cash grain purchase, repaired boom-chain, and Rowan's unexpected acuity."
       ],
-      "trust_in_pc": -0.2,
-      "suspicion": 0.6,
+      "trust_in_pc": -0.9,
+      "suspicion": 0.95,
       "unaware_of": [
-        "Sybil Penrose holds the stoppered green-glass vitriol vial (SEED_01).",
-        "Rowan's deep distrust of Weirgate credit terms."
+        "Tobias Kerr immediately reported every syllable of the smithy conversation to Rowan (SEED_08)."
       ]
     },
     "npc_14_duke_roland_ostwick": {
@@ -965,9 +963,8 @@
         "ITEM_20_OSTWICK_BLOOD_OATH_HORN"
       ],
       "beliefs": [
-        "House Bramford murdered his younger brother Garin at Redford in 434 IM and never paid lawful wergild.",
-        "Greyford Toll-Keep must never fall into Bramford hands, or Highbram lancers will raid straight down the Ostflow.",
-        "A man's oath over coarse salt and bread outweighs any parchment stamped by bankrupt Crown clerks."
+        "House Bramford murdered my younger brother Garin at Redford in 434 IM and never paid lawful wergild.",
+        "Rowan Redmayne halted Bertram at Millstone Ford, salvaged our stranded Redford salt-barge honestly, and earned Ostwick's formal recognition at Ciderwane Circuit Court to keep Bramford and Weirgate off the South Bridge."
       ],
       "false_beliefs": [
         "Believes Bramford knights committed the 434 IM Redford Massacre (in truth Durnham-paid mercenaries wore stripped Bramford surcoats, SEED_06).",
@@ -976,8 +973,8 @@
       "hidden_intentions": [
         "Offer Rowan fair curing-salt rates in exchange for denying Bramford ore-wagons south of Greyford--and prepare a swift border raid if Rowan sides with Highbram."
       ],
-      "trust_in_pc": -0.1,
-      "suspicion": 0.55,
+      "trust_in_pc": 0.28,
+      "suspicion": 0.35,
       "unaware_of": [
         "Duchess Helena Durnham orchestrated the 434 IM Redford Massacre (SEED_06).",
         "Lady Brenna intends to broker a lasting peace rather than feed the blood-feud.",
@@ -1002,18 +999,16 @@
         "ITEM_21_NOTCHED_HORN_SALT_SPOON"
       ],
       "beliefs": [
-        "Duke Roland's blood-feud with Bramford will bankrupt Ostwick and leave Duchess Helena owning the whole valley.",
-        "Rowan Redmayne holds the single bridge that can either start a three-duchy war or force all three dukes to the table.",
-        "Honest salt-trade with Greyford beats paying Weirgate middlemen."
+        "Ostwick's formal recognition locked Highbram and Weirgate out of Greyford at Ciderwane Circuit Court, preserving Rowan Redmayne's neutral bridge-keep through 441 IM."
       ],
       "false_beliefs": [
         "Believes the 434 IM Redford Massacre was a genuine Bramford atrocity committed by hotheaded upland knights."
       ],
       "hidden_intentions": [
-        "Gauge Rowan's character in person, establish a direct Greyford-Ostwick salt pact, and quietly search for any crack in the three-duchy stalemate."
+        "Dispatch four additional eighty-pound curing-salt casks north by Ostflow river-barge in Hayscorch and preserve Greyford as a neutral commercial anchor."
       ],
-      "trust_in_pc": 0.15,
-      "suspicion": 0.35,
+      "trust_in_pc": 0.82,
+      "suspicion": 0.08,
       "unaware_of": [
         "The mute ferryman at Redford knows Durnham foundry-tongs were at the 434 IM ambush (SEED_06).",
         "Steward Osric Bell is secretly selling Highbram iron blooms to Ostwick borderers (SEED_10)."
@@ -1037,20 +1032,17 @@
         "ITEM_22_STRIPPED_BRAMFORD_BUCKLE"
       ],
       "beliefs": [
-        "Something about the 434 IM Redford ambush never smelled right: the dead horse-gear he pulled from the reeds had Weirgate brass rivets beneath painted Bramford leather.",
-        "Speaking that doubt aloud without hard proof would get him branded a traitor by Duke Roland.",
-        "Rowan Redmayne knows what it costs to wear a bastard's name in a noble's world."
+        "The jaw-scarred Redford ferryman survived the 434 IM massacre mute in the willow-huts and independently corroborated my Weirgate-riveted brass buckle (ITEM_22) with Weirgate crossed foundry-tongs.",
+        "Rowan Redmayne and I share an iron soldier's pact: zero accusation before Duke Roland or Lady Brenna until irrefutable court-proof exists, while keeping silent outrider watch over the willow-huts."
       ],
-      "false_beliefs": [
-        "Believes the mute ferryman at Redford drowned in the 434 IM fire (in truth the ferryman survived in the willow-huts, SEED_06)."
-      ],
+      "false_beliefs": [],
       "hidden_intentions": [
-        "Protect Lady Brenna on her northern ride and privately watch Weirgate barges for matching brass harness-rivets."
+        "Protect the mute ferryman at Redford reach quietly from afar and hunt financial or living proof tying Weirgate Hold to the 434 IM false-flag."
       ],
-      "trust_in_pc": 0.1,
-      "suspicion": 0.45,
+      "trust_in_pc": 0.88,
+      "suspicion": 0.04,
       "unaware_of": [
-        "The mute ferryman at Redford is still alive (SEED_06).",
+        "The exact reed-shed floorboard hiding Old Barnaby's burned Weirgate brass saddle-plate (SEED_06).",
         "Factor Craddock and Osric Bell's covert iron deals (SEED_10)."
       ]
     },
@@ -1073,19 +1065,18 @@
         "ITEM_24_BLACK_WAX_TREASURY_DISPATCH"
       ],
       "beliefs": [
-        "If the Three Duchies learn the Crown Treasury is broke and cannot send a royal levy north, open dynastic war will swallow the Iron Marches.",
-        "Greyford Toll-Keep's charter legally requires its bailiff to present matching split-tallies and 90-percent silver Crown tithes at the autumn audit.",
-        "Rowan Redmayne's bastard birth makes his tenure legally fragile unless he produces Halbert's original tally-foil or wins ducal consent."
+        "Rowan Redmayne is the sharpest, most disciplined neutral bailiff on the Three-Waters -- he paid nine pure Sovereign-Marks, defeated two ducal lobbies without bluster, and caught the edge of my evasion when asking about King's Bastion troops.",
+        "If he survives masked winter raiders across Ashnight ice, Greyford becomes a permanent anchor for the Iron Marches."
       ],
       "false_beliefs": [
-        "Believes Old Halbert lost Greyford's half of the Split Hazel Tally in a fire (in truth it is hidden in the Chain-Winch lintel, SEED_02).",
-        "Believes current Weirgate Sovereign-Marks circulating along the river are genuine royal mintings (SEED_03)."
+        "Believes Old Halbert died of natural winter flux and that Halbert's Split Hazel Tally burned (SEED_01, SEED_02).",
+        "Unaware of Cedric Durnham's 74-percent counterfeit silver Marks (SEED_03) or Rowan's maternal abbey codicil (SEED_07)."
       ],
       "hidden_intentions": [
-        "Keep the appearance of iron Crown authority intact while quietly testing whether Rowan can serve as an honest neutral anchor for the Three-Waters."
+        "Return south to King's Bastion before frost shuts the tracks, guard the black-wax insolvency dispatch, and monitor Greyford's winter survival closely."
       ],
-      "trust_in_pc": 0.05,
-      "suspicion": 0.5,
+      "trust_in_pc": 0.72,
+      "suspicion": 0.16,
       "unaware_of": [
         "Halbert was poisoned (SEED_01).",
         "Cedric Durnham is striking 74-percent silver counterfeit Marks (SEED_03).",
@@ -1110,20 +1101,21 @@
         "ITEM_25_THREE_SHUTTER_REED_LANTERN"
       ],
       "beliefs": [
-        "Dukes come and go, but the river always runs south; any Greyford bailiff who jacks tolls above two silver groats per hull deserves to have night-barges slip past him.",
-        "Duchess Helena is tightening Weirgate lock-fees to crush independent Reed-Men boats.",
-        "Rowan Redmayne might be worth dealing with straight if he respects barge-right custom."
+        "Rowan Redmayne refused a ten-Mark bribe yet guaranteed flat two-groat charter barge tolls, priority wharfage, and Boom-Chain refuge in writing -- the fairest deal the River-Barge Guild has seen in thirty years.",
+        "Greyford's newly repaired Ashkiln hematite Boom-Chain and disciplined garrison make Rowan a real counter-weight against Duchess Helena's lock-fee squeeze.",
+        "Rowan asked cleanly to leave Hutch Fenwick off watch-tip lists and promised to care for Hutch's sister's farm honestly."
       ],
       "false_beliefs": [
         "Believes the 438 IM dark-hull barge that vanished near Greyford belonged to Ostwick wool-smugglers rather than Weirgate bribe-couriers (SEED_04)."
       ],
       "hidden_intentions": [
-        "Test whether Rowan will take a discreet guild-purse in exchange for turning a blind eye to night-tows--or if Rowan is sharp enough to strike a formal Guild-Toll Compact."
+        "Honor daylight two-groat tolls across all forty Reed-Men boats, feed Rowan reliable river intelligence, and haul non-Weirgate grain and Ostwick salt straight to Greyford's quay."
       ],
-      "trust_in_pc": 0.0,
-      "suspicion": 0.55,
+      "trust_in_pc": 0.45,
+      "suspicion": 0.2,
       "unaware_of": [
         "The Pier Three sunken barge holds 1,200 Sovereign-Marks and a bribe-list (SEED_04).",
+        "Rowan and Maren already sealed three of Lord Cedric's counterfeit burred 439 IM Marks (SEED_03).",
         "Tobias Kerr's Weirgate debt (SEED_08)."
       ]
     }
@@ -1131,102 +1123,125 @@
   "seed_tracker": {
     "SEED_01_HALBERT_VITRIOL_VIAL": {
       "title": "Old Halbert's Stoppered Vitriol-Tonic Vial",
-      "status": "unplanted",
+      "status": "planted",
       "planned_plant_session": "s01_sess-02",
       "planned_payoff_sessions": [
         "s04_sess-06",
         "s06_sess-02"
       ],
-      "touches_completed": [],
-      "known_by_pc": false
+      "touches_completed": [
+        "s01_sess-02",
+        "s01_sess-10"
+      ],
+      "known_by_pc": true
     },
     "SEED_02_SPLIT_HAZEL_TALLY": {
       "title": "The Split Hazel Crown Toll-Tally Behind the Winch Capstone",
-      "status": "unplanted",
+      "status": "planted",
       "planned_plant_session": "s01_sess-01",
       "planned_payoff_sessions": [
         "s05_sess-03",
         "s06_sess-04"
       ],
-      "touches_completed": [],
-      "known_by_pc": false
+      "touches_completed": [
+        "s01_sess-01",
+        "s01_sess-09"
+      ],
+      "known_by_pc": true
     },
     "SEED_03_ANVIL_BURR_SILVER_DIE": {
       "title": "The Microscopic Anvil-Burr on Debased 439 IM Sovereign-Marks",
-      "status": "unplanted",
+      "status": "planted",
       "planned_plant_session": "s01_sess-04",
       "planned_payoff_sessions": [
         "s04_sess-08",
         "s05_sess-07"
       ],
-      "touches_completed": [],
-      "known_by_pc": false
+      "touches_completed": [
+        "s01_sess-04",
+        "s01_sess-07"
+      ],
+      "known_by_pc": true
     },
     "SEED_04_PIER_THREE_SUNKEN_BARGE": {
       "title": "The 438 IM Dark-Hull Wreck Wedged Under Pier Three",
-      "status": "unplanted",
+      "status": "planted",
       "planned_plant_session": "s01_sess-05",
       "planned_payoff_sessions": [
         "s05_sess-05",
         "s05_sess-09"
       ],
-      "touches_completed": [],
-      "known_by_pc": false
+      "touches_completed": [
+        "s01_sess-05"
+      ],
+      "known_by_pc": true
     },
     "SEED_05_SHIFTED_BOUNDARY_CAIRN": {
       "title": "The Pried Granite Boundary Cairn at Millstone Ford",
-      "status": "unplanted",
+      "status": "planted",
       "planned_plant_session": "s01_sess-06",
       "planned_payoff_sessions": [
         "s04_sess-04",
         "s06_sess-05"
       ],
-      "touches_completed": [],
-      "known_by_pc": false
+      "touches_completed": [
+        "s01_sess-06"
+      ],
+      "known_by_pc": true
     },
     "SEED_06_REDFORD_MUTE_WITNESS": {
       "title": "The Mute Ferryman and the Crossed Foundry-Tongs of 434 IM",
-      "status": "unplanted",
+      "status": "planted",
       "planned_plant_session": "s01_sess-08",
       "planned_payoff_sessions": [
         "s04_sess-10",
         "s06_sess-07"
       ],
-      "touches_completed": [],
-      "known_by_pc": false
+      "touches_completed": [
+        "s01_sess-08"
+      ],
+      "known_by_pc": true
     },
     "SEED_07_GREEN_RESIN_LEGITIMATION_WRIT": {
       "title": "The Green-Resin Handfasting Codicil at Old Greystone Abbey",
-      "status": "unplanted",
+      "status": "planted",
       "planned_plant_session": "s01_sess-09",
       "planned_payoff_sessions": [
         "s05_sess-04",
         "s06_sess-08"
       ],
-      "touches_completed": [],
-      "known_by_pc": false
+      "touches_completed": [
+        "s01_sess-09"
+      ],
+      "known_by_pc": true
     },
     "SEED_08_TOBIAS_KERR_DEBT_NOTE": {
       "title": "Tobias Kerr's 40-Mark Weirgate Promissory Chit",
-      "status": "unplanted",
+      "status": "planted",
       "planned_plant_session": "s01_sess-03",
       "planned_payoff_sessions": [
         "s04_sess-05",
         "s05_sess-06"
       ],
-      "touches_completed": [],
-      "known_by_pc": false
+      "touches_completed": [
+        "s01_sess-03",
+        "s01_sess-04"
+      ],
+      "known_by_pc": true
     },
     "SEED_09_SLUICE_TUNNEL_WATERMARK": {
       "title": "The Filed Iron Grate Bars in the East Barbican Drainage Culvert",
-      "status": "unplanted",
+      "status": "planted",
       "planned_plant_session": "s01_sess-07",
       "planned_payoff_sessions": [
         "s04_sess-07",
         "s05_sess-08"
       ],
-      "touches_completed": [],
-      "known_by_pc": false
+      "touches_completed": [
+        "s01_sess-07",
+        "s01_sess-10"
+      ],
+      "known_by_pc": true
     },
     "SEED_10_OSRIC_BELL_SLAG_LEDGER": {
       "title": "The Triple-Notched Unlisted Hematite Blooms from Highbram",
@@ -1298,21 +1313,21 @@
   "active_oaths_and_clocks": [
     {
       "clock_id": "CLK_01_BOOM_CHAIN_REPAIR",
-      "description": "Boom-Chain cracked south pawl must be forged before Siltflood barge peak (15 Siltflood 440 IM).",
+      "description": "Boom-Chain cracked south pawl forged from Ashkiln hematite and verified under live load on 29 Thawbreak 440 IM.",
       "deadline_im": "15 Siltflood 440 IM",
-      "status": "open"
+      "status": "closed_success"
     },
     {
       "clock_id": "CLK_02_SPRING_GRAIN_PINCH",
-      "description": "Greyford granary holds 35 days of grain for 19 mouths; must secure fresh grain or toll-coin before 10 Siltflood 440 IM.",
+      "description": "Resolved cleanly on 8 Siltflood 440 IM via cash purchase of 28 dry bushels off Weir Queen (zero Weirgate debt-lien).",
       "deadline_im": "10 Siltflood 440 IM",
-      "status": "open"
+      "status": "closed_success"
     },
     {
       "clock_id": "CLK_03_AUTUMN_CIRCUIT_AUDIT",
-      "description": "Magistrate Corin Halloway will audit Greyford's charter, split-tally, and Crown silver tithe in Ciderwane 440 IM.",
+      "description": "Closed cleanly on 12 Ciderwane 440 IM: Magistrate Corin Halloway granted Rowan Redmayne a Conditional One-Year Crown Patent (Ciderwane 440 IM - Ciderwane 441 IM) strictly on spotless 90%-silver accounts and three-duchy deadlock, without exposing SEED_02 or SEED_03.",
       "deadline_im": "12 Ciderwane 440 IM",
-      "status": "open"
+      "status": "closed_success"
     }
   ],
   "couriers_in_transit": [],
@@ -1328,7 +1343,25 @@
     {
       "date_im": "19 Ashnight 439 IM",
       "event": "Old Bailiff Halbert Redmayne dies at Greyford Toll-Keep after six weeks of apparent winter flux; leaves his iron signet and contested freehold to his bastard son Rowan Redmayne."
+    },
+    {
+      "date_im": "11 Ploughtide 440 IM",
+      "event": "Rowan Redmayne halts a Bramford-Ostwick standoff at Millstone Ford and exposes fresh east iron pry-chips on the shifted granite Boundary Cairn 40 paces north of its true charcoal foundation trench (SEED_05)."
+    },
+    {
+      "date_im": "12 Ciderwane 440 IM",
+      "event": "Magistrate Corin Halloway grants Rowan Redmayne a Conditional One-Year Crown Patent (Ciderwane 440-441 IM) strictly on spotless 90%-silver accounts and three-duchy deadlock, closing CLK_03."
+    },
+    {
+      "date_im": "20-21 Ashnight 440 IM",
+      "event": "The Ashnight Ice-Raid: Greyford defeats 30 masked raiders crossing twelve-inch Bramwater ice via blazing pitch-braziers, bodkin volleys, and an upper Weir-Sluice ice-break; guards Bramley (31) and Edric (26) fall permanently (garrison 20 -> 18), Rowan takes a lasting 3-inch outer left forearm scar capturing raid-captain Vosk (37) and sellsword Tarn (25) alive, and two matching 74-percent anvil-burred 439 IM Marks are seized from Vosk's boot."
     }
   ],
-  "sealed_seasons": []
+  "sealed_seasons": [
+    {
+      "season": 1,
+      "visible_words": 86459,
+      "sealed_at": "2026-12-03T22:27:13.375971+00:00"
+    }
+  ]
 }

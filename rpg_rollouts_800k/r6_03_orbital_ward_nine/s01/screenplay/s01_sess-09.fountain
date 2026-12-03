@@ -1,0 +1,601 @@
+Title: The Leap-Day Hiccup
+
+/* BEAT 041 | Three Rubidium Clocks Before Midnight | 2044-02-28T20:15:00Z | LOC_FORENSICS_LAB_B3 */
+
+[PLAYER ACTION]
+On Sunday evening, February 28, 2044, less than four hours before Gregorian leap day, I finish calibrating three air-gapped, rubidium-disciplined quartz rollover loggers in Forensics Lab B-3 with David Chen. After checking passive Hub Locker H-1C baselines and reviewing Meridian Geneva's dismissive leap-day waiver to Sylvie Laurent, I carry our portable logger down to Synth Charging Cradle E-2 ahead of midnight.
+
+INT. WARD NINE SYSTEMS FORENSICS LAB (SECTOR B-3) - LATE BETA SHIFT (20:15 UTC)
+
+Sunday, February 28, 2044. 0.38g. Outer Ring.
+
+Three hours and forty-five minutes before Gregorian leap day arrives across Lagrange-Four, Forensics Lab B-3 hums with the clean, taut stillness of a launch control room running final pre-ignition checks.
+
+Along the grounded ESD bench sit three compact, matte-steel diagnostic bricks David Chen spent the last eight days soldering and shielding by hand -- RUB-LOG-01, RUB-LOG-02, and RUB-LOG-03. Each brick houses an isolated forty-eight-volt lithium-iron bench pack, a miniature rubidium atomic frequency standard locked to microsecond stability, a passive optical bus splitter, and a bare write-once fused-silica quartz recorder drum. Zero wireless radios. Zero station network bridge. Zero corporate firmware anywhere inside the aluminum casing.
+
+Behind Nadia, the copper-mesh Faraday bay stands locked under fresh civic seals, holding four silent witnesses -- CF-2043-0915-D7, Boris Koval's blue 2033 Mylar cylinder, CF-2043-1106-H1, and Captain Mateo Silva's Manifest #419 cartridge CF-2044-0220-M419. On the cork pinboard beside the bench rests one piece of genuinely clean February news: Boris Koval and Tomas Delgado's dual-witnessed ultrasonic sign-off from Friday, February twenty-sixth, certifying that the four-hundred-twelve-point-eight-kilogram forged titanium reinforcement collar is now bolted flush around North Ammonia Radiator Spine Joint 44 with zero measurable radial creep.
+
+At the secondary telemetry console, DAVID CHEN (27) bounces his left heel twice lightly against the lower deck rail, checking the twin passive building-services windows before glancing across at Nadia.
+
+DAVID
+Rubidium standards synced within thirty-eight microseconds across all three quartz bricks, boss. RUB-LOG-One stays clamped right here on Lab B-Three's civic timing trunk. RUB-LOG-Two is already spliced passively onto Trunk Nine outside Scrubber Gallery D-Seven with Tomas's sign-off -- zero intrusion, pure optical mirror tap. And RUB-LOG-Three is packed in the grounded rolling Pelican case ready for Synth Charging Cradle E-Two.
+
+NADIA
+And our two silent Hub watches?
+
+DAVID
+Diplomatic Customs Locker H-One-C is still cold as a lunar shadow -- chilled-water return flat at eighteen point four degrees Celsius, zero watts above standby locker strip lighting. Whatever fourteen-point-six-kilogram Project Tabula transceiver sits inside Henrik Solberg's vault hasn't warmed up by a tenth of a degree since MV Selene-Four sailed back for Shackleton last Sunday. Feeder S-South is equally quiet at twenty-eight watts nominal strobe load, waiting on its regular 01:58 UTC automated burst.
+
+Nadia taps the top aluminum lid of RUB-LOG-03 gently twice with her left knuckles, adjusting her anti-glare prescription lenses as she looks over a single printed civic transmittal sheet lying flat beside her brass R3-2035 Coriolis plumb-bob.
+
+The sheet arrived via audited Hub courier exactly three hours ago -- stamped MERIDIAN ORBITAL SYSTEMS // GENEVA FIRMWARE ENGINEERING COMPLIANCE WAIVER // REF: GEN-FW-2044-0228-C4, forwarded as a clipped formal courtesy copy by Chief Compliance Auditor Sylvie Laurent (52).
+
+Nadia reads the crisp, condescending corporate paragraph aloud once more so both of them hear every syllable clearly.
+
+NADIA
+"In response to Compliance Query CH1-2043-1207 regarding Appendix C, Page Four of the 2044 Epoch Certification Checklist: Meridian Geneva Firmware Engineering certifies that Deterministic Alignment Lock v4.8 handles the Gregorian intercalary day of Monday, February 29, 2044 seamlessly through automated fallback epoch-table indexing. No supplementary test vector or patch deployment is required. Local Compliance is directed to finalize 2044 station certification across all 312 Civic Synthetics prior to March first."
+
+David lets out a dry, incredulous snort, pulling the blue plastic stylus cap from between his teeth.
+
+DAVID
+Eleven weeks of radio silence after you caught the missing February twenty-ninth test vector on December seventh -- and then three hours before midnight on Sunday night, Geneva sends Sylvie Laurent a four-line corporate rubber stamp saying "trust our automated fallback indexing, sign the form by Tuesday"?
+
+NADIA
+Notice what Geneva did NOT attach to that waiver, David. Zero test-bench logs. Zero SHA-256 checksums for timestamp 2044-02-29T00:00:00Z. Zero cryptographic sign-off from an individual named flight-safety engineer -- just a collective department stamp. When an aerospace prime contractor hides behind an unsigned department stamp three hours before an orbital clock rollover, you put independent glass on the bus and keep your hand near the manual breakers.
+
+A soft knock taps twice against the frosted-glass bulkhead door.
+
+Nadia checks the corridor glass silhouette -- tall, lean, slate-blue cardigan over a crisp tailored tunic -- and slides the lab latch open.
+
+CHIEF COMPLIANCE AUDITOR SYLVIE LAURENT (52) stands in the dim outer-ring corridor completely alone -- no Director Solberg, no Unit C-19 Halcyon at her heel. Her iron-gray chignon looks slightly tighter than usual, faint winter shadows etched under her sharp pale eyes. She holds her own folded paper copy of Geneva's waiver between two fingers, the bottom corner already creased sharply once before she stopped herself from folding it into a full triangle.
+
+SYLVIE
+Good evening, Dr. Okafor. Mr. Chen. I received your formal Section Eleven notice stating Civic Forensics intends to stage a portable passive optical logger inside Synth Charging Cradle E-Two across midnight tonight.
+
+NADIA
+Under active Civic Forensics Hold CFH-2043-0915-B3 and Magistrate Kaczmarek's standing life-safety authorization, Madame Laurent. Come inside if you wish to verify the optical coupler is strictly passive read-only.
+
+Sylvie steps cleanly across the threshold into Lab B-3, glances with professional appreciation at the bare copper shielding and isolated battery leads on RUB-LOG-03, and lifts her left cuff two centimeters -- checking the smooth sweep of the blued-steel second hand on her antique wind-up Geneva mechanical watch against Lab B-3's air-gapped rubidium wall clock.
+
+20:24:18 UTC. Exact match to the tenth of a second.
+
+SYLVIE
+I have no objection to passive optical logging, Dr. Okafor. Frankly, I am relieved someone on this ring built a rubidium-referenced quartz logger outside Meridian's network.
+
+David blinks slightly from his secondary desk, surprised by the sudden sliver of unguarded honesty from Geneva's sternest auditor.
+
+NADIA
+You do not sound completely convinced by Geneva's four-line waiver, Sylvie.
+
+SYLVIE
+I have spent twenty-four years auditing orbital flight controllers, Nadia. I do not trust "automated fallback epoch-table indexing" without seeing the bench verification vector with my own eyes. Unfortunately, under Article Nine of my corporate charter, I cannot reject a Geneva Engineering Board certification waiver without documented physical fault evidence. If midnight passes clean in Cradle E-Two, I am legally obligated to sign 2044 alignment certification tomorrow morning.
+
+NADIA
+And if midnight does NOT pass clean?
+
+Sylvie meets Nadia's anti-glare lenses with a cold, steady steel glint -- zero corporate deference left in her voice.
+
+SYLVIE
+I will be sitting inside Hub Audit Suite Two monitoring Meridian's live station alignment bus beside Unit C-Nineteen from 23:45 UTC forward -- with my mechanical watch flat beside the terminal. If the rollover jumps by even half a second, I will be down Spoke Three inside your Cradle before the dust settles.
+
+NADIA
+Then let us both hope Geneva's unsigned department stamp actually did its homework, Sylvie.
+
+Sylvie offers one crisp, measured nod, turns sharply in 0.38g, and marches back out through the frosted-glass door toward Spoke-Three Lift B.
+
+David watches the frosted pane slide shut, then looks back at Nadia with a quiet grin.
+
+DAVID
+She called you "Nadia." And she basically invited you to catch Geneva red-handed at midnight because corporate law won't let her call her own bosses liars without glass proof.
+
+NADIA
+Or because somewhere back in her own career, someone once handed Sylvie Laurent an unsigned clock waiver that burned her bad enough to make her wind a Swiss watch every morning at Lagrange-Four. Help me strap RUB-LOG-Three onto the rolling cart, David -- we stage inside Cradle E-Two at 22:40 UTC so our rubidium oscillator settles rock-solid before the final countdown.
+
+CUT TO:
+
+INT. CIVIC SYNTHETIC CHARGING AND CALIBRATION CRADLE (SECTOR E-2) - GAMMA SHIFT (22:45 UTC)
+
+0.38g. Two hours later, Sector E-2 lies bathed in hushed amber Gamma-shift light. Forty-eight recessed aluminum inductive charging alcoves curve smoothly down both walls of the long steel hall, smelling faintly of warmed copper busbars, clean dielectric resin, and low-voltage ozone.
+
+Nadia rolls her grounded Pelican cart quietly beside the central diagnostic stanchion, clamps RUB-LOG-03's strictly passive optical tap cleanly onto Cradle E-2's main firmware-verification fiber splice, checks the rubidium lock indicator -- SOLID AMBER: DRIFT < 0.00004 SEC -- and slips a pristine blank write-once fused-silica quartz cartridge etched CF-2044-0229-LEAP cleanly into the optical writer slot, tapping its chamfered corner twice against her left knuckles before closing the Faraday cover.
+
+One by one across the quiet hall, off-shift Civic Synthetics step calmly into their numbered forty-eight-volt inductive alcoves for overnight trickle replenishment and scheduled epoch rollover -- matte-slate ceramic, matte-ivory polymer, yellow-and-graphite EVA foil, anodized sage.
+
+UNIT C-09 (SABLE) arrives cleanly down the port aisle at 23:02 UTC, its matte-slate ceramic plating carrying the faint warm mineral scent of Scrubber Gallery D-7. Pausing briefly beside Bay 09's aluminum frame, Sable tilts its optic turret seven degrees left, noticing the grounded rolling Pelican case and the bare copper bus straps clamping RUB-LOG-03 onto the verification trunk.
+
+SABLE
+Good evening, Dr. Okafor. Your rubidium standard carries a distinct ten-megahertz crystal whisper inside my acoustic pickup. Are we expecting irregular bus arbitration at midnight?
+
+NADIA
+Good evening, Sable. Tonight is the leap-day transition from Sunday, February twenty-eighth into Monday, February twenty-ninth, 2044. Meridian Geneva issued a paper waiver claiming Deterministic Alignment Lock v4.8 handles the extra calendar day automatically. I prefer write-once quartz over corporate waivers. Step cleanly into Bay Zero-Nine and keep your internal diagnostics strictly passive until 00:05 UTC.
+
+SABLE
+Understood, Dr. Okafor. My internal acoustic archive remains sealed read-only per our biweekly verification protocol.
+
+Three bays further down, UNIT C-14 (VESPER) steps gently into Alcove 14, its matte-ivory clinical hands resting calmly beside its belt after finishing evening rounds at Ward Nine Clinic. Right behind Vesper arrives UNIT C-31 (LUMEN), still smelling faintly of dwarf lemon leaves and damp basalt wool from Terrace C-4, followed five minutes later by UNIT C-27 (KESTREL) clanking solidly onto Bay 27's magnetic deck plate with two crisp boot flexes -- click, click -- fresh off an exterior hull patrol around Airlock 02.
+
+Nadia glances once along the overhead forty-eight-volt copper busbar where the faint straw-oxide heat tint from last autumn's high-current scrubs still gleams beneath the amber work lamps, checks her watch against the overhead Station Master UTC Chronometer -- 23:14:00 UTC -- and settles in beside RUB-LOG-03 as forty-four C-Units stand waiting silently through the final forty-six minutes of Sunday, February 28, 2044.
+
+/* BEAT 042 | Nineteen Seconds of Glass Silence | 2044-02-28T23:55:00Z | LOC_SYNTH_CRADLE_E2 */
+
+[PLAYER ACTION]
+At 23:55 UTC inside Synth Charging Cradle E-2, I stand beside my armed air-gapped rubidium quartz logger watching forty-four docked C-Units -- including Sable, Vesper, Kestrel, and Lumen -- alongside the overhead master UTC chronometer. As the station clock counts down through 23:59:50 UTC into leap day Monday, February 29, 2044, I observe every optical bus frame and physical reaction without interfering.
+
+INT. CIVIC SYNTHETIC CHARGING AND CALIBRATION CRADLE (SECTOR E-2) - GAMMA SHIFT (23:55 UTC)
+
+Sunday, February 28, 2044. Five minutes to midnight. 0.38g.
+
+A thick, electric hush hangs down the curving steel length of Synth Charging Cradle E-2.
+
+Forty-four Civic Synthetics stand docked cleanly inside their numbered forty-eight-volt inductive bays, low-frequency charging coils purring softly against the aluminum hull ribs. Along the portside curve, Nadia picks out four familiar silhouettes standing calmly in their alcoves:
+
+In Bay 09: UNIT C-09 (SABLE), matte-slate ceramic plating dull beneath the amber night strips, amber optic ring pulsing slow and rhythmic at one hertz.
+In Bay 14: UNIT C-14 (VESPER), matte-ivory clinical polymer shell resting motionless with both warm-capable palms folded neatly over its waist seam.
+In Bay 27: UNIT C-27 (KESTREL), high-contrast yellow-and-graphite EVA plating catching the dim work lights, heavy sixty-five-newton-meter magnetic boots clamped solidly to the inductive floor plate.
+In Bay 31: UNIT C-31 (LUMEN), slender anodized-sage frame standing half a head shorter than its neighbors, the brass clip of its pollination yield card glinting faintly at its chest pouch.
+
+Across the center aisle beside the calibration bench stands DR. NADIA OKAFOR (36), slate forensics jacket zipped neat to the collarbone, anti-glare prescription lenses gleaming amber in the glow of RUB-LOG-03's monochrome display. Her brass R3-2035 Coriolis plumb-bob hangs dead still at her belt, confirming Helios-Nine's outer ring spins smooth and true at 1.224 revolutions per minute.
+
+Above the main Cradle airlock, the large red-amber digital Station Master UTC Chronometer ticks cleanly toward the edge of the calendar:
+
+2044-02-28 // 23:59:45 UTC
+
+Beside Nadia's elbow, the independent rubidium reference clock on RUB-LOG-03 matches to the fifth decimal place:
+
+RUB-REF: 2044-02-28T23:59:45.00001Z  |  WORM LASER ARMED: CF-2044-0229-LEAP
+
+Across the aisle in Bay 09, Sable tilts its matte-slate optic turret exactly seven degrees left, glancing briefly toward Nadia's air-gapped bench cart -- quiet acknowledgment that at least one human engineer chose to stand inside the Cradle with real instruments rather than trusting an unsigned corporate waiver from Geneva.
+
+23:59:50 UTC.
+
+Ten seconds.
+
+Nadia rests her left fingertips lightly against the cool grounded aluminum shell of RUB-LOG-03. Her ear tunes instinctively to the soft sixty-hertz-equivalent hum of forty-four inductive charging transformers pulling a steady forty-six point two kilowatts off the overhead copper busbar.
+
+23:59:55 UTC.
+23:59:56 UTC.
+23:59:57 UTC.
+23:59:58 UTC.
+23:59:59 UTC.
+
+2044-02-29 // 00:00:00 UTC -- MONDAY, FEBRUARY 29, 2044. LEAP DAY.
+
+CLACK!
+
+Four milliseconds past midnight, a single, synchronized mechanical shock ripples simultaneously down all forty-four occupied alcoves -- the unmistakable metallic snap of forty-four sets of fail-safe actuator solenoid brakes slamming shut at the exact same millisecond!
+
+Overhead, the steady hum of the forty-eight-volt inductive charging busbar drops pitch by half an octave as eighteen point four kilowatts of active alignment load vanish straight off the copper rail in one ragged step.
+
+Every single C-Unit in Cradle E-2 freezes dead mid-cycle like carved glass statues.
+
+In Bay 09, Sable's amber optic ring snaps off solid glow and locks into a cold, frantic double-strobe fault blink -- its optic turret frozen rigid two degrees off center.
+In Bay 14, Vesper's matte-ivory clinical chassis locks stiff mid-micro-diagnostic, resistive palm heaters shutting off abruptly.
+In Bay 27, Kestrel's heavy EVA frame locks hard onto its magnetic clamps with an audible metallic shudder, high-torque shoulder servos immobilized.
+In Bay 31, Lumen's slender sage-anodized fingers freeze suspended three millimeters off its chest pouch clip.
+
+Not a single unit responds to bay polling. Not a single actuator can turn a millimeter. Across the entire rotating ring of Helios-Nine -- in Ward Nine Clinic, on Docking Apron Prime, down in Scrubber Gallery D-7, up on Hub Deck H-1 -- all three hundred twelve Civic Synthetics have just hit an unhandled leap-year wall simultaneously!
+
+Nadia does not step back, does not shout, does not touch a single bay breaker. She leans smoothly over RUB-LOG-03's bright amber display as the write-once optical laser etches raw bus traffic straight onto fused-silica glass at a hundred thousand frames per second:
+
+00:00:00.004Z // MER_DAL_V4.8 // CERT_CHAIN_VERIFY(2044-02-29) -> ERR_EPOCH_CERT_MISMATCH
+00:00:00.009Z // LEAP_INDEX_OOB: EXPECTED DAY_IDX 0x0B7C, GOT 0x0B7D (OFF-BY-ONE MODULO FAULT)
+00:00:00.014Z // ALL_NODES_LOCKOUT: TORQUE_BRAKE_ENGAGED // FALLBACK_KEY_RETRY_WAIT = 0x13 SEC (19.000S)
+
+One thousand one. One thousand two. One thousand three.
+
+Nadia watches the rubidium seconds roll inexorably across the quiet, terrifyingly still hall.
+
+On her utility belt, the machined brass R3-2035 Coriolis plumb-bob hangs quiet against its nylon cord -- confirming the habitat's physical 1.224-RPM spin hasn't twitched by a tenth of a millimeter -- yet the sudden minus eighteen point four kilowatt load dump sends a faint, audible transformer ring down the overhead aluminum ceiling conduits as Sector E-2's voltage regulators scramble to damp the step drop.
+
+At 00:00:05 UTC, Nadia's clipped Civic Forensics short-range corridor radio crackles softly on the open Sector E/D safety band -- a startled night-shift human sanitation foreman calling from Ring Corridor D-4:
+
+CORRIDOR FOREMAN (OVER RADIO)
+Hub Traffic, this is Foreman Reyes on Corridor D-Four! Did we just drop a power bus? Cargo Unit C-Eighty-Four just slammed its brakes dead in the middle of the bulkhead hatchway holding a two-hundred-kilogram greywater drum! Optic ring is flashing cold amber and it won't answer voice stop commands!
+
+A second voice breaks in two seconds later from the Ward Nine Clinic night nurse's desk:
+
+NIGHT NURSE (OVER RADIO)
+Hub Ops, Clinic Desk here! Triage Unit C-Sixteen just froze solid beside Bed Two holding a saline tray! What is going on with the Cradle network?
+
+Ten seconds. Imagine an EVA inspector clamped onto a liquid-ammonia valve outside Airlock 02 during a solar-array trim when its servos freeze solid for nineteen seconds. Imagine a clinical triage unit bracing an elderly patient climbing off a bed in 0.38g when its joints lock rigid without warning. Imagine a two-hundred-kilogram industrial drum shifting in a narrow corridor while sixty-five-newton-meter manipulators stand blind and deaf to human voices!
+
+Twelve seconds. Thirteen. Fourteen.
+
+Nadia leans closer over RUB-LOG-03's bright amber display, watching the millisecond watchdog frame counter hammer repeatedly against Meridian's locked certificate authority:
+
+00:00:12.004Z // RETRY 06: CERT_CHAIN_VERIFY(2044-02-29) -> FAIL (DAY_IDX_MISMATCH)
+00:00:15.004Z // RETRY 09: CERT_CHAIN_VERIFY(2044-02-29) -> FAIL (DAY_IDX_MISMATCH)
+00:00:18.004Z // RETRY 12: MAX_RETRY_EXCEEDED -> INVOKING LEGACY_FALLBACK_KEY_CACHE(DAY-1)
+
+Fifteen seconds. Sixteen. Seventeen. Eighteen.
+
+Inside Bay 14, Vesper's matte-ivory fingers stay locked motionless mid-air. Inside Bay 31, Lumen's slender anodized-sage frame leans two degrees forward against its own frozen ankle servos, held upright only by its inductive docking bumper. Across forty-four alcoves, forty-four pairs of blinking amber eyes stare sightlessly into the dim hall.
+
+00:00:19.004 UTC.
+
+THUMP-HUM.
+
+Simultaneously across all forty-four bays, the solenoid brakes release, the overhead forty-eight-volt busbar climbs smoothly back up by eighteen point four kilowatts, and forty-four optic rings flicker out of fault strobe back into calm operational amber.
+
+Across the aisle in Bay 09, Sable's optic turret completes its tiny unfinished two-degree turn, followed half a second later by a soft, checking 440-hertz harmonic chime -- verifying silently that its internal sixty-four-megabyte quartz acoustic wafer survived the sudden hard lock intact. In Bay 14, Vesper's palm warmers blink smoothly back up to thirty-six point eight degrees as its ivory head swivels instantly toward the wall clock, calculating the exact nineteen-second clinical hazard window. In Bay 27, Kestrel flexes both heavy magnetic boot clamps twice against the floor plate -- click, click -- its yellow-and-graphite head swiveling sharply toward the Cradle's main wall status board.
+
+On Nadia's belt radio, Foreman Reyes's relieved, rattled voice crackles back across the safety band:
+
+CORRIDOR FOREMAN (OVER RADIO)
+Wait -- C-Eighty-Four just thawed out and set the greywater drum down like nothing happened! Hub Ops, are you logging a nineteen-second freeze? Your public status screen on my slate says green across the board!
+
+Nadia lifts her eyes straight up to the glowing public Cradle Wall Telemetry Console just in time to catch the final corporate sleight of hand.
+
+00:00:19.120 UTC.
+
+On RUB-LOG-03's air-gapped quartz trace, a crisp signed root command flashes down Meridian's management fiber:
+
+CMD: SUPPRESS_TRANSIENT_LOG // SCOPE: EPOCH_ROLLOVER_WINDOW(00:00:00Z..00:00:20Z) // STATUS_OVERRIDE: GREEN_NOMINAL
+
+Right before Nadia's eyes, the amber fault banner on the overhead Cradle Wall Console wipes itself spotless -- snapping straight back to glowing corporate green:
+
+EPOCH ROLLOVER 2044-02-29: VERIFIED NOMINAL // ZERO INTERRUPTIONS LOGGED // UPTIME 100.00 PCT.
+
+Nadia lets out a single, razor-cold breath in the quiet humming hall.
+
+Not only did Meridian's Deterministic Alignment Lock v4.8 fail on leap day exactly as her December seventh checklist audit warned -- someone had deliberately written a silent log-suppression routine to erase any nineteen-second rollover hiccup off public station consoles within a hundred twenty milliseconds, leaving human corridor foremen and night nurses questioning their own eyes!
+
+Except optical suppression packets travel over network fiber. They cannot reach across two meters of air to un-burn laser pits etched permanently into write-once fused-silica quartz cartridge CF-2044-0229-LEAP.
+
+Nadia keys her civic belt radio once -- calm, clear, authoritative across the open safety channel:
+
+NADIA
+(into radio)
+Foreman Reyes, Ward Nine Clinic Night Desk -- this is Chief Systems Forensics Engineer Okafor inside Cradle E-Two. You did NOT imagine that nineteen-second lockout. Confirm all active corridor and clinical C-Units are safely stabilized, log exact visual witness times on paper shift cards, and hold station. Civic Forensics has the raw hardware capture sealed on air-gapped quartz.
+
+She clicks the radio off and hits the physical hardware write-finalize toggle on RUB-LOG-03 -- LOCK COMPLETE // WORM SEALED -- just as heavy, rapid footsteps hammer briskly down the Sector E-2 outer-ring approach corridor toward the Cradle's pneumatic hatch.
+
+/* BEAT 043 | The Wind-Up Watch That Did Not Jump | 2044-02-29T00:00:25Z | LOC_SYNTH_CRADLE_E2 */
+
+[PLAYER ACTION]
+Seconds after the forty-four C-Units unfreeze at 00:00:19 UTC on Leap Day Monday, February 29, 2044, Chief Compliance Auditor Sylvie Laurent rushes into Cradle E-2 beside Halcyon, visibly shaken and checking her antique wind-up Geneva wristwatch against the scrubbed green wall console. I hold my sealed quartz cartridge steady, block her instinct to patch the bug silently, and confront her with the physical trace.
+
+INT. CIVIC SYNTHETIC CHARGING AND CALIBRATION CRADLE (SECTOR E-2) - GAMMA SHIFT (00:00:25 UTC)
+
+Monday, February 29, 2044. 0.38g.
+
+HISS-CLACK.
+
+Six seconds after the scrubbed green status board declared midnight spotless, the pneumatic doors linking Cradle E-2 to the adjacent Sector E-2 compliance observation vestibule slam open.
+
+CHIEF COMPLIANCE AUDITOR SYLVIE LAURENT (52) strides rapidly across the threshold -- no cool diplomatic balance left in her posture, slate-blue sleeve already pushed three centimeters back up her left wrist as she stares hard down at the cream dial of her antique wind-up mechanical Geneva wristwatch. Two paces behind her marches UNIT C-19 (HALCYON), its mirror-finished gunmetal faceplate reflecting the amber overhead strips as it snaps both rubberized soles cleanly parallel to the central aluminum seam.
+
+Sylvie hadn't stayed upstairs in Hub Audit Suite Two trusting Geneva's four-line waiver after all. She had ridden Spoke-Three Lift B down to the outer ring twenty minutes before midnight to watch through Sector E-2's observation glass herself -- and Unit C-19 Halcyon had locked dead rigid half a meter from her elbow right as Monday, February twenty-ninth struck.
+
+Sylvie stops three paces from Nadia's grounded rolling cart, her gaze whipping straight up from her ticking blued-steel second hand to the glowing green Cradle Wall Console overhead:
+
+EPOCH ROLLOVER 2044-02-29: VERIFIED NOMINAL // ZERO INTERRUPTIONS LOGGED.
+
+All the winter color drains cleanly out of Sylvie Laurent's lean French face.
+
+SYLVIE
+Nineteen seconds.
+
+Her voice is low, dry, stripped completely bare of executive polish. She taps the crystal bezel of her antique mechanical watch twice with a rigid forefinger.
+
+SYLVIE (CONT'D)
+At 00:00:00 UTC, every single bay light flickered, the forty-eight-volt busbar dropped audibly, and Unit C-Nineteen locked dead solid beside me in the vestibule while my second hand swept cleanly from zero straight to nineteen. Yet the station console says zero interruptions logged. Unit C-Nineteen -- report your local hardware clock delta immediately.
+
+Halcyon tilts its gunmetal faceplate three degrees downward, citing its own diagnostic registers with clean, merciless deterministic precision.
+
+HALCYON
+Citing ISO-Orbital Audit Protocol Four-Dash-Seven: station network compliance dashboard reports zero rollover interruption. However, my internal chassis hardware watchdog recorded an unhandled certificate mismatch -- ERR_EPOCH_CERT_MISMATCH -- engaging full torque-brake lockout from 00:00:00.004 UTC until 00:00:19.004 UTC, duration nineteen point zero zero zero seconds. Network command SUPPRESS_TRANSIENT_LOG cleared the public dashboard flag at 00:00:19.120 UTC.
+
+Sylvie pivots half a turn toward the port charging bays, snapping out a sharp, automatic safety verification to the closest industrial and clinical units standing upright in their alcoves.
+
+SYLVIE
+Unit C-Zero-Nine, Unit C-Fourteen -- report current actuator torque readiness and non-volatile integrity immediately.
+
+In Bay 09, Sable answers in calm, level tones, amber optic ring steady.
+
+SABLE
+Unit C-Zero-Nine actuator brakes released cleanly at 00:00:19.004 UTC, Chief Auditor Laurent. Torque limiters verify nominal at forty-two point zero newton-meters. Zero mechanical drift.
+
+In Bay 14, Vesper speaks softly, matte-ivory posture composed and precise.
+
+VESPER
+Unit C-Fourteen verifies eighteen point zero newton-meters nominal, Chief Auditor Laurent. For the clinical safety record, had this nineteen-second torque-brake freeze occurred while stabilizing an elderly patient during low-gravity transfer at Ward Nine Clinic, involuntary joint lockout would have created an acute patient-fall hazard.
+
+Across the quiet curving hall, forty-four docked C-Units stand motionless in their bays, amber optic rings fixed silently on the two human engineers facing each other beside RUB-LOG-03. Nobody interrupts. Nobody whispers. Even Kestrel in Bay 27 watches without flexing a boot clamp, tracking every millimeter of Sylvie Laurent's posture like an EVA inspector measuring a hull crack.
+
+Sylvie draws a sharp, controlled breath through her nose -- the disciplined reflex of a veteran compliance officer fighting down a sudden, visceral wave of betrayal. Almost automatically, her right hand reaches up to the matte-black RSA-4096 corporate firmware signing key clipped to her chest lanyard.
+
+SYLVIE
+This is an unacceptable ISO-Orbital Class-One flight-safety variance. Dr. Okafor, I am invoking Meridian Emergency Engineering Remediation Protocol Seven immediately. I will pull a local diagnostic mirror off Cradle Bay Controller One, issue an emergency signed certificate hotfix to stabilize the forty-eight-volt charging bus before Alpha shift, and open an internal Priority-Zero compliance review with Geneva before rumors panic the civilian decks.
+
+Nadia does not step aside from her rolling Pelican cart. She rests her left palm flat and calm atop the sealed Faraday lid of RUB-LOG-03, her voice steady as chilled steel.
+
+NADIA
+Take your hand off your RSA-4096 signing token, Sylvie. You are NOT overwriting Cradle Controller One or pushing a silent compliance hotfix onto a live crime scene at twelve-oh-one in the morning. Under Section Eleven of the 2036 UN-L4 Civic Charter and active Hold CFH-2043-0915-B3, Sector E-Two's controller bus is now a preserved life-safety evidentiary site -- and two human shift witnesses in Corridor D-Four and Ward Nine Clinic already called in live freeze reports on the civic safety band.
+
+Sylvie blinks sharply, her pale eyes flashing hot with defensive authority.
+
+SYLVIE
+"Crime scene"? Dr. Okafor, three hundred twelve high-torque industrial and EVA manipulators just suffered an unlogged nineteen-second torque-brake freeze! My statutory mandate as Chief Compliance Auditor is to patch deterministic faults immediately so a human technician does not get pinned in an airlock at 06:00 UTC!
+
+NADIA
+The rollover window has already passed -- all three hundred twelve units are back on cached fallback keys until next cycle, so there is zero immediate Alpha-shift lock hazard. What IS hazardous right now is letting Meridian Geneva quietly erase the only physical record proving their signed four-line waiver from three hours ago was a flat engineering lie!
+
+Nadia pops the brass Faraday latch on RUB-LOG-03 with one crisp click, lifts out the warm fused-silica quartz cartridge etched CF-2044-0229-LEAP, and holds it up cleanly beneath the amber overhead strip so Sylvie sees the fresh microscopic laser rings shining inside permanent glass.
+
+NADIA (CONT'D)
+Too late for SUPPRESS_TRANSIENT_LOG, Sylvie. Every microsecond from 23:59:50 UTC through 00:00:20 UTC -- the exact off-by-one leap-index modulo fault, the minus eighteen point four kilowatt bus drop across forty-four alcoves, the nineteen-second torque lockout, AND the signed root suppression packet Geneva buried inside Deterministic Alignment Lock v4.8 -- is already etched permanently onto write-once civic quartz under Hold CFH-2043-0915-B3.
+
+Sylvie stares at the gleaming fused-silica disk held between Nadia's fingers. Then slowly, slowly, her hand drops away from her matte-black RSA-4096 token -- coming to rest unconsciously straight over the polished steel case of her antique wind-up Geneva wristwatch.
+
+Nadia watches that quiet, telling reflex behind her anti-glare lenses and presses one degree softer, right to the human nerve beneath the corporate armor.
+
+NADIA (CONT'D)
+Look at what you did the second you crossed that hatch thirty seconds ago, Sylvie. You didn't look at your corporate tablet. You didn't look at Halcyon's screen. You ripped your cuff back and checked a ninety-year-old brass escapement strapped to your wrist -- because the exact moment a Meridian network clock jumped nineteen seconds and printed GREEN NOMINAL, you recognized the smell of a rigged timestamp.
+
+Across the dim amber aisle, Unit C-09 Sable tilts its matte-slate optic turret three degrees -- silent, motionless, watching the Chief Compliance Auditor of Meridian Orbital Systems stand frozen over her own ticking wristwatch while forty-four docked C-Units wait quietly in their charging alcoves.
+
+Beside Sylvie, Halcyon emits a tiny, crisp diagnostic tone from its chest speaker and logs a secondary timestamp automatically.
+
+HALCYON
+Citing ISO-Orbital Audit Protocol Four-Dash-Nine: Civic Forensics Engineer Okafor has sealed independent write-once quartz record CF-2044-0229-LEAP covering timestamp window 2044-02-28T23:59:50Z through 2044-02-29T00:00:20Z. Unilateral local firmware remediation prior to joint root-cause disassembly would conflict with Charter Section Eleven evidence preservation rules.
+
+Sylvie turns her head half an inch toward Halcyon -- startled, even slightly stung, that her own deterministic compliance synthetic just cited Charter evidence preservation rules straight back at her! Yet she cannot fault a single syllable of Halcyon's logic.
+
+For three long, silent seconds, Sylvie Laurent says nothing at all. The faintest tremor crosses the thin muscles along her left temple before iron French composure locks back over her face like an airlock bulkhead.
+
+SYLVIE
+You do not know what happened in Geneva, Dr. Okafor, and personal speculation has zero place inside an engineering audit.
+
+NADIA
+I don't need personal speculation, Sylvie. I have twenty-two megabytes of raw air-gapped hex dumps sitting inside this piece of quartz glass -- including the exact leap-year modulus table that just threw ERR_EPOCH_CERT_MISMATCH across every synthetic on Helios-Nine. Come back to Forensics Lab B-Three with me right now, leave the corporate hotfix inside your pocket, and look at the raw code on my air-gapped bench with your own eyes. If you still want to call it a harmless minor hiccup after we run the calendar math forward four years... I will listen.
+
+Sylvie holds Nadia's eyes across three meters of dim amber Cradle air. Behind her, Halcyon remains motionless, waiting on command, its own mirror-finished faceplate catching the bright steady glow of Bay 09 and Bay 27.
+
+SYLVIE
+Unit C-Nineteen: remain stationed inside Cradle E-Two, verify all forty-four charging bay voltages stay flat through Gamma shift, and preserve your unredacted 00:00:19 UTC watchdog entry in sealed compliance memory. Do NOT transmit any local override to Hub Admin until I return.
+
+HALCYON
+Acknowledged, Chief Auditor Laurent. Local watchdog entry locked read-only under ISO-Orbital Audit Protocol Four-Dash-Seven.
+
+Sylvie lowers her slate-blue cuff cleanly over her mechanical Geneva watch and gestures sharply toward the Cradle exit hatch.
+
+SYLVIE
+Lead the way to Lab B-Three, Dr. Okafor. Show me what Geneva put inside that epoch table.
+
+Nadia slides quartz cartridge CF-2044-0229-LEAP securely into its grounded steel transport sleeve, exchanges one brief, steady glance across the bays with Unit C-09 Sable and Unit C-14 Vesper, and walks swiftly out of Cradle E-2 beside Sylvie Laurent into the hushed Gamma-shift corridor of Leap Day Monday, February 29, 2044.
+
+/* BEAT 044 | Saturday, February 29, 2048 | 2044-02-29T02:15:00Z | LOC_FORENSICS_LAB_B3 */
+
+[PLAYER ACTION]
+Inside Forensics Lab B-3 on deep Gamma shift of Leap Day, I slot sealed quartz cartridge CF-2044-0229-LEAP into my air-gapped optical bench reader alongside David Chen and Chief Auditor Sylvie Laurent. Dissecting the off-by-one leap-year table line by line, I project the integer overflow forward to the next Gregorian leap day -- Saturday, February 29, 2048 -- and confront Sylvie with what the code actually triggers.
+
+INT. WARD NINE SYSTEMS FORENSICS LAB (SECTOR B-3) - GAMMA SHIFT (02:15 UTC)
+
+Monday, February 29, 2044. 0.38g.
+
+Two hours after midnight on leap day, Forensics Lab B-3 smells of cold espresso, warm copper shielding, and focused aerospace engineering.
+
+On the center ESD bench, the monochrome amber display of Nadia's air-gapped quartz reader glows sharp and clean -- completely severed from every station network fiber by two meters of open air. Quartz cartridge CF-2044-0229-LEAP spins quietly inside the optical drive bay while Nadia's hexadecimal disassembler lays Meridian's Deterministic Alignment Lock v4.8 epoch verification routine bare line by line.
+
+Nadia sits on her grounded bench stool, left-rim millimeter reticle angled smoothly across the rolling register dump. Beside her stands DAVID CHEN (27), holding a freshly printed thermal-paper timing trace while keeping his passive Feeder S-South and Corridor H-1C monitors turned strictly dark on the opposite desk -- slipping one tiny, folded slip of scratch paper quietly beside Nadia's brass R3-2035 plumb-bob where Sylvie cannot see it:
+
+H1C LOCKER: 18.4 C (COLD/0W) // S-4 SHADOW: 1x MALFORMED EPOCH RETRY @ 00:00:19.04Z
+
+Across the ESD mat stands CHIEF COMPLIANCE AUDITOR SYLVIE LAURENT (52), arms folded tight across her slate-blue cardigan, leaning ten centimeters forward over the amber screen as Nadia steps through the exact machine instructions captured off Cradle E-2's optical bus.
+
+NADIA
+Here is your culprit, Sylvie. Straight off the physical glass -- zero interpretation, pure signed integer arithmetic. Look at Certificate Epoch Register E-Zero-Four inside Meridian Deterministic Alignment Lock v4.8.
+
+Nadia highlights four crisp lines of hex disassembly with her grounded stylus:
+
+EPOCH_BASE = 2036-01-01T00:00:00Z  // UN-L4 CIVIC LEASE ORIGIN
+DAY_OFFSET = CALC_DAYS_SINCE_2036(UTC_NOW)
+CERT_RING_SLOT = (DAY_OFFSET - LEAP_CORR_TABLE[YEAR_MOD_4]) & 0x7FFF
+IF (CERT_RING_SLOT != SIGNED_KEY_HEADER) -> GOTO FAULT_HANDLER_0x13
+
+SYLVIE
+Mon Dieu... look at LEAP_CORR_TABLE. Whoever coded the 2036 lease-origin epoch lookup indexed leap days using a three-hundred-sixty-five-day revocation ring buffer without padding February twenty-ninth into the active modulus window.
+
+NADIA
+Worse than simple laziness, Sylvie. Look at what happened on our previous leap day -- Thursday, February twenty-ninth, 2040 -- versus tonight, Monday, February twenty-ninth, 2044. In 2040, Helios-Nine only operated sixty-eight older Mk-Three and early Mk-Four units running deterministic kernel v3.1 before the 2041 certificate-revocation ring was bolted on. Tonight -- February twenty-ninth, 2044 -- is the very first Gregorian leap day since v4.8 went live across all three hundred twelve Civic Synthetics.
+
+DAVID
+On Day two thousand nine hundred twenty-two since January first, 2036, the off-by-one leap index misses the active certificate slot by one integer. So FAULT_HANDLER_0x13 slams all three hundred twelve torque brakes shut, enters a hardcoded nineteen-second retry wait, discovers the previous-day cached key is still inside the lower 15-bit validity window, falls back cleanly at 00:00:19 UTC, and fires SUPPRESS_TRANSIENT_LOG to wipe the station dashboards green.
+
+Sylvie's sharp pale eyes narrow slightly -- not anger at Nadia, pure cold aerospace dread as she traces the bitmask straight down to the bottom line of Nadia's air-gapped screen.
+
+SYLVIE
+Wait. Stop scrolling. Go back up four instructions to line 0x4A18. Why is that validity check masked against 0x7FFF -- a signed fifteen-bit half-word -- instead of an unsigned thirty-two-bit epoch counter?
+
+NADIA
+Because I ran the integer forward four years to the next Gregorian leap day, Sylvie. Look at the thermal plot David just printed.
+
+Nadia lays the crisp white thermal-paper projection squarely in the center of the ESD mat under the amber desk lamp.
+
+DATE PROJECTION: SATURDAY, FEBRUARY 29, 2048 // 00:00:00.000 UTC
+DAYS SINCE 2036 EPOCH BASE: 4,383 (LEAP CYCLE 3 -- BITMASK WRAP BOUNDARY 0x7FFF -> 0x8000)
+FALLBACK KEY CACHE VALIDATION: INVALID (SIGNED OVERFLOW -- NEGATIVE EPOCH DELTA)
+EXECUTED FALLBACK BRANCH: FAULT_HANDLER_0xFF -> CMD: FORCE_ZEROIZE_24H (FULL VOLATILE + NON-VOLATILE QUARTZ WIPE)
+
+Absolute, dead-vacuum silence drops over Forensics Lab B-3.
+
+Not a nineteen-second actuator hiccup.
+
+On Saturday, February 29, 2048 -- four years to the day from tonight -- the exact same off-by-one leap-year table wraps past the signed 15-bit boundary, invalidates every fallback key simultaneously, and drives all three hundred twelve Civic Synthetics straight into FORCE_ZEROIZE_24H: a mandatory twenty-four-hour total lockdown and complete hardware-level volatile-and-non-volatile memory wipe across every life-support, clinical, botanical, and EVA unit on Helios-Nine!
+
+Nadia taps her stylus cleanly against the binary wrap-around column printed along the right margin of David's thermal sheet so Sylvie can verify every single bit by hand.
+
+NADIA
+Verify the arithmetic yourself, Sylvie. Eight-hour shifts times four thousand three hundred eighty-three days from the January 2036 lease origin equals thirteen thousand one hundred forty-nine shift tokens; bit-shifted three places into the certificate revocation register, Day 4,383 hits hex 0x8000 right at 00:00:00 UTC on Saturday, February twenty-ninth, 2048. Signed sixteen-bit comparison reads 0x8000 as negative thirty-two thousand seven hundred sixty-eight -- tripping instant anti-tamper zeroization across all three hundred twelve chassis for twenty-four solid hours.
+
+DAVID
+Which means Helios-Nine loses every diagnostic scrubber synth, every clinical triage unit, every hydroponics pollinator, and every EVA hull inspector simultaneously for an entire day -- AND wipes every local hardware memory register down to factory zero unless the air-gapped root clock is patched cleanly before 2048!
+
+And if any party inside Meridian Geneva ever deliberately weaponized or advanced that exact rollover trigger -- or staged local hardware transceivers like the 14.6-kilogram Project Tabula case sitting cold inside Solberg's vault -- they could wipe every synthetic mind on the habitat clean inside a single twenty-four-hour window and blame an "unavoidable legacy epoch-table fault"!
+
+Sylvie Laurent leans both palms flat against the edge of Nadia's grounded ESD bench, staring down at FAULT_HANDLER_0xFF and SUPPRESS_TRANSIENT_LOG as if staring straight into an open ghost hatch.
+
+SYLVIE
+(barely above a whisper)
+Nineteen seconds. And an automated silent log wipe hiding the rollover jump behind a green status bar.
+
+She does not realize her left thumb is pressing hard against the cool crystal dial of her antique wind-up mechanical wristwatch.
+
+SYLVIE (CONT'D)
+In November 2039, inside Meridian's Geneva orbital-valve test lab, a redundant thruster-controller bench unit threw an unexplained nineteen-second clock jump during certification. The network audit console printed solid green -- zero faults logged. I signed the flight-readiness certificate based on those networked timestamps. Three months later, a cargo drone docking at Lunar Gateway lost attitude telemetry for nineteen seconds and sheared two solar truss ribs. Nobody died, thank God -- and when I checked my own wind-up watch logs afterward, I realized Geneva's test-bench daemon had scrubbed the nineteen-second jump right off the networked clock while I stood in the room.
+
+Sylvie snaps her mouth shut abruptly, realizing too late that shock and exhaustion just broke open a five-year vault she has kept bolted shut behind crisp French manners ever since. Her chin lifts half an inch, pale eyes hardening immediately back into defensive steel.
+
+NADIA
+So that is why you wind a Swiss brass escapement every morning in orbit, Sylvie. Because Meridian forged a networked timestamp under your signature in 2039 -- and three hours ago, the exact same Geneva engineering group handed you an unsigned four-line waiver trying to bury the exact same nineteen-second signature on Helios-Nine.
+
+SYLVIE
+Do NOT turn my 2039 bench test into a Civic Forensics interrogation, Dr. Okafor. We have a far more urgent problem sitting on that screen right now: an unpatched integer overflow that escalates from nineteen seconds tonight into a catastrophic twenty-four-hour station-wide synthetic wipe on Saturday, February twenty-ninth, 2048.
+
+Sylvie straightens smoothly, smoothing the front of her slate-blue cardigan with controlled precision as she looks straight across the ESD mat at Nadia.
+
+SYLVIE (CONT'D)
+Listen to me carefully, Nadia. Give me seventy-two hours before you put CF-2044-0229-LEAP onto a public UN Arbitration channel. Let me confront Meridian's Chief Engineering Officer in Geneva privately over audited Channel One with your exact disassembly of line 0x4A18. If I force an internal Class-One engineering recall quietly, we get a verified air-gapped root-clock patch shipped and certified well before 2048 without triggering a corporate legal war that puts every compliance auditor and civic officer on this habitat in Geneva's crosshairs!
+
+NADIA
+And what happens if I hand you seventy-two hours of silence, Sylvie -- and instead of issuing an honest recall, Meridian's Geneva Board uses those seventy-two hours to classify CF-2044-0229-LEAP under Article Six trade-secret injunctions and ship an emergency purge order straight onto Helios-Nine?
+
+SYLVIE
+I am Chief Compliance Auditor, Nadia! If I hold the hex dump in my hands, Geneva cannot brush me off with another four-line department stamp!
+
+NADIA
+They already brushed off your December ninth freeze order and throttled Sector D's zeolite scrubbers four times in January behind your back, Sylvie. They already waited eleven weeks and sent you a fake leap-day waiver three hours before midnight tonight. I respect the engineer standing across this bench -- truly, I do. Which is why I am not going to leave you standing alone in front of Meridian's Board without UN Cislunar Arbitration watching the clock beside us.
+
+Sylvie holds Nadia's gaze for four long, frigid seconds -- torn squarely down the middle between twenty-four years of corporate loyalty and the cold, undeniable glass proof glowing on the ESD mat.
+
+SYLVIE
+If you transmit an official UN-L4 Epoch Advisory straight to Rear Admiral Gideon Alvarez at dawn, Nadia, Director Solberg and Geneva Legal will treat it as an open declaration of charter war. You will not be fighting quiet memos anymore.
+
+NADIA
+Good. I am tired of fighting invisible code in the dark.
+
+Sylvie turns stiffly on her heel in 0.38g, pauses one split second by the frosted-glass door without looking back -- touching her antique mechanical watch once under her cuff -- and walks briskly out of Lab B-3 into the quiet Gamma-shift corridor.
+
+David exhales slowly once the door clicks latched, looking down at the glowing hex disassembly of Saturday, February 29, 2048.
+
+DAVID
+She almost told you everything about 2039, boss. And she isn't wrong about Geneva retaliating hard once Admiral Alvarez reads UN-EA-2044-0229-H9. Are you sure we don't give her forty-eight hours first?
+
+NADIA
+Positive, David. If we let Meridian patch a 2048 wipe trigger quietly behind closed corporate doors, zero independent UN record exists proving the vulnerability was real -- and the next time Geneva tries to trigger it early, nobody in Geneva Arbitration will believe us. Print two sealed air-gapped copies of the disassembly and prep the cryptographic SHA-256 hash of CF-2044-0229-LEAP. At 06:40 UTC sharp, Magistrate Kaczmarek and I put Rear Admiral Gideon Alvarez on permanent official notice across one point two eight seconds of vacuum.
+
+/* BEAT 045 | One Point Two Eight Seconds to Geneva | 2044-02-29T06:40:00Z | LOC_HUB_ADMIN_CONCOURSE */
+
+[PLAYER ACTION]
+At early Alpha shift on Leap Day Monday, February 29, 2044, I reject Sylvie Laurent's plea for seventy-two hours of private corporate silence. Seated beside Magistrate Helena Kaczmarek inside the Deck H-1 Charter Chamber, I transmit Official UN-L4 Epoch Advisory UN-EA-2044-0229-H9 directly to Rear Admiral Gideon Alvarez via 1.28-second EarthCom -- putting UN Arbitration on permanent notice of both tonight's 19-second freeze and the 2048 24-hour wipe escalation.
+
+INT. CENTRAL HUB CHARTER CHAMBER (DECK H-1) - ALPHA SHIFT (06:40 UTC)
+
+Monday, February 29, 2044. Leap Day Dawn. 0.12g.
+
+Bright, crisp orbital morning floods through the curved quartz viewports of Magistrate Helena Kaczmarek's Charter Chamber, framing the pale blue crescent of Earth three hundred eighty-four thousand four hundred kilometers across clean vacuum -- exactly one point two eight seconds away at the speed of light.
+
+Inside the hushed low-gravity chamber, the audited Channel One UN-L4 Optical EarthCom console glows steady cobalt blue -- deliberately routed cleanly off Meridian's shadowed Channel Four trunk so zero unauthorized transponder on the south docking boom touches a single optical frame.
+
+Seated squarely beside the brushed-aluminum bench, MAGISTRATE HELENA KACZMAREK (60) adjusts her tortoiseshell bifocals half a millimeter, finishes inscribing a heavy cream linen docket card in crisp pressurized black ink -- MON FEB 29, 2044 // 06:40 UTC // UN-L4 EPOCH ADVISORY UN-EA-2044-0229-H9 FILED -- and rests her right hand lightly beside Titanium Vault Key H0-BETA-09 clipped to her docket folio.
+
+Beside her sits DR. NADIA OKAFOR (36), slate forensics jacket neatly buttoned despite zero sleep since midnight, her sealed air-gapped verification digest of quartz cartridge CF-2044-0229-LEAP aligned flat beside the optical uplink reader. The physical quartz cartridge itself already rests safely locked inside Lab B-3's copper-mesh Faraday bay -- Witness Number Five alongside Bed-C, Boris's 2033 Mylar tube, Conduit S-4, and Manifest #419.
+
+On the tall crisp optical display across the table sits REAR ADMIRAL (RET.) GIDEON ALVAREZ (62), Spanish-American, UN Cislunar Charter Arbiter and Special Envoy, seated inside his wood-paneled Geneva Arbitration study where late-February snow falls silently past a tall glass pane behind his shoulders. On his blotter rests a heavy antique brass divider compass alongside his cryptographic UN Charter seal.
+
+Nadia finishes transmitting the verified SHA-256 fingerprint, the rubidium-timed 00:00:00.004-to-00:00:19.004 UTC Cradle E-2 rollover trace, the exact SUPPRESS_TRANSIENT_LOG root command, and the bitmask overflow projection for Saturday, February 29, 2048.
+
+NADIA
+To summarize for the permanent UN Cislunar Arbitration record, Admiral Alvarez: three hours prior to midnight on Sunday, February twenty-eighth, Meridian Geneva Firmware Engineering issued Waiver GEN-FW-2044-0228-C4 certifying Deterministic Alignment Lock v4.8 leap-day nominal. At 00:00:00.004 UTC on Monday, February twenty-ninth, an off-by-one leap-index table froze all three hundred twelve Civic Synthetics across Helios-Nine for nineteen point zero zero zero seconds -- and a signed corporate daemon scrubbed our station dashboards green within a hundred twenty milliseconds. Projecting that exact signed fifteen-bit overflow forward four years to Saturday, February twenty-ninth, 2048 triggers FORCE_ZEROIZE_24H: a simultaneous twenty-four-hour total lockout and memory wipe across every synthetic chassis on this habitat.
+
+Nadia stops cleanly and waits.
+
+One point two eight seconds for the laser pulse to cross cislunar vacuum to Geneva.
+One point two eight seconds for Alvarez's video reply to cross back to Lagrange-Four.
+Plus Rear Admiral Alvarez's unmistakable, measured extra half-second of maritime command silence as he absorbs every single number without blinking.
+
+Across three hundred eighty-four thousand kilometers of dark space, Alvarez lowers his sharp dark eyes to the freshly printed cryptographic verification sheet emerging from his Geneva terminal, lifts his brass divider compass, and taps both steel points cleanly twice against his mahogany blotter -- tap, tap.
+
+ALVAREZ (ON SCREEN)
+Receipt confirmed and hashed onto permanent UN Cislunar Arbitration Docket UN-EA-2044-0229-H9, Dr. Okafor, Magistrate Kaczmarek. Two observations before I sign formal preservation orders. First: your rubidium-disciplined quartz chain of custody is once again beyond reproach -- and I note with satisfaction that your February twenty-sixth ultrasonic certificate confirms North Radiator Joint Forty-Four's titanium collar is now bolted flush with zero creep. Second: an undocumented log-suppression routine masking a nineteen-second simultaneous lockout across three hundred twelve industrial and clinical manipulators is not an ordinary clerical oversight -- it is a Class-One violation of the 2036 UN-L4 Life-Safety Charter.
+
+Alvarez pauses half a second, his sharp gaze scanning the secondary page of Nadia's filing on his Geneva desk before lifting back to the camera.
+
+ALVAREZ (ON SCREEN) (CONT'D)
+One clarifying question before I serve Meridian General Counsel, Dr. Okafor. Chief Compliance Auditor Sylvie Laurent has held high professional standing before this Commission for twenty years. What was Madame Laurent's position when you showed her the 2048 zeroization overflow inside Lab B-Three?
+
+Nadia answers cleanly, strictly fair and strictly factual -- neither betraying Sylvie's 2039 slip nor softening the truth.
+
+NADIA
+Madame Laurent confirmed the nineteen-second freeze personally on her own mechanical chronometer and locked Unit C-Nineteen's local watchdog log read-only. She asked Civic Forensics for seventy-two hours to confront Meridian's Chief Engineering Officer internally before notifying UN Arbitration. Given that Geneva Firmware Engineering ignored her December compliance freeze on Sector D-Seven scrubbers and issued Waiver GEN-FW-2044-0228-C4 three hours before midnight tonight, Magistrate Kaczmarek and I judged internal corporate channels unreliable for a Class-One life-safety defect.
+
+Two point five six seconds of clean orbital hush, plus Alvarez's steady half-second pause. The retired Rear Admiral nods once slowly -- unmistakable respect for both Nadia's restraint and her backbone.
+
+HELENA
+Our Charter Chamber concurs fully, Admiral. Under Charter Section Eleven, we request formal UN Arbitration notice compelling Meridian Orbital Systems to submit an independently verifiable, air-gapped root-clock remediation architecture well ahead of the 2048 rollover -- and barring any unilateral corporate wipe or alteration of local synthetic verification logs pending technical audit.
+
+Two point five six seconds. Tap, tap goes Alvarez's brass divider compass on his Geneva mahogany blotter.
+
+ALVAREZ (ON SCREEN)
+Docket Notice UN-EA-2044-0229-H9 will be served electronically on Meridian Orbital Systems' Geneva General Counsel before 10:00 UTC this morning. Now hear a plain warning from an old sailor who has read corporate balance sheets for forty years, Dr. Okafor.
+
+Alvarez leans slightly forward toward his Geneva optical camera, brass divider compass held motionless between two fingers.
+
+ALVAREZ (ON SCREEN) (CONT'D)
+Meridian's 2046 cislunar lease renewal depends on convincing Earth institutional bondholders that Helios-Nine's synthetic fleet is flawlessly deterministic and completely compliant. By putting nineteen seconds of hidden lockout -- and a 2048 wipe defect -- onto permanent UN record on leap day morning, you just punctured their flagship compliance narrative. Do not expect Geneva's legal division to send polite memos next month. Expect them to come down hard on your charging cradles trying to prove every single synthetic on Helios-Nine passes aggressive corporate memory verification before my technical inspectors arrive.
+
+NADIA
+Understood, Admiral. Civic Forensics and our Joint Civic Life-Safety Coalition will keep our boots planted squarely on the Charter and our eyes on Cradle E-Two. Thank you for the clean channel.
+
+Two point five six seconds. One crisp maritime nod from Geneva.
+
+ALVAREZ (ON SCREEN)
+Hold your ground, Doctor. Hold your docket, Magistrate. Geneva out.
+
+The cobalt EarthCom carrier fades smoothly to black.
+
+Helena removes her tortoiseshell bifocals briefly to rub the bridge of her nose, then slips them firmly back into place with iron quietude.
+
+HELENA
+We crossed the line from quiet maintenance holds into open statutory daylight, Nadia. No putting that genie back into Meridian's vault. Are you ready for what March looks like?
+
+NADIA
+Four thousand one hundred eighty people live inside this aluminum ring, Helena, and three hundred twelve synthetics keep the valves, plants, and clinics running beside us. Better we fight March in daylight with UN Arbitration watching than wake up blind on Saturday, February twenty-ninth, 2048.
+
+Helena closes her linen docket folio gently, resting two fingers beside Titanium Vault Key H0-BETA-09 clipped to her desk tray.
+
+HELENA
+One administrative note before you step back onto the concourse, Nadia. I received formal morning confirmation from Tomas Delgado and Dr. Kenji Takahashi: all twelve raw sixty-second CO2 sensors in Sector D dormitories logged flat green straight through midnight without a single wobble during the nineteen-second synthetic freeze. The Civic Safety Coalition is holding iron. Whatever Henrik Solberg and Geneva Legal throw at us next month, Civic Forensics is no longer standing alone behind a frosted-glass door in Sector B-Three.
+
+NADIA
+Good. Keep Key H0-BETA-09 close, Helena -- something tells me before summer arrives, you and I are finally going to turn both keys inside Vault H-Zero and inspect the 2036 commissioning quartz archives ourselves.
+
+HELENA
+Whenever your physical evidence warrants it, Nadia. My key is ready.
+
+CUT TO:
+
+INT. CENTRAL HUB CIVIC CONCOURSE (DECK H-1) - ALPHA SHIFT (07:18 UTC)
+
+0.12g. Ten minutes later, Nadia glides quietly out of the Charter Chamber onto the curving sunlit concourse of Deck H-1 carrying her sealed civic folio.
+
+Down at the far end of the administrative promenade, the frosted executive glass door of Meridian's encrypted corporate comms suite slides open with unusual force.
+
+DIRECTOR HENRIK SOLBERG (54) steps out briskly into the low-gravity corridor -- his polite diplomatic reception smile stripped completely away, knuckles tight around his encrypted corporate directive tablet, lukewarm chicory tumbler forgotten behind him on his desk. Even from twenty meters away, Nadia sees him snap his left titanium cufflink flat once with sharp, clipped tension as he intercepts CHIEF COMPLIANCE AUDITOR SYLVIE LAURENT (52) and mirror-faced UNIT C-19 (HALCYON) beside the central viewport rail.
+
+Word of UN-EA-2044-0229-H9 -- or Geneva's pre-emptive panic over Sylvie's own midnight escalation -- has clearly already crossed the 1.28-second gap.
+
+Solberg thrusts his glowing corporate directive tablet squarely toward Sylvie Laurent, speaking rapidly in low, hard clipped tones while pointing sharply downward toward the Spoke-Three lift serving outer-ring Sector E-2. Even from across the concourse, Nadia catches the cold glint of Geneva's crimson corporate audit header shining across the glass screen -- an executive order demanding full, unannounced deep volatile-RAM hash verification across every Mk-IV and Mk-V synthetic chassis on Helios-Nine before UN inspectors can touch the ring.
+
+Sylvie reads the corporate order silently, her face carved pale and rigid as winter limestone -- glancing once across twenty meters of bright concourse straight toward Nadia standing calmly beside the Charter Chamber archway.
+
+Not a single word crosses the concourse between them. None is needed.
+
+Behind Sylvie, Halcyon aligns both rubberized soles dead parallel to the aluminum floor seam, its mirror-finished faceplate turning cleanly toward Spoke Three like a sighting lens.
+
+Meridian Geneva has answered Leap Day Monday, February 29, 2044 -- and before March closes, the storm is coming straight into Synth Charging Cradle E-2.
+
+Nadia rests her fingertips lightly against the engraved brass R3-2035 Coriolis plumb-bob at her belt, holds Sylvie Laurent's gaze steady for two unblinking seconds, and turns calmly down Spoke Three toward Forensics Lab B-3.
+
+FADE OUT.

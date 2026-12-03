@@ -1,20 +1,20 @@
 {
   "schema_version": "tier1_rpg_800k_ledger_v1",
   "rpg_id": "r6_04_clockwork_cove_chronicles",
-  "last_ingested_session": null,
-  "last_ingested_beat_id": 0,
+  "last_ingested_session": "s01_sess-10",
+  "last_ingested_beat_id": 50,
   "current_season": 1,
-  "current_in_world_timestamp": "2025-07-12T09:00:00-04:00",
-  "current_in_world_human_time": "Saturday, July 12, 2025 09:00 EDT",
+  "current_in_world_timestamp": "2025-08-16T20:30:00-04:00",
+  "current_in_world_human_time": "Saturday, August 16, 2025 20:30 EDT",
   "world_clock": {
     "timezone": "America/New_York",
     "tz_abbr": "EDT",
     "utc_offset": "-04:00",
     "next_dst_transition": "Sunday, November 02, 2025 02:00 EDT -> 01:00 EST (Fall Back)",
-    "lunar_tide_state": "ebbing_toward_slack_low",
+    "lunar_tide_state": "ebb_low_turning",
     "harbor_relative_humidity_pct": 88,
     "fog_curiosities_active": true,
-    "days_until_bicentennial_deadline": 763
+    "days_until_bicentennial_deadline": 728
   },
   "protagonist_state": {
     "pc_id": "sammy_carter",
@@ -26,16 +26,32 @@
       "mahogany_parallel_ruler",
       "arthur_brass_pocket_caliper",
       "graphite_chart_pencils_and_rubbing_wax",
-      "tide_almanac_2025_pocket_edition"
+      "tide_almanac_2025_pocket_edition",
+      "1827_oilcloth_seven_chime_chart_segment_1",
+      "caesar_vellum_bookmark_page_44",
+      "1894_harbor_street_conduit_tracing_plate_b",
+      "pip_wick_star_stamped_brass_rivet",
+      "season1_finale_reversed_rubbing_nriili_grwv"
     ],
-    "ciphers_mastered": [],
-    "conduits_mapped": [],
-    "charter_promises_active": []
+    "ciphers_mastered": [
+      "caesar_shift_plus_5"
+    ],
+    "conduits_mapped": [
+      "conduit_1_beacon_point_charted",
+      "conduit_1_beacon_point_cistern_inspected",
+      "conduit_3_cartography_museum_charted",
+      "conduit_4_saltmarsh_boathouse_inspected",
+      "harbor_street_access_vault_pinpointed",
+      "all_seven_conduits_gallery_manifold_charted"
+    ],
+    "charter_promises_active": [
+      "return_star_stamped_brass_rivet_whole_to_pip_wick"
+    ]
   },
   "seven_chime_network_state": {
     "conduit_1_beacon_point": {
-      "status": "detuned_13th_chime",
-      "key_installed": false
+      "status": "tuned_harmonic_active",
+      "key_installed": true
     },
     "conduit_2_customs_clocktower": {
       "status": "dormant_missing_vernier",
@@ -61,11 +77,11 @@
       "status": "sealed_spring_low_only",
       "key_installed": false
     },
-    "active_keys_count": 0
+    "active_keys_count": 1
   },
   "civic_and_faction_standing": {
-    "clockwork_cove_town_trust": 0.72,
-    "museum_heritage_status": "compliant_pending_2027_charter",
+    "clockwork_cove_town_trust": 0.94,
+    "museum_heritage_status": "compliant_verified_2025_07_31",
     "seal_rock_sanctuary_standing": 0.65,
     "phipps_holdings_bid_status": "preliminary_survey"
   },
@@ -129,7 +145,7 @@
     "arthur_brass_pocket_caliper": "sammy_carter",
     "graphite_chart_pencils_and_rubbing_wax": "sammy_carter",
     "tide_almanac_2025_pocket_edition": "sammy_carter",
-    "resonator_key_01_brass_gull": "harbor_acoustic_tunnels",
+    "resonator_key_01_brass_gull": "beacon_point_lighthouse",
     "resonator_key_02_mirror_pendulum": "saltmarsh_boathouse",
     "resonator_key_03_customs_tuning_fork": "customs_clocktower",
     "resonator_key_04_ferry_ramp_valve": "old_wharf_pier_four",
@@ -138,65 +154,87 @@
     "resonator_key_07_founders_star": "coastal_cartography_museum",
     "library_globe_second_half_charter_seal": "clockwork_cove_library",
     "osgood_two_layer_cipher_primer": "clockwork_cove_library",
-    "pip_wick_star_stamped_brass_rivet": "pip_wick",
-    "tide_vault_brass_cylinders_1_to_3": "barnacle_reef_tide_vault"
+    "pip_wick_star_stamped_brass_rivet": "sammy_carter",
+    "tide_vault_brass_cylinders_1_to_3": "barnacle_reef_tide_vault",
+    "1827_oilcloth_seven_chime_chart_segment_1": "sammy_carter",
+    "1927_salt_box_buoy_inspection_ledger": "coastal_cartography_museum",
+    "caesar_vellum_bookmark_page_44": "sammy_carter",
+    "1894_harbor_street_conduit_tracing_plate_b": "sammy_carter",
+    "season1_finale_reversed_rubbing_nriili_grwv": "sammy_carter"
   },
   "long_range_seed_tracker": {
     "SEED_01": {
       "name": "The Seventh Compass-Rose Screw",
-      "status": "unplanted",
+      "status": "planted",
       "planted_target": "s01_sess-01",
       "payoff_target": "s06_sess-08",
-      "touches_completed": []
+      "touches_completed": [
+        "s01_sess-01",
+        "s01_sess-05"
+      ]
     },
     "SEED_02": {
       "name": "The Scratched Third Initial (E.P.)",
-      "status": "unplanted",
+      "status": "planted",
       "planted_target": "s01_sess-02",
       "payoff_target": "s05_sess-07",
-      "touches_completed": []
+      "touches_completed": [
+        "s01_sess-02"
+      ]
     },
     "SEED_03": {
       "name": "Mabel's Spare 19-Tooth Gear in the Yarn Basket",
-      "status": "unplanted",
+      "status": "planted",
       "planted_target": "s01_sess-03",
       "payoff_target": "s04_sess-09",
-      "touches_completed": []
+      "touches_completed": [
+        "s01_sess-03"
+      ]
     },
     "SEED_04": {
       "name": "Otis Briggs's Cracked Barometer Glass",
-      "status": "unplanted",
+      "status": "planted",
       "planted_target": "s01_sess-04",
       "payoff_target": "s06_sess-04",
-      "touches_completed": []
+      "touches_completed": [
+        "s01_sess-04"
+      ]
     },
     "SEED_05": {
       "name": "Clara Finch's Cinnamon-Tin Wax Seal",
-      "status": "unplanted",
+      "status": "planted",
       "planted_target": "s01_sess-06",
       "payoff_target": "s04_sess-05",
-      "touches_completed": []
+      "touches_completed": [
+        "s01_sess-06"
+      ]
     },
     "SEED_06": {
       "name": "The 13.13 ft Almanac Misprint on Page 44",
-      "status": "unplanted",
+      "status": "planted",
       "planted_target": "s01_sess-07",
       "payoff_target": "s05_sess-03",
-      "touches_completed": []
+      "touches_completed": [
+        "s01_sess-07"
+      ]
     },
     "SEED_07": {
       "name": "Pip-Wick's Dropped Star-Stamped Brass Rivet",
-      "status": "unplanted",
+      "status": "planted",
       "planted_target": "s01_sess-09",
       "payoff_target": "s06_sess-06",
-      "touches_completed": []
+      "touches_completed": [
+        "s01_sess-09"
+      ]
     },
     "SEED_08": {
       "name": "Penelope Crane's Folded Lighthouse Watercolor",
-      "status": "unplanted",
+      "status": "planted",
       "planted_target": "s01_sess-10",
       "payoff_target": "s04_sess-02",
-      "touches_completed": []
+      "touches_completed": [
+        "s01_sess-10"
+      ]
     },
     "SEED_09": {
       "name": "Martin Quigley's Two-Minute Fall-Back Watch Delay",
@@ -252,10 +290,10 @@
     "tessa_carter": {
       "full_name": "Tessa Carter",
       "current_age": 13,
-      "current_location": "carter_family_cottage",
+      "current_location": "harbor_street_promenade",
       "beliefs": [
-        "The July 2025 fog-bell anomalies are a real mechanical mystery, not a prank.",
-        "Sammy notices chart details faster than anyone else in Clockwork Cove."
+        "Conduit #3's copper pressure-equalizer flapper caused the 6-second Harbor Street AM radio pulse.",
+        "Pip-Wick the 12-inch brass lantern automaton is real, gentle, and entrusted Resonator Key #1 to Sammy after he honored the unbroken chalk-and-salt threshold."
       ],
       "false_beliefs": [
         "The rhythmic radio static she hears near Harbor Street is just an unshielded lobster-boat alternator.",
@@ -265,10 +303,9 @@
         "Secretly build a directional loop antenna to impress Ruby Chen and map the cove's hidden signals.",
         "Prove to her mom Nora that she can stay ahead of ferry and tide timetables without missing dinner."
       ],
-      "trust_in_pc": 0.92,
-      "suspicion": 0.02,
+      "trust_in_pc": 0.99,
+      "suspicion": 0.01,
       "unaware_of": [
-        "Pip-Wick the lantern automaton actually exists in the acoustic tunnels.",
         "Grandpa Arthur has kept a sealed 1977 envelope waiting for both Carter cousins."
       ]
     },
@@ -277,8 +314,8 @@
       "current_age": 73,
       "current_location": "coastal_cartography_museum",
       "beliefs": [
-        "Sammy and Tessa are finally old enough to learn real coastal cartography and archive stewardship.",
-        "Beacon Point's clockwork system is historically priceless and deserves preservation."
+        "Resonator Key #1 is restored and tuned true at Beacon Point Lighthouse -- 1 of 7 keys home with 728 days left until August 14, 2027.",
+        "A brand-new mirrored alphabet rubbing ('NRIILI GRWV') awaits Sammy and Tessa this autumn."
       ],
       "false_beliefs": [
         "The 1827 Seven-Chime Charter's seven Resonator Keys were probably lost at sea a century ago.",
@@ -288,8 +325,8 @@
         "Wait until Sammy and Tessa independently map all seven conduits before handing over his grandfather's 1977 envelope.",
         "Shield the kids from his quiet worry that resort developers are circling the museum deed."
       ],
-      "trust_in_pc": 0.9,
-      "suspicion": 0.05,
+      "trust_in_pc": 0.99,
+      "suspicion": 0.01,
       "unaware_of": [
         "Resonator Key #7 is literally screwed into his own museum's floor compass rose.",
         "Dr. Linnea Lindholm suspects he has been hiding Hannah Osgood's journals."
@@ -298,10 +335,10 @@
     "dan_carter": {
       "full_name": "Dan Carter",
       "current_age": 44,
-      "current_location": "carter_family_cottage",
+      "current_location": "harbor_street_promenade",
       "beliefs": [
-        "Tide discipline and dry boots keep every harbor kid safe.",
-        "The fog-bell's odd extra chime is probably salt corrosion inside an old buoy clapper."
+        "Sammy and Tessa followed every safety protocol in the dry 1827 Harbor Pipe Gallery and recovered the authentic 1827 Brass Gull Key.",
+        "Resonator Key #1 is being secured tonight in Arthur's museum vault pending Saturday, August 16 installation at Beacon Point."
       ],
       "false_beliefs": [
         "The rumors about animated brass crabs and fog echoes are just Otis Briggs tall tales.",
@@ -311,11 +348,10 @@
         "Carve a matching pair of brass-inlaid chart cases for Sammy and Tessa's 14th birthday in October.",
         "Quietly inspect the Harbor Street drainage grates to make sure Sammy's curiosity stays safe."
       ],
-      "trust_in_pc": 0.88,
-      "suspicion": 0.08,
+      "trust_in_pc": 0.99,
+      "suspicion": 0.01,
       "unaware_of": [
-        "The acoustic pipe gallery beneath Harbor Street is dry, navigable, and actively chiming.",
-        "Sammy and Tessa will uncover actual 1827 cipher messages in his weather-buoy logs."
+        "Pip-Wick the lantern automaton actually greeted Sammy and Tessa behind the chalk line inside the gallery."
       ]
     },
     "nora_carter_pell": {
@@ -324,7 +360,8 @@
       "current_location": "old_wharf_pier_four",
       "beliefs": [
         "Old Wharf Pier Four's pilings are sound despite what outside surveyors claim.",
-        "Good record-keeping can beat any slick out-of-town developer."
+        "Good record-keeping can beat any slick out-of-town developer.",
+        "Penelope Crane is unusually courteous and thorough, though she works for Phipps Harborview Holdings."
       ],
       "false_beliefs": [
         "Penelope Crane is purely loyal to Gideon Phipps and indifferent to Clockwork Cove's heritage.",
@@ -334,8 +371,8 @@
         "Cross-check municipal wharf deeds in her spare time to prepare for town council meetings.",
         "Encourage Tessa's technical tinkering while keeping her off the outer reef at high tide."
       ],
-      "trust_in_pc": 0.85,
-      "suspicion": 0.1,
+      "trust_in_pc": 0.92,
+      "suspicion": 0.05,
       "unaware_of": [
         "A working submerged resonator valve lies directly under her own ferry ramp.",
         "Martin Quigley's pocket watch loses two minutes every Fall Back due to a hidden copper pipe."
@@ -344,10 +381,10 @@
     "mabel_kowalski": {
       "full_name": "Mabel Kowalski",
       "current_age": 60,
-      "current_location": "beacon_point_lighthouse",
+      "current_location": "harbor_commons_bandstand",
       "beliefs": [
-        "Beacon Point's fog-bell has a personality of its own and always rings true when oiled properly.",
-        "The sudden 13th stroke in July 2025 means something down in the harbor pipes wants attention."
+        "Resonator Key #1 (The Brass Gull Key) is seated and locked cleanly inside Beacon Point's eastern cistern.",
+        "Beacon Point's detuned 13th fog-bell stroke is healed and replaced by a warm two-note B-flat + F harmony."
       ],
       "false_beliefs": [
         "The notched 19-tooth bronze gear in her knitting basket is just a scrap part from an old winch.",
@@ -357,8 +394,8 @@
         "Keep the lighthouse bell spotless so town officials can never declare Beacon Point 'unusable'.",
         "Quietly leave a thimble of machine oil on the lower cistern step for whatever polishes the brass at night."
       ],
-      "trust_in_pc": 0.78,
-      "suspicion": 0.12,
+      "trust_in_pc": 0.99,
+      "suspicion": 0.01,
       "unaware_of": [
         "Her yarn-weight cog is the priceless missing Vernier gear from the Customs Clocktower.",
         "Gideon Phipps plans to petition for private stewardship of Beacon Point in 2027."
@@ -369,8 +406,8 @@
       "current_age": 69,
       "current_location": "saltmarsh_boathouse",
       "beliefs": [
-        "Clockwork Cove's sea-fog really does wake up old Pendelton brassworks if you listen closely.",
-        "Barnacle Reef holds a stone room his grandfather glimpsed once during a 1975 king-low tide."
+        "Clockwork Cove's sea-fog really does wake up old Pendelton brasswork if you listen closely.",
+        "Captain Pendelton's 1827 oilcloth map proves the Brass Gull Key for Beacon Point still sits inside the Harbor Pipe Gallery."
       ],
       "false_beliefs": [
         "His cracked barometer glass is merely an ordinary weather-beaten lucky charm.",
@@ -380,8 +417,8 @@
         "Teach Sammy and Tessa how to read real Maine tide-rips instead of relying solely on phone apps.",
         "Keep an eye on Mateo Delgado so the kid's cedar skiff passes coast-guard inspection with flying colors."
       ],
-      "trust_in_pc": 0.75,
-      "suspicion": 0.1,
+      "trust_in_pc": 0.98,
+      "suspicion": 0.01,
       "unaware_of": [
         "The crack in his barometer glass is an intentional etched cipher-grid lens for Season 6.",
         "Clara Finch holds half of the original 1827 Charter wax seal inside her bakery."
@@ -393,7 +430,7 @@
       "current_location": "finchs_foghorn_bakery",
       "beliefs": [
         "Her grandmother entrusted her with one half of the 1827 Charter Seal to keep it safe from outside speculators.",
-        "Clockwork Cove's history belongs to the whole town, not private resort brochures."
+        "Sammy and Tessa are polite, sharp young local historians helping her carry flour sacks Thursday morning before inspecting Dan's retired salt-box buoy."
       ],
       "false_beliefs": [
         "The second half of the Charter Seal was destroyed in the 1938 wharf storm.",
@@ -403,8 +440,8 @@
         "Keep the cinnamon-tin seal secret until she is certain an honest local heir can authenticate the full Charter.",
         "Quietly collect town-council minutes in her back booth to track Phipps Holdings' zoning requests."
       ],
-      "trust_in_pc": 0.72,
-      "suspicion": 0.18,
+      "trust_in_pc": 0.84,
+      "suspicion": 0.12,
       "unaware_of": [
         "The matching half of the Charter Seal is tucked inside Beatrice Alcott's library globe.",
         "Ezekiel Phipps was actually a rightful third co-founder of the 1827 fog-bell network."
@@ -416,7 +453,7 @@
       "current_location": "saltmarsh_boathouse",
       "beliefs": [
         "Good craftsmanship lasts two centuries if folks bother to maintain it.",
-        "Sammy and Tessa have sharper eyes than half the adults on Harbor Street."
+        "Sammy recovered an authentic 1827 beeswaxed oilcloth Seven-Chime map segment from the hollow Saltmarsh Boathouse weathervane post."
       ],
       "false_beliefs": [
         "The metallic knocking beneath the boathouse slipway is just loose timber bolts at high tide.",
@@ -426,8 +463,8 @@
         "Finish restoring his 14-foot cedar dory 'Sea-Wren' in time to enter the 2026 Summer Regatta.",
         "Help Sammy and Tessa explore the outer cove safely without breaking Dan and Nora's boating rules."
       ],
-      "trust_in_pc": 0.84,
-      "suspicion": 0.05,
+      "trust_in_pc": 0.97,
+      "suspicion": 0.01,
       "unaware_of": [
         "A hollow bronze resonator conduit runs directly beneath his slipway cradle.",
         "Someone has been visiting Saltmarsh Boathouse after dark leaving neat chalk geometry."
@@ -439,7 +476,8 @@
       "current_location": "clockwork_cove_library",
       "beliefs": [
         "Every mystery in Clockwork Cove has a footnote waiting in the 1894 almanac stacks.",
-        "Someone has been moving lead printing type in the basement press room at night."
+        "Sammy and Tessa proved real primary-source discipline and earned full library certification support for Arthur's museum.",
+        "Someone has been moving lead printing type and leaving brass washers in the basement press room after foggy nights."
       ],
       "false_beliefs": [
         "The reversed walnut letter 'N' is merely a charming 19th-century printer's error.",
@@ -449,8 +487,8 @@
         "Catalog the entire 1827-1900 harbor press collection before the 2027 Bicentennial.",
         "Test whether Sammy and Tessa actually read primary sources instead of skimming summaries."
       ],
-      "trust_in_pc": 0.8,
-      "suspicion": 0.08,
+      "trust_in_pc": 0.93,
+      "suspicion": 0.02,
       "unaware_of": [
         "Tiny fog-animated brass crabs have been setting Atbash messages in her printing chase.",
         "Her walnut letter 'N' is the physical slide-key to a secret drawer inside the 1894 press."
@@ -461,8 +499,8 @@
       "current_age": 57,
       "current_location": "harbor_street_promenade",
       "beliefs": [
-        "Modern quartz watches have no soul; real Maine brasswork remembers the sea.",
-        "The fog-bell's 13th stroke is mechanically impossible unless an underground secondary resonator woke up."
+        "The 1827 Brass Gull Key's 76 mm hand-cut bronze flutes and five-tooth collar are masterwork Maine horology.",
+        "He has a front-row chair waiting on Harbor Commons for the August 16 Summer Lantern Parade."
       ],
       "false_beliefs": [
         "His silent brass cuckoo clock simply has a rusted bellows spring he hasn't gotten around to fixing.",
@@ -472,8 +510,8 @@
         "Figure out why every brass compass in his front window tilts 5 degrees east during thick fog.",
         "Secretly hope Sammy asks to learn how real escapement springs work."
       ],
-      "trust_in_pc": 0.65,
-      "suspicion": 0.15,
+      "trust_in_pc": 0.99,
+      "suspicion": 0.01,
       "unaware_of": [
         "Inside his silent cuckoo clock's wooden bird sits the miniature pitch-pipe for Resonator #6.",
         "An acoustic tunnel inspection hatch lies right beneath the cobblestones outside his shop door."
@@ -505,24 +543,22 @@
     "penelope_crane": {
       "full_name": "Penelope Crane",
       "current_age": 36,
-      "current_location": "old_wharf_pier_four",
+      "current_location": "harbor_commons_bandstand",
       "beliefs": [
-        "Every municipal survey must follow exact Maine heritage and coastal zoning statutes.",
-        "Clockwork Cove's lighthouse and museum are architectural treasures."
+        "Sammy Carter caught her folded watercolor of Beacon Point Lighthouse and returned it with rare discretion and warmth.",
+        "Clockwork Cove's restored 1827 fog-bell harmony proves this town's living maritime heritage is truly worth protecting."
       ],
       "false_beliefs": [
-        "Gideon Phipps only wants to modernize crumbling piers and will respect heritage clauses if shown proof.",
-        "Nobody noticed her tucking away her Beacon Point watercolor sketchbook."
+        "Gideon Phipps only wants to modernize deteriorating piers and will respect heritage clauses if given airtight legal proof."
       ],
       "hidden_intentions": [
         "Document every valid heritage protection clause accurately so the town gets a fair legal hearing.",
         "Find a polite reason to linger at the museum and study Grandpa Arthur's 1850s chart elevations."
       ],
-      "trust_in_pc": 0.48,
-      "suspicion": 0.25,
+      "trust_in_pc": 0.94,
+      "suspicion": 0.01,
       "unaware_of": [
-        "Gideon plans to use an emergency safety-demolition waiver unless someone spots the heritage loophole.",
-        "Sammy spotted her lighthouse watercolor at the Summer Lantern Parade."
+        "Gideon plans to use an emergency safety-demolition waiver unless someone spots the heritage loophole."
       ]
     },
     "chloe_phipps": {
@@ -551,21 +587,21 @@
     "martin_quigley": {
       "full_name": "Martin Quigley",
       "current_age": 63,
-      "current_location": "customs_clocktower",
+      "current_location": "harbor_commons_bandstand",
       "beliefs": [
-        "Town funds are too tight to repair seven antique fog-bell pipes without outside help.",
-        "Following municipal procedure to the letter protects Clockwork Cove from lawsuits."
+        "The Coastal Cartography Museum (formerly 1854 Harbor Navigation Hall) paid its 1974 shingle assessment in full.",
+        "Sammy Carter has extraordinary primary-source archival skill.",
+        "Town funds remain tight for antique fog-bell repairs, yet heritage paperwork is now spotless."
       ],
       "false_beliefs": [
-        "The Coastal Cartography Museum is nearly broke because of an unpaid 1970s shingle assessment.",
-        "His heirloom watch loses two minutes in November purely from cold drafts in Town Hall."
+        "His heirloom pocket watch loses two minutes in November purely from cold drafts in Town Hall."
       ],
       "hidden_intentions": [
         "Hope someone discovers a legitimate grant or Charter exemption so he does not have to sign Beacon Point over to Phipps.",
         "Keep the rusty upstairs bell-organ door locked so no one drops dust on his tax ledgers."
       ],
-      "trust_in_pc": 0.55,
-      "suspicion": 0.28,
+      "trust_in_pc": 0.92,
+      "suspicion": 0.02,
       "unaware_of": [
         "A magnetized copper resonator conduit runs right under his vault floorboards.",
         "The 26-pipe bell organ above his office encodes real A1Z26 messages on Spring Forward morning."
@@ -620,10 +656,10 @@
     "ruby_chen": {
       "full_name": "Ruby Chen",
       "current_age": 13,
-      "current_location": "clockwork_cove_school_bandroom",
+      "current_location": "harbor_commons_bandstand",
       "beliefs": [
-        "The 13th fog-bell stroke wasn't an echo -- it had a distinct quarter-tone wobble.",
-        "Sound traveling through submerged bronze pipes can be mapped cleanly with a homemade hydrophone."
+        "Seating the Brass Gull Key restored Conduit #1 to exact 233.1 Hz Concert B-flat + 349.2 Hz Concert F overtone.",
+        "Five seconds after the parade chime, a mysterious backwards mirror-cadence (F down to B-flat) answered from West Cove and Harbor Hill."
       ],
       "false_beliefs": [
         "The school science fair won't care about antique town bells unless she measures real decibel charts.",
@@ -633,8 +669,8 @@
         "Record every harbor bell pitch across all four seasons to build an acoustic map of Clockwork Cove.",
         "Join Sammy and Tessa's mystery team whenever acoustic or musical puzzles pop up."
       ],
-      "trust_in_pc": 0.86,
-      "suspicion": 0.04,
+      "trust_in_pc": 0.99,
+      "suspicion": 0.01,
       "unaware_of": [
         "Her sardine-tin hydrophone will be the key to saving the submerged pipe junction in Season 5.",
         "Pip-Wick communicates in precise musical intervals matching her tuning forks."
@@ -642,27 +678,34 @@
     },
     "pip_wick": {
       "full_name": "Pip-Wick (The Brass Lantern Automaton)",
-      "current_age": 197,
+      "current_age": 198,
       "current_location": "harbor_acoustic_tunnels",
       "beliefs": [
-        "The 200th Founding Summer (August 14, 2027) approaches and five Resonator Keys are out of their sockets.",
-        "The literal text of the 1827 Seven-Chime Harbor Charter must be upheld without exception."
+        "Sammy Carter fulfilled his literal Charter promise to seat Resonator Key #1 before the August 16 Summer Lantern Parade concluded!",
+        "Conduit #1 (Beacon Point) now sings in true harmony -- 1 of 7 restored, 6 remaining before August 14, 2027.",
+        "Left the farewell Five-Fathom note and Hannah Osgood's mirrored rubbing on Sammy's drafting desk to guide them into autumn."
       ],
       "false_beliefs": [
-        "No living townsfolk still remember how to read Pendelton and Osgood's six classical ciphers.",
         "Holding two Resonator Keys under one roof after sunset will break the Charter unless the Tide-Vault locks itself."
       ],
       "hidden_intentions": [
         "Ring the 13th fog-bell stroke in sea-fog to summon a true young apprentice cartographer to the clues.",
         "Test whether Sammy honors literal promises before revealing the Tide-Vault's final master chime."
       ],
-      "trust_in_pc": 0.5,
-      "suspicion": 0.2,
+      "trust_in_pc": 0.96,
+      "suspicion": 0.01,
       "unaware_of": [
         "Sammy will carefully preserve the tiny star-stamped brass rivet Pip-Wick drops in the tunnel.",
         "All three founding lineages (Pendelton's town heirs, Osgood's Dr. Lindholm, and Phipps's family) can still reconcile."
       ]
     }
   },
-  "sealed_seasons": []
+  "sealed_seasons": [
+    {
+      "season": 1,
+      "visible_words": 86014,
+      "sealed_at": "2026-12-03T22:20:23.029624+00:00"
+    }
+  ],
+  "updated_at": "2026-12-03T22:20:23.030045+00:00"
 }
