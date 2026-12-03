@@ -124,6 +124,60 @@ def load_series_story(series_dir: Path, cohort: str, season_id: str = "s01") -> 
     )
 
 
+def load_multiseason_series_story(series_dir: Path, cohort: str = "series_6season") -> LoadedStory:
+    """Load a multi-season (s01..s06) Fountain screenplay series."""
+    season_dirs = sorted(
+        (p for p in series_dir.iterdir() if p.is_dir() and re.match(r"^s\d{2}$", p.name)),
+        key=_natural_sort_key,
+    )
+    units: list[StoryUnit] = []
+    for sdir in season_dirs:
+        prose_dir = sdir / "prose"
+        if not prose_dir.is_dir():
+            continue
+        expose: dict[str, Any] = {}
+        expose_path = sdir / "expose.json"
+        if expose_path.is_file():
+            expose = json.loads(expose_path.read_text(encoding="utf-8"))
+        ep_meta = expose.get("episode_exposes", {})
+        prose_files = sorted(
+            (p for p in prose_dir.iterdir() if p.is_file() and p.suffix in {".fountain", ".md", ".txt"}),
+            key=_natural_sort_key,
+        )
+        for f in prose_files:
+            text = f.read_text(encoding="utf-8").strip()
+            stem = f.stem
+            ep_info = ep_meta.get(stem, {}) if isinstance(ep_meta, dict) else {}
+            title = ep_info.get("title") or stem
+            units.append(
+                StoryUnit(
+                    unit_id=stem,
+                    title=str(title),
+                    text=text,
+                    words=len(text.split()),
+                    source_file=str(f.relative_to(REPO_ROOT)),
+                    metadata={"season": sdir.name, "episode_id": stem},
+                )
+            )
+    if not units:
+        raise FileNotFoundError(f"No multi-season prose files found in {series_dir}")
+    full_text = _assemble_units(units, "series")
+    sha = hashlib.sha256(full_text.encode("utf-8")).hexdigest()
+    sid = series_dir.name
+    return LoadedStory(
+        story_id=sid,
+        story_format="series",
+        cohort=cohort,
+        source_dir=series_dir,
+        units=units,
+        full_text=full_text,
+        sha256=sha,
+        words=len(full_text.split()),
+        estimated_tokens=estimate_tokens(full_text),
+        is_dual_ledger=(sid in DUAL_LEDGER_STORY_IDS),
+    )
+
+
 def load_rpg_story(rpg_dir: Path, cohort: str) -> LoadedStory:
     """Load a completed 5-Season RPG rollout using visible prose from beats.jsonl."""
     beats_path = rpg_dir / "beats.jsonl"
@@ -187,8 +241,10 @@ def load_rpg_story(rpg_dir: Path, cohort: str) -> LoadedStory:
     )
 
 
-def discover_completed_stories(repo_root: Path = REPO_ROOT, *, min_rpg_beats: int = 320) -> list[dict[str, Any]]:
-    """Discover all completed Series and 320-beat RPG stories across the repository."""
+def discover_completed_stories(
+    repo_root: Path = REPO_ROOT, *, min_rpg_beats: int = 320, min_6season_episodes: int = 60
+) -> list[dict[str, Any]]:
+    """Discover all completed Series, 6-Season Series, and 320-beat RPG stories across the repository."""
     found: list[dict[str, Any]] = []
 
     series_roots = [
@@ -207,6 +263,20 @@ def discover_completed_stories(repo_root: Path = REPO_ROOT, *, min_rpg_beats: in
                     "story_format": "series",
                     "cohort": cohort,
                     "path": d,
+                    "is_dual_ledger": d.name in DUAL_LEDGER_STORY_IDS,
+                })
+
+    s6_root = repo_root / "series_6season"
+    if s6_root.is_dir():
+        for d in sorted(p for p in s6_root.iterdir() if p.is_dir()):
+            ep_files = list(d.glob("s[0-9][0-9]/prose/*.fountain"))
+            if len(ep_files) >= min_6season_episodes:
+                found.append({
+                    "story_id": d.name,
+                    "story_format": "series_6season",
+                    "cohort": "series_6season",
+                    "path": d,
+                    "episodes": len(ep_files),
                     "is_dual_ledger": d.name in DUAL_LEDGER_STORY_IDS,
                 })
 
@@ -233,8 +303,10 @@ def discover_completed_stories(repo_root: Path = REPO_ROOT, *, min_rpg_beats: in
 
 
 def load_story(story_id: str, repo_root: Path = REPO_ROOT) -> LoadedStory:
-    for entry in discover_completed_stories(repo_root, min_rpg_beats=1):
+    for entry in discover_completed_stories(repo_root, min_rpg_beats=1, min_6season_episodes=1):
         if entry["story_id"] == story_id:
+            if entry["story_format"] == "series_6season":
+                return load_multiseason_series_story(entry["path"], entry["cohort"])
             if entry["story_format"] == "series":
                 return load_series_story(entry["path"], entry["cohort"])
             return load_rpg_story(entry["path"], entry["cohort"])
