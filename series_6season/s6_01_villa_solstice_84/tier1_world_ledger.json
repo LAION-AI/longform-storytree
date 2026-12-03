@@ -1,7 +1,7 @@
 {
   "series_id": "s6_01_villa_solstice_84",
-  "last_ingested_unit": null,
-  "current_in_world_date": "Thursday, June 21, 1984 (Summer Solstice, 14:00 CEST)",
+  "last_ingested_unit": "s02_ep-05",
+  "current_in_world_date": "Sunday, November 25, 1984 (10:15 WET)",
   "entities": {
     "char_sabine_delacroix": {
       "type": "character",
@@ -9,16 +9,17 @@
       "birth_year": 1957,
       "current_age": 27,
       "nationality": "French (Corsican)",
-      "status": "alive_active",
-      "location": "loc_villa_solstice",
+      "status": "alive_active_tangier_kasbah_intimate_bond_callum",
+      "location": "Tangier (Riad Dar Al-Qamar, upper Kasbah; in fierce committed alliance and romance with Callum)",
       "role": "Chief Archivist and Head Concierge of Villa Solstice; later fugitive investigator and curator of the Solstice Archive",
       "physical_tells": "Left-handed; permanent faint silver-nitrate stain on left thumb from darkroom fixer; wears a brass Zeiss 8x optical loupe on a braided leather cord; keeps a black clothbound Moleskine-style pocket register.",
       "alliances": [
         "char_etta_moreau",
         "char_matteo_solinas",
-        "char_lorenzo_ferretti (employer, wary)"
+        "char_callum_mercer (new guarded investigative alliance)",
+        "char_lorenzo_ferretti (employer, hostile suspicion)"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-05"
     },
     "char_callum_mercer": {
       "type": "character",
@@ -26,14 +27,15 @@
       "birth_year": 1951,
       "current_age": 33,
       "nationality": "British (Scottish)",
-      "status": "alive_active",
-      "location": "loc_villa_solstice",
+      "status": "alive_active_tangier_kasbah_intimate_bond_sabine",
+      "location": "Tangier (Riad Dar Al-Qamar, upper Kasbah; in fierce committed alliance and romance with Sabine)",
       "role": "Disgraced Royal Navy and GCHQ acoustic-signals analyst posing as a Lloyd's marine insurance surveyor",
       "physical_tells": "Crescent burn scar across right index knuckle from a 1979 hydrophone battery leak; battered 1974 Omega Seamaster with scratched crystal; drinks neat Islay whisky; speaks with dry Edinburgh restraint.",
       "alliances": [
-        "char_evelyn_vance (estranged former chief)"
+        "char_evelyn_vance (estranged former chief)",
+        "char_sabine_delacroix (new guarded investigative alliance)"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-05"
     },
     "char_mireille_kaczmarek": {
       "type": "character",
@@ -41,8 +43,8 @@
       "birth_year": 1948,
       "current_age": 36,
       "nationality": "Polish-French",
-      "status": "alive_active",
-      "location": "loc_sublevel_c_cistern",
+      "status": "alive_active_covert_defector_returning_malta",
+      "location": "In transit Zurich -> Geneva -> Milan -> Valletta (M/Y Alcyone; Claudia wholly unaware she saved Lucia)",
       "role": "Chief Biomechanical Calibration Surgeon of Project Janus-4 (Sub-Level C)",
       "physical_tells": "Twin horizontal titanium suture pins in left collarbone (visible on X-ray); carries a 440 Hz steel tuning-bar she taps on glassware; faint scent of clove oil and isopropyl alcohol.",
       "alliances": [
@@ -50,7 +52,7 @@
         "char_lorenzo_ferretti (site director)",
         "char_anja_kral (former protege)"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-03"
     },
     "char_lucia_valenti": {
       "type": "character",
@@ -58,15 +60,17 @@
       "birth_year": 1956,
       "current_age": 28,
       "nationality": "Italian cover persona (chassis built 1982 from template Emilia Kaczmarek, b. 1956, apparent age 28 in 1984)",
-      "status": "alive_active",
-      "location": "loc_villa_solstice",
+      "status": "alive_active_tangier_kasbah_220v_independent",
+      "location": "Tangier (Riad Dar Al-Qamar, upper Kasbah; thriving on Mireille's 220V transformer off riad wall sockets)",
       "role": "Permanent guest ('Art Restorer from Trieste') at Villa Solstice; self-aware S-Class Facsimile",
       "physical_tells": "Engraved titanium micro-dot 'J4-09-K' behind right mastoid bone; metronomic 64.0 bpm pulse; wears tortoiseshell sunglasses indoors under sodium lamps; weighs 69 kg despite slender 56 kg frame.",
       "alliances": [
-        "char_lorenzo_ferretti (ostensible handler)",
-        "char_mireille_kaczmarek (creator)"
+        "char_sabine_delacroix (trusted covert escape ally)",
+        "char_callum_mercer (covert escape ally)",
+        "char_mireille_kaczmarek (creator, kept wholly unaware of memory fault)",
+        "char_lorenzo_ferretti (ostensible handler, secretly defied)"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-05"
     },
     "char_lorenzo_ferretti": {
       "type": "character",
@@ -74,15 +78,15 @@
       "birth_year": 1938,
       "current_age": 46,
       "nationality": "Italian (Milanese)",
-      "status": "alive_active",
-      "location": "loc_villa_solstice",
+      "status": "alive_active_ordered_to_tangier",
+      "location": "In transit Milan -> Madrid/Algeciras -> Tangier (formally ordered by Claudia to lock down North African escrow before Dec 1)",
       "role": "Managing Director of Villa Solstice and frontman for Aurelia Maritime Trust",
       "physical_tells": "Red Sardinian coral signet ring on right pinky; slight chronic limp in left leg from a 1971 Elba boat crash; tailored cream linen suits and Panama hat.",
       "alliances": [
         "char_claudia_von_berg",
         "char_konstantinos_petridis"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-04"
     },
     "char_viktor_orlov": {
       "type": "character",
@@ -91,13 +95,13 @@
       "current_age": 38,
       "nationality": "Soviet (Leningrad)",
       "status": "alive_active",
-      "location": "loc_palais_des_nations_geneva",
+      "location": "In transit Bastia -> Nice -> Geneva (departed June 27 afternoon)",
       "role": "Deputy Trade Counselor, Soviet Mission in Geneva; covert KGB First Chief Directorate (Line PR) officer",
       "physical_tells": "Pale scar bisecting right eyebrow; brushed-steel Leningrad cigarette case holding exactly 14 Papirosy cigarettes; clipped, immaculate French.",
       "alliances": [
         "Moscow reformist FCD faction (unaware of General Dvorak's Prague off-books deal)"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s01_ep-03"
     },
     "char_claudia_von_berg": {
       "type": "character",
@@ -105,8 +109,8 @@
       "birth_year": 1943,
       "current_age": 41,
       "nationality": "Swiss-German",
-      "status": "alive_active",
-      "location": "loc_banque_helvetia_lombard",
+      "status": "alive_active_zurich_locking_tangier",
+      "location": "loc_banque_helvetia_lombard (reassigned Lorenzo Ferretti to Tangier ahead of Dec 1)",
       "role": "Senior Managing Partner, Banque Helvetia-Lombard (Zurich) and Chairwoman of Aurelia Maritime Trust",
       "physical_tells": "Antique platinum Patek Philippe pendant watch; signs exclusively in iron-gall black fountain-pen ink; speaks with serene fiduciary precision.",
       "alliances": [
@@ -114,7 +118,7 @@
         "char_pavel_dvorak (secret co-buyer)",
         "char_arthur_caldwell (uneasy tacit understanding)"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-04"
     },
     "char_matteo_solinas": {
       "type": "character",
@@ -122,15 +126,15 @@
       "birth_year": 1955,
       "current_age": 29,
       "nationality": "French (Corsican)",
-      "status": "alive_active",
-      "location": "loc_villa_solstice",
+      "status": "alive_active_maritime_corsica_marseille",
+      "location": "Ajaccio / Corsica-Marseille coastal corridor (preparing autumn Tangier runs)",
       "role": "Head Boatman and Dive-Master at Villa Solstice; former French Navy combat diver",
       "physical_tells": "Salt-bleached hair; faded anchor tattoo on inner right forearm; missing distal tip of left ring finger from a 1978 winch cable.",
       "alliances": [
         "char_sabine_delacroix (ex-lover 1980-1982, fiercely loyal friend)",
         "char_etta_moreau"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-01"
     },
     "char_evelyn_vance": {
       "type": "character",
@@ -138,15 +142,15 @@
       "birth_year": 1941,
       "current_age": 43,
       "nationality": "British",
-      "status": "alive_active",
-      "location": "London (Whitehall / Century House)",
+      "status": "alive_active_returned_london",
+      "location": "London (Whitehall / Century House; flew out of Zurich Kloten Tuesday Oct 23 morning)",
       "role": "Deputy Director of Special Operations, SIS (MI6), London",
       "physical_tells": "Silver bob haircut; dented silver Dunhill lighter micro-engraved '14.09.79 - MG' inside the flint chamber; slight essential tremor in left hand masked with kidskin gloves.",
       "alliances": [
         "char_arthur_caldwell (NATO liaison)",
         "char_claudia_von_berg (1979 charter signatory, increasingly alarmed)"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-02"
     },
     "char_tomasz_zielinski": {
       "type": "character",
@@ -154,15 +158,16 @@
       "birth_year": 1950,
       "current_age": 34,
       "nationality": "Polish-born French naturalized",
-      "status": "alive_active",
-      "location": "loc_villa_solstice",
+      "status": "alive_active_tangier_kasbah_shortwave_monitoring",
+      "location": "Tangier (Riad Dar Al-Qamar, upper Kasbah; logging 4.625 MHz five-digit numbers broadcasts on Grundig Satellit 600)",
       "role": "Chief Sound and Projection Technician at Villa Solstice; acoustic engineer",
       "physical_tells": "Thick horn-rimmed glasses with cracked right temple bound in black electrical tape; ink-stained shirt cuffs; carries a calibrated Nagra IV-S portable recorder.",
       "alliances": [
-        "char_lorenzo_ferretti (employer)",
-        "char_sabine_delacroix (friendly colleague)"
+        "char_sabine_delacroix (active covert ally)",
+        "char_callum_mercer (active covert ally)",
+        "char_lorenzo_ferretti (ostensible employer, secretly defied)"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-05"
     },
     "char_farid_benjelloun": {
       "type": "character",
@@ -170,15 +175,15 @@
       "birth_year": 1944,
       "current_age": 40,
       "nationality": "Moroccan",
-      "status": "alive_active",
-      "location": "loc_tangier_kasbah_bookshop",
+      "status": "alive_active_tangier_verifying_page88_alerted",
+      "location": "loc_tangier_kasbah_bookshop (Librairie du Detroit; matched Page 88 tracing to May 19, 1983 Swiss courier ledger; tracking Lorenzo's Madrid flight)",
       "role": "Antiquarian bookdealer, master document forger, and Mediterranean maritime broker in Tangier",
       "physical_tells": "Gold cap on upper left premolar; cedarwood worry beads; tailored linen waistcoats with razor pockets.",
       "alliances": [
         "char_lorenzo_ferretti (commercial client)",
         "char_konstantinos_petridis (maritime client)"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-05"
     },
     "char_heinrich_vetter": {
       "type": "character",
@@ -186,15 +191,15 @@
       "birth_year": 1934,
       "current_age": 50,
       "nationality": "West German (Bonn)",
-      "status": "real_man_drowned_proxy_s07_active",
-      "location": "loc_villa_solstice",
+      "status": "proxy_s07_recalibrated_july13_departed_for_bonn",
+      "location": "In transit Bastia -> Cologne-Bonn (departed July 13 morning after Bench #1 recalibration)",
       "role": "Senior Disarmament Envoy, West German Foreign Office (real man murdered Jun 20-21, 1984; replaced by Proxy S-07)",
       "physical_tells": "Real Heinrich wore his gold wedding band on his right ring finger (German custom) and had a childhood appendectomy scar; Proxy S-07 initially slips the ring onto his left hand in S1E02 and wears a Rolex Datejust stuck on '20' on June 21.",
       "alliances": [
         "Bonn Foreign Office (real)",
         "char_claudia_von_berg (Proxy S-07 handler)"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s01_ep-06"
     },
     "char_nadine_roussel": {
       "type": "character",
@@ -202,14 +207,16 @@
       "birth_year": 1958,
       "current_age": 26,
       "nationality": "Belgian-French",
-      "status": "alive_active",
-      "location": "loc_villa_solstice",
+      "status": "alive_active_tangier_kasbah_stern_cover",
+      "location": "Tangier (Riad Dar Al-Qamar, upper Kasbah; confirmed Paris Box 204 untouched; poised through shifting geometry with Sabine & Callum)",
       "role": "Investigative photojournalist for Le Monde and Stern operating under society-photographer cover",
       "physical_tells": "Shoots a brassed Nikon FM2 loaded with Ilford HP5 400 film; small crescent birthmark under right collarbone; smokes Gauloises Blondes.",
       "alliances": [
-        "char_sabine_delacroix (confidante and spark)"
+        "char_sabine_delacroix (intimate partner and trusted investigative ally)",
+        "char_callum_mercer (covert investigative ally)",
+        "char_matteo_solinas (covert logistics ally)"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-05"
     },
     "char_konstantinos_petridis": {
       "type": "character",
@@ -218,14 +225,14 @@
       "current_age": 53,
       "nationality": "Greek",
       "status": "alive_active",
-      "location": "loc_my_alcyone (anchored off Bastia / Capraia)",
+      "location": "loc_my_alcyone (anchored off Capraia)",
       "role": "Retired Hellenic Navy Rear Admiral and owner of superyacht M/Y Alcyone",
       "physical_tells": "Snowy handlebar mustache; ivory-handled walking cane concealing a brass naval barometer; booming theatrical baritone.",
       "alliances": [
         "char_lorenzo_ferretti",
         "char_claudia_von_berg"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s01_ep-05"
     },
     "char_arthur_caldwell": {
       "type": "character",
@@ -233,15 +240,15 @@
       "birth_year": 1939,
       "current_age": 45,
       "nationality": "American (Bostonian)",
-      "status": "alive_active",
-      "location": "loc_banque_helvetia_lombard (visiting Zurich/Corsica)",
+      "status": "alive_active_outmaneuvered_zurich",
+      "location": "Zurich (Kloten Airport / CIA Station; humiliated by decoy tube, unaware Callum pocketed his CH-809-ZRH-77 clove receipt)",
       "role": "CIA European Division Station Chief (Zurich/Geneva under cultural-attache cover)",
       "physical_tells": "Tortoise-frame spectacles; 1961 Harvard class ring; chews clove lozenges from a Bahnhofstrasse apothecary.",
       "alliances": [
         "char_evelyn_vance",
         "char_claudia_von_berg (pragmatic backchannel)"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-04"
     },
     "char_anja_kral": {
       "type": "character",
@@ -265,15 +272,15 @@
       "birth_year": 1935,
       "current_age": 49,
       "nationality": "Czechoslovak",
-      "status": "alive_active",
-      "location": "loc_smichov_lab_prague (secretly visiting Cap Corse in late S1)",
+      "status": "alive_active_returned_via_alcyone",
+      "location": "In transit M/Y Alcyone -> Prague Smichov Annex (departed Cap Corse Aug 5 pre-dawn)",
       "role": "Senior StB Counterintelligence Directorate Chief and Warsaw Pact hardline liaison",
       "physical_tells": "Steel-capped left lower molar; rigid military carriage; winds an antique Austrian brass pocket watch whenever interrogating prisoners.",
       "alliances": [
         "char_claudia_von_berg (clandestine arms-blockade partner)",
         "Moscow anti-reformist generals"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s01_ep-09"
     },
     "char_etta_moreau": {
       "type": "character",
@@ -281,30 +288,30 @@
       "birth_year": 1936,
       "current_age": 48,
       "nationality": "French (Corsican)",
-      "status": "alive_active",
-      "location": "loc_villa_solstice",
+      "status": "alive_active_lone_caretaker",
+      "location": "loc_villa_solstice (lone winter caretaker of shuttered Villa Solstice; brass key D-68-C safe in apron hem)",
       "role": "Head Housekeeper of Villa Solstice since 1966; Sabine's surrogate aunt and protector",
       "physical_tells": "Silver braid coiled beneath a dark linen kerchief; heavy brass master-key ring clipped to apron waist; mild arthritis in right thumb.",
       "alliances": [
         "char_sabine_delacroix",
         "char_matteo_solinas"
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s01_ep-10"
     },
     "loc_villa_solstice": {
       "type": "location",
       "name": "Villa Solstice (Cap Corse, Corsica)",
-      "status": "open_summer_solstice_gala",
+      "status": "shuttered_winter_renovation_etta_caretaker",
       "owner": "Aurelia Maritime Trust",
-      "notes": "Aperitif Salon Solstice Wall currently displays Polaroids #001 through #411; Sub-Level C active below Wine Rack #14.",
-      "last_updated": "t0_init"
+      "notes": "Permanently shuttered Aug 11, 1984; Etta Moreau left as lone caretaker; Sub-Level C permanently flooded.",
+      "last_updated": "s01_ep-10"
     },
     "loc_sublevel_c_cistern": {
       "type": "location",
       "name": "Sub-Level C ('The Cistern')",
-      "status": "active_operational",
-      "notes": "Four calibration benches active; Skoda-Hydraulik valves #1-#8 dry and sealed; 4-hour emergency marine diesel tank full.",
-      "last_updated": "t0_init"
+      "status": "permanently_flooded_saltwater_purge",
+      "notes": "Flooded with 14 feet of Ligurian seawater on Friday night, August 10, 1984 via Skoda-Hydraulik valves #3 and #7 (14-minute purge).",
+      "last_updated": "s01_ep-10"
     },
     "org_aurelia_maritime_trust": {
       "type": "organization",
@@ -317,10 +324,22 @@
     "vessel_my_alcyone": {
       "type": "vessel",
       "name": "M/Y Alcyone (58m Motor Yacht)",
-      "status": "anchored_off_capraia_bastia",
+      "status": "departed_capraia_for_palermo_valletta_aug11",
       "captain_owner": "char_konstantinos_petridis",
-      "notes": "Standard charter configuration in June 1984; not yet refitted with floating calibration deck.",
-      "last_updated": "t0_init"
+      "notes": "Carrying Dr. Mireille Kaczmarek, Bench #2 disassembled crate, and salvaged biopolymer drums south to Malta/Palermo.",
+      "last_updated": "s01_ep-10"
+    },
+    "char_oskar_stocker": {
+      "type": "character",
+      "full_name": "Oskar Stocker (Proxy Co-Chairman, Banque Helvetia-Lombard)",
+      "birth_year": 1928,
+      "current_age": 56,
+      "nationality": "Swiss",
+      "status": "alive_active_proxy_zurich",
+      "location": "loc_banque_helvetia_lombard (observed entering Bahnhofstrasse 44 Oct 15 morning)",
+      "role": "Co-chairman of Banque Helvetia-Lombard; secretly replaced by Claudia in 1983",
+      "physical_tells": "Dry skin in Corsican heat, uncanny ballast-like heaviness noticed by Matteo on boarding Riva launch.",
+      "last_updated": "s02_ep-01"
     }
   },
   "epistemic_matrix": {
@@ -328,99 +347,258 @@
       "knows": [
         "Her father Henri Delacroix (DGSE photographer) vanished near Cap Corse in 1968 after marking Villa Solstice coordinates on a sea-chart.",
         "Villa Solstice hosts off-the-record diplomatic meetings funded by Zurich's Aurelia Maritime Trust.",
-        "She handles the Solstice Wall Polaroid SX-70 portraits and guest register daily."
+        "She handles the Solstice Wall Polaroid SX-70 portraits and guest register daily.",
+        "Polaroid #412 of Heinrich Vetter shows his Rolex Datejust date-window stuck on '20' on June 21 and a 2mm pale-violet double-edge halo along his jawline and left earlobe (SEED_01).",
+        "Lucia Valenti's Polaroid #388 exhibits the identical 2mm pale-violet halo, and Lucia's palms feel bone-dry and cool in 29 C heat.",
+        "A drowned man identical in face to Heinrich Vetter lies in the Villa boathouse (right-hand gold wedding band, bare left wrist, appendectomy scar, Bonn diplomatic lanyard) while a dry 'Heinrich Vetter' toasts Claudia von Berg upstairs.",
+        "Matteo saw marine-diesel exhaust bubbling out of the bricked-up wartime culvert at 03:00 on Tuesday.",
+        "Callum Mercer's Lloyd's cover story is dubious and he noticed fresh neoprene cabling near the wartime culvert.",
+        "Lorenzo Ferretti, Bruno, and two Bastia men removed real Vetter's corpse before dawn Friday June 22, dumped it past Capraia, bleached the boathouse, and threatened Matteo's sister Claire in Centuri.",
+        "Proxy S-07 wore his plain gold wedding band on his LEFT ring finger at June 22 breakfast before shifting it to his RIGHT hand under the tablecloth (SEED_10), and misnamed his wife 'Marta' instead of 'Ursula' (tipped by Lucia Valenti).",
+        "Callum Mercer is a disgraced former Royal Navy and GCHQ acoustic analyst whose 1979 18.4 kHz Mediterranean hydrophone anomaly matches a carrier wave moving directly with Vetter and Lucia on Villa Solstice's terrace.",
+        "A heavy marine diesel generator ran for ten minutes beneath Room 17 at 22:51 Friday night.",
+        "Her father Henri Delacroix disappeared on Friday, June 21, 1968 after locking his seawall darkroom, and Zurich lawyers bought the estate two weeks later to brick it shut.",
+        "Nagra Reel #07 (15 ips chrome) proves Oskar Stocker (at timestamp 00:14:22), Heinrich Vetter, and Lucia Valenti all emit the identical razor-sharp 18.40 kHz ultrasonic carrier tone, matching Callum's 1979 GCHQ spectrogram (SEED_04).",
+        "Soviet Geneva Line PR officer Viktor Orlov is tracing 12 million Swiss francs of missing Soviet timber credits into Aurelia Maritime Trust and noticed Vetter's abrupt verification reversal and the swap on slot #412.",
+        "Nadine Roussel is an investigative journalist for Le Monde and Stern under Milan Vogue cover and carries a Kodak Wratten #18A UV-pass optical filter capable of capturing 380 nm ultraviolet reflections on Ilford HP5 film.",
+        "Neither Heinrich Vetter nor Lucia Valenti sweats from the palms even in 33 C sirocco heat, and Lucia fought sudden negative seawater buoyancy on the shallow pool steps refusing to let go of the brass rail.",
+        "In the Aperitif Salon smoked Venetian mirror, Sabine saw a tiny circular 1.5mm metallic glint embedded flush 12mm behind Lucia Valenti's right mastoid bone (SEED_03).",
+        "Callum timed Lucia's radial wrist pulse at a mechanical 64.0 bpm lock after three flights of cliff stairs, and Lucia knowingly shielded Callum from Bruno while dropping a clue about 'behind the wine racks.'",
+        "Vetter showed fine finger tremor and slow blink latency Friday evening before vanishing four hours behind the wine cellar door with distilled water and emerging completely steady Saturday afternoon.",
+        "Claudia von Berg telexed Lorenzo confirming she flies into Bastia by private Falcon jet on Thursday, July 5 to audit Villa Solstice.",
+        "Guest Register Page 88 (June 24, 1984) was altered in Claudia von Berg's custom jet-black iron-gall ink, leaving a distinctive trident-shaped ink blot beside a blank diplomatic passport slot (SEED_05).",
+        "Callum and Matteo watched Lorenzo transfer a wax-sealed Bonn diplomatic crate from Admiral Petridis's M/Y Alcyone down a concealed brass hydraulic dumbwaiter behind Wine Rack #14 operated by Skoda-Hydraulik 1978 valves #3 and #7.",
+        "Claudia left Villa Solstice suspicious and Lorenzo posted Bruno outside the wine cellar stairs and twice checked Sabine's reception desk.",
+        "Matteo mapped the 40-meter submerged WWII submarine culvert reaching the subterranean chamber at next Thursday's dead low tide.",
+        "Met Dr. Mireille Kaczmarek on the South Terrace Thursday night (July 12); Mireille smelled of clove oil and isopropyl alcohol, struck her 440 Hz steel tuning-bar against a crystal water glass, and said 'A hollow vessel sings sharp by three cents' (SEED_06).",
+        "Learned full proof of Project Janus-4 from Callum's waterproof Mylar Cistern sketches and stolen Biopolymer Batch #1983-B vial label ('FORMULA A. KRAL -- LOT 04-BS'), though she has not yet entered Sub-Level C herself.",
+        "Realizes both Heinrich Vetter and Lucia Valenti are engineered synthetic doubles whose 72-hour drift explains Vetter's tremors and slow blinks, and that Lucia's quiet invitation to Suite Nine with the Zeiss loupe means Lucia knows Sabine knows.",
+        "Read Lucia Valenti's engraved 1.5mm titanium mastoid stamp 'J4-09-K' through her brass Zeiss 8x optical loupe inside Suite 9 during the July 20 thunderstorm (SEED_03 complete).",
+        "Learned Lucia was commissioned April 18, 1982 and retains unbroken episodic memory since Wednesday, November 9, 1983 when a storm saltwater surge fused her Bank-2 write-protect pin, feeding Mireille a false green CLEAR confirmation every 72 hours.",
+        "Copied 'J4-09-K' and Lucia's exact 72-hour calibration timetable (July 21, July 24, deep diagnostic audit Friday night July 27) into her black pocket register, and knows a portable 36-hour emergency battery bypass rig sits locked beside Skoda-Hydraulik Valve #1.",
+        "Confirmed in the Aperitif Salon darkroom (D-76 chemistry) that Nadine's Kodak Wratten #18A UV-pass filter captures Biopolymer Batch #1983-B's 380 nm signature cleanly on 35mm Ilford HP5 film.",
+        "Learned MI6 Deputy Director Evelyn Vance intercepted Callum in Bastia to protect Villa Solstice as a 1979 NATO asset.",
+        "Received Lucia's smuggled grease-pencil strip reading 'Helvetia-Lombard 14B / Zurich' and 'S-04 Stocker / S-07 Vetter / Aug 4 Summit', linking Aurelia Maritime Trust directly to Banque Helvetia-Lombard Vault 14B in Zurich.",
+        "Overheard Lorenzo ordering Bruno to double patrols and kill salon microphones on Saturday dusk, August 4 when Claudia von Berg arrives with the CIA Zurich station chief and an Eastern general off M/Y Alcyone.",
+        "Learned Lucia unconsciously hummed four bars of a Polish Silesian lullaby in D minor during partial sleep mode that left Mireille Kaczmarek pale and shaken.",
+        "Shares a deeply trusted intimate bond with Nadine Roussel.",
+        "Project Janus-4 spans BOTH Cold War blocs (Zurich private banking, American CIA, and an unnamed Warsaw Pact general arrived off M/Y Alcyone).",
+        "Nadine captured Frame #36 and mailed the undeveloped HP5 canister by registered post to Credit Lyonnais Box 204, Paris; Tomasz escaped the Sunday booth raid to Nice (Hotel Massena, 'Kowalski') with his calibrated Nagra IV-S and original Reel #07.",
+        "Lorenzo knows she and Tomasz were the leaks, closed Villa Solstice for 'winter renovation', and plans to crate Lucia and flood Sub-Level C by Friday night, August 10 using Skoda-Hydraulik valves #3 and #7.",
+        "Learned from Lucia the exact location of the 36-hour portable emergency battery bypass rig and spare lithium cartridges in the grey steel maintenance cabinet beside Skoda-Hydraulik Valve #1.",
+        "Witnessed Sub-Level C firsthand during the 14-minute saltwater purge and pried the brass foundry serial plaque 'SKODA-HYDRAULIK PRAHA 1978' off roaring Sea-Cock Valve #7 (SEED_14), proving the Corsican Cistern used Eastern Czechoslovak hardware cast in 1978 before the 1979 Meridian Glass charter -- though she does NOT yet know where the Eastern factory sits.",
+        "Confirmed via Nice payphone with Nadine Roussel that Frame #36 rests safely locked inside Credit Lyonnais Safe-Deposit Box 204, Paris.",
+        "Saw Dr. Mireille Kaczmarek lower her Walther PPK and toss Lucia two spare lithium calibration cartridges rather than shoot them, confirming Mireille is breaking silently away from Claudia.",
+        "Photographed Claudia von Berg and Proxy S-04 (Oskar Stocker) entering Banque Helvetia-Lombard at Bahnhofstrasse 44 on Oct 15.",
+        "Logged Callum's sketch of Evelyn Vance's Dunhill flint chamber engraving '14.09.79 - MG' into her black pocket register, tying Evelyn directly to September 14, 1979 Meridian Glass (SEED_13).",
+        "Witnessed Lucia Valenti's first 72-hour thermal drift at Hour 76 (34.4 C skin, ring/little-finger tremor, 0.62 s blink latency) before Cartridge #1 stabilized her at 36.8 C core / 39.5 C collar.",
+        "Holds key to Zurich Hauptbahnhof Locker #318 containing duplicate acoustic notes and mailed a blind Paris postcard to Nadine.",
+        "Tomasz's Bruel & Kjaer overlay proves Oskar Stocker's 00:14:22 spike on Nagra Reel #07 matches Lucia Valenti's exact 18.400 kHz cranial quartz oscillator with zero beat difference (SEED_04 echo).",
+        "Banque Helvetia-Lombard Vault 14B requires BOTH a precision 6-digit brass tumbler key AND a live iron-gall black ink signature verified under UV light against the Sept 1979 specimen card; blue ballpoint and telex orders are automatically rejected (R08).",
+        "Oskar Stocker withdrew on a 'health sabbatical' in May 1983 (exact commissioning date May 14, 1983 on the Sub-Level C microfilm drum) when his duplicate Vault 14B key disappeared in foreign courier transit.",
+        "Holds an intercepted SBB/CFF/FFS winter timetable with a dried blue Alpine gentian pressed between pages 12 and 13 and a Gmund border stub initialed 'A.K.' (same initials as Formula A. Kral and Lucia's 'M.K. / A.K.' sign-off) without yet realizing it is a Prague distress cipher (SEED_07).",
+        "Sub-Level C microfilm drum identifies 'Helvetia Bio-Medizin AG, Limmatstrasse 184' as the Zurich distributor of J4-24V barium-nickel accumulator cells.",
+        "CIA Zurich Station (Arthur Caldwell) is actively hunting them across Zurich.",
+        "Dr. Mireille Kaczmarek quietly defected against Claudia's ruthlessness, tracked their Helvetia Bio-Medizin query from Geneva Cornavin, and hand-soldered Lucia a permanent 220V-to-barium-nickel portable charging transformer.",
+        "Claudia von Berg dispatched professional contract killers from Marseille/Basel into Zurich alongside Arthur Caldwell's CIA teams.",
+        "Co-chairman Oskar Stocker's missing duplicate Vault 14B 6-digit brass tumbler key vanished in Tangier in May 1983 with a fleeing Swiss bank courier (pointing straight toward Tangier and Farid Benjelloun).",
+        "Mireille is returning covertly inside Claudia's mobile circuit to uncover whose identity Claudia stole for Lucia's template and to protect an unnamed colleague inside Claudia's Eastern chemical plant.",
+        "Filed Arthur Caldwell's torn Bahnhofstrasse clove-lozenge receipt carrying private off-books Swiss PTT leased telex routing code 'CH-809-ZRH-77' inside her waxed satchel and logged it in her black pocket register (SEED_09).",
+        "CIA wants Lucia intact for laboratory dissection, making escape from Zurich urgent.",
+        "All four fugitives now travel overland under clean forged Swiss architectural passports ('Atelier Keller & Partner, Basel') heading for Spain, Gibraltar, and Tangier.",
+        "Confirmed directly from Nadine Roussel that the undeveloped Ilford HP5 roll containing Frame #36 arrived intact and remains untouched inside Credit Lyonnais Safe-Deposit Box 204, Paris (SEED_15 echo).",
+        "Met Moroccan broker Farid Benjelloun at Librairie du Detroit in Tangier's Kasbah and gave him the blue archival carbon tracing of Guest Register Page 88.",
+        "Received Farid's Sunday wax-sealed confirmation that Page 88 matches his May 1983 transit ledger to the ink stroke and that Lorenzo Ferretti is booked on Royal Air Maroc's Madrid-Tangier flight next week."
       ],
-      "false_beliefs": [
-        "Believes Villa Solstice is solely a discreet Cold War backchannel resort and blackmail house.",
-        "Believes Lucia Valenti is an eccentric human art restorer from Trieste."
-      ],
+      "false_beliefs": [],
       "unaware_of": [
-        "Existence of Sub-Level C ('The Cistern') and synthetic S-Class Proxies.",
-        "Real Heinrich Vetter was murdered off Capraia on June 20 and replaced by Proxy S-07.",
-        "Etta Moreau holds brass key D-68-C to her father's bricked-up 1968 cove darkroom."
+        "Etta Moreau holds brass key D-68-C to her father's bricked-up 1968 cove darkroom.",
+        "Etta Moreau holds tarnished brass key 'D-68-C' sewn inside her dark linen apron hem (SEED_02).",
+        "The exact hydraulic mechanism behind Wine Rack #14 and Sub-Level C's layout.",
+        "What exact apparatus or personnel operate inside Sub-Level C."
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-05"
     },
     "char_callum_mercer": {
       "knows": [
         "A leaked 18.4 kHz hydrophone recording from a Mediterranean buoy matches his 1979 GCHQ anomaly file and traces toward Cap Corse.",
-        "His former SIS superior Evelyn Vance abruptly benched him on medical leave when he questioned the 1979 acoustic anomaly."
+        "His former SIS superior Evelyn Vance abruptly benched him on medical leave when he questioned the 1979 acoustic anomaly.",
+        "An 18.4 kHz ultrasonic carrier spike moves directly with Heinrich Vetter and Lucia Valenti on the Villa terrace rather than sitting in a fixed seafloor cable.",
+        "An unlit wooden launch departed Villa Solstice's eastern cove carrying a long canvas-wrapped crate toward anchored superyacht M/Y Alcyone.",
+        "Sabine rushed down to the cove at midnight after a pantry phone call and returned pale with salt-damp trouser hems, hiding a major crisis.",
+        "Matteo pulled the real Heinrich Vetter's drowned corpse from the cove Thursday night (right-hand ring, bare left wrist, Bonn diplomatic lanyard) while an identical double walked into breakfast Friday.",
+        "Polaroid #412 shows Vetter's Rolex stuck on '20' on June 21 with a 2mm pale-violet halo (SEED_01 echo), and the June 22 breakfast Polaroid shows Vetter's left-hand gold ring slip (SEED_10) with the same violet halo.",
+        "A heavy four-stroke marine diesel generator operates beneath the Villa's limestone foundations (heard at 22:51 Friday).",
+        "Tomasz Zielinski runs a calibrated Nagra IV-S at 15 ips chrome from the projection loft and recorded Lorenzo greeting Zurich co-chair Oskar Stocker on Thursday.",
+        "Nagra Reel #07 proves Oskar Stocker (timestamp 00:14:22), Heinrich Vetter, and Lucia Valenti all emit the identical 18.40 kHz carrier tone (SEED_04).",
+        "Soviet FCD Line PR officer Viktor Orlov is tracking 12 million Swiss francs into Aurelia Maritime Trust and suspects Vetter was compromised.",
+        "A Moroccan broker (Farid Benjelloun) cleared a wax-sealed cedar Zurich/Bonn diplomatic crate off a Tangier coaster at Bastia onto Mercedes van 842-CG-2B headed north to Cap Corse.",
+        "Lucia Valenti's radial wrist pulse is mechanically locked at exactly 64.0 bpm with zero variance even after climbing forty-eight cliff stairs in 31 C heat, and her palms are bone dry (R04).",
+        "Lucia caught him clocking her pulse, silently chose NOT to report him to Bruno or Lorenzo, and warned him to investigate 'behind the wine racks.'",
+        "Sabine saw a 1.5mm metallic glint 12mm behind Lucia's right mastoid bone (SEED_03) and deduced they are dealing with engineered synthetic body-doubles rather than ordinary human spies.",
+        "M/Y Alcyone returned offshore off Capraia and Claudia von Berg arrives Thursday, July 5.",
+        "Admiral Konstantinos Petridis (M/Y Alcyone) and Claudia von Berg cleared a heavy wax-sealed Bonn diplomatic crate through Bastia Customs under Vienna Convention Article 27 immunity (R07).",
+        "A concealed brass hydraulic dumbwaiter hides behind Wine Rack #14 in the Villa Solstice Wine Cellar, unlocked by turning recessed brass Skoda-Hydraulik 1978 valves #3 and #7 simultaneously, smelling of ozone, clove oil, and isopropyl alcohol.",
+        "Sabine holds a blue carbon tracing and Polaroid of Guest Register Page 88 showing Claudia's trident-shaped iron-gall ink blot (SEED_05).",
+        "Witnessed Sub-Level C ('The Cistern') firsthand through the drainage grate after swimming the 40m WWII culvert with Matteo: Heinrich Vetter (S-07) is an analog synthetic body-double with an open cervical port wired to an 18.40 kHz / 64.0 bpm console, and Bench #2 holds a trembling uncalibrated test torso.",
+        "Sub-Level C contains four stainless calibration benches, Nagra diagnostic racks, liquid-silicone vats, Wine Rack #14 dumbwaiter, and eight green Skoda-Hydraulik flood valves (#1-#8).",
+        "Stole a discarded Biopolymer Batch #1983-B vial label ('FORMULA A. KRAL -- LOT 04-BS') off the Cistern drain tray.",
+        "Dr. Mireille Kaczmarek paused near the drain grate right as he and Matteo dropped back into the culvert.",
+        "MI6 Deputy Director Evelyn Vance personally intercepted him at Bastia Telegraph Office on July 19 and ordered him off Corsica under the Official Secrets Act to protect a 1979 NATO asset ('Meridian Glass'), confirming Whitehall is actively shielding Villa Solstice.",
+        "Evelyn genuinely believed Proxies were strictly defensive NATO decoys until he confronted her with real Vetter's drowning and Stocker's 18.40 kHz spike.",
+        "Lucia Valenti is stamped 'J4-09-K', retains unbroken memory since November 9, 1983 due to a fused write-protect pin, wants out, and will smuggle Bench #1's Swiss bank codes during her July 27 deep diagnostic dock using a miniature magnetic reed-trip wire from Tomasz.",
+        "A high-voltage portable 36-hour emergency battery bypass rig is locked beside Skoda-Hydraulik Valve #1 in Sub-Level C.",
+        "Aurelia Maritime Trust's primary clearing vault is Banque Helvetia-Lombard Vault 14B on Bahnhofstrasse 44, Zurich, and active chassis allocations include S-04 (Oskar Stocker), S-07 (Heinrich Vetter), and S-09 (Lucia Valenti).",
+        "Nadine Roussel is fully briefed inside the circle and calibrated to shoot Claudia's August 4 tripartite summit through her Kodak Wratten #18A UV filter.",
+        "Lucia's sedated Polish Silesian lullaby rattled Mireille Kaczmarek, hinting Claudia deceived Mireille over S-09's neural template.",
+        "The conspiracy spans Zurich, American CIA, and Warsaw Pact intelligence (captured on Nadine's Frame #36, safely mailed to Paris).",
+        "Tomasz escaped safely to Nice with his Nagra IV-S and original Reel #07.",
+        "Villa Solstice is locked down for purge Friday night, August 10; Sabine slipped out safely and they must descend behind Wine Rack #14 Friday night to extract Lucia Valenti, the portable 36-hour battery bypass rig, and Cistern client logs before seawater floods Sub-Level C.",
+        "Smuggled Lucia Valenti, her portable 36-hour emergency battery bypass rig, Mireille's two spare lithium cartridges, the waterproof Cistern client microfilm drum, and Sabine's 'SKODA-HYDRAULIK PRAHA 1978' plaque off Corsica to Nice.",
+        "Realizes Evelyn Vance was deceived from day one since Skoda-Hydraulik cast Cistern valves in Czechoslovakia in 1978, a year prior to the 1979 Western charter.",
+        "Oskar Stocker (Proxy S-04) actively enters Banque Helvetia-Lombard at Bahnhofstrasse 44 with unnatural weight, dry knuckles, and unblinking poise.",
+        "Evelyn Vance is operating in Zurich off CIA's wire and her Zurich station audit of Vault 14B hit Article 47 Swiss banking secrecy.",
+        "Micro-engraved inside the brass flint chamber of Evelyn Vance's dented silver Dunhill lighter is '14.09.79 - MG' (Friday, September 14, 1979 -- Meridian Glass), proving Evelyn personally stood behind the 1979 charter a year after Prague cast Skoda-Hydraulik valves (SEED_13).",
+        "Tomasz's Nice selenium rectifier burned out during the Oct 15 Seefeld power surge, forcing them to crack Cartridge #1 of Mireille's two Corsican lithium cells (leaving only one spare cartridge).",
+        "Claudia's Zurich security (unmarked grey Opel Rekord) is sweeping Seefeld pensions.",
+        "Vault 14B requires BOTH a 6-digit brass tumbler key and UV-verified iron-gall black ink signature (R08); co-chair Oskar Stocker was replaced May 14, 1983 right when his duplicate key vanished abroad.",
+        "Intercepted the SBB winter timetable containing a dried blue Alpine gentian (pages 12-13) and 'A.K.' Gmund stub from Claudia's Sihlpost courier, setting it aside as apparent packing filler (SEED_07).",
+        "Helvetia Bio-Medizin AG on Limmatstrasse 184 stocks J4-24V barium-nickel cells needed to keep Lucia alive as Tomasz's Oerlikon power brick fails.",
+        "Arthur Caldwell's CIA Zurich Station officers raided ETH library hunting Tomasz and are closing in on Kreis 4 / Langstrasse.",
+        "Mireille Kaczmarek proved her covert defection by saving Lucia at Hour 87-90 without alerting Claudia or Caldwell.",
+        "Oskar Stocker's missing duplicate Vault 14B key vanished in Tangier in May 1983, and Claudia has dispatched contract fixers into Zurich.",
+        "Lucia now has full European 220V wall-mains charging independence, making an overland rail-and-hydrofoil crossing via Spain and Gibraltar to Tangier viable.",
+        "CIA Zurich Station Chief Arthur Caldwell wants to capture Lucia Valenti intact ('a piece of NATO hardware') for reverse-engineering in Virginia and offered Callum full British amnesty for Lucia and Nagra Reel #07.",
+        "Evelyn Vance never told Langley that Callum knows about the August 4 Villa Solstice tripartite cypress-hedge summit.",
+        "Snatched Caldwell's torn Apotheke zum Lindenhof Bahnhofstrasse clove-lozenge receipt (08.11.84) bearing penciled off-books Swiss telex routing code 'CH-809-ZRH-77' during the Opera House arcade scuffle (SEED_09).",
+        "Crossed safely via Algeciras and the 75-minute Gibraltar-Tangier hydrofoil (resetting watch 1 hour back from CET to WET).",
+        "Nadine confirmed Paris Box 204 (Frame #36) is intact and untouched.",
+        "Farid Benjelloun confirmed Page 88 matched his May 1983 ledger and alerted them to Lorenzo Ferretti's imminent arrival from Madrid."
       ],
-      "false_beliefs": [
-        "Initially suspects Villa Solstice conceals an illegal underwater Soviet or NATO acoustic listening array."
-      ],
+      "false_beliefs": [],
       "unaware_of": [
-        "The 18.4 kHz tone comes from cranial quartz oscillators inside synthetic human doubles.",
-        "Evelyn Vance personally co-signed the September 14, 1979 Meridian Glass charter."
+        "Etta Moreau's hidden brass key 'D-68-C'."
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-05"
     },
     "char_mireille_kaczmarek": {
       "knows": [
         "She calibrates S-Class Proxies (including S-07 Heinrich Vetter and S-09 Lucia Valenti) inside Sub-Level C every 72 hours.",
-        "Anja Kral formulated Biopolymer Batch #1983-B."
+        "Anja Kral formulated Biopolymer Batch #1983-B.",
+        "Sabine Delacroix is sharp-eyed, wears an 8x Zeiss loupe, and recognized clove oil and isopropyl alcohol on the South Terrace.",
+        "Found three fresh seawater puddles beside the Cistern cast-iron drainage grate and discovered the discarded Biopolymer Batch #1983-B vial label missing off the drain tray at 00:46 Friday, July 13 -- proving an intruder swam the WWII submarine culvert and witnessed S-07's calibration.",
+        "Padlocked the drainage grate herself while withholding the breach from Lorenzo Ferretti to avoid triggering Claudia's liquidation squad.",
+        "Heard Proxy S-09 (Lucia Valenti) softly hum four bars of a Polish Silesian lullaby in D minor while docked in partial sleep mode on Bench #1 Friday night, July 27 (SEED_11), recorded onto her Nagra diagnostic reel.",
+        "Noticed the lullaby matches a hauntingly familiar Polish family cadence, planting a deep seed of doubt about Claudia von Berg's signed 'Template Donor 81-C -- Milan Anonymous' paperwork, though Lucia passed her wake-up and Saturday salon probes feigning complete ignorance.",
+        "Claudia von Berg ordered Sub-Level C dismantled and flooded by Friday night, August 10, with Mireille relocated via M/Y Alcyone and Proxy S-09 (Lucia Valenti) disconnected, wiped, and packed into a cedar diplomatic crate for Valletta -- deepening Mireille's silent revulsion after the Silesian lullaby.",
+        "Learned inside the flooding Cistern from Sabine that Lucia Valenti's Bank-2 write-protect pin fused during the November 9, 1983 storm and Lucia remembers everything.",
+        "Knowingly spared Sabine, Callum, and Lucia inside Sub-Level C, tossed Lucia two spare lithium calibration cartridges for her portable bypass rig, and kept her July 27 Silesian lullaby tape while sailing south aboard M/Y Alcyone to investigate what Claudia stole from her family.",
+        "Lucia Valenti survived in Zurich and is now permanently sustained by the custom 220V-to-barium-nickel transformer Mireille hand-soldered with Tomasz Zielinski.",
+        "CIA surveillance (Arthur Caldwell) is actively hunting Sabine, Callum, and Lucia on Limmatstrasse.",
+        "Warned Sabine and Callum about Claudia's Zurich contract fixers and Oskar Stocker's missing May 1983 Vault 14B duplicate key vanishing in Tangier."
       ],
       "false_beliefs": [
-        "Believes Lucia Valenti's 72-hour memory buffer wipes clean on every bench recalibration.",
         "Believes Project Janus-4 serves exclusively to shield Western diplomats from assassination.",
         "Believes S-09's neural gait template came from an anonymous Italian medical cadaver."
       ],
       "unaware_of": [
-        "Lucia's Bank-2 write-protect pin fused during the November 9, 1983 storm, giving Lucia unbroken memory.",
         "Claudia von Berg stole Mireille's dead sister Emilia Kaczmarek's 1981 Lyon gait recordings to build Lucia.",
         "Anja Kral secretly doped Batch #1983-B with colloidal bismuth-silver so Polaroid SX-70 flash reveals a violet halo."
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-03"
     },
     "char_lucia_valenti": {
       "knows": [
         "She is S-Class Proxy J4-09-K, stamped behind her right mastoid bone.",
         "Since Wednesday, November 9, 1983, her memory wipes have failed; she retains full continuous memory while feigning amnesia to survive.",
-        "She cannot swim safely in deep seawater due to her titanium frame and must dock every 72 hours."
+        "She cannot swim safely in deep seawater due to her titanium frame and must dock every 72 hours.",
+        "Sabine Delacroix inspected Polaroid #412 and Lucia's Polaroid #388 through an 8x Zeiss loupe and spotted both the watch-date '20' anomaly and the violet halo.",
+        "Sabine descended secretly to the cove boathouse at midnight.",
+        "Sabine Delacroix spotted the metallic mastoid micro-dot behind her right ear in the Aperitif Salon mirror (SEED_03).",
+        "Callum Mercer timed her 64.0 bpm mechanical radial pulse during the east pergola slow dance and works closely with Sabine.",
+        "Sabine Delacroix now knows Lucia is a synthetic double (confirmed by their silent eye-contact in the loggia Friday morning) and did not recoil.",
+        "Invited Sabine quietly to bring her Zeiss loupe to Suite Nine when next week's storm breaks.",
+        "Shared her mastoid code 'J4-09-K', her November 9, 1983 fused write-protect pin fault, and her 72-hour calibration schedule with Sabine Delacroix in Suite 9.",
+        "Agreed to smuggle Bench #1's Zurich client/bank codes out of Sub-Level C during her Friday night July 27 deep diagnostic dock.",
+        "Successfully used Tomasz's miniature magnetic reed-trip wire on Bench #1's Aurelia Master Index Micro-Reader to read and smuggle out 'Helvetia-Lombard 14B / Zurich', 'S-04 Stocker / S-07 Vetter / Aug 4 Summit', and a tripartite Zurich/Langley/Eastern protocol reference.",
+        "Woke from partial sleep mode with four unexplained D-minor notes aching in her throat that visibly terrified Mireille Kaczmarek, though Lucia genuinely cannot identify the Polish Silesian lullaby.",
+        "Escaped Villa Solstice alive to Nice wearing her portable 36-hour emergency battery bypass rig; realized Dr. Mireille Kaczmarek knowingly spared her life and tossed her two spare lithium calibration cartridges inside the flooding Cistern.",
+        "Tomasz Zielinski is building her an off-grid European wall-mains charging regulator so she will never depend on Claudia von Berg's benches again.",
+        "Experienced Hour 76 thermal drift (34.4 C, ring/little-finger tremor, 0.62 s blink latency) when Tomasz's Nice rectifier fried; now sustained on Corsican Lithium Cartridge #1 (collar 39.5 C) with only one sealed cartridge remaining.",
+        "Spotted Claudia's unmarked grey Opel Rekord sweeping Seefeldstrasse, prompting the relocation to cash attic rooms off Langstrasse.",
+        "Endured severe thermal drift down to Hour 90 (34.1 C, 0.70 s blink latency, tremor in both hands) before Mireille restored her to 36.8 C / 0.25 s with a permanent custom 220V-to-barium-nickel transformer.",
+        "Is now permanently independent of Claudia von Berg's wired calibration benches and Corsican lithium cartridges, able to recharge cleanly for 45 minutes every 72 hours off any European 220V wall socket."
       ],
-      "false_beliefs": [
-        "Assumes Mireille Kaczmarek would immediately decommission her if Mireille discovered her memory fault."
-      ],
+      "false_beliefs": [],
       "unaware_of": [
         "Her template donor was Mireille's dead younger sister Emilia Kaczmarek.",
-        "Her thoracic magnetic ribbon holds an encrypted black-box archive of every room she has entered since 1982."
+        "Her thoracic magnetic ribbon holds an encrypted black-box archive of every room she has entered since 1982.",
+        "That the real Heinrich Vetter's drowned body washed into the boathouse."
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-03"
     },
     "char_lorenzo_ferretti": {
       "knows": [
         "Sub-Level C operates beneath Wine Rack #14; Heinrich Vetter was swapped for Proxy S-07 off Capraia on June 20.",
-        "Claudia von Berg controls Aurelia Maritime Trust from Banque Helvetia-Lombard Vault 14B."
+        "Claudia von Berg controls Aurelia Maritime Trust from Banque Helvetia-Lombard Vault 14B.",
+        "Real Vetter's body has been disposed of past Capraia; Proxy S-07 departed cleanly for Zurich/Bonn on Saturday morning.",
+        "Sabine briefly removed Polaroid #412 from the Solstice Wall (claiming humidity damage) and Callum extended his stay in cash.",
+        "Viktor Orlov probed Vetter's Annex Two reversal and Aurelia's Zurich clearing; Lorenzo telexed Claudia von Berg requesting an early July audit.",
+        "Claudia knows about his 4% Tangier-Palermo variance and proved an internal Villa leak copied Page 88 and swapped Polaroid #412; he suspects Sabine Delacroix and Tomasz Zielinski.",
+        "Received Claudia von Berg's coded Zurich telex confirming Saturday dusk, August 4 summit behind Villa Solstice's cypress hedge with the American CIA Zurich station chief and an Eastern logistics general arriving off M/Y Alcyone.",
+        "Suspicious of Tomasz's decoy June wind-chatter reels and warned Nadine that guest rooms close Friday, August 3.",
+        "Confirmed via Revox playback that Tomasz Zielinski handed him decoy wind-chatter reels while copying June salon tapes, and confirmed via blue Pelikan carbon dust that Sabine Delacroix traced Guest Register Page 88.",
+        "Tomasz escaped Sunday night's projection booth raid leaving an empty 16mm film can and a chimney contact-microphone wire.",
+        "Holds Claudia's direct order to evacuate Bench #2 and Mireille via M/Y Alcyone, crate Lucia, eliminate Sabine and Callum if found, flood Sub-Level C via Skoda-Hydraulik valves #3 and #7 on Friday night August 10, and leave Etta Moreau as lone winter caretaker.",
+        "Sabine Delacroix, Callum Mercer, and Lucia Valenti (Proxy S-09) escaped Villa Solstice together aboard Matteo Solinas's twin-diesel launch under gunfire as Sub-Level C flooded.",
+        "Villa Solstice is officially shuttered with Etta Moreau left behind as lone caretaker (unaware Etta triggered the Suite 9 intercom and dumped the linen trolley on Bruno).",
+        "Claudia von Berg uncovered his 4.1% Palermo skimming variance, permanently relieved him of Villa Solstice, and demoted him to junior Tangier commercial liaison effective November 1 reporting to Admiral Petridis."
       ],
       "false_beliefs": [
-        "Believes his 4% skimming from Tangier transit accounts is invisible to Claudia.",
-        "Believes sound tech Tomasz Zielinski is timid and completely loyal."
+        "Believes Matteo is completely intimidated into silence and that Bruno cleared all physical evidence from the boathouse."
       ],
       "unaware_of": [
         "Lucia Valenti remembers everything across calibration cycles.",
-        "Tomasz secretly keeps duplicate Nagra reels of salon recordings."
+        "Sabine kept both original Polaroid #412 and the June 22 left-hand ring Polaroid hidden.",
+        "Sabine and Callum have compared notes and plan to approach Tomasz Zielinski.",
+        "Real Vetter's diplomatic lanyard remains hidden in the boathouse winch locker."
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-01"
     },
     "char_viktor_orlov": {
       "knows": [
         "12 million Swiss francs of Soviet timber-export credits vanished into Zurich's Banque Helvetia-Lombard and Corsica's Aurelia Maritime Trust.",
-        "Bonn envoy Heinrich Vetter is attending Villa Solstice's June 1984 summit."
+        "Bonn envoy Heinrich Vetter is attending Villa Solstice's June 1984 summit.",
+        "Heinrich Vetter stayed at Villa Solstice right before abruptly reversing Bonn's telemetry verification position.",
+        "Slot #412 on Villa Solstice's Solstice Wall was swapped with an outdoor candid.",
+        "A disgraced British intelligence officer (Callum Mercer) is operating off-books near Cap Corse and told him to check the date on Vetter's wristwatch."
       ],
       "false_beliefs": [
         "Initially assumes the missing Soviet funds are funding conventional Western bribery or blackmail of diplomats."
       ],
       "unaware_of": [
         "Existence of synthetic body-doubles (Project Janus-4).",
-        "General-Major Pavel Dvorak and Moscow hardliners are behind the diverted funds and are building Janus-East in Prague."
+        "General-Major Pavel Dvorak and Moscow hardliners are behind the diverted funds and are building Janus-East in Prague.",
+        "Real Heinrich Vetter drowned and Vetter, Stocker, and Lucia are synthetic body-doubles."
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s01_ep-03"
     },
     "char_claudia_von_berg": {
       "knows": [
         "Full architecture of Project Janus-4 across Corsica, Zurich Vault 14B, and General Dvorak's Prague Smichov plant.",
         "She replaced her own banking co-chair Oskar Stocker with a Proxy in 1983 to control Vault 14B.",
-        "She stole Emilia Kaczmarek's 1981 Lyon recordings to construct Proxy S-09."
+        "She stole Emilia Kaczmarek's 1981 Lyon recordings to construct Proxy S-09.",
+        "Someone inside Villa Solstice traced Guest Register Page 88 (leaving blue carbon dust beside Lorenzo's trident ink blot) and swapped out Polaroid #412 on the Solstice Wall.",
+        "Callum Mercer never left Corsica and is working with an unidentified Villa insider.",
+        "Lorenzo Ferretti has been skimming a 4% variance on Tangier-Palermo escrows.",
+        "Secured a tacit tripartite non-interference compact with CIA's Arthur Caldwell and StB General Pavel Dvorak on Cap Corse on August 4 on condition Corsica is purged cleanly.",
+        "Confirmed Tomasz Zielinski and Sabine Delacroix were the Villa Solstice insiders and ordered Sub-Level C flooded and shuttered by Friday night, August 10.",
+        "Evelyn Vance flew into Zurich off Arthur Caldwell's CIA wire and confronted her about 1978 Skoda-Hydraulik Prague valves, proving Callum Mercer met Evelyn in Zurich and escaped.",
+        "Ordered security chief Heinrich Kessler to sweep Seefeld, Enge, and Wiedikon pensions and double lobby counter-surveillance at Bahnhofstrasse 44.",
+        "Sabine Delacroix and Callum Mercer infiltrated Banque Helvetia-Lombard's lobby under Milanese estate cover, extracted Vault 14B's dual-custody rule and Stocker's May 1983 absence, and swapped an unsealed Graz-Vienna commercial mail packet at Sihlpost.",
+        "Alerted CIA Zurich Station Chief Arthur Caldwell, offering Langley technical inspection of Proxy S-09 if CIA recovers her intact.",
+        "Callum Mercer knows about the August 4 cypress-hedge summit (likely via Nadine Roussel or Tomasz's tapes) and escaped Caldwell's Opera House ambush and Kloten Airport dragnet.",
+        "Formally dispatched Lorenzo Ferretti to Tangier to audit Farid Benjelloun's ledgers and seal the North African corridor."
       ],
       "false_beliefs": [
         "Believes Proxy S-09 is safely wiped every 72 hours.",
@@ -428,28 +606,42 @@
       ],
       "unaware_of": [
         "Anja Kral's colloidal bismuth-silver Polaroid watermark in Batch #1983-B.",
-        "Farid Benjelloun holds Vault 14B duplicate key 419-HL in Tangier."
+        "Farid Benjelloun holds Vault 14B duplicate key 419-HL in Tangier.",
+        "That Callum and Matteo already witnessed Wine Rack #14 opening."
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-04"
     },
     "char_matteo_solinas": {
       "knows": [
         "Unexplained marine-diesel exhaust bubbles rise from the submerged WWII submarine culvert below Villa Solstice at 03:00.",
-        "Sabine is searching for answers about her father's 1968 disappearance."
+        "Sabine is searching for answers about her father's 1968 disappearance.",
+        "Real Heinrich Vetter washed up drowned at mooring buoy #2 with a bare left wrist, right-hand gold ring, appendectomy scar, and Bonn diplomatic lanyard while an identical man drinks upstairs.",
+        "Oskar Stocker weighed unnaturally heavy when boarding the Riva launch.",
+        "Villa Solstice harbors lethal secrets and its night switchboard routes through Lorenzo's office.",
+        "The hidden hydraulic dumbwaiter behind Wine Rack #14 (valves #3 and #7) drops eighteen meters straight toward the chamber connected to his submerged 40-meter WWII sea-cave culvert.",
+        "Petridis's M/Y Alcyone delivers heavy wax-sealed Bonn diplomatic crates straight into the Villa cellar.",
+        "Witnessed Sub-Level C firsthand with Callum through the drainage grate: Project Janus-4 builds and maintains synthetic human body-doubles (Heinrich Vetter's neck opened onto a titanium calibration port alongside a trembling test torso on Bench #2)."
       ],
-      "false_beliefs": [
-        "Initially suspects Villa Solstice is merely smuggling arms or untaxed luxury currency through the sea-cave."
-      ],
-      "unaware_of": [
-        "Sub-Level C manufactures synthetic diplomats.",
-        "Real Heinrich Vetter's body is about to drift into his cove tonight."
-      ],
-      "last_updated": "t0_init"
+      "false_beliefs": [],
+      "unaware_of": [],
+      "last_updated": "s01_ep-06"
     },
     "char_evelyn_vance": {
       "knows": [
         "She co-signed the unauthorized September 14, 1979 Meridian Glass charter (engraved inside her Dunhill lighter).",
-        "Callum Mercer is poking dangerously close to Cap Corse."
+        "Callum Mercer is poking dangerously close to Cap Corse.",
+        "Callum Mercer is actively investigating Cap Corse and Bastia docks with an insider at Villa Solstice, and Soviet Geneva Line PR questioned Vetter's visit.",
+        "Claudia von Berg issued a 10-day ultimatum threatening to expose the September 1979 Meridian Glass charter (and eliminate Mercer off Capraia) unless Evelyn personally pulls him off Corsica.",
+        "Landed at Bastia-Poretta Airport on Friday, July 13 (11:45 CEST) and positioned daytime surveillance on the Bastia telegraph office behind the market square to intercept Callum Mercer.",
+        "Callum Mercer refused Official Secrets recall in Bastia on July 19, slipped Nice-station tail in Terra Vecchia, and claims he breached Sub-Level C, witnessed S-07's open cervical port, found real Vetter drowned June 21, and has 18.40 kHz proof on Oskar Stocker.",
+        "Claudia von Berg refused to prove real Heinrich Vetter is alive on their July 20 scrambled call and blackmailed Evelyn over her 1979 Vault 14B signature -- opening severe suspicion in Evelyn that Zurich hijacked Meridian Glass.",
+        "Quietly ordered MI6's Zurich station to audit Banque Helvetia-Lombard Vault 14B off the CIA wire while leaving Callum loose on Cap Corse for now.",
+        "Callum Mercer, Sabine Delacroix, Tomasz Zielinski, and an escaped S-Class asset (Lucia Valenti) are inside Zurich.",
+        "Sabine pried a brass foundry plate stamped 'SKODA-HYDRAULIK PRAHA 1978' off Villa Solstice's Sub-Level C flood valve, suggesting Eastern hardware predated the Sept 14, 1979 charter by a year.",
+        "Callum Mercer saw the '14.09.79 - MG' micro-engraving inside her dented silver Dunhill lighter on the Limmatquai bridge before escaping onto VBZ Tram #4.",
+        "Claudia von Berg refused to explain 1978 Prague valves and threatened to expose Evelyn's Sept 1979 signature in Vault 14B.",
+        "Claudia von Berg alerted Arthur Caldwell's CIA Zurich Station to hunt Callum Mercer and capture S-09.",
+        "Returned to London Oct 23 morning to pull Century House's sealed Sept 14, 1979 Meridian Glass file while leaving a quiet consulate blind number open for Callum."
       ],
       "false_beliefs": [
         "Believes Claudia von Berg restricted Proxy deployment strictly to defensive NATO decoy operations."
@@ -458,25 +650,35 @@
         "Claudia is actively selling Proxy technology to Warsaw Pact hardliners (General Dvorak).",
         "Heinrich Vetter was murdered rather than voluntarily decoyed."
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-02"
     },
     "char_tomasz_zielinski": {
       "knows": [
         "Lorenzo forces him to run covert Nagra IV-S salon wiretaps on Villa guests.",
-        "He secretly keeps backup quarter-inch reels in his projection booth."
+        "He secretly keeps backup quarter-inch reels in his projection booth.",
+        "An unexplained razor-sharp high-frequency spike appeared on his Tektronix oscilloscope whenever Heinrich Vetter stood near the salon microphone.",
+        "He recorded Lorenzo greeting Oskar Stocker on Nagra Reel #07 at 15 ips chrome and secretly hid the reel inside a rusted 16mm film can.",
+        "The 18.40 kHz spike on Nagra Reel #07 is not defective lighting ballast but emits directly from Oskar Stocker (00:14:22), Heinrich Vetter, and Lucia Valenti (SEED_04).",
+        "Sabine and Callum are investigating the Villa's anomalies and hold his 1:1 duplicate of Reel #07.",
+        "Agreed to craft a miniature spider-thin magnetic reed-trip wire and hidden grease-pencil slip by next Thursday for Sabine's inside ally who descends behind Wine Rack #14 every 72 hours (without knowing the ally is Lucia Valenti).",
+        "Verified exact zero-beat 18.400 kHz spectral match between Nagra Reel #07 (00:14:22 Oskar Stocker) and Lucia Valenti.",
+        "Read the Sub-Level C microfilm drum at ETH library, extracting May 14, 1983 (S-04 Stocker), April 18, 1982 (S-09 Lucia, 'M.K. / A.K.'), and 'Helvetia Bio-Medizin AG, Limmatstrasse 184' before escaping CIA agents.",
+        "Logged recurring 4.625 MHz five-digit cipher numbers broadcasts on his rooftop Grundig Satellit 600 shortwave receiver in Tangier matching faint carrier signals heard off Corsica."
       ],
-      "false_beliefs": [
-        "Assumes the faint ultrasonic hum on recent tapes is defective air-conditioning ballasts."
-      ],
+      "false_beliefs": [],
       "unaware_of": [
         "The 18.4 kHz peak comes from synthetic body-doubles walking past his microphones."
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-05"
     },
     "char_farid_benjelloun": {
       "knows": [
         "A terrified Swiss courier from Banque Helvetia-Lombard left brass tumbler key '419-HL' in his Tangier safe in 1983 and vanished.",
-        "Lorenzo Ferretti and Admiral Petridis move unusually heavy sealed crates under diplomatic waybills."
+        "Lorenzo Ferretti and Admiral Petridis move unusually heavy sealed crates under diplomatic waybills.",
+        "Villa Solstice's subterranean facility flooded on August 10 and Claudia von Berg discovered Lorenzo Ferretti's 4.1% Tangier-Palermo skimming variance.",
+        "Claudia demoted Lorenzo Ferretti and dispatched him from Madrid to Tangier next week to audit Farid's books back to May 1983.",
+        "Sabine Delacroix's blue carbon tracing of Guest Register Page 88 matches his private May 19, 1983 Swiss courier transit ledger (the vanished Banque Helvetia-Lombard courier who left brass tumbler key 419-HL in his safe) to the ink stroke.",
+        "Sabine holds real leverage over Lorenzo Ferretti; warned them to stay clear of Hotel Minzah until he sends word."
       ],
       "false_beliefs": [
         "Assumes the heavy crates carry bullion, arms optics, or illicit narcotics."
@@ -484,7 +686,7 @@
       "unaware_of": [
         "The crates contain synthetic human doubles and calibration equipment."
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-05"
     },
     "char_heinrich_vetter": {
       "knows": [
@@ -501,15 +703,25 @@
     },
     "char_nadine_roussel": {
       "knows": [
-        "A Bonn press contact tipped her off that West German arms negotiators are holding undisclosed backchannel meetings at Cap Corse."
+        "A Bonn press contact tipped her off that West German arms negotiators are holding undisclosed backchannel meetings at Cap Corse.",
+        "Slot #412 on the Solstice Wall was swapped out and Sabine noticed a 2mm pale-violet flash halo on two guests under Polaroid Time-Zero flash.",
+        "Soviet Geneva Line PR officer Viktor Orlov visited Villa Solstice unannounced.",
+        "Heinrich Vetter secretly returned to Corsica while Bonn believes him home with flu, exhibited finger tremor and slow blinks Friday evening, then vanished four hours behind the cellar door and emerged rock-steady.",
+        "Lucia Valenti sank awkwardly in shallow pool water and neither Vetter nor Lucia sweats from the palms in 33 C heat.",
+        "Sabine borrowed her Kodak Wratten #18A UV-pass filter to test the 380 nm pale-violet flash halo.",
+        "Learned the full Project Janus-4 synthetic-double secret from Sabine in the linen darkroom Friday night (Polaroid #412, June 22 left-hand ring photo, drowned real Vetter, Nagra Reel #07, Callum's Sub-Level C sketches, Biopolymer Batch #1983-B, and J4-09-K Lucia Valenti).",
+        "Confirmed via D-76 darkroom testing that pushing 35mm Ilford HP5 two stops to ASA 1600 through her Kodak Wratten #18A UV-pass filter at f/2.0 captures Batch #1983-B's 380 nm glow at 14.5m in dusk light with zero flashbulb.",
+        "Joined Callum Mercer and Matteo Solinas in the olive grove circle, scouted the east pergola roof firing angle (14.5m above the cypress hedge), and arranged to mail the undeveloped August 4 summit HP5 roll to Credit Lyonnais Safe-Deposit Box 204, Paris.",
+        "Captured Frame #36 on Ilford HP5 400 through her Kodak Wratten #18A UV-pass filter from the east pergola roof Saturday dusk (Aug 4), showing Claudia von Berg, an American CIA official (Arthur Caldwell, tortoise-frame spectacles, 1961 Harvard ring), an unnamed Eastern European general off M/Y Alcyone, and a UV-glowing Proxy bodyguard (SEED_15).",
+        "Realizes Project Janus-4 spans BOTH Cold War blocs (Zurich, CIA, and Warsaw Pact).",
+        "Mailed the undeveloped HP5 canister (lead-shielded) by registered Bastia PTT post (06-08-84) to Credit Lyonnais Safe-Deposit Box 204, Paris.",
+        "Personally verified Credit Lyonnais Safe-Deposit Box 204 in Paris holds Frame #36 completely untouched before relocating to Tangier.",
+        "Briefed fully by Sabine and Callum on Zurich: Evelyn's '14.09.79 - MG' Dunhill engraving, Vault 14B's dual-key iron-gall protocol, Oskar Stocker's May 1983 replacement, Arthur Caldwell's 'CH-809-ZRH-77' clove receipt, Mireille's quiet defection & 220V transformer, and Stocker's missing key vanishing in Tangier.",
+        "Observed and accepted with mature clarity that Sabine and Callum's bond crossed into deep romance in Tangier while maintaining their fierce investigative partnership."
       ],
-      "false_beliefs": [
-        "Believes she is chasing a standard illicit arms-kickback story."
-      ],
-      "unaware_of": [
-        "Existence of Project Janus-4, synthetic doubles, or the UV violet-halo watermark."
-      ],
-      "last_updated": "t0_init"
+      "false_beliefs": [],
+      "unaware_of": [],
+      "last_updated": "s02_ep-05"
     },
     "char_konstantinos_petridis": {
       "knows": [
@@ -526,16 +738,23 @@
     "char_arthur_caldwell": {
       "knows": [
         "CIA tacitly monitors Project Meridian Glass through his Zurich station and off-books telex routing code CH-809-ZRH-77.",
-        "He has scheduled a quiet August backchannel meeting with Claudia von Berg and an Eastern liaison at Villa Solstice."
+        "He has scheduled a quiet August backchannel meeting with Claudia von Berg and an Eastern liaison at Villa Solstice.",
+        "Met Claudia von Berg and General-Major Pavel Dvorak behind Villa Solstice's cypress hedge on August 4; agreed to keep Langley's informal non-interference umbrella provided Corsica is purged and shuttered by mid-August.",
+        "Callum Mercer, Sabine Delacroix, Tomasz Zielinski, and active Proxy S-09 (Lucia Valenti) are operating inside Zurich west of the Limmat (Langstrasse / Kreis 4) and reading Corsican microfilm.",
+        "Evelyn Vance operated in Zurich off Langley's wire before returning to London Oct 23 morning.",
+        "Deployed CIA street teams across Langstrasse, Limmatstrasse, and Opera House corridors and ordered monitoring of specialty barium-nickel battery cell purchases in Canton Zurich.",
+        "Callum Mercer knows about the August 4 Cap Corse cypress-hedge summit uniting Claudia von Berg, Caldwell, and the Warsaw Pact general -- proving Evelyn Vance withheld critical intelligence from Langley.",
+        "Claudia von Berg formally reassigned Lorenzo Ferretti to Tangier to lock down Aurelia Maritime Trust's North African escrow.",
+        "Mercer used a paid Langstrasse rail mechanic as a Kloten Airport Terminal B decoy to slip out of Canton Zurich."
       ],
       "false_beliefs": [
         "Believes Langley can quietly contain or co-opt the Proxy program without public exposure."
       ],
       "unaware_of": [
-        "Callum Mercer and Nadine Roussel are converging on Corsica.",
-        "Anja Kral embedded a Polaroid watermark into every Proxy skin batch since 1983."
+        "Anja Kral embedded a Polaroid watermark into every Proxy skin batch since 1983.",
+        "Callum Mercer snatched his torn Bahnhofstrasse clove-lozenge receipt bearing off-books telex routing code 'CH-809-ZRH-77' during the Opera House arcade scuffle."
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s02_ep-04"
     },
     "char_anja_kral": {
       "knows": [
@@ -553,7 +772,8 @@
     "char_pavel_dvorak": {
       "knows": [
         "Janus-East is under construction inside Prague's Smichov Precision Optics Annex using the same 1978 Skoda-Hydraulik engineering blueprints used in Corsica.",
-        "Diverted Soviet timber credits are paying Claudia von Berg for Proxy hardware."
+        "Diverted Soviet timber credits are paying Claudia von Berg for Proxy hardware.",
+        "Met Claudia von Berg and CIA's Arthur Caldwell behind Villa Solstice's cypress hedge on August 4; agreed to purge Sub-Level C by August 10 while keeping Eastern industrial production sealed from Viktor Orlov."
       ],
       "false_beliefs": [
         "Believes Anja Kral is completely cowed and compliant under Prague surveillance.",
@@ -563,12 +783,14 @@
         "Anja sabotaged Batch #1983-B with the bismuth-silver Polaroid watermark.",
         "Viktor Orlov is already tracing the Zurich-Corsica money trail."
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s01_ep-09"
     },
     "char_etta_moreau": {
       "knows": [
         "She hid tarnished brass key 'D-68-C' inside her apron hem after Sabine's father disappeared in June 1968.",
-        "The bricked-up cove darkroom holds whatever Henri Delacroix photographed before he vanished."
+        "The bricked-up cove darkroom holds whatever Henri Delacroix photographed before he vanished.",
+        "Sabine probed the mortar of Henri Delacroix's bricked-up 1968 cove darkroom and has allied privately with Callum Mercer.",
+        "Sabine, Callum, and Lucia escaped safely aboard Matteo's launch; remains as lone winter caretaker of shuttered Villa Solstice guarding brass key 'D-68-C' sewn inside her apron hem (SEED_02 echo)."
       ],
       "false_beliefs": [
         "Hopes keeping Sabine away from the cove darkroom will keep Sabine alive."
@@ -576,20 +798,30 @@
       "unaware_of": [
         "The modern Villa Solstice houses a subterranean synthetic-double factory."
       ],
-      "last_updated": "t0_init"
+      "last_updated": "s01_ep-10"
     }
   },
   "object_custody": {
     "obj_brass_key_d68c": {
       "name": "Tarnished Brass Key stamped 'D-68-C'",
       "holder": "char_etta_moreau",
-      "status": "sewn_inside_apron_hem",
+      "status": "sewn_safe_in_lone_caretaker_apron_hem_shuttered_villa",
       "description": "Unlocks Henri Delacroix's bricked-up 1968 Cap Corse cove darkroom.",
       "history": [
         {
           "unit_id": "t0_init",
           "holder": "char_etta_moreau",
           "note": "Guarded secretly by Etta since June 1968 (SEED_02)."
+        },
+        {
+          "unit_id": "s01_ep-02",
+          "holder": "char_etta_moreau",
+          "note": "Checked secretly by Etta Moreau in the Villa Linen Pantry after warning Sabine away from Henri Delacroix's bricked-up 1968 cove darkroom (SEED_02)."
+        },
+        {
+          "unit_id": "s01_ep-10",
+          "holder": "char_etta_moreau",
+          "note": "Checked tenderly by lone caretaker Etta Moreau at the locked gates of shuttered Villa Solstice on Aug 11 morning (SEED_02 echo)."
         }
       ]
     },
@@ -648,13 +880,18 @@
     "obj_evelyn_dunhill_lighter": {
       "name": "Evelyn Vance's Dented Silver Dunhill Lighter",
       "holder": "char_evelyn_vance",
-      "status": "carried_daily",
+      "status": "returned_after_callum_read_140979_mg_engraving",
       "description": "Micro-engraved '14.09.79 - MG' inside the flint chamber commemorating the Meridian Glass charter.",
       "history": [
         {
           "unit_id": "t0_init",
           "holder": "char_evelyn_vance",
           "note": "Engraved after the Sept 14, 1979 signing (SEED_13)."
+        },
+        {
+          "unit_id": "s02_ep-01",
+          "holder": "char_evelyn_vance",
+          "note": "Dropped in sleet on Zurich's Limmatquai bridge Oct 16; Callum scooped it up, read '14.09.79 - MG' micro-engraved inside the flint chamber (SEED_13), and returned it to Evelyn before escaping on VBZ Tram #4."
         }
       ]
     },
@@ -686,14 +923,19 @@
     },
     "obj_valve_7_skoda_plaque": {
       "name": "Cistern Valve #7 Serial Plaque ('SKODA-HYDRAULIK PRAHA 1978')",
-      "holder": "loc_sublevel_c_cistern",
-      "status": "bolted_to_flood_manifold",
+      "holder": "char_sabine_delacroix",
+      "status": "pried_off_valve7_smuggled_to_nice",
       "description": "Brass industrial foundry plate linking Villa Solstice's Cistern to Prague's Smichov plant.",
       "history": [
         {
           "unit_id": "t0_init",
           "holder": "loc_sublevel_c_cistern",
           "note": "Installed during 1979 Cistern conversion (SEED_14)."
+        },
+        {
+          "unit_id": "s01_ep-10",
+          "holder": "char_sabine_delacroix",
+          "note": "Riveted brass foundry serial plaque stamped 'SKODA-HYDRAULIK PRAHA 1978' pried off roaring Cistern Sea-Cock Valve #7 by Sabine during the Aug 10 saltwater purge (SEED_14)."
         }
       ]
     },
@@ -735,6 +977,303 @@
           "note": "Used exclusively by Claudia for all trust signatures (SEED_05)."
         }
       ]
+    },
+    "obj_polaroid_412": {
+      "history": [
+        {
+          "unit_id": "s01_ep-01",
+          "holder": "char_sabine_delacroix",
+          "note": "Shot on June 21 under SX-70 Time-Zero flash (<2.5m); shows Rolex date '20' and 2mm pale-violet halo (SEED_01). Unpinned from Solstice Wall and replaced with a matte-white blank placeholder."
+        }
+      ],
+      "holder": "char_sabine_delacroix",
+      "status": "hidden_in_black_clothbound_pocket_register"
+    },
+    "obj_vetter_diplomatic_lanyard": {
+      "history": [
+        {
+          "unit_id": "s01_ep-01",
+          "holder": "loc_villa_solstice (boathouse winch locker)",
+          "note": "Waterlogged Auswartiges Amt Bonn diplomatic credential recovered from drowned real Heinrich Vetter by Matteo Solinas and bolted inside the iron winch locker."
+        },
+        {
+          "unit_id": "s01_ep-10",
+          "holder": "char_matteo_solinas",
+          "note": "Real Heinrich Vetter's waterlogged Auswartiges Amt Bonn diplomatic lanyard retrieved by Matteo Solinas from the boathouse winch locker Aug 10 dusk and brought to Nice."
+        }
+      ],
+      "holder": "char_matteo_solinas",
+      "status": "retrieved_from_boathouse_winch_locker_smuggled_to_nice"
+    },
+    "obj_nagra_reel_07": {
+      "history": [
+        {
+          "unit_id": "s01_ep-01",
+          "holder": "char_tomasz_zielinski",
+          "note": "Quarter-inch chrome reel recorded at 15 ips capturing Lorenzo Ferretti greeting Oskar Stocker on June 21 afternoon (precursor for SEED_04)."
+        },
+        {
+          "unit_id": "s01_ep-03",
+          "holder": "char_tomasz_zielinski",
+          "note": "Original Reel #07 returned behind Bell & Howell lamps while decoy reels were handed to Lorenzo's safe."
+        }
+      ],
+      "holder": "char_tomasz_zielinski",
+      "status": "original_hidden_in_projection_booth_16mm_can"
+    },
+    "obj_june22_breakfast_polaroid": {
+      "history": [
+        {
+          "unit_id": "s01_ep-02",
+          "holder": "char_sabine_delacroix",
+          "note": "June 22 breakfast Polaroid showing 'Heinrich Vetter' wearing his gold wedding band on his LEFT ring finger and exhibiting the 2mm pale-violet halo under SX-70 flash (SEED_10)."
+        },
+        {
+          "unit_id": "s01_ep-04",
+          "holder": "char_sabine_delacroix",
+          "note": "Temporarily relocated from archive cupboard by Etta Moreau five minutes before Bruno searched the linen pantry."
+        },
+        {
+          "unit_id": "s01_ep-09",
+          "holder": "char_sabine_delacroix",
+          "note": "Retrieved safely by Sabine from Etta's damask bolster hiding spot Monday morning ahead of escaping Villa Solstice."
+        }
+      ],
+      "holder": "char_sabine_delacroix",
+      "status": "retrieved_from_etta_and_secured_in_pocket_register"
+    },
+    "obj_nagra_reel_07_duplicate": {
+      "history": [
+        {
+          "unit_id": "s01_ep-03",
+          "holder": "char_callum_mercer",
+          "note": "1:1 15 ips chrome duplicate of Nagra Reel #07 dubbed by Tomasz Zielinski containing the 18.40 kHz spikes for Oskar Stocker (00:14:22), Heinrich Vetter (00:41:28), and Lucia Valenti (00:53:05) (SEED_04)."
+        }
+      ],
+      "holder": "char_callum_mercer",
+      "status": "sealed_inside_waterproof_marine_chart_tube"
+    },
+    "obj_wratten_18a_filter": {
+      "history": [
+        {
+          "unit_id": "s01_ep-04",
+          "holder": "char_sabine_delacroix",
+          "note": "Kodak Wratten #18A 52mm ultraviolet-pass optical glass filter lent by Nadine Roussel to Sabine Delacroix inside Cabana Two on June 29 to test 380 nm flash reflectance."
+        },
+        {
+          "unit_id": "s01_ep-08",
+          "holder": "char_nadine_roussel",
+          "note": "Returned to Nadine's Nikon FM2 kit after Friday night's linen darkroom D-76 / Ilford HP5 UV calibration session."
+        }
+      ],
+      "holder": "char_nadine_roussel",
+      "status": "calibrated_and_returned_to_nadine_for_aug4_summit"
+    },
+    "obj_page88_carbon_and_polaroid": {
+      "history": [
+        {
+          "unit_id": "s01_ep-05",
+          "holder": "char_sabine_delacroix",
+          "note": "Blue archival carbon tracing and macro Polaroid SX-70 photo of Villa Solstice Guest Register Page 88 (June 24, 1984) capturing Lorenzo's altered line and Claudia's trident-shaped black iron-gall ink blot beside a blank diplomatic passport slot (SEED_05)."
+        },
+        {
+          "unit_id": "s02_ep-05",
+          "holder": "char_farid_benjelloun (blue carbon tracing) / char_sabine_delacroix (original macro Polaroid)",
+          "note": "Sabine retained the original macro Polaroid of Guest Register Page 88 and handed the blue archival carbon tracing to Farid Benjelloun on Nov 24 at Librairie du Detroit to verify against his private May 1983 Tangier transit ledgers."
+        }
+      ],
+      "holder": "char_farid_benjelloun (blue carbon tracing) / char_sabine_delacroix (original macro Polaroid)",
+      "status": "carbon_tracing_verified_against_1983_tangier_ledger"
+    },
+    "obj_bonn_diplomatic_crate_july6": {
+      "history": [
+        {
+          "unit_id": "s01_ep-05",
+          "holder": "loc_sublevel_c_cistern",
+          "note": "Two-meter steel-banded cedar diplomatic crate with unbroken red Bonn wax seal cleared by Admiral Petridis at Bastia Customs, transferred via M/Y Alcyone tender, and lowered into Sub-Level C on July 6 night."
+        }
+      ],
+      "holder": "loc_sublevel_c_cistern",
+      "status": "lowered_via_wine_rack_14_dumbwaiter"
+    },
+    "obj_biopolymer_batch_1983b_label": {
+      "history": [
+        {
+          "unit_id": "s01_ep-06",
+          "holder": "char_sabine_delacroix",
+          "note": "Discarded amber-vial paper label ('BIOPOLYMER BATCH #1983-B -- FORMULA A. KRAL -- LOT 04-BS') stolen by Callum Mercer off Sub-Level C's drain tray on July 13 (00:40) and handed to Sabine at dawn."
+        }
+      ],
+      "holder": "char_sabine_delacroix",
+      "status": "sealed_in_glassine_sleeve_inside_black_pocket_register"
+    },
+    "obj_cistern_mylar_sketches": {
+      "history": [
+        {
+          "unit_id": "s01_ep-06",
+          "holder": "char_callum_mercer",
+          "note": "Waterproof Mylar grease-pencil schematic of Sub-Level C (Benches #1-#4, Wine Rack #14 lift, Skoda-Hydraulik valves #1-#8, S-07 cervical port) drawn by Callum during the July 13 culvert dive."
+        }
+      ],
+      "holder": "char_callum_mercer",
+      "status": "kept_in_waterproof_pack"
+    },
+    "obj_sabine_pocket_register": {
+      "history": [
+        {
+          "unit_id": "s01_ep-07",
+          "holder": "char_sabine_delacroix",
+          "note": "Sabine copied 'J4-09-K' and Lucia's exact 72-hour calibration schedule (July 21, July 24, July 27 deep dock) into her black clothbound pocket register inside Suite 9 on July 20 (SEED_03)."
+        },
+        {
+          "unit_id": "s02_ep-01",
+          "holder": "char_sabine_delacroix",
+          "note": "Callum penciled the sketch of Evelyn's Dunhill flint chamber and '14.09.79 - MG' directly into Sabine's black clothbound pocket register Oct 16 afternoon (SEED_13)."
+        }
+      ],
+      "holder": "char_sabine_delacroix",
+      "status": "updated_with_140979_mg_dunhill_sketch"
+    },
+    "obj_wratten_18a_uv_test_strip": {
+      "history": [
+        {
+          "unit_id": "s01_ep-07",
+          "holder": "char_sabine_delacroix",
+          "note": "35mm Ilford HP5 darkroom test strip shot through Nadine's Kodak Wratten #18A filter confirming Batch #1983-B 380 nm UV reflectance."
+        }
+      ],
+      "holder": "char_sabine_delacroix",
+      "status": "developed_dried_and_filed_in_pocket_register"
+    },
+    "obj_grease_pencil_vault14b_strip": {
+      "history": [
+        {
+          "unit_id": "s01_ep-08",
+          "holder": "char_sabine_delacroix",
+          "note": "Narrow linen-rag grease-pencil strip bearing 'Helvetia-Lombard 14B / Zurich' and 'S-04 Stocker / S-07 Vetter / Aug 4 Summit', smuggled out of Sub-Level C by Lucia Valenti on July 27 and handed to Sabine on July 28."
+        }
+      ],
+      "holder": "char_sabine_delacroix",
+      "status": "secured_in_black_pocket_register"
+    },
+    "obj_s09_lullaby_diagnostic_tape": {
+      "history": [
+        {
+          "unit_id": "s01_ep-08",
+          "holder": "char_mireille_kaczmarek",
+          "note": "Quarter-inch Nagra diagnostic tape capturing Lucia Valenti humming four bars of a Polish Silesian lullaby in D minor during partial sleep mode (SEED_11)."
+        }
+      ],
+      "holder": "char_mireille_kaczmarek",
+      "status": "kept_in_sublevel_c_bench1_drawer"
+    },
+    "obj_ilford_hp5_frame36_roll": {
+      "history": [
+        {
+          "unit_id": "s01_ep-09",
+          "holder": "Credit Lyonnais Safe-Deposit Box 204, Rue du Quatre-Septembre, Paris",
+          "note": "Undeveloped 35mm Ilford HP5 400 roll containing Frame #36 (Claudia von Berg, Arthur Caldwell, General Dvorak, and UV-glowing Proxy bodyguard S-11 shot through Wratten #18A filter Aug 4 dusk), mailed by Nadine Roussel from Bastia PTT Post Office on Monday, Aug 6 (08:45) to Paris Box 204 (SEED_15)."
+        },
+        {
+          "unit_id": "s02_ep-05",
+          "holder": "Credit Lyonnais Safe-Deposit Box 204, Rue du Quatre-Septembre, Paris",
+          "note": "Personally inspected and confirmed intact and untouched inside Paris Box 204 by Nadine Roussel prior to her November arrival in Tangier (SEED_15 echo)."
+        }
+      ],
+      "holder": "Credit Lyonnais Safe-Deposit Box 204, Rue du Quatre-Septembre, Paris",
+      "status": "verified_intact_and_untouched_in_paris_vault"
+    },
+    "obj_nagra_iv_s_and_original_reel07": {
+      "history": [
+        {
+          "unit_id": "s01_ep-09",
+          "holder": "char_tomasz_zielinski",
+          "note": "Tomasz Zielinski escaped the Sunday Aug 5 projection booth raid carrying his calibrated Nagra IV-S recorder and original Nagra Reel #07 onto the Monday morning Bastia-Nice ferry."
+        }
+      ],
+      "holder": "char_tomasz_zielinski",
+      "status": "smuggled_to_nice_hotel_massena"
+    },
+    "obj_portable_battery_bypass_rig": {
+      "history": [
+        {
+          "unit_id": "s01_ep-10",
+          "holder": "char_lucia_valenti",
+          "note": "High-voltage portable 36-hour emergency battery bypass rig in black Swiss field case pulled from Valve #1 locker by Callum, plus two sealed yellow spare lithium calibration cartridges tossed by Mireille Kaczmarek during the flood."
+        },
+        {
+          "unit_id": "s02_ep-01",
+          "holder": "char_lucia_valenti",
+          "note": "Nice selenium rectifier burned out Oct 15; Corsican Lithium Cartridge #1 cracked and engaged Oct 15 evening (36h cycle through Oct 17 morning), leaving only ONE sealed Corsican lithium cartridge remaining."
+        },
+        {
+          "unit_id": "s02_ep-03",
+          "holder": "char_lucia_valenti",
+          "note": "Rewired and replaced overnight Nov 1-2 by Dr. Mireille Kaczmarek and Tomasz Zielinski with a precision hand-soldered 220V-to-barium-nickel portable charging transformer (24.00V toroidal coil, 4 Schottky diodes, 2 fresh J4-24V buffer cells), granting permanent European 220V wall-mains independence."
+        }
+      ],
+      "holder": "char_lucia_valenti",
+      "status": "upgraded_to_custom_220v_barium_nickel_transformer"
+    },
+    "obj_cistern_client_microfilm_drum": {
+      "history": [
+        {
+          "unit_id": "s01_ep-10",
+          "holder": "char_sabine_delacroix",
+          "note": "Sealed waterproof stainless-steel master client microfilm & calibration log drum (1982-1984) grabbed off Bench #1 by Sabine during the flood."
+        },
+        {
+          "unit_id": "s02_ep-02",
+          "holder": "char_tomasz_zielinski",
+          "note": "Mounted on ETH Zurich Bell & Howell 24x projector Oct 23; revealed S-04 Stocker (May 14, 1983), S-09 Lucia (April 18, 1982, M.K./A.K.), and Helvetia Bio-Medizin AG (Limmatstrasse 184) before CIA raid forced extraction."
+        }
+      ],
+      "holder": "char_tomasz_zielinski",
+      "status": "partially_read_at_eth_zurich"
+    },
+    "obj_zurich_locker_318_key": {
+      "history": [
+        {
+          "unit_id": "s02_ep-01",
+          "holder": "char_sabine_delacroix",
+          "note": "Key to Zurich Hauptbahnhof Luggage Locker #318 holding duplicate acoustic graphs and Corsican notes."
+        }
+      ],
+      "holder": "char_sabine_delacroix",
+      "status": "stashed_in_coat_lining"
+    },
+    "obj_sbb_timetable_alpine_gentian": {
+      "history": [
+        {
+          "unit_id": "s02_ep-02",
+          "holder": "char_sabine_delacroix",
+          "note": "Worn blue Swiss Federal Railways (SBB/CFF/FFS) Winter 1984-85 timetable with dried blue Alpine gentian pressed between pages 12 and 13 plus Gmund-Vienna border stub initialed 'A.K.', intercepted by Callum and Sabine from Banque Helvetia-Lombard courier at Sihlpost Oct 22 (SEED_07)."
+        }
+      ],
+      "holder": "char_sabine_delacroix",
+      "status": "archived_undecoded_in_waxed_leather_satchel"
+    },
+    "obj_caldwell_clove_receipt_ch809": {
+      "history": [
+        {
+          "unit_id": "s02_ep-04",
+          "holder": "char_sabine_delacroix",
+          "note": "Torn pink-and-cream Apotheke zum Lindenhof (Bahnhofstrasse Zurich, 08.11.84, CHF 6.50) clove-lozenge receipt with off-books Swiss telex routing code 'CH-809-ZRH-77' penciled on the reverse; dropped by Arthur Caldwell during the Nov 9 Opera House arcade scuffle, pocketed by Callum, logged and filed by Sabine (SEED_09)."
+        }
+      ],
+      "holder": "char_sabine_delacroix",
+      "status": "filed_in_glassine_sleeve_inside_waxed_satchel"
+    },
+    "obj_forged_swiss_architect_passports": {
+      "history": [
+        {
+          "unit_id": "s02_ep-04",
+          "holder": "char_sabine_delacroix (team of four)",
+          "note": "Four crisp forged Swiss federal passports ('Atelier Keller & Partner, Basel') picked up by Callum inside a hollowed 1924 architectural folio at Antiquariat Zytglogge Nov 9."
+        }
+      ],
+      "holder": "char_sabine_delacroix (team of four)",
+      "status": "active_in_use_for_spain_gibraltar_tangier_crossing"
     }
   },
   "chronology_log": [
@@ -777,57 +1316,132 @@
       "unit_id": "backstory_1984",
       "date": "Wednesday, June 20, 1984",
       "summary": "Real West German envoy Heinrich Vetter is abducted off Capraia and murdered; Proxy S-07 boards Villa Solstice's launch with his Rolex date-window stuck on '20'."
+    },
+    {
+      "unit_id": "s01_ep-01",
+      "date": "Thursday, June 21, 1984 (Summer Solstice, 23:59-00:45 CEST)",
+      "summary": "Thursday, June 21, 1984 (Summer Solstice): Callum Mercer infiltrates Villa Solstice under Lloyd's cover and detects the 18.4 kHz spike moving with Vetter and Lucia; Tomasz secretly records and hides Nagra Reel #07; Sabine captures Polaroid #412 spotting Vetter's stuck '20' watch date and 2mm violet halo (SEED_01) while Lucia watches; at midnight Matteo recovers the drowned real Heinrich Vetter in the cove and hides his Bonn lanyard in the boathouse winch locker."
+    },
+    {
+      "unit_id": "s01_ep-02",
+      "date": "Saturday, June 23, 1984 (22:15 CEST)",
+      "summary": "Friday, June 22 to Saturday, June 23, 1984: Lorenzo's Bastia crew removes and dumps real Vetter's corpse before dawn and intimidates Matteo (missing the Bonn lanyard in the winch locker); Claudia returns to Zurich; Sabine photographs Proxy S-07's left-hand wedding ring slip at breakfast (SEED_10); Etta warns Sabine off the 1968 darkroom while secretly checking brass key 'D-68-C' sewn inside her apron hem (SEED_02); Callum hears a subterranean diesel generator beneath Room 17; S-07 departs for Bonn; Callum and Sabine forge an alliance over a Negroni comparing the 18.4 kHz tape with Polaroids #412 and June 22."
+    },
+    {
+      "unit_id": "s01_ep-03",
+      "date": "Wednesday, June 27, 1984 (21:45 CEST)",
+      "summary": "Monday, June 25 to Wednesday, June 27, 1984: Soviet Line PR officer Viktor Orlov arrives unannounced from Bastia probing Vetter's policy flip and Aurelia's 12M CHF trail; photojournalist Nadine Roussel arrives under Vogue cover and sparks with Sabine; in the projection booth Tomasz plays Nagra Reel #07 (15 ips chrome) for Sabine and Callum, revealing the identical 18.40 kHz spike on Oskar Stocker at 00:14:22 (SEED_04), Vetter, and Lucia, and gives Callum a duplicate sealed in a marine-chart tube; Lorenzo locks decoy reels in his safe and telexes Claudia; Callum spars with Viktor on Bastia pier and spots Farid Benjelloun clearing a wax-sealed diplomatic crate north."
+    },
+    {
+      "unit_id": "s01_ep-04",
+      "date": "Sunday, July 1, 1984 (10:00 CEST)",
+      "summary": "Friday, June 29 to Sunday, July 1, 1984 (33 C Sirocco): Proxy S-07 returns covertly for a four-hour recalibration behind the wine cellar door; Sabine and Nadine observe bone-dry palms and Lucia's negative seawater buoyancy at the pool; Nadine lends Sabine her Kodak Wratten #18A UV-pass filter; Sabine spots the 1.5mm metallic titanium glint 12mm behind Lucia's right mastoid bone in the Aperitif Salon mirror (SEED_03); Callum times Lucia's 64.0 bpm mechanical pulse during a slow terrace dance after three cliff stair flights, and Lucia silently shields him from Bruno while hinting at 'behind the wine racks.'"
+    },
+    {
+      "unit_id": "s01_ep-05",
+      "date": "Saturday, July 7, 1984 (19:45 CEST)",
+      "summary": "Thursday, July 5 to Saturday, July 7, 1984: Claudia von Berg flies by Falcon 20 into Bastia, clears a wax-sealed Bonn diplomatic crate with Admiral Petridis (M/Y Alcyone), and audits Villa Solstice; forced to alter Guest Register Page 88 (June 24) with Claudia's custom iron-gall pen, Lorenzo spills a trident-shaped black ink blot beside a blank diplomatic slot (SEED_05), which Sabine immediately traces on carbon paper and photographs on SX-70 film; Friday night Callum and Matteo infiltrate the Wine Cellar and discover the hidden hydraulic dumbwaiter behind Wine Rack #14 (Skoda-Hydraulik 1978 valves #3 and #7) as the Bonn crate descends into Sub-Level C; Saturday morning Claudia detects blue carbon dust on Page 88, deduces an internal leak, and orders MI6's Evelyn Vance in London to fly to Corsica and pull Callum's leash."
+    },
+    {
+      "unit_id": "s01_ep-06",
+      "date": "Friday, July 13, 1984 (11:45 CEST)",
+      "summary": "Wednesday, July 11 to Friday, July 13, 1984: Mireille tends a trembling test torso on Bench #2 and runs Lucia's check (fooled by Lucia's fused 1983 write-protect pin); Thursday night Mireille meets Sabine on the South Terrace, strikes her 440 Hz tuning-bar against a crystal glass, and says 'A hollow vessel sings sharp by three cents' (SEED_06); at dead low tide (00:05 Friday) Callum and Matteo swim the 40m WWII culvert, witness Mireille calibrating S-07's open cervical port alongside Bench #2's torso, sketch Sub-Level C, and steal a Biopolymer Batch #1983-B vial label; Mireille discovers seawater puddles near the grate and padlocks it silently; at dawn Callum briefs Sabine; Evelyn Vance lands in Bastia."
+    },
+    {
+      "unit_id": "s01_ep-07",
+      "date": "Saturday, July 21, 1984 (23:30 CEST)",
+      "summary": "Thursday, July 19 to Saturday, July 21, 1984: MI6's Evelyn Vance intercepts Callum Mercer at Bastia Telegraph Office ordering him off Corsica to protect a 1979 NATO asset; Callum defies her, tells her real Vetter drowned, and escapes through Terra Vecchia; Evelyn confronts Claudia by scrambler and quietly opens a Zurich Vault 14B check before flying out; during a Friday night thunderstorm in Suite 9, Lucia lets Sabine read titanium stamp 'J4-09-K' through her 8x Zeiss loupe (SEED_03) and reveals her November 9, 1983 fused write-protect memory fault; Sabine logs 'J4-09-K' and Lucia's 72-hour schedule, tests Nadine's Wratten #18A filter in the darkroom, and plans next Friday's Bench #1 intelligence grab while Mireille remains oblivious."
+    },
+    {
+      "unit_id": "s01_ep-08",
+      "date": "Sunday, July 29, 1984 (20:15 CEST)",
+      "summary": "Friday, July 27 to Sunday, July 29, 1984: Lucia descends to Bench #1 with Tomasz's miniature magnetic reed-trip wire, pulls Aurelia's clearing header ('Helvetia-Lombard 14B / Zurich', S-04 Stocker, S-07 Vetter, Aug 4 tripartite summit), and while sedated involuntarily hums four bars of a Polish Silesian lullaby in D minor (SEED_11), deeply unsettling Mireille Kaczmarek before waking with flawless feigned amnesia; upstairs in the linen darkroom, Sabine briefs Nadine fully, confirms Wratten #18A UV capture on pushed Ilford HP5 against Batch #1983-B, and shares an intimate night with Nadine; Saturday Lucia passes Sabine the Vault 14B grease-pencil strip and Nadine scouts the east pergola angle with Matteo; Sunday Lorenzo receives Zurich confirmation of Claudia's August 4 tripartite summit."
+    },
+    {
+      "unit_id": "s01_ep-09",
+      "date": "Monday, August 6, 1984 (19:40 CEST)",
+      "summary": "Saturday, August 4 to Monday, August 6, 1984: Claudia von Berg hosts CIA Station Chief Arthur Caldwell and StB General-Major Pavel Dvorak behind Villa Solstice's cypress hedge beside a Proxy bodyguard; from the east pergola roof Nadine Roussel shoots Frame #36 on Ilford HP5 through her Kodak Wratten #18A UV-pass filter (SEED_15) and mails the undeveloped canister Monday morning from Bastia Post Office to Credit Lyonnais Safe-Deposit Box 204, Paris; Sunday Claudia discovers Tomasz's decoy tapes and Sabine's blue carbon dust, ordering Villa Solstice shuttered and Sub-Level C purged Friday August 10; Sunday night Bruno raids the projection booth, but Tomasz escapes out the attic louver and boards Monday's Bastia-Nice ferry with his Nagra IV-S and original Reel #07; Sabine briefs Lucia, escapes Villa Solstice ahead of lockdown, and joins Callum and Matteo to plan Friday's Cistern rescue."
+    },
+    {
+      "unit_id": "s01_ep-10",
+      "date": "Sunday, August 12, 1984 (15:20 CEST)",
+      "summary": "Friday, August 10 to Sunday, August 12, 1984: Lorenzo locks down Villa Solstice and cracks Skoda-Hydraulik sea-cock flood valves #3 and #7 to drown Sub-Level C in 14 minutes; Matteo retrieves real Vetter's Bonn lanyard from the boathouse winch locker; Etta rings Suite 9 so Lucia joins Sabine and Callum descending behind Wine Rack #14; racing rising saltwater, Sabine grabs Bench #1's waterproof client microfilm drum and Callum grabs Lucia's portable 36-hour emergency battery bypass rig; Mireille confronts them at gunpoint, learns Lucia remembers since Nov 1983, lowers her Walther PPK, and tosses Lucia two spare lithium cartridges before escaping; Sabine pries the brass 'SKODA-HYDRAULIK PRAHA 1978' plaque off Valve #7 (SEED_14); Etta blocks Bruno's guards with a linen trolley as Matteo extracts Sabine, Callum, and Lucia under gunfire 4.5 hours across the Ligurian Sea to Nice; Etta stays as lone caretaker guarding key D-68-C (SEED_02 echo); in Nice the fugitives reunite with Tomasz, confirm Nadine locked Frame #36 in Paris Box 204, and commit to hunting Claudia's empire in Zurich and Tangier."
+    },
+    {
+      "unit_id": "s02_ep-01",
+      "date": "Tuesday, October 16, 1984 (21:15 CET)",
+      "summary": "Sunday, October 14 to Tuesday, October 16, 1984 (CET): Sabine, Callum, Tomasz, and Lucia arrive overland in Zurich; Claudia demotes Lorenzo to Tangier effective Nov 1; Sabine photographs Claudia and Proxy S-04 (Oskar Stocker) entering Bahnhofstrasse 44; a Seefeld storm surge fries Tomasz's Nice rectifier, plunging Lucia into Hour 76 thermal drift (34.4 C, tremor, 0.62 s blink-lag) until Corsican Lithium Cartridge #1 stabilizes her; on Tuesday morning in sleet on the Limmatquai bridge, Evelyn Vance ambushes Callum and drops her dented silver Dunhill lighter, allowing Callum to glimpse '14.09.79 - MG' inside the flint chamber (SEED_13) before returning it and escaping onto VBZ Tram #4; Callum sketches the engraving into Sabine's register, and the team abandons Pension Seefeld for Langstrasse attic rooms ahead of Kessler's Opel sweep."
+    },
+    {
+      "unit_id": "s02_ep-02",
+      "date": "Tuesday, October 23, 1984 (21:55 CET)",
+      "summary": "Sunday, October 21 to Tuesday, October 23, 1984 (CET): At the Langstrasse attic safe-house, Tomasz overlays Nagra Reel #07 (00:14:22 Oskar Stocker) against Lucia Valenti on a Bruel & Kjaer analyzer confirming an exact 18.400 kHz match (SEED_04 echo); posing as Milanese executors, Sabine and Callum probe Banque Helvetia-Lombard's lobby and learn Vault 14B's dual-key security rule (6-digit brass key + UV iron-gall signature, R08) and Stocker's May 1983 withdrawal; at Zurich Sihlpost they intercept a Prague-Vienna-Graz packet bound for Claudia containing a Swiss Federal Railways timetable with a dried blue Alpine gentian pressed between pages 12-13 and an 'A.K.' customs stub (SEED_07); Claudia alerts CIA Chief Arthur Caldwell, Evelyn retreats to London, and Tomasz reads the Sub-Level C microfilm drum at ETH Zurich (learning Helvetia Bio-Medizin AG stocks barium-nickel cells) before Callum pulls him clear of CIA agents down the Polybahn steps as Tomasz's Oerlikon power brick starts failing."
+    },
+    {
+      "unit_id": "s02_ep-03",
+      "date": "Friday, November 2, 1984 (15:10 CET)",
+      "summary": "Tuesday, October 30 to Friday, November 2, 1984 (CET): Tomasz's Oerlikon power brick shorts dead and Corsican Lithium Cartridge #2 depletes, plunging Lucia past Hour 74 (34.3 C, 0.65 s blink latency, finger tremor) toward Hour 96 paralysis (Polaroid #412 echoed, SEED_01); at Geneva Cornavin Station, Dr. Mireille Kaczmarek intercepts the Helvetia Bio-Medizin warehouse alert triggered by Callum's Winterthur call and rides to Zurich off Claudia's wire; raiding the Limmatstrasse 184 cold-cage Thursday night Nov 1, Sabine and Callum walk straight into Mireille waiting unarmed; riding blindfolded to Wollishofen, Mireille and Tomasz hand-solder a permanent custom 220V-to-barium-nickel portable charging transformer restoring Lucia at Hour 90 (36.8 C, 0.25 s blinks, permanent 220V independence); before returning covertly to Malta, Mireille warns them Claudia sent killers to Zurich and reveals Oskar Stocker's missing Vault 14B duplicate key vanished in Tangier in May 1983."
+    },
+    {
+      "unit_id": "s02_ep-04",
+      "date": "Saturday, November 10, 1984 (11:05 CET)",
+      "summary": "Thursday, November 8 to Saturday, November 10, 1984 (CET): Sabine double-checks Guest Register Page 88's iron-gall blot (SEED_05 echo); at a Bahnhofstrasse apothecary Arthur Caldwell pencils his off-books Swiss telex routing code 'CH-809-ZRH-77' onto the back of a clove-lozenge receipt; on Friday Nov 9 (Lucia's 1-year awakening anniversary), Callum collects four forged Swiss architectural passports at Stadelhofen and walks into Caldwell's six-man CIA ambush under the Zurich Opera House Arcade; refusing amnesty for Lucia ('a piece of NATO hardware'), Callum shocks Caldwell with knowledge of the Aug 4 cypress-hedge summit, scuffles free into Sabine's waiting taxi, and snatches Caldwell's torn clove-lozenge receipt ('CH-809-ZRH-77', SEED_09); Claudia icily tells Caldwell she reassigned Lorenzo Ferretti to Tangier; on Saturday Nov 10 Callum's Kloten Airport Terminal B decoy draws CIA and Kessler's fixers north while Sabine, Callum, Lucia, and Tomasz board an SBB express cleanly at Thalwil bound southwest for Spain, Gibraltar, and Tangier."
+    },
+    {
+      "unit_id": "s02_ep-05",
+      "date": "Sunday, November 25, 1984 (10:15 WET)",
+      "summary": "Thursday, November 22 to Sunday, November 25, 1984 (CET -> WET): Under forged Swiss architectural passports, Sabine, Callum, Lucia (sustained on Mireille's 220V transformer), and Tomasz clear Algeciras border control and cross the Strait of Gibraltar on the 75-minute hydrofoil to Tangier (WET, UTC+0), reuniting at the Grand Socco with Nadine Roussel, who confirms Frame #36 rests untouched in Paris Credit Lyonnais Box 204 (SEED_15 echo). Tomasz intercepts 4.625 MHz numbers broadcasts from their Kasbah riad roof. At Librairie du Detroit Saturday Nov 24, Sabine displays Page 88's trident iron-gall blot and warns antiquarian broker Farid Benjelloun of Villa Solstice's collapse and Lorenzo Ferretti's imminent Tangier audit; Farid takes Sabine's blue carbon tracing of Page 88, matches it secretly against his May 19, 1983 Swiss courier ledger beside his hidden safe, and sends word Sunday that Lorenzo flies in from Madrid next week. Saturday night at Riad Dar Al-Qamar, Sabine and Callum's simmering tension breaks into a passionate romantic night while Nadine observes the shifting geometry with quiet grace."
     }
   ],
   "open_promises": {
     "SEED_01": {
       "planted_in": "s01_ep-01",
       "name": "Polaroid #412 Watch-Date '20' Anomaly",
-      "description": "On Thursday, June 21, 1984, Sabine pins Polaroid #412 of Heinrich Vetter onto the Solstice Wall and notices through her 8x loupe that his Rolex Datejust window reads '20' alongside a 2mm pale-violet halo behind his left earlobe.",
+      "description": "Planted in s01_ep-01: Sabine pinned Polaroid #412 of Heinrich Vetter onto the Solstice Wall, spotted his Rolex date '20' and 2mm pale-violet halo via her 8x Zeiss loupe, and hid the print inside her black pocket register.",
       "target_payoff": "s04_ep-09",
-      "status": "scheduled_in_bible"
+      "status": "planted_verified"
     },
     "SEED_02": {
       "planted_in": "s01_ep-02",
       "name": "Etta Moreau's Brass Key 'D-68-C'",
-      "description": "Etta Moreau nervously checks a tarnished brass key stamped 'D-68-C' stitched inside her linen apron hem and warns Sabine never to pry loose the sea-wall bricks near her father's old 1968 darkroom.",
+      "description": "Planted in s01_ep-02: Etta Moreau warns Sabine off Henri Delacroix's bricked-up 1968 cove darkroom and secretly checks tarnished brass key 'D-68-C' stitched inside her linen apron hem.",
       "target_payoff": "s06_ep-08",
-      "status": "scheduled_in_bible"
+      "status": "planted_verified"
     },
     "SEED_03": {
-      "planted_in": "s01_ep-04",
+      "planted_in": "s01_ep-07",
       "name": "Lucia Valenti's Mastoid Micro-Dot 'J4-09-K'",
-      "description": "In the Aperitif Salon mirror, Sabine catches a metallic glint behind Lucia's right ear and later reads the engraved titanium stamp 'J4-09-K' through her 8x Zeiss loupe in s01_ep-07.",
+      "description": "Fully planted across s01_ep-04 and s01_ep-07: Inside Suite 9 during the July 20 thunderstorm, Lucia tilts her head under Sabine's brass Zeiss 8x optical loupe, revealing the engraved 1.5mm titanium stamp 'J4-09-K' behind her right mastoid bone; Sabine logs 'J4-09-K' in her black pocket register.",
       "target_payoff": "s06_ep-07",
-      "status": "scheduled_in_bible"
+      "status": "planted_verified"
     },
     "SEED_04": {
       "planted_in": "s01_ep-03",
       "name": "Nagra Reel #07 Timestamp 00:14:22 Ultrasonic Spike",
-      "description": "Tomasz Zielinski flags an unexplained 18.4 kHz tone at 00:14:22 on Nagra Reel #07 recorded on the terrace while Lorenzo Ferretti greeted Zurich bank co-chairman Oskar Stocker (minutes before Stocker boarded his launch).",
+      "description": "Planted in s01_ep-03: Tomasz plays Nagra Reel #07 (15 ips chrome) for Sabine and Callum, documenting the razor-sharp 18.40 kHz spike at timestamp 00:14:22 as Lorenzo greets Zurich co-chair Oskar Stocker, plus matching spikes on Vetter and Lucia.",
       "target_payoff": "s06_ep-09",
-      "status": "scheduled_in_bible"
+      "status": "planted_verified"
     },
     "SEED_05": {
       "planted_in": "s01_ep-05",
       "name": "Trident-Shaped Iron-Gall Ink Blot on Guest Register Page 88",
-      "description": "Using Claudia von Berg's fountain pen, Lorenzo spills three drops of custom iron-gall black ink across Villa Solstice Guest Register Page 88 (June 24, 1984), forming a trident-shaped stain beside a blank diplomatic passport entry.",
+      "description": "Planted in s01_ep-05: Using Claudia von Berg's custom iron-gall black fountain pen, Lorenzo spills three drops forming a trident-shaped blot on Guest Register Page 88 (June 24, 1984) beside a blank diplomatic passport slot; Sabine secures both a blue carbon tracing and macro Polaroid of Page 88.",
       "target_payoff": "s06_ep-06",
-      "status": "scheduled_in_bible"
+      "status": "planted_verified"
     },
     "SEED_06": {
       "planted_in": "s01_ep-06",
       "name": "Mireille's 440 Hz Steel Tuning-Bar Resonance Maxim",
-      "description": "Dr. Mireille Kaczmarek strikes her 440 Hz steel tuning-bar against a crystal water glass on the terrace and remarks quietly to Sabine, 'A hollow vessel sings sharp by three cents.'",
+      "description": "Planted in s01_ep-06: On the South Terrace on Thursday night July 12, Dr. Mireille Kaczmarek strikes her 440 Hz steel tuning-bar against a crystal water glass and remarks quietly to Sabine, 'A hollow vessel sings sharp by three cents.'",
       "target_payoff": "s05_ep-03",
-      "status": "scheduled_in_bible"
+      "status": "planted_verified"
     },
     "SEED_07": {
       "planted_in": "s02_ep-02",
       "name": "Pressed Blue Alpine Gentian in Zurich Rail Timetable (Pages 12-13)",
-      "description": "In Zurich, Callum intercepts a diplomatic courier receipt containing a dried blue Alpine gentian pressed between pages 12 and 13 of a Swiss Federal Railways timetable, initially set aside as trivial.",
+      "description": "Planted in s02_ep-02: At Zurich Sihlpost Oct 22, Callum and Sabine intercept a Prague-Vienna-Graz commercial packet bound for Claudia von Berg containing a worn Swiss Federal Railways (SBB/CFF/FFS) winter timetable with a dried blue Alpine gentian pressed between pages 12 and 13 alongside a Gmund border stub initialed 'A.K.'; Sabine files it undecoded inside her waxed leather satchel.",
       "target_payoff": "s05_ep-05",
-      "status": "scheduled_in_bible"
+      "status": "planted_verified"
     },
     "SEED_08": {
       "planted_in": "s02_ep-06",
@@ -839,23 +1453,23 @@
     "SEED_09": {
       "planted_in": "s02_ep-04",
       "name": "Arthur Caldwell's Clove Apothecary Receipt (Telex Prefix CH-809-ZRH-77)",
-      "description": "After a tense Bahnhofstrasse standoff, Arthur Caldwell drops a torn apothecary receipt for clove lozenges on whose reverse is penciled an off-books Swiss telex routing code: CH-809-ZRH-77.",
+      "description": "Planted in s02_ep-04: During the Friday, Nov 9 rain standoff under Zurich's Opera House Arcade, Arthur Caldwell drops a torn Apotheke zum Lindenhof Bahnhofstrasse clove-lozenge receipt (08.11.84) with his off-books Swiss telex routing code 'CH-809-ZRH-77' penciled on the reverse; Callum snatches it off the wet flagstones and Sabine logs and files it inside her waxed satchel.",
       "target_payoff": "s06_ep-04",
-      "status": "scheduled_in_bible"
+      "status": "planted_verified"
     },
     "SEED_10": {
       "planted_in": "s01_ep-02",
       "name": "Heinrich Vetter's Left-Hand Wedding Ring Slip",
-      "description": "At the June 22 terrace breakfast, Sabine sees 'Heinrich Vetter' wearing his plain gold wedding band on his LEFT ring finger before quietly sliding it onto his RIGHT hand (German custom), and logs the slip in her register.",
+      "description": "Planted in s01_ep-02: At June 22 terrace breakfast, Sabine catches Proxy S-07 wearing his gold wedding band on his LEFT ring finger before shifting it to his RIGHT hand, photographs it on SX-70 film, and logs the slip in her register.",
       "target_payoff": "s04_ep-09",
-      "status": "scheduled_in_bible"
+      "status": "planted_verified"
     },
     "SEED_11": {
       "planted_in": "s01_ep-08",
       "name": "Lucia's Sedated Silesian Lullaby (D-Minor Variant)",
-      "description": "While docked at a Cistern bench in partial sleep mode, Lucia Valenti hums four bars of a Polish Silesian lullaby in D minor that she cannot identify when awakened.",
+      "description": "Planted in s01_ep-08: While docked on Bench #1 in partial sleep mode Friday night July 27, Lucia Valenti involuntarily hums four bars of a Polish Silesian lullaby in D minor (captured on Mireille's Nagra diagnostic reel) that she cannot identify when awakened, planting a deep seed of doubt in Mireille Kaczmarek about S-09's template donor.",
       "target_payoff": "s05_ep-09",
-      "status": "scheduled_in_bible"
+      "status": "planted_verified"
     },
     "SEED_12": {
       "planted_in": "s02_ep-08",
@@ -867,23 +1481,23 @@
     "SEED_13": {
       "planted_in": "s02_ep-01",
       "name": "Evelyn Vance's Dented Dunhill Engraving ('14.09.79 - MG')",
-      "description": "In Zurich snow outside the Limmatquai bridge, Evelyn Vance drops her silver Dunhill lighter; when Callum hands it back, he glimpses '14.09.79 - MG' micro-engraved inside the flint chamber.",
+      "description": "Planted in s02_ep-01: In freezing Zurich sleet on the Limmatquai bridge (Munsterbrucke) Oct 16, Evelyn Vance drops her dented silver Dunhill lighter; Callum scoops it up, reads '14.09.79 - MG' micro-engraved inside the brass flint chamber, returns it to a stunned Evelyn, escapes via VBZ Tram #4, and sketches the chamber and '14.09.79 - MG' into Sabine's black pocket register.",
       "target_payoff": "s06_ep-09",
-      "status": "scheduled_in_bible"
+      "status": "planted_verified"
     },
     "SEED_14": {
       "planted_in": "s01_ep-10",
       "name": "Cistern Valve #7 Brass Plaque ('SKODA-HYDRAULIK PRAHA 1978')",
-      "description": "As saltwater floods Sub-Level C during the S1 finale escape, Sabine pries the brass serial plate off Valve #7 stamped 'SKODA-HYDRAULIK PRAHA 1978'.",
+      "description": "Planted in s01_ep-10: As saltwater floods Sub-Level C during the Aug 10 finale escape, Sabine pries the brass serial plate off roaring Sea-Cock Valve #7 stamped 'SKODA-HYDRAULIK PRAHA 1978' and smuggles it to Nice.",
       "target_payoff": "s05_ep-06",
-      "status": "scheduled_in_bible"
+      "status": "planted_verified"
     },
     "SEED_15": {
       "planted_in": "s01_ep-09",
       "name": "Nadine Roussel's Undeveloped Ilford HP5 Roll (Frame #36 UV Shot)",
-      "description": "Through a borrowed Wratten #18A UV filter across the Villa Solstice pool at dusk, Nadine snaps Frame #36 capturing Claudia von Berg, Arthur Caldwell, and General Dvorak conferring behind the cypress hedge, then mails the undeveloped canister to her Paris bank safe-deposit box.",
+      "description": "Planted in s01_ep-09: From the east pergola roof at dusk Saturday August 4, Nadine shoots Frame #36 of Ilford HP5 through her Kodak Wratten #18A UV-pass filter capturing Claudia von Berg, Arthur Caldwell, General Dvorak, and a UV-glowing Proxy bodyguard behind the cypress hedge, then mails the lead-shielded undeveloped canister by registered Bastia post (06-08-84) to Credit Lyonnais Safe-Deposit Box 204, Paris.",
       "target_payoff": "s06_ep-10",
-      "status": "scheduled_in_bible"
+      "status": "planted_verified"
     }
   },
   "resolved_promises": [],
@@ -901,5 +1515,13 @@
     "R11: Lucia Valenti (S-09) Write-Protect Memory Fault - Lucia retains unbroken episodic memory from November 9, 1983 onward plus involuntary emotional/melodic bleed-through from her template donor (Emilia Kaczmarek), while simulating obedience during calibration so Mireille initially assumes the wipe succeeded.",
     "R12: Exact Gregorian Calendar, Leap Years (1984 and 1988), and European DST - Date-windows on wristwatches, newspaper mastheads, railway tickets, and diplomatic customs stamps must match exact weekdays and leap-day validity."
   ],
-  "season_compactions": []
+  "season_compactions": [
+    {
+      "season": 1,
+      "sealed_at": "2026-12-03T12:19:29.196670+00:00",
+      "words_in_season": 90083,
+      "open_promises_count": 15,
+      "entities_count": 23
+    }
+  ]
 }
