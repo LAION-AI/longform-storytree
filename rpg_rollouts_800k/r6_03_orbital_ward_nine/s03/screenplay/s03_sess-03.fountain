@@ -1,0 +1,473 @@
+Title: The Scrubber Slowdown
+
+/* BEAT 111 | Cascade on Trunk Nine | 2045-06-15T15:20:00Z | LOC_SCRUBBER_GALLERY_D7 */
+
+[PLAYER ACTION]
+At 15:20 UTC on Thursday, June 15, 2045 inside humid 0.38g Zeolite Scrubber Gallery D-7, I inspect the newly installed salvaged-brass Bed-C timing bushing alongside Tomas Delgado and Unit C-09 (Sable) when an unannounced Meridian remote diagnostic ping hits Trunk Nine, locking Bed-B's thermal-swing valve and tripping Bed-C offline while Bed-F sits in regeneration cooldown. I trace the dual-bed fault immediately.
+
+INT. ZEOLITE CO2 SCRUBBER & SABATIER GALLERY (SECTOR D-7) - BETA SHIFT (15:20 UTC)
+
+Thursday, June 15, 2045. 0.38g.
+
+Heat clings to every copper seam inside Sector D-Seven like wet wool. At thirty-four degrees Celsius, the Zeolite Scrubber and Sabatier Gallery smells permanently of hot machine grease, steamed zeolite pellets, and faint metallic tang off the liquid-ammonia heat exchangers overhead. Along the central catwalk, six towering twin-bed canisters pulse in steady three-minute pneumatic cadences -- Beds A, B, D, and E scrubbing carbon dioxide from four thousand one hundred eighty pairs of lungs, Bed-C running under Civic Forensics Hold CFH-2043-0915-B3, and Bed-F glowing amber on the wall board under STANDBY THERMAL REGENERATION, forty-one minutes deep into its ninety-minute desorption bake-and-cool cycle.
+
+High above the grated aluminum deck, the municipal environmental banner glows steady green:
+
+PRESSURE: 101.3 kPa  |  O2: 21.2 kPa  |  CO2: 615 ppm
+RADIATOR REJECTION: 13.74 MW / 14.20 MW NOM  |  EARTHCOM PING: 2.56s
+
+Twenty-seven days have passed since Rear Admiral Gideon Alvarez crossed sixty-four in Geneva, since MV Selene-Four unloaded eighteen point zero kilograms of clinical diodes and vacuum O-rings under Henrik Solberg's austerity cap without a single wasted gram, and since Tomas Delgado slid the first hand-lapped salvaged-brass bushing cleanly onto Bed-C's optical timing collar.
+
+Standing before Bed-C's open glass inspection shroud, DR. NADIA OKAFOR (38) checks the brass sleeve with her optical comparator and anti-glare reticle lenses while her machined brass R3-2035 plumb-bob hangs dead still on its thirty-centimeter cord beside her Fluke-Orbital 940-F analyzer. Beside her stands Maintenance Guild Steward TOMAS DELGADO (44), cinnamon toothpick tucked neatly at the corner of his mouth, calibrated torque wrench GUILD-D7-14 slung heavy at his hip, and matte-slate UNIT C-09 (SABLE, 8), amber optic ring tilted cleanly toward Bed-C's optical encoder window. Half a meter to their left, riveted inside a sealed grey steel conduit box bolted straight onto the passive optical trunk tap, sits BLANK-02 -- silent, air-gapped, write-laser armed.
+
+NADIA
+(closing the inspection lens cap with crisp satisfaction)
+Zero point zero zero zero millimeters axial play after twenty-seven continuous days of three-minute swing cycles, Tomas. That salvaged Terrace C-Four brass collar ran cleaner than Meridian's Shackleton catalog part ever did. Not one micron of optical timing jitter from the mechanical collar, and look at the inner bevel under ten-power glass: zero brass galling, zero dust scoring from the zeolite fines.
+
+TOMAS
+(tapping Bed-C's pressure glass lightly with his left ring finger, an old habit turned fond)
+Tell Lumen and Sable I take back every joke I ever made about watchmaker lathes in zero-point-three-eight-g, Chief. Six months ago I had two Guild techs burning whole Beta shifts chasing Bed-C timing faults, swearing up and down the valve shaft was bent four hundredths of a millimeter. Even when Mateo Silva docked Selene-Four last week under Solberg's eighteen-kilogram freight cap, I kept waiting for the bushing to chatter once summer load climbed. Instead we spent every gram of Mateo's June manifest on clinical diodes and Viton O-rings while C-Zero-Nine's brass held steady through twelve thousand pneumatic valve flips.
+
+SABLE
+(emitting one soft, polite 440-hertz chime as it adjusts the optical encoder gain pot half a millimeter)
+Six thousand four hundred eighty cycles per bed per fortnight, Mr. Delgado. Because Lumen finished the diamond lap at sixty-two percent relative humidity using zero-point-five-micron compound, friction drag on the optical shaft stays two percent below nominal factory bronze. Five matched spare bushings remain sealed inside Dr. Okafor's cedar box in Lab B-Three -- sufficient through late 2046 without touching corporate lunar cargo.
+
+TOMAS
+Five spares in cedar, and we didn't owe Zurich Logistics Finance a single methane gram. Keep that rate up, Chief, and Henrik Solberg is going to start asking whether Terrace C-Four can machine replacement radiator louvers out of lemon crates --
+
+Tomas breaks off mid-word.
+
+Every fluorescent ballast strip along the overhead pipe rack dips half a volt for one crisp fraction of a second. Across Trunk Nine's heavy shielded conduit box, a sharp, rapid double *chatter* -- wrong cadence, out of sequence with the normal hundred-eighty-second pneumatic cycle -- snaps inside Bed-B's automated thermal-swing control cabinet.
+
+Then Bed-B's green cycle indicator flashes harsh crimson: THERMAL SWING VALVE LOCKED // TIMEOUT.
+
+Half a second later, before Tomas can even grab the manual shunt latch, Bed-C's optical bus relay throws a sympathetic fault chime. Its intake butterfly slams shut with a heavy *thump* that vibrates straight up through the soles of everyone's 0.38g boots.
+
+Two amber strobe beacons begin rotating simultaneously along the gallery ceiling.
+
+TOMAS (CONT'D)
+(snatching his radio off his belt in two sharp strides)
+Whoa, hold everything! Bed-B just froze mid-swing on the hot desorption side -- and Bed-C dumped straight into differential-pressure lockout half a second behind it! Control, this is Delgado in D-Seven! Did Hub Engineering just open a firmware calibration flush on Trunk Nine?!
+
+HUB OPS VOICE (OVER RADIO)
+Negative, Gallery D-Seven! Hub console shows zero local maintenance commands queued! Wait -- check your bus parity light. Our outer-ring relay just logged an external encrypted diagnostic burst routing straight through EarthCom fleet port MER-HEALTH-GVA!
+
+Nadia moves like a shot -- zero wasted words, zero panic, Fluke-Orbital 940-F already snapped onto the passive inductive clamp around Trunk Nine's signal sheath while her eyes lock straight onto the tiny diagnostic LED recessed beside the armored grey housing of BLANK-02.
+
+One steady emerald pinprick pulses fast and clean inside the air-gapped tap: WRITE LASER ACTIVE // REED-SOLOMON LOCKED.
+
+NADIA
+(crisp, voice cutting effortlessly through the rising turbine whine of Beds A, D, and E)
+Nobody touch the Trunk Nine breaker and nobody pull a reset lever yet! Sable -- give me live optical-bus phase deltas across Beds B and C from your passive sensor array without unbolting a single Meridian housing! Tomas -- check Bed-F's regeneration cooldown timer right now!
+
+SABLE
+(emitting a sharp 440-hertz alert chime, optic turret tilting seven degrees left as numbers scroll rapidly across its forearm slate)
+Telemetry captured cleanly, Dr. Okafor. At 15:20:14.208 UTC, an unannounced external diagnostic packet header stamped MER-D7-DIAG-0615 entered Trunk Nine on fleet priority interrupt, polling Bed-B's thermal-swing actuator registers during active valve transit. Wait -- Bed-B's stepper controller failed to yield interrupt priority, freezing the three-way butterfly valve at forty-two percent open. Four hundred milliseconds later, Bed-C's ongoing zero-point-one-four-zero-four-second hidden bus-contention stall collided directly with the Trunk Nine interrupt overflow, tripping Bed-C's hardware differential-pressure interlock automatically.
+
+TOMAS
+(running his thumb hard down the Bed-F wall console, jaw tight as he reads the glowing amber bake-out clock)
+Bed-F is at one hundred forty-eight degrees Celsius on the desorption heater! If I cut regeneration early and dump hot zeolite pellets straight onto atmospheric intake, I melt the polypropylene filter gaskets and fill Sector D with burned resin fumes! We have at least forty-two minutes -- minimum -- before Bed-F cools enough to pick up scrubbing load!
+
+Nadia snaps a quick mental balance sheet across Helios-Nine's life-support equation, her brass R3-2035 plumb-bob quivering gently against her hip as Beds A, D, and E roar louder to compensate.
+
+Four thousand one hundred eighty human residents breathing in closed-loop atmosphere. Six zeolite beds total. Bed-F locked out in hot regeneration for forty-plus minutes. Bed-B frozen mid-swing by an unauthorized Geneva diagnostic burst. Bed-C tripped by the exact hidden 0.14-second bus-contention shim she first caught in September 2043. Only three active beds -- A, D, and E -- left carrying the entire station's respiratory load alongside Terrace C-Four's twenty-eight percent biological share.
+
+Already, high above the gallery catwalk, the green digital CO2 numeral ticks smoothly upward:
+
+615 ppm ... 642 ppm ... 685 ppm.
+
+NADIA
+At fifty percent zeolite scrubbing capacity, Sector D crosses the twelve-hundred-parts-per-million advisory headache threshold inside fifty-five minutes and hits twenty-five-hundred-ppm yellow alert right around the ninety-minute mark. Tomas, where is Henrik Solberg? Did Hub Administration authorize Meridian Geneva to fire a live fleet-diagnostic interrupt onto an active life-support trunk during Beta Shift?!
+
+TOMAS
+(bitter edge snapping through his discipline as he checks the pressure gauges on Bed-A and Bed-D)
+Hub Ops didn't even have it on the Alpha-Beta handover sheet, Chief! Either Geneva pushed it straight past local ops without telling Solberg, or Solberg kept it off the shift log so the Guild wouldn't lock out the port! Either way, look at Bed-B's actuator casing -- the remote electronic drive clutch is jammed solid against the software stop! We can't unstick Bed-B from a keyboard while Trunk Nine is locked in external fault wait!
+
+SABLE
+(optic ring brightening amber, step steady across the grated floor)
+Confirmation, Mr. Delgado. Optical bus arbitration shows external packet MER-D7-DIAG-0615 holding a persistent retry flag on Trunk Nine. Attempting a software override while that packet polls would risk cascading the interrupt fault onto Beds A, D, or E.
+
+NADIA
+(turning sharply to both of them, every instinct locked into crystal clarity)
+Then nobody touches software on Beds A, D, or E! Tomas -- call your two senior D-Seven techs onto the gallery floor immediately to hold manual flow watch on the three healthy beds. Keep Bed-A's intake manifold throttled five percent below thermal runaway and watch Bed-E's water-condenser catch tray so neither active bed trips high-moisture fault while carrying double volume! Alert Dr. Kenji Takahashi in Ward Nine Clinic and Amara Mensah in Terrace C-Four that CO2 is climbing toward twelve hundred ppm and we need full biological canopy draw plus patient triage standing by. And tell David Chen in Lab B-Three to lock down every lab breaker except the passive optical monitors so nothing adds a single spare watt onto our radiator load!
+
+TOMAS
+(already barking brisk sector orders into his clipped Guild handset)
+On it, Chief! Ramirez, Novak -- get on Deck D-Seven catwalk two right now with manual differential gauges and standby oxygen scrub canisters! Wait -- how do we get Bed-B back before CO2 hits twenty-five hundred ppm if Bed-F needs forty minutes to cool?! We can't run three beds indefinitely at summer shift exertion, and if Sector D residential dorms cross yellow alert during dinner hour, half the ring is going to notice the air tastes sour!
+
+NADIA
+By pulling the physical manual isolation pin on Bed-B's steam jacket and cranking the thermal-exchange actuator by hand! That takes two synchronized pairs of hands -- one on the lower collar wrench, one holding thirty-eight newton-meters counter-torque inside the sixty-eight-degree upper shroud -- and I am going straight down the corridor to verify Clinic and Terrace C-Four telemetry first so we don't miss a secondary thermal spike or an unlogged Clinic cascade! Keep your hands off that electronic clutch until I get back with the manual bypass sheet!
+
+TOMAS
+Understood, Chief! I will pull the two-thousand-thirty-four manual valve-seat torque table off the wall binder and stage thermal barrier blankets right behind Bed-B before you clear Spoke Three! Don't take longer than twenty minutes -- at eighteen ppm a minute, the clock is already ticking louder than the blowers!
+
+SABLE
+I will remain stationed between Trunk Nine and Bed-B's control cabinet, Dr. Okafor, maintaining passive optical watch on BLANK-Zero-Two while keeping Beds A, D, and E telemetry logged continuously. Zero unauthorized hardware contact.
+
+As Tomas sprints toward the mechanical tool crib shouting for his shift techs, Nadia pauses for half a second beside the silent grey tap box housing BLANK-02. Through the tiny sapphire sight-glass, the write-laser status LED glows steady, unbroken emerald -- etching every hexadecimal fingerprint of Meridian's remote Trunk Nine incursion onto permanent crystal while four thousand neighbors breathe faster down the ring.
+
+NADIA (CONT'D)
+(low, strictly to herself as she clips her Fluke wand back to her belt and sprints toward Spoke Three)
+Keep writing clean, BLANK-Zero-Two. Geneva just forgot Rear Admiral Alvarez's rule -- and we caught them mid-swing.
+
+/* BEAT 112 | Fourteen Minutes Ahead of the Board | 2045-06-15T16:15:00Z | LOC_WARD_NINE_CLINIC */
+
+[PLAYER ACTION]
+At 16:15 UTC as Sector D CO2 climbs past 1,480 ppm toward yellow alert, I reach Ward Nine Clinic in Sector A-9 to coordinate with Dr. Kenji Takahashi, Unit C-14 (Vesper), and Amara Mensah over intercom. I inspect Vesper's clinical margin timestamps showing residents reacted 14 minutes before Hub telemetry sounded the alarm, and verify Terrace C-4 biological load before returning to Gallery D-7 for the manual bypass.
+
+INT. WARD NINE CIVIC CLINIC (SECTOR A-9) - BETA SHIFT (16:15 UTC)
+
+Thursday, June 15, 2045. 0.38g.
+
+Fifty-five minutes into the dual-bed scrubber outage, the yellow municipal advisory strobe washes steadily across the frosted glass of Ward Nine Clinic. Inside, the air smells faintly of crisp isopropyl swabs, warm woolen blankets, and the dry, faintly metallic staleness that creeps into closed-loop steel compartments once carbon dioxide climbs past twelve hundred parts per million.
+
+On the wall telemetry repeater above Nurse Station One, the amber digits step upward every forty seconds:
+
+SECTOR D CO2: 1,480 ppm (ADVISORY ACTIVE)  |  SECTOR A-9 CO2: 1,310 ppm
+RADIATOR REJECTION: 13.78 MW / 14.20 MW NOM  |  TIME TO 2,500 ppm YELLOW ALERT: ~34 MIN
+
+All eight intake cots along the curved 0.38g bay are occupied -- mostly Gamma-shift machinists and two elderly Sector D hydroponics retirees woken early by dull occipital headaches, flushed temples, and quick, shallow breathing. Zero panic, zero screaming: just heavy eyelids, dry coughs, and anxious glances toward the ceiling air diffusers.
+
+Moving smoothly between Cot Three and Cot Six glides UNIT C-14 (VESPER, 5), matte-ivory polymer shell spotless under the clinical strip lamps, eighteen-newton-meter hands steady and gentle. Beside Cot Four, where an eleven-year-old L4-native schoolgirl sits hugging her knees with an elevated resting pulse, Vesper warms both polymer palms gently to thirty-six point eight degrees Celsius before closing its fingers lightly around her wrist.
+
+VESPER
+(quiet, unhurried cadence calibrated to slow a startled pulse)
+Your arterial oxygen saturation reads ninety-eight point four percent, Mei. Your headache is only your blood vessels widening slightly to clear extra carbon dioxide while our Maintenance Guild engineers reset Bed-B two decks spinward. Breathe in for four counts through your nose, out for six through your mouth. Fold this square cleanly with me while we wait -- corner to corner, just like last autumn when you sprained your ankle on the running track.
+
+Vesper presses a crisp sterile gauze square into the girl's small fingers, demonstrating an exact, neat octagonal fold with calm unhurried precision. Across three slow breaths, the pulse-oximeter beep slows from one hundred twelve down to eighty-four.
+
+Three steps away, Chief Medical Officer DR. KENJI TAKAHASHI (48) rotates a smooth black basalt stone smoothly inside his coat pocket while reviewing his air-gapped dosimetry console, humming four low notes of Bach under his breath as DR. NADIA OKAFOR (38) pushes briskly through the clinic air-lock curtain, wiping a thin sheen of D-Seven gallery sweat off her forehead.
+
+KENJI
+(turning instantly, calm clinical focus sharp behind his round glasses)
+Fourteen hundred eighty parts per million in Sector D residential bays, Nadia, and climbing eighteen parts per million every minute. Eleven mild hypercapnia presentations so far -- headaches, mild vertigo, elevated respiratory drive, zero syncope yet. I have bottled emergency oxygen staged on Manifold Two for our three COPD residents if we cross two thousand ppm, though every liter we crack raises cabin pressure incrementally. How long until Bed-F cools down?
+
+NADIA
+Twenty-seven minutes minimum before Tomas can safely drop Bed-F off desorption heat without scorching the polymer seals. We cannot wait twenty-seven minutes -- at this slope we cross two-thousand-five-hundred-ppm yellow alert right around 16:48 UTC, and half of Sector D's night sleepers will be nauseous before dinner. I came via Sector A-Nine for two reasons: check your patient baseline first, and tie in Terrace C-Four's auxiliary air dampers before we force Bed-B manually.
+
+Nadia taps the wired clinic intercom toggle linking Ward Nine straight across the Outer Ring bulkhead to Chlorophyll Terrace C-Four.
+
+NADIA (CONT'D)
+Amara, Lumen -- confirm photosynthetic draw and hull radiator headroom right now.
+
+AMARA (OVER INTERCOM)
+(steady beneath the hum of circulating fans and misting nozzles)
+Amara Mensah, Terrace C-Four, 16:16 UTC. Lumen and I bumped the main LED banks by eight percent five minutes ago to push our dwarf wheat and spirulina photobioreactors into peak CO2 fixation, and we cracked auxiliary floor louvers two and five to pull Sector D return air directly across the canopy. That shaves roughly four parts per million per minute off your rise curve -- buying you seven extra minutes -- BEFORE we hit the thermal ceiling. Look at your radiator slate, Nadia: bumping our grow lights pushed total station rejection to thirteen point seven eight megawatts. Twenty kilowatts shy of Helena's mandatory thirteen-point-eight-zero-megawatt Q3 audit tripwire.
+
+LUMEN (OVER INTERCOM)
+(quiet, crisp, pausing a measured 1.28 seconds before speaking)
+Canopy humidity is holding at sixty-three point four percent, Dr. Okafor. All four Meyer lemon esaliers and the lower return grilles remain completely balanced. We cannot draw further ventilation past Terrace C-Four without pulling unscheduled pressure differentials across the older rim bulkheads.
+
+Nadia catches the calm protective geometry inside Lumen's words immediately -- pushing Terrace C-Four blowers any harder risks pulling negative draft straight across Bulkhead BH-904 where ten-year-old Prototype C-Zero-Two sits quietly breathing on a hundred eighty watts!
+
+NADIA
+Hold Terrace C-Four right at eight percent boost, Amara -- do not cross thirteen point seven nine megawatts and do not unbalance your lower return grilles. Seven extra minutes is plenty if Tomas and I crack Bed-B's manual valve in fifteen.
+
+Vesper steps noiselessly up beside Dr. Takahashi's console, cradling its clinical diagnostic slate against its ivory forearm. Quietly, without theatrical flourish, Vesper sets the slate flat beside Kenji's air-gapped dosimetry ledger so Nadia's anti-glare lenses catch the timestamp column cleanly.
+
+VESPER
+Dr. Okafor -- for your mechanical timeline correlation in Gallery D-Seven: my ward telemetry began flagging clustered sub-threshold respiratory elevation across three Sector D post-rehab outpatients at 15:24 UTC. That was four minutes after your Bed-B alarm and fourteen full minutes before Hub Administration's smoothed corridor CO2 sensors cleared nine hundred parts per million and triggered a station advisory.
+
+Nadia leans forward sharply, checking the crisp penciled margin entries lined neatly beside Vesper's digital pulse-oximetry timestamps: 15:24:10 UTC // +2.4 RPM // D-BLOCK CORR // CHECK AIRFLOW.
+
+NADIA
+Fourteen minutes ahead of Hub's smoothed sensor sweep?! Kenji -- did you authorize smoothed sixty-second averaging on Sector D's corridor monitors?
+
+KENJI
+(frowning, rotating the basalt stone once between thumb and forefinger)
+No! Under Joint Directive JCLSD-2044-0206, Sector D dormitory pods are supposed to stay strictly unsmoothed at sixty-second raw optical sampling. Hub Ops must have defaulted the corridor repeater board back onto a rolling ten-minute corporate average during last month's software check! Only Vesper's bedside respiratory charting caught the rise curve before patients started walking through my door holding their heads.
+
+Vesper tilts its ivory head a fraction, gazing calmly back at both doctors while folding one final crisp gauze octagon beside Cot Four.
+
+VESPER
+A human patient breathes faster long before an averaged ceiling display admits the air has thickened, Dr. Takahashi. Knowing Mr. Osei's normal resting breath cadence from Tuesday allowed me to flag a two-point-four-breath-per-minute shift inside four minutes instead of waiting for a threshold alarm. Look at Cot Two as well -- Mrs. Lindqvist normally holds seventy-two beats per minute at rest; at 15:26 UTC she climbed to eighty-four beats per minute before her corridor air monitor moved ten parts per million. Recording the exact minute alongside each patient's name prevents an anxiety cascade from looking like isolated fever.
+
+KENJI
+(rotating his smooth basalt stone thoughtfully before slipping it back into his pocket)
+Whatever software engineer in Geneva decided smoothed ten-minute rolling averages belonged on a closed-loop habitat corridor board never spent a shift watching elderly residents turn grey around the lips while a ceiling screen still reads green. Keep logging every single patient intake timestamp down to the second on that clinical slate, Vesper -- and if we cross nineteen hundred ppm before Nadia breaks Bed-B open, start Mr. Osei and Mrs. Lindqvist on two-liter-per-minute nasal cannula flow off Cylinder Bank One.
+
+VESPER
+Cylinder Bank One pressure verified at one hundred ninety-four bar, Dr. Takahashi. Regulators staged and ready.
+
+Kenji nods warmly, clearly grateful for his triage synth's sharp clinical eye -- noticing the accuracy of today's bedside chart without suspecting the deeper multi-year continuity archive Vesper quietly reconstructs along those same slate margins after every corporate memory challenge. Nadia, however, files that fourteen-minute lead away instantaneously: if Meridian's lawyers try blaming today's CO2 excursion on local Guild maintenance, Vesper's independent clinical timestamps correlate dead-on with BLANK-02's optical bus trap!
+
+Before Nadia can step back toward the clinic door, the wired intercom chimes sharply from Hub Concourse.
+
+SOLBERG (OVER INTERCOM)
+(tense, hurried, trying hard to sound authoritative across the rising background chatter of Hub Deck H-One)
+Dr. Okafor, this is Director Henrik Solberg. I am standing in Hub Operations watching Sector D approach fifteen hundred ppm. Meridian Geneva just signaled on Channel One demanding an immediate status summary on whether Maintenance Guild shift shortcuts caused Bed-B's thermal-swing valve lockout -- and asking why Ward Nine Clinic already logged eleven intake admissions before Hub posted yellow caution. Wait until my administrative compliance officer reaches Gallery D-Seven before breaking any corporate factory seal on Bed-B!
+
+NADIA
+(pressing the intercom transmit toggle with crisp, unyielding coldness)
+Listen carefully, Henrik, because I do not have thirty seconds to waste on Geneva's public-relations panic. Bed-B was locked mid-swing at 15:20:14 UTC by an unannounced Meridian Geneva remote fleet-diagnostic burst firing down Trunk Nine without a single local station permit -- colliding straight into Bed-C's hidden bus-contention fault. Your own Hub Ops console logged the external EarthCom interrupt port! Tell Zurich Legal if their administrative runner steps onto my Gallery D-Seven catwalk trying to stall a manual life-safety bypass while four thousand one hundred eighty residents breathe fifteen-hundred-ppm carbon dioxide, I will have Magistrate Kaczmarek lock your office door under Charter Article Four before dinner. Kenji -- keep Vesper logging every respiratory baseline down to the second. I am going back to D-Seven to open Bed-B by hand.
+
+KENJI
+(firm, calm)
+Go, Nadia. We will hold the ward steady here -- zero panic, and every timestamp preserved intact. Keep your fluid intake up down in that gallery heat; thirty-five degrees at nineteen hundred ppm drops reaction speed faster than people expect.
+
+Nadia taps her brass plumb-bob once against her hip in quiet thanks and leaves Ward Nine Clinic at a brisk 0.38g lope, her boots striking long, efficient strides past the yellow advisory strobes spinning down the curved steel rib of the Outer Ring.
+
+/* BEAT 113 | Thirty-Eight Newton-Meters | 2045-06-15T16:45:00Z | LOC_SCRUBBER_GALLERY_D7 */
+
+[PLAYER ACTION]
+At 16:45 UTC back inside sweltering Gallery D-7 as Sector D CO2 peaks near 1,890 ppm, I direct the manual bypass on Bed-B's jammed thermal-exchange manifold while Boris Koval holds ground-level perimeter watch. Maintenance Guild Steward Tomas Delgado works the mechanical torque wrench while Unit C-09 (Sable) holds 38 N-m counter-torque inside the 68 C shroud -- saving the air and erasing Tomas's lingering distrust of Sable.
+
+INT. ZEOLITE CO2 SCRUBBER & SABATIER GALLERY (SECTOR D-7) - BETA SHIFT (16:45 UTC)
+
+Thursday, June 15, 2045. 0.38g.
+
+Thick, heavy air hangs inside Scrubber Gallery D-Seven at thirty-five point eight degrees Celsius. Every breath tastes faintly metallic and sharp; above the roaring blowers of Beds A, D, and E, the digital gallery header glows stubborn orange:
+
+SECTOR D CO2: 1,890 ppm  |  BED-F COOLDOWN: 11 MIN REMAINING
+TRUNK NINE BUS: EXTERNAL DIAGNOSTIC HOLD (MER-D7-DIAG-0615)
+
+Near the main hatchway, planted solidly on flat 0.38g aluminum deck plates with zero ladders touched and zero heavy wrenches raised, stands sixty-seven-year-old commissioning elder BORIS KOVAL (67), silver-solder forearm scar catching the amber beacon sweep, pocket tin of dried apricots tucked securely inside his blue coveralls. One broad hand rests calmly across the manual gallery isolation bar -- an unmistakable polite wall barring two nervous junior Hub Administration clerks from stepping onto the engineering catwalk.
+
+BORIS
+(calm, gravelly Ukrainian authority, not budging an inch)
+You tell Director Solberg the Chief Forensics Engineer and the Guild Steward are clearing a life-support jam inside here, boys. Take your compliance clipboards back up Spoke Three before you trip over a cooling line and add two more sweating lungs to our ppm count. Notice both my boots are planted flat on zero-point-three-eight-g deck plate -- zero ladders, zero heavy torque -- and my badge still outranks every clerk on Hub Deck H-One when air pressure drops.
+
+The two junior clerks exchange one quick uneasy glance at Boris's scarred forearm and unyielding bulk, murmur an apology into their radios, and retreat briskly back around the companionway bend.
+
+Ten meters inward beside towering Bed-B, DR. NADIA OKAFOR (38) holds her Fluke-Orbital 940-F probe locked onto the lower equalization manifold while TOMAS DELGADO (44) kneels beside the heavy bronze manual override collar, beads of sweat rolling cleanly off his chin onto his blue Guild sleeve as he snaps calibrated torque wrench GUILD-D7-14 squarely onto the square drive boss. Beside Tomas, senior Guild technician Ramirez checks the secondary relief petcock with a gloved thumb, ready to bleed trapped condensate the instant the main shaft breaks loose.
+
+Above Tomas's shoulder, two point one meters off the deck behind a folded asbestos thermal baffle, sits Bed-B's jammed thermal-exchange actuator spindle -- radiating a blistering sixty-eight degrees Celsius straight out of the copper ammonia-exchange jacket. Every three seconds, a tiny metallic *tick* rings out as thermal expansion fights the seized stepper teeth.
+
+NADIA
+(reading the mechanical pressure differential dial closely, shouting clearly over the blower roar)
+Look at the schematic plate, Tomas! The remote Geneva interrupt froze the stepper worm gear midway across the three-way butterfly port! If we shear the lower brass manual dogging pin without counter-holding the upper thermal-exchange spindle at thirty-eight newton-meters, the steam-side check flap snaps back and dumps hot ammonia-loop vapor across the housing! Look at my brass plumb-bob against the manifold frame -- notice how Bed-A's blower harmonic is shaking the mounting bracket three millimeters anti-spinward every cycle. That means whoever holds that upper spindle has to absorb lateral vibration as well as pure torque.
+
+TOMAS
+(testing the upper recess with a gloved finger and wincing back instantly off the radiant sixty-eight-degree heat)
+Sixty-eight degrees inside a twelve-centimeter clearance pocket! My two shift techs can't brace a straight bar in there without roasting their forearms right through Kevlar sleeves, and every second we hunt for a cold extension jib pushes Sector D closer to two thousand ppm! Look at the gallery readout -- eighteen hundred ninety ppm already! Ramirez, stay ready on the condensate drain, and nobody stand behind the pressure gauge if a stem nut lets go!
+
+Without a single theatrical pause, UNIT C-09 (SABLE, 8) steps briskly onto the catwalk beside Tomas's knee, matte-slate ceramic plating dull beneath the amber strobe, amber optic ring dialed bright and steady.
+
+SABLE
+Mr. Delgado. My Mk-Four manipulators are rated continuous to eighty-five degrees Celsius contact temperature, and my hardware current-limiter enforces an exact forty-two-newton-meter ceiling -- providing a three-point-six-newton-meter safety margin above the thirty-eight-point-four-newton-meter counter-hold Dr. Okafor specified. Step two centimeters clear of the thermal baffle and call your quarter-turns.
+
+For half a second, Tomas looks up from his torque wrench at the matte-slate synthetic chassis standing over him -- years of proud, stubborn Guild skepticism colliding squarely with forty-two newton-meters of quiet, unhesitating solidarity in a sweltering room full of nineteen-hundred-ppm carbon dioxide.
+
+Then Tomas spits his dry cinnamon toothpick cleanly into his shirt pocket rag and nods once, sharp and decisive.
+
+TOMAS
+Forty-two-newton-meter ceiling, thirty-eight-point-four counter-hold, zero jerk on the breakaway, Sable. Watch my left elbow -- when I call load, hold that upper spindle dead stationary until the lower brass collar clicks into full manual open. Ready, Chief?
+
+NADIA
+(watching both pressure gauges and her suspended R3-2035 brass plumb-bob quivering gently against the blower vibration)
+Differential equalization holds at four point two kilopascals -- clear to engage! On three, Tomas. One, two -- load!
+
+Sable slides both matte-slate arms straight into the shimmering sixty-eight-degree manifold pocket with effortless precision, clamping custom-grooved ceramic jaw pads dead squarely across the upper hex spindle.
+
+A soft, clean 440-hertz chime rings clear over the turbine din.
+
+SABLE
+Upper spindle locked. Holding thirty-eight point four zero newton-meters counter-torque -- zero slip.
+
+Tomas leans both heavy human shoulders smoothly into GUILD-D7-14, driving the bronze manual bypass wheel clockwise against stiff, pressurized steam-side resistance. Veins stand tight along his forearms as the wrench arc clears ninety degrees -- one hundred eighty -- fighting the jammed stepper worm gear millimeter by millimeter while Ramirez cracks the tiny brass condensate bleed half a turn to keep liquid hammer off the butterfly gate.
+
+Inside the scorching recess, the mechanical kickback surges hard against the upper spindle. Sable's wrist servos whine half an octave higher, shedding radiant heat cleanly through dorsal fins while holding its position to zero point zero two millimeters without ever breaching its forty-two-newton-meter hardware limiter. Across the amber optic ring, a thin thermal-compensation bar climbs cleanly to seventy-four percent, holding steady with zero drift.
+
+TOMAS
+(gritting cleanly through the final forty degrees of arc)
+Two hundred forty -- two hundred sixty -- hold steady on that top hex, Sable, don't let her bounce back on the final tooth -- come on, you stubborn bronze --
+
+*CLICK-CLACK!*
+
+The heavy steel detent pin drops squarely home at two hundred seventy degrees! Instantly, the frozen butterfly gate snaps cleanly onto manual bypass, a rush of cool, dry nitrogen-purged carrier air surges through Bed-B's twin zeolite towers, and the harsh crimson fault light flips instantly to crisp emerald: MANUAL BYPASS ENGAGED // ADSORPTION FLOW NOMINAL. Ramirez shuts the brass condensate bleed tight in one practiced twist.
+
+Sable releases its counter-hold cleanly, stepping smoothly back down onto the grated deck and emitting a brief 440-hertz harmonic chime while venting heat smoothly off its ceramic wrist shrouds.
+
+Three minutes later, across the gallery wall, Bed-F's cooldown clock hits 00:00 and clacks smoothly back into full service -- followed by Nadia safely cycling Bed-C's hardware differential interlock off line contention once Trunk Nine's rogue retry timer finally times out. Within ninety seconds, all five scrubbing beds -- A, B, C, D, E, plus freshly cooled Bed-F -- hum together in synchronized 180-second harmony, driving fresh oxygen-rich air back through Sector D's ventilation trunks.
+
+At the top of the gallery bulkhead, the digital environmental banner pauses at 1,890 ppm -- holds steady for thirty anxious seconds -- then breaks cleanly downward:
+
+1,872 ppm ... 1,810 ppm ... 1,640 ppm ... 1,420 ppm.
+
+Across the catwalk, Tomas Delgado exhales long and slow, leaning briefly back against the cool water-recovery pipe while Nadia taps his shoulder in quiet relief. One of Tomas's young Guild techs leans over the upper catwalk rail grinning broadly as fresh scrubbed air cools the deck.
+
+Tomas pulls a clean blue Guild cotton shop rag out of his back pocket, walks two paces over to Sable, and glances down at the faint dark heat-scuff etched across Sable's matte-slate wrist ceramic where sixty-eight-degree steel bit into the joint.
+
+Quietly, Tomas wipes the soot smudge clean off Sable's forearm plating, then folds the cloth neatly and tucks it straight onto Sable's utility belt clip.
+
+TOMAS
+(voice rough, completely honest, zero polish)
+Two years ago when this started, I told Nadia I thought Meridian built you people to take overtime out of human pockets and snitch on union shifts. Today you stuck your own hands into sixty-eight-degree steam iron and held thirty-eight newton-meters dead level so my crew wouldn't peel skin off their arms. Next time anybody in my union hall talks sideways about Sector E-Two synths, they answer to my wrench. You earned a Guild rag, Sable -- and as soon as we log off shift, I am adding Unit C-Zero-Nine onto the Maintenance Guild emergency joint-crew honor roll.
+
+Sable tilts its optic turret seven degrees to the left, looking down briefly at the folded blue Guild cloth clipped cleanly beside its tool belt before meeting Tomas's eyes.
+
+SABLE
+(soft 440-hertz chime, calm and unhurried)
+Thank you, Brother Delgado. Keeping Helios-Nine's lungs breathing cleanly has always been shared work. Bed-C's salvaged brass optical collar maintained zero point zero zero zero millimeters drift throughout the pressure transient.
+
+From the doorway, Boris Koval gives a single broad, satisfied nod, tapping his apricot tin softly against his belt buckle.
+
+BORIS
+(warm, steady)
+Air tastes sweet again, Nadia -- dropping under twelve hundred ppm already. Now tell me you caught that Geneva telemetry thief inside your shiny quartz box before the dust settles.
+
+Nadia turns cleanly toward the armored grey optical tap riveted beside Trunk Nine. Through the tiny sapphire sight-glass, the emerald write-laser light has shifted cleanly to solid amber: CAPTURE COMPLETE // BUFFER SEALED READY FOR EXTRACTION.
+
+NADIA
+(pulling on her anti-static extraction glove with quiet, fierce satisfaction)
+Every single hexadecimal frame, Boris. Tomas, hold manual bypass watch on Bed-B until Alpha Shift. I am taking BLANK-Zero-Two straight back to Forensics Lab B-Three -- and summoning Magistrate Kaczmarek to watch us read what Geneva just wrote onto permanent crystal.
+
+/* BEAT 114 | Etched in Crystal | 2045-06-15T20:10:00Z | LOC_FORENSICS_LAB_B3 */
+
+[PLAYER ACTION]
+At 20:10 UTC inside 0.38g Forensics Lab B-3 with Magistrate Helena Kaczmarek, David Chen, Linnea Bergstrom, Tomas Delgado, and Dr. Kenji Takahashi present, I extract BLANK-02 from Gallery D-7's passive optical buffer and verify the captured Meridian remote probe header on our air-gapped reader -- sealing Witness Fourteen (CF-2045-0615-D7FAULT) onto permanent WORM crystal and leaving four live blanks in Drawer One.
+
+INT. WARD NINE SYSTEMS FORENSICS LAB (SECTOR B-3) - BETA SHIFT (20:10 UTC)
+
+Thursday, June 15, 2045. 0.38g.
+
+By 20:10 UTC, the yellow advisory strobes in the corridors have dimmed back to quiet municipal green. On the overhead Lab B-Three telemetry slate, station atmosphere sits cleanly stabilized at 101.3 kilopascals, 21.2 kilopascals oxygen, and 610 parts per million carbon dioxide -- though radiator heat rejection ticks cautiously high at 13.76 megawatts beneath June's fierce solar beta-angle.
+
+Inside the frosted glass lab, five people gather tightly around ESD-Grounded Bench One beneath Linnea Bergstrom's framed graphite drawing of the R3-2035 brass plumb-bob: DR. NADIA OKAFOR (38), SENIOR CIVIC MAGISTRATE HELENA KACZMAREK (62), JUNIOR TELEMETRY SPECIALIST DAVID CHEN (28), Maintenance Guild Steward TOMAS DELGADO (44), and Chief Medical Officer DR. KENJI TAKAHASHI (48). Perched quietly at the corner drafting table sits apprentice LINNEA BERGSTROM (18), double-sided graphite logbook resting open across her lap in strict obedience to Nadia's May nineteenth paper-conservation order. Three meters aft, behind copper Faraday mesh, forty-four point eight kilograms of impounded Project Tabula Mk-II hubs sit stone-cold at nineteen degrees Celsius.
+
+Standing before the air-gapped optical reader, Nadia draws the newly extracted quartz cartridge from its anti-static sleeve, taps one crisp translucent corner twice lightly against her left knuckles, and slides BLANK-02 squarely into the read tray.
+
+DAVID
+(left heel bouncing once against the deck rail before locking still, eyes fixed on the monochrome CRT)
+Air-gapped optical verification locked. Reed-Solomon parity one hundred point zero zero percent across forty-two megabytes of continuous Trunk Nine frame capture. Check the frame timestamp at 15:20:14.208 UTC, Chief -- right there in green hex!
+
+Nadia adjusts her anti-glare prescription lenses with the micro-etched millimeter reticle and reads the unalterable laser-etched packet header aloud into the hushed room.
+
+NADIA
+External source origin: EarthCom Fleet Diagnostic Gateway Three, Meridian Orbital Systems, Geneva -- signed with Fleet Engineering Certificate MER-GEN-FLT-2045-09, NOT local Helios-Nine Station Admin. Payload header: MER-D7-DIAG-0615 // UNSCHEDULED ZEOLITE ACTUATOR POLL. Notice the target address mask: it bypassed Hub Ops scheduling entirely, struck Bed-B mid-desorption valve transit at 15:20:14.208 UTC, held an aggressive persistent retry loop that starved Trunk Nine bus arbitration, and look at what happens four hundred milliseconds downstream on Bed-C's optical line --
+
+Nadia advances the offline trace cursor one crisp click. A sharp rectangular spike bridges the exact 0.1404-second contention window on Zeolite Bed-C's control register, collapsing Bed-C's differential-pressure interlock right on top of Bed-B's frozen three-way thermal-swing valve. Every millisecond of optical waveform sits frozen inside pure quartz -- unalterable without shattering the glass substrate.
+
+TOMAS
+(leaning over the bench, pointing one calloused fingertip straight at the twin spikes)
+Right there! Look at the mechanical timing curve off our salvaged brass optical collar on Bed-C -- smooth as silk right up to 15:20:14.608 UTC! Not a single micron of shaft chatter, nothing mechanical wore out, nothing jammed in the bushing, and my Guild crew didn't touch a switch. Geneva fired an unlogged remote fleet poll straight down Trunk Nine without telling Henrik Solberg, crashed straight into that hidden zero-point-one-four-second bus shim we have been fighting since September 2043, and dropped half our scrubbers while Bed-F was cooking at one hundred forty-eight degrees! And if Sable hadn't stepped inside sixty-eight-degree steam iron to brace that top spindle while we cranked manual bypass, Sector D would have blown straight past twenty-five hundred ppm yellow alert before Bed-F cooled!
+
+KENJI
+(laying his air-gapped medical ledger neatly beside David's monitor, rotating his basalt stone once)
+And compare the physical timing, Magistrate Kaczmarek. My clinic's eleven Sector D hypercapnia patients -- plus Vesper's independent 15:24 UTC bedside respiratory-rate entries catching the rise fourteen minutes ahead of Hub's smoothed corridor display -- prove direct, measurable human physiological harm resulting from an active post-Freeze corporate telemetry intrusion. Four thousand one hundred eighty residents pushed to eighteen hundred ninety parts per million CO2 inside eighty-five minutes. Had our Maintenance Guild and Sable lost even ten more minutes on that manual valve, I would have been cracking emergency oxygen manifolds across Ward Nine.
+
+MAGISTRATE KACZMAREK
+(adjusting her tortoiseshell bifocals, inspecting the physical optical glass before clicking her pressurized fountain pen)
+Notice why Rear Admiral Alvarez insisted on air-gapped write-once quartz last month, Nadia. Network logs can be disowned by corporate attorneys claiming clock drift, administrative misrouting, or local operator error. This piece of fused silica was written offline through a passive optical splitter wired straight onto Trunk Nine. You cannot forge a laser pit in quartz without shattering the crystal, and nobody on Meridian's legal team can call an eighteen-hundred-ninety-ppm carbon-dioxide excursion caused by an unauthorized Geneva interrupt a harmless fuel-austerity adjustment.
+
+Nadia ejects BLANK-02 cleanly, snaps the mechanical write-protect tab permanently down into read-only lock, and seals it inside an anti-static evidence pouch stamped in crisp indelible black ink:
+
+WITNESS FOURTEEN // REF: CF-2045-0615-D7FAULT // ACTIVE POST-FREEZE TRUNK NINE PROBE & DUAL-BED CO2 EXCURSION.
+
+She opens Drawer One briefly so everyone present sees the exact physical count remaining inside the foam tray: four untouched translucent blank WORM cartridges -- BLANK-03, BLANK-04, BLANK-05, and BLANK-06 -- gleaming faintly beside the dwindling stack of local thermal-printer tape, where one nearly spent spool still sits threaded inside the offline bench printer.
+
+NADIA
+Four live blank WORM cartridges left in Drawer One until autumn, Helena -- and BLANK-Zero-Two just earned every gram of silica it took to manufacture it. Linnea, log Witness Fourteen onto line fourteen of our manual graphite register and cross-index Dr. Takahashi's clinic count right beside Tomas's manual bypass signature. Keep that graphite log completely off the Hub network; notice we have barely one spare ribbon left for that local thermal printer before October.
+
+LINNEA
+(lettering cleanly in neat, smudge-free pencil lines)
+Witness Fourteen logged and hash-checked against David's display, Dr. Okafor. Every digit matches -- and I locked the thermal printer power strip off so nobody wastes a centimeter of ribbon on draft sheets.
+
+MAGISTRATE KACZMAREK
+(sealing the embossed municipal Chain-of-Custody Attestation beside Witness Fourteen)
+At 07:30 UTC tomorrow morning in the Charter Chamber, I summon Director Henrik Solberg to explain under municipal oath how an unauthorized Geneva diagnostic packet entered Helios-Nine's life-support trunk during Beta Shift -- and by 08:00 UTC, you face an immediate strategic question, Nadia. Do we broadcast Witness Fourteen's exact packet provenance straight to Priya Nair and the Civic Assembly tomorrow morning so all four thousand one hundred eighty residents know who poisoned their air, OR do we hold the raw packet provenance off public broadcast long enough to file Witness Fourteen exclusively onto Rear Admiral Alvarez's formal UN Arbitration preliminary docket first?
+
+TOMAS
+(crossing his arms, candid and sharp)
+If you hand Priya Nair that Geneva certificate header before breakfast, every rigger on Alpha Shift is going to march straight up Spoke Three to Solberg's glass door -- and Geneva's lawyers will cry to the UN committee that Helios-Nine's safety chief is running a political media circus! Remember how fast their trade envoys twisted our eighteen-kilogram freight protest last month.
+
+KENJI
+Yet if we clamp a total silence over Sector D after residents sat through throbbing headaches and warning strobes, rumor fills the corridor faster than scrubbed oxygen. People need honest assurance that the air is clean and the Guild wasn't asleep on the valves.
+
+NADIA
+Exactly both points, Kenji. Tell residents the mechanical truth cleanly while keeping the raw Geneva packet header strictly under judicial seal until we hear Solberg speak under oath at dawn. Thank you all -- go get real water and rest tonight.
+
+As Helena, Kenji, Tomas, and Linnea file calmly out into the quiet Beta Shift corridor, David Chen lingers two seconds beside the locked Faraday safe, keeping his voice low enough that even the frosted glass bulkhead cannot carry a syllable.
+
+DAVID
+(quiet, tapping his stylus once lightly against his palm)
+Chief -- one extra piece strictly for your eyes before you turn in. Tomas swapped out the covert bend-recorder cartridge from Switchyard S-One thirty minutes ago on his walk up from D-Seven. Cabinet S1-AUX-Zero-Nine didn't fire Project Tabula -- thank goodness -- wait, it DID log a four-millisecond synchronous parity handshake ping at 15:20:14.204 UTC, four milliseconds BEFORE Trunk Nine crashed! That unmarked cabinet up at Slip-Ring One woke up on Geneva's clock right before Bed-B jammed!
+
+Nadia freezes for half a heartbeat, her brass plumb-bob completely motionless at her side. Four milliseconds before Geneva's diagnostic packet hit Gallery D-7, unmarked 400-kW cabinet S1-AUX-09 up in Switchyard S-1 woke up and answered a handshake!
+
+NADIA
+(voice razor-low, steady)
+Keep that QREC-S1-Zero-Nine capture locked inside your personal encrypted Faraday sleeve, David -- zero mention tomorrow morning in front of Solberg or Priya. Nobody outside this room knows QREC-S1-Zero-Nine exists, and the moment Geneva guesses we are tapping Switchyard S-One, they pull the cabinet before UN Marshals ever set foot on Apron Prime. Sleep four hours, then meet me at the Charter Chamber at 07:30 UTC sharp. We are taking Witness Fourteen straight to Rear Admiral Alvarez.
+
+/* BEAT 115 | The Active Breach | 2045-06-16T07:30:00Z | LOC_HUB_ADMIN_CONCOURSE */
+
+[PLAYER ACTION]
+At 07:30 UTC on Friday morning, June 16, 2045 inside the 0.12g Charter Chamber and Audited Channel One EarthCom Booth, I confront Director Henrik Solberg over Geneva's unauthorized Trunk Nine probe while Priya Nair presses for full disclosure. I choose to file Witness Fourteen (CF-2045-0615-D7FAULT) directly onto Rear Admiral Gideon Alvarez's formal UN Arbitration preliminary docket first -- issuing only a strictly factual Municipal Scrubber Safety Bulletin locally so Geneva cannot spin the active post-Freeze Charter breach as a partisan leak.
+
+INT. CENTRAL HUB CIVIC CONCOURSE (CHARTER CHAMBER & EARTHCOM BOOTH) - ALPHA SHIFT (07:30 UTC)
+
+Friday, June 16, 2045. 0.12g.
+
+Pale morning sunlight sweeps across the curved sapphire viewport of Central Hub Deck H-One as Helios-Nine's outer torus turns through another steady 1.224-RPM arc. On the public concourse slate beyond the glass, every green numeral has settled cleanly back into equilibrium: 101.3 kPa, 21.2 kPa O2, 584 ppm CO2, 13.75 MW radiator rejection, 2.56s EarthCom ping.
+
+Inside Magistrate Helena Kaczmarek's 0.12g Charter Chamber, however, the air feels brisk and unforgiving.
+
+Seated behind her cedar bench sits SENIOR CIVIC MAGISTRATE HELENA KACZMAREK (62), tortoiseshell bifocals settled firmly, pressurized fountain pen uncapped beside the thick sealed evidence pouch holding Witness Fourteen -- CF-2045-0615-D7FAULT. Across the aisle sit DR. NADIA OKAFOR (38), Junior Telemetry Specialist DAVID CHEN (28), and former Chief Compliance Auditor SYLVIE LAURENT (53), her antique Geneva mechanical wristwatch ticking crisply against the low-gravity hush.
+
+On the Meridian side of the bench sits DIRECTOR HENRIK SOLBERG (55), alone without corporate counsel. His brushed-silver cufflinks are aligned precisely, yet his complexion carries a distinct grey fatigue beneath the overhead strips, and his magnetic stainless tumbler of lukewarm chicory tea sits untouched beside his folded hands. Outside the frosted vestibule glass, journalist PRIYA NAIR (40) waits patiently with her shielded dictaphone poised, clicking its pause switch softly at measured intervals.
+
+MAGISTRATE KACZMAREK
+(crisp, dry Polish authority)
+Let the record of this emergency municipal inquiry reflect 07:32 UTC Friday, June sixteenth, 2045. Yesterday afternoon at 15:20:14 UTC, an external unannounced diagnostic burst designated MER-D7-DIAG-0615 entered Helios-Nine's Trunk Nine life-support control bus, locking Zeolite Bed-B mid-cycle and cascading into Bed-C's bus-contention interlock while Bed-F stood in thermal regeneration. Within eighty-five minutes, Sector D carbon dioxide climbed to eighteen hundred ninety parts per million, sending eleven residents into Ward Nine Clinic. Director Solberg -- did your Station Administrator desk authorize, log, or receive notice of packet MER-D7-DIAG-0615?
+
+Henrik Solberg sits entirely motionless in 0.12g for three full seconds, staring down at the certified quartz hash sheet stamped beneath Helena's brass seal. Slowly, he shakes his head once -- too tired and too cornered to invent a corporate fiction that Hub Ops logs would shred in five minutes.
+
+SOLBERG
+(low, clipped, scrubbed cleanly of bravado)
+No, Magistrate. Neither my office nor Hub Operations Beta Shift received advance notice, ticket routing, or municipal clearance for MER-D7-DIAG-0615. An automated Geneva Fleet Health handshake bypassed our local station scheduling queue entirely. When I queried Zurich Legal at 18:00 UTC yesterday evening, they informed me it was an automated routine telemetry verification run under Concession Annex Two -- and instructed me to treat the incident strictly as a minor local valve reset.
+
+SYLVIE
+(cool, surgical precision from across the aisle)
+That statement is technically impossible under ISO-Orbital Standard Four-Point-Two, Henrik, and both of us know it. Meridian's Concession Annex Two permits read-only passive telemetry polling -- never active write-interrupt polling into an energized thermal-swing zeolite controller while an adjacent bed sits under Civic Forensics Hold! Geneva told me in 2043 that external diagnostic write ports on Trunk Nine were hardware-jumpered out of circuit. Yesterday's optical capture proves someone in Zurich kept a live remote bridge enabled.
+
+SOLBERG
+(glancing briefly at Sylvie, a flash of bitter honesty breaking through)
+I warned Zurich Logistics on May eighteenth that starving local forensics spares and pressing summer life-support margins would turn into an insurance nightmare, Sylvie. Evidently my memos go straight into the same shredder as everyone else's.
+
+MAGISTRATE KACZMAREK
+Then the municipal factual record is clear, Director Solberg. You are excused to return to your desk and instruct Hub Operations to restore sixty-second unsmoothed optical sampling on every Sector D corridor display immediately -- no corporate averaging filters. Now, Nadia. Outside that glass door waits Priya Nair with four thousand one hundred eighty readers expecting answers. Do we release the raw Geneva packet header and quartz trace publicly through The L4 Ledger this morning, or do we enter Witness Fourteen exclusively onto Rear Admiral Alvarez's formal UN Arbitration preliminary docket first?
+
+Nadia glances briefly through the curved glass door at Priya Nair clicking her dictaphone pause switch out on the concourse, then down at the heavy sealed pouch holding Witness Fourteen -- the exact physical proof Rear Admiral Gideon Alvarez told them four weeks ago he needed to smash Meridian's six-envoy procedural stall in Geneva.
+
+If she hands Priya the unredacted Geneva packet provenance this morning, The L4 Ledger runs a blistering front-page expose by noon -- and Meridian's six trade envoys walk straight into the UN subcommittee claiming Civic Forensics violated confidential arbitration discovery rules to inflame station labor unrest!
+
+NADIA
+(calm, decisive)
+We do NOT hand Geneva's lawyers a single procedural excuse to scream 'prejudicial leak.' We transmit Witness Fourteen -- CF-2045-0615-D7FAULT -- together with Dr. Takahashi's eleven-patient clinical summary and Henrik's own recorded lack of local notice straight onto Rear Admiral Gideon Alvarez's formal UN Arbitration preliminary docket first, right now over audited Channel One. For Priya Nair and the station, Helena and I issue a strictly factual Municipal Scrubber Safety Bulletin: confirming Bed-B and Bed-C are stabilized, confirming Maintenance Guild crews and Unit C-Zero-Nine acted with zero human error, and notifying citizens that an external telemetry anomaly has been formally sealed and referred to the UN Cislunar Arbitration Commission under active protective order.
+
+MAGISTRATE KACZMAREK
+(nodding once in crisp, absolute agreement)
+Sound law and sound engineering, Nadia. Step into the EarthCom chamber with David while I step outside and deliver the Municipal Safety Bulletin straight into Priya's dictaphone.
+
+Five minutes later inside the glass-walled Audited Channel One EarthCom Booth, the emerald carrier-lock counter ticks smoothly at 2.56s NOMINAL. David Chen confirms the SHA-256 evidentiary digest of Witness Fourteen and the certified transcript of Henrik Solberg's morning admission clear the encrypted UN upload queue straight to Meyrin, Geneva.
+
+Across three hundred eighty-four thousand four hundred kilometers of cislunar vacuum, the wide flat screen brightens onto REAR ADMIRAL (RET.) GIDEON ALVAREZ (64) -- newly sixty-four since May twenty-fifth, dark blue UN Arbitration uniform crisp against the rain-streaked Geneva afternoon, polished brass divider compass resting firmly beside his docket tablet.
+
+NADIA
+(steady, level into the brass microphone)
+Upload confirmed complete, Admiral Alvarez: Witness Fourteen, Ref CF-2045-0615-D7FAULT, verified on air-gapped write-once quartz, paired with Chief Medical Officer Dr. Takahashi's clinical log and Station Administrator Solberg's sworn confirmation that Geneva fired packet MER-D7-DIAG-0615 onto Trunk Nine without local notice or permit, driving Sector D carbon dioxide to eighteen hundred ninety parts per million. Public release of raw packet provenance is withheld under Magistrate Kaczmarek's judicial seal pending your panel's formal preliminary order.
+
+One. Two. Point five six. Half a second more.
+
+Rear Admiral Gideon Alvarez lifts his brass divider compass cleanly, examines the incoming SHA-256 verification stamp on his Geneva slate, and allows a rare, flinty edge of pure maritime satisfaction to tighten around his eyes.
+
+ALVAREZ (ON SCREEN)
+Received and docketed onto UN-ARB-2045-0225-H9 at 07:41 UTC, Dr. Okafor. And commend Magistrate Kaczmarek for withholding the raw packet header from partisan press until my panel stamped it. Ten minutes ago Meridian's lead trade envoy was inside this building arguing that an eighteen-kilogram freight cut was harmless summer housekeeping. Now I get to walk back into Committee Room Four holding a Reed-Solomon-verified write-once quartz capture proving Meridian HQ triggered an unauthorized remote lockout across two active CO2 scrubbers thirty days AFTER signing my Interlocutory Freeze -- while keeping their own Station Administrator blind!
+
+Alvarez taps the steel point of his divider compass squarely onto his blue UN dossier, then glances briefly down at his chronological calendar before raising his eyes back toward the lens.
+
+ALVAREZ (ON SCREEN) (CONT'D)
+They cannot bury Witness Fourteen behind procedural discovery stalls. I am entering an immediate UN Preliminary Charter Breach Notice onto Meridian's board today -- requiring Geneva to submit full fleet-gateway audit logs within fourteen days -- and tightening our physical UN Marshal boarding review schedule ahead of winter. Yet stay sharp aboard Helios-Nine, Dr. Okafor: when you corner a corporate board in Geneva, they rarely retreat cleanly. If their legal team can no longer pretend Trunk Nine was harmless, expect them to pivot straight toward discrediting your local diagnostic witnesses -- your clinic records, your compliance logs, or your remaining lab instruments. Watch Ward Nine Clinic, watch your remaining four blank quartz cartridges, and watch every compliance audit port over the next ninety days. Geneva standing by. Out.
+
+The screen dims back to emerald UTC telemetry. Inside the quiet 0.12g booth, David Chen lets out a quiet, relieved breath as he secures the Channel One audit receipt and checks his wrist slate.
+
+DAVID
+UN Preliminary Charter Breach Notice locked on the record, Chief -- and notice what Admiral Alvarez just said about Meridian pivoting straight toward discrediting our clinical and compliance witnesses. Four blank WORM discs left in Drawer One, and I already have a bad feeling Geneva is going to comb through Ward Nine Clinic's telemetry logs looking for something to spin before autumn.
+
+NADIA
+(gazing out through the curved glass rail onto the sunlit concourse)
+Let them try, David. Every clinical measurement Dr. Takahashi and Vesper logged yesterday correlates cleanly with physical quartz crystal -- and Helena is ready with Civic Privacy Clause Eight if Geneva reaches toward Sector A-Nine.
+
+Through the outer glass rail, Nadia watches Magistrate Kaczmarek calmly answering Priya Nair's crisp questions on the concourse steps -- Priya clicking her dictaphone pause switch once in sharp journalistic acknowledgment while accepting the stamped Municipal Safety Bulletin -- and sees Sylvie Laurent standing ten paces away near the curved viewport, winding her antique mechanical Geneva watch with a slow, thoughtful frown.
+
+Four blank quartz discs left in Drawer One. Witness Fourteen locked in Geneva's teeth. And summer on Helios-Nine has barely begun.
