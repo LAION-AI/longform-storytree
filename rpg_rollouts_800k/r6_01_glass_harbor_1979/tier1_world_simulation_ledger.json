@@ -1,12 +1,12 @@
 {
   "rpg_id": "r6_01_glass_harbor_1979",
   "schema_version": "tier1_rpg_v1",
-  "last_ingested_session": "s03_sess-10",
-  "last_ingested_beat_id": 150,
-  "current_in_world_timestamp": "1981-03-30T09:15:00+02:00",
+  "last_ingested_session": "s04_sess-10",
+  "last_ingested_beat_id": 200,
+  "current_in_world_timestamp": "1982-03-29T18:30:00+01:00",
   "current_in_world_weekday": "Monday",
-  "current_timezone": "CEST (+02:00)",
-  "current_location_id": "zurich_banque_maritime_office",
+  "current_timezone": "WEST (+01:00)",
+  "current_location_id": "lisbon_alfama_safehouse",
   "sealed_seasons": [
     {
       "season": 1,
@@ -22,18 +22,24 @@
       "season": 3,
       "visible_words": 84213,
       "sealed_at": "2026-12-07T06:27:46.667696+00:00"
+    },
+    {
+      "season": 4,
+      "visible_words": 85105,
+      "sealed_at": "2026-12-07T10:10:34.009684+00:00"
     }
   ],
-  "updated_at": "2026-12-07T06:27:46.668935+00:00",
+  "updated_at": "2026-12-07T10:10:34.011129+00:00",
   "pc_state": {
     "character_id": "martin_brenner",
     "name": "Martin Brenner",
-    "age": 34,
-    "health_status": "permanent_4_5cm_pink_diagonal_right_palm_scar_healed_minor_tension_on_heavy_grip",
-    "cover_status": "Exited burned Vienna (98/100) across Sun Mar 29, 1981 Spring DST rollover as Lukas Steiner; original Vienna masters safeguarded with Nadia Volkova (30) in Kusnacht; airborne on Swissair SR-692 with Zofia Zielinska (27) toward Lisbon Alcantara Drydock No. 3",
+    "age": 35,
+    "health_status": "permanent_5cm_left_deltoid_gunshot_scar_sutures_removed_healed_two_cracked_left_ribs_minor_overhead_lift_stiffness",
+    "cover_status": "Airborne east on TAP Lisbon->Zurich/Milan under Lukas Steiner cover carrying MV Adriatic Pearl primary copper builder plate in lead-lined transit case",
     "permanent_injuries": [
       "1971_genoa_left_forearm_crescent_scar_4cm_cold_stiffness",
-      "1980_may05_rijeka_right_palm_4_5cm_surgical_suture_scar_awkward_grip"
+      "1980_may05_rijeka_right_palm_4_5cm_surgical_suture_scar_awkward_grip",
+      "1982_feb26_alcantara_5cm_left_shoulder_gunshot_scar_and_healed_cracked_ribs_overhead_stiffness"
     ],
     "active_documents": [
       "austrian_passport_brenner_a491820",
@@ -45,7 +51,8 @@
       "ITL": 84000,
       "DM": 2080,
       "ATS": 450,
-      "CHF": 3090
+      "CHF": 90,
+      "PTE": 70500
     },
     "custody_items": [
       "austrian_passport_brenner_a491820",
@@ -72,7 +79,13 @@
       "zofia_bremen_swiss_transit_clearance_mar1981",
       "nagra_reel_04c_bench_dub",
       "bakelite_radio_crystal_4182_5_khz",
-      "karst_encoded_baltic_shipping_schedule"
+      "karst_encoded_baltic_shipping_schedule",
+      "novak_third_brass_engine_key_l81al",
+      "clara_zurich_red_slip_deposit_photo_oct1981",
+      "xabregas_helsinki_clinic_invoice_babic_oct1981",
+      "lisbon_belem_cavitation_reel_feb1982",
+      "mv_adriatic_pearl_original_copper_builder_plates",
+      "alcantara_drydock_drop_hatch_hp5_frames_feb1982"
     ]
   },
   "surveillance_heat_by_city": {
@@ -80,7 +93,7 @@
     "rijeka": 100,
     "vienna": 98,
     "zurich": 45,
-    "lisbon": 5,
+    "lisbon": 95,
     "helsinki": 0
   },
   "faction_posture": {
@@ -89,28 +102,28 @@
       "pc_standing": "hostile_watchlisted_on_all_trieste_checkpoints"
     },
     "mi6_sis_glass_harbor": {
-      "alert_level": "aldred_reinforced_trieste_tarvisio_alerts_assuming_pc_fled_south_to_italy_blind_to_zurich_lisbon_flight",
-      "pc_standing": "critical_existential_threat_target"
+      "alert_level": "aldred_47_recalled_10_days_then_quietly_reposted_east_to_trieste_and_vienna_under_diplomatic_immunity",
+      "pc_standing": "critical_existential_threat_returning_east_untracked"
     },
     "kgb_first_chief_directorate": {
       "alert_level": "sokolov_holds_d19_sabotage_prints_and_glas44_citation_convinced_aldred_attempted_reichsbrucke_assassination",
       "pc_standing": "hostile_high_value_rival_mutual_deterrence"
     },
     "stasi_hva_dept18": {
-      "alert_level": "vogel_north_ramp_snatch_aborted_under_kgb_fire_withdrawing_from_vienna_street_exposure",
-      "pc_standing": "priority_intelligence_target_location_unknown"
+      "alert_level": "vogel_44_facing_east_berlin_audit_and_april10_recall_after_sabotaged_cnc_wrecked_soviet_test_bench_brokered_partial_hawelka_truce",
+      "pc_standing": "ambiguous_survival_deterrence_with_vogel_solo"
     },
     "rijeka_port_authority_udba": {
       "alert_level": "post_ambush_harbor_lockdown_branko_deceased_fiat_ts294188_impounded",
       "pc_standing": "hostile_wanted_provocateur_shoot_on_sight_yugoslav_border"
     },
     "cia_vienna_and_bnd": {
-      "alert_level": "delaney_stripped_frankfurt_potting_resin_uncovering_plessey_gh_uk_mod79_sabotage_triggering_bonn_london_washington_crisis_keller_fighting_coverup_in_pullach",
-      "pc_standing": "bnd_keller_trusted_partner_cia_delaney_hostile_respect"
+      "alert_level": "delaney_received_belem_cavitation_dub_after_zofia_cleared_portuguese_airspace_toward_bremen_basel",
+      "pc_standing": "bnd_keller_47_trusted_partner_cia_delaney_40_cooperative_truce"
     },
     "banque_maritime_nereus_syndicate": {
-      "alert_level": "delacroix_50_watching_zurich_kloten_terminal_a_london_rome_gates_blind_to_terminal_b_lisbon_flight",
-      "pc_standing": "hunted_target_misattributed_to_austria_or_italy"
+      "alert_level": "delacroix_51_informed_caisson_l81al_is_empty_ordering_trieste_1978_ferrari_ledger_shredding_and_zurich_defense",
+      "pc_standing": "existential_threat_copper_plate_airborne_east"
     }
   },
   "ghost_fleet_registry": {
@@ -126,13 +139,13 @@
     },
     "hull_414_b": {
       "true_builder": "Gdansk Shipyard Slip 3 (Hull 414-B)",
-      "current_name": "MV Adriatic Pearl (booking Lisbon Alcantara Drydock No. 3 under Liberian alias MV Tagus Belle)",
+      "current_name": "MV Tagus Belle (Monrovia Liberian alias; ex-MV Adriatic Pearl)",
       "declared_flag": "Liberia (Monrovia alias MV Tagus Belle; ex-Panama)",
       "lr_number": "LR-7411892",
       "grt": 1920,
-      "current_location_id": "lisbon_alcantara_drydock",
+      "current_location_id": "north_atlantic_transit",
       "declared_cargo": "Insured total loss off Otranto (fraudulent)",
-      "actual_cargo": "Verified via Zofia Zielinska's complete Gdansk Slip 3 microfilm and VEB Deutfracht Zurich telex as refitted twin hull booked for a winter Iberian/West Atlantic reflagging berth."
+      "actual_cargo": "Original 320x210mm copper builder plates (MV Adriatic Pearl LR-7411892) seized by Martin Brenner from Caisson L-81-AL Thu Feb 25; Drop-Hatch CNC cradle photographed on 14 frames HP5; vessel fled Lisbon prematurely into Atlantic fog Fri Feb 26."
     },
     "hull_414_c": {
       "true_builder": "Gdansk Shipyard Slip 3 (Hull 414-C)",
@@ -1345,13 +1358,345 @@
         "zofia_zielinska"
       ],
       "fact": "After delivering Pyotr Volkov's March 1981 Karelian letters to Nadia Volkova (30) in Kusnacht on Sun Mar 29 and locking Master Nagra Reel #04, Autopsy Plate #79-412, and Docket #1977-V88 negatives inside Dr. Weber's Lake Zurich safe, Martin Brenner and Zofia Zielinska collect clean Swissair boarding passes for Lisbon at Zurich Kloten Terminal B on Mon Mar 30, 1981 (CEST +02:00) while spotting Henri Delacroix's chauffeur watching Terminal A London/Rome gates."
+    },
+    {
+      "timestamp": "1981-09-25T19:40:00+01:00",
+      "channel": "commercial_harbor_retainer",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro"
+      ],
+      "fact": "Martin Brenner (as Hamburg corrosion consultant Lukas Steiner) pays Ines Monteiro 18,000 PTE cash for Alcantara skiff access and Drydock No. 3 pump schedules; Ines confirms MV Tagus Belle cleared Escrow Box 3-Alcantara via Tomas Ferreira."
+    },
+    {
+      "timestamp": "1981-09-27T09:15:00+00:00",
+      "channel": "poste_restante_zurich_mail",
+      "known_to": [
+        "martin_brenner",
+        "zofia_zielinska",
+        "nadia_volkova"
+      ],
+      "fact": "Across Portugal's 02:00 WEST -> 01:00 WET clock rollback, Martin collects Nadia Volkova's Zurich botanical postcard bearing a penciled watch dial set 3 minutes fast (SEED_03 echo), confirming Kusnacht masters and Basel film are untouched."
+    },
+    {
+      "timestamp": "1981-09-27T18:55:00+00:00",
+      "channel": "direct_visual_verification",
+      "known_to": [
+        "martin_brenner",
+        "zofia_zielinska",
+        "ines_monteiro"
+      ],
+      "fact": "Martin, Zofia, and Ines witness Liberian coaster MV Tagus Belle anchor off Alcantara riding ~20 cm light on her Plimsoll mark; Zofia identifies her asymmetric Gdansk Slip 3 starboard hawsepipe weld proving she is 'sunk' MV Adriatic Pearl (Hull 414-B)."
+    },
+    {
+      "timestamp": "1981-10-12T15:10:00+00:00",
+      "channel": "trieste_vault_photocopy_handover",
+      "known_to": [
+        "martin_brenner",
+        "clara_ferrari",
+        "ines_monteiro",
+        "zofia_zielinska"
+      ],
+      "fact": "Clara Ferrari delivers Trieste vault contact prints proving Enrico Ferrari's May 1978 CHF 450,000 unnumbered red slip funded Alcantara Drydock No. 3's contingent berth deposit (SEED_07 echo)."
+    },
+    {
+      "timestamp": "1981-10-13T11:20:00+00:00",
+      "channel": "port_registry_inspection_monitored",
+      "known_to": [
+        "martin_brenner",
+        "clara_ferrari",
+        "ines_monteiro",
+        "henri_delacroix"
+      ],
+      "fact": "Clara Ferrari and Ines Monteiro inspect MV Tagus Belle's Capitania bill of sale ('Naviera Alborada S.A.' -> 'Monrovia Coastal Carriers Ltd.') signed by Geneva counsel Maitre Jean-Luc Rochat and Tomas Ferreira with cloned Stamp #17; Clara's real surname enters the public Capitania query log."
+    },
+    {
+      "timestamp": "1981-10-13T17:20:00+00:00",
+      "channel": "covert_observation_and_factor_alert",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro",
+        "henri_delacroix"
+      ],
+      "fact": "At Belem, Martin and Ines watch Maitre Rochat pay off Greek ferrying skipper Nikos Stavros ahead of an incoming relief master while Rochat discovers Clara Ferrari's Capitania query slip and alerts Geneva (Lisbon heat rises to 35)."
+    },
+    {
+      "timestamp": "1981-10-29T23:55:00+00:00",
+      "channel": "direct_physical_forensics",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro"
+      ],
+      "fact": "Martin and Ines verify 1.0235 g/cm3 Tagus river salinity, confirm the identical 22.0-cm Plimsoll displacement anomaly (SEED_01 echo), uncover Adriatic red-lead weld scars beneath black Monrovia paint, and record ultrasonic double-wall gusset echoes at Frames 41-47 on MV Tagus Belle."
+    },
+    {
+      "timestamp": "1981-10-30T00:18:00+00:00",
+      "channel": "covert_auditory_identification",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro"
+      ],
+      "fact": "Martin and Ines identify Captain Milos Novak (52) aboard MV Tagus Belle's forecastle as the incoming relief master ahead of Nov 16 Drydock No. 3 work; Novak remains completely blind to their presence below his hull."
+    },
+    {
+      "timestamp": "1981-10-31T23:40:00+00:00",
+      "channel": "counter_surveillance_tail",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro"
+      ],
+      "fact": "After spotting Rochat's Belem shipping runner watching Rocha landing, Martin tails Captain Novak silently from Adega do Caes tavern to unguarded Pensao Maritima above Santos without exposing himself."
+    },
+    {
+      "timestamp": "1981-11-16T21:55:00+00:00",
+      "channel": "direct_confession_and_key_handover",
+      "known_to": [
+        "martin_brenner",
+        "capt_milos_novak",
+        "ines_monteiro"
+      ],
+      "fact": "Martin informs Novak of Branko Kovacic's permanent death; Novak confesses the Alcantara plate-swap system inside submerged Caisson Locker L-81-AL and hands Martin third brass key L-81-AL (SEED_08)."
+    },
+    {
+      "timestamp": "1981-11-17T20:46:00+00:00",
+      "channel": "street_surveillance_compromise",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro",
+        "capt_milos_novak",
+        "graham_aldred"
+      ],
+      "fact": "MI6 Lisbon station watcher spots Martin Brenner briefly in tram headlights outside Tasca dos Pescadores beside Novak and cables Graham Aldred (Lisbon heat rises to 60)."
+    },
+    {
+      "timestamp": "1981-11-18T14:30:00+00:00",
+      "channel": "technical_planning_safehouse",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro",
+        "zofia_zielinska"
+      ],
+      "fact": "Martin, Ines, and Zofia align Alcantara Drydock No. 3 pump curves against Gdansk Slip 3 chain-locker drawings and key L-81-AL, establishing a 20-minute dry caisson window."
+    },
+    {
+      "timestamp": "1981-12-13T08:40:00+00:00",
+      "channel": "bbc_shortwave_broadcast",
+      "known_to": [
+        "martin_brenner",
+        "zofia_zielinska"
+      ],
+      "fact": "BBC World Service and Polish shortwave announce General Jaruzelski's Martial Law decree in Poland, cutting international trunks; Martin stops Zofia from making an exposed public phone call."
+    },
+    {
+      "timestamp": "1981-12-13T15:25:00+00:00",
+      "channel": "wharf_chandlery_invoice_recovery",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro",
+        "zofia_zielinska"
+      ],
+      "fact": "Martin recovers a voided Xabregas clinic carbon addressed to a Helsinki Katajanokka marine fitter aboard M/V Borealis Star signed in Ivo Babic's Croatian block-numeral shorthand (SEED_05 echo) and briefs Ines on Plate #79-412."
+    },
+    {
+      "timestamp": "1981-12-14T18:50:00+00:00",
+      "channel": "stasi_tram_sighting_and_evacuation",
+      "known_to": [
+        "martin_brenner",
+        "zofia_zielinska",
+        "ines_monteiro"
+      ],
+      "fact": "Martin spots Dietrich Vogel (44) boarding Tram 28 at Martim Moniz (Lisbon heat spikes to 78) and evacuates Zofia cleanly via Alfama's rear cistern ladder and Terreiro do Paco ferry to Ines's Setubal cliff cottage."
+    },
+    {
+      "timestamp": "1981-12-15T10:30:00+00:00",
+      "channel": "setubal_lighter_informant_report",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro",
+        "zofia_zielinska"
+      ],
+      "fact": "Ines's Tagus lighter skipper reports Captain Milos Novak failed to show for morning watch aboard MV Tagus Belle after dark raincoats boarded at 03:00 WET, leaving West Bollard Four unchalked."
+    },
+    {
+      "timestamp": "1982-01-11T11:00:00+00:00",
+      "channel": "cliff_headland_parley",
+      "known_to": [
+        "martin_brenner",
+        "arthur_delaney"
+      ],
+      "fact": "At gale-swept Cabo Espichel, Arthur Delaney reveals Frankfurt nitric-acid teardown exposed British Plessey GH-UK/MOD-79 sabotage inside Lot D-19's K-500 CNC boards and offers Zofia Zielinska post-Martial-Law US asylum in exchange for Martin's dossier."
+    },
+    {
+      "timestamp": "1982-01-12T10:15:00+00:00",
+      "channel": "safehouse_blueprint_alignment",
+      "known_to": [
+        "martin_brenner",
+        "zofia_zielinska",
+        "ines_monteiro"
+      ],
+      "fact": "Zofia Zielinska cross-indexes her Gdansk Slip 3 microfilm (SEED_04 echo) onto Ines Monteiro's Alcantara Drydock No. 3 plan, proving the 3.40m x 1.90m Drop-Hatch sits between Keel Blocks 7-8 (1.45m clearance) and preparing an unattributed cross-section."
+    },
+    {
+      "timestamp": "1982-01-12T21:30:00+00:00",
+      "channel": "counter_surveillance_reconnaissance_pc_only",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro"
+      ],
+      "fact": "Returning with drysuits and bronze spanners from Setubal harbor, Martin and Ines spot a dark blue Opel Rekord on an olive ridge and identify Dietrich Vogel's Stasi HVA scouts sweeping Setubal wharf maps by red penlight undetected (Lisbon heat -> 82)."
+    },
+    {
+      "timestamp": "1982-01-13T14:20:00+00:00",
+      "channel": "covert_ridge_barter",
+      "known_to": [
+        "martin_brenner",
+        "arthur_delaney"
+      ],
+      "fact": "At Palmela Windmill, Martin trades only Zofia's unattributed Frame 41-47 cross-section for Delaney's signed Pullach/Lisbon Bremen-Basel Portela Gate Four diplomatic transit voucher, retaining 100pct of originals until Zofia clears Portuguese airspace."
+    },
+    {
+      "timestamp": "1982-02-04T23:45:00+00:00",
+      "channel": "hf_radio_propagation_test_and_audit",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro"
+      ],
+      "fact": "Testing the 4182.5 kHz Bakelite crystal receive-only aboard Sao Tiago off Cabo Espichel yields zero Tagus beacon and only faint Nordic weather skip (OHG), linking Karst tag HK-ICE and Ivo Babic's Xabregas invoice to Helsinki Katajanokka winter ice convoys (SEED_14 echo)."
+    },
+    {
+      "timestamp": "1982-02-05T23:48:00+00:00",
+      "channel": "covert_maritime_observation_pc_only",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro"
+      ],
+      "fact": "Drifting dark offshore aboard Sao Tiago, Martin and Ines watch Graham Aldred's contractors hit a decoy Setubal shed and then collide in gunfire with Dietrich Vogel's Stasi HVA roadblock on the headland road (Lisbon heat -> 86), while both rivals remain blind to Martin offshore."
+    },
+    {
+      "timestamp": "1982-02-06T10:30:00+00:00",
+      "channel": "wharf_lighter_intel_and_safehouse_briefing",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro",
+        "zofia_zielinska"
+      ],
+      "fact": "At Trafaria, Ines's lighter informant confirms MV Tagus Belle enters Alcantara Drydock No. 3 on Thu Feb 18 for a 36-hour plate swap and reveals Captain Milos Novak (52) was captured in Santos sheds and hauled back aboard bruised under armed guard without surrendering key L-81-AL."
+    },
+    {
+      "timestamp": "1982-02-18T18:10:00+00:00",
+      "channel": "hydrophone_acoustic_match",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro",
+        "zofia_zielinska"
+      ],
+      "fact": "Martin and Ines record MV Tagus Belle off Belem Tower via Sao Tiago hydrophone and match Trieste Reel 04C's exact 14.2-second Blade Two cavitation knock within 0.1 seconds (SEED_09 echo)."
+    },
+    {
+      "timestamp": "1982-02-19T12:45:00+00:00",
+      "channel": "diplomatic_air_extraction",
+      "known_to": [
+        "martin_brenner",
+        "zofia_zielinska",
+        "arthur_delaney"
+      ],
+      "fact": "Zofia Zielinska clears Portela Airport Gate Four onto Lufthansa Flight 195 bound for Bremen/Basel under Delaney's voucher holding her original Hull 414 microfilm 20 minutes ahead of Dietrich Vogel's terminal sweep; Martin drops a 90-second Belem cassette dub for Delaney."
+    },
+    {
+      "timestamp": "1982-02-19T21:40:00+00:00",
+      "channel": "visual_bridge_signal",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro",
+        "capt_milos_novak"
+      ],
+      "fact": "From behind Alcantara timber lighters, Martin and Ines spot bruised Captain Milos Novak (52) on MV Tagus Belle's bridge wing tapping 3 short torch flashes confirming the 02:00 pump window before armed guards shove him indoors."
+    },
+    {
+      "timestamp": "1982-02-20T17:30:00+00:00",
+      "channel": "visual_dockside_surveillance_pc_only",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro"
+      ],
+      "fact": "Alcantara Drydock No. 3 caisson gate seals and dewatering pumps begin draining the basin as Graham Aldred (47) personally arrives at Alcantara Port Office to oversee next Thursday night's plate swap."
+    },
+    {
+      "timestamp": "1982-02-25T23:48:00+00:00",
+      "channel": "covert_caisson_recovery_pc_only",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro"
+      ],
+      "fact": "Inside drained Alcantara Drydock No. 3, Martin unlocks submerged Caisson Locker L-81-AL with brass key L-81-AL (SEED_08 payoff), recovers MV Adriatic Pearl's original 320x210mm copper builder plates, and photographs the Frame 41-47 CNC ballast bay on 14 frames of Ilford HP5."
+    },
+    {
+      "timestamp": "1982-02-26T00:18:00+00:00",
+      "channel": "flooded_drydock_crossfire_and_sacrifice",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro",
+        "graham_aldred",
+        "dietrich_vogel"
+      ],
+      "fact": "Graham Aldred cracks Alcantara's sea-inlet sluices to drown intruders as Dietrich Vogel's Stasi team storms the north crane post; Captain Milos Novak (52) breaks free, jams the auxiliary sluice wheel, and dies permanently under British gunfire (DECEASED_PERMANENT) while Martin suffers a left-shoulder gunshot graze and two cracked lower left ribs escaping up the west ladder."
+    },
+    {
+      "timestamp": "1982-02-27T08:30:00+00:00",
+      "channel": "port_bulletin_and_offbook_recovery",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro",
+        "henri_delacroix"
+      ],
+      "fact": "Lisbon Policia Maritima seals Drydock No. 3 under a smuggling-dispute cover (heat 95) while MV Tagus Belle flees hastily into Atlantic fog; Ines sutures Martin's left shoulder and straps his cracked ribs off-books in Setubal as Martin holds both original copper builder plates."
+    },
+    {
+      "timestamp": "1982-03-27T10:15:00+00:00",
+      "channel": "off_record_recovery_and_darkroom",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro"
+      ],
+      "fact": "Four weeks post-Alcantara, Ines clips Martin's six left-shoulder sutures leaving a permanent 5-cm diagonal gunshot scar while his cracked ribs callus; D-76 darkroom prints confirm all 14 Drop-Hatch HP5 frames."
+    },
+    {
+      "timestamp": "1982-03-27T17:30:00+00:00",
+      "channel": "unarmed_cliff_parley",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro",
+        "dietrich_vogel"
+      ],
+      "fact": "Unarmed Dietrich Vogel reveals Aldred's sabotaged GH-UK/MOD-79 CNC drives ruined a Soviet naval test bench prompting East Berlin recall, and gives Martin half the Cafe Hawelka matchbook rule (KROMER-52 odd-pairs, SEED_11 echo) while holding the second offset for future survival leverage."
+    },
+    {
+      "timestamp": "1982-03-28T10:20:00+01:00",
+      "channel": "coded_hamburg_dispatch_and_custody_partition",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro",
+        "arthur_delaney",
+        "franz_keller"
+      ],
+      "fact": "After Portugal's Sun Mar 28 WET->WEST (+01:00) clock shift, Martin and Ines seal secondary copper plate, waxed-vellum rubbings, and signed affidavits in Setubal's safe and receive Delaney/Keller confirmation that Zofia cleared Bremen/Basel safely while Aldred was reposted east to Trieste/Vienna."
+    },
+    {
+      "timestamp": "1982-03-29T18:30:00+01:00",
+      "channel": "commercial_air_departure_and_alcantara_audit",
+      "known_to": [
+        "martin_brenner",
+        "ines_monteiro",
+        "henri_delacroix"
+      ],
+      "fact": "Martin boards TAP evening flight east from Portela under Lukas Steiner cover carrying MV Adriatic Pearl's primary copper builder plate inside a lead-lined transit case, while Henri Delacroix (51) in Zurich learns Caisson Locker L-81-AL stands empty."
     }
   ],
   "custody_registry": {
     "austrian_passport_brenner_a491820": {
       "holder": "martin_brenner",
       "location_id": "zurich_banque_maritime_office",
-      "status": "intact_original_stamped_buchs_sg_swiss_entry_24nov1980_exit_26nov1980",
+      "status": "intact_original_packed_in_transit_oilskin_returning_east_mar29",
       "copies_known": 0
     },
     "lloyds_surveyor_credential_trieste_74": {
@@ -1362,8 +1707,8 @@
     },
     "brass_plimsoll_sounding_tape_and_caliper": {
       "holder": "martin_brenner",
-      "location_id": "trieste_punto_franco_nuovo",
-      "status": "intact_original",
+      "location_id": "zurich_banque_maritime_office",
+      "status": "intact_original_packed_in_surveyor_transit_case_mar29",
       "copies_known": 0
     },
     "trieste_flat_1971_genoa_drydock_notebook_missing_p114": {
@@ -1374,8 +1719,8 @@
     },
     "olympus_om1_35mm_camera_with_ilford_hp5": {
       "holder": "martin_brenner",
-      "location_id": "trieste_punto_franco_nuovo",
-      "status": "retrieved_from_cavana_fresh_unexposed_ilford_hp5_50mm_lens",
+      "location_id": "zurich_banque_maritime_office",
+      "status": "loaded_and_packed_in_transit_case_14_alcantara_frames_developed_separate",
       "copies_known": 0
     },
     "cash_wallet_480000_itl_950_dm": {
@@ -1416,8 +1761,8 @@
     },
     "glass_harbor_microfiche_cipher_key_strip": {
       "holder": "martin_brenner",
-      "location_id": "vienna_leopoldstadt_barge_office",
-      "status": "complete_updated_master_cipher_strip_plus_may_adriatic_notes_entrusted_to_martin_jun16",
+      "location_id": "zurich_banque_maritime_office",
+      "status": "complete_updated_master_cipher_strip_carried_east_mar29",
       "copies_known": 0
     },
     "soviet_service_passport_volkova_s88412": {
@@ -1458,8 +1803,8 @@
     },
     "unsmoked_rodopi_pack_with_hawelka_matchbook": {
       "holder": "martin_brenner",
-      "location_id": "vienna_commercial_tribunal",
-      "status": "evacuated_from_burned_neubau_attic_to_martin_satchel_feb06",
+      "location_id": "zurich_banque_maritime_office",
+      "status": "packed_in_transit_case_with_vogel_kromer52_odd_pairs_half_key_mar27",
       "copies_known": 0
     },
     "veb_deutfracht_vienna_charter_credentials": {
@@ -1511,9 +1856,9 @@
       "copies_known": 0
     },
     "novak_third_brass_engine_key_l81al": {
-      "holder": "capt_milos_novak",
-      "location_id": "trieste_punto_franco_nuovo",
-      "status": "intact_original",
+      "holder": "martin_brenner",
+      "location_id": "zurich_banque_maritime_office",
+      "status": "executed_in_caisson_l81al_feb25_carried_east_in_transit_case_mar29_seed08_paid",
       "copies_known": 0
     },
     "mv_kvarner_star_bridge_rough_log": {
@@ -1524,8 +1869,8 @@
     },
     "hull_414_complete_microfilm_strip": {
       "holder": "zofia_zielinska",
-      "location_id": "lisbon_alfama_safehouse",
-      "status": "concealed_inside_hollowed_1962_marine_dictionary_aboard_swissair_sr692_to_lisbon",
+      "location_id": "bremen_basel_western_sanctuary",
+      "status": "extracted_safely_west_with_zofia_to_bremen_basel_via_portela_gate4_feb19_enlarged_frame_prints_left_with_martin",
       "copies_known": 1
     },
     "polish_trade_delegation_travel_permit": {
@@ -1631,10 +1976,10 @@
       "copies_known": 0
     },
     "mv_adriatic_pearl_original_copper_builder_plates": {
-      "holder": "alcantara_caisson_locker_l81al",
-      "location_id": "lisbon_alcantara_drydock",
-      "status": "slated_for_transfer_upon_reflagging",
-      "copies_known": 0
+      "holder": "martin_brenner_and_ines_monteiro_split",
+      "location_id": "zurich_banque_maritime_office",
+      "status": "primary_engine_room_plate_lr7411892_carried_east_by_martin_in_lead_lined_transit_case_secondary_chain_locker_plate_and_vellum_rubbings_sealed_in_ines_setubal_safe",
+      "copies_known": 1
     },
     "nagra_reel_04_cavitation_recording": {
       "holder": "nadia_volkova",
@@ -1789,13 +2134,13 @@
     "bakelite_radio_crystal_4182_5_khz": {
       "holder": "martin_brenner",
       "location_id": "zurich_banque_maritime_office",
-      "status": "recovered_from_locker_118_carried_dry_in_satchel_aboard_swissair_to_lisbon",
+      "status": "packed_in_lead_lined_transit_case_bound_east_mar29_seed14_echoed",
       "copies_known": 0
     },
     "karst_encoded_baltic_shipping_schedule": {
       "holder": "martin_brenner",
       "location_id": "zurich_banque_maritime_office",
-      "status": "oiled_parchment_schedule_carried_by_martin_to_lisbon_alongside_4182_5_khz_crystal",
+      "status": "oiled_parchment_schedule_packed_beside_4182_5khz_crystal_mar29",
       "copies_known": 0
     },
     "forged_austrian_surveyor_papers_karl_gruber": {
@@ -1830,8 +2175,8 @@
     },
     "danube_barge_d19_british_chip_negatives_dec1980": {
       "holder": "martin_brenner",
-      "location_id": "vienna_leopoldstadt_barge_office",
-      "status": "developed_ilford_hp5_strip_showing_siemens_k500_serial_and_plessey_gh_uk_mod79_sabotage_board",
+      "location_id": "zurich_banque_maritime_office",
+      "status": "carried_east_in_oilskin_travel_pouch_for_tribunal_reconciliation",
       "copies_known": 0
     },
     "varga_clean_secondary_austrian_papers_dec1980": {
@@ -1854,8 +2199,8 @@
     },
     "conti_mediterranean_port_contacts_notebook": {
       "holder": "martin_brenner",
-      "location_id": "trieste_caffe_san_marco",
-      "status": "original_blue_pocket_notebook_listing_loyal_lisbon_setubal_telegraph_and_dock_clerks",
+      "location_id": "zurich_banque_maritime_office",
+      "status": "original_blue_notebook_updated_in_lisbon_carried_east_mar29",
       "copies_known": 0
     },
     "docket_1977_v88_aldred_delacroix_negatives": {
@@ -1879,13 +2224,13 @@
     "varga_portuguese_bound_passport_blank_mar1981": {
       "holder": "martin_brenner",
       "location_id": "zurich_banque_maritime_office",
-      "status": "completed_clean_identity_lukas_steiner_cleared_buchs_and_zurich_kloten_for_lisbon",
+      "status": "active_lukas_steiner_passport_stamped_exit_portela_mar29_1982",
       "copies_known": 0
     },
     "nagra_reel_04c_bench_dub": {
       "holder": "martin_brenner",
       "location_id": "zurich_banque_maritime_office",
-      "status": "15ips_working_bench_dub_carried_by_martin_aboard_swissair_to_lisbon",
+      "status": "paired_in_anti_magnetic_tin_beside_belem_hydrophone_reel_mar29",
       "copies_known": 1
     },
     "acoustic_plot_polaroids_and_bk2033_strip_feb1981": {
@@ -1897,13 +2242,13 @@
     "blind_4blade_cavitation_calculation_sheet": {
       "holder": "martin_brenner",
       "location_id": "zurich_banque_maritime_office",
-      "status": "original_carried_by_martin_to_lisbon_copies_sealed_with_helga_and_keller",
+      "status": "original_carried_east_in_transit_case_mar29",
       "copies_known": 3
     },
     "hamburg_lisbon_corrosion_consultancy_mandate": {
       "holder": "martin_brenner",
       "location_id": "zurich_banque_maritime_office",
-      "status": "carried_by_martin_to_lisbon_for_alcantara_drydock_access",
+      "status": "presented_at_portela_customs_mar29_for_zurich_flight",
       "copies_known": 0
     },
     "lloyds_list_mv_tagus_belle_lisbon_circular": {
@@ -1915,19 +2260,79 @@
     "zurich_bml44_certified_routing_transcript_and_basel_token": {
       "holder": "martin_brenner",
       "location_id": "zurich_banque_maritime_office",
-      "status": "handed_by_helga_in_st_stephens_crypt_token_verified_in_kusnacht",
+      "status": "carried_east_toward_zurich_mar29",
       "copies_known": 1
     },
     "madrid_lisbon_alcantara_escrow_trace_mar1981": {
       "holder": "martin_brenner",
       "location_id": "zurich_banque_maritime_office",
-      "status": "banco_espirito_santo_routing_trace_carried_by_martin_to_lisbon",
+      "status": "carried_east_toward_zurich_mar29",
       "copies_known": 1
     },
     "zofia_bremen_swiss_transit_clearance_mar1981": {
       "holder": "zofia_zielinska",
+      "location_id": "bremen_basel_western_sanctuary",
+      "status": "stamped_exit_portela_feb19_1982_active_in_bremen_basel",
+      "copies_known": 0
+    },
+    "nadia_zurich_poste_restante_postcard_sep1981": {
+      "holder": "martin_brenner",
       "location_id": "lisbon_alfama_safehouse",
-      "status": "stamped_buchs_sg_mar29_and_zurich_kloten_mar30_active_for_lisbon",
+      "status": "swiss_botanical_postcard_bearing_3min_fast_watch_sketch_confirming_kusnacht_vault_secure",
+      "copies_known": 0
+    },
+    "olympus_om1_200mm_tagus_belle_arrival_frames_sep1981": {
+      "holder": "martin_brenner",
+      "location_id": "lisbon_alfama_safehouse",
+      "status": "exposed_ilford_hp5_frames_of_mv_tagus_belle_entering_tagus_estuary_sun_sep27_1981",
+      "copies_known": 0
+    },
+    "clara_zurich_red_slip_deposit_photo_oct1981": {
+      "holder": "martin_brenner",
+      "location_id": "zurich_banque_maritime_office",
+      "status": "packed_in_lead_lined_transit_case_bound_for_kusnacht_zurich_mar29",
+      "copies_known": 1
+    },
+    "lisbon_capitania_mv_tagus_belle_bill_of_sale_notes_oct1981": {
+      "holder": "martin_brenner",
+      "location_id": "lisbon_alfama_safehouse",
+      "status": "verbatim_transcription_in_conti_notebook_of_naviera_alborada_to_monrovia_coastal_carriers_signed_by_jean_luc_rochat_and_tomas_ferreira",
+      "copies_known": 0
+    },
+    "tagus_belle_ultrasonic_plimsoll_readings_oct1981": {
+      "holder": "ines_monteiro",
+      "location_id": "lisbon_setubal_estuary",
+      "status": "original_waterproof_slate_transcriptions_red_lead_paint_chip_and_ultrasonic_frame_41_47_log_locked_in_setubal_concrete_safe",
+      "copies_known": 0
+    },
+    "xabregas_helsinki_clinic_invoice_babic_oct1981": {
+      "holder": "martin_brenner",
+      "location_id": "zurich_banque_maritime_office",
+      "status": "packed_in_lead_lined_transit_case_carrying_nordic_lead_mar29",
+      "copies_known": 0
+    },
+    "delaney_bremen_basel_portela_transit_voucher_jan1982": {
+      "holder": "surrendered_at_portela_gate4_feb19_1982",
+      "location_id": "lisbon_alfama_safehouse",
+      "status": "executed_and_archived_at_portela_gate4_diplomatic_desk_feb19_1982",
+      "copies_known": 0
+    },
+    "lisbon_belem_cavitation_reel_feb1982": {
+      "holder": "martin_brenner",
+      "location_id": "zurich_banque_maritime_office",
+      "status": "anti_magnetic_tin_packed_in_transit_case_matching_reel_04c_to_0_1s",
+      "copies_known": 1
+    },
+    "alcantara_drydock_drop_hatch_hp5_frames_feb1982": {
+      "holder": "martin_brenner",
+      "location_id": "zurich_banque_maritime_office",
+      "status": "14_developed_d76_ilford_hp5_negatives_and_prints_carried_east_by_martin_duplicate_prints_sealed_in_setubal_safe",
+      "copies_known": 1
+    },
+    "ines_setubal_salvage_affidavits_and_plate_rubbings_mar1982": {
+      "holder": "ines_monteiro",
+      "location_id": "lisbon_setubal_estuary",
+      "status": "signed_portuguese_english_hydrographic_affidavits_secondary_copper_plate_and_waxed_vellum_rubbings_locked_in_setubal_concrete_safe",
       "copies_known": 0
     }
   },
@@ -1935,7 +2340,7 @@
     "clara_ferrari": {
       "name": "Clara Ferrari",
       "status": "alive",
-      "current_location_id": "trieste_cavana_flat",
+      "current_location_id": "trieste_assicurazioni_office",
       "injuries": [
         "Tiny pale scar beside right eyebrow from a 1974 sailing boom strike off Barcola."
       ],
@@ -1944,19 +2349,18 @@
         "assicurazioni_vault_duplicate_key_b2"
       ],
       "beliefs": [
-        "Martin's Danube D-19 photographs and the Lisbon Stamp #17 Hellfax prove Operation Glass Harbor is a British MI6 hardware-sabotage operation financed through Banque Maritime du Leman and covered by my uncle's 1978 red-slip money.",
-        "Graham Aldred murdered Marco Bellini and betrayed Branko Kovacic to UDBA to protect this pipeline; SISMI silence and my family's polite cover are dead tonight."
+        "Turned 33 in Trieste; waiting quietly through winter after handing over her Zurich red-slip contact prints in Lisbon Oct 1981.",
+        "Unaware tonight that Henri Delacroix has just panicked and ordered Piazza Unita staff to shred 1978 Ferrari bridge annexes."
       ],
       "false_beliefs": [
-        "Still unaware Nadia Volkova lives safely in Kusnacht near Lake Zurich holding the Raketa vault sub-key."
+        "Still unaware Nadia Volkova guards Lake Zurich's masters in Kusnacht."
       ],
       "hidden_intentions": [
-        "Stay in Trieste covering Inspector Conti's administrative flank and holding Assicurazioni Adriatiche's files ready while equipping Martin with our private Lisbon marine correspondent telex headers."
+        "Stall Visconti's October Lisbon rider in Trieste without tipping Geneva."
       ],
       "trust_in_pc": 1.0,
       "suspicion": 0.0,
       "unaware_of": [
-        "Martin planning to confront Graham Aldred face-to-face on Riva Nazario Sauro tonight right after leaving Cavana.",
         "Nadia Volkova in Kusnacht."
       ]
     },
@@ -1996,19 +2400,19 @@
         "soviet_service_passport_volkova_s88412"
       ],
       "beliefs": [
-        "Martin brought Pyotr's verified March fourth Karelian letters to Kusnacht on March 29; my brother is alive and safe in light drafting work.",
-        "Dr. Weber's Lake Zurich safe now holds Master Nagra Reel #04, Autopsy Plate #79-412, and Docket #1977-V88 negatives while Martin and Zofia fly west to Lisbon."
+        "Turned 31 quietly on Mon Mar 08, 1982 in Kusnacht overlooking Lake Zurich guarding Season 1-3 master evidence.",
+        "Awaiting Martin Brenner's return across the Alps with Lisbon physical proof."
       ],
       "false_beliefs": [
-        "Unaware Zurich cantonal police delivered an Article 47 warning to Martin's hotel Wednesday morning."
+        "Unaware MV Tagus Belle entered the Tagus estuary tonight."
       ],
       "hidden_intentions": [
-        "Hold steady in Kusnacht until Martin brings back physical Lisbon proof to crack Banque Maritime du Leman open."
+        "Keep Kusnacht silent until Martin sends drydock proof."
       ],
       "trust_in_pc": 1.0,
       "suspicion": 0.0,
       "unaware_of": [
-        "Zofia Zielinska sheltered inside Laszlo Varga's Leopoldstadt loft."
+        "Ines Monteiro's growing role on Alcantara Quay."
       ]
     },
     "inspector_lorenzo_conti": {
@@ -2023,7 +2427,8 @@
         "punto_franco_bonded_warehouse_4_gate_keys"
       ],
       "beliefs": [
-        "Turned 45 quietly in Udine archive exile on Sat Feb 14; holding Stamp #17 transfer logs clean while Martin pursues the Lisbon trail."
+        "Turned 46 on Sun Feb 14, 1982 in Udine keeping quiet watch over Trieste Punto Franco freight movements.",
+        "Expecting Martin's overdue northern return once Lisbon harbor operations conclude."
       ],
       "false_beliefs": [
         "Assumes Aldred will settle for keeping me buried in Udine papers rather than realizing how hard Aldred is now moving to silence Martin in Vienna."
@@ -2050,25 +2455,25 @@
         "swiss_tested_key_glas44_memorandum"
       ],
       "beliefs": [
-        "Vienna private containment is now active against Brenner under a strict natural-cardiac profile.",
-        "Conti remains safely bottled in Udine."
+        "Endured 10 days of closed-door Whitehall questioning over Frankfurt resin findings and Alcantara before quiet reposting east to Trieste and Vienna under diplomatic immunity.",
+        "Zofia Zielinska escaped to Bremen/Basel."
       ],
       "false_beliefs": [
-        "Assumes Brenner's Neubau hit will succeed cleanly tonight and remains ignorant of Docket #1977-V88's survival."
+        "Still hopes Alcantara's submerged caisson plates sank or remained unclaimed during February's flood."
       ],
       "hidden_intentions": [
-        "Keep Alcantara Drydock No. 3 on schedule for February spring tides once Vienna clears."
+        "Consolidate Adriatic and Danube cover ahead of autumn reinsurance audits."
       ],
       "trust_in_pc": 0.0,
-      "suspicion": 1.0,
+      "suspicion": 0.99,
       "unaware_of": [
-        "Martin surviving the Neubau carafe trap with a sealed laboratory sample."
+        "Martin flying east tonight holding MV Adriatic Pearl's primary copper builder plate."
       ]
     },
     "dietrich_vogel": {
       "name": "Dietrich Vogel",
       "status": "alive",
-      "current_location_id": "vienna_leopoldstadt_barge_office",
+      "current_location_id": "lisbon_alfama_safehouse",
       "injuries": [
         "Old appendectomy scar and a distinctive ink callus on middle finger of left hand."
       ],
@@ -2078,20 +2483,19 @@
         "minox_ec_subminiature_camera"
       ],
       "beliefs": [
-        "My HVA snatch team collided with Sokolov's Makarovs on the Reichsbrucke while unidentified south-ramp gunmen tried to kill Martin Brenner.",
-        "Someone outside Berlin is hunting Brenner hard enough to risk a public Vienna bridge shootout."
+        "East Berlin ordered my recall by April 10 after Aldred's sabotaged GH-UK/MOD-79 CNC modules wrecked a Soviet naval propeller test bench.",
+        "Met Martin Brenner unarmed on Cabo Espichel ridge, handed over first half of Cafe Hawelka matchbook rule (KROMER-52 odd-pairs), and burned Setubal trace."
       ],
       "false_beliefs": [
-        "Believes Martin Brenner played zero role in Freudenau and remains completely blind to British sabotage inside the Bavarian CNC hardware."
+        "Assumes Martin may stay near Lisbon slightly longer rather than boarding TAP east Monday evening."
       ],
       "hidden_intentions": [
-        "Shift East Berlin's winter Model K-500 procurement channels strictly to northern Baltic and Iberian port deliveries."
+        "Survive Berlin purge by retaining second Hawelka matchbook offset until 1984 northern endgame."
       ],
       "trust_in_pc": 0.35,
-      "suspicion": 0.92,
+      "suspicion": 0.65,
       "unaware_of": [
-        "Martin Brenner holding crisp 35mm Ilford HP5 proof of London's GH-UK/MOD-79 board.",
-        "The seized manifest bearing Laszlo Varga's 1978 inverted-talon eagle."
+        "Martin already airborne east over Spain tonight."
       ]
     },
     "dr_helga_lindner": {
@@ -2106,7 +2510,8 @@
         "vienna_tribunal_archive_vault_pass"
       ],
       "beliefs": [
-        "Withstood Wednesday's Staatspolizei interview cleanly, steered Vienna and Trieste alerts south by producing Martin's Feb 1980 Trieste file, vaulted Docket #1977-V88 safety film at Notariat Steiger in Basel, and passed Martin certified BML-44 routing copies in St. Stephen's crypt."
+        "Safeguarding Vienna Commercial Tribunal Docket #1977-V88 and Box 409 ahead of autumn hearings.",
+        "Basel notary colleague Notariat Steiger cleared Zofia Zielinska's Swiss western sanctuary transit in February."
       ],
       "false_beliefs": [
         "Still unaware Franz Keller is BND Pullach rather than strictly commercial Munich Reinsurance."
@@ -2151,7 +2556,7 @@
     "ines_monteiro": {
       "name": "Ines Monteiro",
       "status": "alive",
-      "current_location_id": "lisbon_alcantara_drydock",
+      "current_location_id": "lisbon_setubal_estuary",
       "injuries": [
         "Long thin coral scar across left ankle from hydrographic diving off Setubal in 1975."
       ],
@@ -2160,55 +2565,45 @@
         "alcantara_drydock_no3_pump_schedule"
       ],
       "beliefs": [
-        "The Italian Punto Franco clearance papers accompanying the winter coaster slot at Alcantara Drydock No. 3 looked slightly blurred around the serial margin, warranting a routine Hellfax origin check to Trieste.",
-        "Once Lisbon customs logs Trieste's formal acknowledgment, my brokerage fee clears cleanly without trouble."
+        "Clipped Martin's six sutures cleanly; permanent 5-cm left-shoulder scar healed and cracked ribs callused.",
+        "Safeguarding secondary copper plate, waxed-vellum rubbings, duplicate prints, and signed salvage affidavits in Setubal concrete safe.",
+        "Saw Martin off cleanly toward Portela Airport carrying primary copper plate east."
       ],
       "false_beliefs": [
-        "Completely unaware her routine verification cable exposed an MI6 electrotype forgery in Trieste.",
-        "Has no knowledge of Martin Brenner, Operation Glass Harbor, or Marco Bellini's murder."
+        "Unsure exact date Martin will move back into Trieste."
       ],
       "hidden_intentions": [
-        "Keep Alcantara Drydock No. 3's winter pump schedule tidy and earn enough hard currency to secure her father's salvage tug."
+        "Operate Sao Tiago normally off Setubal until Martin signals via Keller's Hamburg or Helga's Basel legal channel."
       ],
-      "trust_in_pc": 0.3,
-      "suspicion": 0.4,
+      "trust_in_pc": 1.0,
+      "suspicion": 0.0,
       "unaware_of": [
-        "Martin Brenner photographing her Lisbon verification cable in Trieste tonight.",
-        "Captain Milos Novak's third brass key stamped L-81-AL."
+        "Henri Delacroix learning tonight in Zurich that Caisson L-81-AL is empty."
       ]
     },
     "capt_milos_novak": {
       "name": "Captain Milos Novak",
-      "status": "alive",
-      "current_location_id": "westbound_atlantic_transit",
+      "status": "deceased",
+      "current_location_id": "lisbon_alcantara_drydock",
       "injuries": [
         "Burn scar along right temple from a 1958 boiler flashback off Dubrovnik."
       ],
       "custody_items": [
-        "novak_third_brass_engine_key_l81al",
         "mv_kvarner_star_bridge_rough_log"
       ],
       "beliefs": [
-        "With President Tito dead and UDBA locking down Rijeka's highways and burning harbor clearing registers overnight, our March third Swiss yard payout trail is permanently buried -- especially since utility tender M-14's flooded engine-room safe sits warped shut under four feet of filthy oil-slick harbor tide.",
-        "Even stubborn Austrian surveyors like Martin Brenner cannot cross a sealed Yugoslav military frontier after midnight."
+        "PERMANENTLY DECEASED 1982-02-26T00:18:00+00:00 at Alcantara Drydock No. 3 after jamming the auxiliary sluice wheel under British gunfire to let Martin and Ines escape."
       ],
-      "false_beliefs": [
-        "Completely unaware Martin Brenner crossed Kozina before the 15:05 lockdown, waded chest-deep into M-14's flooded bilge with Branko Kovacic, and just pried out the waxed-leather tube containing the salt-stained CHF 420,000 Nereus Maritime wire receipt."
-      ],
-      "hidden_intentions": [
-        "Keep MV Kvarner Star's crew strictly aboard ship through the mourning lockdown until Rijeka port control clears spring coastal departures."
-      ],
-      "trust_in_pc": 0.05,
-      "suspicion": 0.92,
-      "unaware_of": [
-        "Martin Brenner physically holding the CHF 420,000 Banque Maritime du Leman wire receipt (SEED_12).",
-        "Branko Kovacic rushing a bleeding, hypothermic Martin up toward Susak Naval Hospital's dark rear wing."
-      ]
+      "false_beliefs": [],
+      "hidden_intentions": [],
+      "trust_in_pc": 1.0,
+      "suspicion": 0.0,
+      "unaware_of": []
     },
     "zofia_zielinska": {
       "name": "Zofia Zielinska",
       "status": "alive",
-      "current_location_id": "lisbon_alfama_safehouse",
+      "current_location_id": "bremen_basel_western_sanctuary",
       "injuries": [
         "Faint crescent scar across left palm from a drafting-blade slip at Gdansk Slip 3."
       ],
@@ -2217,18 +2612,19 @@
         "polish_trade_delegation_travel_permit"
       ],
       "beliefs": [
-        "Escaped Vienna via St. Polten across the Mar 29 Spring DST rollover, met Nadia Volkova in Kusnacht, and boarded Swissair SR-692 to Lisbon out of Terminal B unseen past Delacroix's Terminal A chauffeur."
+        "Reached Western sanctuary safely via Portela Gate Four Lufthansa flight carrying my original Hull 414 Gdansk microfilm.",
+        "Left full Frame 41-47 keel-block enlargements with Martin and Ines for Drydock No. 3."
       ],
       "false_beliefs": [
-        "Still has no idea Nadia Volkova exists in Kusnacht or that Martin plans an acoustic analysis bench with Delaney and Keller in two weeks."
+        "Assumes Martin will exit Alcantara unscathed."
       ],
       "hidden_intentions": [
-        "Re-verify the four-blade Gdansk bronze propeller pitch ratios off my microfilm so Martin can cross-check Nagra Reel #04 mathematically."
+        "File sworn Gdansk Slip 3 witness testimony in Bremen and deliver duplicate microfilm to Dr. Helga Lindner's Notariat Steiger Basel vault."
       ],
       "trust_in_pc": 1.0,
       "suspicion": 0.0,
       "unaware_of": [
-        "Martin's upcoming Feb 21 acoustic bench test with CIA's Arthur Delaney."
+        "Graham Aldred arriving personally at Alcantara Port Office Sat Feb 20."
       ]
     },
     "oskar_lindholm": {
@@ -2263,7 +2659,7 @@
     "arthur_delaney": {
       "name": "Arthur Delaney",
       "status": "alive",
-      "current_location_id": "vienna_us_embassy_boltzmanngasse",
+      "current_location_id": "lisbon_alcantara_drydock",
       "injuries": [
         "Jagged scar across right shoulder blade from a 1968 Mekong river-patrol splinter."
       ],
@@ -2272,21 +2668,20 @@
         "cia_vienna_secure_pouch_receipt_book"
       ],
       "beliefs": [
-        "Brenner's blind 4-blade cavitation math proves the 14.2s acoustic signature belongs to a 3.20m screw with a 14mm Blade Two tip repair.",
-        "Brenner caught Miller's staged blackout valise snatch cold and fed us only a working dub."
+        "Frankfurt nitric-acid teardown proved British Plessey GH-UK/MOD-79 sabotage inside Lot D-19 CNC crates.",
+        "Traded Pullach/Lisbon Portela Gate Four Bremen-Basel transit voucher to Martin Brenner for Frame 41-47 Drop-Hatch cross-section; awaiting post-drydock evidence handover."
       ],
       "false_beliefs": [
-        "Completely unaware Martin slipped inside Crate One at 23:25, photographed the hidden British Plessey GH-UK/MOD-79 sabotage board, and pulled Laszlo Varga off the pier ahead of the dogs.",
-        "Assumes the sealed Siemens crates contain unmodified West German CNC electronics."
+        "Assumes Martin seeks only photographs under MV Tagus Belle rather than seizing original copper builder plates from submerged Caisson L-81-AL.",
+        "Unaware of Ivo Babic in Helsinki or Ines Monteiro's Setubal cliff cottage."
       ],
       "hidden_intentions": [
-        "Push Austrian forensic document examiners to trace the seized green-stripe transit stamp across Vienna's Danube print shops."
+        "Keep Portela Gate Four diplomatic clearance warm for mid-February while privately tracking Alcantara Drydock No. 3."
       ],
-      "trust_in_pc": 0.12,
-      "suspicion": 0.94,
+      "trust_in_pc": 0.45,
+      "suspicion": 0.7,
       "unaware_of": [
-        "The British sabotage module inside the seized crates.",
-        "Varga's Leopoldstadt shelter housing Zofia Zielinska."
+        "Key L-81-AL, Xabregas Helsinki invoice, and Setubal cliff cottage."
       ]
     },
     "laszlo_varga": {
@@ -2322,18 +2717,19 @@
         "zurich_vault_subkey_counterpart_glas44"
       ],
       "beliefs": [
-        "Turned 50 on Fri Mar 27; my Kloten Terminal A chauffeur watches London and Rome flights while Vienna police and Trieste borders hunt Brenner."
+        "Turned 51 on Sat Mar 27, 1982 in Zurich.",
+        "Received urgent Lisbon police-diver report confirming Caisson Locker L-81-AL was unlocked and MV Adriatic Pearl's original copper builder plates are missing."
       ],
       "false_beliefs": [
-        "Completely blind to Martin Brenner and Zofia Zielinska departing Terminal B for Lisbon Monday morning."
+        "Still unaware Martin Brenner is flying straight back toward Zurich/Trieste tonight carrying the primary copper plate."
       ],
       "hidden_intentions": [
-        "Keep Zurich's hands completely invisible while awaiting clean Vienna confirmation over the weekend."
+        "Order Trieste contacts to shred 1978 Ferrari Maritime red-slip bridge annexes and brace Zurich bank defenses."
       ],
       "trust_in_pc": 0.0,
       "suspicion": 0.99,
       "unaware_of": [
-        "Martin detecting the wiped keyhole graphite, sampling the cyanide coffee for BND Munich, and abandoning Neubau before midnight."
+        "Martin Brenner airborne east over Spain with Plate 1 in a lead-lined surveyor case."
       ]
     },
     "dr_katerina_horvat": {
@@ -2404,8 +2800,9 @@
         "bnd_pullach_cocom_watch_memorandum"
       ],
       "beliefs": [
-        "Confirmed via Madrid correspondents that CHF 420,000 (#BML-44-030380) and CHF 48,000 Vaduz funds cleared into Lisbon's Alcantara Drydock No. 3 escrow for MV Tagus Belle under Tomas Ferreira and Ines Monteiro.",
-        "CIA's Delaney uncovered the Plessey GH-UK/MOD-79 sabotage board in Frankfurt resin; returning to Pullach to keep Bonn from burying the dossier."
+        "Turned 47 on Fri Jan 08, 1982 in Munich.",
+        "Received Ines Monteiro's Trafaria cable confirming Zofia cleared Bremen/Basel safely and Lukas Steiner clears Portela east Monday Mar 29 evening.",
+        "Preparing Munich Reinsurance treaty challenge and Zurich customs cover ahead of Martin's arrival."
       ],
       "false_beliefs": [
         "Still unaware Nadia Volkova lives near Lake Zurich holding the Raketa vault sub-key or that Zofia Zielinska is sheltered in Vienna."
@@ -2413,7 +2810,7 @@
       "hidden_intentions": [
         "Carry verified photographic copies straight to my BND Pullach division director under eyes-only seal while backing Martin quietly toward Lisbon to catch Hull 414-B's physical reflagging."
       ],
-      "trust_in_pc": 0.99,
+      "trust_in_pc": 0.9,
       "suspicion": 0.02,
       "unaware_of": [
         "Nadia Volkova in Kusnacht and Zofia Zielinska in Leopoldstadt.",
@@ -2449,6 +2846,15 @@
         "cause": "Two catastrophic penetrating 9mm Parabellum gunshot wounds through lower left ribcage and abdomen sustained slamming the Reichsbrucke U-Bahn maintenance gate to shield Martin Brenner from Graham Aldred's hired south-ramp gunmen.",
         "official_cover_ruling": "Fatal casualty in midnight Vienna Danube bridge shooting attributed by municipal police to cross-border smuggling rivals.",
         "permanent_r10_status": "DECEASED_PERMANENT"
+      },
+      {
+        "name": "Captain Milos Novak",
+        "role": "Adriatic Coaster Master, MV Kvarner Star / MV Tagus Belle (age 52)",
+        "date_of_death": "1982-02-26T00:18:00+00:00",
+        "discovered_beat": 194,
+        "cause": "Multiple fatal 9mm gunshots through back and chest sustained on Alcantara Drydock No. 3 eastern sluice catwalk after breaking free from bridge guards and jamming the auxiliary sea-inlet sluice wheel with an iron bar to let Martin Brenner and Ines Monteiro escape rising floodwater.",
+        "official_cover_ruling": "Unidentified foreign sailor drowned in Alcantara Drydock No. 3 smuggling-dispute flooding incident.",
+        "permanent_r10_status": "DECEASED_PERMANENT"
       }
     ],
     "missing_or_declared_dead_pre_campaign": [
@@ -2469,7 +2875,12 @@
       {
         "date": "1980-05-05",
         "injury": "4.5-cm diagonal sheared-steel laceration across center of right palm (7 interrupted black-silk surgical sutures placed off-record by Dr. Katerina Horvat at Susak Naval Hospital)",
-        "mechanical_effect": "Right grip unusable for writing or heavy hauling for 3+ weeks (Martin writes awkwardly left-handed in s02_sess-06); neat surgical suture pattern immediately recognizable to sharp eyes like Clara Ferrari; leaves permanent diagonal right-palm suture scar."
+        "mechanical_effect": "Healed permanent diagonal right-palm suture scar; slight tension under heavy wrenching."
+      },
+      {
+        "date": "1982-02-26",
+        "injury": "5-cm permanent diagonal gunshot scar across left deltoid shoulder (6 silk sutures removed Mar 27) plus two healed cracked lower left ribs",
+        "mechanical_effect": "Permanent stiffened left-shoulder scar and slight overhead lift restriction when hoisting heavy transit cases."
       }
     ],
     "laszlo_varga": [
@@ -2489,6 +2900,13 @@
         "date": "1980-06-25",
         "injury": "Two catastrophic penetrating 7.62mm M70 / 9mm gunshot wounds through lower right back and chest sustained shielding Martin Brenner at Kantrida Pier Six",
         "mechanical_effect": "FATAL -- Branko Kovacic died permanently at 23:55 CET Wed Jun 25, 1980 mid-Gulf."
+      }
+    ],
+    "capt_milos_novak": [
+      {
+        "date": "1982-02-26",
+        "injury": "Multiple fatal 9mm gunshot wounds across chest and back on Alcantara Drydock No. 3 sluice catwalk",
+        "mechanical_effect": "FATAL -- Captain Milos Novak died permanently at 00:18 WET Fri Feb 26, 1982."
       }
     ]
   },
@@ -2552,7 +2970,7 @@
       ],
       "current_custodian": "martin_brenner",
       "planted_beat": 23,
-      "notes": "Echoed Thu Oct 16 - Sat Oct 18, 1980 (Beats 107 & 110): Martin showed Zofia Zielinska (27) Branko Kovacic's torn 'Z.Z. - Gdansk Slip 3' diazo blueprint fragment in Vienna; Zofia unveiled her complete 35mm Hull 414 microfilm strip and cross-indexed it against Lloyd's Register naming all three twin hulls (MV Kvarner Star, 'sunk' MV Adriatic Pearl, MV Illyria)."
+      "notes": "Echoed Tue Jan 12, 1982 (Beat 178): Zofia Zielinska translated her complete Hull 414 Gdansk Slip 3 microfilm ('Z.Z. - Gdansk Slip 3') onto Ines Monteiro's Alcantara Drydock No. 3 plan, pinpointing the 3.40m x 1.90m Drop-Hatch between Keel Blocks 7-8 (Frames 41-47, 1.45m clearance) and preparing an unattributed cross-section for Delaney."
     },
     "SEED_05": {
       "name": "The Missing Molar on Autopsy Radiograph Plate #79-412",
@@ -2567,7 +2985,7 @@
       ],
       "current_custodian": "martin_brenner",
       "planted_beat": 37,
-      "notes": "Echoed Tue Jun 24, 1980 (Beat 097): Dr. Katerina Horvat proved a second 3. Maj dock-fitter's medical chart (welder Stjepan Kralj, Basin Two) was razor-scrubbed from Susak Hospital's permanent register the exact same Sep 1979 week as Ivo Babic's missing-molar drowning (Plate #79-412)."
+      "notes": "Echoed Sun Dec 13, 1981 (Beat 172): Inspecting Xabregas dock-clinic supplies for Novak, Martin recovered a Helsinki Katajanokka medical requisition aboard M/V Borealis Star signed in Ivo Babic's exact Croatian block-numeral shorthand -- proving Babic is alive in Finland."
     },
     "SEED_06": {
       "name": "The Leap-Day Telex Header (1980-02-29 03:17 CET, Key GLAS-44)",
@@ -2601,7 +3019,7 @@
     },
     "SEED_08": {
       "name": "Captain Novak's Third Brass Engine-Room Key (Stamped L-81-AL)",
-      "status": "echoed",
+      "status": "paid_off",
       "planted_in": "s01_sess-06",
       "echo_in": [
         "s03_sess-04",
@@ -2610,9 +3028,9 @@
       "payoff_in": [
         "s04_sess-09"
       ],
-      "current_custodian": "capt_milos_novak",
+      "current_custodian": "martin_brenner",
       "planted_beat": 27,
-      "notes": "Echoed Tue Nov 25, 1980 (Beat 118): Inside Banque Maritime du Leman in Zurich, while Delacroix took a Geneva phone call and Keller distracted clerk Alain, Martin read upside-down across Alain's open crimson folder: 'Quarterly Escrow Maintenance Fee -- Alcantara Caisson Locker L-81-AL -- Lisbon Port Authority (CHF 14,500)', decoding the stamp on Captain Milos Novak's third brass key and pinpointing Lisbon's Alcantara Drydock as Hull 414-B's 1981 reflagging hub."
+      "notes": "PAID OFF Thu Feb 25, 1982 (Beat 192): Brass key L-81-AL unlocked submerged Caisson Locker L-81-AL in Alcantara Drydock No. 3, yielding MV Adriatic Pearl's original 320x210mm cast copper builder plates (LR 7411892) into Martin Brenner's custody."
     },
     "SEED_09": {
       "name": "The 14.2-Second Cavitation Beat on Nagra Reel #04",
@@ -2627,7 +3045,7 @@
       ],
       "current_custodian": "martin_brenner",
       "planted_beat": 42,
-      "notes": "Echoed Sat Feb 21, 1981 (Beats 136-137): 15-ips working dub of Nagra Reel #04 analyzed on Bruel & Kjaer 2033 spectrum analyzer and Tektronix scope (1.967 Hz shaft / 7.87 Hz 4-blade spike / 14.2s cavitation burst), then matched by Zofia Zielinska against Gdansk Slip 3 microfilm Margin Box 9 logging a 14mm Blade Two tip scarf weld specific to Hull 414-B (MV Adriatic Pearl)."
+      "notes": "Echoed Thu Feb 18, 1982 (Beats 186-187): Hydrophone recording of MV Tagus Belle off Belem Tower matched Trieste Reel 04C's exact 14.2-second starboard Blade Two cavitation knock within 0.1 seconds."
     },
     "SEED_10": {
       "name": "Laszlo Varga's Watermark-Inverted Austrian Transit Stamp",
@@ -2657,7 +3075,7 @@
       ],
       "current_custodian": "martin_brenner",
       "planted_beat": 48,
-      "notes": "Echoed Sat Sep 27, 1980 (Beat 103): Under Laszlo Varga's raking tungsten and UV watermark lamp in Leopoldstadt, Martin uncovered 21 microscopic needle-prick dots along the brown phosphorus striker strip of Dietrich Vogel's Cafe Hawelka matchbook (including the 4-1-8-2-5 frequency cluster and trailing index 03/44/81/17-09), partially undecoded without Vogel's locked Kromer safe index table."
+      "notes": "Echoed Sat Mar 27, 1982 (Beat 197): Unarmed cornered Stasi officer Dietrich Vogel confirmed Aldred's sabotaged CNC chips wrecked a Soviet naval test bench and gave Martin the first half of the Cafe Hawelka matchbook decryption rule (KROMER-52 odd-pairs), reserving the second offset half for future 1984 leverage."
     },
     "SEED_12": {
       "name": "Salt-Stained Zurich Wire Receipt (CHF 420,000, Nereus Maritime AG)",
@@ -2691,7 +3109,7 @@
     },
     "SEED_14": {
       "name": "The Cracked Bakelite Radio Crystal (4182.5 kHz)",
-      "status": "planted",
+      "status": "echoed",
       "planted_in": "s02_sess-08",
       "echo_in": [
         "s04_sess-07",
@@ -2702,7 +3120,7 @@
       ],
       "current_custodian": "martin_brenner",
       "planted_beat": 87,
-      "notes": "Planted Mon Jun 02, 1980 (Beat 087): Martin salvaged the hairline-cracked dark-brown Bakelite quartz radio oscillator crystal stamped '4182.5 kHz' (with twin brass pins) and an encoded Baltic-Adriatic shortwave schedule from the waxed green biscuit tin inside the collapsed 1944 Karst culvert above Opicina."
+      "notes": "Echoed Thu Feb 04, 1982 (Beat 181-182): Receive-only test of the 4182.5 kHz Bakelite crystal aboard Sao Tiago off Cabo Espichel yielded zero Tagus beacon and only faint Nordic weather skip (OHG), linking Karst tag HK-ICE and Ivo Babic's Xabregas invoice to Helsinki Katajanokka winter ice convoys."
     },
     "SEED_15": {
       "name": "Martin's 1971 Genoa Drydock Notebook (The Torn Page 114)",

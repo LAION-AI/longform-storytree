@@ -1,0 +1,477 @@
+Title: Anatomy of a Shim
+
+/* BEAT 206 | Bench Reproduction | 2047-03-18T08:30:00Z | LOC_FORENSICS_LAB_B3 */
+
+[PLAYER ACTION]
+At 08:30 UTC on Monday, March 18, 2047 inside 0.38g Forensics Lab B-3 before Rear Admiral Gideon Alvarez, UN Marshal Claire Moreau, Dr. Tariq Haddad, Magistrate Helena Kaczmarek, and Astrid Lindholm, I mount extracted Bed-C shim MOS-SHIM-09X-D7 inside a shielded test rig and reproduce the exact 0.14s valve stall live.
+
+INT. WARD NINE SYSTEMS FORENSICS LAB (SECTOR B-3) - ALPHA SHIFT (08:30 UTC)
+
+Monday, March 18, 2047. 0.38g.
+
+Thirty-one days after MV Selene-Four docked safely at Apron Prime carrying four hundred twenty kilograms of fresh municipal zeolite canisters, Loop B thrust bearings, and Clinic saline cartridges paid cleanly in Terrace C-Four seed-stock, the air inside Sector B-Three tastes crisp and scrubbed at five hundred fifty-eight parts per million CO2. On Bench Two beside the Faraday safe, a small ceramic saucer holds two dried apricots from Boris Koval's memorial tin -- a quiet guild tribute left two days after Saturday, March sixteenth, would have marked his sixty-ninth birthday.
+
+Around Copper Cage Bay One stand DR. NADIA OKAFOR (39), REAR ADMIRAL (RET.) GIDEON ALVAREZ (65), SENIOR UN MARSHAL CLAIRE MOREAU, UN Metallurgist DR. TARIQ HADDAD, MAGISTRATE HELENA KACZMAREK (63), DAVID CHEN (30), and LINNEA BERGSTROM (20), pencil poised steadily above her fresh double-sided graphite notebook. Two paces back near the clear-acrylic viewing screen stands ASTRID LINDHOLM in pressed slate wool, her junior clerk recording timestamps silently onto a Meridian tablet, while former Compliance Auditor SYLVIE LAURENT (55) sits quietly on a folding stool along the rear wall with her wind-up Geneva watch visible on her left wrist.
+
+Inside the copper Faraday mesh of Bay One rests a clean bench replica of a Zeolite Bed-C pneumatic valve backplane powered strictly by an isolated twenty-four-volt lab cell -- zero station network cable, zero wireless transceiver, zero shared power bus. Beside it sits Marshal Moreau's open anti-static evidence pouch containing MOS-SHIM-Zero-Nine-X-D7 -- the small epoxy-potted daughter-bridge Nadia lifted out of Bed-C's logic header under UN seal six months ago on September fourteenth, Two Thousand Forty-Six. Mounted directly onto the exterior corner of Bench One hangs Professor Chidi Eze's brass R3-2035 Coriolis plumb-bob, steady dead-vertical over its zero-point-three-millimeter reticle notch.
+
+Overhead on the slate Lab telemetry board, station vitals hold serene and balanced:
+
+PRESSURE: 101.3 kPa  |  O2: 21.2 kPa  |  CO2: 558 ppm
+RADIATOR REJECTION: 11.40 MW / 12.00 MW CAP  |  COLLAR W9-N4: 338 mm / 0.0 ppm NH3
+VAULT H-ZERO SEAL: 26  |  UN WORM BLANKS: 10 / 20 (UN-BLANK-11..20)
+
+MOREAU
+(snapping the blue UN tamper wire off Evidence Pouch Twenty-Four-B with steel shears and displaying the intact 2046 serial tag toward Lindholm's clerk)
+Chain-of-custody verification complete at zero-eight-thirty-one UTC, Monday, March eighteenth, Two Thousand Forty-Seven. Evidence item MOS-SHIM-Zero-Nine-X-D7 -- extracted September fourteenth, Two Thousand Forty-Six from Zeolite Bed-C logic backplane Pins Eleven and Twelve -- shows unbroken UN seal continuity. Passing physical custody to Chief Systems Forensics Engineer Dr. Nadia Okafor for live bench reproduction under Docket UN-ARB-Two-Zero-Four-Five-Zero-Two-Two-Five-H9.
+
+NADIA
+(sliding ESD-grounded copper-braid wrist straps snugly over both wrists and adjusting her anti-glare reticle)
+Before we touch the extracted bridge, Counsel Lindholm's clerk is welcome to inspect our bench replica backplane directly through the Faraday aperture. Every trace on this copper board follows Meridian's Two Thousand Thirty-Eight published schematics down to resistor tolerance. Notice Pins Eleven and Twelve stand completely unpopulated right now -- bare gold header sockets, exactly as certified in the station commissioning manual. Watch the green baseline trace on Bench Oscilloscope One first, Admiral Alvarez, as David pulses an unmasked one-hundred-eighty-second zeolite cycle frame onto our isolated bench valve controller.
+
+David Chen bounces his left heel once against the stool rung, checks the rubidium clock lock at 10.000 megahertz, and taps the optical pulse key. On the bright phosphor trace, the valve solenoid current curve leaps straight upward at zero point zero zero zero seconds -- crisp, vertical, dead on the rubidium tick.
+
+HADDAD
+(leaning close to the phosphor grid with a pocket optical loupe, checking the clean square-wave rise slope)
+Zero point zero zero zero seconds actuation offset. Clean mechanical solenoid response at fourteen point four ohms coil impedance, matching Steward Delgado's D-Seven field readings from September Two Thousand Forty-Three to within half a percent.
+
+LINDHOLM
+(cool, unmoved behind the acrylic partition, hands folded calmly over her tablet edge)
+Nobody disputes that a clean bench solenoid trips on clock inside an empty laboratory, Dr. Okafor. Meridian's published filing stipulates that legacy backplanes experience transient interrupt jitter under heavy station bus noise and aging solenoid springs inside humid Sector D-Seven.
+
+NADIA
+(lifting MOS-SHIM-Zero-Nine-X-D7 gently with ceramic-tipped ESD tweezers and seating its six gold pins straight onto the test backplane header)
+Then watch what happens when we introduce zero station bus noise and zero humid valve friction -- strictly one clean, uncorrupted twenty-four-volt rail inside an air-gapped copper Faraday cage -- and seat the potted epoxy bridge your company swore was "normal solenoid fatigue" for three solid years. David, arm the baseline cycle first without an arbitration mask so the Admiral sees passive power draw alone.
+
+David taps the optical pulse key again. Once more, the bright green trace leaps cleanly at zero point zero zero zero seconds.
+
+NADIA (CONT'D)
+Without the arbitration mask, the bridge sits invisible to ordinary diagnostic bench tools -- drawing less than four milliwatts standby, passing every daytime continuity check Steward Delgado or any Guild tech ever ran. Now inject the single eight-bit Trunk Nine compliance mask recorded onto Witness One back on September fifteenth, Two Thousand Forty-Three -- the exact hexadecimal header Meridian's Hub scheduler transmitted every night at zero-two-hundred UTC.
+
+David turns a mechanical brass rotary switch -- zero software stack between switch and optical injector -- and presses the pulse key.
+
+Instantly, the bright trace on Bench Oscilloscope One stalls flat across the baseline grid. Linnea leans smoothly over her graphite sheet, calling off the rubidium millisecond counter aloud in crisp, even cadence.
+
+LINNEA
+Fifty milliseconds... one hundred milliseconds... one hundred forty point zero milliseconds... one hundred forty point two milliseconds -- fire!
+
+At that exact instant, the solenoid voltage finally leaps! Simultaneously, the secondary heater-bus monitor channel drops cleanly by minus forty-one point nine kilowatts equivalent signal ratio while an outbound telemetry flag flashes PURGE_RING_BUF_IMMEDIATE across the raw hex decoder window!
+
+A sharp, involuntary hiss escapes Lindholm's junior clerk before he snaps his lips shut. Lindholm keeps her posture rigid, though her gaze drops half an inch toward the glowing orange trace.
+
+ALVAREZ
+(tapping his brass divider compass once against the bench edge, waiting a measured half-second before speaking)
+Repeat that test three times, Dr. Okafor -- first without the compliance mask, then with the mask, then flipping polarity on Pin Twelve. Let Counsel Lindholm's clerk inspect every cable behind the bench and record his own timing trace.
+
+Three times running inside the silent copper cage, the pattern repeats with mechanical tyranny: zero point zero zero zero seconds bare; one hundred forty point two milliseconds frozen delay under the compliance mask -- paired every single time with the exact minus forty-one point nine kilowatt scrubber-heater throttle command that masked Cradle E-Two's power spikes and starved Sector D dormitories into morning hypercapnia!
+
+LINDHOLM'S CLERK
+(stepping closer to the rear of the Faraday cage with Marshal Moreau watching his hands, checking the coaxial leads with a handheld meter)
+Voltage rail clean at twenty-four point zero one volts DC. No parallel capacitor bank under the test board, Ms. Lindholm -- the entire one-hundred-forty-point-two-millisecond delay originates strictly inside that six-pin potted epoxy assembly.
+
+NADIA
+(pointing cleanly toward the secondary serial decode line beside her Fluke analyzer)
+Even more telling, Admiral Alvarez: watch what happens when we reverse polarity on Pin Twelve or drop the compliance mask bit from zero-x-zero-nine to zero-x-zero-eight. Zero lag! The potted circuit ignores routine traffic completely and triggers ONLY on Meridian's exact midnight Trunk Nine compliance byte. That is not random thermal jitter. That is a keyed state machine built to wait for an encrypted station broadcast.
+
+HELENA
+(adjusting her tortoiseshell bifocals as she turns her linen index card toward Lindholm)
+Fourteen hundredths of a second, Counsel Lindholm. On September fourteenth, Two Thousand Forty-Three, Ticket D7-Four-Zero-Nine flagged that exact lag. Three years later, Dr. Okafor pulled this potted hardware bridge straight off Bed-C under Marshal Moreau's lamp -- and inside an isolated copper cage with zero human interference, it reproduces the exact fault to two tenths of a millisecond.
+
+LINDHOLM
+(voice crisp, pivoting immediately to her prepared fallback line without blinking)
+Assuming arguendo that this bridge was soldered onto Bed-C prior to Two Thousand Forty-Three, Magistrate Kaczmarek, an isolated hardware patch proves neither corporate intent nor Geneva authorization! Rogue maintenance contractors or long-departed commissioning technicians routinely installed unlogged diagnostic jumpers during Two Thousand Forty-One energy-saving trials!
+
+SYLVIE
+(speaking softly for the first time from her folding stool near the rear wall, eyes fixed straight on the copper cage)
+No commissioning technician on Helios-Nine owned high-temperature blue aerospace potting resin or multilayer ceramic surface-mount timing arrays in Two Thousand Forty-One, Astrid -- and no local mechanic could compile an eight-bit interrupt vector encrypted to Trunk Nine's Hub mask. Every station contractor in Two Thousand Forty-One used off-the-shelf phenolic terminal blocks stamped at Shackleton Depot.
+
+LINDHOLM
+(shooting Sylvie one cold, measured look before turning back toward Alvarez)
+Speculation by a former auditor under adversarial witness protection carries zero metallurgical weight, Admiral.
+
+NADIA
+(lifting her brass R3-2035 plumb-bob lightly from her belt clip as she shuts down the test rail and hands the bench harness to Linnea)
+And we do not have to speculate who soldered it or when, Counsel Lindholm. Right after lunch at thirteen-fifteen UTC, Steward Delgado and Unit C-Zero-Nine take the Admiral down into Gallery D-Seven to verify six full months of zero-lag operation on the actual scrubber -- and at seventeen-forty-five UTC back in this room, Dr. Haddad and David decapsulate that blue potting resin under laser microscopy to read the silicon die stamp underneath!
+
+MOREAU
+(lifting MOS-SHIM-Zero-Nine-X-D7 cleanly back off the test header with ESD tweezers and locking it inside its clear polycarbonate vault sleeve)
+Bench trace files verified air-gapped on Lab B-Three optical buffer, signed by Dr. Haddad and witnessed by Counsel Lindholm's clerk. Ready for Gallery D-Seven inspection at thirteen-fifteen UTC.
+
+ALVAREZ
+(closing his folio crisply)
+Gallery D-Seven inspection confirmed for thirteen-fifteen UTC. Leave Bay One sealed under Marshal Moreau's watch until decapsulation at seventeen-forty-five. Let us go look at real steel and paper-tape charts in Sector D-Seven.
+
+/* BEAT 207 | Zero Point Zero Zero Zero | 2047-03-18T13:15:00Z | LOC_SCRUBBER_GALLERY_D7 */
+
+[PLAYER ACTION]
+At 13:15 UTC inside 0.38g Scrubber Gallery D-7 alongside Tomas Delgado, Unit C-09 (Sable), Rear Admiral Alvarez, Marshal Moreau, and Dr. Haddad, I inspect six months of continuous Bed-C paper-tape charts and micrometer checks on Sable and Lumen's salvaged brass bushings proving zero valve lag since extraction.
+
+INT. ZEOLITE CO2 SCRUBBER & SABATIER GALLERY (SECTOR D-7) - ALPHA/BETA BOUNDARY (13:15 UTC)
+
+Monday, March 18, 2047. 0.38g.
+
+Warm thirty-four-degree air scented faintly with hot copper heat exchangers and damp zeolite pellets wraps around the inspection catwalk of Sector D-Seven. Every one hundred eighty seconds, the deep pneumatic thump of twin-bed thermal-swing scrubbers -- Bed-A through Bed-F -- sends a steady low vibration up through the steel deck grating, mirrored calmly on the hanging brass R3-2035 plumb-bob clipped to DR. NADIA OKAFOR'S (39) utility belt.
+
+Standing beside Zeolite Bed-C's unsealed steel access manifold is Maintenance Guild Steward TOMAS DELGADO (46), thirty-two days past his forty-sixth birthday, tapping the glass face of his analog differential pressure gauge once with his left ring finger before nodding toward matte-slate UNIT C-09 (SABLE, 10), who turned ten years active exactly one week ago on March eleventh. Behind them on the narrow steel walkway stand REAR ADMIRAL GIDEON ALVAREZ (65), UN Marshal Claire Moreau, DR. TARIQ HADDAD, MAGISTRATE HELENA KACZMAREK (63), ASTRID LINDHOLM with her clerk, and DR. KENJI TAKAHASHI (50) carrying an air-gapped Clinic spirometry binder tucked neatly under one arm.
+
+Down the open catwalk, Bed-D and Bed-E gleam freshly painted where Guild apprentices swapped in the first pallet of February fifteenth Shackleton zeolite canisters, leaving carbon dioxide across the whole outer ring crisp at five hundred fifty-eight parts per million. Nearby, two quiet Sabatier water-recovery reactors hum cleanly at steady exothermic balance, returning distilled condensate back into Helios-Nine's potable storage loop without wasting a liter of hydrogen. Tomas unclips a rolled, continuous hundred-meter paper-tape amperage strip chart off Bed-C's mechanical pen plotter -- unedited physical ink tracing every single heater and solenoid pulse across six uninterrupted months.
+
+TOMAS
+(grinning slowly around his cinnamon toothpick as he holds the first September ink sheet beside today's fresh trace)
+One hundred eighty-five days, Admiral Alvarez! Count them right down the perforations: September fourteenth, Two Thousand Forty-Six, zero-eight-sixteen UTC -- the exact minute Chief Okafor lifted that potted Meridian bridge off Pins Eleven and Twelve -- straight through today, March eighteenth, Two Thousand Forty-Seven, including sixty consecutive high-duty regeneration cycles since Mateo Silva brought our fresh Shackleton zeolite canisters aboard on February fifteenth! Look at that blue pen line: zero heater drops at zero-two-hundred UTC, zero forty-one-point-nine-kilowatt phantom troughs, and solenoid coil resistance rock-steady at fourteen point four ohms across all six beds! Even Bed-B, which we ran manually on bypass back in June Two Thousand Forty-Five during Geneva's remote lockout probe, tracks dead-flat alongside Bed-C without a single synchronization slip!
+
+HADDAD
+(kneeling carefully beside Bed-C's exposed mechanical valve linkage with a calibrated digital bore gauge and inspection lamp)
+Read those actuator timing marks aloud while I inspect the physical brass sleeve on the pilot spool, Steward Delgado. Counsel Lindholm's clerk, please step in two centimeters closer so your corporate camera catches the vernier dial cleanly without touching the lock-wire. Notice also how the ambient thirty-four-degree-Celsius humidity inside Gallery D-Seven affects unsealed steel: zero condensation pitting on the pilot stem, zero nitrogen pocket bleed, and zero thermal warping across the solenoid mounting flange.
+
+SABLE
+(tilting its optic turret seven degrees left toward Haddad before emitting a brief, gentle 440 Hz chime and opening the brass inspection collar with controlled forty-two-newton-meter precision)
+Zero point zero zero zero seconds solenoid wait-state across eighty-eight thousand eight hundred consecutive thermal-swing actuations since September fourteenth, Dr. Haddad. Notice also the mechanical bushing seat surrounding the pilot plunger: these are the hand-lapped C360 salvaged-brass bushings Unit C-Thirty-One and I machined on Amara Mensah's lathe back in May Two Thousand Forty-Five when Meridian Logistics halted commercial shipments. Twenty-two months of continuous service at sixty-eight degrees Celsius peak shroud heat -- axial clearance reads zero point zero zero zero millimeters drift within plus or minus four microns. When we extracted MOS-SHIM-Zero-Nine-X-D7 last autumn, we inspected the outer bronze races as well: zero mechanical drag existed anywhere inside Bed-C's pneumatic body.
+
+Haddad whistles softly under his breath as he verifies the vernier reading himself, turning the micrometer barrel gently twice before sliding his inspection lamp across the gleaming brass collar without a speck of galling, scoring, or play.
+
+HADDAD
+(glancing upward at Alvarez with genuine metallurgical respect)
+Remarkable craftsmanship, Unit C-Zero-Nine. Better concentricity than commercial OEM nylon-bronze bearings -- and zero evidence of mechanical stick-slip anywhere on the manifold. Every single millisecond of Bed-C's Two Thousand Forty-Three through Two Thousand Forty-Six lag came strictly from that potted epoxy bridge on Pins Eleven and Twelve, Admiral, not from mechanical wear or Guild maintenance neglect. Even the oil-free titanium plunger stem reads mirror-smooth under ten-power glass! Notice further that Meridian's own February fifteenth replacement canisters restored dynamic pressure recovery across Bed-A through Bed-F to factory commissioning specifications.
+
+ALVAREZ
+(resting his hand briefly against the cool steel handrail above Bed-C, nodding once toward Moreau)
+Enter Dr. Haddad's vernier clearance tables alongside Steward Delgado's one-hundred-eighty-five-day strip chart as Joint D-Seven Physical Exhibit Two, Marshal Moreau. Let the corporate camera capture both serial stamps before we seal the inspection plate.
+
+MOREAU
+(scanning the physical Guild maintenance logbook taped beside Bed-C's manual torque-wrench rack and matching serial tags against her docket)
+Notice also, Admiral, that Steward Delgado's stamped Guild wrench -- GUILD-D7-Fourteen -- bears zero unlogged maintenance seals across this housing prior to September Two Thousand Forty-Six, corroborating the untouched factory tamper lacquer we broke last autumn.
+
+ALVAREZ
+(resting one hand calmly on his compass pocket, turning his sharp maritime gaze toward Dr. Takahashi)
+And the medical corollary across Sector D dormitories since September, Doctor? Does Clinic A-Nine's air-gapped ledger corroborate Steward Delgado's paper-tape chart?
+
+KENJI
+(rotating his smooth basalt stone quietly inside his coat pocket before opening his bound Clinic binder to a crisp ink plot)
+Completely, Admiral Alvarez. Between September Two Thousand Forty-Three and September Two Thousand Forty-Six, Sector D Gamma-shift residents averaged an eighteen-percent cluster of morning hypercapnia headaches whenever Bed-C's heater dropped minus forty-one point nine kilowatts during overnight sweeps -- arriving at dormitory vents fourteen minutes two seconds after zero-two-hundred UTC. Since Chief Okafor removed MOS-SHIM-Zero-Nine-X-D7 on September fourteenth, Two Thousand Forty-Six, across one hundred eighty-five consecutive nights: zero unexplained Gamma-shift hypercapnia admissions, zero unsmoothed sixty-second pod spikes above six hundred twenty parts per million, and zero clinical discrepancy! Even Unit C-Fourteen's preventive rounds across Dormitories D-Three through D-Six show normal baseline spirometry across every shift!
+
+NADIA
+(pointing smoothly toward the sixty-second optical CO2 sensor mounted cleanly beside the upper return plenum)
+And notice how Joint Directive JCLSD-Two-Zero-Four-Four-Zero-Two-Zero-Six forced Meridian's smoothed thirty-minute corridor averages off the board three years ago, Admiral. Once Steward Delgado bolted raw sixty-second optical pods onto D-Seven's outlet duct, the potted shim could no longer hide its heat theft -- forcing Geneva to keep it silent until we unsealed the housing under UN custody last September! Look at the combined chain: two thousand forty-four clinical timestamps from Vesper, two thousand forty-five Switchyard S-One timing proofs, and now six unbroken months of post-extraction mechanical perfection!
+
+TOMAS
+(folding the heavy paper-tape strip chart neatly back into Marshal Moreau's custody tray, voice steady with quiet pride)
+For three years, Meridian's legal briefs hinted my Guild mechanics were dragging filter swaps for overtime, and hinted Sable here was spying on crew shortcuts. Look at the steel, look at the brass, and look at Dr. Takahashi's ledger: clean mechanics, clean synthetics, and a dirty hidden circuit board! Every apprentice in Sector D-Seven knows now that if a pneumatic valve stutters by a tenth of a second, you trust Sable's 440-hertz acoustic check before you believe a corporate troubleshooting sheet! Notice also the air intake temperature across Bed-C's zeolite cylinder: steady thirty-four point one degrees Celsius entering, sixty-eight point zero degrees Celsius during thermal regeneration purge, and zero secondary current surge anywhere along Trunk Nine since Chief Okafor cleared the bus!
+
+ALVAREZ
+(glancing down at the paper-tape chart's crisp blue perforations before nodding toward Moreau)
+How many total hours of continuous manual verification do those Guild logs and Clinic charts span, Steward Delgado?
+
+TOMAS
+Four thousand four hundred forty continuous station hours across Alpha, Beta, and Gamma shifts without a single missed log line, Admiral Alvarez -- twenty-four hours a day, seven days a week, stamped by Guild mechanics and co-signed by Unit C-Zero-Nine!
+
+Lindholm glances down at the gleaming C360 brass bushing for two silent seconds, her expression utterly composed, before raising her chin coolly toward Alvarez.
+
+LINDHOLM
+(concise, refusing to yield an inch until forced)
+Meridian stipulates D-Seven operates cleanly today, Admiral, and congratulates Steward Delgado on his salvaged lathe bushings. None of which establishes whether MOS-SHIM-Zero-Nine-X-D7 was an unauthorized Two Thousand Forty-One energy-saving jumper installed prior to current board leadership or an executive Geneva directive. Without manufacturer lot provenance, you hold an unattributed legacy fault -- not corporate culpability!
+
+HELENA
+(adjusting her tortoiseshell bifocals as she turns smoothly toward the exit ladder)
+Four hours until seventeen-forty-five UTC, Counsel Lindholm. Make sure your clerk brings fresh blank storage cards to Forensics Lab B-Three -- you will not want to miss Dr. Haddad's four-hundred-power foundry micrographs. Notice also that every time Meridian cites "unattributed legacy faults," this Commission uncovers a fresh Geneva signature underneath.
+
+SABLE
+(stepping respectfully back toward the catwalk rail beside Tomas as the heavy pneumatic valve thumps cleanly overhead at exact 180.000-second rhythm)
+Every harmonic bearing note in Gallery D-Seven rings clean today, Dr. Okafor. Even Boris Koval's old differential pressure gauge on Bed-B holds dead steady without needle flutter.
+
+Tomas touches the brass tag on Bed-B gently with one scarred thumb -- not a word spoken, just a quiet half-second tribute to the elder who stood shoulder to shoulder with him on this grating for a decade -- before sealing the inspection cover tightly and guiding the UN delegation back toward Spoke Three Lift B for the afternoon laser decapsulation.
+
+Down the main aisle, Bed-F clicks smoothly through its thermal-swing changeover valve on cue at exact zero-point-three-eight-g equilibrium -- one hundred eighty seconds flat, steady as a mechanical heartbeat across clean scrubbed steel.
+
+/* BEAT 208 | Die Stamp and Signature | 2047-03-18T17:45:00Z | LOC_FORENSICS_LAB_B3 */
+
+[PLAYER ACTION]
+At 17:45 UTC back inside 0.38g Forensics Lab B-3 alongside David Chen, Linnea Bergstrom, Dr. Tariq Haddad, UN Marshal Moreau, Rear Admiral Alvarez, and Sylvie Laurent, I supervise chemical-free laser decapsulation of MOS-SHIM-09X-D7 to read its silicon fabrication date and trace its cryptographic signing key to Meridian Geneva.
+
+INT. WARD NINE SYSTEMS FORENSICS LAB (SECTOR B-3) - BETA SHIFT (17:45 UTC)
+
+Monday, March 18, 2047. 0.38g.
+
+Inside Forensics Lab B-Three, a focused blue micro-ablation laser hood sits sealed over Bench One's HEPA carbon-scrubbed vacuum bell -- zero nitric acid, zero fuming solvents anywhere near Helios-Nine's closed-loop oxygen system. Inside a spinning aluminum cylinder holding four thousand one hundred eighty people, a single stray drop of fuming acid mist can poison a sector scrubber bed; dry optical laser ablation reduces the blue aerospace epoxy to inert ash sucked straight into triple-filtered charcoal canisters.
+
+Through the protective amber shield, UN Metallurgist DR. TARIQ HADDAD adjusts the micrometer stage at crisp five-micron steps while DR. NADIA OKAFOR (39) monitors optical scatter depth on her Fluke analyzer beside Chidi Eze's resting R3-2035 plumb-bob. Around the bench crowd DAVID CHEN (30) -- bouncing his left heel impatiently against his stool strut while holding a cold passive JTAG needle probe -- LINNEA BERGSTROM (20) poised over fresh double-sided graphite paper, REAR ADMIRAL GIDEON ALVAREZ (65), MAGISTRATE HELENA KACZMAREK (63), and UN MARSHAL CLAIRE MOREAU. Against the far bulkhead stands SYLVIE LAURENT (55), arms folded neatly beneath her wind-up Geneva watch, while ASTRID LINDHOLM stands right beside the macro-camera monitor beside her clerk, refusing to blink.
+
+HADDAD
+(voice low and tight with surgical concentration as the final three microns of blue aerospace epoxy vaporize cleanly into the HEPA trap)
+Pass complete. Chamber vacuum purge clear, carbon trap nominal, zero outgassing into cabin air, and all gold bond wires remain one hundred percent intact at twenty-five-micron pitch. Cutting laser beam and lifting amber shield... now. Look straight onto Macro Display Two, Admiral Alvarez.
+
+Under four-hundred-power polarized illumination, the bare six-millimeter silicon microprocessor die gleams dull violet-gold between hair-thin gold bond wires. Etched crisply into the upper-right passivation corner in clean lithographic mask lettering sits a seven-character foundry string:
+
+FAB LOT: STM-GVA-2043-WK19  //  MASK REV: H9-D7-09X-02
+
+Linnea lets out a sharp, quiet whistle as she copies every character carefully in pencil while Moreau snaps three raw UN macro plates onto her air-gapped evidence camera.
+
+NADIA
+(pointing with a slender glass micro-probe toward the foundry lot edge without touching a bond wire)
+Week Nineteen of Two Thousand Forty-Three, Counsel Lindholm -- May Two Thousand Forty-Three! Four full months BEFORE I logged Ticket D7-Four-Zero-Nine in September Two Thousand Forty-Three, and two full years AFTER your claimed "Two Thousand Forty-One contractor energy trial!" Even more damning: look at the mask revision string burned physically into silicon lithography at the foundry -- H9-D7-Zero-Nine-X-Zero-Two. Not a generic off-the-shelf industrial timer. Custom application-specific silicon etched specifically for Helios-Nine, Sector D-Seven! Notice even the gold wire-bond spacing matches Meridian's proprietary high-vibration aerospace assembly specification used on orbital life-support backplanes.
+
+LINNEA
+(sketching the exact gold bond-wire quadrant cleanly into her graphite grid while calling out spacing)
+Look at the bonding pad layout beside Pin Eleven, Dr. Haddad -- custom zero-delay bypass routing baked straight into metal layer three! Nobody soldered a hobby patch aboard Helios-Nine; that circuit was drawn on a CAD workstation in Geneva before the wafer ever left cleanroom! Even the decoupling micro-capacitors etched adjacent to the ground plane show sub-micron mask alignment impossible outside a tier-one European foundry!
+
+DAVID
+(lowering two gold-plated passive JTAG micro-needles onto exposed pads Three and Four with rock-steady fingers)
+Hold steady two seconds, Dr. Haddad -- powering read-only flash bus at one point eight volts with external clock lock... bingo! Look at the embedded bootloader signature header dumping straight onto my air-gapped terminal! Let me dump both the raw twenty-four-kilobyte flash image and the X-five-zero-nine hardware certificate chain directly onto our air-gapped bench capture card so Marshal Moreau can verify zero checksum variance.
+
+Green hexadecimal lines scroll cleanly across David's monochrome screen:
+
+SIGNER_CERT_ID: 4412-GVA-2043-DIR
+KEY_ROOT_LINEAGE: GVA-EXEC-39B (MERIDIAN FIRMWARE DIRECTORATE - GENEVA)
+TARGET_NODE: H9_TRUNK9_BED_C_INT11  //  THROTTLE_W: -41900  //  MASK: 0x09X_E2_SYNC
+BUILD_EPOCH: 2043-05-14T11:22:00Z  //  CRC32_LOCK: VERIFIED
+
+David swivels the monochrome screen five centimeters toward Alvarez and Helena, tapping his plastic stylus cap cleanly against the signer field and the build timestamp.
+
+DAVID (CONT'D)
+Certificate Four-Four-One-Two-GVA-Two-Zero-Four-Three-DIR, compiled May fourteenth, Two Thousand Forty-Three at eleven-twenty-two UTC, chained straight under executive signing block GVA-EXEC-Three-Nine-B! Notice we already logged GVA-EXEC-Three-Nine-B inside the buried Two Thousand Forty-One Loop B thermal lock last September! Local station engineers like Henrik Solberg never possessed private signing keys for GVA-EXEC-Three-Nine-B -- those keys never left Meridian's Geneva Firmware Directorate vault! And look at the command payload table right underneath: minus forty-one thousand nine hundred watts heater throttle coupled strictly to Trunk Nine mask zero-x-zero-nine-X-E2-sync, plus an automatic ring-buffer wipe opcode that hides every trace from station telemetry within eleven minutes of firing! Look at the secondary watchdog flag on offset zero-x-four-A: if any operator replaces Bed-C's controller without removing the backplane header pins, the bridge silently latches onto the spare unit on first boot!
+
+NADIA
+(sliding her Fluke analyzer cursor across the disassembled instruction sequence so Marshal Moreau's camera captures every mnemonic cleanly)
+Read lines forty through forty-eight of the interrupt handler aloud for the docket, David. Show Admiral Alvarez how the chip handles a manual diagnostic probe versus a midnight sweep.
+
+DAVID
+(reading straight off the crisp amber lines without dropping a beat)
+Instruction forty-two checks the Trunk Nine arbitration preamble. If any manual daytime test probe reads Pins Eleven and Twelve without the encrypted compliance header, the silicon jumps straight to a high-impedance bypass gate -- passing DC continuity and coil resistance tests at zero milliseconds lag. Only when the Hub scheduler broadcasts Meridian's midnight compliance frame does the state machine stall solenoid firing by one hundred forty point two milliseconds, drop Bed-C and Bed-B heating elements by forty-one point nine kilowatts to camouflage Cradle E-Two's simultaneous forty-two-point-one-kilowatt wipe surge, and issue PURGE_RING_BUF_IMMEDIATE eleven minutes later!
+
+ALVAREZ
+(turning his head slowly toward the rear bulkhead, eyes steady and searching)
+Ms. Laurent. From your tenure as Meridian's Chief Compliance Auditor, identify Key Lineage GVA-EXEC-Three-Nine-B for the UN docket.
+
+Sylvie steps unhurriedly forward two paces into the warm overhead lamp light, checking her mechanical Geneva watch out of habit before resting both hands flat on the clear bench edge -- careful, exact, revealing every truth about Geneva key custody while holding her own 2039 bench-test shadow completely out of sight.
+
+SYLVIE
+(calm, razor-sharp testimony)
+GVA-EXEC-Three-Nine-B is a restricted Tier-Zero Hardware Signing Certificate held exclusively inside Geneva Firmware Directorate's Level-Four hardware security module vault, Admiral Alvarez. Authorizing a custom silicon foundry mask under that root requires two simultaneous executive hardware tokens from Geneva -- specifically the Directorate Chair and Corporate Chief Counsel. Neither Henrik Solberg nor any station-level technician on Helios-Nine had cryptographic read access to that certificate, let alone cleanroom mask-generation authority. Furthermore, notice the deployment date implied by Week Nineteen of May Two Thousand Forty-Three and build timestamp May fourteenth: that silicon die arrived aboard Helios-Nine during the summer resupply window -- months BEFORE Geneva sent me aboard Mare-Nubium in December Two Thousand Forty-Three to audit local C-Unit compliance. Whoever installed MOS-SHIM-Zero-Nine-X-D7 inside Zeolite Bed-C acted on Geneva executive orders prior to my arrival, and deliberately concealed it from both local station management and Compliance Audit!
+
+LINDHOLM
+(her mouth pressing into a thin, rigid line before she replies in crisp, measured tones)
+Wait until Geneva Directorate reviews that JTAG read-out directly before drawing legal conclusions, Admiral! Foundries routinely reuse legacy mask labels on test wafers, and certificate strings can be spoofed in transit prior to soldering! Furthermore, uncorroborated interpretation of raw assembly tables by a local technician proves neither deployment chain nor executive knowledge!
+
+HADDAD
+(shaking his head crisply once, tapping the optical monitor)
+Not inside unbroken factory silicon passivation, Counsel Lindholm. Those characters were exposed through deep-ultraviolet quartz photolithography during wafer fabrication in May Two Thousand Forty-Three -- physically buried beneath seven hundred nanometers of silicon nitride! Impossible to alter after the die leaves the cleanroom without shattering the crystal! And no rogue technician carries a two-hundred-million-credit lithography stepper in a lunar duffel bag. Let me also point out the gold-wire bond geometry on the upper quadrant: ultrasonic wedge-bonding calibrated specifically to resist zero-point-three-eight-g harmonic chatter at one point two two four station RPM!
+
+LINNEA
+(holding up her fresh graphite wafer diagram beside Marshal Moreau's optical lens)
+And look at the physical epoxy seal over those JTAG pads, Counsel Lindholm: continuous factory-vacuum cure without a single hand-soldered air bubble anywhere around Pins Eleven and Twelve! That assembly left a Geneva cleanroom ready to snap straight into Helios-Nine! Every single trace width, ground-plane via, and six-pin socket height matches Meridian's proprietary D-Seven pneumatic backplane clearance to two hundredths of a millimeter!
+
+DAVID
+(glancing from his monochrome JTAG terminal toward Nadia with quiet satisfaction)
+Even better, Chief Okafor: look at the flash memory's internal write-protection fuse bit at byte zero-x-zero-zero. Factory OTP-locked once at compilation on May fourteenth, Two Thousand Forty-Three -- zero field flash cycles ever recorded after factory programming! Nobody aboard Helios-Nine ever wrote a single byte into that chip after it left Geneva!
+
+HELENA
+(writing briskly onto her linen index card with pressurized ink, bifocals glinting under the bench lamp)
+Twenty-one-thirty UTC Channel One session scheduled in Charter Chamber, Admiral Alvarez. Let Geneva Chief Counsel Dr. Markus Vestergaard explain live on audited EarthCom how a custom May Two Thousand Forty-Three Helios-Nine silicon die signed by Geneva's Level-Four vault accidentally landed inside Zeolite Bed-C four months before it sickened forty-one Gamma-shift residents!
+
+MOREAU
+(snapping a clear borosilicate protective dome smoothly over the exposed silicon die and sealing the cobalt wire)
+Die and JTAG trace locked under UN Seal Twenty-Nine-A pending tonight's Channel One hearing. Zero alterations permitted until Witness Twenty-Nine is etched tomorrow morning.
+
+NADIA
+(resting two fingers lightly against Chidi Eze's brass R3-2035 plumb-bob before glancing at David and Linnea)
+Bring the monochrome trace binder and Dr. Haddad's optical die stills up to Hub at twenty-one-hundred, David. Notice Drawer One stays closed until tomorrow morning -- first we let Geneva answer on audited Channel One before we choose how much corroboration to burn onto UN-BLANK-Eleven!
+
+/* BEAT 209 | Two Point Five Six Seconds | 2047-03-18T21:30:00Z | LOC_HUB_ADMIN_CONCOURSE */
+
+[PLAYER ACTION]
+At 21:30 UTC inside 0.12g Hub Charter Chamber across audited 2.56s EarthCom Channel One before Rear Admiral Alvarez, Magistrate Kaczmarek, Marshal Moreau, and Astrid Lindholm, I present the May 2043 silicon die stamp and Geneva Firmware Directorate signing key directly to Meridian Chief Counsel Dr. Markus Vestergaard.
+
+INT. HUB CHARTER CHAMBER (DECK H-1) - BETA SHIFT (21:30 UTC)
+
+Monday, March 18, 2047. 0.12g.
+
+Bright telemetry lamps illuminate the wide curved screen mounted behind the Hub Charter Chamber witness rail, where the clean optical laser link locks onto Geneva Relay Station Two across three hundred eighty-four thousand four hundred kilometers of cislunar vacuum. On the high-definition screen sits Meridian Senior Chief Counsel DR. MARKUS VESTERGAARD in a dark mahogany-paneled Geneva boardroom -- his silver fountain pen resting over a thick blue dossier, two corporate compliance aides seated stiffly behind his shoulders.
+
+At the raised bench sit REAR ADMIRAL GIDEON ALVAREZ (65) and MAGISTRATE HELENA KACZMAREK (63), flanked by UN Marshal Claire Moreau and Dr. Tariq Haddad. At the Civic Forensics counsel table sit DR. NADIA OKAFOR (39) and DAVID CHEN (30), with Tomas Delgado (46), Sable (10), Henrik Solberg (57), Sylvie Laurent (55), Linnea Bergstrom (20), and journalist PRIYA NAIR (42) seated cleanly along the gallery benches. Across the aisle, Astrid Lindholm keeps her eyes locked rigidly on the screen clock, knowing every spoken syllable carries a non-negotiable two-point-five-six-second round-trip delay that defeats rapid courtroom improvisation.
+
+ALVAREZ
+(releasing his transmit bar cleanly, resting one finger lightly beside his brass divider compass)
+Channel One audited link confirmed green, Dr. Vestergaard. This Commission has completed live Faraday-cage bench testing and laser decapsulation of Exhibit MOS-SHIM-Zero-Nine-X-D7, removed from Helios-Nine Zeolite Bed-C. Before Dr. Haddad enters his metallurgical findings onto record, does Meridian Geneva maintain Counsel Lindholm's formal assertion made twice today in Lab B-Three and Gallery D-Seven?
+
+Alvarez releases the switch. One point two eight seconds out to Earth, one point two eight seconds back -- silent studio acoustics humming gently over the speakers until Vestergaard leans toward his desk microphone with practiced boardroom warmth.
+
+VESTERGAARD (ON SCREEN)
+(smooth, measured Geneva cadence)
+We do, Admiral Alvarez. Meridian Orbital Systems fully supports habitat atmospheric safety, which is why our local records show Zeolite Bed-C operates nominally today. Based on Geneva archival logs reviewed this afternoon, MOS-SHIM-Zero-Nine-X-D7 appears to be a harmless expired Two Thousand Forty-One energy-optimization pilot hardware bridge installed during early thermal-tuning trials and inadvertently left unremoved by local station staff due to clerical oversight. Meridian bears zero intent to compromise scrubber timing.
+
+Down in the gallery row, Tomas Delgado shakes his head once in quiet disgust, while Priya Nair clicks the pause switch on her dictaphone cleanly and catches Nadia's eye. On the bench clock, 21:32:04 UTC ticks cleanly past. Nadia nods once to Alvarez and taps David's optical send switch, queuing Macro Plate Four straight onto Geneva's return buffer before keying the microphone bar.
+
+NADIA
+(voice crisp, completely unhurried)
+Dr. Vestergaard, look at the unedited four-hundred-power optical micrograph just transmitted onto your left display pane, certified by UN Metallurgist Dr. Tariq Haddad. Etched into the unbroken silicon nitride passivation layer at fabrication are the foundry characters STM-GVA-Two-Zero-Four-Three-WK-Nineteen, mask revision H9-D7-Zero-Nine-X-Zero-Two -- manufactured in Week Nineteen of May Two Thousand Forty-Three, two full years after Two Thousand Forty-One, and custom-masked specifically for Helios-Nine Bed-C. Beneath it reads bootloader certificate Four-Four-One-Two-GVA-Two-Zero-Four-Three-DIR signed by Geneva Firmware Directorate Level-Four key GVA-EXEC-Three-Nine-B. Explain how a "clerical Two Thousand Forty-One pilot" came out of a May Two Thousand Forty-Three cleanroom with your own Directorate's Level-Four signature!
+
+Nadia releases the bar.
+
+One second... two seconds... two point five six seconds stretch taut across the hushed twelfth-g hall. Every eye in the gallery watches the distant Geneva boardroom. On screen, Vestergaard's smooth half-smile freezes cleanly for a full heartbeat as his eyes flick sideways to his left monitor, reading the crisp violet-gold die micrograph for the very first time. His left aide whispers furiously off-mic, waving a tablet margin while Lindholm's fingers press flat against her desktop in Helios-Nine.
+
+VESTERGAARD (ON SCREEN)
+(voice tightening perceptibly by half an octave, glancing briefly toward Lindholm's camera quadrant)
+Meridian reserves full engineering verification rights on unverified optical micrographs, Dr. Okafor! Foundry date codes frequently reflect third-party repackaging stamps or substrate lot numbers rather than final deployment orders -- and executive signing blocks cover dozens of experimental firmware branches! Nothing in a single serial string proves Geneva directed nocturnal scrubber throttling, nor does a lab reproduction prove Bed-C's timing had any relationship to Cradle E-Two operations!
+
+NADIA
+(keying the bar immediately, holding up Tomas Delgado's September Two Thousand Forty-Three paper-tape strip chart beside Dr. Takahashi's Clinic correlation binder)
+Except that every single night Bed-C dropped forty-one point nine kilowatts under that bridge's command, Cradle E-Two drew an identical plus forty-two point one kilowatts to run unlogged synthetic memory scrubs while North Spine radiators showed flat rejection within two hundred watts -- hiding forty-two kilowatts of heat theft inside the lungs of Sector D citizens!
+
+Two point five six seconds stretch silently across the chamber while Vestergaard listens to Nadia's voice reach Geneva and checks his side terminal with tight composure.
+
+HADDAD
+(keying his own desk switch cleanly with brisk professional irritation)
+Dr. Vestergaard, I am a UN metallurgical and semiconductor forensics specialist, not a contract clerk. Mask revision H9-D7-Zero-Nine-X-Zero-Two is exposed through deep-ultraviolet quartz photolithography beneath intact silicon nitride passivation -- impossible to repackage, impossible to back-date! Paired with yesterday's admitted Exhibits Solberg-One and Solberg-Two showing zero local maintenance disbursements, and Unit C-Zero-Nine's clean one-hundred-eighty-five-day run since extraction, that "pilot" claim is physically false.
+
+Two point five six seconds pass again. Down in the front gallery row, Solberg leans subtly toward Tomas, murmuring two quiet words under his breath, while Priya Nair scribbles three sharp shorthand lines across her notepad.
+
+PRIYA
+(whispering only to Linnea beside her as Geneva scrambles on the two-and-a-half-second pause)
+Look at his eyes every time that two-point-five-six-second light gap hits -- he cannot improvise fast enough when the foundry silicon talks back! Notice even Lindholm stopped tapping her slate pen when Dr. Haddad mentioned the May fourteenth compile stamp!
+
+Across the gallery, Sylvie Laurent folds her hands tightly over her antique Geneva watch -- staring at Vestergaard's face with quiet, icy recognition. She leans fractionally forward toward Nadia's bench, close enough for only Nadia and Helena to catch her whispered offer.
+
+SYLVIE
+(quietly, lips barely moving)
+Give me the floor tomorrow morning, Nadia -- I can connect GVA-EXEC-Three-Nine-B straight to Geneva's Two Thousand Thirty-Nine epoch-skew cover-up if you want to bury Vestergaard tonight.
+
+Nadia looks at Sylvie's steady eyes for one crisp second -- weighing the entire chessboard ahead. If she pulls Sylvie's 2039 bench-test confession out now, Vestergaard simply screams "disgruntled former auditor" over a scrubber dispute while Geneva still controls south-boom transponder MER-TX-GVA-Zero-Four-B and still hides Cartridge Zero-Zero-Eight-Eight's Appendix Seven! Better to keep Sylvie's devastating 2039 testimony -- and reserved Witness Seven -- locked safely dry for the constitutional endgame, while locking tonight's Bed-C silicon proof cleanly onto UN-BLANK-Eleven!
+
+VESTERGAARD (ON SCREEN)
+(recovering an icy veneer across the two-and-a-half-second pause, gesturing curtly toward his aide)
+Regardless of semiconductor trivia, Admiral Alvarez, no hardware exists on Helios-Nine linking Bed-C's timing loop to any active Meridian corporate directive! Meridian moves to adjourn this evidentiary inquiry with zero liability findings!
+
+HELENA
+(adjusting her tortoiseshell bifocals sharply as she leans into Alvarez's bench range)
+Notice also, Dr. Vestergaard, that your "no active hardware" claim enters the exact same audited UN transcript where our Channel Four passive monitor still watches Antenna S-Four!
+
+SOLBERG
+(rising calmly half an inch at the witness rail beside Sylvie, voice steady across the twelfth-g room)
+Let the UN transcript reflect one additional point before Counsel Vestergaard signs off, Admiral Alvarez: in September Two Thousand Forty-Three, when Dr. Okafor first flagged Ticket D7-Four-Zero-Nine, Geneva Executive Office explicitly instructed me by private corporate dispatch to secure a routine solenoid-fatigue waiver from Chief Forensics -- without ever disclosing to me as Station Administrator that Geneva Firmware Directorate had shipped custom May Two Thousand Forty-Three silicon inside Bed-C!
+
+Nadia watches the Geneva relay timer tick clean through another two-point-five-six-second round-trip pause. On the screen, Vestergaard's jaw locks tight as he glares straight past the camera lens toward Lindholm's seat, realizing both former corporate executives aboard Helios-Nine have burned every escape bridge behind him.
+
+VESTERGAARD (ON SCREEN)
+(voice clipped, cold, dropping the boardroom warmth completely)
+Former employees seeking immunity frequently revise executive memories, Admiral. Meridian reserves all Charter rights under Article Nine and declines further comment pending written metallurgical submission.
+
+ALVAREZ
+(tapping his brass compass firmly onto the mahogany bench rail)
+Motion for adjournment with zero findings is denied, Dr. Vestergaard! Your "expired Two Thousand Forty-One optimization pilot" assertion stands formally impeached on UN record by physical May Two Thousand Forty-Three foundry lithography, bootloader timestamp May fourteenth, Two Thousand Forty-Three, and Level-Four Directorate certificate GVA-EXEC-Three-Nine-B. Notice further that this Commission expects Meridian Geneva to file zero retaliatory credit or telemetry interference ahead of our Spring tribunal schedule. Chamber recesses until zero-seven-forty-five UTC Tuesday in Forensics Lab B-Three, where Chief Okafor will commit the complete certified Bed-C shim chain onto UN WORM media and advise how she intends to proceed regarding additional corroborating witnesses!
+
+Channel One drops cleanly to standby amber. Lindholm snaps her slate shut without meeting anyone's eyes and stalks out behind her clerks, while Tomas Delgado and Sable stand quietly near the side gallery door watching the corporate team disappear down Spoke Three's lift alcove. Sylvie touches Nadia's elbow gently near the oak double doors.
+
+SYLVIE
+(voice low, calm)
+Think carefully overnight, Nadia. Whether you call me onto the witness chair tomorrow morning or hold my Two Thousand Thirty-Nine testimony back for Appendix Seven, I stand ready either way.
+
+NADIA
+(resting one reassuring hand briefly beside Sylvie's wrist)
+Sleep tonight, Sylvie. You already placed GVA-EXEC-Three-Nine-B inside Geneva's Level-Four vault on UN record -- tomorrow morning we lock that May Two Thousand Forty-Three silicon straight into indestructible quartz and save your deepest card for the hour it breaks Meridian completely.
+
+DAVID
+(packing the monochrome trace binder neatly into an ESD canvas sleeve while Linnea wipes down the bench rail)
+Think Vestergaard tries pulling an emergency firmware update across Channel One tonight after we embarrassed his cleanroom story in front of four million Earthside viewers?
+
+NADIA
+(glancing once toward the amber standby diode on the Charter Chamber intercom board)
+Let him try, David. Tomas's brass padlocks hold Switchyard S-One cold, every C-Unit runs forty-eight-prism Pulse-Cant optical mesh, and your Channel Four tap watches every outbound photon. Good night, everyone -- see you in Lab B-Three at zero-seven-forty-five sharp.
+
+Outside the tall Chamber viewport, Helios-Nine glides serenely along its Lagrange-Four orbit -- Earth glowing pale sapphire above the south docking boom where, unseen in the star-lit shadow aft of Antenna S-Four, Meridian's matte-black shadow laser waits quietly on two point one watts standby.
+
+/* BEAT 210 | Witness Twenty-Nine | 2047-03-19T07:45:00Z | LOC_FORENSICS_LAB_B3 */
+
+[PLAYER ACTION]
+At 07:45 UTC on Tuesday, March 19, 2047 inside 0.38g Forensics Lab B-3 before Rear Admiral Alvarez, Magistrate Kaczmarek, Marshal Moreau, and Dr. Haddad, I decide to hold Sylvie Laurent's 2039 Geneva bench-test corroboration in strategic reserve for the decisive Appendix Seven showdown while burning UN-BLANK-11 as Witness 29 (CF-2047-0319-SHIMPROV).
+
+INT. WARD NINE SYSTEMS FORENSICS LAB (SECTOR B-3) - ALPHA SHIFT (07:45 UTC)
+
+Tuesday, March 19, 2047. 0.38g.
+
+Morning Alpha shift opens quiet and deliberate inside Sector B-Three. On the polished granite plate of Bench One sits the copper-shielded WORM optical burner Bay A, beside UN Marshal Claire Moreau's open custody ledger and Drawer One's padded titanium tray. Moreau breaks the cobalt wire seal carefully, lifts out UN-BLANK-Eleven -- leaving nine pristine certified discs, UN-BLANK-Twelve through Twenty, lined neatly in metallic rows -- and hands the fresh quartz cartridge straight to DR. NADIA OKAFOR (39).
+
+Out of habit older than Helios-Nine itself, Nadia taps the quartz cartridge corner twice against her left knuckles before sliding it firmly into Bay A's optical carrier slot. Around the bench gather REAR ADMIRAL GIDEON ALVAREZ (65), MAGISTRATE HELENA KACZMAREK (63), DR. TARIQ HADDAD, DAVID CHEN (30), LINNEA BERGSTROM (20), TOMAS DELGADO (46), SYLVIE LAURENT (55), HENRIK SOLBERG (57), DR. KENJI TAKAHASHI (50), PRIYA NAIR (42), and matte-slate UNIT C-09 (SABLE, 10), its amber optic ring reflecting the soft status indicator beside RIG-SPEC-Zero-Zero-Eight-Eight-A's cobalt lock in Bay Two. Over by the frosted-glass door, yellow-and-graphite UNIT C-27 (KESTREL, 6) and anodized-sage UNIT C-31 (LUMEN, 4) stand unobtrusively near the corridor corner prism, monitoring Pulse-Cant synchronization cleanly while Astrid Lindholm's junior observer watches from the sealed doorway threshold.
+
+NADIA
+(keying the checksum verification bundle onto the air-gapped burner console while Moreau watches every hash)
+Bundling five verified evidentiary records onto UN-BLANK-Eleven as Witness Twenty-Nine, reference CF-Two-Zero-Four-Seven-Zero-Three-One-Nine-SHIMPROV: first, yesterday's air-gapped oscilloscope and voltage traces proving MOS-SHIM-Zero-Nine-X-D7 induces an exact zero-point-one-four-zero-two-second wait-state lag plus minus forty-one point nine kilowatt heater drop under Trunk Nine's mask; second, Steward Delgado and Sable's one-hundred-eighty-five-day Gallery D-Seven paper-tape proof of zero point zero zero zero seconds lag and zero point zero zero zero millimeters C360 brass bushing wear; third, Dr. Takahashi's matching six-month zero-hypercapnia Clinic ledger; fourth, Dr. Haddad's four-hundred-power optical micrographs showing May Two Thousand Forty-Three foundry lithography STM-GVA-Two-Zero-Four-Three-WK-Nineteen; and fifth, David's read-only JTAG dump linking Certificate Four-Four-One-Two-GVA-Two-Zero-Four-Three-DIR straight to Geneva root GVA-EXEC-Three-Nine-B.
+
+ALVAREZ
+(resting one hand thoughtfully beside his brass divider compass, eyeing both Nadia and Sylvie calmly)
+Clean, self-contained, and devastating on international record, Chief Okafor. One procedural question before I countersign the burn: do you wish to summon Ms. Laurent for sworn supplementary testimony this morning regarding Geneva Firmware Directorate's broader signing history, or rest the Bed-C hardware case strictly on physical lithography and Certificate GVA-EXEC-Three-Nine-B?
+
+Sylvie stands motionless beside the viewport, fingers resting calmly over the glass crystal of her antique wind-up Geneva watch -- ready to step forward at a single nod, yet trusting Nadia's timing completely. Down in the Faraday safe behind two inches of lead-lined steel, Witness Seven -- the secret sixty-four-byte match tying Sylvie's 2039 Geneva bench test to Leap Day's 2048 wipe trigger -- rests untouched for the true constitutional crisis ahead.
+
+NADIA
+(meeting Alvarez's gaze squarely, voice steady and deliberate)
+We rest Bed-C strictly on physical silicon, oscilloscope curves, and Geneva's own cryptographic signature today, Admiral Alvarez. Ms. Laurent already identified Certificate GVA-EXEC-Three-Nine-B on record yesterday, and hardware lithography needs zero human adjectives to stand up in Geneva. Let us hold Ms. Laurent's deeper historical testimony strictly in reserve for the day Meridian tries challenging the Two Thousand Thirty-Six Charter itself -- when Cartridge Zero-Zero-Eight-Eight comes out of Vault H-Zero!
+
+HELENA
+(adjusting her tortoiseshell bifocals with quiet approval as she stamps her linen docket card)
+Sound strategic discipline, Nadia. Why spend two witnesses to win an argument that one quartz disc already settles beyond appeal? Burn Witness Twenty-Nine cleanly onto UN-BLANK-Eleven, and let Geneva wonder what else we still hold in reserve.
+
+Nadia presses the mechanical optical-write switch. Inside Bay A, the low-power etching laser whirs smoothly for forty-two seconds, carving irreversible microscopic pits into fused quartz before chiming softly once at 440 hertz and ejecting the finished disc onto the tray.
+
+MOREAU
+(verifying the read-back SHA-256 checksum on the isolated verifier before snapping cobalt wire across Witness Twenty-Nine)
+Parity one hundred point zero zero percent verified, Admiral. Witness Twenty-Nine -- CF-Two-Zero-Four-Seven-Zero-Three-One-Nine-SHIMPROV -- sealed inside Faraday Safe beside Witnesses One through Twenty-Eight. Nine live certified UN blanks remaining in Drawer One: UN-BLANK-Twelve through Twenty. Also logged into Bay One archive pouch: the decapsulated MOS-SHIM-Zero-Nine-X-D7 silicon assembly under Seal Twenty-Nine-A.
+
+HADDAD
+(signing the metallurgical appendix sheet cleanly beneath Moreau's wax stamp)
+One hundred eighty-five days of clean scrubber air, zero millimeters bushing wear, and a May Two Thousand Forty-Three Geneva silicon stamp burned permanently into quartz. Even Dr. Vestergaard cannot wish photolithography away on Channel One. Notice also how cleanly this connects back to last September's thermal-lock extraction: the exact same GVA-EXEC-Three-Nine-B vault signature governs both Bed-C's scrubber lag and Loop B's buried radiator valve block.
+
+PRIYA
+(clicking her solid-state dictaphone pause switch crisp and final, tucking her reporter's sleeve card away)
+Notice my L4 Ledger wire goes out at zero-eight-fifteen UTC with Marshal Moreau's verified SHA-256 hash -- let Earthside bondholders read exactly why Zeolite Bed-C lost fourteen hundredths of a second every midnight for three years, and why forty-one Gamma-shift citizens woke up with hypercapnia headaches until Chief Okafor pulled Geneva's silicon off the board!
+
+TOMAS
+(exhaling a long, quiet breath of sheer relief as he shakes Nadia's hand once in crisp zero-point-three-eight-g grip)
+Three and a half years from Ticket D7-Four-Zero-Nine to solid quartz locked inside UN custody, Chief Okafor. Nobody ever calls a Guild mechanic careless over Bed-C again -- and nobody touches Sable's brass bushings without taking off their hat first! Wait until Beta shift hears down in The Counterweight that UN-BLANK-Eleven carries all eighty-eight thousand eight hundred clean cycles on record!
+
+SABLE
+(tilting its optic turret seven degrees left toward Tomas and Nadia, amber light warm and calm)
+One hundred eighty-five days clean on Gallery D-Seven, Steward Delgado, and nine blanks waiting cleanly in Drawer One. Notice also what today's timing gives us ahead of April: David's Channel Four optical monitor still holds our harmless Clinic canary active for the next burst from the south docking boom.
+
+DAVID
+(bouncing his heel lightly once while smiling behind his glasses)
+Ready and watching twenty-four hours a day, Sable! Remember our harmless Bed-Zero canary token still cycles quietly inside the Clinic aggregate -- the minute that south-boom box blinks at Geneva again, we put a UN Seizure Warrant straight onto Kestrel's EVA belt! Look at the standby bolometer reading from Kestrel's morning sweep: still two point one watts steady, waiting for the next spring audit sweep.
+
+KESTREL
+(flexing its magnetic boot clamps twice on zero-point-three-eight-g steel near the doorway, yellow thermal foil catching the morning bench lamp)
+My EVA cutters and double-layered copper-foil Faraday shroud bags are already inspected and staged at Airlock Two, Dr. Okafor. Should Meridian attempt a remote telemetry purge while I unbolt that exterior collar, wrapping the transponder inside copper mesh prior to severing power preserves every non-volatile flash byte intact.
+
+LUMEN
+(pausing one point two eight seconds before stepping gently forward beside Amara's bench folder, voice quiet and clear)
+Terrace C-Four canopy remains completely balanced at five hundred fifty-eight parts per million CO2, Dr. Okafor, and all Meyer lemon seedlings traded cleanly aboard MV Selene-Four earned thirty-six days of fresh spares reserve with zero atmospheric draw.
+
+KENJI
+(rotating his smooth basalt stone once inside his coat pocket before checking his clinic pager)
+And Ward Nine Clinic's zero-hypercapnia curve now stands enshrined on indestructible UN quartz, Nadia. Vesper already pinned the morning spirometry summary beside Bed Four so every resident sees plain truth on the wall.
+
+LINNEA
+(closing her graphite trace book neatly and resting one hand briefly beside Boris Koval's quiet apricot tin on Bench Two)
+First the credit blockade broken with lemon twigs, now Bed-C nailed shut to May Two Thousand Forty-Three silicon. Two wins out of two, Dr. Okafor. Every millimeter checked and signed -- and nine fresh discs left in Drawer One for the south boom and Appendix Seven!
+
+SOLBERG
+(nodding quietly from beside the safe, aligning his cuffs once with calm resignation)
+And Geneva's legal team just lost its favorite alibi in public. Watch them closely next month, Nadia -- when Vestergaard loses an argument on paper, he checks his telemetry links next, and he still assumes nobody aboard Helios-Nine can touch MER-TX-GVA-Zero-Four-B without triggering Article Nine.
+
+ALVAREZ
+(sliding his brass divider compass cleanly into his uniform breast pocket as he checks the station master UTC chronometer)
+Let Geneva test our patience on Channel Four if they dare, Mr. Solberg. Witness Twenty-Nine is sealed on UN-BLANK-Eleven, nine certified blanks remain ready in Drawer One, and Magistrate Kaczmarek turns sixty-four next month on April twenty-second -- let us see what gift Meridian's south-boom transponder sends us before spring ends.
+
+NADIA
+(unclipping her brass R3-2035 plumb-bob briefly to check its steady alignment against the morning hum before clicking it cleanly back onto her belt)
+Keep our optical trap armed on Channel Four, David, and double-check Copper Cage Bay Two's marshal seal on RIG-SPEC-Zero-Zero-Eight-Eight-A before Beta shift starts. April will tell us whether Meridian still dares ping that south-boom laser while Admiral Alvarez sits right here on Deck H-One! Notice also that in four weeks, Magistrate Kaczmarek turns sixty-four on Monday, April twenty-second -- let us keep every diagnostic trace crisp and spotless before then so Charter Chamber enters spring completely on offense.
+
+HELENA
+(tucking her linen index card neatly into her chamber binder and pausing beside Sable at the door)
+Rest well over Beta shift, everyone. Twenty-nine witnesses sealed in solid quartz, nine certified UN blanks locked in Drawer One, zero valve lag in Sector D-Seven, and Geneva's Chief Counsel impeached on audited EarthCom before four million listeners. Notice how quietly Astrid Lindholm's observer stayed behind the glass door this morning -- Meridian knows the tide aboard Helios-Nine has turned. When we open Vault H-Zero next on Seal Twenty-Seven, Geneva will not be able to hide behind a single missing comma.
+
+NADIA
+(watching Sable, Kestrel, and Lumen file smoothly down the curved corridor beside Tomas and Amara's morning relief shift)
+Keep your optical prisms clear and your brass calibration gauges clean, folks. One hundred eighty-five days of clean air behind us -- and plenty more hard truth waiting on the south docking boom whenever Meridian blinks next.
+
+As Alvarez and Helena depart smoothly up Spoke Three to enter Witness Twenty-Nine onto the official UN Arbitration register, Sylvie pauses two seconds beside Nadia at the frosted-glass threshold -- offering one brief, grateful nod for holding her deepest 2039 card dry until the hour it counts most -- before Lab B-Three's morning Alpha shift settles back into disciplined orbital calm. Outside in the bright curved corridor, a soft sixty-second chime echoes from the Spoke-Three Pulse-Cant repeater, answering Kestrel's green status blink straight up toward zero-gravity Hub.
+
+FADE OUT.

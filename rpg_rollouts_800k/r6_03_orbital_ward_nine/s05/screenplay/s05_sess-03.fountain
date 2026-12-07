@@ -1,0 +1,449 @@
+Title: Tracking the Echo
+
+/* BEAT 211 | Canary on Channel Four | 2047-04-22T09:00:00Z | LOC_FORENSICS_LAB_B3 */
+
+[PLAYER ACTION]
+At 09:00 UTC on Monday, April 22, 2047 inside 0.38g Forensics Lab B-3 -- Magistrate Helena Kaczmarek's 64th birthday -- alongside David Chen, Linnea Bergstrom, and Amara Mensah, I inspect David's optical monitor alert showing our benign honey-token HT-W9-2045-ALPHA-07 echoed 14 ms late down Channel 4 and acknowledged by Geneva.
+
+INT. WARD NINE SYSTEMS FORENSICS LAB (SECTOR B-3) - ALPHA SHIFT (09:00 UTC)
+
+Monday, April 22, 2047. 0.38g.
+
+Bright morning work lamps cast clean pale light across Bench One, where a small stoneware cup of steep-brewed lemon-balm tea rests beside a fresh yellow Meyer lemon blossom clipped from Terrace C-Four -- a quiet birthday offering for MAGISTRATE HELENA KACZMAREK (64), who marks her sixty-fourth year today with her tortoiseshell bifocals perched comfortably on the bridge of her nose and a linen index card tucked beside her teacup.
+
+Beside her stand AMARA MENSAH (34) in fingerless nitrile-dipped gardening gloves, DR. NADIA OKAFOR (39) checking the taut nylon cord of her brass R3-2035 plumb-bob against the subtle morning ring hum, twenty-year-old LINNEA BERGSTROM (20), and DAVID CHEN (30) leaning closely over the air-gapped optical bench connected to passive fiber tap OPT-Seventy-Seven-C. Behind them, Copper Cage Bay One stands quiet over the sealed MOS-SHIM-Zero-Nine-X-D7 evidence box while Drawer One keeps all nine remaining certified UN WORM blanks -- UN-BLANK-Twelve through Twenty -- safely behind Marshal Moreau's cobalt wire.
+
+Overhead on the slate Lab display, Helios-Nine holds steady:
+
+PRESSURE: 101.3 kPa  |  O2: 21.2 kPa  |  CO2: 560 ppm
+RADIATOR REJECTION: 11.40 MW / 12.00 MW CAP  |  COLLAR W9-N4: 338 mm / 0.0 ppm NH3
+VAULT H-ZERO SEAL: 26  |  UN WORM BLANKS: 9 / 20 (UN-BLANK-12..20)
+
+HELENA
+(lifting her stoneware mug carefully at a slight spinward compensation tilt, smiling warmly at Amara)
+Sixty-four years old, and nothing smells finer aboard a spinning cylinder than real crushed lemon-balm leaf before nine in the morning, Amara. Thank you -- and thank Lumen for saving those seedlings through last April's proton storm so Terrace C-Four still blooms today.
+
+AMARA
+(returning the smile warmly before glancing toward David's bench)
+Happy sixty-fourth, Helena. Lumen already asked whether Magistrate Chamber wants a potted dwarf lemon cutting once summer hearings wrap -- though judging by how fast David's heel is bouncing on that stool rail, Channel Four just gave us a louder birthday bell than Terrace C-Four!
+
+Across Bench Three, David Chen freezes mid-bounce, eyes locked behind his glasses as an amber triple-beep chimes cleanly off his passive optical capture card -- zero hub network interface, strictly a read-only optical splitter tied into Axial Feeder S-South and Hub Optical Junction.
+
+DAVID
+(voice crisp, dropping an octave as he freezes the capture frame on his monochrome monitor)
+Chief Okafor! Magistrate Kaczmarek! Look at the UTC timestamp on Axial Conduit S-Four at zero-eight-fifty-seven-twelve UTC -- thirty seconds ago! Our passive solar-calibration query didn't wake it. Geneva poked the south boom itself!
+
+Nadia crosses Lab B-Three in two smooth strides, bracing one gloved palm along Bench Three's aluminum lip as she leans over David's screen. Line after sharp green line scrolls off the rubidium-locked trace buffer:
+
+FEEDER_S_SOUTH: +95.40 W PULSE (08:57:12.000 UTC)
+CONDUIT_S4_ECHO: 14.000 ms PHASE LAG (MATCHES 142.4 m OTDR)
+EXFIL_PAYLOAD_HDR: W9_CLINIC_AGG_04 // CANARY_ID: HT-W9-2045-ALPHA-07
+EARTH_RETURN_ACK: MER-GVA-ACK-0422 (1.28s UPLINK + 1.28s DOWNLINK = 2.56s LOCKED)
+
+Nadia lets out a long, quiet whistle -- tapping two knuckles lightly against the bezel beside the canary string.
+
+NADIA
+(eyes bright with sharp forensic focus)
+Read that line again, Helena! Under Judicial Honey-Token Authorization JHTA-Two-Zero-Four-Five-Zero-One-One-Zero-S4, we planted benign phantom Clinic tag HT-W9-Two-Zero-Four-Five-ALPHA-Zero-Seven inside the air-gapped Ward Nine aggregation mirror. Not only did the unchartered matte-black transponder bolted aft of Antenna S-Four wake up at ninety-five point four watts and transmit that exact Clinic string to Earth fourteen point zero zero zero milliseconds behind Channel Four's light frame -- Geneva's Earthside server transmitted a cryptographically signed acknowledgment packet back two point five six seconds later!
+
+DAVID
+(tapping the second sub-frame on his monochrome analyzer with his chewed plastic stylus cap)
+Look at the encryption envelope on that ACK packet too, Chief Okafor: standard commercial Meridian ground-station routing uses public relay header GVA-COMM-Zero-Two. This packet came straight off private Alpine dish IP routing block GVA-ALPINE-EXEC-Zero-Nine -- the exact restricted gateway Kestrel triangulated in January Two Thousand Forty-Five! Moreover, check the optical pulse jitter: zero atmospheric scintillation distortion because it bounced through clean deep-space vacuum on the south-boom auxiliary aperture!
+
+LINNEA
+(pulling her graphite architectural notebook open beside David's terminal, comparing the 142.4-meter OTDR distance against her structural spoke blueprints)
+Wait a second -- look at that header string: W9_CLINIC_AGG_Zero-Four! Even after Dr. Vestergaard swore on audited Channel One last month that no active Meridian hardware existed on Helios-Nine linking local telemetry to Geneva, that south-boom box is STILL stealing Ward Nine Clinic data in violation of Medical Privacy Clause Eight! Look at my distance trace down Conduit S-Four: one hundred forty-two point four zero meters from Hub Optical Junction straight out along Axial Feeder S-South to thirty-two centimeters aft of Antenna S-Four!
+
+AMARA
+(leaning forward lightly over Bench Three, her fresh lemon-balm leaf scent mixing with warm ozone off the oscilloscope rack)
+Wait -- if that phantom tag never came from real Clinic patient charts, Dr. Takahashi and Vesper stayed completely clear of harm, correct?
+
+NADIA
+(nodding briskly while signing her initials beside David's rubidium timestamp stamp)
+One hundred percent benign phantom data, Amara. When Helena and I seeded HT-W9-Two-Zero-Four-Five-ALPHA-Zero-Seven two years ago, we designed it to look like an anonymous Bed-Zero morning spirometry baseline -- zero real resident privacy exposed, yet completely unmistakable if Geneva ever echoed it back! Last February it tripped Vestergaard on Channel One; this morning it caught the physical transponder itself red-handed!
+
+HELENA
+(setting her teacup neatly onto Bench One's magnetic pad, adjusting her tortoiseshell bifocals until her gaze turns razor-sharp)
+And unlike January Two Thousand Forty-Five -- when touching Meridian's exterior hull hardware without a UN witness risked an Article Nine Section Four corporate lease default -- Rear Admiral Gideon Alvarez sits right upstairs on Deck H-One under Binding Writ UN-WRIT-Two-Zero-Four-Five-One-Two-Two-One-H9! Plus we hold Master Evidence Cartridge Zero-Three-Zero-One inside Vault H-Zero and Witness Ten in our Faraday safe documenting Kestrel's raw four-K stills of MER-TX-GVA-Zero-Four-B!
+
+DAVID
+(checking the standby current line again after the burst ends and the unit drops back down to idle)
+Back at two point one watts standby now, Magistrate. Just sitting silent on the exterior carbon spar like a ticking spider waiting for tonight's next aggregate sweep.
+
+AMARA
+(looking earnestly from the green trace lines back to Nadia)
+If Geneva detects anyone approaching Antenna S-Four with a wrench, won't Vestergaard try wiping that box remotely across Channel Four before you can bring it indoors?
+
+NADIA
+(tapping her brass R3-2035 plumb-bob softly once against her belt buckle, mind already tracing the physical radio link geometry)
+One hundred percent certain he will try, Amara! Look at the physics: one point two eight seconds from Geneva to Helios-Nine. The moment an unbolting tool breaks that two-millimeter bolt tamper wire Kestrel photographed back in January Two Thousand Forty-Five, an internal tamper switch trips down Conduit S-Four. If the south-boom box remains exposed to RF or optical line-of-sight while power stays live, one coded EarthCom zeroize command wipes its flash memory clean in under two hundred milliseconds! Remember how aggressively Geneva staged those forty-four-kilogram Project Tabula inductive hubs before we impounded them -- Meridian does not leave forensic incriminating flash sitting idle if an erase switch can reach it!
+
+DAVID
+(snapping his fingers lightly once as he remembers Kestrel's warning at last month's Witness Twenty-Nine sealing)
+Which is why Kestrel staged double-layered copper-foil Faraday shroud bags at Airlock Two! If Kestrel wraps MER-TX-GVA-Zero-Four-B completely inside ninety-decibel copper mesh BEFORE cutting its ninety-five-watt power cable or breaking final bolt contact, Geneva's remote destruct burst bounces harmlessly off sealed copper! Better yet, notice Tomas already machined a grounded braided bronze drain strap onto the copper cuff so any inductive capacitor discharge bleeds straight to the boom truss!
+
+LINNEA
+(sitting straight up off her stool, fingers resting tightly on her sketchbook spine)
+Let me run interior airlock blister spotter from Airlock Two using pure line-of-sight six-hundred-fifty-nanometer Pulse-Cant, Dr. Okafor! No station RF radio chatter, no Hub fiber packets -- just direct optical blinks across three meters of quartz glass straight onto Kestrel's shoulder diode! I already mapped the forty-two-meter exterior sightline from Airlock Two's blister window down South Truss Rib Nine back in December!
+
+AMARA
+(offering Helena one final warm squeeze on the forearm before heading back toward Terrace C-Four's morning shift)
+Wait until Tomas and Kenji hear what just walked onto your sixty-fourth birthday docket, Helena. Keep your boots strapped tight up in zero gravity, Linnea -- and bring that black box back down to Bench One safely! Notice also Lumen already volunteered to monitor Terrace C-Four's auxiliary air return louvers during Gamma shift tonight so zero stray maintenance alerts distract your crew while Kestrel is outside on the boom.
+
+NADIA
+(closing her optical trace ledger and glancing briefly at Vault H-Zero's dual-key checklist pinned above Bench One)
+Remind Kenji and Vesper at Ward Nine Clinic that HT-W9-Two-Zero-Four-Five-ALPHA-Zero-Seven tripped strictly off the passive aggregation mirror -- zero patient files touched, zero Clinic network switches exposed. If Lindholm tries screaming about medical confidentiality in Charter Chamber at fourteen-fifteen, Kenji's signed Clause Eight clearance from January Two Thousand Forty-Five stops her cold!
+
+LINNEA
+(slipping her graphite notebook into her breast pocket and adjusting her tool belt cleanly)
+And look at the timing, Dr. Okafor: it took two full years after we sealed Master Cartridge Zero-Three-Zero-One inside Vault H-Zero on Seal Eighteen for Geneva to blink openly into our canary trap. Every single optical line check David and I ran down Conduit S-Four since February finally paid off!
+
+HELENA
+(picking up her linen docket folder with crisp authority, sixty-four resting cleanly in her straight shoulders)
+Best birthday gift I could ask for, David! Pack your trace printouts and Witness Ten's stills into a sealed courier sleeve, Nadia, and notify UN Marshal Claire Moreau quietly by Pulse-Cant repeater rather than Hub intercom so nobody on Lindholm's floor catches wind before noon. Fourteen-fifteen UTC in Charter Chamber -- Admiral Alvarez and I issue a binding UN Evidence Seizure Order before Geneva realizes we caught their April packet!
+
+As David locks his optical capture card safely inside a copper anti-static sleeve and Linnea slips her architectural sketchbook under her arm, Nadia unhooks her brass R3-2035 plumb-bob gently from Bench One's stand -- feeling the crisp zero-point-three-eight-g spin hum steady in her palm before leading them toward Spoke Three's elevator bay.
+
+/* BEAT 212 | Warrant for the South Boom | 2047-04-22T14:15:00Z | LOC_HUB_ADMIN_CONCOURSE */
+
+[PLAYER ACTION]
+At 14:15 UTC inside 0.12g Charter Chamber before Rear Admiral Gideon Alvarez, Magistrate Helena Kaczmarek, UN Marshal Claire Moreau, and Astrid Lindholm, I present David's fresh Channel 4 honey-token proof alongside Witness 10 stills to secure formal UN Evidence Seizure Order UN-SEIZ-2047-0422-S4 for MER-TX-GVA-04B.
+
+INT. HUB CHARTER CHAMBER (DECK H-1) - BETA SHIFT (14:15 UTC)
+
+Monday, April 22, 2047. 0.12g.
+
+Afternoon Beta shift sunlight slashes cleanly across the curved viewport panels of Deck H-One, throwing crisp geometric shadows from the brass courtroom rail across the dark composite floor. At the raised bench sit REAR ADMIRAL (RET.) GIDEON ALVAREZ (65) -- tapping his brass divider compass once against his blue docket folio -- and MAGISTRATE HELENA KACZMAREK (64), tortoiseshell bifocals gleaming as she anchors her freshly inked seizure writ under two heavy brass paperweights.
+
+Before the bench stand DR. NADIA OKAFOR (39), DAVID CHEN (30), SENIOR UN MARSHAL CLAIRE MOREAU, and DR. TARIQ HADDAD, while TOMAS DELGADO (46) waits calmly near the rear door beside matte-slate UNIT C-09 (SABLE, 10) and yellow-and-graphite UNIT C-27 (KESTREL, 6). Across the counsel aisle stands ASTRID LINDHOLM in pressed slate wool, flanked by her two junior clerks, gaze sharpened over the printed optical capture trace Marshal Moreau just placed on her lectern.
+
+LINDHOLM
+(voice cool, cutting cleanly across the low-gravity quiet before Alvarez even lowers his gavel)
+Meridian Orbital Systems enters an immediate statutory objection under Charter Article Nine, Section Four, Admiral Alvarez! Antenna S-Four forms part of the leased commercial EarthCom laser assembly operated under Meridian's Two Thousand Thirty-Six infrastructure concession. Any unauthorized Civic or Forensics tampering with exterior boom transceivers triggers automatic seventy-two-hour Lease Default notice! Moreover, Meridian denies that any unverified optical phase lag captured by Chief Okafor's laboratory bench dongle establishes unauthorized telemetry exfiltration!
+
+ALVAREZ
+(waiting his habitual measured half-second after Lindholm finishes, leaning slightly forward over the bench)
+Two fatal flaws in that objection, Counsel Lindholm -- and both sit in your own client's words. First, look at Exhibit One placed before you this afternoon: certified optical stills from Witness Ten showing matte-black hardware unit MER-TX-GVA-Zero-Four-B clamped thirty-two centimeters aft of Antenna S-Four, never registered on any Helios-Nine structural blueprint, never logged on any customs manifest, and powered off an unrecorded ninety-five-watt tap down Axial Conduit S-Four. Every single commercial fixture authorized under the Two Thousand Thirty-Six Lease carries an engraved station asset plate and a registered Hub breaker allocation. That unit carries zero civic asset tag and steals ninety-five watts off an unlogged conduit branch!
+
+NADIA
+(lifting the morning's fresh green-and-white optical trace printout smoothly toward Marshal Moreau's camera)
+And second, Admiral Alvarez: read the telemetry header captured at zero-eight-fifty-seven-twelve UTC this morning -- W9_CLINIC_AGG_Zero-Four carrying authorized judicial honey-token HT-W9-Two-Zero-Four-Five-ALPHA-Zero-Seven, echoed fourteen point zero zero zero milliseconds late down Conduit S-Four and acknowledged two point five six seconds later by Geneva server MER-GVA-ACK-Zero-Four-Two-Two! That proves two violations at once: ongoing theft of private Clinic medical records under Clause Eight, and continuous post-Freeze espionage behind Antenna S-Four! Even more telling, Dr. Haddad verified our January Two Thousand Forty-Five optical time-domain reflectometer trace down Conduit S-Four to one hundred forty-two point four zero meters -- terminating squarely at MER-TX-GVA-Zero-Four-B!
+
+HELENA
+(adjusting her bifocals calmly, turning her linen docket card straight toward Lindholm)
+And read the third nail right out of Monday, March eighteenth's audited Channel One transcript, Counsel Lindholm! When Dr. Vestergaard moved for adjournment last month, what exact sentence did Meridian's Senior Chief Counsel place under oath before this Commission? Quote: "No hardware exists on Helios-Nine linking timing or telemetry loops to any active Meridian corporate directive." Either Meridian disowns MER-TX-GVA-Zero-Four-B as unchartered contraband -- in which case Article Nine protects zero proprietary title -- or Meridian admits Dr. Vestergaard committed material perjury before a UN Maritime Tribunal! Choose one right now on record!
+
+A taut two-second stillness fills the twelfth-g room. Lindholm's fingers press motionless against the edge of her slate; her right clerk begins tapping an urgent outbound message screen, only for UN Marshal Claire Moreau to step calmly between their table and the Chamber's EarthCom junction box, placing one firm palm over the intercom key-switch and pulling the mechanical physical disconnect key clean out of its bezel.
+
+MOREAU
+(level, unmistakable authority)
+By preliminary order of Envoy Alvarez, no commercial or corporate EarthCom transmission leaves Hub Concourse during execution of a physical UN Seizure Warrant. Your Channel One terminal remains offline until hardware impoundment completes, Counsel Lindholm. Both junior clerks will step three paces back from the Chamber comms console and keep personal wireless pads stowed in shielded satchels.
+
+LINDHOLM
+(stiffening slightly, though keeping her voice ice-cold and formal)
+Under protest, Admiral. Meridian neither concedes authenticity of Mr. Chen's passive tap nor waives Article Nine remedies should any Civic technician damage commercial Antenna S-Four calibration during exterior operations! Should a single micro-radian of laser gimbal alignment slip on Antenna S-Four tonight, Geneva will file immediate commercial interference damages! Furthermore, cutting power leads on an exterior axial bus without full Meridian Engineering Board sign-off violates Clause Fourteen maintenance protocol!
+
+HELENA
+(tapping her bifocal frame softly with one knuckle before replying calmly)
+Clause Fourteen governs licensed station infrastructure listed on Schedule B of the Two Thousand Thirty-Six Lease, Counsel Lindholm. Look at Schedule B right here in my Chamber binder: Antenna S-Four appears on Line Nineteen; matte-black auxiliary unit MER-TX-GVA-Zero-Four-B appears on zero lines! Under Cislunar Maritime Salvage and Safety Law, unmanifested exterior hardware siphoning unauthorized current off a life-safety conduit enjoys zero Schedule B protection!
+
+HADDAD
+(stepping smoothly forward to the evidence lectern with a certified exterior truss blueprint)
+As UN Metallurgical and Structural Advisor, I have already audited Unit C-Twenty-Seven's clearance envelope, Counsel Lindholm: thirty-two centimeters of open carbon spar separate MER-TX-GVA-Zero-Four-B's mounting saddle from Antenna S-Four's primary azimuth bearing. Zero physical contact with the dish gimbal, zero torque applied to commercial wave-guides, and full optical laser alignment verification before and after detachment. Moreover, removing an unlogged fourteen-kilogram cantilevered housing off Truss Rib Nine actually restores axial structural symmetry to the south boom! Even better, Unit C-Twenty-Seven's magnetic boots distribute contact loads gently across Truss Rib Nine without inducing harmonic vibration into Antenna S-Four's dish pedestal.
+
+LINDHOLM
+(leaning marginally closer to the witness rail, voice cold and precise as a steel caliper)
+And should Unit C-Twenty-Seven sever an exterior power jumper that Meridian Geneva classifies as proprietary telemetry infrastructure, Admiral, expect immediate emergency receivership petitions before the Cislunar Arbitration Secretariat before midnight!
+
+ALVAREZ
+(uncapping his heavy fountain pen and signing firmly across the cobalt-bordered writ beside Helena's fresh ink)
+Your threat is noted on the permanent UN transcript, Counsel Lindholm -- alongside your client's failure to explain why an unmanifested fourteen-kilogram transmitter drew ninety-five point four watts off Axial Feeder S-South at zero-eight-fifty-seven UTC today to exfiltrate Clinic medical aggregates! Signed at fourteen-twenty-two UTC, Monday, April twenty-second, Two Thousand Forty-Seven: UN Evidence Seizure Order UN-SEIZ-Two-Zero-Four-Seven-Zero-Four-Two-Two-S4. Senior Marshal Claire Moreau is hereby vested with sole physical custody over extraction of unchartered unit MER-TX-GVA-Zero-Four-B on the south docking boom. Chief Forensics Okafor directs engineering detachment safety; Unit C-Twenty-Seven Kestrel executes exterior unbolting under Dr. Haddad's laser clearance verification so Antenna S-Four suffers zero mechanical misalignment!
+
+KESTREL
+(flexing its magnetic boot clamps twice on zero-point-one-two-g composite deck, amber sensor ring crisp and focused)
+Confirmed, Admiral Alvarez. Exterior thermal-foil shielding and sixty-five-newton-meter EVA torque limiters verified nominal. I will clear Antenna S-Four's primary gimbal collar cleanly by thirty-two centimeters without touching a single commercial mounting bolt, and inspect the mounting collar for hidden tamper switches prior to lifting the housing clear. Notice also that my thermal-imaging eye mapped the exact shadow path of Boom Truss Rib Nine at eighteen-thirty UTC so my shoulder optical diode stays squarely inside Airlock Two's blister window throughout the unbolting cycle.
+
+SABLE
+(tilting its matte-slate optic turret seven degrees left toward Nadia and Tomas before speaking in low, crisp cadence)
+Notice also, Dr. Okafor: all forty-eight Pulse-Cant optical repeaters down Spokes One through Four are locked onto silent receive-relay mode for Airlock Two so your extraction team avoids touching Hub commercial fiber entirely. Unit C-Fourteen and Unit C-Thirty-One are also maintaining clean Clinic and Terrace life-safety watch while Unit C-Twenty-Seven cycles outside.
+
+MOREAU
+(adjusting the cobalt UN custody pouch slung across her belt as she motions cleanly toward the Chamber exit)
+Twenty minutes to suit staging at Airlock Two, everyone. Counsel Lindholm's delegation remains under statutory observation inside Chamber Lounge until zero-zero-hundred UTC or hardware impoundment, whichever completes first.
+
+DAVID
+(leaning softly toward Nadia as Moreau stamps the writ twice with the UN Arbitration Commission seal)
+Wait -- even with Lindholm's EarthCom terminal locked down inside this room, Chief Okafor, remember what Kestrel photographed back in January Two Thousand Forty-Five: that two-millimeter bolt tamper wire! If that box shares a hardwired telemetry sense loop down Conduit S-Four straight into Hub Server H-One-B's carrier mux, loosening Bolt One could fire an automated tamper alarm to Geneva automatically! That is why we kept passive tap OPT-Seventy-Seven-C wired straight down to Lab B-Three's copper line rather than Hub switches!
+
+NADIA
+(nodding once, eyes sharp as steel behind her anti-glare reticle)
+Which is why we treat this exterior EVA like disarming a live optical trigger, David. You stay in Lab B-Three wired straight to passive tap OPT-Seventy-Seven-C watching Conduit S-Four millisecond by millisecond. Tomas and I take Airlock Two's exterior bay with Linnea holding line-of-sight Pulse-Cant optical relay from the blister -- zero RF chatter, copper Faraday shroud ready before the first power lead is cut!
+
+TOMAS
+(sliding two fresh spare hex bits into his EVA pouch and tapping Kestrel lightly on its yellow composite shoulder)
+Let us go unbolt Geneva's uninvited eavesdropper, Kestrel -- cleanly before Beta shift ends! Better pull our custom copper-foil shroud straight out of Lab B-Three's RF test locker and verify all bronze drain clips before airlock cycle!
+
+HELENA
+(offering Nadia one quiet, fierce nod as she folds her sixty-fourth-birthday linen card neatly inside the UN docket)
+Bring that black box home intact, Nadia. Every byte inside its flash memory belongs to Ward Nine's court record now. Stay clear of exterior thermal glare on the sunlit boom side and report straight back on copper wire the second Airlock Two cycles shut! Keep Marshal Moreau beside your elbow from airlock entry straight down Spoke Three to the Faraday vault.
+
+/* BEAT 213 | Copper Shroud at Airlock Two | 2047-04-22T18:30:00Z | LOC_DOCKING_APRON_PRIME */
+
+[PLAYER ACTION]
+At 18:30 UTC in zero-g Axial Docking Apron Prime beside Airlock 02 alongside Unit C-27 (Kestrel), Linnea Bergstrom, Tomas Delgado, and Marshal Claire Moreau, I inspect the copper-foil Faraday shroud bag, non-sparking cutters, and Pulse-Cant blister alignment before sending Kestrel out onto the south docking boom.
+
+INT. AXIAL DOCKING APRON PRIME & AIRLOCK 02 VESTIBULE - BETA SHIFT (18:30 UTC)
+
+Monday, April 22, 2047. 0.00g.
+
+Inside the cylindrical steel staging bay of Airlock Zero-Two, zero-gravity dust motes hang motionless in harsh white LED work light while the faint groan of Helios-Nine's main axial rotary bearing carries softly through the stationary spine bulkheads. Beyond the thick double-glazed borosilicate blister window, the non-rotating south docking boom reaches straight out into velvet black space toward Antenna S-Four -- its white dish gleaming sharp silver against distant starlight.
+
+Floating securely on waist tethers beside the open tool locker are DR. NADIA OKAFOR (39), Maintenance Guild Steward TOMAS DELGADO (46), LINNEA BERGSTROM (20), UN Marshal Claire Moreau, and Dr. Tariq Haddad. Anchored center-deck by both magnetic boot clamps stands yellow-and-graphite EVA inspector UNIT C-27 (KESTREL, 6), its forty-eight-volt lithium-sulfur battery telemetry pulsing a crisp ninety-eight percent full charge while its sixty-five-newton-meter manipulators hold open a double-layered, hundred-micron annealed copper-foil Faraday shroud bag stitched with braided bronze radio-frequency gasket webbing.
+
+TOMAS
+(floating slowly clockwise to test the spring tension on the braided bronze drawstring while chewing his cinnamon toothpick cleanly tucked inside his cheek)
+Tested that copper-foil shroud inside Lab B-Three's RF noise bench before lunch, Chief Okafor: ninety-four decibels attenuation from ten megahertz straight up to ten gigahertz, plus complete opaque light-block against infrared and visible laser wavelengths once Kestrel pulls the double roll-top crimp shut! Even if Geneva blasts a high-gain Channel Four carrier straight onto the south boom, not one microvolt penetrates inside that copper skin. Look also at this braided bronze grounding tail we riveted along the cuff collar: clip that alligator jaw onto Boom Truss Rib Nine before unrolling the bag, and any inductive capacitor discharge inside the box drains harmlessly straight into fifty tons of structural station aluminum instead of cooking a single memory die!
+
+NADIA
+(inspecting the insulated ceramic-jaw cable shears clipped to Kestrel's chest harness before checking her Fluke analyzer readout on Kestrel's wrist telemetry port)
+Walk through the mechanical extraction sequence one step at a time, Kestrel, so Dr. Haddad and Marshal Moreau verify every millimeter before outer doors cycle. Remember Antenna S-Four's precision EarthCom gimbal sits thirty-two centimeters forward of that illegal clamp -- zero torque rebound onto the dish struts! Remember too that we stay completely clear of the outer rotating bearing ring where the main wheel spins at one point two two four revolutions per minute; out past Airlock Two on the stationary south spine, you work in clean zero-g stillness with Earth stationary off your starboard shoulder.
+
+KESTREL
+(flexing its magnetic boot clamps softly against the steel deck, shoulder laser alignment diode aligned neatly toward Linnea's blister port)
+Step one: secure primary and secondary magnetic safety tethers onto Boom Truss Rib Nine, thirty-two centimeters aft of Antenna S-Four's bearing collar, and verify Antenna S-Four gimbal clearance visually. Step two: clip the bronze Faraday grounding clamp straight onto bare structural aluminum on Rib Nine and verify passive optical standstill. Step three: unseat the four titanium saddle bolts using controlled twelve-newton-meter ratchet cycles while leaving the armored ninety-five-watt Conduit S-Four umbilical intact inside its strain sleeve. Step four: slide the complete detached matte-black housing inside this double-layered copper Faraday bag and seal the braided bronze cuff tight around the umbilical entry. Step five -- and only after Dr. Okafor confirms optical Faraday closure via Pulse-Cant -- shear the power and optical umbilical cleanly with ceramic cutters, cap the cut Conduit S-Four stub in high-voltage insulating boot, and roll the sealed copper cuff shut!
+
+HADDAD
+(nodding briskly from the viewport rail as he checks his 3D structural CAD overlay of the south boom)
+Wrapping the housing inside copper foil BEFORE severing the power lead ensures zero unshielded window between power loss and full RF isolation. Notice also on thermal telemetry: Solar Cycle Twenty-Five-B currently runs quiet background flux, yet exterior boom temperatures swing from plus eighty-two degrees Celsius on the sunlit flange to minus sixty-four in boom shadow -- monitor your wrist servo seals if extraction runs past forty minutes! Watch also the thermal glare reflected off Antenna S-Four's white parabolic dish: at zero-g boom angle, solar reflections double heat load across your upper gauntlet knuckles!
+
+LINNEA
+(positioning a tripod-mounted 650-nanometer Pulse-Cant optical transceiver flush against Airlock Zero-Two's thick quartz blister window, lining the brass sighting notch straight down Boom Rib Nine)
+And zero RF station radio chatter needed, Dr. Okafor! Look at the line of sight down the exterior boom truss: straight unobstructed beam from this blister window forty-two meters out to Kestrel's shoulder diode! When Kestrel turns toward Antenna S-Four, two forty-millisecond pulses mean BOLT TAMPER CLEAR, three pulses mean POWER CUT ARMED, and four rapid pulses mean REMOTE INTERFERENCE DETECTED! Plus I hold David Chen's wired copper Lab B-Three line right at my elbow so Lab B-Three monitors Conduit S-Four live millisecond by millisecond! Just in case boom shadow shifts as Earth's crescent rotates slightly, I bolted a spare passive corner prism inside the outer airlock sill so light bounces cleanly off two angles!
+
+MOREAU
+(snapping a cobalt UN Marshal evidence seal ring directly onto the outer carry handle of Kestrel's Faraday bag and recording the serial number onto her waterproof pad)
+UN Evidence Seizure Order UN-SEIZ-Two-Zero-Four-Seven-Zero-Four-Two-Two-S4 entered into Airlock Log. Marshal custody attaches the instant Unit C-Twenty-Seven steps onto the exterior boom rail. No corporate representative is permitted within Airlock Two during extraction. Even if Lindholm's associates lodge an audit complaint later, our continuous interior blister optical log and Dr. Haddad's laser gimbal measurements provide airtight verification from second zero through lock-in.
+
+NADIA
+(floating half a meter closer to Kestrel, resting one bare hand lightly against the cool yellow ceramic plate of its forearm while checking her brass R3-2035 plumb-bob keeper)
+Stay sharp on that two-millimeter bolt tamper wire you photographed in Twenty-Forty-Five, Kestrel. The instant your driver breaks that copper sense filament, assume Geneva knows within one point two eight seconds. If Channel Four flashes hot before the shroud is zipped, do NOT drop the wrench to chase an unshielded wire cut -- wrap the box in copper first, seal the cuff, THEN shear the line! Remember also your sixty-five-newton-meter wrist limiters are more than strong enough to snap four rusted titanium bolts without leaning on the boom spar -- keep every millimeter of force axial and deliberate. Understood?
+
+KESTREL
+(tilting its sensor head smoothly once, amber ring glowing steady behind its quartz visor)
+Understood, Dr. Okafor. Preserve the non-volatile flash memory inside copper first; preserve the hull and Antenna S-Four always. Cycling into Airlock Zero-Two chamber now.
+
+With practiced, economical zero-gravity grace, Kestrel clips its twin braided titanium safety tethers onto the inner rail, checks its magnetic boot indicator lights green, steps cleanly through the oval airlock hatch, and pulls the heavy pressure bulkhead dogging lever shut behind it. Through the thick round hatch port, Nadia watches amber depressurization strobes flicker across Kestrel's yellow thermal foil as rotary pumps draw air silently back into station tanks so not a single liter of nitrogen escapes to vacuum.
+
+Inside the staging bay, Nadia taps her wired copper headset switch once to check Lab B-Three readiness before the exterior hatch cracks open.
+
+NADIA
+(into the wired Guild headset, voice calm and unhurried)
+Lab B-Three, confirm passive optical tap OPT-Seventy-Seven-C locked steady on Axial Feeder S-South and Channel Four phase baseline ahead of hatch unlock.
+
+DAVID (V.O.)
+(crisp and clear through the analog copper ear-piece, clicking his stylus cap twice softly)
+Locked green at zero-point-zero-zero-zero-millisecond phase zero, Chief Okafor! Feeder S-South holding steady two point one watts standby on the south boom, zero outbound optical bursts, and rubidium time-stamp counter rolling clean!
+
+TOMAS
+(checking the analog vacuum manometer needle drop smoothly to zero kilopascals before gripping his airlock intercom headset)
+Zero kilopascals hard vacuum verified, and ninety-nine point eight percent atmosphere reclaimed into Hub buffer tanks. Outer hatch unlocking in five seconds. Watch the blister sight, Linnea -- keep your thumb right over that Pulse-Cant transmit button!
+
+Out through the broad blister quartz, the exterior hatch swings smoothly outward into stark orbital sunlight. Yellow-and-graphite plating flares dazzling bright against black starlight as Kestrel locks its first magnetic boot onto South Boom Truss Rib Nine and glides smoothly along the silent titanium spine toward Antenna S-Four -- checking every tether ring twice with the quiet precision Boris Koval drilled into every EVA crew aboard Helios-Nine.
+
+HADDAD
+(adjusting his precision laser collimator beside Linnea's blister tripod as Kestrel pauses cleanly at the thirty-meter truss junction)
+Gimbal tracking beam aligned on Antenna S-Four's white parabolic edge, Dr. Okafor. Zero point zero zero degrees shift across the reference reticle while Kestrel crosses Truss Rib Seven toward Rib Nine -- zero boom resonance, clean hand-over-hand magnetic clamp progression!
+
+LINNEA
+(smiling faintly as two quick ruby-amber flashes rebound off Kestrel's shoulder prism straight into her blister lens)
+Kestrel just blinked ARRIVED AT RIB NINE -- commencing pre-bolt visual clearance scan and bronze grounding strap placement! Look how clear that optical line holds out in vacuum, Dr. Okafor -- not a stray photon lost!
+
+NADIA
+(resting one hand lightly over her brass R3-2035 plumb-bob clipped safely inside her belt loop, eyes steady on the distant yellow silhouette)
+Steady and deliberate, Kestrel. Remember Boris's old rule on North Spine: never break two fasteners until your ground strap and shroud mouth sit ready in your left hand. Take every second Dr. Haddad needs for gimbal checks before touching Bolt One. Keep your solar-glare visor lowered across your upper optic bezel so Antenna S-Four's white parabolic dish never saturates your star-tracker diode!
+
+MOREAU
+(watching the station master UTC clock beside the airlock hatch while logging every alignment milestone onto her waterproof tablet)
+Timestamp twenty-one-forty-eight UTC: exterior gimbal clearance confirmed green, thermal shroud positioned, zero station RF transmissions emitted from Airlock Two. Whenever Dr. Haddad clears final truss resonance, proceed directly to Bolt One.
+
+Across the vast dark gulf beyond the boom tip, Earth's pale blue terminator rolls slowly in silent majesty while four human onlookers and one synthetic EVA inspector brace against the coming seconds when steel touches Geneva's concealed tamper wire.
+
+/* BEAT 214 | One Point Two Eight to Wipe | 2047-04-22T22:10:00Z | LOC_DOCKING_APRON_PRIME */
+
+[PLAYER ACTION]
+At 22:10 UTC at Airlock 02's blister beside Linnea Bergstrom, Tomas Delgado, Marshal Moreau, and David Chen on Lab B-3 wired intercom, as Kestrel begins unbolting MER-TX-GVA-04B on the exterior south boom, I confront Meridian's sudden 1.28s remote zeroize-self-destruct command fired from Earth HQ to wipe the transponder's flash memory.
+
+EXT. HELIOS-NINE SOUTH DOCKING BOOM & AIRLOCK 02 BLISTER - GAMMA SHIFT (22:10 UTC)
+
+Monday, April 22, 2047. 0.00g.
+
+Out beyond Airlock Zero-Two's thick quartz blister, stark sunlight slices diagonally across the forty-two-meter white lattice of Helios-Nine's non-rotating south docking boom. Clamped firmly by both magnetic boots onto Truss Rib Nine, yellow-and-graphite UNIT C-27 (KESTREL, 6) hovers sideways in crisp weightlessness thirty-two centimeters aft of Antenna S-Four's dish gimbal, where the matte-black, finned housing of MER-TX-GVA-Zero-Four-B sits bolted tight against the dorsal carbon spar.
+
+Inside the zero-gravity Airlock Two vestibule, DR. NADIA OKAFOR (39) braces one shoulder steadily against the overhead grip bar beside UN Marshal Claire Moreau, Dr. Tariq Haddad, and TOMAS DELGADO (46). Her eyes move swiftly between the blister glass and the hardwired Guild copper intercom speaker piped straight from Lab B-Three, while LINNEA BERGSTROM (20) keeps both steady hands locked over the optical sight of her 650-nanometer Pulse-Cant blaster aimed straight down the boom onto Kestrel's shoulder prism.
+
+LINNEA
+(eyes glued to the optical alignment reticle as Kestrel's amber shoulder diode sends two crisp forty-millisecond pulses back through the quartz)
+Optical lock rock-solid at forty-two point four meters, Dr. Okafor! Kestrel confirms Boom Rib Nine tethered, bronze grounding clamp clipped bare to Rib Nine aluminum, Antenna S-Four bearing collar untouched, thermal sensor reading plus seventy-eight degrees Celsius on the sunlit flange! Wait -- Kestrel completed all gimbal alignment checks with Dr. Haddad's reference beam and is seating the insulated titanium ratchet onto Saddle Bolt One right now!
+
+In harsh silent vacuum, Kestrel's left manipulator clamps the matte-black housing firmly without slipping while its right ratchet turns Saddle Bolt One cleanly through ninety degrees. Across the upper corner of the clamp, a hair-thin two-millimeter insulated copper tamper wire parts cleanly under the driver's bevel. Out beyond the boom rail, Earth's pale crescent glows calm and silent -- three hundred eighty-four thousand four hundred kilometers away, completely indifferent to the electrical pulse already racing down armored fiber toward Hub Optical Junction.
+
+No sound crosses vacuum -- yet half a second later inside Lab B-Three, DAVID CHEN'S (30) voice snaps tight and electric out of the wired copper intercom speaker!
+
+DAVID (V.O.)
+(fast, sharp over copper wire)
+Tamper loop tripped down Conduit S-Four! Zero-point-two-second spike -- outbound packet header TAMPER_S4_ZERO_Four_B just piggybacked straight onto Meridian's commercial Channel Four carrier beam toward Earth! Lindholm never touched a keyboard -- the bolt sensor fired automatically straight down the ninety-five-watt power cable mux!
+
+NADIA
+(keying the copper intercom bar instantly while never taking her eyes off Kestrel's yellow silhouette)
+Watch the return channel, David! One point two eight seconds up, one point two eight seconds back -- tell us the exact millisecond Geneva answers! Kestrel, hold Bolt Two! Get that copper Faraday shroud open right now and watch the truss grounding strap!
+
+Through the blister glass, Kestrel snaps its right manipulator clear of Bolt Two and whips the gleaming hundred-micron copper Faraday bag open in slow, deliberate zero-g motion -- just as two point five six seconds expire on the Airlock chronometer.
+
+DAVID (V.O.)
+(shouting cleanly above Lab B-Three's oscilloscope chime)
+Incoming burst on Channel Four! Coded high-priority command from Meridian Geneva Gateway One: ZEROIZE_CMD_ZERO_Four_B! Repeat, Meridian Earth HQ just transmitted a coded remote self-destruct wipe burst straight down Antenna S-Four and Conduit S-Four! Four-hundred-eighteen-hertz internal flash-erase oscillator ramping up right now -- twelve seconds to key verification complete! And wait -- they are pulsing it at triple amplitude across both the optical coupler and the local four-hundred-eighteen-hertz induction coil!
+
+Linnea's Pulse-Cant receiver chimes four sharp warning pulses off Kestrel's shoulder diode -- the yellow EVA chassis detecting both an eighty-five-watt sudden power surge inside the matte-black box and a crisp electromagnetic hum vibrating right through the carbon boom spar under its magnetic boots!
+
+HADDAD
+(leaning against the blister frame beside Nadia, scanning the optical telemetry readout from Kestrel's laser telemetry)
+Look at the thermal spike inside MER-TX-GVA-Zero-Four-B's fins, Dr. Okafor! Internal capacitor charge ramping toward four hundred volts -- not a physical explosive, an inductive high-energy flash-erase pulse aimed squarely at melting or blanking its own non-volatile memory banks before we carry it inside! Even more dangerous: look at the proximity to Antenna S-Four thirty-two centimeters ahead -- if that four-hundred-eighteen-hertz coil fires openly in unshielded space, it could induce stray noise straight across the commercial gimbal! And look at the secondary Channel Four carrier: Geneva is repeating the zeroize key packet continuously every one point two eight seconds!
+
+TOMAS
+(hand poised straight over the airlock intercom toggle, grip tight on the bar)
+Twelve seconds on that wipe ramp, Chief Okafor! Look at the telemetry panel on Kestrel's wrist readout: plus eighty-one degrees Celsius already building on Kestrel's sunlit right wrist servo from boom dish glare, and Li-S reserve dropping faster under sixty-five-newton-meter clamp torque! If Kestrel cuts that armored ninety-five-watt umbilical cold right now, does the box's internal capacitor still finish the flash wipe before Kestrel bags it -- OR if Kestrel wrestles the open copper shroud over a live hot box before cutting the line, how fast does solar truss glare overheat Kestrel's wrist servos?
+
+MOREAU
+(stepping tightly beside Nadia's shoulder, keeping her eyes locked onto the UN Seizure writ clipped beside the glass)
+Preserving that flash log intact is everything, Nadia -- without those wipe-protected memory chips, Vestergaard swears tomorrow that box was just an empty passive weather relay, and we lose our best link between Geneva and Leap Day Two Thousand Forty-Eight!
+
+Nadia's gaze snaps instantaneously between two brutal engineering realities on the blister board:
+If Kestrel shears the armored power cable FIRST while unshielded, two lethal failures threaten -- either the transponder's charged internal backup capacitor completes the wipe unimpeded during the extra eight seconds needed to unbolt Bolts Two through Four, OR Geneva's repeating 1.28s laser/RF burst strikes Antenna S-Four's side lobe thirty-two centimeters away and resets the flash mid-unbolting!
+Conversely, if Kestrel leaves the power lead intact ONLY long enough to unseat Bolts Two through Four and wrap the entire matte-black box inside the sealed ninety-four-decibel copper-foil Faraday shroud BEFORE shearing the umbilical -- isolating the housing from every repeating Geneva destruct packet and letting Kestrel clamp the copper induction bleed strap onto the exterior chassis -- it adds six tense minutes of harsh eighty-degree sunlit EVA thermal stress onto Kestrel's sixty-five-newton-meter wrist actuators and drains Li-S battery margin down into the twenties!
+
+LINNEA
+(thumb hovering two millimeters above the Pulse-Cant transmit switch, voice tight and steady)
+Nine seconds left on the wipe capacitor ramp, Dr. Okafor! Kestrel's shoulder diode is blinking steady awaiting priority command -- bag it in copper first before cutting power, or shear the cable cold right now?
+
+DAVID (V.O.)
+(tense over copper intercom as a second Geneva packet flashes down OPT-Seventy-Seven-C)
+Second repeating ZEROIZE burst incoming from Geneva Gateway One right now, Chief! Seven seconds!
+
+NADIA
+(tapping her brass R3-2035 plumb-bob once cleanly against her belt plate, decision razor-sharp)
+Linnea, blink Kestrel priority Pulse-Cant right now: UNBOLT AND SHROUD IN COPPER FIRST! DO NOT SHEAR THE POWER LEAD UNTIL THE BRONZE CUFF IS CINCHED AND GROUNDED OVER THE BOX! Kestrel, absorb the thermal margin -- preserve that flash memory intact!
+
+Linnea's thumb snaps across the transmit key in clean forty-millisecond Pulse-Cant precision. Instantly out on Truss Rib Nine, Kestrel's yellow gauntlet locks hard onto Saddle Bolt Two -- sparks zero, zero slip -- driving titanium clear against eighty-one-degree solar glare as the wipe ramp ticks down toward five!
+
+DAVID (V.O.)
+(calling every half-second straight off the monochrome oscilloscope inside Lab B-Three)
+Four seconds on the wipe ramp! Third repeating ZEROIZE packet hitting Antenna S-Four carrier right now! Wait -- Conduit S-Four current just jumped eighty-four watts as Kestrel breaks Saddle Bolt Three!
+
+Out on the sunlit boom spar, Kestrel's left manipulator pins Saddle Bolt Four cleanly free of its thread sleeve, tilts the entire fourteen-kilogram matte-black housing five degrees upward off the carbon saddle without brushing Antenna S-Four's white parabolic edge by a single millimeter, and slides the live, humming chassis smoothly into the gleaming copper-foil shroud!
+
+LINNEA
+(voice breathless with pure focus, keeping her optical sight glued to Kestrel's blinking shoulder prism)
+Housing inside the copper bag! Kestrel is cinching the braided bronze cuff tight over the armored ninety-five-watt Conduit S-Four umbilical right now -- wrist actuator temperature flashing eighty-one point four degrees Celsius, Li-S pack down to twenty-five percent under sustained clamp torque!
+
+HADDAD
+(watching the laser gimbal monitor spike zero across Antenna S-Four's calibration axis)
+Gimbal drift zero point zero zero degrees! Now drop that secondary bronze drain clip straight onto bare Truss Rib Nine aluminum before the capacitor triggers!
+
+Two hundred kilometers beneath Earth's bright crescent, starlight catches the sudden crisp glint of Kestrel's right gauntlet snapping the braided bronze RF drain clip cleanly onto Rib Nine's bare aluminum web -- simultaneously twisting the double roll-top copper cuff shut around the armored umbilical!
+
+DAVID (V.O.)
+(letting out a sharp, triumphant shout over the copper speaker)
+YES! Ninety-four decibels RF lock achieved! The repeating one-point-two-eight-second Geneva ZEROIZE packet just bounced dead off copper -- AND the internal four-hundred-volt inductive discharge spike just collapsed harmlessly straight down the bronze ground strap onto the boom frame! Flash memory bias rail intact! ZEROIZE aborted!
+
+TOMAS
+(pumping one fist once in slow zero-g arc before gripping the ceramic-cutters cue light)
+Now cut that dirty ninety-five-watt umbilical clean, Kestrel, cap the stub, and bring it indoors before your wrist servos cook past eighty-five!
+
+Out beyond the blister glass, Kestrel lifts its insulated ceramic shears, clips the armored Conduit S-Four feed cleanly flush against the copper cuff entry port, snaps an insulating cap smoothly over the dead station-side stub, rolls the double copper sleeve three tight folds shut, and clamps the Cobalt UN Marshal evidence handle firmly to its chest tether before pushing cleanly back along Truss Rib Nine toward Airlock Zero-Two!
+
+/* BEAT 215 | Ninety-Four Decibels Cold | 2047-04-23T06:45:00Z | LOC_FORENSICS_LAB_B3 */
+
+[PLAYER ACTION]
+At 06:45 UTC on Tuesday, April 23, 2047 across Airlock 02 and back inside 0.38g Forensics Lab B-3 alongside Kestrel, Linnea Bergstrom, Tomas Delgado, David Chen, Marshal Moreau, and Dr. Haddad, I complete the Faraday-first extraction of MER-TX-GVA-04B and seal the captured transponder cold behind copper mesh with all 9 UN blanks intact.
+
+INT. WARD NINE SYSTEMS FORENSICS LAB (SECTOR B-3) - ALPHA SHIFT (06:45 UTC)
+
+Tuesday, April 23, 2047. 0.38g.
+
+Dawn Alpha shift fills Forensics Lab B-Three with crisp relief and the sharp metallic tang of vacuum-cooled copper foil. Inside the sealed copper-mesh enclosure of Bay One -- resting side by side with the cold Project Tabula Mk-II hubs and customs Locker Nine coils impounded back in Two Thousand Forty-Six -- sits a matte-charcoal, finned fourteen-kilogram electronics housing wrapped tight inside hundred-micron annealed copper mesh clamped shut with braided bronze RF seals: MER-TX-GVA-Zero-Four-B, pulled cleanly off the south docking boom eight hours earlier and brought straight indoors under Marshal Moreau's custody escort.
+
+Plugged neatly into a dedicated forty-eight-volt wired bench recharge tether beside the door stands yellow-and-graphite UNIT C-27 (KESTREL, 6), its lithium-sulfur pack climbing smoothly back upward from twenty-two percent reserve after enduring eighty-one-degree sunlit boom glare for eleven tense minutes while executing Nadia's copper-first extraction order. Matte-slate UNIT C-09 (SABLE, 10) stands half a meter left, softly calibrating Kestrel's thermal-glare wrist servo diagnostics at zero torque load while TOMAS DELGADO (46) checks the ceramic cable shears' blunted edge with quiet pride.
+
+Around Bench One gather DR. NADIA OKAFOR (39), REAR ADMIRAL GIDEON ALVAREZ (65), MAGISTRATE HELENA KACZMAREK (64), UN MARSHAL CLAIRE MOREAU, DR. TARIQ HADDAD, DAVID CHEN (30), and LINNEA BERGSTROM (20), whose graphite sketchpad now holds a complete second-by-second optical timeline of the extraction alongside her blister alignment notes.
+
+LINNEA
+(tapping the bold graphite checkmarks on her timing chart with clear, quiet exhilaration)
+Every single step held cleanly inside three-tenths of a second, Admiral Alvarez! When Kestrel slid that matte-black box into the ninety-four-decibel copper shroud and clipped the external grounding strap onto Truss Rib Nine BEFORE shearing the ninety-five-watt armored umbilical, Geneva's repeating one-point-two-eight-second wipe carrier bounced completely dead off copper! Five seconds after Kestrel pulled the bronze cuff tight, David's oscilloscope showed the box's internal inductive discharge collapsing harmlessly down the grounding strap instead of hitting the flash memory bank! And look at the thermal margin Kestrel absorbed to pull it off: peak wrist servo housing hit eighty-one point four degrees Celsius and battery reserve hit twenty-two percent at Airlock Two re-pressurization -- strictly inside rad-hardened safety tolerances!
+
+DAVID
+(bouncing his left heel briskly against his stool rail while pointing at his monochrome Channel Four summary)
+And look at the Axial Feeder S-South current meter this morning, Chief Okafor: zero point zero watts! Ninety-five point four watts of covert corporate espionage wiped clean off Helios-Nine's power grid! Meanwhile, Antenna S-Four checked dead-center on zero-point-zero-zero-degree calibration sweep -- Dr. Haddad ran full optical loopback verification at zero-two-hundred UTC with zero corporate disruption! Wait until Geneva realizes we not only seized the hardware, we captured six full repeating frames of ZEROIZE_CMD_Zero-Four-B straight off OPT-Seventy-Seven-C!
+
+HADDAD
+(lowering his handheld X-ray backscatter imager away from the sealed Faraday mesh with a satisfied nod)
+Non-destructive radiographic scan complete through the copper shroud: every internal BGA flash package and dual-redundant storage die inside MER-TX-GVA-Zero-Four-B sits physically whole -- zero thermal scorch marks, zero blown fuse links, zero melted die bonds! Kestrel's decision to shield before cutting power saved the non-volatile memory one hundred percent intact! Even better, look at the circuit board topology visible on the X-ray plate: an independent dual-bank cryptographic flash daughterboard wired straight beside a standard telemetry mux -- completely inexplicable on a "commercial weather relay."
+
+ALVAREZ
+(resting one hand calmly beside his brass divider compass as he inspects Moreau's cobalt UN seal on Bay One)
+Exemplary seamanship in vacuum, Unit C-Twenty-Seven. And clean constitutional restraint by Chief Okafor and Magistrate Kaczmarek: had that box suffered collateral mechanical damage on Antenna S-Four, Counsel Lindholm would have lit up Channel One with Article Nine default claims by midnight. Instead, Lindholm sits quietly inside her quarters this morning while we hold both the physical hardware AND David's authenticated log of Meridian Geneva firing ZEROIZE_CMD_Zero-Four-B in open defiance of UN Seizure Order UN-SEIZ-Two-Zero-Four-Seven-Zero-Four-Two-Two-S4!
+
+HELENA
+(adjusting her tortoiseshell bifocals warmly, smiling briefly toward Kestrel and Nadia)
+Nine certified UN WORM blanks -- UN-BLANK-Twelve through Twenty -- remain completely untouched inside Drawer One this morning, Admiral. Notice we did not spend a single quartz disc on last night's capture log yet because David's passive trace and the seized hardware belong together on one definitive forensic witness disc once Nadia extracts that flash image in May! Two days shy of a month from now, on Nadia's fortieth birthday, we open Bay One and read whatever Geneva tried to kill!
+
+MOREAU
+(checking the cobalt tamper wire across Drawer One and signing off the overnight custody page)
+Confirmed: Drawer One remains nine out of twenty UN blanks intact. Bay One Faraday Cage locked under dual UN-Forensics key control holding MER-TX-GVA-Zero-Four-B cold and unpowered until formal flash chip-off extraction next month. Let the custody log also note that Marshal escort restored commercial Channel One access to Meridian's delegation at zero-one-thirty UTC once Antenna S-Four loopback passed zero-error verification.
+
+SABLE
+(tilting its optic turret seven degrees left toward Kestrel before emitting a brief, gentle 440 Hz chime)
+Kestrel's right wrist actuator thermal sensor has cooled back to twenty-six point four degrees Celsius, Dr. Okafor, and forty-eight-volt Li-S battery reserve now stands at sixty-four percent on wired tether. Zero alignment drift, zero permanent servo degradation, and all sixty-five-newton-meter torque limiters verify nominal against Cradle E-Two's test gauge.
+
+KESTREL
+(flexing its magnetic boot clamps softly once on zero-point-three-eight-g steel, amber optic ring calm and steady)
+Wait until Dr. Okafor and David read whatever Meridian Geneva risked firing a remote self-destruct burst to erase, Magistrate Kaczmarek. An unchartered laser box does not carry a four-hundred-volt inductive flash-wipe ring merely to log routine Clinic temperature averages. Out on Truss Rib Nine, the energy pulse felt strong enough to ring the titanium spar under my boots.
+
+TOMAS
+(grinning slowly around his cinnamon toothpick as he claps one broad hand lightly onto Kestrel's cooled shoulder plate)
+Rest your wrists on that wired cradle today, Kestrel -- you earned every watt-hour out on Truss Rib Nine last night! When Alpha shift down in Gallery D-Seven hears you snatched Geneva's spy-box right out from under a repeating destruct laser without scratching Antenna S-Four, half the Guild will want to polish your yellow foil plates for free! Notice also how cleanly the main axial power bus balanced out once that unlogged ninety-five-watt drain dropped off Feeder S-South: not a single flickering luminaire down Spoke Three all night!
+
+PRIYA (V.O.)
+(checking in briefly via Lab B-Three's copper corridor intercom from Hub Concourse, clicking her dictaphone switch once in crisp reporters' shorthand)
+Dr. Okafor, Magistrate Kaczmarek cleared our morning L4 Ledger bulletin -- strictly reporting execution of UN Evidence Seizure Order UN-SEIZ-Two-Zero-Four-Seven-Zero-Four-Two-Two-S4 and safe impoundment of an unchartered south-boom transponder without speculating on flash contents until May extraction! Already four lunar stations and Geneva press wires are asking why Meridian fired an unauthorized destruct pulse across Channel Four!
+
+HELENA
+(smiling briefly toward the corridor intercom before turning back to Nadia)
+Clean, factual journalism, Priya -- and zero premature leaks before Dr. Haddad finishes radiographic mapping and David finishes building the zero-voltage chip-off read jig.
+
+AMARA
+(stepping gently inside Lab B-Three's threshold holding a fresh basket of crisp Meyer lemons from Terrace C-Four for Kestrel's midnight watch crew)
+Thought Beta and Alpha shift deserved real citrus water after pulling an all-nighter at Airlock Two! Lumen checked Terrace C-Four's overnight CO2 recovery -- five hundred sixty parts per million steady, twenty-eight point zero percent O2 share spotless, and every corner prism down Spoke Two blinking clear green! Even Dr. Takahashi stopped by the stairwell to ask whether Kestrel's wrist seals cleared radiation dosimetry cleanly!
+
+KESTREL
+(turning its yellow head gently toward Amara with a brief green status flash on its shoulder beacon)
+Cumulative exterior dose zero point zero one seven sieverts on rad-hardened hull plating, Amara Mensah -- zero internal logic upset, zero wrist-seal fatigue. Wait until I finish charging to ninety percent at zero-eight-hundred UTC and I will inspect Terrace C-Four's exterior sunlit louver bolts on my regular morning hull round.
+
+SOLBERG
+(standing quietly beside the corridor threshold in neat slate coveralls, cradling his magnetic stainless chicory tumbler as he looks through Bay One's copper mesh at the bagged black box)
+I walked past Antenna S-Four's maintenance schematics fifty times over six years as Station Administrator, Nadia, and never once saw that fourteen-kilogram unit listed on a single executive power audit. Geneva ran Conduit S-Four blind right behind my desk -- and right behind Sylvie's compliance checklists!
+
+SYLVIE
+(glancing down briefly at her wind-up Geneva watch beside Solberg before meeting Nadia's eye calmly)
+And notice how cleanly the pieces lock together now, Nadia: last month May Two Thousand Forty-Three silicon inside Bed-C; this month a blind Geneva spy-laser firing a one-point-two-eight-second self-destruct code to erase its own memory before a UN Marshal could touch it. Whatever sits inside those intact flash chips next month, Geneva fought desperately not to let Admiral Alvarez read it. Look also at the date you scheduled for chip-off extraction -- May eighteenth, your fortieth birthday -- and remember how cleanly a calm bench reading beats corporate panic.
+
+NADIA
+(lifting a cold stoneware cup of lemon water carefully with slight spinward compensation, raising it once toward Kestrel, Linnea, David, and Helena)
+To Magistrate Kaczmarek's sixty-fourth year -- and to ninety-four decibels of annealed copper foil beating a one-point-two-eight-second Geneva erase command! Set Saturday, May eighteenth on your calendar, everyone -- three and a half weeks for Dr. Haddad to complete full physical circuit mapping through the shroud before David and I crack that flash partition inside Bay One's isolated reader. Whatever Geneva tried to burn off the south boom in one point two eight seconds, Ward Nine reads every byte out loud in daylight!
+
+ALVAREZ
+(resting one hand firmly over his brass divider compass as he checks the morning shift chronometer)
+One final housekeeping note before Beta shift relieves Airlock Two, Chief Okafor: keep Lindholm's Channel One telemetry log mirrored silently on OPT-Seventy-Seven-C all month. Now that Meridian knows their blind south-boom box sits impounded behind UN copper mesh, expect Geneva Legal Directorate to test every remaining clause in the Charter before May closes.
+
+Outside Lab B-Three's frosted-glass door, morning Alpha shift carries the warm, ordinary rhythm of Helios-Nine -- scrubbed air humming cleanly at five hundred sixty parts per million CO2, north radiators resting easy at eleven point four zero megawatts, and forty-eight passive glass corner prisms blinking quiet green along Spokes One through Four while one ninety-five-watt shadow on the south boom goes permanently dark.
+
+FADE OUT.

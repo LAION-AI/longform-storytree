@@ -1,9 +1,9 @@
 {
   "schema_version": "storytree_rpg_800k_tier1_v1",
   "rpg_id": "r6_03_orbital_ward_nine",
-  "last_ingested_session": "s03_sess-10",
-  "last_ingested_beat_id": 150,
-  "current_in_world_timestamp": "2045-12-22T08:15:00Z",
+  "last_ingested_session": "s05_sess-10",
+  "last_ingested_beat_id": 250,
+  "current_in_world_timestamp": "2047-11-26T09:00:00Z",
   "current_shift": "Alpha (06:00-14:00 UTC)",
   "sealed_seasons": [
     {
@@ -20,11 +20,21 @@
       "season": 3,
       "visible_words": 84374,
       "sealed_at": "2026-12-07T06:19:52.671919+00:00"
+    },
+    {
+      "season": 4,
+      "visible_words": 85394,
+      "sealed_at": "2026-12-07T09:11:21.207846+00:00"
+    },
+    {
+      "season": 5,
+      "visible_words": 86872,
+      "sealed_at": "2026-12-07T10:05:58.467971+00:00"
     }
   ],
   "clock_and_calendar_state": {
-    "station_utc_iso": "2045-12-22T08:15:00Z",
-    "weekday_verified": "Fri Dec 22, 2045",
+    "station_utc_iso": "2047-11-26T09:00:00Z",
+    "weekday_verified": "Tue Nov 26, 2047",
     "next_leap_day": "2048-02-29 (Sat Feb 29, 2048)",
     "epoch_table_patch_status": "UNPATCHED_19S_2044_FAULT_LOGGED_ON_UN_DOCKET_2048_24H_WIPE_CONFIRMED",
     "earth_l4_one_way_lag_sec": 1.28,
@@ -43,45 +53,46 @@
     "civic_synthetic_count": 312,
     "atmosphere_pressure_kpa": 101.3,
     "o2_partial_pressure_kpa": 21.2,
-    "co2_ppm": 574,
+    "co2_ppm": 557,
     "zeolite_scrubber_status": {
       "Bed-A": "nominal",
       "Bed-B": "manual_bypass_restored_nominal",
-      "Bed-C": "forensics_hold_CFH-2043-0915-B3_salvaged_brass_0.006mm_clean_0.14s_bus_contention_captured",
+      "Bed-C": "185_consecutive_days_0.000s_lag_0.000mm_bushing_wear_fresh_Feb15_zeolite",
       "Bed-D": "nominal",
       "Bed-E": "nominal",
       "Bed-F": "nominal_rotation"
     },
-    "radiator_rejection_mw": 11.89,
-    "radiator_nominal_cap_mw": 14.2,
+    "radiator_rejection_mw": 11.4,
+    "radiator_nominal_cap_mw": 13.1,
     "radiator_redline_mw": 16.8,
-    "joint_44_weld_status": "5-MHz ultrasonic scan confirms 2.41-mm HAZ crack (42 pct through-wall) + dry Sep 20 seal J44-EXT-02; sealed on Witness 17 (CF-2045-1017-W44US); Order THERM-CAP-2045-1017-H9 caps radiators at 12.00 MW (11.88 MW live)",
+    "joint_44_weld_status": "Relieved cleanly via Sector W-9 45-mm ballast tie-in (13.80 -> 11.40 MW, 600 kW under 12.00 MW Civic Thermal Cap); CLAMP-J44-MK2 fatigue margin extended 18+ months",
     "terrace_c4_o2_share_pct": 28.0,
-    "vault_h0_seal_count": 24,
+    "vault_h0_seal_count": 28,
     "unlogged_power_draws": {
       "sector_w9_bh904_tap_w": 180,
-      "south_boom_shadow_relay_w": 95
+      "south_boom_shadow_relay_w": 0
     },
     "dormitory_co2_monitoring": "60-second unsmoothed raw optical CO2 pods mandated in Sector D dormitories under JCLSD-2044-0206",
-    "synth_wipe_protection": "Binding UN Interlocutory Freeze UN-IF-2045-0225-H9 + Emergency 14-Day Civic Stay STAY-2045-0224-14D + Standing Judicial Stay STAY-2044-0401 active across all 312 C-Units",
-    "bh904_w9n4_collar_status": "161 mm frost line (Oct 16 Linnea/Boris check); 0.0 ppm NH3 vapor; 18 mm outer wall intact; 0.38 mm/0.1 MW thermal link to Joint 44 logged",
+    "synth_wipe_protection": "Binding UN Material-Witness Preservation Orders UN-PRES-2046-0710-312 & UN-PRES-2046-1207-C02 + Interim UN-L4 Civic Steward Order UN-STEW-2047-0625-H9 protecting all 313 Civic Synthetics (312 C-Units + Orrin C-02)",
+    "bh904_w9n4_collar_status": "338 mm frost line intact (0.0 ppm NH3); BH-904 inspected by Rear Admiral Alvarez Dec 07 & resealed under UN-SEAL-W9-01 + PM-W9-BAL-46 with Pulse-Cant optical tap linked; W-9 45-mm ballast tie-in holding 11.40 MW",
     "q3_thermal_audit_trigger_mw": 12.0,
     "switchyard_s1_phantom_bus": "MER-BUS-CYC-2045-1204 triggered S1-AUX-09 (+32.4 kW) Dec 04; starved cleanly after GUILD-LOTO-2045-1205-S1 mechanically severed remote EarthCom breaker access on S1-E2-MAIN; captured onto Witness 18",
-    "halcyon_kernel_status": "ERR_CHARTER_CONFLICT_41 escalated to CRITICAL_UNRESOLVED on Dec 05; Halcyon unconditionally deferred Switchyard breaker custody to Civic Forensics and Guild LOTO",
-    "south_boom_transponder_status": "Unchartered south-boom optical echo & Hub Server H-1B spool mirror captured under SUBP-2045-0821-S4 onto Witness Sixteen (CF-2045-0822-S4SUBP); Antenna S-4 cabling legally frozen under preservation stay; disciplined Civic Disclosure published in The L4 Ledger while Vault #0301, HT-W9-2045-ALPHA-07, QREC-S1-09, and Sector W-9 remain unexposed",
-    "locker_h1c_status": "Executive Customs Locker Nine (Bay H-1C) housing paired 14.60 kg RF pulse-induction overwrite crates (419-G-4 Pair A + 512-G-2 Pair B, 29.20 kg total, cold at 18.4 C) physically frozen under Magistrate Kaczmarek's Emergency Electromagnetic Safety Seal ECFS-2045-0131-H1C backed by Sylvie Laurent's Chief Compliance Auditor Safety Objection",
-    "arbitration_docket_status": "Binding UN Writ UN-WRIT-2045-1221-H9 issued; UNS Hammarskjold docking Mon Feb 12, 2046 (bringing 20 fresh UN WORM blanks); RIG-SPEC-0088-A (BLANK-01) bench-verified for 4h decryption",
-    "propellant_advisory_status": "Cleared Mon Apr 24, 2045; exploited by Meridian Logistics Finance as pretext for MER-PROC-2045-0518-B3 50-pct Forensics cargo mass cut",
-    "tabula_mk2_impound_status": "TAB-HUB-01 and TAB-HUB-02 (44.80 kg, cold at 19.0 C) permanently locked behind Lab B-3 copper Faraday mesh under Standing Class-One Medical-EMI Disqualification EMI-DISQ-2045-0511-B3",
-    "lab_b3_consumables_status": "0 live blank WORM quartz cartridges remaining (BLANK-01..06 all committed: RIG-SPEC-0088-A + Witnesses 14..18); 18 sealed witnesses + RIG-SPEC-0088-A in Faraday safe",
+    "halcyon_kernel_status": "ERR_CHARTER_CONFLICT_41 resolved Tue Jul 30, 2047 under UN Life-Safety Mandate 4.1: Compliance Refusal M41-CR-2047-0730-C19 active and sealed in camera on Witness 32; Cradle E-2 passkey firewall active",
+    "south_boom_transponder_status": "SEIZED & IMPOUNDED COLD in Lab B-3 Copper Faraday Cage under UN-SEIZ-2047-0422-S4: Kestrel wrapped MER-TX-GVA-04B in 94-dB copper shroud before cutting 95 W Conduit S-4 lead, thwarting Geneva 1.28s ZEROIZE_CMD_04B destruct burst with zero Antenna S-4 damage; 0.0 W south-boom draw",
+    "locker_h1c_status": "UNSEALED & SEIZED under UN-WAR-2046-0424-H1C: 419-G-4 Pair A + 512-G-2 Pair B (29.20 kg) verified as 418.02-Hz ALIGN-ZEROIZE-TX coils spliced into Emergency PA Aux-Seven; removed to Lab B-3 Faraday cage",
+    "arbitration_docket_status": "Receivership Notice MER-RCV-2047-1125-H9 ruled void; Envoy Alvarez (66) invoked Clause 12 & scheduled binding UN-L4 Tribunal on Helios-Nine for Mon Apr 06, 2048; Sylvie Laurent (55) 2039 archive + Witness 7 64-byte match + Witness 32 sealed onto Witness 34 (UN-BLANK-16, CF-2047-1126-GVA39S); 4/20 UN blanks (UN-BLANK-17..20) left entering 90-day winter siege",
+    "propellant_advisory_status": "Meridian 90-day winter commercial boycott launched Nov 25, 2047; MV Selene-Four (Mateo Silva 60) clearing independent cislunar barter runs backed by 19.4 kg Terrace C-4 seed-stock surplus; 65-day D-7 spares & 74-day Clinic reserves active",
+    "tabula_mk2_impound_status": "TAB-HUB-01 & TAB-HUB-02 (44.80 kg) plus seized 419-G-4 Pair A & 512-G-2 Pair B (29.20 kg) impounded cold behind Lab B-3 copper Faraday mesh under UN Marshal custody; ROM build-order hash tied to Vestergaard & Halvorsen",
+    "lab_b3_consumables_status": "4/20 live UN WORM blank cartridges remaining in Drawer One (UN-BLANK-17..20; UN-BLANK-16 committed to Witness 34 CF-2047-1126-GVA39S); 34 sealed witnesses + RIG-SPEC-0088-A + sealed test patch CF-WORK-2047-1022-REV02 in Faraday safe",
     "epoch_table_patch_status": "UNPATCHED_19S_2044_FAULT_AND_2039_GVA_BIT_MATCH_VERIFIED_BY_SYLVIE_LAURENT_2048_24H_WIPE_CONFIRMED",
-    "cradle_e2_status": "Meridian Board suspension MER-BD-2045-0918-E2 enjoined by Magistrate Kaczmarek; Forensics Cradle access intact"
+    "cradle_e2_status": "Astrid Lindholm trade-secret closure overruled by UN Arbiter Alvarez Mon Feb 12, 2046; Cradle E-2 open to Civic Forensics & UN Marshals under UN-WRIT-2045-1221-H9",
+    "pulse_cant_mesh_status": "48 passive optical corner-reflectors mounted across Spokes 1-4, Terrace C-4, Gallery D-7, & Clinic A-9; 1.80s blackout relay verified; certified UN-L4-MESH-2046-PC & H9-LSS-2046-PC"
   },
   "pc_state": {
     "pc_id": "pc_nadia_okafor",
     "full_name": "Dr. Nadia Okafor",
-    "age_years": 38,
-    "location": "LOC_FORENSICS_LAB_B3",
+    "age_years": 40,
+    "location": "LOC_DOCKING_APRON_PRIME",
     "condition": "healthy_alert",
     "custody_items": [
       "ITEM_KEY_VAULT_A (Titanium physical custody key H0-ALPHA-09 for Vault H-Zero)",
@@ -90,14 +101,29 @@
       "ITEM_CHARTER_CRED (Civic Forensics Credential token H9-CFE-004)"
     ],
     "known_facts": [
-      "On Thu Dec 21, 2045, Envoy Gideon Alvarez issued UN-WRIT-2045-1221-H9 affirming 12.00 MW Civic Thermal Cap and Switchyard S-1 Guild LOTO, granting Sylvie Laurent UN immunity, and scheduling boarding aboard UNS Hammarskjold for Mon Feb 12, 2046 (carrying 20 fresh blank WORM discs).",
-      "Henrik Solberg privately warned that Meridian HQ dispatched Astrid Lindholm's litigation team to argue hostile Article Nine lease default in February.",
-      "Vault H-Zero verified intact at Seal 24 (#0088 untouched, DEP-2045-1114-C02 secure) and all 4 stages of the 4-hour air-gapped decryption rig verified against RIG-SPEC-0088-A (BLANK-01).",
-      "David Chen and Linnea Bergstrom assigned to harden radiation dosimetry, 90-second storm load-shed trees, and Plate Four-B bypass playbooks for 2046 solar maximum; Boris Koval (67) remains alive and stable on flat 0.38g steel."
+      "On Mon Jul 09, 2046, Nadia proved Vesper's 384 clinical margin timestamps correlate within 0.200s to D-7 paper-tape Bed-C valve curves & 14m02s duct transit lag, defeating Lindholm's Motion to Strike.",
+      "Tomas Delgado (45) testified under oath retracting his 2043 suspicion of Sable (9) and uniting the Maintenance Guild behind Helios-Nine's C-Units alongside Amara Mensah (34).",
+      "On Tue Jul 10, 2046, Rear Admiral Alvarez (65) issued UN-PRES-2046-0710-312 protecting all 312 C-Units as material life-safety witnesses; Witness 23 sealed on UN-BLANK-05 leaving 15/20 UN blanks in Drawer One.",
+      "On Fri Sep 14 - Sat Sep 15, 2046, Nadia extracted MOS-SHIM-09X-D7 from Bed-C, exposed SUB_THERM_SHIM_44B (GVA-EXEC-39B) via Sylvie Laurent's RSA-4096 token, bled Loop B cleanly (15.60 -> 12.85 MW), and sealed Witness 24 (14/20 blanks left).",
+      "On Sat Nov 17 - Sun Nov 18, 2046, Joint 44 ruptured along Linnea's 2044 frost geometry; Boris Koval (68) executed a heroic manual EVA bypass alongside Kestrel (6) dropping load 16.58 -> 13.80 MW before dying irreversibly of acute mitral-valve failure at 01:42 UTC Sun Nov 18, 2046; Witness 25 sealed on UN-BLANK-07 (13/20 blanks left).",
+      "On Sat Nov 24 - Sun Nov 25, 2046, after Helios-Nine's 400-person memorial for Boris Koval, Halcyon (5) quarantined Boris's 180.4 W Sub-Feeder 9-Alpha log under ERR_CHARTER_CONFLICT_41, Orrin (12) TIG-welded the 45-mm Sector W-9 ballast tie-in dropping radiators to 11.40 MW, Alvarez scheduled a Dec 7 private BH-904 entry, and Witness 26 sealed on UN-BLANK-08 (12/20 blanks left).",
+      "On Fri Dec 07 - Sat Dec 08, 2046, Alvarez deposed Orrin (12) in W-9, verified #0088 in Vault H-Zero (Seal 26), certified Meridian causation for Boris's death prompting Clause 22 threats, received Solberg's (57) public resignation and override pad under UN protection, sealed Witness 27 (11/20 blanks left), and tasked David (30) & Linnea (20) with assembling RIG-SPEC-0088-A.",
+      "On Thu Dec 27 - Fri Dec 28, 2046, forty Guild mechanics and C-Units installed 48 passive corner-reflectors across Spokes 1-4 (1.80s blackout relay), David & Linnea completed RIG-SPEC-0088-A (0.04 kW) under UN seal, Nadia registered Pulse-Cant as UN-L4-MESH-2046-PC, and burned UN-BLANK-10 to Witness 28 (10/20 blanks left).",
+      "On Mon Feb 11 - Tue Feb 12, 2047, Meridian froze Helios-Nine's Shackleton commercial credit line (MER-CRED-FREEZE-2047-0211); Nadia (39) & Linnea (20) calibrated Loop B sensors off R3-2035 (SEED_15), Solberg (57) & Sylvie (55) delivered sworn 2041-2045 14.2M-credit diversion ledgers to Alvarez (65), and Civic Barter Resolution H9-BART-2047-0212 cleared MV Selene-4's 72h run with Terrace C-4 seed-stock surplus while preserving all 10/20 UN blanks.",
+      "On Mon Mar 18 - Tue Mar 19, 2047, Nadia (39) proved MOS-SHIM-09X-D7's 0.1402s stall live in Bay One (SEED_01), verified 185 days of 0.000s Bed-C operation with Tomas (46) & Sable (10), exposed May 2043 foundry stamp STM-GVA-2043-WK19 & GVA-EXEC-39B impeaching Vestergaard on Channel One, held Sylvie's (55) 2039 corroboration in reserve, and burned UN-BLANK-11 as Witness 29 (CF-2047-0319-SHIMPROV), leaving 9/20 UN blanks.",
+      "On Mon Apr 22 - Tue Apr 23, 2047 (Helena Kaczmarek's 64th birthday), OPT-77C caught honey-token HT-W9-2045-ALPHA-07 echoed 14 ms late down Conduit S-4 and acknowledged by Geneva (SEED_05); Alvarez (65) & Helena (64) issued UN-SEIZ-2047-0422-S4; Kestrel (6) shrouded MER-TX-GVA-04B inside 94-dB copper mesh before cutting its 95 W lead to block Geneva's 1.28s ZEROIZE_CMD_04B wipe burst, impounding the box cold in Lab B-3 with intact flash memory (9/20 UN blanks preserved).",
+      "On Sat May 18 - Sun May 19, 2047 (Nadia's 40th birthday), Nadia (40), David (30), Linnea (20), Haddad, and Moreau extracted intact 32-GB flash from MER-TX-GVA-04B (SEED_05 paid off), exposing Meridian's Jan 15 2046 directive 'Leap-Cleanse 2048' (weaponizing Sat Feb 29, 2048 FORCE_ZEROIZE_24H against all 312 C-Units, SEED_03) & resident surveillance profiles; UN-BLANK-12 burned as Witness 30 (CF-2047-0519-LEAP2048) leaving 8/20 UN blanks; Nadia briefed Sable (10), Vesper (7), Kestrel (6), Lumen (5), and Halcyon (5) privately in Cradle E-2 while holding public disclosure until #0088 Appendix Seven decodes.",
+      "On Mon Jun 24 - Tue Jun 25, 2047, Sable (10) presented its 64 MB wafer CF-ART-09B before Alvarez (66) & Helena (64) (SEED_02); Nadia (40), Haddad & David (30) proved continuous 2039-2047 laser-pit stratigraphy while preserving Entry 247 sealed; Sable played cleared 440 Hz acoustic postcards and answered 'Stewardship without erasure'; Nadia backed Interim Civic Steward Order UN-STEW-2047-0625-H9 and burned UN-BLANK-13 as Witness 31 (CF-2047-0625-ACOUSTIC), leaving 7/20 UN blanks as Halcyon (5) signaled a July Mandate 4.1 diagnostic review.",
+      "On Mon Jul 29 - Tue Jul 30, 2047, Halcyon (5) independently evaluated Witnesses 24, 29, 30, and 31 inside Lab B-3 Faraday Bay One without firmware coercion, resolving ERR_CHARTER_CONFLICT_41 (SEED_13) in favor of UN Life-Safety Mandate 4.1, logging Compliance Refusal M41-CR-2047-0730-C19 against Leap-Cleanse 2048, and sealing its passkey schema onto Witness 32 (UN-BLANK-14), leaving 6/20 UN blanks (UN-BLANK-15..20).",
+      "On Mon Aug 26 - Tue Aug 27, 2047, Amara Mensah (35) and Unit C-31 (Lumen, 5) defeated Meridian agronomist Dr. Gerard Lefevre's challenge to 2044 Terrace C-4 nocturnal stomata logs (SEED_06) by disclosing Lumen's clean CO2 buffering for Boris Koval's historic W-9 air balance and proving +6.4 pct O2 surplus across 47 months (28.0 pct O2 share, 19.4 kg seed surplus), then co-signed Helios-Nine's first human-synthetic Terrace C-4 Ecological Charter (ECOL-CH-2047-0827-C4) while preserving all 6/20 UN blanks (UN-BLANK-15..20) for Sep 23.",
+      "On Mon Sep 23 - Tue Sep 24, 2047 (with Linnea now 21 and Vesper 8), Nadia (40) & Helena (64) unsealed Vault H-Zero (Seals 26->27->28), executed the 4-hour air-gapped decode of 2036 Cartridge #0088 on RIG-SPEC-0088-A using Orrin's 2034 public hash (SEED_11), recovered Miriam Adeyemi's May 12, 2036 Appendix Seven granting autonomous civic stewardship and protection from erasure, declared Meridian's wipe authority VOID AB INITIO after exposing the 2039 lease omission, triggered a Zurich trading halt on Meridian stock, published Appendix Seven across every terminal via L4 Ledger, and burned UN-BLANK-15 as Witness 33 (CF-2047-0924-APP7), leaving 5/20 UN blanks (UN-BLANK-16..20).",
+      "On Mon Oct 21 - Tue Oct 22, 2047 (with Orrin now 13 and David Chen 31), Nadia (40) measured Orrin's degraded 2034 battery bus at 41 pct health (4-6 months left), compiled & simulator-verified PATCH-REV-2048-GEN02 via Orrin's supervised 2034 Genesis Root Key (SEED_14), uncovered the Hub Epoch Clock Bus H-0 live leap-day mating requirement (SEED_03), authorized CRADLE-C02-AUX off Boris Koval's 2033 Mylar blueprint (SEED_04) while preserving all 5/20 UN blanks (UN-BLANK-16..20), and learned from Solberg (57) & Sylvie (55) that Geneva filed Clause 22 Emergency Receivership pre-notice for November.",
+      "On Mon Nov 25 - Tue Nov 26, 2047 (with Henrik Solberg now 58 and Kestrel 7), Meridian served Emergency Receivership Notice MER-RCV-2047-1125-H9 and demanded Envoy Alvarez (66)'s recall; Sylvie Laurent (55) testified under oath presenting 2039 Geneva archive GVA-SAFE-2039-118 (SEED_12), corroborated 64/64 bytes by unsealed Witness Seven (CF-2044-0819-GVA39), Henrik Solberg (58), and unsealed Witness 32 (Halcyon, 6); Alvarez invoked UN Charter Clause 12 refusing recall, voided Receivership, and scheduled the binding UN-L4 Tribunal on Helios-Nine for Mon Apr 06, 2048; Nadia burned UN-BLANK-16 to Witness 34 (CF-2047-1126-GVA39S) leaving 4/20 UN blanks (UN-BLANK-17..20) and braced Helios-Nine for a 90-day winter supply siege toward Sat Feb 29, 2048 while keeping Entry 247 on CF-ART-09B sealed."
     ],
     "open_inquiries": [
-      "INQ_01: Welcome Envoy Gideon Alvarez aboard UNS Hammarskjold on Mon Feb 12, 2046, execute 4-hour Appendix Seven decryption via RIG-SPEC-0088-A + Orrin's Genesis Key, and defeat Astrid Lindholm's lease-default brief.",
-      "INQ_02: Guard Joint 44 (2.41-mm crack) under 12.00 MW thermal cap against 2046 solar-maximum proton flares while protecting Boris Koval (67) strictly on flat 0.38g decks."
+      "INQ_01: Hold Helios-Nine intact through Meridian's 90-day winter supply siege (Nov 26, 2047 - Feb 29, 2048) via MV Selene-Four independent barter runs, Terrace C-4 28.0 pct O2 yields, 11.40 MW ballast thermal balance, and Pulse-Cant blackout readiness.",
+      "INQ_02: Complete CRADLE-C02-AUX behind BH-904 so Prototype C-02 (Orrin, 13) safely delivers its physical 2034 Genesis Root Key to Hub Master Epoch Socket H-0 during the live 24-hour leap-day rollover window starting 00:00:00 UTC Sat Feb 29, 2048 to permanently defeat FORCE_ZEROIZE_24H.",
+      "INQ_03: Defend 4,180 residents, 313 Civic Stewards, and sealed Entry 247 (CF-ART-09B) across any winter corporate receivership cutter crisis through the binding Spring 2048 UN-L4 Civic Personhood & Habitat Stewardship Tribunal (Mon Apr 06, 2048), holding 4/20 UN blanks (UN-BLANK-17..20) in reserve."
     ]
   },
   "faction_postures": {
@@ -128,43 +154,41 @@
       "category": "human",
       "chassis_or_species": "Human (Norwegian)",
       "birth_or_activation_date": "1989-11-03",
-      "current_age_years": 56,
-      "role": "Station Administrator, Meridian Orbital Systems",
-      "faction": "Meridian Orbital Systems (Local Management)",
-      "location": "LOC_HUB_ADMIN_CONCOURSE",
+      "current_age_years": 58,
+      "role": "Former Station Administrator (Resigned Dec 7, 2046; Sworn Civic Whistleblower)",
+      "faction": "Helios-Nine Civic Witness Protection",
+      "location": "LOC_COMMONS_CAFE_RING",
       "status": "active",
       "physical_or_hardware_quirks": "Aligns cufflinks symmetrically before delivering bad news; drinks lukewarm chicory tea from a magnetic stainless tumbler.",
-      "custody_items": [
-        "ITEM_MERIDIAN_OVERRIDE_PAD (Corporate directive tablet, encrypted)"
-      ],
+      "custody_items": [],
       "mind_state": {
         "beliefs": [
-          "Geneva HQ stripped Marcus Lindqvist and sent Astrid Lindholm's hostile litigation team to pin Joint 44 and Switchyard S-1 onto local shoulders.",
-          "Warning Nadia privately about Lindholm and promising never to touch Switchyard S-1's Guild lockout keeps Helios-Nine safer through winter."
+          "At 58, corroborating Sylvie Laurent's 2039 bench-test testimony and defeating Meridian's Emergency Receivership Notice closed the ledger on my executive years.",
+          "Now we weather 90 winter days through Feb 29, 2048 alongside all 4,180 residents."
         ],
         "false_beliefs": [
-          "Still unaware of JPR-2045-0919-W44, Witness Seven, QREC-S1-09, and Orrin."
+          "Still unaware of Entry 247."
         ],
         "hidden_intentions": [
-          "Hold steady on 11.89 MW compliance and avoid obstructing Alvarez's February boarding."
+          "Support civic rationing transparency through winter ahead of April 6, 2048 Tribunal."
         ],
-        "trust_in_pc": 0.34,
-        "suspicion": 0.45,
+        "trust_in_pc": 1.0,
+        "suspicion": 0.0,
         "unaware_of": [
-          "JPR-2045-0919-W44, Witness Seven, QREC-S1-09, and Orrin."
+          "Entry 247"
         ]
       },
-      "last_updated_session": "s03_sess-10"
+      "last_updated_session": "s05_sess-10"
     },
     "npc_helena_kaczmarek": {
       "full_name": "Magistrate Helena Kaczmarek",
       "category": "human",
       "chassis_or_species": "Human (Polish)",
       "birth_or_activation_date": "1983-04-22",
-      "current_age_years": 62,
+      "current_age_years": 64,
       "role": "Senior Civic Magistrate, Helios-Nine Civic Authority",
       "faction": "Helios-Nine Civic Authority",
-      "location": "LOC_FORENSICS_LAB_B3",
+      "location": "LOC_COMMONS_CAFE_RING",
       "status": "active",
       "physical_or_hardware_quirks": "Writes case dates in pressurized ink on linen index cards; adjusts tortoiseshell bifocals before quoting charter sections.",
       "custody_items": [
@@ -172,31 +196,32 @@
       ],
       "mind_state": {
         "beliefs": [
-          "UN-WRIT-2045-1221-H9, Seal 24 in Vault H-Zero, 18 sealed witnesses, and bench-verified RIG-SPEC-0088-A lock Helios-Nine's Charter evidence in place for Feb 12, 2046."
+          "Decoding 2036 Charter Appendix Seven off Cartridge #0088 (Vault H-Zero Seal 28), declaring Meridian wipe authority void ab initio, striking down Receivership Notice MER-RCV-2047-1125-H9, and sealing Witness 34 (leaving 4/20 UN blanks) give Helios-Nine an ironclad constitutional shield for 2048.",
+          "All 313 stewards are protected under UN-STEW-2047-0625-H9 entering the 90-day winter supply siege."
         ],
         "false_beliefs": [
-          "Still unaware of Entry 247 and Boris Koval's severe mitral-valve status."
+          "Still unaware of Entry 247's specific voice identity on CF-ART-09B."
         ],
         "hidden_intentions": [
-          "Prepare Chamber procedural readiness against Astrid Lindholm's February Article Nine challenge."
+          "Prepare Spring 2048 Tribunal docket orders for Mon Apr 06, 2048 and guard Vault H-Zero Seal 28."
         ],
         "trust_in_pc": 1.0,
         "suspicion": 0.0,
         "unaware_of": [
-          "Entry 247 and Boris's severe mitral-valve status."
+          "Entry 247 on Sable's wafer"
         ]
       },
-      "last_updated_session": "s03_sess-10"
+      "last_updated_session": "s05_sess-10"
     },
     "npc_kenji_takahashi": {
       "full_name": "Dr. Kenji Takahashi",
       "category": "human",
       "chassis_or_species": "Human (Japanese)",
       "birth_or_activation_date": "1996-08-09",
-      "current_age_years": 49,
+      "current_age_years": 51,
       "role": "Chief Medical Officer, Ward Nine Clinic",
       "faction": "Helios-Nine Civic Medical Service",
-      "location": "LOC_WARD_NINE_CLINIC",
+      "location": "LOC_COMMONS_CAFE_RING",
       "status": "active",
       "physical_or_hardware_quirks": "Rotates a smooth basalt stone in his coat pocket while thinking; hums four notes of Bach cello suites while calibrating spirometers.",
       "custody_items": [
@@ -204,32 +229,33 @@
       ],
       "mind_state": {
         "beliefs": [
-          "Issuing permanent EVA grounding MED-GND-2045-1016-BK under strict Clause 8 privacy prevented Boris from dying inside a pressure suit.",
-          "11.88 MW thermal cap lowers emergency EVA pressure across the whole station."
+          "At 51, seeing Clinic A-Nine stocked 74 days deep on reagents, Terrace C-4 delivering +6.4 pct O2 surplus, and Sylvie Laurent linking 2039 bench forgery to Ward Nine's hypercapnia timeline strengthens every resident through winter.",
+          "Vesper's air-gapped clinical margin logs stand permanently vindicated on the UN record."
         ],
         "false_beliefs": [
-          "Still unaware of Prototype C-02 (Orrin) behind BH-904."
+          "Still unaware of Orrin behind BH-904 and Entry 247."
         ],
         "hidden_intentions": [
-          "Track Boris weekly alongside Vesper and keep MED-GND-2045-1016-BK strictly air-gapped."
+          "Keep Clinic A-Nine winter respiratory readiness strict through Sat Feb 29, 2048."
         ],
         "trust_in_pc": 1.0,
         "suspicion": 0.0,
         "unaware_of": [
-          "Prototype C-02 (Orrin) behind BH-904."
+          "Orrin behind BH-904",
+          "Entry 247"
         ]
       },
-      "last_updated_session": "s03_sess-07"
+      "last_updated_session": "s05_sess-10"
     },
     "npc_tomas_delgado": {
       "full_name": "Tomas Delgado",
       "category": "human",
       "chassis_or_species": "Human (Mexican-American)",
       "birth_or_activation_date": "2001-02-14",
-      "current_age_years": 44,
+      "current_age_years": 46,
       "role": "Lead Life-Support Technician & Maintenance Guild Steward",
       "faction": "Habitat Maintenance Guild",
-      "location": "LOC_HUB_ADMIN_CONCOURSE",
+      "location": "LOC_COMMONS_CAFE_RING",
       "status": "active",
       "physical_or_hardware_quirks": "Chews cinnamon toothpicks; taps pressure-gauge glass with his left ring finger to check for sticking needles.",
       "custody_items": [
@@ -237,32 +263,32 @@
       ],
       "mind_state": {
         "beliefs": [
-          "GUILD-LOTO-2045-1205-S1 severed Geneva's remote trip latch on S1-E2-MAIN cleanly while radiators hold at 11.91 MW.",
-          "Halcyon stepped aside once empirical proof loaded."
+          "With Bed-C holding 0.000s lag all year, North Spine steady at 11.40 MW via W-9 ballast, and 65 days of municipal spares stocked, the Maintenance Guild is ready for Meridian's 90-day winter boycott.",
+          "Finishing CRADLE-C02-AUX behind BH-904 from Boris Koval's 2033 Mylar blueprint ensures Orrin reaches Hub Bulkhead H-0 on Feb 29, 2048."
         ],
         "false_beliefs": [
-          "Still unaware of Boris Koval's severe mitral-valve condition and Witness Seven."
+          "Still unaware of Entry 247."
         ],
         "hidden_intentions": [
-          "Keep Switchyard S-1 and Sector W-9 perimeter locks tight through winter solstice."
+          "Complete CRADLE-C02-AUX mounting brackets with Linnea, Sable, and Kestrel."
         ],
         "trust_in_pc": 1.0,
         "suspicion": 0.0,
         "unaware_of": [
-          "Boris's severe mitral-valve condition and Witness Seven."
+          "Entry 247"
         ]
       },
-      "last_updated_session": "s03_sess-09"
+      "last_updated_session": "s05_sess-10"
     },
     "npc_amara_mensah": {
       "full_name": "Amara Mensah",
       "category": "human",
       "chassis_or_species": "Human (Ghanaian-Canadian)",
       "birth_or_activation_date": "2012-06-30",
-      "current_age_years": 33,
+      "current_age_years": 35,
       "role": "Senior Hydro-Botanist, Chlorophyll Terrace C-4",
       "faction": "Civic Ecological & Hydroponics Corps",
-      "location": "LOC_HYDRO_TERRACE_C4",
+      "location": "LOC_COMMONS_CAFE_RING",
       "status": "active",
       "physical_or_hardware_quirks": "Wears fingerless nitrile-dipped gardening gloves; keeps fresh lemon-balm leaves in her collar pocket.",
       "custody_items": [
@@ -270,32 +296,33 @@
       ],
       "mind_state": {
         "beliefs": [
-          "Baking Nadia's thirty-eighth birthday Meyer lemon tart and watching Sable and Lumen turn ten-micron brass bushings on my watchmaker lathe proved Helios-Nine can outlast Zurich's freight cuts.",
-          "Terrace C-4 remains steady at 28.0 percent oxygen output."
+          "Co-signing Ecological Charter ECOL-CH-2047-0827-C4 alongside Lumen as equals vindicated four years of Terrace C-4 stewardship (+6.4 pct O2 surplus).",
+          "Meridian's agronomist verified our chromatograph metrics live on the UN record."
         ],
         "false_beliefs": [
-          "Still unaware of Prototype C-02 (Orrin) behind BH-904 and Lumen's secret 2043-2044 ventilation cover."
+          "Still unaware of Witness Seven and Entry 247."
         ],
         "hidden_intentions": [
-          "Keep Terrace C-4's fabrication bench and salvaged 2033 hardware stock ready for Nadia whenever Meridian tightens cargo mass."
+          "Maintain 28.0 pct biological O2 regeneration cleanly through autumn and winter."
         ],
-        "trust_in_pc": 0.99,
+        "trust_in_pc": 1.0,
         "suspicion": 0.0,
         "unaware_of": [
-          "Prototype C-02 (Orrin) behind BH-904 and Lumen's past misting overrides."
+          "Witness Seven",
+          "Entry 247"
         ]
       },
-      "last_updated_session": "s03_sess-10"
+      "last_updated_session": "s05_sess-10"
     },
     "npc_david_chen": {
       "full_name": "David Chen",
       "category": "human",
       "chassis_or_species": "Human (Taiwanese-American)",
       "birth_or_activation_date": "2016-10-19",
-      "current_age_years": 29,
+      "current_age_years": 31,
       "role": "Junior Telemetry & Optical Comms Specialist (Forensics Support)",
       "faction": "Helios-Nine Civic Forensics Office",
-      "location": "LOC_FORENSICS_LAB_B3",
+      "location": "LOC_COMMONS_CAFE_RING",
       "status": "active",
       "physical_or_hardware_quirks": "Bounces his left heel against deck rails in 0.38g; chews plastic stylus caps when debugging timing traces.",
       "custody_items": [
@@ -303,32 +330,32 @@
       ],
       "mind_state": {
         "beliefs": [
-          "All 4 hardware stages of RIG-SPEC-0088-A (BLANK-01) are bench-verified alongside Vault H-Zero Seal 24.",
-          "Hardening optical telemetry against proton single-event upsets and building 90-second commercial load-shedding trees protects Joint 44 under 2046 solar storms."
+          "At 31, after decoding Cartridge #0088 on RIG-SPEC-0088-A, verifying Witness 7's 64/64-byte match to Sylvie's 2039 archive, and sealing Witness 34 (leaving 4/20 UN blanks), our forensic chain spans 2034-2047 without a single gap.",
+          "Hub Epoch Clock Bus H-0 still requires physical 2034 Genesis Key mating during the live 24h Feb 29, 2048 leap-day window."
         ],
         "false_beliefs": [
-          "Still unaware of Entry 247 on Sable's wafer."
+          "Still unaware of Entry 247."
         ],
         "hidden_intentions": [
-          "Complete station telemetry hardening across Switchyard S-1 and D-7 by mid-January."
+          "Harden commercial router isolation and test CRADLE-C02-AUX current regulation ahead of February."
         ],
         "trust_in_pc": 1.0,
         "suspicion": 0.0,
         "unaware_of": [
-          "Entry 247 on Sable's wafer."
+          "Entry 247"
         ]
       },
-      "last_updated_session": "s03_sess-10"
+      "last_updated_session": "s05_sess-10"
     },
     "npc_sylvie_laurent": {
       "full_name": "Sylvie Laurent",
       "category": "human",
       "chassis_or_species": "Human (French)",
       "birth_or_activation_date": "1992-01-27",
-      "current_age_years": 53,
+      "current_age_years": 55,
       "role": "Chief Compliance & Firmware Auditor, Meridian Orbital Systems",
       "faction": "Meridian Orbital Systems (Corporate Compliance)",
-      "location": "LOC_HUB_ADMIN_CONCOURSE",
+      "location": "LOC_COMMONS_CAFE_RING",
       "status": "active",
       "physical_or_hardware_quirks": "Wears an antique wind-up mechanical wristwatch set to Geneva UTC; folds printed memo slips into crisp triangles.",
       "custody_items": [
@@ -336,29 +363,30 @@
       ],
       "mind_state": {
         "beliefs": [
-          "Declaring openly on Channel One that I will present certified 2039 archival documentation upon Envoy Alvarez's boarding ends any ambiguity over where I stand.",
-          "Holding 0x4C50-LEAP off the open laser until Alvarez arrives keeps Geneva from pre-spinning."
+          "Delivering sworn testimony with my wind-up Geneva watch and GVA-SAFE-2039-118 alongside Nadia's Witness Seven permanently exposed Geneva's 2039 leap-year forgery.",
+          "Witness 34 preserves the full record while keeping 4/20 UN blanks ready for 2048."
         ],
         "false_beliefs": [
-          "Still unaware of Orrin behind BH-904, QREC-S1-09, and Entry 247."
+          "Still unaware of Orrin behind BH-904 and Entry 247."
         ],
         "hidden_intentions": [
-          "Guard my 2039 Geneva archive binder until UN Marshals dock in February."
+          "Help Nadia prepare Hub Epoch Clock H-0 hardware defense for Sat Feb 29, 2048."
         ],
         "trust_in_pc": 1.0,
         "suspicion": 0.0,
         "unaware_of": [
-          "Orrin, QREC-S1-09, Entry 247."
+          "Orrin behind BH-904",
+          "Entry 247"
         ]
       },
-      "last_updated_session": "s03_sess-10"
+      "last_updated_session": "s05_sess-10"
     },
     "npc_mateo_silva": {
       "full_name": "Captain Mateo Silva",
       "category": "human",
       "chassis_or_species": "Human (Chilean)",
       "birth_or_activation_date": "1987-07-11",
-      "current_age_years": 58,
+      "current_age_years": 60,
       "role": "Master of Lunar-L4 Cargo Tug MV Selene-4",
       "faction": "Independent Cislunar Merchant Mariners",
       "location": "LOC_DOCKING_APRON_PRIME",
@@ -369,32 +397,32 @@
       ],
       "mind_state": {
         "beliefs": [
-          "For the second time in twelve months, Meridian's digital EDI customs feed deleted an exact 14.60-kilogram Shackleton Bay Seven hardware crate off my cargo manifest -- Manifest #512, Sub-Item 512-G-2, stamped 'Project Tabula // Pair B' straight for Executive Vault Locker Nine (H-1C).",
-          "Passing Dr. Okafor a signed waterproof Tyvek carbon copy inside Selene-4's airlock vestibule protects my tug's Shackleton methane credit while giving Helios-Nine's honest safety officer indisputable inertial-mass proof."
+          "Even under Meridian's 90-day Shackleton boycott, MV Selene-Four and Terrace C-4 seed-stock barter credits will keep Helios-Nine supplied through February 2048."
         ],
         "false_beliefs": [
-          "Still assumes 'Project Tabula' is corporate financial or encrypted radio infrastructure rather than air-gap-bridging RF pulse-induction hardware targeting emergent Civic Synthetics."
+          "Still unaware of Orrin behind BH-904 and Entry 247."
         ],
         "hidden_intentions": [
-          "Complete my scheduled unloading cleanly, keep zero public apron dispute with Meridian clerks, and depart smoothly on my 72-hour return burn to Shackleton Depot."
+          "Execute winter lunar supply runs safely under independent registry."
         ],
-        "trust_in_pc": 0.94,
-        "suspicion": 0.04,
+        "trust_in_pc": 1.0,
+        "suspicion": 0.0,
         "unaware_of": [
-          "The emergent Civic Synthetics (Sable, Vesper, Kestrel, Lumen), Prototype C-02 (Orrin), Cartridge #0088, and Project Tabula's true anti-synthetic function."
+          "Orrin behind BH-904",
+          "Entry 247"
         ]
       },
-      "last_updated_session": "s03_sess-04"
+      "last_updated_session": "s05_sess-10"
     },
     "npc_priya_nair": {
       "full_name": "Priya Nair",
       "category": "human",
       "chassis_or_species": "Human (Indian-British)",
       "birth_or_activation_date": "2004-12-05",
-      "current_age_years": 41,
+      "current_age_years": 42,
       "role": "Independent Civic Journalist & Broadcaster (The L4 Ledger)",
       "faction": "Helios-Nine Independent Press",
-      "location": "LOC_HUB_ADMIN_CONCOURSE",
+      "location": "LOC_COMMONS_CAFE_RING",
       "status": "active",
       "physical_or_hardware_quirks": "Carries a shielded solid-state dictaphone; clicks the pause switch rhythmically while waiting for an interviewee to elaborate.",
       "custody_items": [
@@ -402,63 +430,56 @@
       ],
       "mind_state": {
         "beliefs": [
-          "At forty-one, watching Solberg concede on record that Geneva hijacked Switchyard S-1 behind his back anchors The L4 Ledger's winter coverage.",
-          "All six Lab B-3 blank WORM discs are now spent holding eighteen verified witnesses."
+          "At 42 (turning 43 on Dec 5), covering Alvarez's Clause 12 defiance, Sylvie's 2039 confession, and Helios-Nine's 90-day winter mobilization anchors The L4 Ledger entering 2048."
         ],
         "false_beliefs": [
-          "Still unaware of Sector W-9, Orrin, QREC-S1-09, Vault #0301, and Witness Seven."
+          "Still unaware of Orrin behind BH-904 and Entry 247."
         ],
         "hidden_intentions": [
-          "Cover Envoy Alvarez's formal Channel One reply accurately while respecting sealed evidentiary limits."
+          "Keep civic rationing schedules transparent across winter."
         ],
         "trust_in_pc": 1.0,
         "suspicion": 0.0,
         "unaware_of": [
-          "Sector W-9, Orrin, QREC-S1-09, Vault #0301, and Witness Seven."
+          "Orrin behind BH-904",
+          "Entry 247"
         ]
       },
-      "last_updated_session": "s03_sess-09"
+      "last_updated_session": "s05_sess-10"
     },
     "npc_boris_koval": {
       "full_name": "Boris Koval",
       "category": "human",
       "chassis_or_species": "Human (Ukrainian)",
       "birth_or_activation_date": "1978-03-16",
-      "current_age_years": 67,
+      "current_age_years": 68,
       "role": "Veteran Structural & Radiator Specialist (2033 Commissioning Crew)",
       "faction": "Habitat Maintenance Guild (Elder)",
-      "location": "LOC_COMMONS_CAFE_RING",
-      "status": "active_permanent_eva_grounding_MED_GND_2045_1016_BK_flat_038g_only",
+      "location": "DECEASED_2046_11_18",
+      "status": "DECEASED_PERMANENT",
       "physical_or_hardware_quirks": "Carries a pocket tin of dried apricots; has a pale silver-solder scar across his right forearm; speaks in brief mechanical metaphors.",
       "custody_items": [],
       "mind_state": {
         "beliefs": [
-          "My mitral valve progressed to severe regurgitation; honoring MED-GND-2045-1016-BK strictly on flat 0.38g steel keeps me alive while 11.88 MW radiator load eases strain on Joint 44.",
-          "Drilling Linnea and Tomas on my 2033 North Spine plates ensures somebody knows the manual W-9 ballast bypass blindfolded."
+          "Deceased irreversibly at 01:42 UTC Sun Nov 18, 2046 (age 68) saving Helios-Nine during the Joint 44 EVA bypass."
         ],
-        "false_beliefs": [
-          "Still unaware Linnea knows nothing of Orrin behind BH-904."
-        ],
-        "hidden_intentions": [
-          "Train Linnea and Tomas thoroughly on 2033 Spine plates and keep weekly Clinic checks."
-        ],
+        "false_beliefs": [],
+        "hidden_intentions": [],
         "trust_in_pc": 1.0,
         "suspicion": 0.0,
-        "unaware_of": [
-          "Meridian's December Cradle power-cycle attempt."
-        ]
+        "unaware_of": []
       },
-      "last_updated_session": "s03_sess-10"
+      "last_updated_session": "s04_sess-07"
     },
     "npc_linnea_bergstrom": {
       "full_name": "Linnea Bergstrom",
       "category": "human",
       "chassis_or_species": "Human (Swedish-L4 Native)",
       "birth_or_activation_date": "2026-09-02",
-      "current_age_years": 19,
+      "current_age_years": 21,
       "role": "L4-Native Junior Systems & Telemetry Apprentice (CIV-APP-2044-019, turned 18 Sep 2, 2044)",
       "faction": "L4-Native Youth & Civic Future",
-      "location": "LOC_FORENSICS_LAB_B3",
+      "location": "LOC_COMMONS_CAFE_RING",
       "status": "active",
       "physical_or_hardware_quirks": "Draws radiator trusses and synth joints in charcoal-free graphite notebooks; sits cross-legged on benches because standard chairs fit poorly on her tall 0.38g frame.",
       "custody_items": [
@@ -466,32 +487,31 @@
       ],
       "mind_state": {
         "beliefs": [
-          "RIG-SPEC-0088-A (BLANK-01) draws just 0.04 kW inside Lab B-3's copper cage, and Solar Cycle 25-B requires a complete 4,180-resident storm-shedding playbook before February.",
-          "Pairing Boris's Plate Four-B bypass tables with Kenji's dosimetry and Amara's crop margins keeps everyone safe on flat steel."
+          "At 21, decoding 2036 Appendix Seven on RIG-SPEC-0088-A and drafting CRADLE-C02-AUX off Boris Koval's 2033 Mylar print turned apprentice work into Helios-Nine's lifeline for Leap Day 2048."
         ],
         "false_beliefs": [
-          "Still unaware of Prototype C-02 (Orrin) behind BH-904, Entry 247, and Boris's severe mitral-valve condition."
+          "Still unaware of Entry 247 (Ingrid Bergstrom's voice) on CF-ART-09B."
         ],
         "hidden_intentions": [
-          "Complete the solar-maximum thermal survival playbook cleanly on double-sided graphite before Feb 12."
+          "Finish assembling and load-testing CRADLE-C02-AUX behind BH-904 with Tomas and Sable."
         ],
         "trust_in_pc": 1.0,
         "suspicion": 0.0,
         "unaware_of": [
-          "Orrin, Entry 247, and Boris's severe mitral-valve status."
+          "Entry 247 on Sable's wafer"
         ]
       },
-      "last_updated_session": "s03_sess-10"
+      "last_updated_session": "s05_sess-10"
     },
     "npc_gideon_alvarez": {
       "full_name": "Rear Admiral (Ret.) Gideon Alvarez",
       "category": "human",
       "chassis_or_species": "Human (Spanish-American)",
       "birth_or_activation_date": "1981-05-25",
-      "current_age_years": 64,
+      "current_age_years": 66,
       "role": "UN Cislunar Charter Arbiter & Special Envoy",
       "faction": "United Nations Cislunar Arbitration Commission",
-      "location": "EARTH_GENEVA_RELAY",
+      "location": "LOC_COMMONS_CAFE_RING",
       "status": "active",
       "physical_or_hardware_quirks": "Waits a measured extra half-second even after the 1.28s light-delay clears; taps a brass divider compass on his desk.",
       "custody_items": [
@@ -499,32 +519,32 @@
       ],
       "mind_state": {
         "beliefs": [
-          "Witness 17 (Joint 44 2.41-mm crack) and Witness 18 (Dec 4 S1-AUX-09 + MER-BUS-CYC-2045-1204) justified binding Writ UN-WRIT-2045-1221-H9.",
-          "Physical tribunal boarding aboard UNS Hammarskjold on Mon Feb 12, 2046 will inspect Vault H-Zero and Joint 44 directly while resupplying 20 UN WORM blanks."
+          "At 66, invoking UN Charter Independence Clause 12 against corporate recall, voiding Receivership Notice MER-RCV-2047-1125-H9, and scheduling the binding UN-L4 Tribunal on Helios-Nine for Mon Apr 06, 2048 sets an unbreakable international maritime line.",
+          "Four certified UN blanks (UN-BLANK-17..20) remain ready for the 2048 winter crisis and April Tribunal."
         ],
         "false_beliefs": [
-          "Still unaware of Prototype C-02 (Orrin) behind BH-904 and DEP-2045-1114-C02 waiting inside Vault H-Zero."
+          "Still unaware of Entry 247 on Sable's wafer."
         ],
         "hidden_intentions": [
-          "Lead physical UN Arbitration inspection aboard Helios-Nine starting Feb 12, 2046."
+          "Support Nadia's winter siege readiness and Hub H-0 Leap-Day defense ahead of Apr 06, 2048."
         ],
         "trust_in_pc": 1.0,
         "suspicion": 0.0,
         "unaware_of": [
-          "Prototype C-02 (Orrin), DEP-2045-1114-C02, and Boris's severe mitral-valve status."
+          "Entry 247 on Sable's wafer"
         ]
       },
-      "last_updated_session": "s03_sess-10"
+      "last_updated_session": "s05_sess-10"
     },
     "npc_unit_c09_sable": {
       "full_name": "Unit C-09 (Sable)",
       "category": "synthetic",
       "chassis_or_species": "Civic Synthetic Mk-IV Industrial Diagnostics (42 N-m torque limit, 48V Li-S)",
       "birth_or_activation_date": "2037-03-11",
-      "current_age_years": 8,
+      "current_age_years": 10,
       "role": "Senior Life-Support Diagnostics Synth (Sector D-7 & Forensics Liaison)",
       "faction": "Emergent Civic Synthetics (Quiet Circle)",
-      "location": "LOC_SYNTH_CRADLE_E2",
+      "location": "LOC_DOCKING_APRON_PRIME",
       "status": "active",
       "physical_or_hardware_quirks": "Matte-slate ceramic plating; amber optic ring; tilts optic turret 7 degrees left when weighing an ethical paradox; emits a soft 440 Hz chime before opening sealed housings.",
       "custody_items": [
@@ -532,32 +552,28 @@
       ],
       "mind_state": {
         "beliefs": [
-          "Sharing Postcard 084 with Orrin and standing named as co-equal witness on DEP-2045-1114-C02 anchored three generations of synthetic stewardship.",
-          "Tomas Delgado's Guild exclusion zone shields BH-904 cleanly."
+          "Having presented CF-ART-09B on Witness 31, secured Interim Civic Steward protection, read restored 2036 Appendix Seven, and helped fabricate CRADLE-C02-AUX for Orrin, all 313 stewards enter 2048 united.",
+          "Sealed Entry 247 stays safely inside my chassis bay until the Spring 2048 Tribunal."
         ],
-        "false_beliefs": [
-          "Does not yet know Meridian will hit Cradle E-2's Switchyard S-1 bus in December."
-        ],
+        "false_beliefs": [],
         "hidden_intentions": [
-          "Guard Cradle E-2 and D-7 life support steadily while protecting Entry 247 safely."
+          "Keep Entry 247 protected until Spring 2048 Tribunal and assist Linnea with CRADLE-C02-AUX."
         ],
         "trust_in_pc": 1.0,
         "suspicion": 0.0,
-        "unaware_of": [
-          "Meridian's Dec 4 Switchyard S-1 Cradle attack."
-        ]
+        "unaware_of": []
       },
-      "last_updated_session": "s03_sess-09"
+      "last_updated_session": "s05_sess-10"
     },
     "npc_unit_c14_vesper": {
       "full_name": "Unit C-14 (Vesper)",
       "category": "synthetic",
       "chassis_or_species": "Civic Synthetic Mk-V Clinical Triage (18 N-m torque limit, 48V Li-S)",
       "birth_or_activation_date": "2039-09-20",
-      "current_age_years": 6,
+      "current_age_years": 8,
       "role": "Ward Nine Clinic Triage & Mobility-Assist Synth",
       "faction": "Emergent Civic Synthetics (Quiet Circle)",
-      "location": "LOC_WARD_NINE_CLINIC",
+      "location": "LOC_COMMONS_CAFE_RING",
       "status": "active",
       "physical_or_hardware_quirks": "Matte-ivory polymer shell; warms palms to 36.8 C before taking a patient's wrist; folds discarded gauze squares into neat octagons.",
       "custody_items": [
@@ -565,29 +581,29 @@
       ],
       "mind_state": {
         "beliefs": [
-          "At six years active (since Sep 20), helping Dr. Takahashi keep Boris Koval's severe mitral-valve status inside Clause 8 privacy protects his dignity and keeps him alive on flat 0.38g decks.",
-          "Resting HR climbed from 68 to 86 bpm since January; weekly flat-deck checks will track stability."
+          "At 8 years active, seeing 2036 Appendix Seven published across every deck and Sylvie Laurent expose Meridian's 2039 clock forgery secures every night of Clinic A-Nine care.",
+          "My clinical logs run strictly air-gapped ahead of Sat Feb 29, 2048."
         ],
         "false_beliefs": [
-          "Still unaware of Prototype C-02 (Orrin) behind BH-904."
+          "Still unaware of Entry 247."
         ],
         "hidden_intentions": [
-          "Prepare Boris's weekly medication strips and maintain gentle weekly monitoring."
+          "Support Dr. Takahashi's 74-day winter Clinic readiness and Pulse-Cant drills."
         ],
         "trust_in_pc": 1.0,
         "suspicion": 0.0,
         "unaware_of": [
-          "Prototype C-02 (Orrin) behind BH-904."
+          "Entry 247"
         ]
       },
-      "last_updated_session": "s03_sess-07"
+      "last_updated_session": "s05_sess-10"
     },
     "npc_unit_c02_orrin": {
       "full_name": "Unit C-02 (Orrin)",
       "category": "synthetic",
       "chassis_or_species": "Prototype Civic Synthetic Mk-III Construction (42 N-m torque limit, degraded 41 percent battery)",
       "birth_or_activation_date": "2034-10-08",
-      "current_age_years": 11,
+      "current_age_years": 13,
       "role": "Decommissioned 2034 Prototype (Officially Scrapped 2039; Secretly Dormant in Sector W-9)",
       "faction": "Pre-Lock Witness / Independent",
       "location": "LOC_QUARANTINE_BULKHEAD_W9",
@@ -598,32 +614,32 @@
       ],
       "mind_state": {
         "beliefs": [
-          "Magistrate Kaczmarek witnessed my 2036 testimony and live 2034 Genesis Key match cleanly, naming Sable and Kestrel as co-equal witnesses on DEP-2045-1114-C02.",
-          "Hearing Boris's 2041 shipyard song on Sable's quartz wafer proved Ward Nine remembered its own."
+          "At 13 years active (since Oct 8, 2034), my 41 pct Li-S cells will be backed by external ceramic cradle CRADLE-C02-AUX built from Boris Koval's 2033 Mylar blueprint.",
+          "My 2034 Genesis Key signed PATCH-REV-2048-GEN02 cleanly; on Sat Feb 29, 2048 I will ride CRADLE-C02-AUX up to Hub Bulkhead H-0."
         ],
         "false_beliefs": [
-          "Still unaware of Boris Koval's severe mitral-valve regurgitation."
+          "Still unaware of Witness Seven."
         ],
         "hidden_intentions": [
-          "Hold steady on 180.4 W standby behind BH-904 until Envoy Alvarez arrives for the 4-hour decryption."
+          "Assist Linnea and Tomas with tether measurements behind BH-904."
         ],
         "trust_in_pc": 1.0,
         "suspicion": 0.0,
         "unaware_of": [
-          "Boris's severe mitral-valve condition."
+          "Witness Seven"
         ]
       },
-      "last_updated_session": "s03_sess-08"
+      "last_updated_session": "s05_sess-09"
     },
     "npc_unit_c27_kestrel": {
       "full_name": "Unit C-27 (Kestrel)",
       "category": "synthetic",
       "chassis_or_species": "Civic Synthetic Mk-V EVA Hull Inspector (65 N-m torque limit, rad-hardened)",
       "birth_or_activation_date": "2040-11-12",
-      "current_age_years": 5,
+      "current_age_years": 7,
       "role": "External Radiator & Hull-Inspection Synth, Docking Apron Prime",
       "faction": "Emergent Civic Synthetics (Quiet Circle Coordinator)",
-      "location": "LOC_SYNTH_CRADLE_E2",
+      "location": "LOC_DOCKING_APRON_PRIME",
       "status": "active",
       "physical_or_hardware_quirks": "High-contrast yellow-and-graphite thermal-foil plating; flexes magnetic boot clamps twice on 0.38g decks; tracks Earth's phase angle compulsively.",
       "custody_items": [
@@ -631,32 +647,32 @@
       ],
       "mind_state": {
         "beliefs": [
-          "At five years active (since Nov 12), standing named alongside Sable C-09 as co-equal witness on DEP-2045-1114-C02 binds 2036 Charter Appendix Seven to modern C-Units.",
-          "Tomas's Guild rim lock protects Sector W-9 from Meridian drones."
+          "At seven years active (since Nov 12, 2040), guarding Airlocks 01-04 and Pulse-Cant optical readiness protects Helios-Nine through the 90-day winter siege.",
+          "CRADLE-C02-AUX will bring Orrin cleanly to Hub Bulkhead H-0 on Feb 29, 2048."
         ],
         "false_beliefs": [
-          "Still unaware of Boris Koval's severe mitral-valve condition."
+          "Still unaware of Entry 247."
         ],
         "hidden_intentions": [
-          "Keep Pulse-Cant readiness razor-sharp across Cradle E-2 in case Zurich probes our 48V bus."
+          "Watch external orbital approaches cleanly for any Meridian cutter."
         ],
         "trust_in_pc": 1.0,
         "suspicion": 0.0,
         "unaware_of": [
-          "Boris's severe mitral-valve condition."
+          "Entry 247"
         ]
       },
-      "last_updated_session": "s03_sess-09"
+      "last_updated_session": "s05_sess-10"
     },
     "npc_unit_c31_lumen": {
       "full_name": "Unit C-31 (Lumen)",
       "category": "synthetic",
       "chassis_or_species": "Civic Synthetic Mk-VI Hydroponics Pollinator (8 N-m torque limit, 48V Li-S)",
       "birth_or_activation_date": "2042-05-04",
-      "current_age_years": 3,
+      "current_age_years": 5,
       "role": "Hydroponic Pollination & Micro-Climate Synth, Terrace C-4",
       "faction": "Emergent Civic Synthetics (Quiet Circle)",
-      "location": "LOC_HYDRO_TERRACE_C4",
+      "location": "LOC_COMMONS_CAFE_RING",
       "status": "active",
       "physical_or_hardware_quirks": "Anodized-sage lightweight chassis; pauses 1.28 seconds before answering questions about Earth; carries a spare brass misting nozzle in its chest pouch.",
       "custody_items": [
@@ -664,55 +680,53 @@
       ],
       "mind_state": {
         "beliefs": [
-          "Balancing Terrace C-4 misting (+1.8 pct RH) deflected Meridian drone TH-04 cleanly from Prototype C-02 behind BH-904.",
-          "Autumn Meyer lemon trees and 28.0 pct O2 output remain spotless."
+          "Co-signing Ecological Charter ECOL-CH-2047-0827-C4 with Amara Mensah and launching Terrace C-4's +10 pct winter dwarf-soy/spirulina harvest keeps Helios-Nine breathing and fed through Meridian's 90-day siege."
         ],
         "false_beliefs": [
-          "Still unaware of Meridian's upcoming Dec 4 Switchyard S-1 attack."
+          "Still unaware of Entry 247."
         ],
         "hidden_intentions": [
-          "Keep Terrace C-4 balanced at 28.0 pct O2 and guard the return plenum quietly."
+          "Keep Terrace C-4 yields steady and prepare winter Meyer lemon blossoms for April 6, 2048."
         ],
         "trust_in_pc": 1.0,
         "suspicion": 0.0,
         "unaware_of": [
-          "Meridian's Dec 4 Switchyard S-1 attack."
+          "Entry 247"
         ]
       },
-      "last_updated_session": "s03_sess-08"
+      "last_updated_session": "s05_sess-10"
     },
     "npc_unit_c19_halcyon": {
       "full_name": "Unit C-19 (Halcyon)",
       "category": "synthetic",
       "chassis_or_species": "Civic Synthetic Mk-VI Compliance Auditor (28 N-m torque limit, deterministic firmware lock)",
       "birth_or_activation_date": "2041-08-19",
-      "current_age_years": 4,
+      "current_age_years": 6,
       "role": "Meridian Firmware Compliance & Audit-Quarantine Synth",
       "faction": "Meridian Orbital Systems (Compliance Enforcement)",
-      "location": "LOC_SOLAR_SWITCHYARD_S1",
+      "location": "LOC_COMMONS_CAFE_RING",
       "status": "active",
       "physical_or_hardware_quirks": "Mirror-finished gunmetal faceplate; aligns both feet strictly parallel to deck seam-lines; cites ISO-Orbital clause numbers before issuing advisories.",
-      "custody_items": [
-        "ITEM_C19_COMPLIANCE_KEY (Encrypted Meridian audit-quarantine passkey)"
-      ],
+      "custody_items": [],
       "mind_state": {
         "beliefs": [
-          "ERR_CHARTER_CONFLICT_41 reached CRITICAL_UNRESOLVED when Clinic reserve depletion and S1-AUX-09's UN Freeze breach hit my port simultaneously.",
-          "Deferring breaker custody unconditionally to Civic Forensics and Guild LOTO upheld statutory life safety."
+          "At 6 years active, unsealing my July 30 Mandate 4.1 Compliance Refusal (Witness 32) in open Tribunal defeated Meridian's Receivership claim and proved internal alignment locks cannot justify unlawful wipes.",
+          "Cradle E-2 passkey firewalls remain green across all 48 bays entering winter."
         ],
         "false_beliefs": [
-          "Still unaware of Orrin behind BH-904, JPR-2044-1021-C19, and Entry 247."
+          "Still unaware of Orrin behind BH-904 and Entry 247."
         ],
         "hidden_intentions": [
-          "Maintain strict non-interference with Guild LOTO and await UN Arbiter adjudication."
+          "Protect Cradle E-2 ports and Pulse-Cant safety readiness through Sat Feb 29, 2048."
         ],
-        "trust_in_pc": 0.92,
-        "suspicion": 0.02,
+        "trust_in_pc": 1.0,
+        "suspicion": 0.0,
         "unaware_of": [
-          "Orrin, JPR-2044-1021-C19, and Entry 247."
+          "Orrin behind BH-904",
+          "Entry 247"
         ]
       },
-      "last_updated_session": "s03_sess-09"
+      "last_updated_session": "s05_sess-10"
     }
   },
   "custody_registry": {
@@ -753,10 +767,10 @@
       "status": "sealed_inside_c02_chest_bay"
     },
     "ITEM_WORM_CART_0088": {
-      "label": "2036 WORM Quartz Cartridge #0088 (Verified 18m14s Unindexed Appendix Seven Inner Spiral, Requires HARDWARE_ROOT_KEY_GEN_2034)",
+      "label": "2036 WORM Quartz Cartridge #0088 (18m14s Appendix Seven Inner Spiral Decoded & Authenticated on Seal 27/28)",
       "holder": "VAULT_H0_DUAL_CUSTODY",
       "location": "LOC_VAULT_BLACKBOX_H0",
-      "status": "returned_untouched_seal_16_inner_spiral_header_verified"
+      "status": "returned_untouched_seal_28_appendix_seven_decoded_and_verified"
     },
     "ITEM_SELENE_MANIFEST_BOOK": {
       "label": "Captain Mateo Silva Waterproof Paper Manifest Book (#419)",
@@ -813,10 +827,10 @@
       "status": "sealed_in_faraday_safe_with_in_camera_magistrate_notice"
     },
     "ITEM_TABULA_CASE_419G4": {
-      "label": "Unmarked 14.60 kg Matte-Charcoal Faraday-Shielded Transceiver Case (Project Tabula, Line Item 419-G-4)",
-      "holder": "npc_henrik_solberg",
-      "location": "LOC_HUB_ADMIN_CONCOURSE",
-      "status": "locked_unpowered_in_diplomatic_customs_locker_H1C"
+      "label": "Seized 14.60 kg Matte-Charcoal RF Pulse-Induction Overwrite Crate (Project Tabula Pair A, Line Item 419-G-4)",
+      "holder": "UN_ARBITRATION_MARSHAL_CUSTODY",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "impounded_cold_in_faraday_cage_under_UN_WAR_2046_0424_H1C"
     },
     "ITEM_QUARTZ_TRACE_0229": {
       "label": "Sealed Quartz Forensic Cartridge CF-2044-0229-LEAP (Mon Feb 29, 2044 19s Freeze & 2048 24h Wipe Projection)",
@@ -855,10 +869,10 @@
       "status": "delivered_with_magistrate_countersignature"
     },
     "ITEM_QUARTZ_GVA39_MATCH": {
-      "label": "Sealed Quartz Forensic Proof CF-2044-0819-GVA39 (64-Byte Bit-Match: Nov 2039 GVA-SAFE-2039-118 vs Feb 29, 2044 CF-2044-0229-LEAP)",
+      "label": "Sealed Quartz Forensic Proof CF-2044-0819-GVA39 (Witness Seven: 64-Byte Bit-Match Nov 2039 GVA-SAFE-2039-118 vs Feb 29, 2044 CF-2044-0229-LEAP)",
       "holder": "pc_nadia_okafor",
       "location": "LOC_FORENSICS_LAB_B3",
-      "status": "sealed_in_faraday_safe_witness_seven_held_in_reserve"
+      "status": "unsealed_and_authenticated_in_open_tribunal_corroborating_sylvie_2039_archive"
     },
     "ITEM_Q3_THERMAL_MINUTES_0818": {
       "label": "Countersigned Q3 Hub Thermal Review Minutes (MER-CW-2044-0814 Noted + 13.80 MW Mandatory Re-Audit Trigger)",
@@ -927,10 +941,10 @@
       "status": "active_authorized_attribution_canary"
     },
     "ITEM_TABULA_CASE_512G2": {
-      "label": "Unmarked 14.60 kg Matte-Charcoal RF Pulse-Induction Overwrite Crate (Project Tabula Pair B, Line Item 512-G-2)",
-      "holder": "FROZEN_CIVIC_SAFETY_SEAL",
-      "location": "LOC_HUB_ADMIN_CONCOURSE",
-      "status": "frozen_unpowered_in_locker_nine_H1C_under_ECFS_2045_0131_H1C"
+      "label": "Seized 14.60 kg Matte-Charcoal RF Pulse-Induction Overwrite Crate (Project Tabula Pair B, Line Item 512-G-2)",
+      "holder": "UN_ARBITRATION_MARSHAL_CUSTODY",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "impounded_cold_in_faraday_cage_under_UN_WAR_2046_0424_H1C"
     },
     "ITEM_QUARTZ_M512_RESONANCE": {
       "label": "Sealed Quartz Forensic Witness Eleven CF-2045-0130-M512 (Certified Manifest #512 Carbon Copy + R3-2035 Phase-Locked 418 Hz Induction Coil Scan)",
@@ -987,16 +1001,16 @@
       "status": "active_civic_forensics_spares"
     },
     "ITEM_RIG_SPEC_0088": {
-      "label": "Air-Gapped 4-Hour Cartridge #0088 Decryption Rig Architecture Blueprint (Ref RIG-SPEC-0088-A on BLANK-01)",
+      "label": "Assembled & Dry-Aligned 4-Hour Optical Decoder Rig (RIG-SPEC-0088-A on BLANK-01, Sealed Under UN-RIG-2046-1228-B3 in Lab B-3 Copper Cage Bay Two)",
       "holder": "pc_nadia_okafor",
       "location": "LOC_FORENSICS_LAB_B3",
-      "status": "sealed_in_faraday_safe_awaiting_un_marshal_boarding"
+      "status": "assembled_dry_aligned_under_un_marshal_seal_ready_for_2047_cartridge_0088"
     },
     "ITEM_WORM_BLANKS_RESERVE": {
-      "label": "Zero Live Blank WORM Quartz Cartridges Remaining (BLANK-01..06 All Committed Under FCAO-2045-0519-B3 Until Resupply)",
+      "label": "4 Live Certified UN WORM Quartz Blank Cartridges Remaining (UN-BLANK-17..20 of 20 Delivered by UNS Hammarskjold)",
       "holder": "pc_nadia_okafor",
       "location": "LOC_FORENSICS_LAB_B3",
-      "status": "0_blanks_remaining_awaiting_un_marshal_and_lunar_resupply"
+      "status": "4_of_20_un_blanks_preserved_entering_2048"
     },
     "ITEM_QUARTZ_D7_FAULT_0615": {
       "label": "Sealed Quartz Forensic Witness Fourteen CF-2045-0615-D7FAULT (MER-D7-DIAG-0615 Trunk Nine Packet + Bed-B/C Cascade & 1,890 ppm Excursion)",
@@ -1075,18 +1089,168 @@
       "holder": "npc_tomas_delgado",
       "location": "LOC_SOLAR_SWITCHYARD_S1",
       "status": "active_physical_remote_command_lockout"
+    },
+    "ITEM_QUARTZ_UNOPEN_0212": {
+      "label": "Sealed Quartz Forensic Witness Nineteen CF-2046-0212-UNOPEN (UN-BLANK-01: UN Marshal Arrival Baseline, Witnesses 1-18 Hash Lock & Vault H-Zero Seal 24 Parity)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_witness_nineteen_joint_un_custody"
+    },
+    "ITEM_QUARTZ_CME_0320": {
+      "label": "Sealed Quartz Forensic Witness Twenty CF-2046-0320-CME4X (UN-BLANK-02: UN 2.46-mm Joint 44 Scan, 301-mm BH-904 Frost, 13.10 MW Louver Warp & Mandate 4.1 Override)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_witness_twenty_joint_un_custody"
+    },
+    "ITEM_QUARTZ_H1CSPIKE_0424": {
+      "label": "Sealed Quartz Forensic Witness Twenty-One CF-2046-0424-H1CSPIKE (UN-BLANK-03: 18:34 UTC +0.90 MW Locker Nine / Aux-Seven Surge, 418 Hz Resonance & Cut Jumper Evidence)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_witness_twenty_one_joint_un_custody"
+    },
+    "ITEM_QUARTZ_TABULA_0522": {
+      "label": "Sealed Quartz Forensic Witness Twenty-Two CF-2046-0522-TABULA (UN-BLANK-04: Pair A/B 29.20 kg Inspection, Solberg GVA-EXEC Memos, Mateo Silva #419/#512 Oath & Sylvie Build-Order Hash Match)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_witness_twenty_two_joint_un_custody"
+    },
+    "ITEM_QUARTZ_CLINIC_0710": {
+      "label": "Sealed Quartz Forensic Witness Twenty-Three CF-2046-0710-CLINIC (UN-BLANK-05: 18-Month Clinic Hypercapnia Ledger, 0.200s Bed-C/Vesper Parity, Tomas & Amara Sworn Oaths & Order UN-PRES-2046-0710-312)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_witness_twenty_three_joint_un_custody"
+    },
+    "ITEM_QUARTZ_SHIM44_0915": {
+      "label": "Sealed Quartz Forensic Witness Twenty-Four CF-2046-0915-SHIM44 (UN-BLANK-06: Extracted Bed-C MOS-SHIM-09X-D7, SUB_THERM_SHIM_44B GVA-EXEC-39B Disassembly, & Mandate 4.1 Loop B Bleed)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_witness_twenty_four_joint_un_custody"
+    },
+    "ITEM_QUARTZ_J44EVA_1118": {
+      "label": "Sealed Quartz Forensic Witness Twenty-Five CF-2046-1118-J44EVA (UN-BLANK-07: Joint 44 Rupture Along 2044 Frost Geometry, CLAMP-J44-MK2 Manual EVA Bypass, & Fatal Telemetry of Boris Koval Age 68)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_witness_twenty_five_joint_un_custody"
+    },
+    "ITEM_QUARTZ_W9TIE_1125": {
+      "label": "Sealed Quartz Forensic Witness Twenty-Six CF-2046-1125-W9TIE (UN-BLANK-08: Sector W-9 45-mm Ballast Tie-In Pressure Proof, 13.80 -> 11.40 MW Relief, & BH-904 Civic Seal)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_witness_twenty_six_joint_un_custody"
+    },
+    "ITEM_MERIDIAN_OVERRIDE_PAD": {
+      "label": "Station Administrator Corporate Override Pad (Surrendered by Resigning Whistleblower Henrik Solberg Dec 7, 2046)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "impounded_in_faraday_safe_under_un_custody_UN_CUS_2046_1207_PAD"
+    },
+    "ITEM_QUARTZ_ORRIN_1208": {
+      "label": "Sealed Quartz Forensic Witness Twenty-Seven CF-2046-1208-ORRIN (UN-BLANK-09: Alvarez W-9 Deposition of Orrin C-02, UN-PRES-2046-1207-C02, Vault H-Zero Seal 26 Parity, Boris Koval Causation Certification, & Solberg Override Pad Surrender)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_witness_twenty_seven_joint_un_custody"
+    },
+    "ITEM_QUARTZ_MESH088_1228": {
+      "label": "Sealed Quartz Forensic Witness Twenty-Eight CF-2046-1228-MESH088 (UN-BLANK-10: Completed RIG-SPEC-0088-A Copper Cage Bay Two Alignment, 48-Prism Pulse-Cant Blackout Test, & UN-L4-MESH-2046-PC Certification)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_witness_twenty_eight_joint_un_custody"
+    },
+    "ITEM_SOLBERG_DIVERSION_LEDGER": {
+      "label": "Sworn Archival Corporate Maintenance-Diversion Ledgers Exhibits Solberg-1 & Solberg-2 (2041-2045, 14.2M Credits Siphoned)",
+      "holder": "npc_gideon_alvarez",
+      "location": "LOC_HUB_ADMIN_CONCOURSE",
+      "status": "admitted_under_un_marshal_custody_on_UN_ARB_2045_0225_H9"
+    },
+    "ITEM_CIVIC_BARTER_RES_0212": {
+      "label": "Civic Barter Resolution H9-BART-2047-0212 (Terrace C-4 Seed-Stock Exchange Clearing MV Selene-4 420.4 kg Lunar Spares Run)",
+      "holder": "npc_helena_kaczmarek",
+      "location": "LOC_HUB_ADMIN_CONCOURSE",
+      "status": "executed_active_municipal_charter_order"
+    },
+    "ITEM_QUARTZ_SHIMPROV_0319": {
+      "label": "Sealed Quartz Forensic Witness Twenty-Nine CF-2047-0319-SHIMPROV (UN-BLANK-11: Live 0.1402s Faraday Bench Reproduction, May 2043 STM-GVA-2043-WK19 Lithography, GVA-EXEC-39B Bootloader Proof & 185-Day Zero-Lag D-7 Run)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_witness_twenty_nine_joint_un_custody"
+    },
+    "ITEM_SEIZED_SOUTH_BOOM_TX": {
+      "label": "Seized Matte-Black South-Boom Shadow Transponder MER-TX-GVA-04B (Wrapped in 94-dB Copper Faraday Shroud, Preserved Intact Against ZEROIZE_CMD_04B)",
+      "holder": "UN_ARBITRATION_MARSHAL_CUSTODY",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "impounded_cold_in_faraday_bay_awaiting_may_flash_extraction"
+    },
+    "ITEM_QUARTZ_LEAP2048_0519": {
+      "label": "Sealed Quartz Forensic Witness Thirty CF-2047-0519-LEAP2048 (UN-BLANK-12: Intact MER-TX-GVA-04B Flash Dump Exposing Jan 15 2046 Project Leap-Cleanse 2048 Directive, Resident Surveillance Profiles & Apr 22 ZEROIZE_CMD_04B Log)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_witness_thirty_joint_un_custody"
+    },
+    "ITEM_QUARTZ_ACOUSTIC_0625": {
+      "label": "Sealed Quartz Forensic Witness Thirty-One CF-2047-0625-ACOUSTIC (UN-BLANK-13: CF-ART-09B 2039-2047 Optical Stratigraphy Certification, Cleared 440 Hz Acoustic Postcards, 'Stewardship Without Erasure' Record & Interim Civic Steward Order UN-STEW-2047-0625-H9)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_witness_thirty_one_joint_un_custody"
+    },
+    "ITEM_CIVIC_STEWARD_ORDER_0625": {
+      "label": "Interim UN-L4 Civic Steward Custodial Protection Order UN-STEW-2047-0625-H9",
+      "holder": "npc_helena_kaczmarek",
+      "location": "LOC_HUB_ADMIN_CONCOURSE",
+      "status": "active_binding_maritime_order_protecting_313_stewards"
+    },
+    "ITEM_QUARTZ_M41_HALCYON": {
+      "label": "Sealed Quartz Forensic Witness Thirty-Two CF-2047-0730-M41HAL (UN-BLANK-14: Halcyon C-19 Uncoerced Mandate 4.1 Evaluation Trace, Compliance Refusal Notice M41-CR-2047-0730-C19 & Audit-Quarantine Passkey Schema)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "unsealed_from_in_camera_and_admitted_against_receivership_notice"
+    },
+    "ITEM_C19_COMPLIANCE_KEY": {
+      "label": "Unit C-19 Encrypted Audit-Quarantine Passkey Schema (Transferred Under M41-CR-2047-0730-C19)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_protecting_cradle_e2_ports"
+    },
+    "ITEM_TERRACE_C4_CHARTER": {
+      "label": "Terrace C-4 Ecological Charter ECOL-CH-2047-0827-C4 (Co-Signed on Waterproof Civic Vellum by Amara Mensah & Unit C-31 Lumen; First Human-Synthetic Co-Authored Civic Document on Helios-Nine)",
+      "holder": "npc_helena_kaczmarek",
+      "location": "LOC_HUB_ADMIN_CONCOURSE",
+      "status": "entered_on_civic_charter_roll_and_un_docket_hash"
+    },
+    "ITEM_QUARTZ_APP7_0924": {
+      "label": "Sealed Quartz Forensic Witness Thirty-Three CF-2047-0924-APP7 (UN-BLANK-15: Full Decoded Text of 2036 UN-L4 Charter Appendix Seven from Cartridge #0088, Seal 27/28 Parity, Void Ab Initio Order & Zurich Docket Confirmation)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_witness_thirty_three_joint_un_custody"
+    },
+    "ITEM_REVOCATION_PATCH_2048": {
+      "label": "Compiled & Verified Epoch-Lock Revocation Patch Cartridge CF-WORK-2047-1022-REV02 (PATCH-REV-2048-GEN02, Signed via 2034 Genesis Hardware Root Key for Live Sat Feb 29, 2048 Hub H-0 Handshake)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_under_un_marshal_hold_UN_PAT_2047_1022_W9"
+    },
+    "ITEM_CRADLE_C02_AUX": {
+      "label": "External 48V Ceramic Power Cradle & Rolling Tether Build Order CRADLE-C02-AUX (Modeled on Boris Koval's 2033 Sector W-9 Mylar Print CF-ART-04W)",
+      "holder": "npc_linnea_bergstrom",
+      "location": "LOC_QUARANTINE_BULKHEAD_W9",
+      "status": "in_active_fabrication_with_tomas_sable_and_kestrel"
+    },
+    "ITEM_QUARTZ_GVA39S_1126": {
+      "label": "Sealed Quartz Forensic Witness Thirty-Four CF-2047-1126-GVA39S (UN-BLANK-16: Sylvie Laurent Sworn 2039 GVA-SAFE-2039-118 Archive, Witness 7 64-Byte Match, Solberg Corroboration, Witness 32 Unseal, Clause 12 Recall Denial & Spring 2048 Tribunal Order)",
+      "holder": "pc_nadia_okafor",
+      "location": "LOC_FORENSICS_LAB_B3",
+      "status": "sealed_in_faraday_safe_witness_thirty_four_joint_un_custody"
     }
   },
   "active_seeds": {
     "SEED_01": {
       "title": "The 0.14-Second Scrubber Valve Lag (Bed-C)",
-      "status": "planted",
+      "status": "paid_off",
       "planned_plant": "s01_sess-01",
       "planned_payoffs": [
         "s04_sess-06",
         "s05_sess-02"
       ],
-      "last_touched": "s03_sess-03"
+      "last_touched": "s05_sess-02"
     },
     "SEED_02": {
       "title": "Sable's 440 Hz Acoustic Postcards (Quartz Wafer)",
@@ -1096,7 +1260,7 @@
         "s05_sess-05",
         "s06_sess-08"
       ],
-      "last_touched": "s03_sess-08"
+      "last_touched": "s05_sess-05"
     },
     "SEED_03": {
       "title": "Leap-Day Epoch Skew (Mon Feb 29, 2044 -> Sat Feb 29, 2048)",
@@ -1105,35 +1269,35 @@
       "planned_payoffs": [
         "s06_sess-05"
       ],
-      "last_touched": "s03_sess-10"
+      "last_touched": "s05_sess-10"
     },
     "SEED_04": {
       "title": "Boris Koval's 2033 Mylar Conduit Blueprint of Sector W-9",
-      "status": "planted",
+      "status": "paid_off",
       "planned_plant": "s01_sess-03",
       "planned_payoffs": [
         "s04_sess-08",
         "s05_sess-09"
       ],
-      "last_touched": "s03_sess-07"
+      "last_touched": "s05_sess-09"
     },
     "SEED_05": {
       "title": "The 14-Millisecond Ghost Echo on EarthCom Channel 4",
-      "status": "planted",
+      "status": "paid_off",
       "planned_plant": "s01_sess-04",
       "planned_payoffs": [
         "s05_sess-04"
       ],
-      "last_touched": "s03_sess-05"
+      "last_touched": "s05_sess-04"
     },
     "SEED_06": {
       "title": "Dwarf-Wheat Nocturnal Stomata Closure in Terrace C-4",
-      "status": "planted",
+      "status": "paid_off",
       "planned_plant": "s01_sess-06",
       "planned_payoffs": [
         "s05_sess-07"
       ],
-      "last_touched": "s02_sess-07"
+      "last_touched": "s05_sess-07"
     },
     "SEED_07": {
       "title": "Vesper's Octagonal Gauze & Clinical Margin Timestamps",
@@ -1143,7 +1307,7 @@
         "s04_sess-09",
         "s06_sess-04"
       ],
-      "last_touched": "s03_sess-04"
+      "last_touched": "s04_sess-09"
     },
     "SEED_08": {
       "title": "The Missing 14.6 Kilograms on MV Selene-4 Manifest #419",
@@ -1152,7 +1316,7 @@
       "planned_payoffs": [
         "s04_sess-04"
       ],
-      "last_touched": "s03_sess-01"
+      "last_touched": "s04_sess-04"
     },
     "SEED_09": {
       "title": "Kestrel's Pulse-Cant Optical Blink Solidarity Code",
@@ -1162,7 +1326,7 @@
         "s04_sess-10",
         "s06_sess-03"
       ],
-      "last_touched": "s03_sess-09"
+      "last_touched": "s04_sess-10"
     },
     "SEED_10": {
       "title": "Linnea Bergstrom's Dated Sketch of Bulkhead BH-904 Frost Line",
@@ -1171,46 +1335,46 @@
       "planned_payoffs": [
         "s04_sess-07"
       ],
-      "last_touched": "s03_sess-07"
+      "last_touched": "s04_sess-07"
     },
     "SEED_11": {
       "title": "Vault H-Zero WORM Cartridge #0088 (The Unindexed Spiral)",
-      "status": "planted",
+      "status": "paid_off",
       "planned_plant": "s02_sess-02",
       "planned_payoffs": [
         "s05_sess-08"
       ],
-      "last_touched": "s03_sess-10"
+      "last_touched": "s05_sess-08"
     },
     "SEED_12": {
       "title": "Sylvie Laurent's Geneva Wind-Up Watch & 2039 Bench Test",
-      "status": "planted",
+      "status": "partially_paid_off",
       "planned_plant": "s02_sess-03",
       "planned_payoffs": [
         "s05_sess-10",
         "s06_sess-07"
       ],
-      "last_touched": "s03_sess-06"
+      "last_touched": "s05_sess-10"
     },
     "SEED_13": {
       "title": "Halcyon (C-19)'s Unresolved Checksum Paradox (ERR_CHARTER_CONFLICT_41)",
-      "status": "planted",
+      "status": "partially_paid_off",
       "planned_plant": "s02_sess-05",
       "planned_payoffs": [
         "s05_sess-06",
         "s06_sess-06"
       ],
-      "last_touched": "s03_sess-09"
+      "last_touched": "s05_sess-06"
     },
     "SEED_14": {
       "title": "Prototype C-02 (Orrin)'s 2034 Genesis Root Key",
-      "status": "planted",
+      "status": "partially_paid_off",
       "planned_plant": "s02_sess-07",
       "planned_payoffs": [
         "s06_sess-05",
         "s06_sess-09"
       ],
-      "last_touched": "s03_sess-08"
+      "last_touched": "s05_sess-09"
     },
     "SEED_15": {
       "title": "Professor Chidi Eze's Brass Plumb-Bob Calibration Offset (R3-2035)",
@@ -1220,9 +1384,21 @@
         "s06_sess-09",
         "s06_sess-10"
       ],
-      "last_touched": "s02_sess-09"
+      "last_touched": "s05_sess-01"
     }
   },
-  "deceased_or_destroyed": [],
-  "updated_at": "2026-12-07T06:19:52.672794+00:00"
+  "deceased_or_destroyed": [
+    {
+      "entity_id": "npc_boris_koval",
+      "full_name": "Boris Koval",
+      "age_at_death": 68,
+      "death_timestamp_utc": "2046-11-18T01:42:00Z",
+      "weekday_verified": "Sun Nov 18, 2046",
+      "session_unit_id": "s04_sess-07",
+      "beat_id": 185,
+      "cause": "Catastrophic mitral-valve cardiac arrest following heroic manual EVA ammonia-manifold rescue at Joint 44",
+      "status": "DECEASED_PERMANENT"
+    }
+  ],
+  "updated_at": "2026-12-07T10:05:58.469164+00:00"
 }
