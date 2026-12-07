@@ -1,12 +1,12 @@
 {
   "rpg_id": "r6_05_sky_monastery_accord",
-  "last_ingested_session": "s05_sess-06",
-  "last_ingested_beat_id": 230,
-  "current_in_world_timestamp": "Y114 SA, 18 Doldrum (Restday), First Bell",
+  "last_ingested_session": "s06_sess-10",
+  "last_ingested_beat_id": 300,
+  "current_in_world_timestamp": "Y115 SA, 24 Galewake (Restday), First Bell",
   "sealed_seasons": [
     {
       "season": 1,
-      "visible_words": 86138,
+      "visible_words": 86137,
       "sealed_at": "2026-12-03T22:16:53.733208+00:00"
     },
     {
@@ -23,24 +23,34 @@
       "season": 4,
       "visible_words": 85717,
       "sealed_at": "2026-12-07T09:25:11.051162+00:00"
+    },
+    {
+      "season": 5,
+      "visible_words": 86706,
+      "sealed_at": "2026-12-07T10:33:09.479230+00:00"
+    },
+    {
+      "season": 6,
+      "visible_words": 90226,
+      "sealed_at": "2026-12-07T11:34:03.518003+00:00"
     }
   ],
-  "updated_at": "2026-12-07T10:07:17.114396+00:00",
+  "updated_at": "2026-12-07T11:34:03.519058+00:00",
   "world_clocks": {
     "days_until_y113_lunar_tide_eclipse": 0,
-    "days_until_y114_solar_ash_eclipse": 27,
-    "days_until_y115_great_convergence": 207,
-    "sky_lattice_stability_pct": 64,
-    "accord_keystones_secured": 3,
-    "accord_envoys_ratified": 3,
-    "fifth_bell_status": "LOST_SINCE_Y060_TEMPLATE_HIDDEN_ON_TEA_ATOLL"
+    "days_until_y114_solar_ash_eclipse": 0,
+    "days_until_y115_great_convergence": 0,
+    "sky_lattice_stability_pct": 100,
+    "accord_keystones_secured": 4,
+    "accord_envoys_ratified": 4,
+    "fifth_bell_status": "PERMANENTLY_HUNG_AND_HARMONIZED_AT_NIMBUS_CROWN"
   },
   "protagonist_state": {
     "id": "taro_windward",
     "name": "Taro Windward",
     "birthdate_sa": "Y095 SA, 19 Amberwind",
-    "current_age": 18,
-    "location_id": "high_pinion_aerie",
+    "current_age": 19,
+    "location_id": "nimbus_falcon_roost",
     "resonance_strain": 0,
     "health_status": "RESTORED_HARMONIC_SYNCHRONIZED",
     "inventory": [
@@ -71,13 +81,16 @@
       "borin_silt_pass_tribunal_writ",
       "forged_wax_droplet_sample",
       "basalt_ratified_accord_charter",
-      "slagbane_bronze_tuning_key"
+      "slagbane_bronze_tuning_key",
+      "hearth_provisional_accord_charter",
+      "taro_copper_slate_wind_wristlet",
+      "star_bronze_astrolabe_needle"
     ],
     "reputation": {
       "cloud_spire": 1.0,
       "basalt_terrace": 1.0,
       "river_canton": 1.0,
-      "hearth_foundry": 0.52,
+      "hearth_foundry": 0.98,
       "nimbus_crown": 1.0
     }
   },
@@ -110,22 +123,22 @@
       "republic": "basalt_terrace",
       "birthdate_sa": "Y094 SA, 22 Raincrest",
       "current_age": 20,
-      "location_id": "high_pinion_aerie",
+      "location_id": "nimbus_falcon_roost",
       "status": "ACTIVE",
       "beliefs": [
-        "Detected the Wind-Harp cable filing vibrations first via copper bell-wires and braced the south abutment through the nocturnal rescue."
+        "Verified all four sovereign seals and holds Basalt-Terrace's plenipotentiary proxy until Senator Borin arrives 20 Bellwatch."
       ],
       "false_beliefs": [],
       "hidden_intentions": [
-        "Return south to Durn-Crag's Quarry-Senate floor to pinpoint and disarm the buried D-flat damper vault with Forewoman Tessa.",
-        "Never accept pity or let anyone steer her by the elbow without asking."
+        "Sail quietly with Taro, Renji, Daria, and Nadira in Book 6 to cast the Fifth Bell and reclaim Hearth-Foundry's stolen Keystone from Kuro."
       ],
       "trust_in_pc": 1.0,
       "suspicion": 0.0,
       "unaware_of": [
         "Exact identity of Master Kuro's secret faction name (M2 preserved)."
       ],
-      "location": "high_pinion_aerie"
+      "location": "nimbus_falcon_roost",
+      "age": 20
     },
     "renji_tideweaver": {
       "name": "Renji Tideweaver",
@@ -133,16 +146,14 @@
       "republic": "river_canton",
       "birthdate_sa": "Y093 SA, 08 Doldrum",
       "current_age": 21,
-      "location_id": "high_pinion_aerie",
+      "location_id": "nimbus_falcon_roost",
       "status": "ACTIVE",
       "beliefs": [
-        "Turned 21 on 08 Doldrum atop High-Pinion's cloud-terrace surrounded by companions, then locked the north pulley winch during the Wind-Harp cable duel."
+        "Carries River-Canton's celadon River Keystone Chalice cleanly in accredited custody alongside the four-republic column."
       ],
-      "false_beliefs": [
-        "Uncle Bren is merely an extraordinarily wise wandering tea-roaster? No -- learned Bren guards Fifth Bell in Book 2; still unaware of Astrolabe Third Detent override function."
-      ],
+      "false_beliefs": [],
       "hidden_intentions": [
-        "Guide Taro and Mina cleanly down-canal to Reedhaven while keeping his Y110 lock-log buried."
+        "Aid Director Orion's harbor clinics for two quiet Restday-to-Amberwind weeks, then sail eastward with Taro, Mina, and Daria in middle Amberwind."
       ],
       "trust_in_pc": 1.0,
       "suspicion": 0.0,
@@ -150,50 +161,45 @@
         "Magistrate Fiona already holds a duplicate toll-receipt referencing the Y110 sluice discrepancy.",
         "The Y110 diversion was actually triggered by an Ash-Sovereign bribery agent, not Chancellor Meilin."
       ],
-      "location": "high_pinion_aerie"
+      "location": "nimbus_falcon_roost",
+      "age": 21
     },
     "daria_kilnspark": {
       "name": "Daria Kilnspark",
       "role": "Core Party Companion (Joins Book 2) -- Thermal-Draft Apprentice & Bell-Caster",
       "republic": "hearth_foundry",
       "birthdate_sa": "Y095 SA, 11 Frostveil",
-      "current_age": 18,
-      "location_id": "high_pinion_aerie",
+      "current_age": 19,
+      "location_id": "nimbus_falcon_roost",
       "status": "ACTIVE",
       "beliefs": [
-        "Identified Master Kuro's triple-flute Slagbane proof-mark on the seized bronze tuning-key, isolating remaining Council skeptics."
+        "Turned 19 on 11 Frostveil, broke open the Fifth Bell mold with Mina (SEED_06 PAID OFF!), and tuned the rim burr cleanly by paired fingertip flame and bronze chisel.",
+        "Carries Master Bren's Year Sixty forge-mark punch alongside Envoy Nadira."
       ],
-      "false_beliefs": [
-        "Guild-Director Orion Cinderhall may still be difficult to sway without foundry-stamped physical proof."
-      ],
+      "false_beliefs": [],
       "hidden_intentions": [
-        "Inspect Taro's charred Year 104 copper bolt at First Bell and help expose Master Kuro's secret damper-array before Hearth-Foundry and the Four Republics."
+        "Sail quietly with Taro, Mina, Renji, and Nadira in Book 6 to cast the Fifth Bell and reclaim Hearth-Foundry's stolen Keystone from Kuro."
       ],
       "trust_in_pc": 1.0,
       "suspicion": 0.0,
-      "unaware_of": [
-        "Director Orion has been kept blind to Kuro's damper-pin shipments.",
-        "Her cracked obsidian draft-lens splits thermal refraction at the exact angle needed to spot Kuro's eclipse vents (SEED_09)."
-      ],
-      "location": "high_pinion_aerie"
+      "unaware_of": [],
+      "location": "nimbus_falcon_roost",
+      "age": 19
     },
     "abbot_soren_ashbell": {
       "name": "Abbot Soren Ashbell",
       "role": "Head of Nimbus-Crown Sky-Monastery & Taro's Mentor",
       "republic": "neutral_monastery",
       "birthdate_sa": "Y046 SA, 03 Bellwatch",
-      "current_age": 67,
+      "current_age": 68,
       "location_id": "nimbus_crown_monastery",
       "status": "ACTIVE",
       "beliefs": [
-        "Turned 67 on 03 Bellwatch Y113 SA while holding Nimbus-Crown steady through winter gales with Brother Jiro and Novice Tam."
+        "The Sky-Lattice stands 100% healed and Article Seven of the Y001 Accord Charter is countersigned by all four republics."
       ],
-      "false_beliefs": [
-        "The Y082 atmospheric drift started from gradual volcanic settling rather than deliberate human sabotage.",
-        "All novices inside Nimbus-Crown are completely loyal to the monastery's neutrality."
-      ],
+      "false_beliefs": [],
       "hidden_intentions": [
-        "Keep the monastery's weakening structural updrafts quiet until Taro secures at least two Republic pledges."
+        "Prepare Nimbus-Crown's High Belfry and Master Wind-Astrolabe cleanly for the 15 Galewake Y115 Great Convergence."
       ],
       "trust_in_pc": 1.0,
       "suspicion": 0.0,
@@ -201,7 +207,8 @@
         "The sticking third notch on the Master Wind-Astrolabe is a deliberate Y001 phase-reversal safety override (SEED_14).",
         "Master Bren Emberpalm survived and guards the Y001 Fifth Bell template on Tea-Atoll (SEED_06)."
       ],
-      "location": "nimbus_crown_monastery"
+      "location": "nimbus_crown_monastery",
+      "age": 68
     },
     "warden_yuna_galehelm": {
       "name": "Sky-Warden Yuna Galehelm",
@@ -209,33 +216,31 @@
       "republic": "cloud_spire",
       "birthdate_sa": "Y072 SA, 14 Kitebloom",
       "current_age": 42,
-      "location_id": "high_pinion_aerie",
+      "location_id": "nimbus_crown_monastery",
       "status": "ACTIVE",
       "beliefs": [
-        "Proved Kuro's hidden Y106 Pit Three damper triggered the cloudless Fourth Bell shear that killed Hina (SEED_13 PAID OFF).",
-        "Led Cloud-Spire's unanimous 9-0 Accord ratification and escorts the Cloud Keystone Vane (#3) south to Durn-Crag and Crucible-Bay."
+        "Landed at Silt-Pass with Torin, Rina, and the Cloud Keystone Vane on 24 Snowspire, uniting all four republic envoys and the cast Fifth Bell for the winter march north."
       ],
       "false_beliefs": [],
       "hidden_intentions": [
-        "Escort Taro's party across Durn-Crag and the 240-league Ash-Gorge corridor before the 15 Siltfall Ash Eclipse."
+        "Keep Squadron Four watching Ash-Gorge's north ridge and alert Senior Warden Orin and Abbot Soren ahead of Kuro's iron-sparred glider."
       ],
       "trust_in_pc": 1.0,
       "suspicion": 0.0,
-      "unaware_of": [
-        "Master Bren Emberpalm survived and guards the Y001 Fifth Bell template on Neutral Tea-Atoll (SEED_06 M2)."
-      ],
-      "location": "high_pinion_aerie"
+      "unaware_of": [],
+      "location": "nimbus_crown_monastery",
+      "age": 42
     },
     "archivist_kenzo_plume": {
       "name": "Archivist Kenzo Plume",
       "role": "Cloud-Spire Chief Chart-Keeper & Reformist Council Member",
       "republic": "cloud_spire",
       "birthdate_sa": "Y064 SA, 27 Siltfall",
-      "current_age": 49,
+      "current_age": 50,
       "location_id": "high_pinion_aerie",
       "status": "ACTIVE",
       "beliefs": [
-        "Witnessed Cloud-Spire ratify the Accord 9-0 and equipped Taro with duplicated Y106/Y082 barometric proof for Crucible-Bay."
+        "Turned 50 quietly on 27 Siltfall in High-Pinion Chart-Hall and received Cloud Keystone Vane back from Squadron Four before Kuro seized Nimbus-Crown."
       ],
       "false_beliefs": [],
       "hidden_intentions": [
@@ -247,24 +252,23 @@
         "Yuna already suspects someone in the Chart-Hall is leaking flight permits.",
         "Master Kuro excised Clause Seven from Hearth-Foundry's public archive copy."
       ],
-      "location": "high_pinion_aerie"
+      "location": "high_pinion_aerie",
+      "age": 50
     },
     "senator_borin_cragfoot": {
       "name": "Quarry-Senator Borin Cragfoot",
       "role": "Basalt-Terrace Elder & Mina's Estranged Uncle",
       "republic": "basalt_terrace",
       "birthdate_sa": "Y058 SA, 19 Snowspire",
-      "current_age": 55,
-      "location_id": "durn_crag_citadel",
+      "current_age": 56,
+      "location_id": "nimbus_crown_monastery",
       "status": "ACTIVE",
       "beliefs": [
-        "Placed the unsent tactile apology tablet into Mina's palms on her 20th birthday (SEED_10 PAID OFF), lifting six years of private shame.",
-        "Entrusted Basalt-Terrace's veined lodestone Keystone Shard (#2) into Mina's custody under the 10-to-2 ratified Accord mandate."
+        "Turned 56 on 19 Snowspire while descending to Silt-Pass with Basalt's winter ox-sleds; received Mina's carved basalt pocket-stone and joined all four republics on the northern road."
       ],
       "false_beliefs": [],
       "hidden_intentions": [
-        "Keep the Basalt Keystone locked in the citadel vault while quietly approving extra timber bracing for Forewoman Tessa's shafts.",
-        "Preserve his unsent tactile limestone apology tablet until he finds the courage to give it to Mina."
+        "Keep Durn-Crag's newly quiet masonry braced and lead Basalt's senior envoys north to Nimbus-Crown for the Y115 Convergence."
       ],
       "trust_in_pc": 1.0,
       "suspicion": 0.0,
@@ -272,7 +276,8 @@
         "A Hearth-Foundry copper bolt from Kuro's workshop triggered the Y104 landslide (SEED_04).",
         "A bronze damper-vault sits directly beneath his own Senate chamber floor (SEED_02)."
       ],
-      "location": "durn_crag_citadel"
+      "location": "nimbus_crown_monastery",
+      "age": 56
     },
     "forewoman_tessa_marl": {
       "name": "Forewoman Tessa Marl",
@@ -280,42 +285,37 @@
       "republic": "basalt_terrace",
       "birthdate_sa": "Y077 SA, 06 Hearthhigh",
       "current_age": 37,
-      "location_id": "durn_crag_citadel",
+      "location_id": "nimbus_crown_monastery",
       "status": "ACTIVE",
       "beliefs": [
-        "Turned 37 on 06 Hearthhigh in Durn-Crag while holding round-the-day acoustic vigil over the braced central Senate plinth through two 30-day peaks."
+        "Witnessed her acoustic vigil pay off as Mina pinpointed the Senate plinth damper and Daria silenced Durn-Crag's 30-day tremors."
       ],
-      "false_beliefs": [
-        "The metallic pulse might come from corroded old grounding-pillar bronze rods rather than a newly smuggled Ash-Sovereign damper-vault.",
-        "Senator Borin's vault holds only tax-ledgers -- though she recently caught a rumor from an old stone-carver about a locked limestone tablet Borin keeps inside."
-      ],
+      "false_beliefs": [],
       "hidden_intentions": [
-        "Evacuate deep shifts before the next 30-day peak on 04 Kitebloom and send her updated seismograph figures by falcon toward Silt-Pass or Reedhaven."
+        "Complete permanent basalt underpinning under the Senate podium and reopen deep Shaft Nine safely."
       ],
       "trust_in_pc": 1.0,
       "suspicion": 0.0,
       "unaware_of": [
         "Ash-Sovereign smugglers bribed night-shift carters to seal a bronze damper chamber below Shaft Nine."
       ],
-      "location": "durn_crag_citadel"
+      "location": "nimbus_crown_monastery",
+      "age": 37
     },
     "chancellor_meilin_reed": {
       "name": "Tide-Chancellor Meilin Reed",
       "role": "Diplomatic Head of River-Canton's Tide-Assembly",
       "republic": "river_canton",
       "birthdate_sa": "Y061 SA, 12 Galewake",
-      "current_age": 53,
-      "location_id": "reedhaven_delta",
+      "current_age": 54,
+      "location_id": "nimbus_crown_monastery",
       "status": "ACTIVE",
       "beliefs": [
-        "Turned 53 on 12 Galewake in Reedhaven while welcoming cleared River-Canton barley barges and preparing the River Keystone Chalice."
+        "Rescued Starling from illegal winter blockade via Reed-Ram and Tide-Hammer and beheld the newly cast Fifth Bell at Pilgrim Pier."
       ],
-      "false_beliefs": [
-        "Renji Tideweaver is simply an earnest young medic with a spotless lock-house record.",
-        "Guild-Director Orion Cinderhall is united with Master Kuro in starving the delta rains."
-      ],
+      "false_beliefs": [],
       "hidden_intentions": [
-        "Test whether Taro's party can withstand political pressure before entrusting them with the River Keystone."
+        "Protect River-Canton's sovereign River Keystone Chalice until formal Convergence departure while pressing for open Clause Seven parity."
       ],
       "trust_in_pc": 1.0,
       "suspicion": 0.0,
@@ -323,22 +323,22 @@
         "Ash-Sovereign saboteurs plan to invert Reedhaven's Tidal Heat-Sink during the Y113 Lunar-Tide Eclipse.",
         "Renji signed a coerced/falsified Y110 lock-gate log (SEED_03)."
       ],
-      "location": "reedhaven_delta"
+      "location": "nimbus_crown_monastery",
+      "age": 54
     },
     "captain_haru_saltwake": {
       "name": "Captain Haru Saltwake",
       "role": "Independent Sea-Skiff Pilot & Reluctant Smuggler of the Skiff Starling",
       "republic": "river_canton",
       "birthdate_sa": "Y074 SA, 25 Cinderleaf",
-      "current_age": 39,
-      "location_id": "reedhaven_delta",
+      "current_age": 40,
+      "location_id": "silt_pass_customs",
       "status": "ACTIVE",
       "beliefs": [
-        "Turned 39 on 25 Cinderleaf after outfitting Reedhaven orphans for winter (SEED_12); escorted Meilin up-canal aboard Starling."
+        "Received lucky reed-knots from Reedhaven's orphans (SEED_12 PAID OFF!) and drove Starling through frozen feeder canals to Silt-Pass; stays in Silt-Pass dry-dock while the four-republic column marches north."
       ],
       "false_beliefs": [
-        "The unmarked crates were just tax-dodging Hearth-Foundry bronze ingots, nothing dangerous.",
-        "Nobody saw him slip half his charter silver into the blue dockside orphanage box."
+        "Still unaware that Taro knows his private blue-box orphanage charity in full."
       ],
       "hidden_intentions": [
         "Quietly fund the Reedhaven orphanage with half his charter fees while avoiding Tide-Assembly customs audits."
@@ -348,7 +348,8 @@
       "unaware_of": [
         "The crates he hauled contained Master Kuro's resonance damper-pins bound for Silt-Pass and Reedhaven."
       ],
-      "location": "silt_pass_customs"
+      "location": "silt_pass_customs",
+      "age": 40
     },
     "director_orion_cinderhall": {
       "name": "Guild-Director Orion Cinderhall",
@@ -359,75 +360,65 @@
       "location_id": "crucible_bay_port",
       "status": "ACTIVE",
       "beliefs": [
-        "Turned 59 on 09 Suncrest in Crucible-Bay while caldera back-pressure continues creeping upward ahead of Siltfall."
+        "Signed Hearth-Foundry's Four-Republic Expedition Charter and quietly loaded pure Pit One copper, tin, and fire-clay aboard Starling for Master Bren's Fifth Bell mold (SEED_06 secrecy kept strictly off paper)."
       ],
-      "false_beliefs": [
-        "The Sky-Monastery Accord is being weaponized by Cloud-Spire to cap Hearth-Foundry's winter kilns.",
-        "Master Kuro is merely casting civic warning-bells in his upper foundry."
-      ],
+      "false_beliefs": [],
       "hidden_intentions": [
-        "Delay Accord talks until Hearth-Foundry wins bronze-tariff parity from River-Canton and Basalt-Terrace."
+        "Maintain Crucible-Bay's restored harbor bleed-vents and back Daria and Nadira to reclaim the Hearth Keystone before 15 Galewake."
       ],
-      "trust_in_pc": 0.48,
-      "suspicion": 0.36,
+      "trust_in_pc": 1.0,
+      "suspicion": 0.0,
       "unaware_of": [
-        "Master Kuro leads the clandestine Ash-Sovereign Circle and plans to hijack the Hearth Keystone before the Y115 Convergence.",
-        "Kuro's secret damper-pins are the very cause of Crucible-Bay's rising caldera back-pressure."
+        "Master Kuro's secret faction name Ash-Sovereign Circle (M2 preserved)."
       ],
-      "location": "crucible_bay_port"
+      "location": "crucible_bay_port",
+      "age": 59
     },
     "master_kuro_slagbane": {
       "name": "Master Kuro Slagbane",
       "role": "Chief Bell-Master of Crucible-Bay & Secret Architect of the Ash-Sovereign Circle (Primary Antagonist)",
       "republic": "hearth_foundry",
       "birthdate_sa": "Y066 SA, 28 Frostveil",
-      "current_age": 47,
-      "location_id": "ember_strait_sea",
+      "current_age": 48,
+      "location_id": "nimbus_crown_monastery",
       "status": "ACTIVE",
       "beliefs": [
-        "Turned 47 on 28 Frostveil in Crucible-Bay while pushing forward his Y114 Ash-Eclipse timetable."
+        "Disarmed non-lethally atop Nimbus-Crown's Master Belfry after seeing all four republics harmonize voluntarily with the Fifth Bell and Third Detent override."
       ],
-      "false_beliefs": [
-        "Abbot Soren's sky-monks have no way to trace the Y082 isobar shift back to Crucible-Bay.",
-        "His niece Envoy Nadira Ashveil will remain unconditionally loyal to House Slagbane.",
-        "The Master Wind-Astrolabe at Nimbus-Crown has no phase-reversal safety override."
-      ],
+      "false_beliefs": [],
       "hidden_intentions": [
-        "Deploy his twin thermal-bellows pursuit cutters at the harbor channel mouth and step personally onto the lead prow to catch Starling if she attempts a midnight breakout."
+        "Await the formal Four-Republic Conclave hearing peacefully under Abbot Soren and Envoy Nadira's guard."
       ],
       "trust_in_pc": 0.0,
-      "suspicion": 0.99,
+      "suspicion": 1.0,
       "unaware_of": [
         "Scout Tomas still holds a triple-flute copper bolt from his workshop (SEED_04).",
         "Daria Kilnspark has already copied a scrap of his secret alloy ledger.",
         "Master Bren Emberpalm survived and kept the Fifth Bell casting-mold on Tea-Atoll (SEED_06)."
       ],
-      "location": "slagbane_bell_foundry"
+      "location": "nimbus_crown_monastery",
+      "age": 48
     },
     "envoy_nadira_ashveil": {
       "name": "Envoy Nadira Ashveil",
       "role": "Hearth-Foundry Diplomatic Attache & Master Kuro's Niece (Rival-Turned-Ally)",
       "republic": "hearth_foundry",
       "birthdate_sa": "Y088 SA, 16 Amberwind",
-      "current_age": 25,
-      "location_id": "ember_strait_sea",
+      "current_age": 26,
+      "location_id": "nimbus_crown_monastery",
       "status": "ACTIVE",
       "beliefs": [
-        "Turned 25 on 16 Amberwind inside Crucible-Bay while continuing quiet Pier Nine verification before Director Orion."
+        "Decoded Slag-Pike's harbor shutter signals cleanly to bypass the Ember-Strait blockade and arrived safely at Pilgrim Pier beside Taro."
       ],
-      "false_beliefs": [
-        "Unsure whether Guild-Director Orion knows anything of Master Kuro's submerged dampers."
-      ],
+      "false_beliefs": [],
       "hidden_intentions": [
-        "Compile ironclad Crucible-Bay alloy and testimony proof alongside Taro and Daria to confront Kuro before Director Orion after Suncrest."
+        "Journey alongside Taro's fellowship in Book 6 to help forge peace and recover Hearth-Foundry's stolen Keystone from her uncle."
       ],
       "trust_in_pc": 1.0,
       "suspicion": 0.0,
-      "unaware_of": [
-        "Master Kuro's damper-array risks collapsing Crucible-Bay's own lower harbor during the Ash Eclipse.",
-        "Her uncle intentionally excised Clause Seven from Hearth-Foundry's treaty archive."
-      ],
-      "location": "crucible_bay_port"
+      "unaware_of": [],
+      "location": "nimbus_crown_monastery",
+      "age": 26
     },
     "brother_jiro_bellkeeper": {
       "name": "Brother Jiro Bellkeeper",
@@ -435,24 +426,24 @@
       "republic": "neutral_monastery",
       "birthdate_sa": "Y094 SA, 05 Suncrest",
       "current_age": 20,
-      "location_id": "nimbus_falcon_roost",
+      "location_id": "nimbus_crown_monastery",
       "status": "ACTIVE",
       "beliefs": [
         "Turned 20 on 05 Suncrest at Nimbus-Crown Sky-Monastery while faithfully maintaining single-banded courier logs under Abbot Soren."
       ],
       "false_beliefs": [
-        "Warden Yuna only intends to detain Taro briefly and hold formal talks with Abbot Soren.",
-        "Nobody noticed the second copper band on the grey peregrine courier (SEED_05)."
+        "Does not yet know Kuro's iron-sparred glider is flying north toward Nimbus-Crown ahead of winter."
       ],
       "hidden_intentions": [
-        "Prepare the grey peregrine with the second copper band before First Bell on 06 Galewake so Warden Yuna intercepts Taro peacefully."
+        "Protect Nimbus-Crown's Novices and Falcon Roost ledgers quietly alongside Abbot Soren until Taro's fellowship ascends for Convergence."
       ],
       "trust_in_pc": 1.0,
       "suspicion": 0.0,
       "unaware_of": [
         "Ash-Sovereign agents are eavesdropping on Cloud-Spire patrol dispatches, putting Taro's party in real danger."
       ],
-      "location": "nimbus_falcon_roost"
+      "location": "nimbus_crown_monastery",
+      "age": 20
     },
     "healer_sana_mistbrook": {
       "name": "Healer Sana Mistbrook",
@@ -465,42 +456,40 @@
       "beliefs": [
         "Turned 62 on 21 Raincrest at Reedhaven's Floating Mist-Clinic while receiving Renji's highland willow-and-ginger courier gift."
       ],
-      "false_beliefs": [
-        "Renji left the clinic solely to seek adventure on the canals, not out of guilt over the Y110 lock log."
-      ],
+      "false_beliefs": [],
       "hidden_intentions": [
-        "Equip Taro and Mina with dried Salt-Crust Tea cakes and harmonic pulse-charts before they head into high-altitude storms."
+        "Maintain Reedhaven's herbal apothecary and monsoon clinic reserves through winter ahead of Y115 Convergence."
       ],
       "trust_in_pc": 0.96,
       "suspicion": 0.0,
       "unaware_of": [
         "The Resonance Strain epidemic is being amplified by subterranean bronze dampers across all four borders."
       ],
-      "location": "reedhaven_delta"
+      "location": "reedhaven_delta",
+      "age": 62
     },
     "scout_tomas_ridgewing": {
       "name": "Scout Tomas Ridgewing",
       "role": "Veteran Cloud-Spire Glider-Rigger & Survivor of the Y104 Silt-Pass Landslide",
       "republic": "cloud_spire",
       "birthdate_sa": "Y079 SA, 18 Bellwatch",
-      "current_age": 34,
-      "location_id": "lark_ledge_ridge",
+      "current_age": 35,
+      "location_id": "high_pinion_aerie",
       "status": "ACTIVE",
       "beliefs": [
         "Turned 34 on 18 Bellwatch Y113 SA at Lark-Ledge while watching northern ridge passes."
       ],
-      "false_beliefs": [
-        "The charred bolt is just an odd border-miners' wedge rather than a unique Hearth-Foundry workshop stamp."
-      ],
+      "false_beliefs": [],
       "hidden_intentions": [
-        "Keep quiet about Taro's passage if patrol scouts return and watch the southern thermals for further shears."
+        "Patrol High-Pinion's southern ridge gliders and report any unauthorized Ash-Gorge air crossings immediately."
       ],
       "trust_in_pc": 0.96,
       "suspicion": 0.0,
       "unaware_of": [
         "The bolt's triple-flute stamp belongs exclusively to Master Kuro Slagbane's private foundry (SEED_04)."
       ],
-      "location": "lark_ledge_ridge"
+      "location": "high_pinion_aerie",
+      "age": 35
     },
     "magistrate_fiona_slate": {
       "name": "Magistrate Fiona Slate",
@@ -513,35 +502,34 @@
       "beliefs": [
         "Turned 44 on 02 Kitebloom at Silt-Pass while keeping the neutral viaduct open and holding the captured forged-wax courier under sworn tribunal guard."
       ],
-      "false_beliefs": [
-        "Her private falcon letters to Archivist Kenzo are completely unknown to Quarry-Senate hardliners."
-      ],
+      "false_beliefs": [],
       "hidden_intentions": [
-        "Keep Silt-Pass open for civilian grain caravans and slip Taro passage-writs if he carries Kenzo's cipher."
+        "Guard Silt-Pass Viaduct's reopened neutral canal shipping and secure archived tribunal depositions."
       ],
       "trust_in_pc": 1.0,
       "suspicion": 0.0,
       "unaware_of": [
         "Ash-Sovereign agents plan to forge her bridge-wax seal on a false border ultimatum in Book 4 (SEED_11)."
       ],
-      "location": "silt_pass_customs"
+      "location": "silt_pass_customs",
+      "age": 44
     },
     "master_bren_emberpalm": {
       "name": "Master Bren Emberpalm",
       "role": "Retired Hearth-Foundry Flame-Dancer & Keeper of the Fifth Bell Template",
       "republic": "neutral_monastery",
       "birthdate_sa": "Y049 SA, 30 Doldrum",
-      "current_age": 64,
+      "current_age": 65,
       "location_id": "neutral_tea_atoll",
       "status": "ACTIVE",
       "beliefs": [
-        "Turned 64 quietly on 30 Doldrum on Neutral Tea-Atoll while keeping the Y001 Fifth Bell Casting-Mold dry and waiting beneath his camellia hearth."
+        "Welcomed Envoy Nadira Ashveil warmly and poured 120 pounds of uncontaminated four-republic star-bronze into the Y001 Fifth Bell Casting-Mold on 22 Cinderleaf."
       ],
       "false_beliefs": [
-        "Still does not know the exact phase-reversal safety override function of the Astrolabe's sticking third notch, nor Brother Jiro's specific identity as the falcon leaker."
+        "Remains unaware of the exact phase-reversal safety override function of the Wind-Astrolabe's sticking third notch (SEED_14)."
       ],
       "hidden_intentions": [
-        "Prepare Daria and Mina to one day cast and tune the replacement Fifth Bell and sharpen all four youths for Reedhaven's Y113 Minor Lunar-Tide Eclipse defense."
+        "Hold the Y001 Fifth Bell Casting-Mold ready beneath his camellia hearth until Taro, Mina, Renji, and Daria return to Tea-Atoll in Book 6."
       ],
       "trust_in_pc": 0.99,
       "suspicion": 0.0,
@@ -549,19 +537,20 @@
         "Abbot Soren believes the Fifth Bell template was lost permanently in Y060.",
         "Daria Kilnspark is Kuro's runaway prodigy capable of casting the replacement Fifth Bell."
       ],
-      "location": "neutral_tea_atoll"
+      "location": "neutral_tea_atoll",
+      "age": 65
     }
   },
   "custody_ledger": {
     "barometric_folding_staff": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Brass-tipped cedar glider-staff with built-in aneroid chime."
     },
     "silk_sky_chart_roll_y112": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Contains the anomalous Y082 double-strike smudge (SEED_01)."
     },
@@ -579,31 +568,31 @@
     },
     "cloud_keystone_vane": {
       "holder": "warden_yuna_galehelm",
-      "location": "high_pinion_aerie",
+      "location": "silt_pass_customs",
       "authentic": true,
-      "notes": "Cloud-Spire sovereign Keystone #3 formally released under 9-0 Council vote on 17-18 Doldrum Y114 SA into Warden Yuna and Taro Windward's joint wing-escort."
+      "notes": "Flown south from High-Pinion to Silt-Pass on 24 Snowspire by Warden Yuna, Torin, and Rina."
     },
     "basalt_keystone_shard_alpha": {
       "holder": "mina_stonehand",
-      "location": "high_pinion_aerie",
+      "location": "silt_pass_customs",
       "authentic": true,
-      "notes": "Formal Basalt-Terrace Keystone #2 entrusted by Senator Borin Cragfoot into Mina Stonehand's accredited courier custody on 22 Raincrest Y114 SA under 10-to-2 Senate ratification."
+      "notes": "Held intact by Mina Stonehand beside Senator Borin Cragfoot at Silt-Pass Viaduct."
     },
     "river_keystone_chalice": {
-      "holder": "chancellor_meilin_reed",
-      "location": "reedhaven_delta",
+      "holder": "renji_tideweaver",
+      "location": "silt_pass_customs",
       "authentic": true,
-      "notes": "River-Canton Republic sovereign Keystone."
+      "notes": "Entrusted formally by Tide-Chancellor Meilin Reed to Renji Tideweaver on 14 Snowspire Y114 SA."
     },
     "hearth_keystone_ingot": {
-      "holder": "director_orion_cinderhall",
-      "location": "crucible_bay_port",
+      "holder": "daria_kilnspark",
+      "location": "nimbus_crown_monastery",
       "authentic": true,
-      "notes": "Hearth-Foundry Republic sovereign Keystone."
+      "notes": "Recovered intact from Master Kuro and seated cleanly on Nimbus-Crown's Hearth plinth during the Y115 Great Convergence."
     },
     "bronze_tuning_chisel": {
       "holder": "mina_stonehand",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Used by Mina Stonehand on 05 Galewake Y114 SA to expose the forged crimson ultimatum seal via the Feldspar Wax-Ring Authenticity Test (SEED_11 PAID OFF)."
     },
@@ -621,31 +610,31 @@
     },
     "obsidian_draft_lens": {
       "holder": "daria_kilnspark",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
-      "notes": "Cracked volcanic obsidian draft-lens in a three-degree bent copper bezel; splits invisible thermal refraction into crisp double edges (SEED_09 planted)."
+      "notes": "Cracked volcanic obsidian draft-lens in 3-degree bent copper bezel; exposed all three invisible choke-vent heat plumes during the 15 Siltfall Ash Eclipse (SEED_09 PAID OFF)."
     },
     "foundry_alloy_ledger_scrap": {
       "holder": "daria_kilnspark",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Smuggled Slagbane Pit Three alloy scrap (78% copper / 22% refined tin, 14-hundred-weight damper-core, zero clapper-ear) carried by Daria aboard Starling."
     },
     "coded_falcon_scroll_tube": {
-      "holder": "envoy_nadira_ashveil",
+      "holder": "taro_windward",
       "location": "crucible_bay_port",
       "authentic": true,
-      "notes": "Silver-lined diplomatic cipher tube dropped on Starling's deck and returned intact & unread by Taro Windward on 11 Suncrest (SEED_07 planted)."
+      "notes": "Unsealed cleanly at dawn on 06 Siltfall Y114 SA containing Nadira's sworn confession and Kuro's Ash-Eclipse choke-vent coordinates (SEED_07 PAID OFF)."
     },
     "accord_fifth_bell_template": {
       "holder": "master_bren_emberpalm",
       "location": "neutral_tea_atoll",
       "authentic": true,
-      "notes": "Original Y001 six-foot split clay-and-iron Fifth Bell Casting-Mold safeguarded beneath Master Bren's basalt camellia hearth; unveiled to Taro, Mina, Renji, and Daria on 22 Amberwind (SEED_06 touched) and kept strictly secret from Nimbus-Crown."
+      "notes": "Original Y001 split clay-and-iron mold used cleanly to cast and unearth the replacement Fifth Bell on 11 Frostveil Y114 SA (SEED_06 PAID OFF)."
     },
     "missing_y082_isobar_chart": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Transferred by Archivist Kenzo Plume to Taro Windward on 09 Galewake (SEED_01)."
     },
@@ -663,7 +652,7 @@
     },
     "unsent_apology_tablet": {
       "holder": "mina_stonehand",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Transferred by Senator Borin directly into Mina Stonehand's hands on her 20th birthday (22 Raincrest Y114 SA; SEED_10 PAID OFF)."
     },
@@ -681,25 +670,25 @@
     },
     "tactile_stratum_plates": {
       "holder": "mina_stonehand",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Updated with Shaft Nine tremor-notches and Kuro's four-beat counter-phase D-flat alloy choke interval (21 Doldrum)."
     },
     "gourd_flask_of_reedhaven": {
       "holder": "renji_tideweaver",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Lacquered delta-water reservoir flask for instant Water-Craft in dry terrain."
     },
     "pinion_glider_charter": {
       "holder": "warden_yuna_galehelm",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Upper Pinion Patrol airspace interdiction commission."
     },
     "seized_nimbus_barometer": {
       "holder": "warden_yuna_galehelm",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Confiscated monastery barometer from an earlier Y111 border patrol."
     },
@@ -765,183 +754,201 @@
     },
     "tessa_seismograph_duplicate": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Wax-sealed duplicate of Forewoman Tessa Marl's Shaft Nine 30-day seismograph figures."
     },
     "fiona_silt_pass_transit_writ": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Signed Silt-Pass neutral bridge transit writ sealed in genuine feldspar-tempered Basalt customs wax (comparison reference for SEED_11)."
     },
     "tactile_brass_wind_depth_tally": {
       "holder": "mina_stonehand",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Hand-notched fingertip-readable brass pressure tally crafted by Taro for Mina's 18th birthday (22 Raincrest)."
     },
     "crucible_bay_smelter_crate_tag": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Waxed canvas tag (14 hundred-weight, Pier Nine Crucible-Bay) with high-tin resonant bronze grommet dropped by fleeing dock-broker."
     },
     "salt_crust_tea_cakes": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Replenished by Healer Sana Mistbrook on 22 Suncrest Y113 SA: two fresh sealed cedar tins of dried kelp-and-ginger barometric tea cakes."
     },
     "sana_tactile_knotted_cord_charts": {
       "holder": "mina_stonehand",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Braided hemp-and-silk knotted-cord charts of diver Resonance Strain and Tidal Heat-Sink temperatures readable strictly by fingertip."
     },
     "meilin_formal_assembly_summons": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Carved cedar scroll-case summoning Taro, Mina, and Renji to Tide-Assembly Hall at First Bell on 28 Raincrest."
     },
     "tessa_raincrest_falcon_dispatch": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Two waxed-linen slips sent 24 Raincrest from Durn-Crag: doubled Raincrest seismic figures plus private postscript hinting at Borin's locked tactile apology tablet (SEED_10)."
     },
     "meilin_provisional_hearth_foundry_travel_writ": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Celadon-sealed provisional River-Canton diplomatic travel writ authorizing Taro's party to sail across Ember-Strait to Crucible-Bay."
     },
     "clause_seven_working_transcript": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Unsealed working transcript of Y001 Accord Clause Seven (Youth Cartographer Exchange & Monsoon-Relief Compact) given by Chancellor Meilin on 03 Suncrest (SEED_15)."
     },
     "blown_amber_pocket_lantern": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Sturdy amber-glass pocket oil-lantern gifted by Crucible-Bay Glass-Master Olin on 14 Suncrest."
     },
     "haru_silk_patch_wind_vane": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Saffron-and-indigo oiled storm-silk wind-vane on a brass swivel-eye gifted by Captain Haru for Taro's 17th birthday (19 Amberwind)."
     },
     "mina_embossed_tactile_map_border": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Articulated hand-chiseled copper-and-slate tactile border snapped onto Taro's Silk Sky-Chart Roll, gifted by Mina for Taro's 17th birthday (19 Amberwind)."
     },
     "corin_reedhaven_eclipse_dispatch_pouch": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Seized waterproof dispatch pouch plus portable D-flat calibration rod exposing Kuro's Y113 Minor Lunar-Tide Eclipse target: Reedhaven's Great Tidal Heat-Sink (20-21 Amberwind)."
     },
     "mina_embossed_copper_damper_chart": {
       "holder": "mina_stonehand",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Annealed Hearth-Foundry copper sheet hammered by Daria and embossed by Mina on 20 Cinderleaf with all four verified buried D-flat damper locations plus Crucible-Bay Pier Nine's four spare cylinders."
     },
     "tessa_cinderleaf_falcon_dispatch": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Two waxed-linen slips sent 18 Cinderleaf from Durn-Crag via Reedhaven coastal relay: public cracked-portico & hidden Keystone report plus private Darro postscript witnessing Borin hesitate beside his locked apology tablet (SEED_10 touched, kept secret from Mina)."
     },
     "daria_tunable_iron_kettle_bell": {
       "holder": "daria_kilnspark",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Hand-forged black iron tea-kettle with a 78/22 Hearth-Foundry bronze collar-bell and three removable brass tuning-pins crafted secretly for Daria's 17th birthday (11 Frostveil)."
     },
     "recovered_cloud_spire_drift_log": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Salt-stained 10 Siltfall Upper Pinion Coast-Watch sheepskin log pulled from an outer drift-net by Haru; records 'double-banded grey courier report arriving out of Nimbus-Crown roost (NC-07-Cu2)' (SEED_05 touched)."
     },
     "mina_tactile_four_republic_clay_relief": {
       "holder": "mina_stonehand",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Kiln-fired tactile stoneware relief platter of the Four Republics gifted to Mina Stonehand on her 19th birthday (22 Raincrest)."
     },
     "meilin_river_keystone_pledge_warrant": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Celadon-sealed River-Canton Keystone Pledge Warrant granted by Chancellor Meilin Reed on 22 Suncrest Y113 SA, certifying River-Canton's Accord vote and Basin Four depositions for Silt-Pass and Durn-Crag."
     },
     "fiona_nimbus_bypass_writ": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Neutral Viaduct Mountain-Bypass Transit Writ 42 issued by Magistrate Fiona Slate on 10 Hearthhigh Y113 SA authorizing Taro's united party along Charter Track Seven toward Lark-Ledge and Nimbus-Crown."
     },
     "culvert_crucible_wax_scrap": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Fresh Crucible furnace sealing-wax and high-tin slag chips scraped by Daria Kilnspark from the Charter Track Seven boundary culvert on 09 Doldrum Y113 SA."
     },
     "nimbus_accredited_envoy_commission": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Ivory-and-hemp Accredited Envoy Commission and silver-and-slate sash bestowed by Abbot Soren Ashbell on 12 Siltfall Y113 SA."
     },
     "nadira_silver_feather_quill": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Silver-collared cipher quill carrying Envoy Nadira Ashveil's reed-tally warning (Pier Nine thefts silently verified; stolen Basalt seal-wax courier heading north), passed via neutral coastal dye-merchant in Durn-Crag on 24 Siltfall Y113 SA (SEED_07)."
     },
     "taro_acoustic_staff_compass_grip": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Basalt-and-bronze tactile cardinal compass collar and chime-stud carved by Mina Stonehand for Taro's 18th birthday (19 Amberwind)."
     },
     "orlo_certified_y104_assay_copy": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Master Assayer Orlo's iron-stamped duplicate assay certifying Y104 bolt = 78/22 Slagbane Pit Three bronze; second copy carried north by Scout Tomas."
     },
     "borin_silt_pass_tribunal_writ": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Feldspar-waxed Quarry-Senate safe-conduct writ authorizing Taro's escorted caravan passage south to Silt-Pass Viaduct for the Frostveil/Snowspire Tribunal."
     },
     "daria_forged_bronze_hairpins": {
       "holder": "daria_kilnspark",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Pair of harmonic-fifth bronze hair-pins forged by Mina Stonehand and Silt-Pass smith for Daria's 18th birthday (11 Frostveil)."
     },
     "forged_wax_droplet_sample": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Dull non-feldspar grey wax bead plus seized brass pocket warming-flask recovered after hooded saboteur fled Silt-Pass stable on 16 Frostveil."
     },
     "slagbane_bronze_tuning_key": {
       "holder": "taro_windward",
-      "location": "high_pinion_aerie",
+      "location": "crucible_bay_port",
       "authentic": true,
       "notes": "Heavy 78/22 bronze Wind-Harp cable tuning-key bearing Master Kuro Slagbane's triple-flute workshop punch, seized from masked glider infiltrator on 09 Doldrum Y114 SA."
+    },
+    "hearth_provisional_accord_charter": {
+      "holder": "taro_windward",
+      "location": "ember_strait_sea",
+      "authentic": true,
+      "notes": "Formal Hearth-Foundry Four-Republic Accord Charter signed by Guild-Director Orion Cinderhall on 15 Amberwind Y114 SA."
+    },
+    "fifth_bell_accord_chime": {
+      "holder": "taro_windward",
+      "location": "silt_pass_customs",
+      "authentic": true,
+      "notes": "Mounted safely inside padded cedar cradle on Basalt ox-sled One at Silt-Pass Viaduct."
+    },
+    "bren_year_sixty_forge_punch": {
+      "holder": "daria_kilnspark",
+      "location": "neutral_tea_atoll",
+      "authentic": true,
+      "notes": "Master Bren Emberpalm's original Year Sixty steel guild punch entrusted to joint Hearth-Foundry Envoys Daria and Nadira on 15 Frostveil."
     }
   },
   "faction_standings": {
@@ -961,14 +968,14 @@
       "border_alert": "LOW"
     },
     "hearth_foundry": {
-      "accord_posture": "DEFENSIVE_TRADE_STANDOFF",
-      "keystone_status": "HELD_IN_CRUCIBLE_BAY",
-      "border_alert": "ELEVATED"
+      "accord_posture": "RATIFIED_FULL_CLAUSE_SEVEN_KEYSTONE_RECOVERED",
+      "keystone_status": "HARMONIZED_AT_NIMBUS_CROWN",
+      "border_alert": "PEACE_RESTORED"
     },
     "ash_sovereign_circle": {
-      "accord_posture": "CLANDESTINE_SABOTAGE_REEDHAVEN_CELL_CAPTURED",
-      "active_dampers_deployed": 3,
-      "known_to_pc": false
+      "accord_posture": "DISARMED_AT_NIMBUS_CROWN_BELFRY",
+      "active_dampers_deployed": 0,
+      "known_to_pc": true
     }
   },
   "seed_tracker": {
@@ -986,14 +993,15 @@
     },
     "SEED_02": {
       "name": "Mina's Chisel Ring-Pitch (D-Flat Hollow)",
-      "status": "PLANTED",
+      "status": "PAID_OFF",
       "plant_session": "s01_sess-03",
       "touch_sessions": [
         "s02_sess-09",
-        "s04_sess-02"
+        "s04_sess-02",
+        "s05_sess-07"
       ],
       "payoff_session": "s05_sess-07",
-      "last_touched": "s04_sess-02"
+      "last_touched": "s05_sess-07"
     },
     "SEED_03": {
       "name": "Renji's Falsified Y110 Lock-Gate Log",
@@ -1030,47 +1038,56 @@
     },
     "SEED_06": {
       "name": "The Fifth Bell Casting-Mold",
-      "status": "PLANTED",
+      "status": "PAID_OFF",
       "plant_session": "s01_sess-05",
       "touch_sessions": [
         "s02_sess-10",
-        "s03_sess-09"
+        "s03_sess-09",
+        "s06_sess-01",
+        "s06_sess-02",
+        "s06_sess-03"
       ],
       "payoff_session": "s06_sess-03",
-      "last_touched": "s03_sess-09"
+      "last_touched": "s06_sess-03"
     },
     "SEED_07": {
       "name": "Nadira's Silver-Lined Falcon Tube",
-      "status": "PLANTED",
+      "status": "PAID_OFF",
       "plant_session": "s02_sess-02",
       "touch_sessions": [
         "s03_sess-06",
-        "s04_sess-05"
+        "s04_sess-05",
+        "s05_sess-08",
+        "s05_sess-09"
       ],
       "payoff_session": "s05_sess-09",
-      "last_touched": "s04_sess-05"
+      "last_touched": "s05_sess-09"
     },
     "SEED_08": {
       "name": "Healer Sana's Salt-Crust Tea Blend",
-      "status": "PLANTED",
+      "status": "PAID_OFF",
       "plant_session": "s01_sess-08",
       "touch_sessions": [
         "s02_sess-08",
-        "s04_sess-04"
+        "s04_sess-04",
+        "s06_sess-05",
+        "s06_sess-07",
+        "s06_sess-08"
       ],
       "payoff_session": "s06_sess-08",
-      "last_touched": "s04_sess-04"
+      "last_touched": "s06_sess-08"
     },
     "SEED_09": {
       "name": "Daria's Bent Obsidian Draft-Lens",
-      "status": "PLANTED",
+      "status": "PAID_OFF",
       "plant_session": "s02_sess-05",
       "touch_sessions": [
         "s03_sess-07",
-        "s04_sess-08"
+        "s04_sess-08",
+        "s05_sess-10"
       ],
       "payoff_session": "s05_sess-10",
-      "last_touched": "s04_sess-08"
+      "last_touched": "s05_sess-10"
     },
     "SEED_10": {
       "name": "Senator Borin's Unsent Apology Tablet",
@@ -1097,14 +1114,15 @@
     },
     "SEED_12": {
       "name": "Captain Haru's Reedhaven Orphanage Box",
-      "status": "PLANTED",
+      "status": "PAID_OFF",
       "plant_session": "s01_sess-07",
       "touch_sessions": [
         "s02_sess-04",
-        "s04_sess-01"
+        "s04_sess-01",
+        "s06_sess-05"
       ],
       "payoff_session": "s06_sess-05",
-      "last_touched": "s04_sess-01"
+      "last_touched": "s06_sess-05"
     },
     "SEED_13": {
       "name": "Warden Yuna's Ochre Flight-Scarf",
@@ -1121,29 +1139,32 @@
     },
     "SEED_14": {
       "name": "The Three-Notch Wind-Astrolabe Detent",
-      "status": "PLANTED",
+      "status": "PAID_OFF",
       "plant_session": "s01_sess-01",
       "touch_sessions": [
         "s02_sess-10",
-        "s04_sess-03"
+        "s04_sess-03",
+        "s06_sess-07"
       ],
       "payoff_session": "s06_sess-07",
-      "last_touched": "s04_sess-03"
+      "last_touched": "s06_sess-07"
     },
     "SEED_15": {
       "name": "Chancellor Meilin's Unspoken Clause Seven",
-      "status": "PLANTED",
+      "status": "PAID_OFF",
       "plant_session": "s02_sess-01",
       "touch_sessions": [
         "s03_sess-06",
-        "s04_sess-09"
+        "s04_sess-09",
+        "s06_sess-06",
+        "s06_sess-09"
       ],
       "payoff_session": "s06_sess-09",
-      "last_touched": "s04_sess-09"
+      "last_touched": "s06_sess-09"
     }
   },
   "active_travel_and_dispatches": [
-    "s05_sess-06 COMPLETE (Y114 SA, 18 Doldrum (Restday), First Bell): SEED_13 PAID OFF as Yuna's Y106 crash cylinder matches Daria's Pit Three foundry pour & Kenzo's barometer drop to the exact bell-hour; Taro & Yuna rescue Cadet Toma unharmed; Cloud-Spire Council votes 9-0 to ratify Accord (accord_envoys_ratified=3) and entrusts Cloud Keystone Vane (#3, accord_keystones_secured=3) for 3-day 190-league relay south to Durn-Crag launching 19 Doldrum (E2=27d, E3=207d)."
+    "CAMPAIGN COMPLETE (s06_sess-10 | Y115 SA, 24 Galewake (Restday), First Bell | Global Beat 300): All 15 seeds paid off, Sky-Lattice 100% healed, Ash-Sovereign Circle blueprints surrendered peacefully to Four-Republic Conclave, Clause Seven academies/clinics/exchanges chartered, and Taro (19), Mina (20), Renji (21), and Daria (19) launch into bright unbroken skies."
   ],
   "m2_fog_of_war_invariants": [
     "Taro does NOT know at start that Brother Jiro is leaking routes to Warden Yuna (SEED_05).",

@@ -1,6 +1,6 @@
 # StoryTree 4-Tier 6-Season Fleet Protocol Report
 
-- Updated: `2026-12-03T21:41:05.500145+00:00`
+- Updated: `2026-12-07T12:34:18.017530+00:00`
 - Total Episodes: **300 / 300** | Total Words: **2,622,383** | Est. Gemini Tokens: **~4,143,365**
 
 | Series ID | Style | Bible | Episodes | S1-S6 Sealed | Words | ~Gemini Tok | Gate-0 | Track-A QA | Track-B MMB-48 | Log Events |
